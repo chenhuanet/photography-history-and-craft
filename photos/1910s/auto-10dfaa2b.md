@@ -64,7 +64,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-10dfaa2b-bde292f3.jpg
+image:
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Taking_hold_of_the_camera_at_the_South_Pole%2C_14th_December%2C_1911_%2826544158928%29.jpg/960px-Taking_hold_of_the_camera_at_the_South_Pole%2C_14th_December%2C_1911_%2826544158928%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: fe94e14a30768b304525a41565b96ffca3aa65f5cd4068640006178498772d8c
 image_width: 960

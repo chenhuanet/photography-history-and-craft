@@ -69,7 +69,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-a9d2a7e0-863bd18e.jpg
+image:
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/The_meteorologist_with_an_ice-mask_%28Australasian_Antarctic_Expedition%2C_1911-1914%29_%286173948894%29.jpg/960px-The_meteorologist_with_an_ice-mask_%28Australasian_Antarctic_Expedition%2C_1911-1914%29_%286173948894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 91474aed02c87278bdd9f60b5c217f8a89d66307d244c3989df1746e07152dbe
 image_width: 960

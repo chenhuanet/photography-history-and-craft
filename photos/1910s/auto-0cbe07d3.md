@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1910s/auto-0cbe07d3-1156bfc8.jpg
+image:
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Athletic_Sports_-_Boxing_Match_%2813747322364%29.jpg/960px-Athletic_Sports_-_Boxing_Match_%2813747322364%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 024bab75db2d5114cae341c3a3dee5e5b7408c016bde06561a1521bfe8660fc4
 image_width: 960

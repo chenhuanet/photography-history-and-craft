@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-05a9c52b-19fe9432.jpg
+image:
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Children_walking_with_a_wheelbarrow_%282781022278%29.jpg/960px-Children_walking_with_a_wheelbarrow_%282781022278%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: eabf18485458602c49b8198012fd9370fdcf1216d1f7f8469c78e1432c66a39c
 image_width: 960

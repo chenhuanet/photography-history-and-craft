@@ -65,7 +65,7 @@ audit:
   reason: 全部适用的交叉校验通过（10 项）
   checks_passed: 10
   checks_applicable: 10
-image: https://20century.chenhua.net/photos/1900s/auto-370ba46f-1094ae4b.jpg
+image:
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Portrait_of_Mrs._Gertrude_Steindl_and_baby%2C_ca.1900_%284585009947%29.jpg/960px-Portrait_of_Mrs._Gertrude_Steindl_and_baby%2C_ca.1900_%284585009947%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c7148eddc06061b2c000aae2e043bcefaf2d37ce2a7e7d68095eaa7044dc15e9
 image_width: 960
