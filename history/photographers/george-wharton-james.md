@@ -1,20 +1,145 @@
 ---
 id: george-wharton-james
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: George Wharton James
-name_zh: 乔治·沃顿·詹姆斯
-years: 1858–1923
-country_zh: 美国
-country_en: United States
+site: photo
+tier: B
+title_zh: 乔治·沃顿·詹姆斯
+title_en: George Wharton James
+dek_zh: 他写书、拍照片，把美国西南的峡谷、传教站和原住民生活介绍给东部读者。
+dek_en: He wrote books and made photographs introducing the canyons, missions and Native life of the American Southwest to
+  eastern readers.
+years_zh: 1858–1923
+years_en: 1858–1923
+difficulty: 入门
+hero: auto-5921b67d
+hero_caption_zh: George Wharton James , 1858—1923，“Small boat crossing the Colorado River”，1900，维基共享资源。
+hero_caption_en: George Wharton James , 1858—1923, Small boat crossing the Colorado River, 1900, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/george-wharton-james.json
+figures:
+- id: auto-5921b67d
+  kind: record
+  record: auto-5921b67d
+  caption_zh: George Wharton James , 1858—1923，“Small boat crossing the Colorado River”，1900，维基共享资源。
+  caption_en: George Wharton James , 1858—1923, Small boat crossing the Colorado River, 1900, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-6e72acfa
+  kind: record
+  record: auto-6e72acfa
+  caption_zh: George Wharton James , 1858—1923，“Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900
+    (CHS-4522)”，1900，维基共享资源。
+  caption_en: George Wharton James , 1858—1923, Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900
+    (CHS-4522), 1900, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-cf17fb46
+  kind: record
+  record: auto-cf17fb46
+  caption_zh: George Wharton James , 1858—1923，“Flat boat moored in Needles Canyon, on”，1900，维基共享资源。
+  caption_en: George Wharton James , 1858—1923, Flat boat moored in Needles Canyon, on, 1900, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: 1888-eiffel-construction
+  kind: record
+  record: 1888-eiffel-construction
+  caption_zh: Louis-Emile Durandelle，《铁塔长到一半的时候》，1888，维基共享资源。
+  caption_en: Louis-Emile Durandelle, 1888, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-12c0c20c
+  kind: record
+  record: auto-12c0c20c
+  caption_zh: Théophile Féau，“Eiffel Tower 1888-04-10”，1888-04-10，维基共享资源。
+  caption_en: Théophile Féau, Eiffel Tower 1888-04-10, 1888-04-10, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1858 年生于英国，后移居美国
+  en: Born in Britain in 1858 and later moved to the United States
+- zh: 出版多部关于美国西南的著作
+  en: Published several books on the American Southwest
+- zh: 照片多作为著作插图与讲座幻灯片
+  en: His photographs served as book illustrations and lecture slides
+sources:
+- title: 馆藏对象页：Small boat crossing the Colorado River
+  url: https://commons.wikimedia.org/wiki/File:Small_boat_crossing_the_Colorado_River_in_Marble_Canyon,_Grand_Canyon,_1900-1930_(CHS-3894).jpg
+- title: 馆藏对象页：Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 (CHS-4522)
+  url: https://commons.wikimedia.org/wiki/File:Procession_for_the_Fiesta_de_San_Esteban_(Saint_Stephen),_Acoma_Pueblo,_ca.1900_(CHS-4522).jpg
+- title: 馆藏对象页：Flat boat moored in Needles Canyon, on
+  url: https://commons.wikimedia.org/wiki/File:Flat_boat_moored_in_Needles_Canyon,_on_the_Colorado_River,_1900-1950_(CHS-3443).jpg
+related:
+- type: photographers
+  id: eugene-atget
+  title: 欧仁·阿杰
+- type: photographers
+  id: peter-henry-emerson
+  title: 彼得·亨利·埃默森
+- type: photographers
+  id: c-c-pierce
+  title: C.C. 皮尔斯
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: photographers
+  id: karl-bulla
+  title: 卡尔·布拉
+- type: photographers
+  id: edvard-munch
+  title: 爱德华·蒙克
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+詹姆斯是作家、讲师和摄影师，长期在美国西南活动。他出版多部关于加州传教站、科罗拉多河和原住民的书，照片既是插图也是证据。他的写作带有明显的推广色彩，但也保存了20世纪初的地方面貌。
 
-作家与摄影师，拍摄美国西南部、印第安人和景观。
+页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
 
----
+### 峡谷与河流
+
+他拍科罗拉多河时，常让小船或人物进入画面，以显出岩壁的高度。照片没有后来国家公园宣传照那么干净，却更有“到达”的痕迹：绳索、木船、临时营地。
+
+### 传教站
+
+他系统拍摄加州21座西班牙传教站，记录拱廊、钟楼和残墙。这些建筑当时多已破败，他的照片参与了后来的修复与想象。看这些图，要注意哪里是原构，哪里是补建。
+
+### 原住民影像
+
+他拍原住民的居所、编织和仪式，文字常带同情的口吻，也难免把对方写成“古老文明”。这类照片的使用需要小心：它们是重要记录，也是权力关系的产物。
+
+{{figure:auto-6e72acfa}}
+
+{{figure:auto-cf17fb46}}
+
+{{figure:1888-eiffel-construction}}
+
+{{figure:auto-12c0c20c}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 ## English
+
+James was a writer, lecturer and photographer active in the American Southwest. He published several books on California missions, the Colorado River and Native communities, using photographs as both illustration and evidence. His writing is promotional, yet it preserves the look of the region in the early twentieth century.
+
+The last 2 plates are period reference images, not works by the subject.
+
+### Canyons and rivers
+
+Photographing the Colorado River, he placed boats or figures in the frame to show the height of the walls. The pictures are less polished than later national-park publicity and carry more traces of arrival: ropes, wooden boats, temporary camps.
+
+### The missions
+
+He systematically photographed California's twenty-one Spanish missions, recording arcades, bell towers and broken walls. Most were dilapidated, and his pictures took part in later restoration and imagination. Look for what is original and what was rebuilt.
+
+### Native images
+
+He photographed Native dwellings, weaving and ceremony. His text is often sympathetic and still tends to cast people as an ancient civilization. Such images need care: they are important records and products of unequal power.
+
+{{figure:auto-6e72acfa}}
+
+{{figure:auto-cf17fb46}}
+
+{{figure:1888-eiffel-construction}}
+
+{{figure:auto-12c0c20c}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

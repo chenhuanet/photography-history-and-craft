@@ -1,38 +1,229 @@
 ---
 id: empire
 collection: chapters
-source_module: photo-history/photo_data.py
-'no': 09
-years: 1850–1947
-selector:
-  region:
-  - 南亚
-  - 东南亚
-  - 西亚·北非
-  - 中亚
-  year_max: 1947
+site: photo
+tier: S
 title_zh: 帝国与殖民
 title_en: Empire and Colonialism
+dek_zh: 帝国用照片丈量土地、分类人群、向本土证明自己：摄影是治理工具，也是宣传品。
+dek_en: 'Empires used photographs to survey land, classify people and justify themselves at home: photography was an instrument
+  of rule and of propaganda.'
+years_zh: 1839–1945
+years_en: 1839–1945
+difficulty: 进阶
+hero: auto-60cd6a39
+hero_caption_zh: Rijksmuseum，“Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view”，1850，维基共享资源。
+hero_caption_en: Rijksmuseum, Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view, 1850, Wikimedia
+  Commons.
+hero_credit: 维基共享资源 · CC0
+image_pack: curation/image-packs/photo/empire.json
+figures:
+- id: auto-60cd6a39
+  kind: record
+  record: auto-60cd6a39
+  caption_zh: Rijksmuseum，“Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view”，1850，维基共享资源。
+  caption_en: Rijksmuseum, Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view, 1850, Wikimedia Commons.
+  credit: 维基共享资源 · CC0
+- id: auto-a7fceace
+  kind: record
+  record: auto-a7fceace
+  caption_zh: Rijksmuseum，“Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal”，1850，维基共享资源。
+  caption_en: Rijksmuseum, Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal, 1850,
+    Wikimedia Commons.
+  credit: 维基共享资源 · CC0
+- id: auto-aa9dbaeb
+  kind: record
+  record: auto-aa9dbaeb
+  caption_zh: Rijksmuseum，“Toegangspoort tot de Taj Mahal in Agra”，1850，维基共享资源。
+  caption_en: Rijksmuseum, Toegangspoort tot de Taj Mahal in Agra, 1850, Wikimedia Commons.
+  credit: 维基共享资源 · CC0
+- id: auto-b6765240
+  kind: record
+  record: auto-b6765240
+  caption_zh: Rijksmuseum，“Binnenpartij van de Taj Mahal Agra-Details of Interior. Taj Mahal”，1850，维基共享资源。
+  caption_en: Rijksmuseum, Binnenpartij van de Taj Mahal Agra-Details of Interior. Taj Mahal, 1850, Wikimedia Commons.
+  credit: 维基共享资源 · CC0 1.0
+- id: auto-bc962c78
+  kind: record
+  record: auto-bc962c78
+  caption_zh: Rijksmuseum，“Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna”，1850，维基共享资源。
+  caption_en: Rijksmuseum, Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna, 1850,
+    Wikimedia Commons.
+  credit: 维基共享资源 · CC0
+- id: auto-c32f9a86
+  kind: record
+  record: auto-c32f9a86
+  caption_zh: Rijksmuseum，“Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view”，1850，维基共享资源。
+  caption_en: Rijksmuseum, Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view, 1850, Wikimedia Commons.
+  credit: 维基共享资源 · CC0
+- id: auto-e2f8e86c
+  kind: record
+  record: auto-e2f8e86c
+  caption_zh: Rijksmuseum，“Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view”，1850，维基共享资源。
+  caption_en: Rijksmuseum, Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view, 1850, Wikimedia Commons.
+  credit: 维基共享资源 · CC0
+- id: auto-ecd9ef45
+  kind: record
+  record: auto-ecd9ef45
+  caption_zh: Rijksmuseum，“Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base”，1850，维基共享资源。
+  caption_en: Rijksmuseum, Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base, 1850, Wikimedia Commons.
+  credit: 维基共享资源 · CC0 1.0
+- id: auto-f0a5ba19
+  kind: record
+  record: auto-f0a5ba19
+  caption_zh: Rijksmuseum，“Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate
+    to Taj-Mahal-seen from terrace of Taj”，1850，维基共享资源。
+  caption_en: Rijksmuseum, Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate
+    to Taj-Mahal-seen from terrace of Taj, 1850, Wikimedia Commons.
+  credit: 维基共享资源 · CC0
+- id: cle-06a426ad
+  kind: record
+  record: cle-06a426ad
+  caption_zh: Félix Teynard，“Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)”，1851–52，克利夫兰艺术博物馆。
+  caption_en: Félix Teynard, Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes), 1851–52, Cleveland
+    Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-3c2982a2
+  kind: record
+  record: cle-3c2982a2
+  caption_zh: John Beasley Greene，“The Sphinx”，c. 1853，克利夫兰艺术博物馆。
+  caption_en: John Beasley Greene, The Sphinx, c. 1853, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-77dcb5ad
+  kind: record
+  record: cle-77dcb5ad
+  caption_zh: Ernest de Caranza，“Fountaine de la Sophie, Constantinople”，c. 1854，克利夫兰艺术博物馆。
+  caption_en: Ernest de Caranza, Fountaine de la Sophie, Constantinople, c. 1854, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 殖民摄影同时服务于行政、科学与商业
+  en: Colonial photography served administration, science and commerce at once
+- zh: “类型照”把人群整理成可比较的类别
+  en: Type portraits sorted people into comparable categories
+- zh: 同一批影像今天既作史料也作批判对象
+  en: These images now serve as sources and as objects of critique
+sources:
+- title: 馆藏对象页：Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view
+  url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_achterzijde_van_de_Taj_Mahal_in_Agra_Agra-Taj-Mahal_back_view_(titel_op_object),_RP-F-F02434.jpg
+- title: 馆藏对象页：Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal
+  url: https://commons.wikimedia.org/wiki/File:Bewerkte_marmeren_kamerscherm_in_de_Taj_Mahal_Agra-Marble_screen_round_tombs_in_Taj-Mahal_(titel_op_object),_RP-F-F02438.jpg
+- title: 馆藏对象页：Toegangspoort tot de Taj Mahal in Agra
+  url: https://commons.wikimedia.org/wiki/File:Toegangspoort_tot_de_Taj_Mahal_in_Agra_Agra-exterior_of_Entrancegate_to_Taj-Mahal_(titel_op_object),_RP-F-F02435.jpg
+- title: 馆藏对象页：Binnenpartij van de Taj Mahal Agra-Details of Interior. Taj Mahal
+  url: https://commons.wikimedia.org/wiki/File:Binnenpartij_van_de_Taj_Mahal_Agra-Details_of_Interior._Taj_Mahal_(titel_op_object),_RP-F-F02437.jpg
+- title: 馆藏对象页：Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gu…
+  url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Taj_Mahal_in_Agra,_gezien_vanaf_de_Yamuna_Agra-Taj-Mahal_seen_from_river_Gumna_(titel_op_object),_RP-F-F02431.jpg
+- title: 馆藏对象页：Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view
+  url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Taj_Mahal_vanaf_de_zijkant_in_Agra_Agra-Taj-Mahal_side_view_(titel_op_object),_RP-F-F02433.jpg
+related:
+- type: chapters
+  id: archive
+  title: 档案与记忆
+- type: chapters
+  id: art
+  title: 艺术与图像
+- type: chapters
+  id: city
+  title: 城市与街道
+- type: chapters
+  id: technique
+  title: 技术的诞生
+- type: chapters
+  id: family
+  title: 家庭与童年
+- type: chapters
+  id: labour
+  title: 劳动与工业
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**问题**
+19 世纪中期以后，殖民政府、探险队、传教团体和商业公司都在拍摄。他们记录道路、铁路、寺庙、市集和“类型”，把地方整理成可管理、可展示的知识。同一批照片今天既是珍贵的视觉档案，也是权力运作的证据。
 
-摄影如何为帝国制造“可管理的世界”？
+### 分类的目光
 
-**论点**
+“类型照”让被拍者穿职业服装、站在布景前，按职业或族群排列。照片因此可以被比较、被教学、被收藏。它把活人变成条目，这是殖民知识最典型的手法。
 
-远征摄影把遗址、道路、人群和“类型”拍成可运输的知识。照片既记录了被殖民地的样子，也参与了分类、命名和占有。
+### 工程与测绘
 
----
+铁路、桥梁、港口、灌溉工程是殖民摄影的重点题材：它们证明“开发”。照片常带比例人物，强调规模。这类影像后来成为独立后国家基建史的基础材料。
+
+### 博览会与明信片
+
+照片被放大挂在世界博览会的展墙上，也被印成明信片寄回本土。治理的现场由此变成可消费的图像，公众在家里就参与了帝国的想象。
+
+### 被拍者的位置
+
+照片里的人并非完全被动：有人直视镜头，有人换了衣服，有人要求重拍。这些细节很少进入说明文字，却是理解权力关系的关键。看这类影像，要同时看构图和抵抗。
+
+{{figure:auto-a7fceace}}
+
+{{figure:auto-aa9dbaeb}}
+
+{{figure:auto-b6765240}}
+
+{{figure:auto-bc962c78}}
+
+{{figure:auto-c32f9a86}}
+
+{{figure:auto-e2f8e86c}}
+
+{{figure:auto-ecd9ef45}}
+
+{{figure:auto-f0a5ba19}}
+
+{{figure:cle-06a426ad}}
+
+{{figure:cle-3c2982a2}}
+
+{{figure:cle-77dcb5ad}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 12 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 ## English
 
-**问题**
+From the mid-nineteenth century, colonial administrations, expeditions, missions and trading companies all photographed. They recorded roads, railways, temples, markets and types, turning places into knowledge that could be administered and displayed. The same photographs are now both valuable visual archives and evidence of how power worked.
 
-How does photography make a 'manageable world' for empire?
+### The classifying gaze
 
-**论点**
+Type portraits dressed sitters in occupational costume before a backdrop and arranged them by trade or group, so images could be compared, taught and collected. Living people became entries, the most typical device of colonial knowledge.
 
-Expedition photography turned ruins, roads, crowds and 'types' into transportable knowledge. The photographs recorded colonised places and took part in classifying, naming and possessing them.
+### Works and survey
+
+Railways, bridges, harbours and irrigation works were favourite subjects because they proved development. Figures were included for scale to stress size. Such images later became basic material for infrastructure history in post-independence states.
+
+### Exhibitions and postcards
+
+Photographs were enlarged for world's fair walls and printed as postcards sent home. Sites of administration became consumable images, and the public joined the imperial imagination from the parlour.
+
+### Where the photographed stand
+
+The people photographed were not wholly passive: some stare back, some changed clothes, some asked for another exposure. Such details rarely enter captions but are key to reading power. Look at composition and resistance together.
+
+{{figure:auto-a7fceace}}
+
+{{figure:auto-aa9dbaeb}}
+
+{{figure:auto-b6765240}}
+
+{{figure:auto-bc962c78}}
+
+{{figure:auto-c32f9a86}}
+
+{{figure:auto-e2f8e86c}}
+
+{{figure:auto-ecd9ef45}}
+
+{{figure:auto-f0a5ba19}}
+
+{{figure:cle-06a426ad}}
+
+{{figure:cle-3c2982a2}}
+
+{{figure:cle-77dcb5ad}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

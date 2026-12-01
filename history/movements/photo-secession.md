@@ -1,0 +1,184 @@
+---
+id: photo-secession
+collection: movements
+site: photo
+tier: A
+title_zh: 摄影分离派
+title_en: Photo-Secession
+dek_zh: 摄影分离派要证明：照片可以进美术馆，而且不必画得像画。
+dek_en: The Photo-Secession set out to prove that photographs belonged in museums and did not have to look like paintings.
+years_zh: 1902–1917
+years_en: 1902–1917
+difficulty: 进阶
+hero: auto-948a1c7e
+hero_caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National
+  Portrait Gallery - NPG-S-NPG 95 393 (cropped)”，1920，维基共享资源。
+hero_caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National
+  Portrait Gallery - NPG-S-NPG 95 393 (cropped), 1920, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/photo-secession.json
+figures:
+- id: auto-948a1c7e
+  kind: record
+  record: auto-948a1c7e
+  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-S-NPG 95 393 (cropped)”，1920，维基共享资源。
+  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-S-NPG 95 393 (cropped), 1920, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-d8931f93
+  kind: record
+  record: auto-d8931f93
+  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-S-NPG 95 393”，1920，维基共享资源。
+  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-S-NPG 95 393, 1920, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: 1908-boy
+  kind: record
+  record: 1908-boy
+  caption_zh: 作者不详，《织机前的男孩》，约 1906–1918，史密森尼 美国国家历史博物馆。
+  caption_en: 作者不详, 约 1906–1918, National Museum of American History.
+  credit: 史密森尼 美国国家历史博物馆 · CC0 1.0
+- id: auto-1ee48dde
+  kind: record
+  record: auto-1ee48dde
+  caption_zh: Lewis Hine，“Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^ Cherryville,
+    N.C. - NARA - 523111”，1908，维基共享资源。
+  caption_en: Lewis Hine, Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^ Cherryville,
+    N.C. - NARA - 523111, 1908, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-2870401a
+  kind: record
+  record: auto-2870401a
+  caption_zh: George Grantham Bain Collection，“New York City - children on the street”，1908，维基共享资源。
+  caption_en: George Grantham Bain Collection, New York City - children on the street, 1908, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-28c47b2e
+  kind: record
+  record: auto-28c47b2e
+  caption_zh: Hine, Lewis Wickes; National Child Labor Committee Collection，“One of the doffers Vivian Cotton Mills”，1908，维基共享资源。
+  caption_en: Hine, Lewis Wickes; National Child Labor Committee Collection, One of the doffers Vivian Cotton Mills, 1908,
+    Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-3a4d3b45
+  kind: record
+  record: auto-3a4d3b45
+  caption_zh: Kolb Bros., copyright claimant，“Arizona. Grand Canyon, photographer suspended on climber's rope”，1908，维基共享资源。
+  caption_en: Kolb Bros., copyright claimant, Arizona. Grand Canyon, photographer suspended on climber's rope, 1908, Wikimedia
+    Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-3e367596
+  kind: record
+  record: auto-3e367596
+  caption_zh: Lewis Wickes Hine，“Child coal miners (1908)”，1908，维基共享资源。
+  caption_en: Lewis Wickes Hine, Child coal miners (1908), 1908, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 摄影分离派建立了展览—杂志—画廊的闭环
+  en: The Secession built a circuit of exhibition, magazine and gallery
+- zh: 它同时推动了画意摄影与直接摄影
+  en: It advanced both pictorialism and straight photography
+- zh: 《摄影作品》把照片印成了可收藏的印刷品
+  en: Camera Work made photographs collectable as printed matter
+sources:
+- title: 馆藏对象页：Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National P…
+  url: https://commons.wikimedia.org/wiki/File:Waldo_David_Frank_by_Alfred_Stieglitz,_c._1920,_gelatin_silver_print,_from_the_National_Portrait_Gallery_-_NPG-S-NPG_95_393_(cropped).jpg
+- title: 馆藏对象页：Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National P…
+  url: https://commons.wikimedia.org/wiki/File:Waldo_David_Frank_by_Alfred_Stieglitz,_c._1920,_gelatin_silver_print,_from_the_National_Portrait_Gallery_-_NPG-S-NPG_95_393.jpg
+- title: 馆藏对象页：织机前的男孩
+  url: https://n2t.net/ark:/65665/ng49ca746a4-c990-704b-e053-15f76fa0b4fa
+- title: 馆藏对象页：Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 ye…
+  url: https://commons.wikimedia.org/wiki/File:Spinner_in_Vivian_Cotton_Mills._Been_at_it_2_years._Where_will_her_good_looks_be_in_10_years%5E_Cherryville,_N.C._-_NARA_-_523111.jpg
+related:
+- type: movements
+  id: straight
+  title: 直接摄影
+- type: movements
+  id: street
+  title: 街头摄影
+- type: movements
+  id: documentary
+  title: 社会纪实
+- type: chapters
+  id: everyday
+  title: 日常与纪实
+- type: movements
+  id: naturalism
+  title: 自然主义摄影
+- type: movements
+  id: pictorialism
+  title: 画意摄影
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+1902 年，斯蒂格利茨在纽约组织展览，随后创办《摄影作品》杂志和“291”画廊。他把欧洲与美国的画意摄影、后来的直接摄影都放进同一个展示系统：展览、杂志、销售、评论。摄影第一次有了自己的机构。
+
+页末另附 6 张同期影像，只作年代参照，不是这位作者的作品。
+
+### 291
+
+第五大道 291 号的画廊先展摄影，后展塞尚、毕加索、马蒂斯。摄影与欧洲现代绘画被放在同一个地址里，观众因此被迫承认两者可以并列。空间本身就是论点。
+
+### 杂志
+
+《摄影作品》用照相凹版印刷，纸张厚重，每期只印几百册。它把照片从“复制品”变成“出版物”，可以定价、订阅、收藏。今天图书馆里的原刊，仍是研究这一时期的一手材料。
+
+### 分离与分裂
+
+分离派后来内部裂开：一派继续柔焦与手工印相，一派转向锐利、直白的现代影像。1917 年杂志停刊，画廊关闭。但它建立的评价体系——展览、批评、收藏——被后来的美术馆完整继承。
+
+{{figure:auto-d8931f93}}
+
+{{figure:1908-boy}}
+
+{{figure:auto-1ee48dde}}
+
+{{figure:auto-2870401a}}
+
+{{figure:auto-28c47b2e}}
+
+{{figure:auto-3a4d3b45}}
+
+{{figure:auto-3e367596}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
+
+## English
+
+In 1902 Stieglitz organised an exhibition in New York, then founded Camera Work and the 291 gallery. He put European and American pictorialism and later straight photography into one system of exhibition, magazine, sales and criticism. Photography acquired institutions of its own.
+
+The last 6 plates are period reference images, not works by the subject.
+
+### 291
+
+The gallery at 291 Fifth Avenue showed photography first, then Cézanne, Picasso and Matisse. Photographs and modern European painting shared one address, forcing viewers to accept them side by side. The space itself was the argument.
+
+### The magazine
+
+Camera Work used photogravure on heavy paper, a few hundred copies an issue. It turned photographs from reproductions into publications that could be priced, subscribed and collected. Original issues in libraries remain primary material for the period.
+
+### Secession and split
+
+The group later split between those who kept soft focus and hand printing and those who turned to sharp, direct modern images. The magazine closed in 1917 and the gallery shut. But its system of judgement, exhibition, criticism and collecting, was inherited intact by later museums.
+
+{{figure:auto-d8931f93}}
+
+{{figure:1908-boy}}
+
+{{figure:auto-1ee48dde}}
+
+{{figure:auto-2870401a}}
+
+{{figure:auto-28c47b2e}}
+
+{{figure:auto-3a4d3b45}}
+
+{{figure:auto-3e367596}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

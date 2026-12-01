@@ -1,20 +1,143 @@
 ---
 id: carl-van-vechten
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Carl Van Vechten
-name_zh: 卡尔·范·韦克滕
-years: 1880–1964
-country_zh: 美国
-country_en: United States
+site: photo
+tier: B
+title_zh: 卡尔·范·韦克滕
+title_en: Carl Van Vechten
+dek_zh: 他是作家、赞助人，也是拿着小相机到处拍的肖像师：哈莱姆文艺复兴的许多人，只在他这里留下了彩色照片。
+dek_en: 'Writer, patron and portraitist with a small camera: many figures of the Harlem Renaissance survive in colour only
+  through his photographs.'
+years_zh: 1880–1964
+years_en: 1880–1964
+difficulty: 入门
+hero: today-07-01-img1
+hero_caption_zh: Carl Van Vechten，《格蘭特公園音樂節 · 影像 1》，1935-07-01，Commons。
+hero_caption_en: Carl Van Vechten, 1935-07-01, Wikimedia Commons.
+hero_credit: Commons · Public domain
+image_pack: curation/image-packs/photo/carl-van-vechten.json
+figures:
+- id: today-07-01-img1
+  kind: record
+  record: today-07-01-img1
+  caption_zh: Carl Van Vechten，《格蘭特公園音樂節 · 影像 1》，1935-07-01，Commons。
+  caption_en: Carl Van Vechten, 1935-07-01, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-07-01-img2
+  kind: record
+  record: today-07-01-img2
+  caption_zh: Carl Van Vechten，《格蘭特公園音樂節 · 影像 2》，1935-07-01，Commons。
+  caption_en: Carl Van Vechten, 1935-07-01, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-07-01-img3
+  kind: record
+  record: today-07-01-img3
+  caption_zh: Carl Van Vechten，《格蘭特公園音樂節 · 影像 3》，1935-07-01，Commons。
+  caption_en: Carl Van Vechten, 1935-07-01, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-07-01-img4
+  kind: record
+  record: today-07-01-img4
+  caption_zh: Carl Van Vechten，《格蘭特公園音樂節 · 影像 4》，1935-07-01，Commons。
+  caption_en: Carl Van Vechten, 1935-07-01, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: auto-0d876268
+  kind: record
+  record: auto-0d876268
+  caption_zh: 作者不详，“Coin operated radio in Paris cafe 1923”，1923，维基共享资源。
+  caption_en: 作者不详, Coin operated radio in Paris cafe 1923, 1923, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1880 年生于美国艾奥瓦州
+  en: Born in Iowa in 1880
+- zh: 1920 年代活跃于哈莱姆文艺复兴圈
+  en: A central figure in Harlem Renaissance circles in the 1920s
+- zh: 数千张底片与彩色片存于美国国会图书馆
+  en: Thousands of negatives and colour slides are held by the Library of Congress
+sources:
+- title: 馆藏对象页：格蘭特公園音樂節 · 影像 1
+  url: https://commons.wikimedia.org/wiki/File:Helen_Morgan.jpg
+- title: 馆藏对象页：格蘭特公園音樂節 · 影像 2
+  url: https://commons.wikimedia.org/wiki/File:Dave_Brubeck_1954.jpg
+- title: 馆藏对象页：格蘭特公園音樂節 · 影像 3
+  url: https://commons.wikimedia.org/wiki/File:Beverly_Sills_by_Van_Vechten.jpg
+related:
+- type: photographers
+  id: henry-bowers
+  title: 亨利·鲍尔斯
+- type: photographers
+  id: edith-irvine
+  title: 伊迪丝·欧文
+- type: photographers
+  id: frank-hurley
+  title: 弗兰克·赫尔利
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: photographers
+  id: lewis-hine
+  title: 刘易斯·海因
+- type: photographers
+  id: john-t-daniels
+  title: 约翰·T·丹尼尔斯
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+范·韦克滕早年是音乐与戏剧评论家，后来写小说，1920 年代成为哈莱姆文艺复兴最重要的白人支持者之一。他给作家、舞者、演员和音乐家拍肖像，数量惊人，大多在自家客厅或后台完成。他的照片不是“纪实”，更像一种社交档案：谁来过，谁正在成名。
 
-作家与肖像摄影家，拍摄哈莱姆文艺复兴、演员和艺术家。
+页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
 
----
+### 客厅里的肖像
+
+他常用一面素墙、一把椅子、一扇窗，构图几乎不变。变化的是人：作家坐得直，舞者会把腿伸开，演员知道镜头在哪里。固定的布景反而让每个人的身体语言更清楚。
+
+### 哈莱姆文艺复兴
+
+他拍过兰斯顿·休斯、佐拉·尼尔·赫斯顿、贝茜·史密斯等人。这些照片让当时的 Black 文化界进入主流出版，也带来一个老问题：由一位富有的白人同性恋者来“介绍”这个圈子，权力并不对等。照片有用，但不等于平等。
+
+### 彩色与舞台
+
+postwar 时期他大量使用彩色胶片，颜色艳，对比强，衣服和背景经常撞在一起。有人嫌俗，他却像在记录舞台灯光下的另一种真实。舞者的汗、丝袜的反光、窗帘的红，都留在片子里。
+
+{{figure:today-07-01-img2}}
+
+{{figure:today-07-01-img3}}
+
+{{figure:today-07-01-img4}}
+
+{{figure:auto-0d876268}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 ## English
+
+Van Vechten began as a music and drama critic, then wrote novels, and in the 1920s became one of the most important white patrons of the Harlem Renaissance. He made portraits of writers, dancers, actors and musicians in extraordinary numbers, mostly in his living room or backstage. They are less documentary than social records: who came, who was becoming famous.
+
+The last 1 plates are period reference images, not works by the subject.
+
+### Portraits in the living room
+
+He often used a plain wall, a chair and a window, with almost no change of composition. What changes is the sitter: a writer sits upright, a dancer stretches a leg, an actor knows where the lens is. The fixed set makes each body's language more legible.
+
+### The Harlem Renaissance
+
+He photographed Langston Hughes, Zora Neale Hurston, Bessie Smith and many others. The pictures brought Black cultural life into mainstream publishing and raised an old question: when a wealthy white gay man introduces the circle, the power is not equal. The photographs are useful; that does not make them equal.
+
+### Colour and the stage
+
+In the postwar years he used colour film heavily, with saturated hues and strong contrast that often set costume against background. Some found it garish; he seems to have been recording another kind of truth under stage light — sweat, the sheen of stockings, the red of a curtain.
+
+{{figure:today-07-01-img2}}
+
+{{figure:today-07-01-img3}}
+
+{{figure:today-07-01-img4}}
+
+{{figure:auto-0d876268}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

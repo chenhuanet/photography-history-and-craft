@@ -1,20 +1,175 @@
 ---
 id: charles-marville
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Charles Marville
-name_zh: 夏尔·马维尔
-years: 1813–1879
-country_zh: 法国
-country_en: France
+site: photo
+tier: B
+title_zh: 夏尔·马维尔
+title_en: Charles Marville
+dek_zh: 他拍下巴黎被拆之前的样子，也拍下拆完之后的新街——两套照片之间，是一座城市换了一副骨头。
+dek_en: 'He photographed Paris before it was torn down and the new streets afterwards: between the two sets, a city changed
+  its bones.'
+years_zh: 1813–1879
+years_en: 1813–1879
+difficulty: 入门
+hero: cle-d0fa0997
+hero_caption_zh: Charles Marville，“Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis)”，c. 1850，克利夫兰艺术博物馆。
+hero_caption_en: Charles Marville, Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis), c. 1850, Cleveland Museum
+  of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/charles-marville.json
+figures:
+- id: cle-d0fa0997
+  kind: record
+  record: cle-d0fa0997
+  caption_zh: Charles Marville，“Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis)”，c. 1850，克利夫兰艺术博物馆。
+  caption_en: Charles Marville, Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis), c. 1850, Cleveland Museum of
+    Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-0b1725cd
+  kind: record
+  record: cle-0b1725cd
+  caption_zh: Charles Marville，“Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris”，1851，克利夫兰艺术博物馆。
+  caption_en: Charles Marville, Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris, 1851, Cleveland Museum
+    of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-17279989
+  kind: record
+  record: cle-17279989
+  caption_zh: Charles Marville，“Sky Study, Paris”，1856–57，克利夫兰艺术博物馆。
+  caption_en: Charles Marville, Sky Study, Paris, 1856–57, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-1bb5c57f
+  kind: record
+  record: cle-1bb5c57f
+  caption_zh: Charles Marville，“View of the Small Grotto toward the Deer Pond, Bois de Boulogne”，1858，克利夫兰艺术博物馆。
+  caption_en: Charles Marville, View of the Small Grotto toward the Deer Pond, Bois de Boulogne, 1858, Cleveland Museum of
+    Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-cfd1a70d
+  kind: record
+  record: cle-cfd1a70d
+  caption_zh: 'Charles Marville，“La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolition, Paris”，1864–66，克利夫兰艺术博物馆。'
+  caption_en: 'Charles Marville, La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolition, Paris, 1864–66,
+    Cleveland Museum of Art.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-22735a13
+  kind: record
+  record: cle-22735a13
+  caption_zh: Charles Marville，“Rue de la Ferronnerie”，c. 1865，克利夫兰艺术博物馆。
+  caption_en: Charles Marville, Rue de la Ferronnerie, c. 1865, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-5caee03b
+  kind: record
+  record: cle-5caee03b
+  caption_zh: Charles Marville，“Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard”，1865–69，克利夫兰艺术博物馆。
+  caption_en: Charles Marville, Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard, 1865–69, Cleveland
+    Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-bbb728ff
+  kind: record
+  record: cle-bbb728ff
+  caption_zh: Charles Marville，“Opéra (Rostral Column)”，c. 1875，克利夫兰艺术博物馆。
+  caption_en: Charles Marville, Opéra (Rostral Column), c. 1875, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 1813 年生于巴黎
+  en: Born in Paris in 1813
+- zh: 受市政委托记录奥斯曼改造前后的巴黎
+  en: Commissioned to record Paris before and after Haussmann's rebuilding
+- zh: 以老城巷弄与城市家具照片著称
+  en: Known for photographs of old lanes and street furniture
+sources:
+- title: 馆藏对象页：Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis)
+  url: https://www.clevelandart.org/art/2021.65
+- title: 馆藏对象页：Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris
+  url: https://www.clevelandart.org/art/1989.393
+- title: 馆藏对象页：Sky Study, Paris
+  url: https://www.clevelandart.org/art/1988.191
+related:
+- type: photographers
+  id: edouard-baldus
+  title: 爱德华·巴尔杜
+- type: photographers
+  id: adolphe-braun
+  title: 阿道夫·布劳恩
+- type: photographers
+  id: julia-margaret-cameron
+  title: 朱莉娅·玛格丽特·卡梅伦
+- type: chapters
+  id: archive
+  title: 档案与记忆
+- type: photographers
+  id: louis-remy-robert
+  title: 路易-雷米·罗贝尔
+- type: photographers
+  id: carlo-naya
+  title: 卡洛·纳亚
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+马维尔原为插画家，1850 年代转向摄影，受巴黎市政机构委托记录城市改造。他拍老城狭窄的巷子、快要消失的门牌和墙面，也拍新开的林荫大道、公园与街灯。两组照片常被放在一起看，像手术前后的片子。
 
-巴黎城市摄影家，记录奥斯曼改造前后的街道与建筑。
+### 拆之前
 
----
+他拍的老街常没有人。墙皮剥落，招牌歪着，路面有水。这种空白让人发慌：不是风景，是等待被清空的现场。马维尔会把相机放低，让巷子显得更窄，尽头更远——一种有意的压迫感。
+
+### 新巴黎
+
+改造后的照片则整齐、明亮、线条笔直。树刚种下，灯柱还没有锈，人行道宽得有点空。两组照片对照，能看到“现代城市”如何被拍成一种标准像：对称、干净、可管理。
+
+### 城市家具
+
+他还系统拍摄了街灯、饮水台、公共厕所和栏杆。这些物件今天看来琐碎，却是城市治理最具体的部分：谁可以在哪里喝水、在哪里停留、在哪里被看见。照片因此不只是美学材料，也是行政档案。
+
+{{figure:cle-0b1725cd}}
+
+{{figure:cle-17279989}}
+
+{{figure:cle-1bb5c57f}}
+
+{{figure:cle-cfd1a70d}}
+
+{{figure:cle-22735a13}}
+
+{{figure:cle-5caee03b}}
+
+{{figure:cle-bbb728ff}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 ## English
+
+Marville began as an illustrator, turned to photography in the 1850s and was commissioned by the Paris administration to record urban change. He photographed narrow lanes, disappearing house numbers and walls, as well as the new boulevards, parks and street lamps. The two bodies of work are usually seen together, like before-and-after scans.
+
+### Before demolition
+
+His old streets are often empty. Plaster peels, signs hang crooked, water stands in the road. The blankness is unsettling: not landscape but a site waiting to be cleared. Marville placed the camera low so the lane looked narrower and the end farther away, a deliberate pressure.
+
+### The new Paris
+
+The post-rebuilding pictures are orderly, bright and straight-lined. Trees are newly planted, lamp posts not yet rusted, pavements almost too wide. Set against the old lanes, they show how the modern city was photographed into a standard portrait: symmetrical, clean, manageable.
+
+### Street furniture
+
+He also systematically photographed lamps, drinking fountains, public toilets and railings. These objects look trivial now but are the most concrete part of urban government: where one may drink, linger, be seen. The pictures are administrative records as much as aesthetic material.
+
+{{figure:cle-0b1725cd}}
+
+{{figure:cle-17279989}}
+
+{{figure:cle-1bb5c57f}}
+
+{{figure:cle-cfd1a70d}}
+
+{{figure:cle-22735a13}}
+
+{{figure:cle-5caee03b}}
+
+{{figure:cle-bbb728ff}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

@@ -1,20 +1,117 @@
 ---
 id: claude-monet
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Claude Monet
-name_zh: 克洛德·莫奈
-years: 1840–1926
-country_zh: 法国
-country_en: France
+site: photo
+tier: C
+title_zh: 莫奈与摄影
+title_en: Monet and Photography
+dek_zh: 他本人很少拍照，但摄影改变了他看光的方式：这一页谈的是关系，不是作品集。
+dek_en: 'He rarely photographed himself, yet photography changed how he saw light: this page is about a relationship, not
+  a portfolio.'
+years_zh: 1840–1926
+years_en: 1840–1926
+difficulty: 入门
+hero: today-10-16-img4
+hero_caption_zh: Claude Monet，《威斯敏斯特宫 · 影像 4》，1834-10-16，Commons。
+hero_caption_en: Claude Monet, 1834-10-16, Wikimedia Commons.
+hero_credit: Commons · Public domain
+image_pack: curation/image-packs/photo/claude-monet.json
+figures:
+- id: today-10-16-img4
+  kind: record
+  record: today-10-16-img4
+  caption_zh: Claude Monet，《威斯敏斯特宫 · 影像 4》，1834-10-16，Commons。
+  caption_en: Claude Monet, 1834-10-16, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-10-16-img6
+  kind: record
+  record: today-10-16-img6
+  caption_zh: Claude Monet，《威斯敏斯特宫 · 影像 6》，1834-10-16，Commons。
+  caption_en: Claude Monet, 1834-10-16, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-10-21-alt3
+  kind: record
+  record: today-10-21-alt3
+  caption_zh: Claude Monet，《所羅門·古根漢美術館 · 影像 3》，1994-10-21，Commons。
+  caption_en: Claude Monet, 1994-10-21, Wikimedia Commons.
+  credit: Commons · Public domain
+key_facts:
+- zh: 1840 年生于巴黎，1926 年去世
+  en: Born in Paris in 1840, died in 1926
+- zh: 署名摄影作品极少
+  en: Very few photographs signed by him survive
+- zh: 本站相关影像多为同代场景照片
+  en: Most related images here are period scenes
+sources:
+- title: 馆藏对象页：威斯敏斯特宫 · 影像 4
+  url: https://commons.wikimedia.org/wiki/File:London,_the_Houses_of_Parliament,_Sunlight_Opening_in_Fog,_by_Claude_Monet.jpg
+- title: 馆藏对象页：威斯敏斯特宫 · 影像 6
+  url: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Houses_of_Parliament,_Sunset.jpg
+related:
+- type: photographers
+  id: lai-fong
+  title: 赖阿芳（阿芳照相馆）
+- type: photographers
+  id: thomas-child
+  title: 托马斯·奇尔德
+- type: photographers
+  id: john-thomson
+  title: 约翰·汤姆逊
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: photographers
+  id: raja-deen-dayal
+  title: 拉贾·迪恩·达亚尔
+- type: photographers
+  id: john-burke
+  title: 约翰·伯克
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+莫奈是印象派画家，不是职业摄影师。他留下署名摄影作品极少，本站收录的相关影像多为同代事件与场景照片。这一页因此不按“摄影家作品”来写，而谈他与摄影的关系：他收藏照片、与摄影家交往，并在构图和系列化观看上受其影响。
 
-画家，档案中有他拍摄的旅行与花园照片。
+### 为什么画家需要照片
 
----
+19 世纪后期，照片便宜、可携带、能记录瞬间姿态。画家用它作素材、比对和记忆。莫奈更多依赖现场写生，但他并不排斥照片提供的“另一种看”。
+
+### 系列与重复
+
+他画干草堆、教堂立面、睡莲，同一对象在不同光线下反复画。这种把时间拆成若干瞬间的做法，与摄影的连拍意识相近。差别在于：照片自动记录，画画要一笔一笔重来。
+
+### 本页的限度
+
+把莫奈放进摄影家栏目，是索引结构留下的位置。更准确的说法是：他处在摄影被普遍使用的时代，并与之互相影响。阅读时应把这一页当作关系说明，而非作品介绍。
+
+{{figure:today-10-16-img6}}
+
+{{figure:today-10-21-alt3}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 3 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 ## English
+
+Monet was an Impressionist painter, not a professional photographer. Very few photographs signed by him exist, and most related images in this archive are period scenes. This page therefore does not present him as a photographer but discusses the relationship: he collected photographs, knew photographers and was affected in composition and serial seeing.
+
+### Why a painter needed photographs
+
+In the later nineteenth century photographs were cheap, portable and able to hold a fleeting pose. Painters used them as material, reference and memory. Monet relied more on painting on site, but did not reject the other way of seeing that photography offered.
+
+### Series and repetition
+
+He painted haystacks, a cathedral facade and water lilies again and again in different light. Splitting time into instants resembles photographic seriality. The difference: a camera records automatically, while painting must be done stroke by stroke.
+
+### The limits of this page
+
+Placing Monet among photographers is a position left by the index structure. More accurately, he worked in an age when photography was everywhere and the two affected each other. Read this page as a note on that relation, not as an introduction to his photographs.
+
+{{figure:today-10-16-img6}}
+
+{{figure:today-10-21-alt3}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

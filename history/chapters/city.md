@@ -1,33 +1,224 @@
 ---
 id: city
 collection: chapters
-source_module: photo-history/photo_data.py
-'no': '02'
-years: 1850–2026
-selector:
-  topic: 街巷
+site: photo
+tier: S
 title_zh: 城市与街道
 title_en: City and Street
+dek_zh: 街道是摄影最容易进入、也最难拍好的地方：它同时属于所有人，又不属于任何人。
+dek_en: 'The street is the easiest place for photography to enter and the hardest to do well: it belongs to everyone and to
+  no one.'
+years_zh: 1839–2000
+years_en: 1839–2000
+difficulty: 进阶
+hero: cle-af3c7c10
+hero_caption_zh: William Henry Fox Talbot，“Winter Trees Reflected in a Pond”，1841–42，克利夫兰艺术博物馆。
+hero_caption_en: William Henry Fox Talbot, Winter Trees Reflected in a Pond, 1841–42, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/city.json
+figures:
+- id: cle-af3c7c10
+  kind: record
+  record: cle-af3c7c10
+  caption_zh: William Henry Fox Talbot，“Winter Trees Reflected in a Pond”，1841–42，克利夫兰艺术博物馆。
+  caption_en: William Henry Fox Talbot, Winter Trees Reflected in a Pond, 1841–42, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-3e2bb507
+  kind: record
+  record: cle-3e2bb507
+  caption_zh: Louis-Auguste Bisson，“Cleveland”，c. 1842–1843，克利夫兰艺术博物馆。
+  caption_en: Louis-Auguste Bisson, Cleveland, c. 1842–1843, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-4b56ce58
+  kind: record
+  record: cle-4b56ce58
+  caption_zh: David Octavius Hill，“James Nasmyth (1808-1890)”，1843–1847，克利夫兰艺术博物馆。
+  caption_en: David Octavius Hill, James Nasmyth (1808-1890), 1843–1847, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-bd9c5815
+  kind: record
+  record: cle-bd9c5815
+  caption_zh: Nicholas Henneman，“Westminster Abbey”，before 1844，克利夫兰艺术博物馆。
+  caption_en: Nicholas Henneman, Westminster Abbey, before 1844, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-f127afde
+  kind: record
+  record: cle-f127afde
+  caption_zh: David Octavius Hill，“Newhaven Fishwives, Jeanie Wilson and Annie Linton”，1845，克利夫兰艺术博物馆。
+  caption_en: David Octavius Hill, Newhaven Fishwives, Jeanie Wilson and Annie Linton, 1845, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-6dfde0ae
+  kind: record
+  record: cle-6dfde0ae
+  caption_zh: David Octavius Hill，“Scots Guards at Edinburgh Castle”，1846，克利夫兰艺术博物馆。
+  caption_en: David Octavius Hill, Scots Guards at Edinburgh Castle, 1846, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-a5fa7c85
+  kind: record
+  record: cle-a5fa7c85
+  caption_zh: David Octavius Hill，“St. Andrews Castle, from the Southeast”，1846，克利夫兰艺术博物馆。
+  caption_en: David Octavius Hill, St. Andrews Castle, from the Southeast, 1846, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-042f04df
+  kind: record
+  record: cle-042f04df
+  caption_zh: Maxime Du Camp，“Vue générale prise à l'angle sud-ouest, Philoe”，1849–50，克利夫兰艺术博物馆。
+  caption_en: Maxime Du Camp, Vue générale prise à l'angle sud-ouest, Philoe, 1849–50, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-60cd6a39
+  kind: record
+  record: auto-60cd6a39
+  caption_zh: Rijksmuseum，“Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view”，1850，维基共享资源。
+  caption_en: Rijksmuseum, Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view, 1850, Wikimedia Commons.
+  credit: 维基共享资源 · CC0
+- id: auto-7413995f
+  kind: record
+  record: auto-7413995f
+  caption_zh: Lock & Whitfield，“Nelly Power”，1850，维基共享资源。
+  caption_en: Lock & Whitfield, Nelly Power, 1850, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-a7fceace
+  kind: record
+  record: auto-a7fceace
+  caption_zh: Rijksmuseum，“Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal”，1850，维基共享资源。
+  caption_en: Rijksmuseum, Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal, 1850,
+    Wikimedia Commons.
+  credit: 维基共享资源 · CC0
+- id: auto-aa9dbaeb
+  kind: record
+  record: auto-aa9dbaeb
+  caption_zh: Rijksmuseum，“Toegangspoort tot de Taj Mahal in Agra”，1850，维基共享资源。
+  caption_en: Rijksmuseum, Toegangspoort tot de Taj Mahal in Agra, 1850, Wikimedia Commons.
+  credit: 维基共享资源 · CC0
+key_facts:
+- zh: 街道照片同时记录建筑、交通与人群
+  en: Street photographs record buildings, traffic and crowds at once
+- zh: 夜间照明改变了城市影像的时间结构
+  en: Night lighting changed the time structure of urban images
+- zh: 拆迁照片是城市史最直接的材料
+  en: Demolition photographs are the most direct material for urban history
+sources:
+- title: 馆藏对象页：Winter Trees Reflected in a Pond
+  url: https://www.clevelandart.org/art/2006.4
+- title: 馆藏对象页：Cleveland
+  url: https://www.clevelandart.org/art/1991.38
+- title: 馆藏对象页：James Nasmyth (1808-1890)
+  url: https://www.clevelandart.org/art/1987.19
+- title: 馆藏对象页：Westminster Abbey
+  url: https://www.clevelandart.org/art/1998.72
+- title: 馆藏对象页：Newhaven Fishwives, Jeanie Wilson and Annie Linton
+  url: https://www.clevelandart.org/art/1987.18
+- title: 馆藏对象页：Scots Guards at Edinburgh Castle
+  url: https://www.clevelandart.org/art/1987.17
+related:
+- type: chapters
+  id: archive
+  title: 档案与记忆
+- type: chapters
+  id: art
+  title: 艺术与图像
+- type: chapters
+  id: empire
+  title: 帝国与殖民
+- type: chapters
+  id: technique
+  title: 技术的诞生
+- type: chapters
+  id: family
+  title: 家庭与童年
+- type: chapters
+  id: labour
+  title: 劳动与工业
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**问题**
+城市改造、煤气灯与电灯、马车与电车、拆迁与重建，都在 19 世纪之后的照片里留下了痕迹。拍街的人面对同一个难题：人太多、光太乱、变化太快。他们的解决办法，反过来定义了什么叫“城市感”。
 
-街道如何被拍成一种社会关系？
+### 街道作为证据
 
-**论点**
+一块招牌、一段路面、一个门牌号，在今天都是可以核对的细节。街景照片的价值常在这些“顺便拍进去”的东西上，而不在构图。看老照片时，可以先忽略主体，读背景。
 
-城市摄影不只是拍建筑，而是拍人如何相遇、避让、交易和等待。街道是公开的，也是被权力组织过的；镜头选择谁进入画面，谁被裁掉。
+### 光与夜
 
----
+煤气灯和电灯让街道在夜间也能被拍摄，但曝光仍要几十秒。于是夜间照片里的人常常模糊或消失，街道显得空。这种“亮着的空街”是技术限制留下的城市图像。
+
+### 拆除与更新
+
+19 世纪后期起，欧洲和亚洲的许多城市经历大规模改造。摄影师受雇记录“改造前”的旧街，因为要证明变化。这类照片今天成了失去的街区的唯一证据。
+
+### 拥挤
+
+街道照片里的拥挤常被当作“生活气息”，但它也记录租金、通勤和秩序管理。谁被允许站在路中间，谁只能靠墙走，照片里都看得见。
+
+{{figure:cle-3e2bb507}}
+
+{{figure:cle-4b56ce58}}
+
+{{figure:cle-bd9c5815}}
+
+{{figure:cle-f127afde}}
+
+{{figure:cle-6dfde0ae}}
+
+{{figure:cle-a5fa7c85}}
+
+{{figure:cle-042f04df}}
+
+{{figure:auto-60cd6a39}}
+
+{{figure:auto-7413995f}}
+
+{{figure:auto-a7fceace}}
+
+{{figure:auto-aa9dbaeb}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 12 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 ## English
 
-**问题**
+Urban renewal, gas and electric light, carriages and trams, demolition and rebuilding all left traces in photographs after 1839. Anyone photographing a street faced the same problems: too many people, too much conflicting light, too much change. Their solutions in turn defined what a city looks like in pictures.
 
-How is a street photographed as a social relation?
+### The street as evidence
 
-**论点**
+A signboard, a stretch of paving, a house number are all checkable details today. The value of a street photograph often lies in what was incidentally included rather than in its composition. Look past the subject and read the background.
 
-Urban photography is not only architecture but how people meet, avoid, trade and wait. The street is public and organised by power; the lens chooses who enters the frame and who is cropped out.
+### Light and night
+
+Gas and electric light made streets photographable at night, but exposures still ran to tens of seconds. People blurred or vanished, and streets looked empty. The lit, empty street is an urban image produced by technical limits.
+
+### Demolition and renewal
+
+From the late nineteenth century many cities in Europe and Asia were rebuilt at scale. Photographers were hired to record the old streets before clearance, precisely to prove that change happened. Such pictures are now the only evidence of lost neighbourhoods.
+
+### Crowding
+
+Crowding in street photographs is often read as vitality, yet it also records rent, commuting and policing. Who may stand in the middle of the road and who keeps to the wall is visible in the picture.
+
+{{figure:cle-3e2bb507}}
+
+{{figure:cle-4b56ce58}}
+
+{{figure:cle-bd9c5815}}
+
+{{figure:cle-f127afde}}
+
+{{figure:cle-6dfde0ae}}
+
+{{figure:cle-a5fa7c85}}
+
+{{figure:cle-042f04df}}
+
+{{figure:auto-60cd6a39}}
+
+{{figure:auto-7413995f}}
+
+{{figure:auto-a7fceace}}
+
+{{figure:auto-aa9dbaeb}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

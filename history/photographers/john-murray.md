@@ -1,20 +1,143 @@
 ---
 id: john-murray
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Dr. John Murray
-name_zh: 约翰·默里
-years: 1809–1898
-country_zh: 苏格兰
-country_en: Scotland
+site: photo
+tier: B
+title_zh: 约翰·默里
+title_en: Dr John Murray
+dek_zh: 他是医生，也是摄影家：在印度拍泰姬陵，等光线像等病人退烧。
+dek_en: 'A doctor as well as a photographer: photographing the Taj Mahal in India, he waited for light the way he waited for
+  a fever to break.'
+years_zh: 1809–1898
+years_en: 1809–1898
+difficulty: 入门
+hero: cle-cef046bc
+hero_caption_zh: Dr. John Murray，“The Taj Mahal”，c. 1858–62，克利夫兰艺术博物馆。
+hero_caption_en: Dr. John Murray, The Taj Mahal, c. 1858–62, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/john-murray.json
+figures:
+- id: cle-cef046bc
+  kind: record
+  record: cle-cef046bc
+  caption_zh: Dr. John Murray，“The Taj Mahal”，c. 1858–62，克利夫兰艺术博物馆。
+  caption_en: Dr. John Murray, The Taj Mahal, c. 1858–62, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-d10f4153
+  kind: record
+  record: cle-d10f4153
+  caption_zh: Dr. John Murray，“Buland Darwaza with Figure”，1858–62，克利夫兰艺术博物馆。
+  caption_en: Dr. John Murray, Buland Darwaza with Figure, 1858–62, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-e9d84cf4
+  kind: record
+  record: cle-e9d84cf4
+  caption_zh: Dr. John Murray，“Taj Mahal, Back View of the Rest-House, with Figure”，c. 1858–1862，克利夫兰艺术博物馆。
+  caption_en: Dr. John Murray, Taj Mahal, Back View of the Rest-House, with Figure, c. 1858–1862, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-bf98d746
+  kind: record
+  record: cle-bf98d746
+  caption_zh: Dr. John Murray，“Shimla”，1865，克利夫兰艺术博物馆。
+  caption_en: Dr. John Murray, Shimla, 1865, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-6dfde0ae
+  kind: record
+  record: cle-6dfde0ae
+  caption_zh: David Octavius Hill，“Scots Guards at Edinburgh Castle”，1846，克利夫兰艺术博物馆。
+  caption_en: David Octavius Hill, Scots Guards at Edinburgh Castle, 1846, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 1809 年生于苏格兰
+  en: Born in Scotland in 1809
+- zh: 在印度服役并从事摄影
+  en: Served in India and worked there as a photographer
+- zh: 以泰姬陵与北印度建筑照片著称
+  en: Known for photographs of the Taj Mahal and northern Indian architecture
+sources:
+- title: 馆藏对象页：The Taj Mahal
+  url: https://www.clevelandart.org/art/2022.10
+- title: 馆藏对象页：Buland Darwaza with Figure
+  url: https://www.clevelandart.org/art/2021.203
+- title: 馆藏对象页：Taj Mahal, Back View of the Rest-House, with Figure
+  url: https://www.clevelandart.org/art/1999.215.2
+related:
+- type: photographers
+  id: louis-remy-robert
+  title: 路易-雷米·罗贝尔
+- type: photographers
+  id: adolphe-braun
+  title: 阿道夫·布劳恩
+- type: photographers
+  id: charles-marville
+  title: 夏尔·马维尔
+- type: chapters
+  id: archive
+  title: 档案与记忆
+- type: photographers
+  id: edouard-baldus
+  title: 爱德华·巴尔杜
+- type: photographers
+  id: julia-margaret-cameron
+  title: 朱莉娅·玛格丽特·卡梅伦
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+默里是苏格兰医生，1840 年代在印度服役，后转向摄影。他拍泰姬陵、德里和阿格拉的建筑，也拍喜马拉雅山一带。作品以纸负片为主，层次柔，构图克制，是19世纪印度建筑摄影的重要一环。
 
-印度摄影家，拍摄泰姬陵、阿格拉和印度北部建筑。
+页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
 
----
+### 等光
+
+他会在同一地点待上几天，等云、等水面、等石头的颜色变暖。照片里的泰姬陵常显得安静，因为人少、风小、光平。这种耐心是医生式的：不催，等到合适。
+
+### 纸负片
+
+纸负片的纹理让细节变软，石雕的锐角被磨圆。他并不追求银版的镜面清晰，而更在意整体的层次。今天看这些照片，会发现它们比实际建筑更“旧”。
+
+### 医生与摄影
+
+他写过医学报告，也写过摄影笔记，两种文字都讲究观察和记录。摄影对他来说不是逃离职业，而是同一种方法的延伸：看、等、记下来。
+
+{{figure:cle-d10f4153}}
+
+{{figure:cle-e9d84cf4}}
+
+{{figure:cle-bf98d746}}
+
+{{figure:cle-6dfde0ae}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 ## English
+
+Murray was a Scottish doctor who served in India in the 1840s and later turned to photography. He photographed the Taj Mahal, buildings in Delhi and Agra, and the Himalayan region. Working mainly on paper negatives, he produced soft-toned, restrained compositions that are central to nineteenth-century architectural photography in India.
+
+The last 1 plates are period reference images, not works by the subject.
+
+### Waiting for light
+
+He would stay at a site for days, waiting for cloud, water and the warmth of stone. The Taj often looks quiet in his pictures because people are few, wind low and light even. The patience is medical: do not hurry, wait for the right moment.
+
+### Paper negatives
+
+Paper negatives soften detail and round the sharp edges of carving. He did not seek the mirror sharpness of a daguerreotype but cared about overall tone. The buildings look older than they are.
+
+### Doctor and photographer
+
+He wrote medical reports and photographic notes, both valuing observation and record. Photography was not an escape from his profession but an extension of the same method: look, wait, write it down.
+
+{{figure:cle-d10f4153}}
+
+{{figure:cle-e9d84cf4}}
+
+{{figure:cle-bf98d746}}
+
+{{figure:cle-6dfde0ae}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

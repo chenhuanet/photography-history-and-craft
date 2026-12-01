@@ -1,20 +1,144 @@
 ---
 id: frank-hurley
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Frank Hurley
-name_zh: 弗兰克·赫尔利
-years: 1885–1962
-country_zh: 澳大利亚
-country_en: Australia
+site: photo
+tier: B
+title_zh: 弗兰克·赫尔利
+title_en: Frank Hurley
+dek_zh: 他在南极拍沉船，也在战场上合成照片：为了让远方的人相信，他不太介意画面是否“原样”。
+dek_en: 'He photographed a ship crushed in the Antarctic and made composites in the trenches: to make distant readers believe,
+  he cared little for literal fidelity.'
+years_zh: 1885–1962
+years_en: 1885–1962
+difficulty: 入门
+hero: auto-8365b881
+hero_caption_zh: Frank Hurley，“Australian infantry small box respirators Ypres 1917”，1917，维基共享资源。
+hero_caption_en: Frank Hurley, Australian infantry small box respirators Ypres 1917, 1917, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/frank-hurley.json
+figures:
+- id: auto-8365b881
+  kind: record
+  record: auto-8365b881
+  caption_zh: Frank Hurley，“Australian infantry small box respirators Ypres 1917”，1917，维基共享资源。
+  caption_en: Frank Hurley, Australian infantry small box respirators Ypres 1917, 1917, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: today-12-05-img3
+  kind: record
+  record: today-12-05-img3
+  caption_zh: Frank Hurley，《大英帝國橫越南極遠征 · 影像 3》，1914-12-05，Commons。
+  caption_en: Frank Hurley, 1914-12-05, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-12-05-img5
+  kind: record
+  record: today-12-05-img5
+  caption_zh: Frank Hurley，《大英帝國橫越南極遠征 · 影像 5》，1914-12-05，Commons。
+  caption_en: Frank Hurley, 1914-12-05, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: auto-11b56c44
+  kind: record
+  record: auto-11b56c44
+  caption_zh: 作者不详，“StateLibQld 1 112728 Children walking along Eagle Terrace at Sandgate, Brisbane, ca. 1905”，1905，维基共享资源。
+  caption_en: 作者不详, StateLibQld 1 112728 Children walking along Eagle Terrace at Sandgate, Brisbane, ca. 1905, 1905, Wikimedia
+    Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-2901fe40
+  kind: record
+  record: auto-2901fe40
+  caption_zh: Sergei Prokudin-Gorskii，“Jewish Children with their Teacher in Samarkand”，1905，维基共享资源。
+  caption_en: Sergei Prokudin-Gorskii, Jewish Children with their Teacher in Samarkand, 1905, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1885 年生于澳大利亚
+  en: Born in Australia in 1885
+- zh: 1911–1916 年随南极探险队拍摄沉船
+  en: Photographed the Antarctic expedition and its shipwreck, 1911–16
+- zh: 一战期间以合成照片表现战场
+  en: Made composite photographs of the Western Front in the First World War
+sources:
+- title: 馆藏对象页：Australian infantry small box respirators Ypres 1917
+  url: https://commons.wikimedia.org/wiki/File:Australian_infantry_small_box_respirators_Ypres_1917.jpg
+- title: 馆藏对象页：大英帝國橫越南極遠征 · 影像 3
+  url: https://commons.wikimedia.org/wiki/File:Elephant_island_party_(cropped).jpg
+- title: 馆藏对象页：大英帝國橫越南極遠征 · 影像 5
+  url: https://commons.wikimedia.org/wiki/File:Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg
+related:
+- type: photographers
+  id: edith-irvine
+  title: 伊迪丝·欧文
+- type: photographers
+  id: henry-bowers
+  title: 亨利·鲍尔斯
+- type: photographers
+  id: carl-van-vechten
+  title: 卡尔·范·韦克滕
+- type: chapters
+  id: everyday
+  title: 日常与纪实
+- type: photographers
+  id: dorothea-lange
+  title: 多萝西娅·兰格
+- type: photographers
+  id: lewis-hine
+  title: 刘易斯·海因
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+赫尔利是澳大利亚摄影师，1911 年随南极探险队出发，船被困、压碎后，他抢救出底片并拍下全过程。一战期间他作为官方摄影师在西线工作，常把多张底片合成一张，以表现战场的全貌，因此与上级发生争执。
 
-南极与战争摄影家，拍摄沙克尔顿探险和两次世界大战。
+页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
 
----
+### 沉船
+
+船被冰压碎时，他跳上冰面抢救底片，用玻璃版和相机记录船体下沉。照片里桅杆倾斜，冰面反光，人在远处很小。这些图像后来成了探险摄影的模板：壮丽，也危险。
+
+### 合成战争
+
+他认为单张照片无法表现战壕的全貌，于是把多张底片叠印：一边是炮火，一边是行军，天空再换。官方认为这是造假，他却认为这是“更完整的真实”。这场争论今天仍在继续。
+
+### 后期与遗忘
+
+战后他拍商业、旅行和纪录片，风格更通俗。摄影史长期把他当作“探险摄影师”，忽略了他对图像叙事的实验。看他的作品，最好同时看画面和制作方法。
+
+{{figure:today-12-05-img3}}
+
+{{figure:today-12-05-img5}}
+
+{{figure:auto-11b56c44}}
+
+{{figure:auto-2901fe40}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 ## English
+
+Hurley was an Australian photographer who joined an Antarctic expedition in 1911. When the ship was trapped and crushed, he salvaged the negatives and recorded the whole sequence. In the First World War he worked as an official photographer on the Western Front, often combining several negatives into one image to convey the scale of battle, which brought him into conflict with his superiors.
+
+The last 2 plates are period reference images, not works by the subject.
+
+### The wreck
+
+When the ship was crushed by ice, he jumped onto the floe to save the negatives and recorded the hull going down. Masts lean, ice glares, people are tiny in the distance. The images became a template for expedition photography: magnificent and dangerous.
+
+### Composited war
+
+He thought a single frame could not convey the whole trench, so he printed several negatives together: shellfire on one side, marching men on the other, a different sky above. Officials called it falsification; he called it a more complete truth. The argument continues.
+
+### Later work and neglect
+
+After the war he worked in commercial, travel and documentary film, in a more popular style. Histories long treated him as an expedition photographer and overlooked his experiments in narrative. His work is best seen with both the image and its making in mind.
+
+{{figure:today-12-05-img3}}
+
+{{figure:today-12-05-img5}}
+
+{{figure:auto-11b56c44}}
+
+{{figure:auto-2901fe40}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

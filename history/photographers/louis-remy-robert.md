@@ -1,20 +1,143 @@
 ---
 id: louis-remy-robert
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Louis-Rémy Robert
-name_zh: 路易-雷米·罗贝尔
-years: 1811–1882
-country_zh: 法国
-country_en: France
+site: photo
+tier: B
+title_zh: 路易-雷米·罗贝尔
+title_en: Louis-Rémy Robert
+dek_zh: 他在塞夫勒瓷厂工作，用摄影记录釉色、工人和厂房——手艺人的眼睛，看什么都像材料。
+dek_en: 'He worked at the Sèvres porcelain factory, photographing glazes, workers and buildings: a craftsman''s eye treats
+  everything as material.'
+years_zh: 1811–1882
+years_en: 1811–1882
+difficulty: 入门
+hero: cle-50b4e27a
+hero_caption_zh: Louis-Rémy Robert，“Doorway to Sèvres Factory”，c. 1852，克利夫兰艺术博物馆。
+hero_caption_en: Louis-Rémy Robert, Doorway to Sèvres Factory, c. 1852, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/louis-remy-robert.json
+figures:
+- id: cle-50b4e27a
+  kind: record
+  record: cle-50b4e27a
+  caption_zh: Louis-Rémy Robert，“Doorway to Sèvres Factory”，c. 1852，克利夫兰艺术博物馆。
+  caption_en: Louis-Rémy Robert, Doorway to Sèvres Factory, c. 1852, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-dd3b4a27
+  kind: record
+  record: cle-dd3b4a27
+  caption_zh: Louis-Rémy Robert，“Henriette Robert”，1852–1853，克利夫兰艺术博物馆。
+  caption_en: Louis-Rémy Robert, Henriette Robert, 1852–1853, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-5221dbd5
+  kind: record
+  record: cle-5221dbd5
+  caption_zh: Louis-Rémy Robert，“Fountain of Notre-Dame at Saint-Brieuc, Brittany”，c. 1853，克利夫兰艺术博物馆。
+  caption_en: Louis-Rémy Robert, Fountain of Notre-Dame at Saint-Brieuc, Brittany, c. 1853, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-6bf78a4c
+  kind: record
+  record: cle-6bf78a4c
+  caption_zh: Louis-Rémy Robert，“Self-Portrait (negative)”，c. 1853，克利夫兰艺术博物馆。
+  caption_en: Louis-Rémy Robert, Self-Portrait (negative), c. 1853, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-b62f7334
+  kind: record
+  record: cle-b62f7334
+  caption_zh: 作者不详，“Portrait of Man Leaning Away from Camera”，late 1840s，克利夫兰艺术博物馆。
+  caption_en: 作者不详, Portrait of Man Leaning Away from Camera, late 1840s, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 1811 年生于法国
+  en: Born in France in 1811
+- zh: 在塞夫勒瓷厂任画师与管理职务
+  en: Worked as a painter and administrator at Sèvres
+- zh: 以纸负片拍摄瓷器、工厂与肖像
+  en: Photographed porcelain, factory buildings and portraits on paper negatives
+sources:
+- title: 馆藏对象页：Doorway to Sèvres Factory
+  url: https://www.clevelandart.org/art/1991.37
+- title: 馆藏对象页：Henriette Robert
+  url: https://www.clevelandart.org/art/1999.214
+- title: 馆藏对象页：Fountain of Notre-Dame at Saint-Brieuc, Brittany
+  url: https://www.clevelandart.org/art/1984.17
+related:
+- type: photographers
+  id: adolphe-braun
+  title: 阿道夫·布劳恩
+- type: photographers
+  id: charles-marville
+  title: 夏尔·马维尔
+- type: photographers
+  id: edouard-baldus
+  title: 爱德华·巴尔杜
+- type: chapters
+  id: archive
+  title: 档案与记忆
+- type: photographers
+  id: john-murray
+  title: 约翰·默里
+- type: photographers
+  id: julia-margaret-cameron
+  title: 朱莉娅·玛格丽特·卡梅伦
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+罗贝尔是法国塞夫勒瓷厂的画师和管理者，也是早期摄影的重要实验者。他拍瓷器的釉面、工厂建筑、同事与家人，作品多为纸负片和盐纸。因为工作关系，他对表面、反光和材料变化特别敏感。
 
-法国摄影家，拍摄塞夫尔瓷厂、建筑和风景。
+页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
 
----
+### 釉与光
+
+拍瓷器最难的是反光：太亮会白，太暗会黑。他通过调整角度和背景，让釉色留在中间调。照片因此像一份材料样本，而不是静物画。
+
+### 工厂与人
+
+他拍厂房、烟囱、工人合影，也拍同事的肖像。人物穿着工作服，站在设备旁，没有刻意摆出“劳动者”的姿态。这种平常感让照片更像内部记录。
+
+### 家庭与实验
+
+他也拍妻子、孩子和自拍，尝试不同的曝光与印相。家庭照片里，人物的手和侧脸常被光切得很清楚。这些照片说明，早期摄影的实验往往发生在家里，而不是实验室。
+
+{{figure:cle-dd3b4a27}}
+
+{{figure:cle-5221dbd5}}
+
+{{figure:cle-6bf78a4c}}
+
+{{figure:cle-b62f7334}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 ## English
+
+Robert was a painter and administrator at the Sèvres porcelain factory and an important early experimenter in photography. He photographed glazes, factory buildings, colleagues and family, mostly on paper negatives and salt prints. His work gave him a special sensitivity to surface, reflection and the behaviour of materials.
+
+The last 1 plates are period reference images, not works by the subject.
+
+### Glaze and light
+
+Photographing porcelain is a problem of reflection: too much light goes white, too little goes black. He adjusted angle and background to keep glaze in the middle tones. The result is closer to a material sample than a still life.
+
+### Factory and people
+
+He photographed factory buildings, chimneys, group portraits of workers and individual colleagues. People wear work clothes and stand beside equipment without striking a pose of labour. The ordinariness makes the pictures read as internal records.
+
+### Family and experiment
+
+He also photographed his wife, children and himself, testing exposure and printing. In the family pictures hands and profiles are often clearly cut by light. Early photographic experiment, these images suggest, happened at home as much as in a laboratory.
+
+{{figure:cle-dd3b4a27}}
+
+{{figure:cle-5221dbd5}}
+
+{{figure:cle-6bf78a4c}}
+
+{{figure:cle-b62f7334}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

@@ -1,20 +1,148 @@
 ---
 id: charles-reutlinger
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Charles Reutlinger
-name_zh: 夏尔·罗伊特林格
-years: 1816–1881
-country_zh: 德国/法国
-country_en: Germany/France
+site: photo
+tier: B
+title_zh: 夏尔·罗伊特林格
+title_en: Charles Reutlinger
+dek_zh: 他的照相馆把“名人”做成了一套标准产品：一张小卡，正面肖像，背面广告。
+dek_en: 'His studio turned celebrity into a standard product: a small card, a portrait on the front, advertising on the back.'
+years_zh: 1816–1881
+years_en: 1816–1881
+difficulty: 入门
+hero: auto-47d938c1
+hero_caption_zh: Charles Reutlinger，“Rémusat, Charles de, Reutlinger, BNF Gallica”，1860，维基共享资源。
+hero_caption_en: Charles Reutlinger, Rémusat, Charles de, Reutlinger, BNF Gallica, 1860, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/charles-reutlinger.json
+figures:
+- id: auto-47d938c1
+  kind: record
+  record: auto-47d938c1
+  caption_zh: Charles Reutlinger，“Rémusat, Charles de, Reutlinger, BNF Gallica”，1860，维基共享资源。
+  caption_en: Charles Reutlinger, Rémusat, Charles de, Reutlinger, BNF Gallica, 1860, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-e0d4eca0
+  kind: record
+  record: auto-e0d4eca0
+  caption_zh: Charles Reutlinger，“Darimon, Alfred, Reutlinger, BNF Gallica”，1860，维基共享资源。
+  caption_en: Charles Reutlinger, Darimon, Alfred, Reutlinger, BNF Gallica, 1860, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-33c1a05a
+  kind: record
+  record: auto-33c1a05a
+  caption_zh: Charles Reutlinger，“Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica”，1870，维基共享资源。
+  caption_en: Charles Reutlinger, Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica, 1870, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-a25d297e
+  kind: record
+  record: auto-a25d297e
+  caption_zh: Charles Reutlinger，“Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica”，1873，维基共享资源。
+  caption_en: Charles Reutlinger, Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica, 1873, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-2fd0a80e
+  kind: record
+  record: auto-2fd0a80e
+  caption_zh: Charles Reutlinger，“Avezac de Castera Macaya, Marie-Armand”，1875，维基共享资源。
+  caption_en: Charles Reutlinger, Avezac de Castera Macaya, Marie-Armand, 1875, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-ee0d5151
+  kind: record
+  record: auto-ee0d5151
+  caption_zh: Charles Reutlinger，“Edmond Hébert Reutlinger BNF Gallica”，1880，维基共享资源。
+  caption_en: Charles Reutlinger, Edmond Hébert Reutlinger BNF Gallica, 1880, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1816 年生于德国，后在巴黎执业
+  en: Born in Germany in 1816 and later based in Paris
+- zh: 经营巴黎著名的肖像照相馆
+  en: Ran a celebrated portrait studio in Paris
+- zh: 以名片照与名人肖像大量出版
+  en: Produced and published cartes-de-visite and celebrity portraits in quantity
+sources:
+- title: 馆藏对象页：Rémusat, Charles de, Reutlinger, BNF Gallica
+  url: https://commons.wikimedia.org/wiki/File:R%C3%A9musat,_Charles_de,_Reutlinger,_BNF_Gallica.jpg
+- title: 馆藏对象页：Darimon, Alfred, Reutlinger, BNF Gallica
+  url: https://commons.wikimedia.org/wiki/File:Darimon,_Alfred,_Reutlinger,_BNF_Gallica.jpg
+- title: 馆藏对象页：Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica
+  url: https://commons.wikimedia.org/wiki/File:Garnier-Pages,_Louis-Antoine,_Reutlinger,_BNF_Gallica.jpg
+related:
+- type: photographers
+  id: carlo-naya
+  title: 卡洛·纳亚
+- type: photographers
+  id: julia-margaret-cameron
+  title: 朱莉娅·玛格丽特·卡梅伦
+- type: photographers
+  id: henri-le-secq
+  title: 亨利·勒·塞克
+- type: chapters
+  id: archive
+  title: 档案与记忆
+- type: photographers
+  id: charles-marville
+  title: 夏尔·马维尔
+- type: photographers
+  id: disderi
+  title: 安德烈·迪斯德里
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+罗伊特林格在巴黎经营当时最成功的肖像照相馆之一，专拍演员、作家、政治家和来访的外国贵宾。19 世纪中后期，名片大小的照片（carte-de-visite）成为社交货币，收集名人卡像今天的追星。他的工作室把布光、姿势和背景都标准化，产量极高。
 
-巴黎肖像工作室摄影师，拍摄演员、作家和政界人物。
+### 一张卡的生产线
 
----
+顾客进门，坐下，头被调到固定角度，光从同一侧来。拍完立刻冲洗、裁切、贴到印有工作室地址的卡纸上。标准化让价格下降，也让肖像第一次成为可以交换、收集、寄送的东西。
+
+### 名人工业
+
+他拍下的面孔包括政治家、演员和音乐家。这些卡片既是新闻的补充，也是宣传：一个人被拍得端庄，等于获得了一种公共信誉。罗伊特林格很少让被拍者做夸张表情，克制是他的品牌。
+
+### 家族与延续
+
+照相馆后来由家族成员继续经营，风格延续到20世纪初。看这一长串肖像，会发现“正式照片”的语法非常稳定：正面、半身、深色背景、看向镜头。稳定本身说明了社会对“被记录”的期待。
+
+{{figure:auto-e0d4eca0}}
+
+{{figure:auto-33c1a05a}}
+
+{{figure:auto-a25d297e}}
+
+{{figure:auto-2fd0a80e}}
+
+{{figure:auto-ee0d5151}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 6 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 ## English
+
+Reutlinger ran one of the most successful portrait studios in Paris, photographing actors, writers, politicians and visiting dignitaries. In the later nineteenth century the carte-de-visite became social currency; collecting celebrity cards was a precursor of modern fandom. His studio standardized lighting, pose and background and produced them at great volume.
+
+### The production line
+
+A client entered, sat, had the head adjusted to a fixed angle while light came from the same side. The plate was developed, cut and mounted on card stock printed with the studio's address. Standardization lowered the price and made the portrait something to exchange, collect and post.
+
+### The celebrity industry
+
+His sitters included politicians, actors and musicians. The cards supplemented the news and served as publicity: to be photographed respectably was to acquire public credit. Reutlinger rarely allowed extravagant expressions; restraint was his brand.
+
+### Family and continuity
+
+The studio was carried on by family members and its style persisted into the early twentieth century. Looking through the long run of portraits, the grammar of the official photograph is remarkably stable: frontal, half-length, dark ground, looking at the lens. That stability itself records what society expected from being photographed.
+
+{{figure:auto-e0d4eca0}}
+
+{{figure:auto-33c1a05a}}
+
+{{figure:auto-a25d297e}}
+
+{{figure:auto-2fd0a80e}}
+
+{{figure:auto-ee0d5151}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

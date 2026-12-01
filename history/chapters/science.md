@@ -1,33 +1,223 @@
 ---
 id: science
 collection: chapters
-source_module: photo-history/photo_data.py
-'no': '05'
-years: 1840–2026
-selector:
-  topic: 远方
+site: photo
+tier: S
 title_zh: 科学与太空
 title_en: Science and Space
+dek_zh: 科学需要证据，照片看起来像证据；但照片也会骗人，科学摄影一直在处理这个矛盾。
+dek_en: Science needs evidence and photographs look like evidence, yet photographs can deceive; scientific photography has
+  always handled that contradiction.
+years_zh: 1840–2000
+years_en: 1840–2000
+difficulty: 进阶
+hero: today-07-04-img1
+hero_caption_zh: NASA, ESA, J. Hester and A. Loll，《中国天文学史 · 影像 1》，1054-07-04，Commons。
+hero_caption_en: NASA, ESA, J. Hester and A. Loll, 1054-07-04, Wikimedia Commons.
+hero_credit: Commons · Public domain
+image_pack: curation/image-packs/photo/science.json
+figures:
+- id: today-07-04-img1
+  kind: record
+  record: today-07-04-img1
+  caption_zh: NASA, ESA, J. Hester and A. Loll，《中国天文学史 · 影像 1》，1054-07-04，Commons。
+  caption_en: NASA, ESA, J. Hester and A. Loll, 1054-07-04, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-07-04-img2
+  kind: record
+  record: today-07-04-img2
+  caption_zh: Anville, Jean Baptiste Bourguignon d'，《中国天文学史 · 影像 2》，1054-07-04，Commons。
+  caption_en: Anville, Jean Baptiste Bourguignon d', 1054-07-04, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-07-04-img3
+  kind: record
+  record: today-07-04-img3
+  caption_zh: Gary Todd from Xinzheng, China，《中国天文学史 · 影像 3》，1054-07-04，Commons。
+  caption_en: Gary Todd from Xinzheng, China, 1054-07-04, Wikimedia Commons.
+  credit: Commons · CC0
+- id: today-07-04-img4
+  kind: record
+  record: today-07-04-img4
+  caption_zh: Gary Todd from Xinzheng, China，《中国天文学史 · 影像 4》，1054-07-04，Commons。
+  caption_en: Gary Todd from Xinzheng, China, 1054-07-04, Wikimedia Commons.
+  credit: Commons · CC0
+- id: today-07-04-img5
+  kind: record
+  record: today-07-04-img5
+  caption_zh: NASA，《中国天文学史 · 影像 5》，1054-07-04，Commons。
+  caption_en: NASA, 1054-07-04, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-07-04-img6
+  kind: record
+  record: today-07-04-img6
+  caption_zh: Mainly based on 徐光啟's 《崇禎曆書》，《中国天文学史 · 影像 6》，1054-07-04，Commons。
+  caption_en: Mainly based on 徐光啟's 《崇禎曆書》, 1054-07-04, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-09-09-img1
+  kind: record
+  record: today-09-09-img1
+  caption_zh: NASA, ESA, J. Hester and A. Loll，《利克天文台 · 影像 1》，1892-09-09，Commons。
+  caption_en: NASA, ESA, J. Hester and A. Loll, 1892-09-09, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-09-09-img2
+  kind: record
+  record: today-09-09-img2
+  caption_zh: NASA/JPL，《利克天文台 · 影像 2》，1892-09-09，Commons。
+  caption_en: NASA/JPL, 1892-09-09, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-09-09-img3
+  kind: record
+  record: today-09-09-img3
+  caption_zh: Apollo 8 crewmember Bill Anders，《利克天文台 · 影像 3》，1892-09-09，Commons。
+  caption_en: Apollo 8 crewmember Bill Anders, 1892-09-09, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-09-09-img4
+  kind: record
+  record: today-09-09-img4
+  caption_zh: W. J. Morgan & Co.，《利克天文台 · 影像 4》，1892-09-09，Commons。
+  caption_en: W. J. Morgan & Co., 1892-09-09, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-09-09-img5
+  kind: record
+  record: today-09-09-img5
+  caption_zh: D. Appleton & Company，《利克天文台 · 影像 5》，1892-09-09，Commons。
+  caption_en: D. Appleton & Company, 1892-09-09, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-09-09-img6
+  kind: record
+  record: today-09-09-img6
+  caption_zh: 作者见 Wikimedia Commons，《利克天文台 · 影像 6》，1892-09-09，Commons。
+  caption_en: 作者见 Wikimedia Commons, 1892-09-09, Wikimedia Commons.
+  credit: Commons · Public domain
+key_facts:
+- zh: 摄影自 19 世纪起被用于天文、医学与实验记录
+  en: From the nineteenth century photography served astronomy, medicine and experiment
+- zh: 科学影像的权威依赖可重复的流程
+  en: The authority of scientific images depends on repeatable procedures
+- zh: 航天影像把“看地球”变成了日常经验
+  en: Space imagery made seeing the Earth an everyday experience
+sources:
+- title: 馆藏对象页：中国天文学史 · 影像 1
+  url: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg
+- title: 馆藏对象页：中国天文学史 · 影像 2
+  url: https://commons.wikimedia.org/wiki/File:Observatoire_de_Peking.jpg
+- title: 馆藏对象页：中国天文学史 · 影像 3
+  url: https://commons.wikimedia.org/wiki/File:Constellations_on_the_Suitcase_Lid_(10167849164).jpg
+- title: 馆藏对象页：中国天文学史 · 影像 4
+  url: https://commons.wikimedia.org/wiki/File:Lacquered_Wood_Suitcase,_Tomb_of_Marquis_Yi_of_Zeng_(10167825784).jpg
+- title: 馆藏对象页：中国天文学史 · 影像 5
+  url: https://commons.wikimedia.org/wiki/File:Chinese_rocket.png
+- title: 馆藏对象页：中国天文学史 · 影像 6
+  url: https://commons.wikimedia.org/wiki/File:YiXiangKaoCheng_02.JPG
+related:
+- type: chapters
+  id: family
+  title: 家庭与童年
+- type: chapters
+  id: labour
+  title: 劳动与工业
+- type: chapters
+  id: landscape
+  title: 风景与领土
+- type: chapters
+  id: portrait
+  title: 肖像与身体
+- type: chapters
+  id: rail
+  title: 工程与铁路
+- type: chapters
+  id: religion
+  title: 宗教与仪式
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**问题**
+从天文台到实验室，从医学记录到航天影像，摄影被当作“客观的眼睛”。但它从一开始就需要选择：曝光多久、放大多少、怎么印、哪一张发表。科学影像的说服力，既来自技术，也来自这些看不见的决定。
 
-摄影如何让不可见的东西变得可读？
+### 天文
 
-**论点**
+早期天文摄影要追踪星体运动，曝光几十分钟甚至几小时。底片上的星点比人眼看到的多，天文研究因此改写。照片在这里不只是插图，而是数据。
 
-天文、医学、显微镜和航天摄影把肉眼看不到的尺度变成图像。这些图像不是“自然的样子”，而是仪器、数据和解释共同构造的结果。
+### 医学
 
----
+医学照片用来比较“治疗前”和“治疗后”，也用于教学。病人的脸常常被裁掉或遮住，身体被当作病例。这种处理方式涉及尊严问题，医学摄影史因此也是伦理史。
+
+### 实验记录
+
+实验照片要求同一角度、同一光、同一距离，以便比较。拍摄流程被写成规范，谁拍、怎么拍、拍几张都有规定。标准化让照片可信，也让异常难以被看见。
+
+### 太空
+
+20 世纪中期以后，相机被送上天。地球从外面看是一颗球，这个画面改变了环境运动、地图和日常语言。“蓝色星球”不是发现，而是一张成功的照片。
+
+{{figure:today-07-04-img2}}
+
+{{figure:today-07-04-img3}}
+
+{{figure:today-07-04-img4}}
+
+{{figure:today-07-04-img5}}
+
+{{figure:today-07-04-img6}}
+
+{{figure:today-09-09-img1}}
+
+{{figure:today-09-09-img2}}
+
+{{figure:today-09-09-img3}}
+
+{{figure:today-09-09-img4}}
+
+{{figure:today-09-09-img5}}
+
+{{figure:today-09-09-img6}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 12 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 ## English
 
-**问题**
+From observatory to laboratory, from medical record to space imagery, photography was treated as an objective eye. Yet it always involved choices: how long to expose, how far to magnify, how to print, which frame to publish. The authority of scientific images comes from technique and from these invisible decisions alike.
 
-How does photography make the invisible readable?
+### Astronomy
 
-**论点**
+Early astronomical photography tracked the movement of stars across exposures of minutes or hours. Plates recorded more stars than the eye could see, and astronomy was rewritten. Here the photograph is data, not illustration.
 
-Astronomy, medicine, microscopy and space photography turn scales invisible to the eye into images. These images are not 'how nature looks' but the result of instruments, data and interpretation working together.
+### Medicine
+
+Medical photographs compared before and after treatment and served teaching. Patients' faces were cropped or covered and the body treated as a case. Such handling raises dignity, which makes the history of medical photography a history of ethics.
+
+### Laboratory records
+
+Laboratory photographs require the same angle, light and distance so results can be compared. Procedures specify who photographs, how and how many frames. Standardisation makes images credible and makes anomalies hard to see.
+
+### Space
+
+From the mid-twentieth century cameras went into space. The Earth seen from outside is a sphere, and that image changed environmental politics, maps and ordinary language. The blue planet was not a discovery but a successful photograph.
+
+{{figure:today-07-04-img2}}
+
+{{figure:today-07-04-img3}}
+
+{{figure:today-07-04-img4}}
+
+{{figure:today-07-04-img5}}
+
+{{figure:today-07-04-img6}}
+
+{{figure:today-09-09-img1}}
+
+{{figure:today-09-09-img2}}
+
+{{figure:today-09-09-img3}}
+
+{{figure:today-09-09-img4}}
+
+{{figure:today-09-09-img5}}
+
+{{figure:today-09-09-img6}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

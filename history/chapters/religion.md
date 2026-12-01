@@ -1,41 +1,229 @@
 ---
 id: religion
 collection: chapters
-source_module: photo-history/photo_data.py
-'no': '14'
-years: 1850–2026
-selector:
-  text:
-  - church
-  - mosque
-  - temple
-  - monastery
-  - pilgrim
-  - procession
-  - altar
-  - synagogue
+site: photo
+tier: S
 title_zh: 宗教与仪式
 title_en: Religion and Ritual
+dek_zh: 仪式最怕被打断，相机却总要人停下来：宗教摄影一开始就带着这个矛盾。
+dek_en: 'Ritual fears interruption, yet the camera asks people to stop: religious photography carries that contradiction from
+  the start.'
+years_zh: 1840–2000
+years_en: 1840–2000
+difficulty: 进阶
+hero: cle-7cde50d0
+hero_caption_zh: Maxime Du Camp，“Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel”，1850，克利夫兰艺术博物馆。
+hero_caption_en: Maxime Du Camp, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel, 1850, Cleveland Museum of
+  Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/religion.json
+figures:
+- id: cle-7cde50d0
+  kind: record
+  record: cle-7cde50d0
+  caption_zh: Maxime Du Camp，“Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel”，1850，克利夫兰艺术博物馆。
+  caption_en: Maxime Du Camp, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel, 1850, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-ede88dcd
+  kind: record
+  record: cle-ede88dcd
+  caption_zh: Maxime Du Camp，“Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie”，1850，克利夫兰艺术博物馆。
+  caption_en: Maxime Du Camp, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie, 1850, Cleveland Museum of
+    Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-97b59178
+  kind: record
+  record: cle-97b59178
+  caption_zh: Édouard Baldus，“Church at Auvers”，1855，克利夫兰艺术博物馆。
+  caption_en: Édouard Baldus, Church at Auvers, 1855, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-4492d36e
+  kind: record
+  record: cle-4492d36e
+  caption_zh: Richard Banner Oakeley，“Hoyshaleshvara Temple Sculpture, Halebidu (Halebeedu)”，1856–57，克利夫兰艺术博物馆。
+  caption_en: Richard Banner Oakeley, Hoyshaleshvara Temple Sculpture, Halebidu (Halebeedu), 1856–57, Cleveland Museum of
+    Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-0b3c133d
+  kind: record
+  record: cle-0b3c133d
+  caption_zh: William Henry Pigou，“Kirwuttee, A Temple, India”，c. 1857，克利夫兰艺术博物馆。
+  caption_en: William Henry Pigou, Kirwuttee, A Temple, India, c. 1857, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-28468245
+  kind: record
+  record: cle-28468245
+  caption_zh: Léon Gérard，“Cathedral from Corso Francesco, Milan”，1857，克利夫兰艺术博物馆。
+  caption_en: Léon Gérard, Cathedral from Corso Francesco, Milan, 1857, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-801d6cd8
+  kind: record
+  record: cle-801d6cd8
+  caption_zh: Col. Thomas Biggs，“Tank and Temples at Bunshunkuree”，c. 1857，克利夫兰艺术博物馆。
+  caption_en: Col. Thomas Biggs, Tank and Temples at Bunshunkuree, c. 1857, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-81ae2334
+  kind: record
+  record: cle-81ae2334
+  caption_zh: 'Captain Linnaeus Tripe，“Great Pagoda, Great Bull, Front View, Tanjore, India (Rajarajeshvara Temple), plate
+    12 from Photographic Views of Tanjore and Trivady (Madras: Madras Presidency)”，1857，克利夫兰艺术博物馆。'
+  caption_en: 'Captain Linnaeus Tripe, Great Pagoda, Great Bull, Front View, Tanjore, India (Rajarajeshvara Temple), plate
+    12 from Photographic Views of Tanjore and Trivady (Madras: Madras Presidency), 1857, Cleveland Museum of Art.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-1b4794c0
+  kind: record
+  record: cle-1b4794c0
+  caption_zh: Captain Linnaeus Tripe，“Perumal Temple Vimana from Corner of Court, Madurai”，1858，克利夫兰艺术博物馆。
+  caption_en: Captain Linnaeus Tripe, Perumal Temple Vimana from Corner of Court, Madurai, 1858, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-a93187a0
+  kind: record
+  record: cle-a93187a0
+  caption_zh: Felice A. Beato，“Small Mosque in the Kaiserbagh”，1858，克利夫兰艺术博物馆。
+  caption_en: Felice A. Beato, Small Mosque in the Kaiserbagh, 1858, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-d197bba4
+  kind: record
+  record: cle-d197bba4
+  caption_zh: Captain Linnaeus Tripe，“West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara)”，1858，克利夫兰艺术博物馆。
+  caption_en: Captain Linnaeus Tripe, West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara), 1858, Cleveland
+    Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-d37e61b1
+  kind: record
+  record: cle-d37e61b1
+  caption_zh: Captain Linnaeus Tripe，“Entrance to the Minakshi Sundareshvara Temple, Madurai”，1858，克利夫兰艺术博物馆。
+  caption_en: Captain Linnaeus Tripe, Entrance to the Minakshi Sundareshvara Temple, Madurai, 1858, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 宗教建筑是早期摄影的重要题材
+  en: Religious architecture was a major early photographic subject
+- zh: 仪式因光线与禁忌而难以拍摄
+  en: Ritual was difficult to photograph because of low light and prohibitions
+- zh: 摄影既是记录，也参与了宗教的现代化
+  en: Photography recorded religion and took part in its modernisation
+sources:
+- title: 馆藏对象页：Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel
+  url: https://www.clevelandart.org/art/1989.53
+- title: 馆藏对象页：Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie
+  url: https://www.clevelandart.org/art/2022.18
+- title: 馆藏对象页：Church at Auvers
+  url: https://www.clevelandart.org/art/1992.120
+- title: 馆藏对象页：Hoyshaleshvara Temple Sculpture, Halebidu (Halebeedu)
+  url: https://www.clevelandart.org/art/2001.152
+- title: 馆藏对象页：Kirwuttee, A Temple, India
+  url: https://www.clevelandart.org/art/2019.54
+- title: 馆藏对象页：Cathedral from Corso Francesco, Milan
+  url: https://www.clevelandart.org/art/1996.354
+related:
+- type: chapters
+  id: family
+  title: 家庭与童年
+- type: chapters
+  id: labour
+  title: 劳动与工业
+- type: chapters
+  id: landscape
+  title: 风景与领土
+- type: chapters
+  id: portrait
+  title: 肖像与身体
+- type: chapters
+  id: rail
+  title: 工程与铁路
+- type: chapters
+  id: science
+  title: 科学与太空
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**问题**
+教堂、寺庙、清真寺、修道院和朝圣地是 19 世纪摄影师最常拍的对象，因为它们高大、稳定、值得远道而来。但仪式本身很难拍：光线暗、时间长、不允许走动。于是宗教影像往往分两类：宏伟的空建筑，和摆好姿势的仪式。
 
-摄影如何拍“看不见的信仰”？
+### 空建筑
 
-**论点**
+摄影里的教堂常常空无一人：长曝光排除了走动的人，画面因此显得庄严。这种“空”后来成了宗教建筑摄影的默认风格，也掩盖了日常使用：椅子、扫帚、告示、取暖的火炉。
 
-宗教摄影拍建筑、仪式、朝圣和身体动作，但信仰本身不可见。照片只能拍它的物质痕迹：烛光、经书、队列、手势和空间。
+### 仪式
 
----
+要拍仪式，必须获得许可，并且往往要重演一次。照片因此记录的是“安排好的仪式”，位置、服装和顺序都被整理过。研究者用它时，要分清哪些是当场，哪些是事后补拍。
+
+### 朝圣
+
+朝圣地点的照片常被印成明信片和纪念册，卖给没能亲自去的人。图像因此成了朝圣的替代品：看一眼照片，也算到过。宗教影像的商业化，比很多人想象的更早。
+
+### 现代化
+
+20 世纪，宗教团体自己也用摄影：拍慈善活动、学校、医院，制作宣传册。相机进入教会和寺庙的日常管理，宗教形象开始按传播效果来安排。
+
+{{figure:cle-ede88dcd}}
+
+{{figure:cle-97b59178}}
+
+{{figure:cle-4492d36e}}
+
+{{figure:cle-0b3c133d}}
+
+{{figure:cle-28468245}}
+
+{{figure:cle-801d6cd8}}
+
+{{figure:cle-81ae2334}}
+
+{{figure:cle-1b4794c0}}
+
+{{figure:cle-a93187a0}}
+
+{{figure:cle-d197bba4}}
+
+{{figure:cle-d37e61b1}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 12 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 ## English
 
-**问题**
+Churches, temples, mosques, monasteries and pilgrimage sites were favourite subjects in the nineteenth century because they were tall, stable and worth travelling to. Ritual itself was harder: dim light, long duration, no movement allowed. Religious images therefore fall into two kinds: grand empty buildings and carefully arranged ceremonies.
 
-How does photography photograph 'invisible faith'?
+### Empty buildings
 
-**论点**
+Churches in photographs are often empty: long exposures removed anyone moving, and the result looks solemn. That emptiness became the default style for religious architecture and hid daily use — chairs, brooms, notices, stoves.
 
-Religious photography shows buildings, rituals, pilgrimage and bodily action, but faith itself is invisible. The photograph can only show its material traces: candlelight, scripture, procession, gesture and space.
+### Ritual
+
+Photographing a ritual required permission and often a re-performance. The picture records an arranged ceremony with tidied positions, dress and order. Researchers must separate what happened on the day from what was staged afterwards.
+
+### Pilgrimage
+
+Images of pilgrimage sites were printed as postcards and souvenir albums for those who could not travel. The picture became a substitute for the journey: seeing it counted as having been there. The commercialisation of religious imagery began earlier than often assumed.
+
+### Modernisation
+
+In the twentieth century religious bodies used photography themselves: charity work, schools, hospitals, brochures. Cameras entered the daily administration of churches and temples, and religious imagery began to be arranged for circulation.
+
+{{figure:cle-ede88dcd}}
+
+{{figure:cle-97b59178}}
+
+{{figure:cle-4492d36e}}
+
+{{figure:cle-0b3c133d}}
+
+{{figure:cle-28468245}}
+
+{{figure:cle-801d6cd8}}
+
+{{figure:cle-81ae2334}}
+
+{{figure:cle-1b4794c0}}
+
+{{figure:cle-a93187a0}}
+
+{{figure:cle-d197bba4}}
+
+{{figure:cle-d37e61b1}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

@@ -1,0 +1,178 @@
+---
+id: social-reform
+collection: movements
+site: photo
+tier: A
+title_zh: 社会改良摄影
+title_en: Social Reform Photography
+dek_zh: 社会改良摄影相信一件事：只要让公众看见，就会有人负责。
+dek_en: 'Social reform photography rested on one belief: if the public sees it, someone will be answerable.'
+years_zh: 1880–1940
+years_en: 1880–1940
+difficulty: 进阶
+hero: auto-1ee48dde
+hero_caption_zh: Lewis Hine，“Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^
+  Cherryville, N.C. - NARA - 523111”，1908，维基共享资源。
+hero_caption_en: Lewis Hine, Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^
+  Cherryville, N.C. - NARA - 523111, 1908, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/social-reform.json
+figures:
+- id: auto-1ee48dde
+  kind: record
+  record: auto-1ee48dde
+  caption_zh: Lewis Hine，“Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^ Cherryville,
+    N.C. - NARA - 523111”，1908，维基共享资源。
+  caption_en: Lewis Hine, Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^ Cherryville,
+    N.C. - NARA - 523111, 1908, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-d206584b
+  kind: record
+  record: auto-d206584b
+  caption_zh: Lewis Hine，“Cotton mill worker girl - NARA - 523125”，1908，维基共享资源。
+  caption_en: Lewis Hine, Cotton mill worker girl - NARA - 523125, 1908, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-e9e6f688
+  kind: record
+  record: auto-e9e6f688
+  caption_zh: Lewis Hine，“Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 523143”，1908，维基共享资源。
+  caption_en: Lewis Hine, Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 523143,
+    1908, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-0f736617
+  kind: record
+  record: auto-0f736617
+  caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga,
+    January 1909”，1909，维基共享资源。
+  caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga,
+    January 1909, 1909, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-dd3553cd
+  kind: record
+  record: auto-dd3553cd
+  caption_zh: Lewis Hine，“A little spinner in a Georgia Cotton Mill. - NARA - 523157”，1909，维基共享资源。
+  caption_en: Lewis Hine, A little spinner in a Georgia Cotton Mill. - NARA - 523157, 1909, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-83ff94f5
+  kind: record
+  record: auto-83ff94f5
+  caption_zh: Lewis Hine，“Slavic coal miner in Pittsburgh district, 1910”，1910，维基共享资源。
+  caption_en: Lewis Hine, Slavic coal miner in Pittsburgh district, 1910, 1910, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-98ea22d5
+  kind: record
+  record: auto-98ea22d5
+  caption_zh: Lewis Hine，“"Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From Daylight) by Lewis Hine”，1910，维基共享资源。
+  caption_en: Lewis Hine, "Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From Daylight) by Lewis Hine,
+    1910, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-45d8b80e
+  kind: record
+  record: auto-45d8b80e
+  caption_zh: Lewis Hine，“Inside workers shaft -6 Pennsylvania Coal Company,. LOC nclc.01144”，1911，维基共享资源。
+  caption_en: Lewis Hine, Inside workers shaft -6 Pennsylvania Coal Company,. LOC nclc.01144, 1911, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 社会改良摄影以立法与舆论为目标
+  en: Reform photography aimed at legislation and public opinion
+- zh: 拍摄提纲往往先于拍摄行为
+  en: A brief usually preceded the exposure
+- zh: 图注承担了半部论证
+  en: Captions carried half the argument
+sources:
+- title: 馆藏对象页：Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 ye…
+  url: https://commons.wikimedia.org/wiki/File:Spinner_in_Vivian_Cotton_Mills._Been_at_it_2_years._Where_will_her_good_looks_be_in_10_years%5E_Cherryville,_N.C._-_NARA_-_523111.jpg
+- title: 馆藏对象页：Cotton mill worker girl - NARA - 523125
+  url: https://commons.wikimedia.org/wiki/File:Cotton_mill_worker_girl_-_NARA_-_523125.jpg
+- title: 馆藏对象页：Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 5…
+  url: https://commons.wikimedia.org/wiki/File:Boy_at_warping_machine_in_Newton_Cotton_Mill._Been_there_2_years._Newton,_N.C._-_NARA_-_523143.jpg
+- title: 馆藏对象页：Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augu…
+  url: https://commons.wikimedia.org/wiki/File:Little_spinner_in_Globe_Cotton_Mill._Overseer_said_she_was_regularly_employed_there._Augusta,_Ga,_January_1909.jpg
+related:
+- type: movements
+  id: pictorialism
+  title: 画意摄影
+- type: movements
+  id: naturalism
+  title: 自然主义摄影
+- type: movements
+  id: documentary
+  title: 社会纪实
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: movements
+  id: straight
+  title: 直接摄影
+- type: movements
+  id: street
+  title: 街头摄影
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+童工、贫民窟、佃农、失业队伍——这类照片为调查报告、立法听证和报刊社论提供证据。摄影师受雇于委员会、杂志或政府机构，拍摄前先确定要证明什么，再决定拍谁、怎么拍。它把摄影变成了论证的一部分。
+
+### 证据的形式
+
+工厂门口一排孩子，身高标尺贴在墙上；佃农坐在帐篷口，孩子趴在肩上。这些安排不是摆拍造假，而是把可核查的信息放进画面：年龄、身高、住处、人数。
+
+### 图注的工作
+
+同一张照片，配“童工现象令人担忧”是评论，配“约翰·史密斯，十岁，每日工作十二小时，时薪六美分”是证据。改良摄影的力度多半来自后者。文字把画面钉在具体的人与数字上。
+
+### 被摄者的位置
+
+照片里的人常常直视镜头，表情疲惫而克制。这种直视是合作的结果：摄影师要他们看镜头，因为看镜头的人才像证人。但它也意味着，被摄者知道自己在被用来证明什么。
+
+{{figure:auto-d206584b}}
+
+{{figure:auto-e9e6f688}}
+
+{{figure:auto-0f736617}}
+
+{{figure:auto-dd3553cd}}
+
+{{figure:auto-83ff94f5}}
+
+{{figure:auto-98ea22d5}}
+
+{{figure:auto-45d8b80e}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
+
+## English
+
+Child labour, slums, tenant farmers, relief queues: such pictures supplied evidence for reports, hearings and editorials. Photographers worked for committees, magazines or government agencies, deciding what had to be proved before deciding whom and how to photograph. Photography became part of an argument.
+
+### The form of evidence
+
+A row of children at a factory gate with a height scale on the wall; a tenant farmer at a tent flap with a child on the shoulder. These are not fakes but arrangements that put checkable facts into the frame: age, height, dwelling, numbers.
+
+### What captions do
+
+The same picture captioned child labour is a concern is commentary; captioned John Smith, ten years old, twelve hours a day, six cents an hour it is evidence. The force of reform photography comes mostly from the second. Words pin the image to a person and a number.
+
+### Where the sitter stands
+
+The people in these pictures often look straight at the lens, tired and composed. That gaze is a collaboration: the photographer asked for it because a face looking back reads as a witness. It also means the sitter knew what the picture was meant to prove.
+
+{{figure:auto-d206584b}}
+
+{{figure:auto-e9e6f688}}
+
+{{figure:auto-0f736617}}
+
+{{figure:auto-dd3553cd}}
+
+{{figure:auto-83ff94f5}}
+
+{{figure:auto-98ea22d5}}
+
+{{figure:auto-45d8b80e}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

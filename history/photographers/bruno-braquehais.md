@@ -1,20 +1,143 @@
 ---
 id: bruno-braquehais
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Bruno Braquehais
-name_zh: 布吕诺·布拉凯
-years: 1823–1875
-country_zh: 法国
-country_en: France
+site: photo
+tier: B
+title_zh: 布吕诺·布拉凯
+title_en: Bruno Braquehais
+dek_zh: 他拍过巴黎公社的街垒，也拍过学院式的裸体：同一个城市，两种完全不同的“身体”。
+dek_en: 'He photographed the barricades of the Paris Commune and academic nudes: the same city, two entirely different ideas
+  of the body.'
+years_zh: 1823–1875
+years_en: 1823–1875
+difficulty: 入门
+hero: auto-81b9d04c
+hero_caption_zh: Bruno Braquehais，“Commune de Paris barricade boulevard Voltaire”，1871，维基共享资源。
+hero_caption_en: Bruno Braquehais, Commune de Paris barricade boulevard Voltaire, 1871, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/bruno-braquehais.json
+figures:
+- id: auto-81b9d04c
+  kind: record
+  record: auto-81b9d04c
+  caption_zh: Bruno Braquehais，“Commune de Paris barricade boulevard Voltaire”，1871，维基共享资源。
+  caption_en: Bruno Braquehais, Commune de Paris barricade boulevard Voltaire, 1871, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-a8c60065
+  kind: record
+  record: auto-a8c60065
+  caption_zh: Bruno Braquehais，“Barricade Voltaire Lenoir Commune Paris 1871”，1871，维基共享资源。
+  caption_en: Bruno Braquehais, Barricade Voltaire Lenoir Commune Paris 1871, 1871, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-edc794f7
+  kind: record
+  record: auto-edc794f7
+  caption_zh: Bruno Braquehais，“Commune de Paris barricade rue de Castiglione 2”，1871，维基共享资源。
+  caption_en: Bruno Braquehais, Commune de Paris barricade rue de Castiglione 2, 1871, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: cle-a2c10c34
+  kind: record
+  record: cle-a2c10c34
+  caption_zh: Frederick DeBourg Richards，“First Bank of the United States, Philadelphia”，1859，克利夫兰艺术博物馆。
+  caption_en: Frederick DeBourg Richards, First Bank of the United States, Philadelphia, 1859, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-b8adefa9
+  kind: record
+  record: cle-b8adefa9
+  caption_zh: Louis de Clercq，“Kaalat el Athlit, Syria, View from the Seaside”，1859，克利夫兰艺术博物馆。
+  caption_en: Louis de Clercq, Kaalat el Athlit, Syria, View from the Seaside, 1859, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 1823 年生于法国
+  en: Born in France in 1823
+- zh: 在巴黎经营照相馆，兼拍肖像与人体研究
+  en: Ran a Paris studio, producing portraits and nude studies
+- zh: 1871 年拍摄巴黎公社街垒与废墟
+  en: Photographed barricades and ruins of the Paris Commune in 1871
+sources:
+- title: 馆藏对象页：Commune de Paris barricade boulevard Voltaire
+  url: https://commons.wikimedia.org/wiki/File:Commune_de_Paris_barricade_boulevard_Voltaire.jpg
+- title: 馆藏对象页：Barricade Voltaire Lenoir Commune Paris 1871
+  url: https://commons.wikimedia.org/wiki/File:Barricade_Voltaire_Lenoir_Commune_Paris_1871.jpg
+- title: 馆藏对象页：Commune de Paris barricade rue de Castiglione 2
+  url: https://commons.wikimedia.org/wiki/File:Commune_de_Paris_barricade_rue_de_Castiglione_2.jpg
+related:
+- type: photographers
+  id: francis-frith
+  title: 弗朗西斯·弗里斯
+- type: photographers
+  id: linnaeus-tripe
+  title: 林奈乌斯·特里普
+- type: photographers
+  id: mathew-brady
+  title: 马修·布雷迪
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: photographers
+  id: maxime-du-camp
+  title: 马克西姆·杜·康
+- type: photographers
+  id: gustave-le-gray
+  title: 古斯塔夫·勒·格雷
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+布拉凯在巴黎经营照相馆，主要靠肖像和裸体研究维生。1871 年巴黎公社期间，他带着相机走上街头，拍下被摧毁的街垒、广场和建筑。这组照片是公社时期少见的现场影像，也让他后来惹上麻烦——拍过起义者，并不等于站在他们一边，但在清算时很难说清。
 
-巴黎公社摄影家，记录街垒、废墟和公社人物。
+页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
 
----
+### 街垒
+
+他拍街垒时站得很近，砖石、翻倒的马车和散落的家具都看得清。画面里通常没有人，只有人刚离开的痕迹。这种空场比尸体更难受：它让观看者自己补上声音和气味。
+
+### 照相馆生意
+
+19 世纪的裸体研究有一半是艺术，一半是生意：卖给画家当参考，也卖给收藏者。布拉凯的照片构图端正，光线平，身体被摆成雕塑的样子。看这类照片，不能只看“美”，还要看它如何把一个人变成可出售的样本。
+
+### 拍过之后
+
+公社失败后，他的照片成了证据材料，也可能成了他的负担。摄影史里常把他写成“记录者”，但记录从来不是中立动作：站在哪条街、按几次快门、把底片交给谁，都是选择。
+
+{{figure:auto-a8c60065}}
+
+{{figure:auto-edc794f7}}
+
+{{figure:cle-a2c10c34}}
+
+{{figure:cle-b8adefa9}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 ## English
+
+Braquehais ran a portrait studio in Paris, making his living mainly from portraits and nude studies. During the Paris Commune of 1871 he took his camera into the streets and photographed ruined barricades, squares and buildings. The series is one of the few on-the-spot records of the Commune, and it later caused him trouble: having photographed the insurgents did not mean taking their side, but in the aftermath that was hard to explain.
+
+The last 2 plates are period reference images, not works by the subject.
+
+### The barricades
+
+He stood close to the barricades; brick, overturned carts and scattered furniture remain legible. Usually no people appear, only the traces of people who have just left. That emptiness is harder than corpses: it makes the viewer supply the sound and the smell.
+
+### The studio business
+
+Nineteenth-century nude studies were half art and half commerce: sold to painters as references and to collectors as images. Braquehais composed them squarely, lit them evenly and arranged bodies like sculpture. Looking at them means seeing not only beauty but the way a person is turned into a sellable specimen.
+
+### After the pictures
+
+After the Commune fell, his photographs became evidence and possibly a burden. Histories often call him a recorder, but recording is never neutral: which street to stand on, how many frames to expose, whom to give the negatives to — all are choices.
+
+{{figure:auto-a8c60065}}
+
+{{figure:auto-edc794f7}}
+
+{{figure:cle-a2c10c34}}
+
+{{figure:cle-b8adefa9}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

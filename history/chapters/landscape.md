@@ -1,33 +1,224 @@
 ---
 id: landscape
 collection: chapters
-source_module: photo-history/photo_data.py
-'no': '10'
-years: 1860–2026
-selector:
-  topic: 风景
+site: photo
+tier: S
 title_zh: 风景与领土
 title_en: Landscape and Territory
+dek_zh: 风景照片从来不只是风景：它同时是测绘、旅游广告和民族想象。
+dek_en: 'Landscape photographs are never only landscape: they are survey, tourism advertising and national imagination at
+  once.'
+years_zh: 1840–2000
+years_en: 1840–2000
+difficulty: 进阶
+hero: cle-1e205e65
+hero_caption_zh: Paul Michel Hossard，“View of Angoulême”，c. 1844，克利夫兰艺术博物馆。
+hero_caption_en: Paul Michel Hossard, View of Angoulême, c. 1844, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/landscape.json
+figures:
+- id: cle-1e205e65
+  kind: record
+  record: cle-1e205e65
+  caption_zh: Paul Michel Hossard，“View of Angoulême”，c. 1844，克利夫兰艺术博物馆。
+  caption_en: Paul Michel Hossard, View of Angoulême, c. 1844, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-1cc45b11
+  kind: record
+  record: cle-1cc45b11
+  caption_zh: Gustave Le Gray，“Pathway in the Forest of Fontainebleau”，1849–52，克利夫兰艺术博物馆。
+  caption_en: Gustave Le Gray, Pathway in the Forest of Fontainebleau, 1849–52, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-bc962c78
+  kind: record
+  record: auto-bc962c78
+  caption_zh: Rijksmuseum，“Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna”，1850，维基共享资源。
+  caption_en: Rijksmuseum, Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna, 1850,
+    Wikimedia Commons.
+  credit: 维基共享资源 · CC0
+- id: cle-f490b9d0
+  kind: record
+  record: cle-f490b9d0
+  caption_zh: 作者不详，“Hunting Party with Badger, Loire Valley, France”，c. 1850，克利夫兰艺术博物馆。
+  caption_en: 作者不详, Hunting Party with Badger, Loire Valley, France, c. 1850, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: 1852-bridge
+  kind: record
+  record: 1852-bridge
+  caption_zh: 作者不详，《帕拉尔达的桥》，1851–52，克利夫兰艺术博物馆。
+  caption_en: 作者不详, 1851–52, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-8e2890bd
+  kind: record
+  record: cle-8e2890bd
+  caption_zh: 作者不详，“St. Anthony Falls from Across the River”，c. 1853–54，克利夫兰艺术博物馆。
+  caption_en: 作者不详, St. Anthony Falls from Across the River, c. 1853–54, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-d60188ee
+  kind: record
+  record: cle-d60188ee
+  caption_zh: John Beasley Greene，“View of Luxor”，1854，克利夫兰艺术博物馆。
+  caption_en: John Beasley Greene, View of Luxor, 1854, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-df20ec79
+  kind: record
+  record: cle-df20ec79
+  caption_zh: Alfred Rosling，“Harbour, Swansea, Wales”，1855，克利夫兰艺术博物馆。
+  caption_en: Alfred Rosling, Harbour, Swansea, Wales, 1855, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-01fc05ab
+  kind: record
+  record: cle-01fc05ab
+  caption_zh: Frank Chauvassaignes，“Landscape with Seated Figure on Stream Bank”，c. 1856，克利夫兰艺术博物馆。
+  caption_en: Frank Chauvassaignes, Landscape with Seated Figure on Stream Bank, c. 1856, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-041c9034
+  kind: record
+  record: cle-041c9034
+  caption_zh: Henry White，“Landscape”，1856，克利夫兰艺术博物馆。
+  caption_en: Henry White, Landscape, 1856, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-763f9d77
+  kind: record
+  record: cle-763f9d77
+  caption_zh: Gustave Le Gray，“View of Ste-Adrese Beach with the Dumont Baths”，1856，克利夫兰艺术博物馆。
+  caption_en: Gustave Le Gray, View of Ste-Adrese Beach with the Dumont Baths, 1856, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-2169a0ee
+  kind: record
+  record: cle-2169a0ee
+  caption_zh: Frank Chauvassaignes，“Dark Landscape with Hills”，c. 1857，克利夫兰艺术博物馆。
+  caption_en: Frank Chauvassaignes, Dark Landscape with Hills, c. 1857, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 风景摄影同时是科学、政治与商品
+  en: Landscape photography is scientific, political and commercial at once
+- zh: 前景—中景—远景的构图成为标准
+  en: Foreground, middle ground and distance became the standard formula
+- zh: 国家公园影像参与了领土的想象
+  en: National park imagery took part in imagining territory
+sources:
+- title: 馆藏对象页：View of Angoulême
+  url: https://www.clevelandart.org/art/1996.21
+- title: 馆藏对象页：Pathway in the Forest of Fontainebleau
+  url: https://www.clevelandart.org/art/1988.64
+- title: 馆藏对象页：Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gu…
+  url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Taj_Mahal_in_Agra,_gezien_vanaf_de_Yamuna_Agra-Taj-Mahal_seen_from_river_Gumna_(titel_op_object),_RP-F-F02431.jpg
+- title: 馆藏对象页：Hunting Party with Badger, Loire Valley, France
+  url: https://www.clevelandart.org/art/2021.52
+- title: 馆藏对象页：帕拉尔达的桥
+  url: https://www.clevelandart.org/art/1987.130
+- title: 馆藏对象页：St. Anthony Falls from Across the River
+  url: https://www.clevelandart.org/art/2002.40
+related:
+- type: chapters
+  id: family
+  title: 家庭与童年
+- type: chapters
+  id: labour
+  title: 劳动与工业
+- type: chapters
+  id: portrait
+  title: 肖像与身体
+- type: chapters
+  id: rail
+  title: 工程与铁路
+- type: chapters
+  id: religion
+  title: 宗教与仪式
+- type: chapters
+  id: science
+  title: 科学与太空
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**问题**
+19 世纪的风景摄影有三种用途：科学记录（地质、植被、地形）、国家宣示（边境、铁路、公园）和商业销售（立体照片、明信片）。三种用途共用一套构图：前景有物、中景开阔、远景清晰。这套构图至今仍在影响我们怎么看“好风景”。
 
-一张风景照如何变成领土主张？
+### 三种用途
 
-**论点**
+地质学家要看清岩层，铁路公司要证明线路可行，游客要买一张可以带回家的壮丽。三种需求在同一张底片上妥协：光要够、角度要正、人要有但别太多。
 
-风景摄影从“如画”的传统出发，却常被测绘、铁路、旅游和环保运动征用。山、河、森林不是空的，它们被边界、所有权和叙述同时占有。
+### 构图公式
 
----
+前景放一块岩石或一个人，中景是水面或平原，远景是山。这套公式让画面有纵深，也让照片可以被快速读懂。它后来变成明信片和广告的标准语法。
+
+### 空的领土
+
+许多风景照刻意避开居民、农田和道路，把地方拍成“无人之地”。这种空不是偶然，而是选择：空地方便宣称发现、划定和保护。看这类照片，要找被排除的东西。
+
+### 旅游的眼睛
+
+当风景照变成商品，拍摄点也被固定下来：某个角度、某个时刻、某个季节。今天的观景台和“打卡点”，是 19 世纪风景摄影定下的位置的延续。
+
+{{figure:cle-1cc45b11}}
+
+{{figure:auto-bc962c78}}
+
+{{figure:cle-f490b9d0}}
+
+{{figure:1852-bridge}}
+
+{{figure:cle-8e2890bd}}
+
+{{figure:cle-d60188ee}}
+
+{{figure:cle-df20ec79}}
+
+{{figure:cle-01fc05ab}}
+
+{{figure:cle-041c9034}}
+
+{{figure:cle-763f9d77}}
+
+{{figure:cle-2169a0ee}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 12 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 ## English
 
-**问题**
+Nineteenth-century landscape photography had three uses: scientific record of geology, vegetation and terrain; national assertion of borders, railways and parks; and commercial sale of stereographs and postcards. All three shared one composition: an object in the foreground, an open middle ground, a clear distance. That formula still shapes what we call a good view.
 
-How does a landscape photograph become a territorial claim?
+### Three uses
 
-**论点**
+Geologists needed readable strata, railway companies proof the line was viable, tourists a grandeur they could carry home. Three demands compromised on one negative: enough light, a straight angle, a few figures but not too many.
 
-Landscape photography begins with the picturesque but is often enlisted by survey, railway, tourism and environmental movements. Mountain, river and forest are not empty; they are possessed by borders, property and narrative at once.
+### The formula
+
+A rock or a figure in front, water or plain in the middle, mountains behind. The formula produces depth and makes the picture quickly legible. It later became the standard grammar of postcards and advertising.
+
+### Empty territory
+
+Many landscapes deliberately avoid residents, fields and roads, presenting a place as empty. The emptiness is a choice: empty land is easier to claim, map and protect. Look for what has been excluded.
+
+### The tourist eye
+
+Once landscape photographs became goods, viewpoints were fixed too: a certain angle, hour and season. Today's viewing platforms and photo spots continue positions established by nineteenth-century landscape photography.
+
+{{figure:cle-1cc45b11}}
+
+{{figure:auto-bc962c78}}
+
+{{figure:cle-f490b9d0}}
+
+{{figure:1852-bridge}}
+
+{{figure:cle-8e2890bd}}
+
+{{figure:cle-d60188ee}}
+
+{{figure:cle-df20ec79}}
+
+{{figure:cle-01fc05ab}}
+
+{{figure:cle-041c9034}}
+
+{{figure:cle-763f9d77}}
+
+{{figure:cle-2169a0ee}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

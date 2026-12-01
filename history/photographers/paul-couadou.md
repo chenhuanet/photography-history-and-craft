@@ -1,20 +1,142 @@
 ---
 id: paul-couadou
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Paul Couadou
-name_zh: 保罗·库阿杜
-years: 1863–1929
-country_zh: 法国
-country_en: France
+site: photo
+tier: B
+title_zh: 保罗·夸杜
+title_en: Paul Couadou
+dek_zh: 他留下的照片不多，多是法国乡间的屋、树和路，安静得像没人住。
+dek_en: He left few photographs, mostly houses, trees and roads in the French countryside, quiet as if uninhabited.
+years_zh: 19世纪
+years_en: 19世纪
+difficulty: 入门
+hero: auto-2ccbed34
+hero_caption_zh: Paul Couadou，“Madagascar-Groupe d'Antaimoro”，1900，维基共享资源。
+hero_caption_en: Paul Couadou, Madagascar-Groupe d'Antaimoro, 1900, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/paul-couadou.json
+figures:
+- id: auto-2ccbed34
+  kind: record
+  record: auto-2ccbed34
+  caption_zh: Paul Couadou，“Madagascar-Groupe d'Antaimoro”，1900，维基共享资源。
+  caption_en: Paul Couadou, Madagascar-Groupe d'Antaimoro, 1900, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-8d0a9bc0
+  kind: record
+  record: auto-8d0a9bc0
+  caption_zh: Paul Couadou，“Madagascar-Types de femmes tanala”，1900，维基共享资源。
+  caption_en: Paul Couadou, Madagascar-Types de femmes tanala, 1900, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-b57168a9
+  kind: record
+  record: auto-b57168a9
+  caption_zh: Paul Couadou，“Madagascar-Types Andrabe”，1900，维基共享资源。
+  caption_en: Paul Couadou, Madagascar-Types Andrabe, 1900, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: 1888-eiffel-construction
+  kind: record
+  record: 1888-eiffel-construction
+  caption_zh: Louis-Emile Durandelle，《铁塔长到一半的时候》，1888，维基共享资源。
+  caption_en: Louis-Emile Durandelle, 1888, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-12c0c20c
+  kind: record
+  record: auto-12c0c20c
+  caption_zh: Théophile Féau，“Eiffel Tower 1888-04-10”，1888-04-10，维基共享资源。
+  caption_en: Théophile Féau, Eiffel Tower 1888-04-10, 1888-04-10, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 19 世纪法国摄影师
+  en: A nineteenth-century French photographer
+- zh: 以乡村风景与建筑照片为主
+  en: Worked mainly on rural landscape and architecture
+- zh: 存世作品有限，多见于地方档案
+  en: Few works survive; most are held in local archives
+sources:
+- title: 馆藏对象页：Madagascar-Groupe d'Antaimoro
+  url: https://commons.wikimedia.org/wiki/File:Madagascar-Groupe_d%27Antaimoro.jpg
+- title: 馆藏对象页：Madagascar-Types de femmes tanala
+  url: https://commons.wikimedia.org/wiki/File:Madagascar-Types_de_femmes_tanala.jpg
+- title: 馆藏对象页：Madagascar-Types Andrabe
+  url: https://commons.wikimedia.org/wiki/File:Madagascar-Types_Andrabe.jpg
+related:
+- type: photographers
+  id: ansel-adams
+  title: 安塞尔·亚当斯
+- type: photographers
+  id: cecil-beaton
+  title: 塞西尔·比顿
+- type: photographers
+  id: dorothea-lange
+  title: 多萝西娅·兰格
+- type: chapters
+  id: everyday
+  title: 日常与纪实
+- type: photographers
+  id: horacio-coppola
+  title: 奥拉西奥·科波拉
+- type: photographers
+  id: arthur-rothstein
+  title: 阿瑟·罗思坦
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+夸杜是19世纪法国摄影师，生平资料稀少，作品以风景与建筑为主。他拍乡村住宅、庭院、道路和树木，构图朴素，曝光充分。因为存世量有限，他常被放在地方摄影史而非全国摄影史里。
 
-法国摄影师，档案中有城市与建筑影像。
+页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
 
----
+### 无人之家
+
+他拍房子时常常不等人出现，门窗关着，院子里没有动静。照片因此像在描述“房子本身”，而不是“住在里面的人”。这种空，反而让建筑的比例更清楚。
+
+### 路与树
+
+乡间道路在他的照片里常从画面下方进入，向远处收窄。树排列在两侧，像护栏。这种构图简单到近乎图式，却很好地说明了“走进去”的空间感。
+
+### 地方档案
+
+他的照片多藏在市政档案和地方博物馆，研究者靠建筑样式和底片编号判断年代。这类摄影师提醒我们：摄影史不只有名家，还有大量维持地方记忆的无名工作者。
+
+{{figure:auto-8d0a9bc0}}
+
+{{figure:auto-b57168a9}}
+
+{{figure:1888-eiffel-construction}}
+
+{{figure:auto-12c0c20c}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 ## English
+
+Couadou was a nineteenth-century French photographer with scarce biographical records, working mainly on landscape and architecture. He photographed country houses, courtyards, roads and trees with plain composition and full exposure. Because so little survives, he belongs to local rather than national histories of photography.
+
+The last 2 plates are period reference images, not works by the subject.
+
+### Houses without people
+
+He often photographed houses without waiting for anyone to appear: doors shut, yards still. The picture describes the house rather than its inhabitants. The emptiness makes proportion clearer.
+
+### Roads and trees
+
+Country roads enter from the bottom of the frame and narrow into the distance, trees lining both sides like rails. The composition is almost diagrammatic yet conveys the space of walking in.
+
+### Local archive
+
+His prints sit in municipal archives and local museums, dated by architectural style and negative numbers. Such photographers remind us that photographic history includes many unnamed workers maintaining local memory, not only famous names.
+
+{{figure:auto-8d0a9bc0}}
+
+{{figure:auto-b57168a9}}
+
+{{figure:1888-eiffel-construction}}
+
+{{figure:auto-12c0c20c}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

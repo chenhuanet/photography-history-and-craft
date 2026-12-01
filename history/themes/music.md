@@ -1,0 +1,138 @@
+---
+id: music
+collection: themes
+site: photo
+tier: B
+title_zh: 音乐
+title_en: Music
+dek_zh: 照片拍不到声音，只能拍声音的现场：乐器、姿势、听众的脸。
+dek_en: 'A photograph cannot hold sound, only its setting: instruments, posture and the faces of listeners.'
+years_zh: 1860–2000
+years_en: 1860–2000
+difficulty: 入门
+hero: cle-591567ae
+hero_caption_zh: 作者不详，“The Music Teacher's Wife”，c. 1850s，克利夫兰艺术博物馆。
+hero_caption_en: 作者不详, The Music Teacher's Wife, c. 1850s, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/music.json
+figures:
+- id: cle-591567ae
+  kind: record
+  record: cle-591567ae
+  caption_zh: 作者不详，“The Music Teacher's Wife”，c. 1850s，克利夫兰艺术博物馆。
+  caption_en: 作者不详, The Music Teacher's Wife, c. 1850s, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-7da080e0
+  kind: record
+  record: cle-7da080e0
+  caption_zh: 作者不详，“The Music Teacher and His Wife”，c. 1850s，克利夫兰艺术博物馆。
+  caption_en: 作者不详, The Music Teacher and His Wife, c. 1850s, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-eefd596a
+  kind: record
+  record: cle-eefd596a
+  caption_zh: 作者不详，“The Music Teacher”，c. 1850s，克利夫兰艺术博物馆。
+  caption_en: 作者不详, The Music Teacher, c. 1850s, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-fe0afa4f
+  kind: record
+  record: cle-fe0afa4f
+  caption_zh: Ludovico Wolfgang Hart，“Arab Musicians”，1864，克利夫兰艺术博物馆。
+  caption_en: Ludovico Wolfgang Hart, Arab Musicians, 1864, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-1d2f28ec
+  kind: record
+  record: auto-1d2f28ec
+  caption_zh: Rijksmuseum，“Blinde vrouwelijke straatmuzikant A Blind Street Musician”，1895，维基共享资源。
+  caption_en: Rijksmuseum, Blinde vrouwelijke straatmuzikant A Blind Street Musician, 1895, Wikimedia Commons.
+  credit: 维基共享资源 · CC0
+key_facts:
+- zh: 音乐影像多为演出前后的合影
+  en: Music images are mostly taken before or after performance
+- zh: 乐器与服装是判断年代与流派的关键
+  en: Instruments and dress are keys to dating and genre
+- zh: 录音工业兴起后，照片开始参与唱片宣传
+  en: With the recording industry, photographs began selling records
+sources:
+- title: 馆藏对象页：The Music Teacher's Wife
+  url: https://www.clevelandart.org/art/2002.37.b
+- title: 馆藏对象页：The Music Teacher and His Wife
+  url: https://www.clevelandart.org/art/2002.37
+- title: 馆藏对象页：The Music Teacher
+  url: https://www.clevelandart.org/art/2002.37.a
+related:
+- type: themes
+  id: childhood
+  title: 童年
+- type: themes
+  id: city
+  title: 城市
+- type: themes
+  id: consumption
+  title: 消费
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: themes
+  id: disaster
+  title: 灾难
+- type: themes
+  id: empire
+  title: 帝国
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+乐队、合唱团、独奏者、街头艺人，在照片里留下的都是“准备”或“结束”的时刻。真正演奏中的照片要等闪光灯和快片。于是音乐影像长期偏向两类：正式的团体照，和演出后的合影。
+
+### 乐器
+
+钢琴、提琴、铜管、手鼓，乐器的形制变化很慢，因此特别好用来断代。照片里乐器摆在哪里、谁来拿，也在说明等级：独奏者坐中间，伴奏在后面。
+
+### 演出
+
+闪光灯出现后，演出中的照片才成为可能，但闪光会打断表演。于是摄影师要在“拍到”和“不打扰”之间选。今天的演出照仍然带着这个矛盾。
+
+### 唱片
+
+20 世纪，唱片公司用照片塑造歌手形象：姿势、光线、背景都经过设计。音乐摄影因此从记录转向品牌，封面成了比现场更重要的画面。
+
+{{figure:cle-7da080e0}}
+
+{{figure:cle-eefd596a}}
+
+{{figure:cle-fe0afa4f}}
+
+{{figure:auto-1d2f28ec}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
+
+## English
+
+Bands, choirs, soloists and street musicians appear mostly in moments of preparation or aftermath. Photographs during performance waited for flash and fast film. Music images therefore long split into two kinds: formal group portraits and post-concert gatherings.
+
+### Instruments
+
+Pianos, strings, brass and drums change shape slowly and are therefore excellent for dating. Where an instrument is placed and who holds it also states rank: the soloist at the centre, accompaniment behind.
+
+### Performance
+
+Flash made performance photographs possible, but flash interrupts. Photographers must choose between getting the picture and not disturbing. Concert photography still carries that contradiction.
+
+### Records
+
+In the twentieth century record companies used photographs to build performers' images: pose, light and background designed. Music photography shifted from record to branding, and the cover became more important than the stage.
+
+{{figure:cle-7da080e0}}
+
+{{figure:cle-eefd596a}}
+
+{{figure:cle-fe0afa4f}}
+
+{{figure:auto-1d2f28ec}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

@@ -1,20 +1,172 @@
 ---
 id: felice-beato
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Felice A. Beato
-name_zh: 费利切·贝亚托
-years: 1832–1909
-country_zh: 英国/意大利
-country_en: Britain/Italy
+site: photo
+tier: B
+title_zh: 费利切·贝亚托
+title_en: Felice Beato
+dek_zh: 他跟着军队拍战争，也开照相馆拍横滨的艺妓与商人：同一个人，两种镜头。
+dek_en: 'He followed armies to photograph war and kept a studio in Yokohama portraying geisha and merchants: one man, two
+  lenses.'
+years_zh: 1832–1909
+years_en: 1832–1909
+difficulty: 入门
+hero: cle-a93187a0
+hero_caption_zh: Felice A. Beato，“Small Mosque in the Kaiserbagh”，1858，克利夫兰艺术博物馆。
+hero_caption_en: Felice A. Beato, Small Mosque in the Kaiserbagh, 1858, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/felice-beato.json
+figures:
+- id: cle-a93187a0
+  kind: record
+  record: cle-a93187a0
+  caption_zh: Felice A. Beato，“Small Mosque in the Kaiserbagh”，1858，克利夫兰艺术博物馆。
+  caption_en: Felice A. Beato, Small Mosque in the Kaiserbagh, 1858, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-08d1f669
+  kind: record
+  record: cle-08d1f669
+  caption_zh: Felice A. Beato，“View of the Gardens and Bhuddist [sic] Temple of Pekin”，October 29, 1860，克利夫兰艺术博物馆。
+  caption_en: Felice A. Beato, View of the Gardens and Bhuddist [sic] Temple of Pekin, October 29, 1860, Cleveland Museum
+    of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-2fc7fb34
+  kind: record
+  record: cle-2fc7fb34
+  caption_zh: Felice A. Beato，“Streets and Shops in the Tartar city of Pekin”，October 1860，克利夫兰艺术博物馆。
+  caption_en: Felice A. Beato, Streets and Shops in the Tartar city of Pekin, October 1860, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-35bbc577
+  kind: record
+  record: cle-35bbc577
+  caption_zh: Antonio Beato，“Temple of Ramesses II, Abu Simbel”，c. 1860s，克利夫兰艺术博物馆。
+  caption_en: Antonio Beato, Temple of Ramesses II, Abu Simbel, c. 1860s, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-6e011626
+  kind: record
+  record: cle-6e011626
+  caption_zh: Felice A. Beato，“North and East Corner of the Wall of Pekin”，1860，克利夫兰艺术博物馆。
+  caption_en: Felice A. Beato, North and East Corner of the Wall of Pekin, 1860, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-fb1963e9
+  kind: record
+  record: cle-fb1963e9
+  caption_zh: Felice A. Beato，“Top of the Wall from Anting Gate, Pekin, taken possession by English and French Troops, October
+    21”，1860，克利夫兰艺术博物馆。
+  caption_en: Felice A. Beato, Top of the Wall from Anting Gate, Pekin, taken possession by English and French Troops, October
+    21, 1860, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-67f9ec22
+  kind: record
+  record: auto-67f9ec22
+  caption_zh: Cecil Beaton，“THE LONDON BLITZ, 1940 HU112280”，1939，维基共享资源。
+  caption_en: Cecil Beaton, THE LONDON BLITZ, 1940 HU112280, 1939, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-7f45ffe9
+  kind: record
+  record: auto-7f45ffe9
+  caption_zh: Cecil Beaton，“The London Blitz, 1940 MH26395 2”，1940，维基共享资源。
+  caption_en: Cecil Beaton, The London Blitz, 1940 MH26395 2, 1940, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1832 年生于意大利，后入英国籍
+  en: Born in Italy in 1832; later a British subject
+- zh: 拍摄克里米亚、印度、中国与日本
+  en: Photographed in the Crimea, India, China and Japan
+- zh: 在横滨经营照相馆并出版图册
+  en: Ran a Yokohama studio and published albums
+sources:
+- title: 馆藏对象页：Small Mosque in the Kaiserbagh
+  url: https://www.clevelandart.org/art/2019.170.16
+- title: 馆藏对象页：View of the Gardens and Bhuddist [sic] Temple of Pekin
+  url: https://www.clevelandart.org/art/2026.58
+- title: 馆藏对象页：Streets and Shops in the Tartar city of Pekin
+  url: https://www.clevelandart.org/art/2026.60
+related:
+- type: photographers
+  id: william-saunders
+  title: 威廉·桑德斯
+- type: photographers
+  id: eadweard-muybridge
+  title: 埃德沃德·迈布里奇
+- type: photographers
+  id: samuel-bourne
+  title: 塞缪尔·伯恩
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: photographers
+  id: william-pryor-floyd
+  title: 威廉·普赖尔·弗洛伊德
+- type: photographers
+  id: etienne-carjat
+  title: 艾蒂安·卡尔雅
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+贝亚托生于意大利，后入英国籍，是19世纪最著名的战争摄影师之一。他拍过克里米亚、印度、中国和日本，也在横滨经营照相馆，为游客和侨民拍肖像、手工艺和风景。他的战争照片常被认为有摆布成分，但构图和现场感极强。
 
-克里米亚、印度和中国战争的摄影家，也拍摄日本风景与类型。
+### 战争现场
 
----
+他拍城堡被攻陷后的空地、散落的武器和远处的尸体。有时为了构图会移动遗物。这让照片既像记录又像舞台，也提醒我们：早期战争摄影没有“纯客观”这回事。
+
+### 横滨照相馆
+
+在日本，他给艺妓、商人和工匠拍肖像，背景和服装都经过安排，颜色用手工上色。这些照片面向外国买家，带着明显的异国想象，也保存了服饰与手艺的细节。
+
+### 上色与图册
+
+他的图册常按地区编排，照片贴在手写说明旁，卖给旅行者和收藏者。手工上色让照片更像纪念品，也模糊了“记录”和“商品”的界线。
+
+{{figure:cle-08d1f669}}
+
+{{figure:cle-2fc7fb34}}
+
+{{figure:cle-35bbc577}}
+
+{{figure:cle-6e011626}}
+
+{{figure:cle-fb1963e9}}
+
+{{figure:auto-67f9ec22}}
+
+{{figure:auto-7f45ffe9}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 ## English
+
+Born in Italy and later a British subject, Beato was among the best-known war photographers of the nineteenth century. He worked in the Crimea, India, China and Japan, and ran a studio in Yokohama making portraits, craft studies and views for travellers and expatriates. His war pictures are often said to involve arrangement, yet their composition and sense of place are powerful.
+
+### The war scene
+
+He photographed the empty ground after a fortress fell, scattered weapons and bodies in the distance. Objects were sometimes moved for composition. The pictures are record and stage at once, a reminder that early war photography had no purely objective mode.
+
+### The Yokohama studio
+
+In Japan he portrayed geisha, merchants and craftsmen with arranged backgrounds and costumes, coloured by hand. Made for foreign buyers, the images carry an obvious exotic imagination while preserving details of dress and craft.
+
+### Colour and albums
+
+His albums were arranged by region, photographs mounted beside handwritten captions and sold to travellers and collectors. Hand colouring made them more like souvenirs and blurred the line between record and commodity.
+
+{{figure:cle-08d1f669}}
+
+{{figure:cle-2fc7fb34}}
+
+{{figure:cle-35bbc577}}
+
+{{figure:cle-6e011626}}
+
+{{figure:cle-fb1963e9}}
+
+{{figure:auto-67f9ec22}}
+
+{{figure:auto-7f45ffe9}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

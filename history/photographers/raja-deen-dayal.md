@@ -1,20 +1,174 @@
 ---
 id: raja-deen-dayal
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Raja Deen Dayal
-name_zh: 拉贾·迪恩·达亚尔
-years: 1844–1905
-country_zh: 印度
-country_en: India
+site: photo
+tier: B
+title_zh: 拉贾·迪恩·达亚尔
+title_en: Raja Deen Dayal
+dek_zh: 他是印度宫廷摄影师，拍王公、铁路、饥荒和猎虎：一个人的镜头里有一整个体制。
+dek_en: 'He was a court photographer in India, recording princes, railways, famine and tiger hunts: one lens holding an entire
+  order.'
+years_zh: 1844–1905
+years_en: 1844–1905
+difficulty: 入门
+hero: cle-01811dbc
+hero_caption_zh: Raja Deen Dayal，“Captain Bailward's horse, Jhansi (verso, right)”，c. 1882–87，克利夫兰艺术博物馆。
+hero_caption_en: Raja Deen Dayal, Captain Bailward's horse, Jhansi (verso, right), c. 1882–87, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/raja-deen-dayal.json
+figures:
+- id: cle-01811dbc
+  kind: record
+  record: cle-01811dbc
+  caption_zh: Raja Deen Dayal，“Captain Bailward's horse, Jhansi (verso, right)”，c. 1882–87，克利夫兰艺术博物馆。
+  caption_en: Raja Deen Dayal, Captain Bailward's horse, Jhansi (verso, right), c. 1882–87, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-054846d2
+  kind: record
+  record: cle-054846d2
+  caption_zh: Raja Deen Dayal，“Maharaja of Scindia, nobles, and high officials, Gwalior”，c. 1882–87，克利夫兰艺术博物馆。
+  caption_en: Raja Deen Dayal, Maharaja of Scindia, nobles, and high officials, Gwalior, c. 1882–87, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-05ef7aa3
+  kind: record
+  record: cle-05ef7aa3
+  caption_zh: Raja Deen Dayal，“Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at Bishop
+    Cotton School, Shimla (verso)”，c. 1882–87，克利夫兰艺术博物馆。
+  caption_en: Raja Deen Dayal, Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at Bishop
+    Cotton School, Shimla (verso), c. 1882–87, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-0bd5785a
+  kind: record
+  record: cle-0bd5785a
+  caption_zh: Raja Deen Dayal，“Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom)”，c. 1882–87，克利夫兰艺术博物馆。
+  caption_en: Raja Deen Dayal, Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom), c. 1882–87, Cleveland Museum
+    of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-0fa22d49
+  kind: record
+  record: cle-0fa22d49
+  caption_zh: Raja Deen Dayal，“Col. Carpendale and family, Neemuch (recto, bottom)”，c. 1882–87，克利夫兰艺术博物馆。
+  caption_en: Raja Deen Dayal, Col. Carpendale and family, Neemuch (recto, bottom), c. 1882–87, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-135636fd
+  kind: record
+  record: cle-135636fd
+  caption_zh: Raja Deen Dayal，“Lord William Beresford's horses”，c. 1882–87，克利夫兰艺术博物馆。
+  caption_en: Raja Deen Dayal, Lord William Beresford's horses, c. 1882–87, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-163871ff
+  kind: record
+  record: cle-163871ff
+  caption_zh: Raja Deen Dayal，“Mr. Robert Holtz and family (verso)”，c. 1882–87，克利夫兰艺术博物馆。
+  caption_en: Raja Deen Dayal, Mr. Robert Holtz and family (verso), c. 1882–87, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-17cdb015
+  kind: record
+  record: cle-17cdb015
+  caption_zh: 'Raja Deen Dayal，“Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Woman on horse
+    (verso, right)”，c. 1882–87，克利夫兰艺术博物馆。'
+  caption_en: 'Raja Deen Dayal, Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Woman on horse
+    (verso, right), c. 1882–87, Cleveland Museum of Art.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 1844 年生于印度
+  en: Born in India in 1844
+- zh: 曾任公共工程部门绘图员
+  en: Worked as a draughtsman in the public works department
+- zh: 在海得拉巴经营照相馆并服务宫廷
+  en: Ran a Hyderabad studio and worked for princely courts
+sources:
+- title: 馆藏对象页：Captain Bailward's horse, Jhansi (verso, right)
+  url: https://www.clevelandart.org/art/2023.121.13.3
+- title: 馆藏对象页：Maharaja of Scindia, nobles, and high officials, Gwalior
+  url: https://www.clevelandart.org/art/2023.121.18
+- title: 馆藏对象页：Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at B…
+  url: https://www.clevelandart.org/art/2023.121.24
+related:
+- type: photographers
+  id: john-burke
+  title: 约翰·伯克
+- type: photographers
+  id: louis-rousselet
+  title: 路易·鲁斯莱
+- type: photographers
+  id: thomas-child
+  title: 托马斯·奇尔德
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: photographers
+  id: claude-monet
+  title: 莫奈与摄影
+- type: photographers
+  id: lai-fong
+  title: 赖阿芳（阿芳照相馆）
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+达亚尔是19世纪印度最重要的摄影师之一，曾在公共工程部门任绘图员，后专职摄影。他为大君、英国官员和土邦宫廷工作，拍肖像、建筑、铁路工程和仪式，1880 年代在海得拉巴开设照相馆。
 
-印度宫廷与建筑摄影家，长期在海得拉巴土邦工作，拍摄宫殿、仪式和城市。
+### 宫廷肖像
 
----
+他拍王公时，人物坐在正中，服饰、珠宝和武器都被仔细照亮。照片既是个人的像，也是权力的说明书。与欧洲肖像相比，背景更满，装饰更多，正面感更强。
+
+### 工程与铁路
+
+他拍桥梁、铁轨、隧道和水利工程，画面整洁，人物被安排在比例位置。这类照片服务于殖民行政，也记录了技术如何改变地貌。
+
+### 饥荒
+
+1890 年代他受命拍摄饥荒救济营地，照片里人排成队，领取粮食。这类影像今天读起来沉重：既是救援记录，也是行政证据。摄影师在其中只是执行者，但照片留下的东西超过任务本身。
+
+{{figure:cle-054846d2}}
+
+{{figure:cle-05ef7aa3}}
+
+{{figure:cle-0bd5785a}}
+
+{{figure:cle-0fa22d49}}
+
+{{figure:cle-135636fd}}
+
+{{figure:cle-163871ff}}
+
+{{figure:cle-17cdb015}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 ## English
+
+Deen Dayal was among the most important nineteenth-century Indian photographers. He trained as a draughtsman in the public works department before working full time in photography. He served princes, British officials and princely courts, photographing portraits, architecture, railways and ceremonies, and opened a studio in Hyderabad in the 1880s.
+
+### Court portraits
+
+In princely portraits the sitter occupies the centre, with dress, jewels and weapons carefully lit. The image is a person and an instruction manual for power. Compared with European portraits, the background is fuller, ornament heavier, frontality stronger.
+
+### Works and railways
+
+He photographed bridges, rails, tunnels and irrigation works, cleanly framed with figures placed for scale. Such pictures served colonial administration and recorded how technology altered terrain.
+
+### Famine
+
+In the 1890s he was commissioned to photograph famine relief camps, where people queued for grain. The images read heavily today: record of relief and administrative evidence at once. The photographer was an executor, yet the pictures outlast the assignment.
+
+{{figure:cle-054846d2}}
+
+{{figure:cle-05ef7aa3}}
+
+{{figure:cle-0bd5785a}}
+
+{{figure:cle-0fa22d49}}
+
+{{figure:cle-135636fd}}
+
+{{figure:cle-163871ff}}
+
+{{figure:cle-17cdb015}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

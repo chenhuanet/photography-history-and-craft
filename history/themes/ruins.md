@@ -1,0 +1,145 @@
+---
+id: ruins
+collection: themes
+site: photo
+tier: B
+title_zh: 废墟
+title_en: Ruins
+dek_zh: 废墟是摄影最早的主题之一：它不动、有细节、还能证明时间。
+dek_en: 'Ruins were among photography''s earliest subjects: still, detailed and able to prove time.'
+years_zh: 1840–2000
+years_en: 1840–2000
+difficulty: 入门
+hero: cle-30d7dd5e
+hero_caption_zh: Samuel Bourne，“Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi”，1863–70，克利夫兰艺术博物馆。
+hero_caption_en: Samuel Bourne, Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi, 1863–70, Cleveland Museum
+  of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/ruins.json
+figures:
+- id: cle-30d7dd5e
+  kind: record
+  record: cle-30d7dd5e
+  caption_zh: Samuel Bourne，“Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi, 1863–70, Cleveland Museum of
+    Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-3f249e7b
+  kind: record
+  record: cle-3f249e7b
+  caption_zh: Samuel Bourne，“Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old Delhi”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old Delhi, 1863–70, Cleveland
+    Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-abb007c1
+  kind: record
+  record: cle-abb007c1
+  caption_zh: Samuel Bourne，“Delhi. Tomb of the Emperor Shums ooo deen Allomsh, Builder of the Kootub Minar in the Ruins of
+    Old Delhi”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, Delhi. Tomb of the Emperor Shums ooo deen Allomsh, Builder of the Kootub Minar in the Ruins of
+    Old Delhi, 1863–70, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-0fd59fdf
+  kind: record
+  record: auto-0fd59fdf
+  caption_zh: The H.C. White Company，“Market Street, San Francisco, in ruins”，1906，维基共享资源。
+  caption_en: The H.C. White Company, Market Street, San Francisco, in ruins, 1906, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-233d450c
+  kind: record
+  record: auto-233d450c
+  caption_zh: Miscellaneous Items in High Demand, PPOC, Library of Congress，“Ruins of earthquake and fire, San Francisco,
+    Calif. 1906”，1906，维基共享资源。
+  caption_en: Miscellaneous Items in High Demand, PPOC, Library of Congress, Ruins of earthquake and fire, San Francisco,
+    Calif. 1906, 1906, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 废墟是早期摄影的常见题材
+  en: Ruins were a common early photographic subject
+- zh: 废墟照片同时服务于考古、旅游与民族叙事
+  en: Ruin photographs served archaeology, tourism and national narrative
+- zh: 拍摄角度决定了废墟被读成“衰败”还是“证据”
+  en: Angle decides whether ruins read as decay or as evidence
+sources:
+- title: 馆藏对象页：Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi
+  url: https://www.clevelandart.org/art/2024.5.31
+- title: 馆藏对象页：Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old Delhi
+  url: https://www.clevelandart.org/art/2024.5.32
+- title: 馆藏对象页：Delhi. Tomb of the Emperor Shums ooo deen Allomsh, Builder of the Kootub Minar in the Rui…
+  url: https://www.clevelandart.org/art/2024.5.33
+related:
+- type: themes
+  id: childhood
+  title: 童年
+- type: themes
+  id: city
+  title: 城市
+- type: themes
+  id: consumption
+  title: 消费
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: themes
+  id: disaster
+  title: 灾难
+- type: themes
+  id: empire
+  title: 帝国
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+倒塌的墙、空掉的宫殿、被烧过的街，是 19 世纪摄影师最爱拍的东西。废墟同时满足三种需求：证明历史、展示技术进步、给远方的读者看“这里曾经很辉煌”。它也是最早被拍坏的主题——太多照片只赞美衰败。
+
+### 不动的对象
+
+早期曝光要几十秒，人和动物会糊，建筑不会。废墟因此成了理想对象：它本来就静止，细节又多，适合长曝光。技术条件直接塑造了题材。
+
+### 考古与旅游
+
+考古队需要记录发掘前后的状态，游客想带走一张“古代”。同一处遗址因此有两种拍法：一种带标尺和编号，一种带前景的树和夕阳。两种照片今天都能用，但用途完全不同。
+
+### 谁在衰败
+
+废墟照片常把“衰败”写成自然过程，回避了战争、拆迁和贫困。看这类影像，要先问：这里为什么空了？谁决定不再修？照片给出的答案往往比现实温和。
+
+{{figure:cle-3f249e7b}}
+
+{{figure:cle-abb007c1}}
+
+{{figure:auto-0fd59fdf}}
+
+{{figure:auto-233d450c}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
+
+## English
+
+Fallen walls, empty palaces and burnt streets were favourites in the nineteenth century. Ruins satisfied three needs at once: proving history, displaying technical skill and showing distant readers that something had once been splendid. They were also the first over-photographed subject; too many pictures merely admire decay.
+
+### A subject that holds still
+
+Early exposures ran to tens of seconds; people and animals blurred, buildings did not. Ruins were ideal: already still, rich in detail and suited to long exposure. Technique shaped subject matter directly.
+
+### Archaeology and tourism
+
+Excavations needed before-and-after records; tourists wanted a piece of antiquity. The same site was therefore shot two ways: with scales and numbers, or with a foreground tree and sunset. Both are useful today, for entirely different purposes.
+
+### Whose decay
+
+Ruin photographs often present decay as natural, avoiding war, clearance and poverty. Ask first why the place emptied and who decided not to repair it. The picture's answer is usually gentler than the reality.
+
+{{figure:cle-3f249e7b}}
+
+{{figure:cle-abb007c1}}
+
+{{figure:auto-0fd59fdf}}
+
+{{figure:auto-233d450c}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

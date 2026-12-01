@@ -1,20 +1,169 @@
 ---
 id: arthur-rothstein
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Arthur Rothstein
-name_zh: 阿瑟·罗思坦
-years: 1915–1985
-country_zh: 美国
-country_en: United States
+site: photo
+tier: B
+title_zh: 阿瑟·罗思坦
+title_en: Arthur Rothstein
+dek_zh: 他拍干旱、沙尘和失业家庭，也拍过一张被指责“摆拍”的牛头骨照片。
+dek_en: He photographed drought, dust and displaced families, and made a skull picture that critics accused him of staging.
+years_zh: 1915–1985
+years_en: 1915–1985
+difficulty: 入门
+hero: auto-13ff8082
+hero_caption_zh: Arthur Rothstein，“Heavy black clouds of dust rising over”，1936，维基共享资源。
+hero_caption_en: Arthur Rothstein, Heavy black clouds of dust rising over, 1936, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/arthur-rothstein.json
+figures:
+- id: auto-13ff8082
+  kind: record
+  record: auto-13ff8082
+  caption_zh: Arthur Rothstein，“Heavy black clouds of dust rising over”，1936，维基共享资源。
+  caption_en: Arthur Rothstein, Heavy black clouds of dust rising over, 1936, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-1c8b5c60
+  kind: record
+  record: auto-1c8b5c60
+  caption_zh: Arthur Rothstein，“Oklahoman boy during the Dust Bowl era”，1936，维基共享资源。
+  caption_en: Arthur Rothstein, Oklahoman boy during the Dust Bowl era, 1936, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-51212dc0
+  kind: record
+  record: auto-51212dc0
+  caption_zh: Arthur Rothstein，“Son of farmer in dust bowl area, Cimarron County, Oklahoma, 8b38282”，1936，维基共享资源。
+  caption_en: Arthur Rothstein, Son of farmer in dust bowl area, Cimarron County, Oklahoma, 8b38282, 1936, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-5a69c32f
+  kind: record
+  record: auto-5a69c32f
+  caption_zh: Arthur Rothstein，“Dust bowl, Texas Panhandle, TX fsa.8b27276 edit”，1936，维基共享资源。
+  caption_en: Arthur Rothstein, Dust bowl, Texas Panhandle, TX fsa.8b27276 edit, 1936, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-62bc4676
+  kind: record
+  record: auto-62bc4676
+  caption_zh: Arthur Rothstein，“Dust Bowl winds pile up against barn in Kansas”，1936，维基共享资源。
+  caption_en: Arthur Rothstein, Dust Bowl winds pile up against barn in Kansas, 1936, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-83d17332
+  kind: record
+  record: auto-83d17332
+  caption_zh: Arthur Rothstein，“Dust storm, Amarillo, Texas, 8b27554a (retouched)(2)”，1936，维基共享资源。
+  caption_en: Arthur Rothstein, Dust storm, Amarillo, Texas, 8b27554a (retouched)(2), 1936, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-c448c198
+  kind: record
+  record: auto-c448c198
+  caption_zh: Arthur Rothstein，“Farmer walking in dust storm Cimarron County Oklahoma2”，1936，维基共享资源。
+  caption_en: Arthur Rothstein, Farmer walking in dust storm Cimarron County Oklahoma2, 1936, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-fb033607
+  kind: record
+  record: auto-fb033607
+  caption_zh: Arthur Rothstein，“Son of farmer in dust bowl area, Cimarron County, Oklahoma, 8b38282, original”，1936，维基共享资源。
+  caption_en: Arthur Rothstein, Son of farmer in dust bowl area, Cimarron County, Oklahoma, 8b38282, original, 1936, Wikimedia
+    Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1915 年生于纽约
+  en: Born in New York in 1915
+- zh: 1935 年加入 FSA 摄影项目
+  en: Joined the Farm Security Administration photography project in 1935
+- zh: 1936 年拍摄德州潘汉德尔沙尘暴
+  en: Photographed the Texas Panhandle dust storms in 1936
+sources:
+- title: 馆藏对象页：Heavy black clouds of dust rising over
+  url: https://commons.wikimedia.org/wiki/File:Heavy_black_clouds_of_dust_rising_over_the_Texas_Panhandle,_Texas.jpg
+- title: 馆藏对象页：Oklahoman boy during the Dust Bowl era
+  url: https://commons.wikimedia.org/wiki/File:Oklahoman_boy_during_the_Dust_Bowl_era.jpg
+- title: 馆藏对象页：Son of farmer in dust bowl area, Cimarron County, Oklahoma, 8b38282
+  url: https://commons.wikimedia.org/wiki/File:Son_of_farmer_in_dust_bowl_area,_Cimarron_County,_Oklahoma,_8b38282.jpg
+related:
+- type: photographers
+  id: yamahata-yosuke
+  title: 山端祥介
+- type: photographers
+  id: horacio-coppola
+  title: 奥拉西奥·科波拉
+- type: photographers
+  id: cecil-beaton
+  title: 塞西尔·比顿
+- type: photographers
+  id: ansel-adams
+  title: 安塞尔·亚当斯
+- type: photographers
+  id: dorothea-lange
+  title: 多萝西娅·兰格
+- type: photographers
+  id: frank-hurley
+  title: 弗兰克·赫尔利
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+罗思坦是农业安全局（FSA）摄影项目最年轻的成员之一。1936 年他被派到美国中西部，记录沙尘暴和佃农的生活。他的照片讲究构图，人物站得稳，光线清楚，这既是优点也是麻烦：越像“好照片”，越容易被质疑是在替政府做宣传。
 
-美国农业安全局（FSA）摄影家，拍摄沙尘暴、农民和乡村贫困。
+### 沙尘暴
 
----
+他最有名的照片里，黑云压到地面，栅栏只剩一条线。那不是“风景”，而是正在失去土地的人看到的天气。罗思坦善于把环境拍成一个动作：风在推，土在走，房子快撑不住。看这类照片，先看比例——人有多小，天有多大。
+
+### 牛头骨与摆拍争议
+
+他曾把一只牛头骨移到干裂的地上拍照，后来被报纸指责伪造灾情。争论的关键不在骨头真假，而在“代表性”：一张照片能否代表一片地区？摄影记者后来学会在说明里交代拍摄方法，这次争议是早期最清楚的教训之一。
+
+### 从政府到杂志
+
+离开 FSA 后，他在军队、杂志和大学之间工作，拍过工业、航空和城市。风格变得更规整，少了早期那种尘土味。这也说明一个事实：纪实摄影的样子，很大程度上由委托方决定——谁出钱，照片就朝谁需要的方向站。
+
+{{figure:auto-1c8b5c60}}
+
+{{figure:auto-51212dc0}}
+
+{{figure:auto-5a69c32f}}
+
+{{figure:auto-62bc4676}}
+
+{{figure:auto-83d17332}}
+
+{{figure:auto-c448c198}}
+
+{{figure:auto-fb033607}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 ## English
+
+Rothstein was one of the youngest photographers in the Farm Security Administration project. Sent to the Midwest in 1936 to record dust storms and tenant farmers, he made pictures with firm composition, steady subjects and clear light. That was both a strength and a problem: the more they looked like good photographs, the more easily they could be accused of advertising the government's case.
+
+### The dust bowl
+
+In his best-known pictures a black cloud reaches the ground and a fence is reduced to a line. This is not landscape but weather as seen by people losing their land. Rothstein framed environment as an action: wind pushing, soil moving, a house about to give way. Look first at proportion: how small the people are, how large the sky.
+
+### The skull and the staging dispute
+
+He once moved a cattle skull onto cracked earth to photograph it, and a newspaper later accused him of faking the drought. The issue was not whether the skull was real but whether one object could stand for a region. Photojournalists later learned to disclose method in captions; this dispute is one of the clearest early lessons.
+
+### From government to magazines
+
+After the FSA he worked for the army, magazines and universities, photographing industry, aviation and cities. His style became neater and lost some of the earlier dust. It also makes a plain fact visible: the look of documentary photography is shaped by whoever pays for it, and the pictures lean toward what that client needs.
+
+{{figure:auto-1c8b5c60}}
+
+{{figure:auto-51212dc0}}
+
+{{figure:auto-5a69c32f}}
+
+{{figure:auto-62bc4676}}
+
+{{figure:auto-83d17332}}
+
+{{figure:auto-c448c198}}
+
+{{figure:auto-fb033607}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

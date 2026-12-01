@@ -1,20 +1,143 @@
 ---
 id: maxime-du-camp
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Maxime Du Camp
-name_zh: 马克西姆·杜·康
-years: 1822–1894
-country_zh: 法国
-country_en: France
+site: photo
+tier: B
+title_zh: 马克西姆·杜·康
+title_en: Maxime Du Camp
+dek_zh: 他和福楼拜一起去埃及，回来出版图册，让“东方”第一次以照片的形式成书。
+dek_en: He went to Egypt with Flaubert and came back with an album that put the East into book form as photographs.
+years_zh: 1822–1894
+years_en: 1822–1894
+difficulty: 入门
+hero: cle-042f04df
+hero_caption_zh: Maxime Du Camp，“Vue générale prise à l'angle sud-ouest, Philoe”，1849–50，克利夫兰艺术博物馆。
+hero_caption_en: Maxime Du Camp, Vue générale prise à l'angle sud-ouest, Philoe, 1849–50, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/maxime-du-camp.json
+figures:
+- id: cle-042f04df
+  kind: record
+  record: cle-042f04df
+  caption_zh: Maxime Du Camp，“Vue générale prise à l'angle sud-ouest, Philoe”，1849–50，克利夫兰艺术博物馆。
+  caption_en: Maxime Du Camp, Vue générale prise à l'angle sud-ouest, Philoe, 1849–50, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-7cde50d0
+  kind: record
+  record: cle-7cde50d0
+  caption_zh: Maxime Du Camp，“Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel”，1850，克利夫兰艺术博物馆。
+  caption_en: Maxime Du Camp, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel, 1850, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-ede88dcd
+  kind: record
+  record: cle-ede88dcd
+  caption_zh: Maxime Du Camp，“Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie”，1850，克利夫兰艺术博物馆。
+  caption_en: Maxime Du Camp, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie, 1850, Cleveland Museum of
+    Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: ingres-antiochus-stratonice-1838
+  kind: record
+  record: ingres-antiochus-stratonice-1838
+  caption_zh: 让-奥古斯特-多米尼克·安格尔，《安条克与斯特拉托妮可》，c. 1838，克利夫兰艺术博物馆。
+  caption_en: 让-奥古斯特-多米尼克·安格尔, Antiochus and Stratonice, c. 1838, The Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: turner-fighting-temeraire-1839
+  kind: record
+  record: turner-fighting-temeraire-1839
+  caption_zh: 约瑟夫·马洛德·威廉·特纳，《被拖去解体的无畏号》，1839，伦敦·国家美术馆。
+  caption_en: 约瑟夫·马洛德·威廉·特纳, 1839, National Gallery, London.
+  credit: 伦敦·国家美术馆 · Public domain
+key_facts:
+- zh: 1822 年生于法国
+  en: Born in France in 1822
+- zh: 1849–1851 年与福楼拜同游埃及与近东
+  en: Travelled in Egypt and the Near East with Flaubert, 1849–51
+- zh: 出版以照片为主的旅行图册
+  en: Published a travel album illustrated mainly with photographs
+sources:
+- title: 馆藏对象页：Vue générale prise à l'angle sud-ouest, Philoe
+  url: https://www.clevelandart.org/art/2022.19
+- title: 馆藏对象页：Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel
+  url: https://www.clevelandart.org/art/1989.53
+- title: 馆藏对象页：Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie
+  url: https://www.clevelandart.org/art/2022.18
+related:
+- type: photographers
+  id: francis-frith
+  title: 弗朗西斯·弗里斯
+- type: photographers
+  id: linnaeus-tripe
+  title: 林奈乌斯·特里普
+- type: photographers
+  id: mathew-brady
+  title: 马修·布雷迪
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: photographers
+  id: bruno-braquehais
+  title: 布吕诺·布拉凯
+- type: photographers
+  id: gustave-le-gray
+  title: 古斯塔夫·勒·格雷
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+杜·康是法国作家、摄影家，1849 至 1851 年与作家福楼拜结伴游历埃及、努比亚和近东。他用纸负片拍神庙、金字塔和当地人物，回国后出版《埃及、努比亚、巴勒斯坦和叙利亚》图册，是最早以照片为主要内容的旅行出版物之一。
 
-埃及、努比亚和西亚远征摄影家，以盐纸印相记录遗址。
+页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
 
----
+### 同行者
+
+福楼拜在信里抱怨他拍照太慢，一天只能拍几张。但正是这种慢，让照片的构图稳定、比例准确。旅行写作和旅行摄影在这次同行中第一次紧密缠在一起。
+
+### 神庙的正面
+
+他多从正面拍神庙，让人站在门口作比例。照片的目的是“证明建筑存在且巨大”，而不是营造气氛。这种档案式的正面视角，后来被无数旅行摄影沿用。
+
+### 照片成书
+
+图册把照片贴在印刷页上，配文字说明，售价很高。它让读者不必到埃及，也能“逐页”看完。照片从此不只是单张物件，而是一种可以编排的叙事单位。
+
+{{figure:cle-7cde50d0}}
+
+{{figure:cle-ede88dcd}}
+
+{{figure:ingres-antiochus-stratonice-1838}}
+
+{{figure:turner-fighting-temeraire-1839}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 ## English
+
+Du Camp was a French writer and photographer. From 1849 to 1851 he travelled with Gustave Flaubert through Egypt, Nubia and the Near East, photographing temples, pyramids and people on paper negatives. He later published the album Egypte, Nubie, Palestine et Syrie, one of the earliest travel publications illustrated chiefly with photographs.
+
+The last 2 plates are period reference images, not works by the subject.
+
+### The companion
+
+Flaubert complained in letters that photographing was slow, only a few plates a day. That slowness produced steady composition and accurate proportion. Travel writing and travel photography became entangled on this trip as never before.
+
+### Temple fronts
+
+He mostly photographed temples frontally, placing a figure in the doorway for scale. The aim was to prove the building existed and was enormous, not to create atmosphere. Countless travel photographs later reused this archival frontality.
+
+### The photograph as book
+
+The album mounted photographs on printed pages with captions and sold at a high price. Readers could go through Egypt page by page without travelling. The photograph became a unit of narrative that could be arranged, not only a single object.
+
+{{figure:cle-7cde50d0}}
+
+{{figure:cle-ede88dcd}}
+
+{{figure:ingres-antiochus-stratonice-1838}}
+
+{{figure:turner-fighting-temeraire-1839}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

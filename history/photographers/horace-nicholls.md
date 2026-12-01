@@ -1,20 +1,142 @@
 ---
 id: horace-nicholls
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Horace Nicholls
-name_zh: 霍勒斯·尼科尔斯
-years: 1867–1941
-country_zh: 英国
-country_en: Britain
+site: photo
+tier: B
+title_zh: 霍勒斯·尼科尔斯
+title_en: Horace Nicholls
+dek_zh: 他拍一战英国的造船厂和女工，把“后方”拍成了另一种战场。
+dek_en: He photographed shipyards and women workers in wartime Britain, turning the home front into another kind of battlefield.
+years_zh: 1867–1941
+years_en: 1867–1941
+difficulty: 入门
+hero: auto-770ff3fb
+hero_caption_zh: Horace Nicholls，“The Shipbuilding Industry in Britain, 1914-1918 Q20115”，1914，维基共享资源。
+hero_caption_en: Horace Nicholls, The Shipbuilding Industry in Britain, 1914-1918 Q20115, 1914, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/horace-nicholls.json
+figures:
+- id: auto-770ff3fb
+  kind: record
+  record: auto-770ff3fb
+  caption_zh: Horace Nicholls，“The Shipbuilding Industry in Britain, 1914-1918 Q20115”，1914，维基共享资源。
+  caption_en: Horace Nicholls, The Shipbuilding Industry in Britain, 1914-1918 Q20115, 1914, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-7e278f92
+  kind: record
+  record: auto-7e278f92
+  caption_zh: Horace Nicholls，“The Shipbuilding Industry in Britain, 1914-1918 Q20116”，1914，维基共享资源。
+  caption_en: Horace Nicholls, The Shipbuilding Industry in Britain, 1914-1918 Q20116, 1914, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-912395b2
+  kind: record
+  record: auto-912395b2
+  caption_zh: Horace Nicholls，“The Shipbuilding Industry in Britain, 1914-1918 Q20118”，1914，维基共享资源。
+  caption_en: Horace Nicholls, The Shipbuilding Industry in Britain, 1914-1918 Q20118, 1914, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-bfef1847
+  kind: record
+  record: auto-bfef1847
+  caption_zh: Horace Nicholls，“The Shipbuilding Industry in Britain, 1914-1918 Q20117”，1914，维基共享资源。
+  caption_en: Horace Nicholls, The Shipbuilding Industry in Britain, 1914-1918 Q20117, 1914, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: cle-41548604
+  kind: record
+  record: cle-41548604
+  caption_zh: Clarence H. White，“The Peacock Feather”，c. 1902，克利夫兰艺术博物馆。
+  caption_en: Clarence H. White, The Peacock Feather, c. 1902, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 1867 年生于英国
+  en: Born in Britain in 1867
+- zh: 一战期间为政府拍摄工业与后方
+  en: Photographed industry and the home front for the government in the First World War
+- zh: 记录造船厂、军需与妇女劳动
+  en: Recorded shipyards, munitions work and women's labour
+sources:
+- title: 馆藏对象页：The Shipbuilding Industry in Britain, 1914-1918 Q20115
+  url: https://commons.wikimedia.org/wiki/File:The_Shipbuilding_Industry_in_Britain,_1914-1918_Q20115.jpg
+- title: 馆藏对象页：The Shipbuilding Industry in Britain, 1914-1918 Q20116
+  url: https://commons.wikimedia.org/wiki/File:The_Shipbuilding_Industry_in_Britain,_1914-1918_Q20116.jpg
+- title: 馆藏对象页：The Shipbuilding Industry in Britain, 1914-1918 Q20118
+  url: https://commons.wikimedia.org/wiki/File:The_Shipbuilding_Industry_in_Britain,_1914-1918_Q20118.jpg
+related:
+- type: photographers
+  id: arnold-genthe
+  title: 阿诺德·根特
+- type: photographers
+  id: sven-hellstrom
+  title: 斯文·赫定
+- type: photographers
+  id: herbert-ponting
+  title: 赫伯特·庞廷
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: photographers
+  id: clarence-h-white
+  title: 克拉伦斯·H·怀特
+- type: photographers
+  id: edvard-munch
+  title: 爱德华·蒙克
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+尼科尔斯是英国摄影师，早期拍肖像和新闻，一战期间为政府拍摄工业与后方。他记录造船、军需、医院和妇女劳动，照片用于展览和宣传。他也拍战后的失业与日常生活，语气比官方宣传更复杂。
 
-英国新闻与战争摄影家，记录第一次世界大战后的社会与工业。
+页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
 
----
+### 船厂
+
+他拍巨大的船体、脚手架和起重设备，人物常站在阴影里。画面强调工程的规模，也强调危险：铁板、绳索、没有护栏的高处。宣传与实况在同一条线上。
+
+### 女工
+
+战争把女性带进军工厂和船厂。他拍她们操作机器、搬运材料、在休息时抽烟。照片既证明“国家需要她们”，也暴露了临时性：战争结束，这些岗位很快被收回。
+
+### 战后
+
+1920 年代他拍失业者、街头小贩和退伍军人。风格比战时更松散，人物更靠近镜头。这时的照片不再需要说服谁，只需要留住日子。
+
+{{figure:auto-7e278f92}}
+
+{{figure:auto-912395b2}}
+
+{{figure:auto-bfef1847}}
+
+{{figure:cle-41548604}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 ## English
+
+A British photographer who began with portraits and news, Nicholls worked for the government during the First World War, photographing industry and the home front. He recorded shipbuilding, munitions, hospitals and women's labour; the pictures were used in exhibitions and propaganda. He also photographed postwar unemployment and daily life with a tone more complicated than official messaging.
+
+The last 1 plates are period reference images, not works by the subject.
+
+### The shipyard
+
+He photographed vast hulls, scaffolding and cranes, with workers often standing in shadow. The images stress the scale of the work and its danger: steel plates, ropes, unguarded heights. Propaganda and actuality run along the same line.
+
+### Women workers
+
+The war brought women into munitions plants and shipyards. He photographed them operating machines, carrying materials and smoking on breaks. The pictures prove that the nation needed them and expose the temporary arrangement: after the war the jobs were quickly taken back.
+
+### After the war
+
+In the 1920s he photographed the unemployed, street sellers and veterans. The style is looser than the wartime work and the people are closer to the lens. These pictures no longer need to persuade; they only need to keep the days.
+
+{{figure:auto-7e278f92}}
+
+{{figure:auto-912395b2}}
+
+{{figure:auto-bfef1847}}
+
+{{figure:cle-41548604}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

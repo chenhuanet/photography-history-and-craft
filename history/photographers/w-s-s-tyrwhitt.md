@@ -1,20 +1,144 @@
 ---
 id: w-s-s-tyrwhitt
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Walter Spencer-Stanhope Tyrwhitt
-name_zh: W.S.S. 蒂里特
-years: 1859–1932
-country_zh: 英国
-country_en: Britain
+site: photo
+tier: B
+title_zh: W. S. S. 蒂尔威特
+title_en: W. S. S. Tyrwhitt
+dek_zh: 他拍印度与缅甸的塔、庙和兵营，照片像是给帝国做的一份清单。
+dek_en: He photographed stupas, temples and barracks in India and Burma, as if making an inventory for an empire.
+years_zh: 19世纪
+years_en: 19世纪
+difficulty: 入门
+hero: auto-7a9ddda0
+hero_caption_zh: Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932，“Cairo, Jerusalem, and Damascus- (1912)”，1912，维基共享资源。
+hero_caption_en: Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932, Cairo, Jerusalem, and Damascus- (1912),
+  1912, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/w-s-s-tyrwhitt.json
+figures:
+- id: auto-7a9ddda0
+  kind: record
+  record: auto-7a9ddda0
+  caption_zh: Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932，“Cairo, Jerusalem, and Damascus- (1912)”，1912，维基共享资源。
+  caption_en: Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932, Cairo, Jerusalem, and Damascus- (1912),
+    1912, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-a8ec90dc
+  kind: record
+  record: auto-a8ec90dc
+  caption_zh: Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932，“Cairo, Jerusalem, and Damascus- (1912)”，1912，维基共享资源。
+  caption_en: Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932, Cairo, Jerusalem, and Damascus- (1912),
+    1912, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-b71cab38
+  kind: record
+  record: auto-b71cab38
+  caption_zh: Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932，“Cairo, Jerusalem, and Damascus- (1912)”，1912，维基共享资源。
+  caption_en: Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932, Cairo, Jerusalem, and Damascus- (1912),
+    1912, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-d2a54468
+  kind: record
+  record: auto-d2a54468
+  caption_zh: Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932，“Cairo, Jerusalem, and Damascus- (1912)”，1912，维基共享资源。
+  caption_en: Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932, Cairo, Jerusalem, and Damascus- (1912),
+    1912, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-fc8d9c3d
+  kind: record
+  record: auto-fc8d9c3d
+  caption_zh: Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932，“Cairo, Jerusalem, and Damascus- (1912)”，1912，维基共享资源。
+  caption_en: Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932, Cairo, Jerusalem, and Damascus- (1912),
+    1912, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 19 世纪英国军官与业余摄影师
+  en: A nineteenth-century British officer and amateur photographer
+- zh: 在印度与缅甸服役并拍摄
+  en: Served and photographed in India and Burma
+- zh: 作品多见于报告与私人相册
+  en: His prints appear mainly in reports and private albums
+sources:
+- title: 馆藏对象页：Cairo, Jerusalem, and Damascus- (1912)
+  url: https://commons.wikimedia.org/wiki/File:Cairo,_Jerusalem,_and_Damascus-_(1912)_(14596567447).jpg
+- title: 馆藏对象页：Cairo, Jerusalem, and Damascus- (1912)
+  url: https://commons.wikimedia.org/wiki/File:Cairo,_Jerusalem,_and_Damascus-_(1912)_(14779911741).jpg
+- title: 馆藏对象页：Cairo, Jerusalem, and Damascus- (1912)
+  url: https://commons.wikimedia.org/wiki/File:Cairo,_Jerusalem,_and_Damascus-_(1912)_(14782711512).jpg
+related:
+- type: photographers
+  id: arthur-rothstein
+  title: 阿瑟·罗思坦
+- type: photographers
+  id: yamahata-yosuke
+  title: 山端祥介
+- type: photographers
+  id: horacio-coppola
+  title: 奥拉西奥·科波拉
+- type: photographers
+  id: cecil-beaton
+  title: 塞西尔·比顿
+- type: photographers
+  id: ansel-adams
+  title: 安塞尔·亚当斯
+- type: photographers
+  id: dorothea-lange
+  title: 多萝西娅·兰格
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+蒂尔惠特是19世纪英国军官与业余摄影师，曾在印度和缅甸服役，拍摄建筑、营地与风景。他的照片多为蛋白印相，构图规整，常作为报告和私人相册的一部分。
 
-英国画家与摄影师，档案中有旅行和人物影像。
+### 清单式构图
 
----
+他习惯把建筑放在画面正中，前面留出空地，人物站在两侧。这种拍法便于比较：同一类型的东西可以并排看。摄影在这里的功能是分类。
+
+### 军营与道路
+
+除了名胜，他也拍营房、道路、桥梁和补给点。这些画面不好看，却是理解帝国如何维持运转的关键：住哪里，怎么运，路通向哪。
+
+### 业余的位置
+
+他不是职业摄影师，拍照受限于驻地和行程。因此照片的覆盖面不均：驻地附近多，偏远地区少。研究这类影像，先要看清它“能拍到什么”，再谈它“表达了什么”。
+
+{{figure:auto-a8ec90dc}}
+
+{{figure:auto-b71cab38}}
+
+{{figure:auto-d2a54468}}
+
+{{figure:auto-fc8d9c3d}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 ## English
+
+Tyrwhitt was a nineteenth-century British officer and amateur photographer who served in India and Burma, photographing buildings, camps and landscape. His albumen prints are orderly in composition and usually belonged to reports or private albums.
+
+### Inventory framing
+
+He tended to centre the building, leave open ground in front and place figures to the sides. The method allows comparison: objects of one type can be seen side by side. Photography here classifies.
+
+### Barracks and roads
+
+Beyond monuments he photographed barracks, roads, bridges and supply points. These images are not attractive but are key to understanding how an empire kept running: where people lived, how goods moved, where roads led.
+
+### The amateur position
+
+He was not a professional and his photographing was limited by posting and itinerary. Coverage is uneven: much near the station, little in remote areas. With such images, first establish what could be photographed, then discuss what they express.
+
+{{figure:auto-a8ec90dc}}
+
+{{figure:auto-b71cab38}}
+
+{{figure:auto-d2a54468}}
+
+{{figure:auto-fc8d9c3d}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

@@ -1,20 +1,146 @@
 ---
 id: kasai-torajiro
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Kasai Torajirō
-name_zh: 葛西虎二郎
-years: 19世纪
-country_zh: 日本
-country_en: Japan
+site: photo
+tier: B
+title_zh: 葛西虎二郎
+title_en: Kasai Torajirō
+dek_zh: 他拍过1900年前后的北京城，也拍过日本皇室的婚礼：两套照片，两种被观看的方式。
+dek_en: 'He photographed Beijing around 1900 and a Japanese imperial wedding: two sets of pictures, two ways of being looked
+  at.'
+years_zh: 19世纪
+years_en: 19世纪
+difficulty: 入门
+hero: auto-3f4d6a1b
+hero_caption_zh: Kasai Torajirō，“Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900”，1900，维基共享资源。
+hero_caption_en: Kasai Torajirō, Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900, 1900, Wikimedia
+  Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/kasai-torajiro.json
+figures:
+- id: auto-3f4d6a1b
+  kind: record
+  record: auto-3f4d6a1b
+  caption_zh: Kasai Torajirō，“Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900”，1900，维基共享资源。
+  caption_en: Kasai Torajirō, Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900, 1900, Wikimedia
+    Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-82134c14
+  kind: record
+  record: auto-82134c14
+  caption_zh: Kasai Torajirō，“Torajirō Kasai, Wedding reception of Crown Prince Yoshihito and Princess Kujō Sadako, 1900”，1900，维基共享资源。
+  caption_en: Kasai Torajirō, Torajirō Kasai, Wedding reception of Crown Prince Yoshihito and Princess Kujō Sadako, 1900,
+    1900, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: commons-1900-beijing
+  kind: record
+  record: commons-1900-beijing
+  caption_zh: Kasai Torajirō，《1900 年的北京城》，1900，维基共享资源。
+  caption_en: Kasai Torajirō, 1900, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: 1888-eiffel-construction
+  kind: record
+  record: 1888-eiffel-construction
+  caption_zh: Louis-Emile Durandelle，《铁塔长到一半的时候》，1888，维基共享资源。
+  caption_en: Louis-Emile Durandelle, 1888, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-12c0c20c
+  kind: record
+  record: auto-12c0c20c
+  caption_zh: Théophile Féau，“Eiffel Tower 1888-04-10”，1888-04-10，维基共享资源。
+  caption_en: Théophile Féau, Eiffel Tower 1888-04-10, 1888-04-10, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 19 世纪日本摄影师
+  en: A nineteenth-century Japanese photographer
+- zh: 拍摄 1900 年前后的北京
+  en: Photographed Beijing around 1900
+- zh: 记录日本皇室婚礼
+  en: Recorded a Japanese imperial wedding
+sources:
+- title: 馆藏对象页：Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900
+  url: https://commons.wikimedia.org/wiki/File:Torajir%C5%8D_Kasai,_Wedding_of_Crown_Prince_Yoshihito_and_Princess_Kuj%C5%8D_Sadako,_1900.jpg
+- title: 馆藏对象页：Torajirō Kasai, Wedding reception of Crown Prince Yoshihito and Princess Kujō Sadako, 1900
+  url: https://commons.wikimedia.org/wiki/File:Torajir%C5%8D_Kasai,_Wedding_reception_of_Crown_Prince_Yoshihito_and_Princess_Kuj%C5%8D_Sadako,_1900.jpg
+- title: 馆藏对象页：1900 年的北京城
+  url: https://commons.wikimedia.org/wiki/File:Beijing_Castle_Boxer_Rebellion_1900_FINAL.jpg
+related:
+- type: photographers
+  id: ansel-adams
+  title: 安塞尔·亚当斯
+- type: photographers
+  id: cecil-beaton
+  title: 塞西尔·比顿
+- type: photographers
+  id: dorothea-lange
+  title: 多萝西娅·兰格
+- type: chapters
+  id: everyday
+  title: 日常与纪实
+- type: photographers
+  id: horacio-coppola
+  title: 奥拉西奥·科波拉
+- type: photographers
+  id: arthur-rothstein
+  title: 阿瑟·罗思坦
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+葛西虎二郎是19世纪末的日本摄影师，具体生平资料不多。他留下1900年前后北京城的街景、城墙和人物照片，也为日本皇室婚礼拍摄记录。作品横跨新闻报道与官方纪念，说明早期摄影师的活路很杂。
 
-日本早期商业摄影家，拍摄肖像与城市。
+页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
 
----
+### 北京城
+
+他拍城墙、牌楼、街道和行人，画面多从地面取景，视线与路人接近。照片没有把城市拍成奇观，更像一份“到这里看过”的记录。
+
+### 婚礼
+
+皇室婚礼的照片要求端正、完整、可发布。人物排列、服装和场地都被仔细安排。与北京街景放在一起看，会发现同一个摄影师在两套权力结构里工作。
+
+### 资料的空白
+
+关于他的文字资料很少，作品却还在流通。这种不对称在早期亚洲摄影史里很常见：图像被保存，作者被忘记。研究者只能从照片的编号、题注和纸张反推他的工作方式。
+
+{{figure:auto-82134c14}}
+
+{{figure:commons-1900-beijing}}
+
+{{figure:1888-eiffel-construction}}
+
+{{figure:auto-12c0c20c}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 ## English
+
+Kasai Torajirō was a Japanese photographer of the late nineteenth century about whom little is recorded. He left views of Beijing's streets, walls and people around 1900 and also photographed a Japanese imperial wedding. His work spans news and official commemoration, showing how varied an early photographer's commissions could be.
+
+The last 2 plates are period reference images, not works by the subject.
+
+### Beijing
+
+He photographed walls, archways, streets and pedestrians, mostly from ground level, close to a passer-by's eye. The city is not turned into spectacle; the pictures read as a record of having been there.
+
+### The wedding
+
+The wedding photographs required formality, completeness and suitability for publication. People, dress and setting were carefully arranged. Seen beside the Beijing streets, they show the same photographer working inside two different structures of power.
+
+### The gap in the record
+
+Written records about him are scarce while the pictures still circulate. The asymmetry is common in early Asian photography: images are preserved, authors forgotten. Researchers reconstruct his practice from numbers, captions and paper.
+
+{{figure:auto-82134c14}}
+
+{{figure:commons-1900-beijing}}
+
+{{figure:1888-eiffel-construction}}
+
+{{figure:auto-12c0c20c}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

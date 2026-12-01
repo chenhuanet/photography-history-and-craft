@@ -1,20 +1,170 @@
 ---
 id: john-t-daniels
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: John T. Daniels
-name_zh: 约翰·T·丹尼尔斯
-years: 1873–1948
-country_zh: 美国
-country_en: United States
+site: photo
+tier: B
+title_zh: 约翰·T·丹尼尔斯
+title_en: John T. Daniels
+dek_zh: 他按下了那张“人类第一次动力飞行”的快门，当时他只是被叫来帮忙的救生员。
+dek_en: He pressed the shutter on the first powered flight, though he had only been called over to help.
+years_zh: 1873–1948
+years_en: 1873–1948
+difficulty: 入门
+hero: auto-27969e5b
+hero_caption_zh: John T. Daniels，“Wrightflyer”，1903，维基共享资源。
+hero_caption_en: John T. Daniels, Wrightflyer, 1903, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/john-t-daniels.json
+figures:
+- id: auto-27969e5b
+  kind: record
+  record: auto-27969e5b
+  caption_zh: John T. Daniels，“Wrightflyer”，1903，维基共享资源。
+  caption_en: John T. Daniels, Wrightflyer, 1903, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-35675753
+  kind: record
+  record: auto-35675753
+  caption_zh: John T. Daniels，“First flight2”，1903，维基共享资源。
+  caption_en: John T. Daniels, First flight2, 1903, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-4e7fa37a
+  kind: record
+  record: auto-4e7fa37a
+  caption_zh: John T. Daniels，“First flight3”，1903，维基共享资源。
+  caption_en: John T. Daniels, First flight3, 1903, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-8c9b657e
+  kind: record
+  record: auto-8c9b657e
+  caption_zh: Daniels John T, Kill Devil Hills Life Saving Station，“The Wright Brothers; first powered flight HU98267”，1903，维基共享资源。
+  caption_en: Daniels John T, Kill Devil Hills Life Saving Station, The Wright Brothers; first powered flight HU98267, 1903,
+    Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-cb2a8c27
+  kind: record
+  record: auto-cb2a8c27
+  caption_zh: John T. Daniels，“Wright brothers first successful flight Kill Devil Hills North Carolina December 1903”，1903，维基共享资源。
+  caption_en: John T. Daniels, Wright brothers first successful flight Kill Devil Hills North Carolina December 1903, 1903,
+    Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-d58c5344
+  kind: record
+  record: auto-d58c5344
+  caption_zh: John T. Daniels，“Wright First Flight 1903Dec17 (full restore 115) (cropped)”，1903，维基共享资源。
+  caption_en: John T. Daniels, Wright First Flight 1903Dec17 (full restore 115) (cropped), 1903, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-e7ca592a
+  kind: record
+  record: auto-e7ca592a
+  caption_zh: John T. Daniels，“Wright First Flight 1903Dec17 (full restore 115)”，1903，维基共享资源。
+  caption_en: John T. Daniels, Wright First Flight 1903Dec17 (full restore 115), 1903, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-fa4d1be1
+  kind: record
+  record: auto-fa4d1be1
+  caption_zh: John T. Daniels，“Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight”，1917，维基共享资源。
+  caption_en: John T. Daniels, Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight, 1917, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1873 年生于美国
+  en: Born in the United States in 1873
+- zh: 1903 年在基蒂霍克拍下莱特兄弟首飞
+  en: Photographed the Wright brothers' first flight at Kitty Hawk in 1903
+- zh: 本职为海岸救生员
+  en: Worked as a lifesaving station keeper
+sources:
+- title: 馆藏对象页：Wrightflyer
+  url: https://commons.wikimedia.org/wiki/File:Wrightflyer.jpg
+- title: 馆藏对象页：First flight2
+  url: https://commons.wikimedia.org/wiki/File:First_flight2.jpg
+- title: 馆藏对象页：First flight3
+  url: https://commons.wikimedia.org/wiki/File:First_flight3.jpg
+related:
+- type: photographers
+  id: lewis-hine
+  title: 刘易斯·海因
+- type: photographers
+  id: clarence-h-white
+  title: 克拉伦斯·H·怀特
+- type: photographers
+  id: herbert-ponting
+  title: 赫伯特·庞廷
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: photographers
+  id: arnold-genthe
+  title: 阿诺德·根特
+- type: photographers
+  id: horace-nicholls
+  title: 霍勒斯·尼科尔斯
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+丹尼尔斯是美国海岸救生站的工作人员，1903 年 12 月 17 日在基蒂霍克被莱特兄弟叫去操作相机。他按下了那张著名的照片：飞机刚离地，人在下面跑。他一生没把自己当摄影师，但那张底片改变了航空史的图像记忆。
 
-莱特兄弟首次动力飞行的摄影师，记录 1903 年基蒂霍克。
+### 一次操作
 
----
+相机已经架好，焦距、光圈和快门都由莱特兄弟设定，他只需要在飞机离地时捏一下气囊。照片的成功来自准备，不来自他的技术。这也说明重要影像常常由“在场的人”完成，而不是“专业的人”。
+
+### 照片里的空白
+
+画面左侧是飞机，右侧是大片空地，没有观众，也没有跑道。正是这种空旷让“第一次”显得可信：没有仪式，只有一件事刚刚发生。
+
+### 之后的生活
+
+他继续在海岸救生队工作，偶尔被问起那张照片。20 世纪飞行成为日常，照片被反复印在邮票和教科书上，而他一直留在故事的边缘。
+
+{{figure:auto-35675753}}
+
+{{figure:auto-4e7fa37a}}
+
+{{figure:auto-8c9b657e}}
+
+{{figure:auto-cb2a8c27}}
+
+{{figure:auto-d58c5344}}
+
+{{figure:auto-e7ca592a}}
+
+{{figure:auto-fa4d1be1}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 ## English
+
+Daniels worked at a United States lifesaving station. On 17 December 1903 at Kitty Hawk the Wright brothers asked him to operate their camera. He exposed the famous plate: the aircraft just off the ground, a man running below. He never considered himself a photographer, yet that negative shaped the visual memory of aviation.
+
+### One operation
+
+The camera was already set; the Wrights chose focus, aperture and shutter. He only had to squeeze the bulb when the machine lifted. The picture's success came from preparation, not his skill. Important images are often made by whoever is present rather than by a professional.
+
+### The emptiness in the frame
+
+The machine is at the left, a wide empty space at the right, no crowd and no runway. The emptiness makes the first flight believable: no ceremony, only something that has just happened.
+
+### Afterwards
+
+He stayed with the lifesaving service and was occasionally asked about the photograph. As flight became ordinary, the image was reproduced on stamps and in textbooks, while he remained at the edge of the story.
+
+{{figure:auto-35675753}}
+
+{{figure:auto-4e7fa37a}}
+
+{{figure:auto-8c9b657e}}
+
+{{figure:auto-cb2a8c27}}
+
+{{figure:auto-d58c5344}}
+
+{{figure:auto-e7ca592a}}
+
+{{figure:auto-fa4d1be1}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

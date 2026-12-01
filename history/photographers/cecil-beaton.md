@@ -1,20 +1,146 @@
 ---
 id: cecil-beaton
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Cecil Beaton
-name_zh: 塞西尔·比顿
-years: 1904–1980
-country_zh: 英国
-country_en: Britain
+site: photo
+tier: B
+title_zh: 塞西尔·比顿
+title_en: Cecil Beaton
+dek_zh: 他让时装照像舞台，也让战争照保留舞台感：伦敦被炸时，他仍在构图。
+dek_en: 'He made fashion photographs look like theatre and let war pictures keep a sense of staging: even while London was
+  bombed, he was composing.'
+years_zh: 1904–1980
+years_en: 1904–1980
+difficulty: 入门
+hero: auto-67f9ec22
+hero_caption_zh: Cecil Beaton，“THE LONDON BLITZ, 1940 HU112280”，1939，维基共享资源。
+hero_caption_en: Cecil Beaton, THE LONDON BLITZ, 1940 HU112280, 1939, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/cecil-beaton.json
+figures:
+- id: auto-67f9ec22
+  kind: record
+  record: auto-67f9ec22
+  caption_zh: Cecil Beaton，“THE LONDON BLITZ, 1940 HU112280”，1939，维基共享资源。
+  caption_en: Cecil Beaton, THE LONDON BLITZ, 1940 HU112280, 1939, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-7f45ffe9
+  kind: record
+  record: auto-7f45ffe9
+  caption_zh: Cecil Beaton，“The London Blitz, 1940 MH26395 2”，1940，维基共享资源。
+  caption_en: Cecil Beaton, The London Blitz, 1940 MH26395 2, 1940, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-663eeeac
+  kind: record
+  record: auto-663eeeac
+  caption_zh: Cecil Beaton，“THE LONDON BLITZ, 1940 HU112275”，1941，维基共享资源。
+  caption_en: Cecil Beaton, THE LONDON BLITZ, 1940 HU112275, 1941, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-0213c3fa
+  kind: record
+  record: auto-0213c3fa
+  caption_zh: 'Agence Rol. Agence photographique，“Mosquée de Paris, la salle du café et le fourneau : [photographie de presse]
+    / [Agence Rol]”，1927，维基共享资源。'
+  caption_en: 'Agence Rol. Agence photographique, Mosquée de Paris, la salle du café et le fourneau : [photographie de presse]
+    / [Agence Rol], 1927, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-3928550f
+  kind: record
+  record: auto-3928550f
+  caption_zh: Agence Rol. Agence photographique，“(Mosquée de Paris) chez Brahim, chef du café maure et du hammam - btv1b53177294b”，1927，维基共享资源。
+  caption_en: Agence Rol. Agence photographique, (Mosquée de Paris) chez Brahim, chef du café maure et du hammam - btv1b53177294b,
+    1927, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1904 年生于伦敦
+  en: Born in London in 1904
+- zh: 1920–30 年代为时尚杂志拍摄并成名
+  en: Rose to fame photographing for fashion magazines in the 1920s and 1930s
+- zh: 二战期间记录伦敦大轰炸
+  en: Recorded the London Blitz during the Second World War
+sources:
+- title: 馆藏对象页：THE LONDON BLITZ, 1940 HU112280
+  url: https://commons.wikimedia.org/wiki/File:THE_LONDON_BLITZ,_1940_HU112280.jpg
+- title: 馆藏对象页：The London Blitz, 1940 MH26395 2
+  url: https://commons.wikimedia.org/wiki/File:The_London_Blitz,_1940_MH26395_2.jpg
+- title: 馆藏对象页：THE LONDON BLITZ, 1940 HU112275
+  url: https://commons.wikimedia.org/wiki/File:THE_LONDON_BLITZ,_1940_HU112275.jpg
+related:
+- type: photographers
+  id: ansel-adams
+  title: 安塞尔·亚当斯
+- type: photographers
+  id: horacio-coppola
+  title: 奥拉西奥·科波拉
+- type: photographers
+  id: dorothea-lange
+  title: 多萝西娅·兰格
+- type: chapters
+  id: everyday
+  title: 日常与纪实
+- type: photographers
+  id: arthur-rothstein
+  title: 阿瑟·罗思坦
+- type: photographers
+  id: yamahata-yosuke
+  title: 山端祥介
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+比顿是英国时装、肖像与舞台设计领域的关键人物。1920 年代他为杂志拍时装，喜欢用道具、镜面和夸张服装把人物放进一个虚构场景。二战期间他受雇记录伦敦大轰炸，镜头转向废墟与救火队员，但构图仍然讲究，这让他后来受到“太美”的批评。
 
-时尚、肖像与战争摄影家，记录伦敦轰炸、剧院和上流社会。
+页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
 
----
+### 时装与剧场
+
+他相信照片应该“被设计”。背景用绸布、镜子和纸花搭出来，人物像站在舞台上。这种做法的好处是强，坏处是衣服和人经常被布景吃掉。比顿自己并不在意：他要的是一张让人记住的图，而不是一件衣服的说明。
+
+### 伦敦大轰炸
+
+他拍被炸开的建筑立面、睡在地铁站的人、救火队员的侧脸。画面干净，光位准确，废墟像布景。批评者说这让苦难变得可消费；也有人认为，正因拍得克制，这些照片才没有变成单纯的宣传。
+
+### 王室与晚年的装饰
+
+战后他为王室拍正式肖像，也为电影和舞台设计服装。风格越来越华丽，有时显得过头。看他晚年的照片，最好把它当作一种正在消失的趣味：相信装饰可以替人说话。
+
+{{figure:auto-7f45ffe9}}
+
+{{figure:auto-663eeeac}}
+
+{{figure:auto-0213c3fa}}
+
+{{figure:auto-3928550f}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 ## English
+
+Beaton was a central figure in British fashion, portraiture and stage design. In the 1920s he photographed fashion for magazines, using props, mirrors and extravagant costume to place sitters inside a fiction. During the Second World War he was employed to record the London Blitz; the lens turned to ruins and fire crews, but the composition stayed deliberate, which later earned him the criticism of being too beautiful.
+
+The last 2 plates are period reference images, not works by the subject.
+
+### Fashion and theatre
+
+He believed a photograph should be designed. Backdrops were built from silk, mirrors and paper flowers, and the sitter stood as if on a stage. The strength is intensity; the risk is that costume and person are swallowed by the set. Beaton did not mind: he wanted a memorable image, not a description of a garment.
+
+### The Blitz
+
+He photographed torn facades, people sleeping in Underground stations and the profiles of fire crews. The frames are clean, the light precise, the ruins stage-like. Critics say this makes suffering consumable; others argue that the restraint kept the pictures from becoming mere propaganda.
+
+### Royalty and late decoration
+
+After the war he made official royal portraits and designed costumes for film and stage. The style grew more ornate, sometimes excessive. His late photographs are best read as a disappearing taste: the belief that decoration can speak for a person.
+
+{{figure:auto-7f45ffe9}}
+
+{{figure:auto-663eeeac}}
+
+{{figure:auto-0213c3fa}}
+
+{{figure:auto-3928550f}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

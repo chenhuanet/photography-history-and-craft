@@ -1,20 +1,149 @@
 ---
 id: william-saunders
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: William Thomas Saunders
-name_zh: 威廉·托马斯·桑德斯
-years: 1832–1892
-country_zh: 英国
-country_en: Britain
+site: photo
+tier: B
+title_zh: 威廉·桑德斯
+title_en: William Saunders
+dek_zh: 他在上海开照相馆，把中国人的日常摆成一张张“类型照”，卖给想带回家的外国人。
+dek_en: He ran a Shanghai studio, arranging Chinese daily life into types and selling them to foreigners who wanted something
+  to take home.
+years_zh: 1832–1892
+years_en: 1832–1892
+difficulty: 入门
+hero: cle-a63358a3
+hero_caption_zh: William Thomas Saunders，“Ingenious Device”，c. 1860，克利夫兰艺术博物馆。
+hero_caption_en: William Thomas Saunders, Ingenious Device, c. 1860, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/william-saunders.json
+figures:
+- id: cle-a63358a3
+  kind: record
+  record: cle-a63358a3
+  caption_zh: William Thomas Saunders，“Ingenious Device”，c. 1860，克利夫兰艺术博物馆。
+  caption_en: William Thomas Saunders, Ingenious Device, c. 1860, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-a6d1ead3
+  kind: record
+  record: cle-a6d1ead3
+  caption_zh: William Thomas Saunders，“Teahouse in Shanghai”，1860s，克利夫兰艺术博物馆。
+  caption_en: William Thomas Saunders, Teahouse in Shanghai, 1860s, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-cb0abc08
+  kind: record
+  record: cle-cb0abc08
+  caption_zh: William Thomas Saunders，“Portrait of a Woman from Guanzhou”，c. 1865，克利夫兰艺术博物馆。
+  caption_en: William Thomas Saunders, Portrait of a Woman from Guanzhou, c. 1865, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: today-07-26-img1
+  kind: record
+  record: today-07-26-img1
+  caption_zh: n.d.，《加拿大國家維米紀念碑 · 影像 1》，1936-07-26，Commons。
+  caption_en: n.d., 1936-07-26, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-07-26-img2
+  kind: record
+  record: today-07-26-img2
+  caption_zh: n.d.，《加拿大國家維米紀念碑 · 影像 2》，1936-07-26，Commons。
+  caption_en: n.d., 1936-07-26, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-07-26-img6
+  kind: record
+  record: today-07-26-img6
+  caption_zh: n.d.，《加拿大國家維米紀念碑 · 影像 6》，1936-07-26，Commons。
+  caption_en: n.d., 1936-07-26, Wikimedia Commons.
+  credit: Commons · Public domain
+key_facts:
+- zh: 1832 年生于英国
+  en: Born in Britain in 1832
+- zh: 1860 年代起在上海经营照相馆
+  en: Ran a Shanghai studio from the 1860s
+- zh: 制作按职业与风俗分类的成套照片
+  en: Produced sets of occupational and custom photographs
+sources:
+- title: 馆藏对象页：Ingenious Device
+  url: https://www.clevelandart.org/art/2026.71
+- title: 馆藏对象页：Teahouse in Shanghai
+  url: https://www.clevelandart.org/art/2026.68
+- title: 馆藏对象页：Portrait of a Woman from Guanzhou
+  url: https://www.clevelandart.org/art/2026.70
+related:
+- type: photographers
+  id: felice-beato
+  title: 费利切·贝亚托
+- type: photographers
+  id: eadweard-muybridge
+  title: 埃德沃德·迈布里奇
+- type: photographers
+  id: samuel-bourne
+  title: 塞缪尔·伯恩
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: photographers
+  id: william-pryor-floyd
+  title: 威廉·普赖尔·弗洛伊德
+- type: photographers
+  id: etienne-carjat
+  title: 艾蒂安·卡尔雅
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+桑德斯是英国摄影师，1860 年代起在上海经营照相馆，拍肖像、街景和按职业分类的人物照。他还创作了表现刑罚、婚礼、买卖等场景的摆拍照，配文字说明成套出售。
 
-在中国和日本工作的商业摄影师，拍摄城市、人物和类型。
+### 类型照
 
----
+他请人穿上职业服装，站在布景前：挑夫、算命先生、工匠、艺人。照片把活人变成可收藏的“种类”。这种分类今天看很不舒服，但它正是19世纪视觉知识的生产方式。
+
+### 摆拍的风俗
+
+婚礼、审讯、刑罚等场景由他安排人物、道具和动作，再配说明。它们不是现场记录，而是给外国人看的解释图。使用这类照片时，必须把它们当“再现”而不是“记录”。
+
+### 商业与语言
+
+照片背面常印英文说明和工作室地址，句式简短，方便邮寄。图像、文字和商品包装合在一起，构成了外国人理解中国的一套工具。
+
+{{figure:cle-a6d1ead3}}
+
+{{figure:cle-cb0abc08}}
+
+{{figure:today-07-26-img1}}
+
+{{figure:today-07-26-img2}}
+
+{{figure:today-07-26-img6}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 6 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 ## English
+
+Saunders was a British photographer who ran a Shanghai studio from the 1860s, making portraits, street views and occupational types. He also staged scenes of punishment, weddings and trade, sold in sets with explanatory captions.
+
+### Types
+
+He dressed people in occupational costume before a backdrop: carriers, fortune-tellers, craftsmen, performers. The pictures turn living people into collectable categories. The classification is uncomfortable now, and it was exactly how nineteenth-century visual knowledge was produced.
+
+### Staged customs
+
+Weddings, interrogations and punishments were arranged with figures, props and gestures, then captioned. They are not on-site records but explanatory images for foreigners. They must be used as re-enactment, not documentation.
+
+### Commerce and language
+
+Versos often carry English captions and the studio address in short sentences, convenient for posting. Image, text and packaging together formed a kit for foreigners to understand China.
+
+{{figure:cle-a6d1ead3}}
+
+{{figure:cle-cb0abc08}}
+
+{{figure:today-07-26-img1}}
+
+{{figure:today-07-26-img2}}
+
+{{figure:today-07-26-img6}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

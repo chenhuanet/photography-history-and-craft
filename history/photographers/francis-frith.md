@@ -1,20 +1,143 @@
 ---
 id: francis-frith
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Francis Frith
-name_zh: 弗朗西斯·弗里斯
-years: 1822–1898
-country_zh: 英国
-country_en: Britain
+site: photo
+tier: B
+title_zh: 弗朗西斯·弗里斯
+title_en: Francis Frith
+dek_zh: 他让中产家庭坐在客厅里看埃及：金字塔、神庙和尼罗河，被装订成一套可以邮购的风景。
+dek_en: 'He let middle-class families tour Egypt from the parlour: pyramids, temples and the Nile bound into a mail-order
+  set of views.'
+years_zh: 1822–1898
+years_en: 1822–1898
+difficulty: 入门
+hero: cle-3aefe8fa
+hero_caption_zh: Francis Frith，“Fallen Statue at the Ramesseum, Thebes”，1857，克利夫兰艺术博物馆。
+hero_caption_en: Francis Frith, Fallen Statue at the Ramesseum, Thebes, 1857, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/francis-frith.json
+figures:
+- id: cle-3aefe8fa
+  kind: record
+  record: cle-3aefe8fa
+  caption_zh: Francis Frith，“Fallen Statue at the Ramesseum, Thebes”，1857，克利夫兰艺术博物馆。
+  caption_en: Francis Frith, Fallen Statue at the Ramesseum, Thebes, 1857, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-bc8144b6
+  kind: record
+  record: cle-bc8144b6
+  caption_zh: Francis Frith，“The Pyramids of Saqqara, from the Northeast”，1858，克利夫兰艺术博物馆。
+  caption_en: Francis Frith, The Pyramids of Saqqara, from the Northeast, 1858, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-d7f53ee6
+  kind: record
+  record: cle-d7f53ee6
+  caption_zh: Francis Frith，“Kom Ombo”，c. 1858，克利夫兰艺术博物馆。
+  caption_en: Francis Frith, Kom Ombo, c. 1858, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-59f4dc25
+  kind: record
+  record: auto-59f4dc25
+  caption_zh: w:Francis Frith，“King William Street 1890”，1890，维基共享资源。
+  caption_en: w:Francis Frith, King William Street 1890, 1890, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: 1840s-priest
+  kind: record
+  record: 1840s-priest
+  caption_zh: 作者不详，《一位神父的银版肖像》，1840s–50s，克利夫兰艺术博物馆。
+  caption_en: 作者不详, 1840s–50s, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 1822 年生于英国
+  en: Born in Britain in 1822
+- zh: 1850 年代三次拍摄埃及与中东
+  en: Made three photographic journeys to Egypt and the Middle East in the 1850s
+- zh: 创办公司批量发行风景照片
+  en: Founded a company that published landscape views in quantity
+sources:
+- title: 馆藏对象页：Fallen Statue at the Ramesseum, Thebes
+  url: https://www.clevelandart.org/art/1992.236
+- title: 馆藏对象页：The Pyramids of Saqqara, from the Northeast
+  url: https://www.clevelandart.org/art/1996.19
+- title: 馆藏对象页：Kom Ombo
+  url: https://www.clevelandart.org/art/1986.193
+related:
+- type: photographers
+  id: linnaeus-tripe
+  title: 林奈乌斯·特里普
+- type: photographers
+  id: mathew-brady
+  title: 马修·布雷迪
+- type: photographers
+  id: maxime-du-camp
+  title: 马克西姆·杜·康
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: photographers
+  id: bruno-braquehais
+  title: 布吕诺·布拉凯
+- type: photographers
+  id: gustave-le-gray
+  title: 古斯塔夫·勒·格雷
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+弗里斯是英国杂货商，生意成功后转向摄影，1850 年代三次前往埃及和中东。他用大画幅相机拍金字塔、神庙和城市，回国后成立公司，批量印制、发行风景照片和立体照片。他的名字后来成了一个品牌，照片卖了几十年。
 
-中东与埃及旅行摄影家，商业发行遗址和城市景观。
+页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
 
----
+### 大画幅旅行
+
+他带的玻璃版和化学药品要用骆驼运，曝光前必须现场涂布。因此每张照片都是重活，构图也更慎重。画面里常出现一个本地向导或士兵，既作比例尺，也作“到达”的证明。
+
+### 埃及作为商品
+
+回国后，他的公司把底片编号、印制、装订，卖给没有旅行条件的人。照片让金字塔变成家庭可以拥有的物件，也让“东方”被固定成一套可重复的视觉公式。
+
+### 晚期与品牌
+
+弗里斯晚年主要经营公司，照片由雇员拍摄。品牌延续到20世纪，目录里既有埃及，也有英国城镇。看这些图册，可以同时读到一个地方和一种消费方式。
+
+{{figure:cle-bc8144b6}}
+
+{{figure:cle-d7f53ee6}}
+
+{{figure:auto-59f4dc25}}
+
+{{figure:1840s-priest}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 ## English
+
+A successful English grocer, Frith turned to photography and travelled three times to Egypt and the Middle East in the 1850s. He used a large-format camera to photograph pyramids, temples and cities, then founded a company that printed and distributed views and stereographs at scale. His name became a brand, and the images sold for decades.
+
+The last 1 plates are period reference images, not works by the subject.
+
+### Travelling large format
+
+His glass plates and chemicals travelled by camel, and plates had to be coated on site. Every exposure was heavy work, which made composition deliberate. A local guide or soldier often appears as both scale and proof of arrival.
+
+### Egypt as goods
+
+Back home, his firm numbered, printed and bound the negatives for people who could not travel. The photographs made the pyramids something a household could own, and fixed the East into a repeatable visual formula.
+
+### Later years and the brand
+
+In later years Frith ran the business while employees made photographs. The brand continued into the twentieth century, its catalogues covering English towns as well as Egypt. The albums can be read as both a place and a way of consuming it.
+
+{{figure:cle-bc8144b6}}
+
+{{figure:cle-d7f53ee6}}
+
+{{figure:auto-59f4dc25}}
+
+{{figure:1840s-priest}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

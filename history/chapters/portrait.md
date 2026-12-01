@@ -1,33 +1,223 @@
 ---
 id: portrait
 collection: chapters
-source_module: photo-history/photo_data.py
-'no': '03'
-years: 1840–2026
-selector:
-  topic: 面孔
+site: photo
+tier: S
 title_zh: 肖像与身体
 title_en: Portrait and Body
+dek_zh: 肖像是唯一一种从第一张照片起就存在的类型，也是最少变化的类型。
+dek_en: Portraiture is the one genre present from the first photograph, and the one that has changed least.
+years_zh: 1840–2000
+years_en: 1840–2000
+difficulty: 进阶
+hero: cle-b62f7334
+hero_caption_zh: 作者不详，“Portrait of Man Leaning Away from Camera”，late 1840s，克利夫兰艺术博物馆。
+hero_caption_en: 作者不详, Portrait of Man Leaning Away from Camera, late 1840s, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/portrait.json
+figures:
+- id: cle-b62f7334
+  kind: record
+  record: cle-b62f7334
+  caption_zh: 作者不详，“Portrait of Man Leaning Away from Camera”，late 1840s，克利夫兰艺术博物馆。
+  caption_en: 作者不详, Portrait of Man Leaning Away from Camera, late 1840s, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-d73f3388
+  kind: record
+  record: cle-d73f3388
+  caption_zh: David Octavius Hill，“Elizabeth Rigby, later Lady Eastlake (1809-1893)”，c. 1844–1845，克利夫兰艺术博物馆。
+  caption_en: David Octavius Hill, Elizabeth Rigby, later Lady Eastlake (1809-1893), c. 1844–1845, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: 1840s-priest
+  kind: record
+  record: 1840s-priest
+  caption_zh: 作者不详，《一位神父的银版肖像》，1840s–50s，克利夫兰艺术博物馆。
+  caption_en: 作者不详, 1840s–50s, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-9958c214
+  kind: record
+  record: auto-9958c214
+  caption_zh: Thomas Martin Easterly，“Daguerreotype of Bum-bemsue, a Sac and Fox chieftain, ca 1847”，1847，维基共享资源。
+  caption_en: Thomas Martin Easterly, Daguerreotype of Bum-bemsue, a Sac and Fox chieftain, ca 1847, 1847, Wikimedia Commons.
+  credit: 维基共享资源 · CC0
+- id: auto-b3321765
+  kind: record
+  record: auto-b3321765
+  caption_zh: Jean de Humnicki，“Henri dufour daguerreotype 1850”，1848，维基共享资源。
+  caption_en: Jean de Humnicki, Henri dufour daguerreotype 1850, 1848, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: cle-95534321
+  kind: record
+  record: cle-95534321
+  caption_zh: Gustave Le Gray，“Portrait of Edmond Cottinet (1824-1895)”，c. 1848–50，克利夫兰艺术博物馆。
+  caption_en: Gustave Le Gray, Portrait of Edmond Cottinet (1824-1895), c. 1848–50, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-b4dcac33
+  kind: record
+  record: cle-b4dcac33
+  caption_zh: Louis-Adolphe Humbert de Molard，“Portrait of a Young Boy”，c. 1848，克利夫兰艺术博物馆。
+  caption_en: Louis-Adolphe Humbert de Molard, Portrait of a Young Boy, c. 1848, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-4c1be3bf
+  kind: record
+  record: auto-4c1be3bf
+  caption_zh: Southworth & Hawes en，“Unidentified woman c1850 daguerreotype”，1850，维基共享资源。
+  caption_en: Southworth & Hawes en, Unidentified woman c1850 daguerreotype, 1850, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-63faa2a2
+  kind: record
+  record: auto-63faa2a2
+  caption_zh: 作者不详，“Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850”，1850，维基共享资源。
+  caption_en: 作者不详, Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850, 1850, Wikimedia
+    Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-6d0ec663
+  kind: record
+  record: auto-6d0ec663
+  caption_zh: 作者不详，“Robert Louis Stevenson daguerreotype portrait as a child”，1850，维基共享资源。
+  caption_en: 作者不详, Robert Louis Stevenson daguerreotype portrait as a child, 1850, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-b6af4fb2
+  kind: record
+  record: auto-b6af4fb2
+  caption_zh: Enrique Lorichón，“Lorichon Daguerreotype ca. 1850”，1850，维基共享资源。
+  caption_en: Enrique Lorichón, Lorichon Daguerreotype ca. 1850, 1850, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-f1401665
+  kind: record
+  record: auto-f1401665
+  caption_zh: 作者不详，“Elena Amerighi (1822-1904) - Daguerreotype, ca. 1850”，1850，维基共享资源。
+  caption_en: 作者不详, Elena Amerighi (1822-1904) - Daguerreotype, ca. 1850, 1850, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 肖像是摄影最早普及的类型
+  en: Portraiture was photography's first popular genre
+- zh: 姿势、服装与背景构成身份的表演
+  en: Pose, dress and setting perform identity
+- zh: 20 世纪后肖像从“像”转向“关系”
+  en: In the twentieth century the portrait shifted from likeness to relation
+sources:
+- title: 馆藏对象页：Portrait of Man Leaning Away from Camera
+  url: https://www.clevelandart.org/art/2003.296
+- title: 馆藏对象页：Elizabeth Rigby, later Lady Eastlake (1809-1893)
+  url: https://www.clevelandart.org/art/1987.16
+- title: 馆藏对象页：一位神父的银版肖像
+  url: https://www.clevelandart.org/art/2021.76
+- title: 馆藏对象页：Daguerreotype of Bum-bemsue, a Sac and Fox chieftain, ca 1847
+  url: https://commons.wikimedia.org/wiki/File:Daguerreotype_of_Bum-bemsue,_a_Sac_and_Fox_chieftain,_ca_1847.jpg
+- title: 馆藏对象页：Henri dufour daguerreotype 1850
+  url: https://commons.wikimedia.org/wiki/File:Henri_dufour_daguerreotype_1850.jpg
+- title: 馆藏对象页：Portrait of Edmond Cottinet (1824-1895)
+  url: https://www.clevelandart.org/art/1998.73
+related:
+- type: chapters
+  id: family
+  title: 家庭与童年
+- type: chapters
+  id: labour
+  title: 劳动与工业
+- type: chapters
+  id: landscape
+  title: 风景与领土
+- type: chapters
+  id: rail
+  title: 工程与铁路
+- type: chapters
+  id: religion
+  title: 宗教与仪式
+- type: chapters
+  id: science
+  title: 科学与太空
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**问题**
+拍一张脸，需要决定：看镜头还是不看，笑还是不笑，穿什么，背景是什么，手放在哪里。这些决定在 180 年里反复出现，构成了肖像的语法。身体的部分更复杂：从全身的正式站姿，到 20 世纪对姿态与身份的重新安排。
 
-一张脸如何成为身份、商品和证据？
+### 看镜头
 
-**论点**
+早期肖像要求被拍者不动，眼神常直视前方。直视让人显得庄重，也让人显得紧张。20 世纪以后，看向别处、低头、闭眼变得常见，照片开始被允许“不完美”。
 
-肖像摄影从长时间曝光开始，被拍者必须保持不动；后来快门变快，表情和姿态才成为可捕捉的东西。肖像从来不只是“像不像”，而是谁有权决定一个人的样子。
+### 服装与背景
 
----
+工作室提供礼服、书、花、柱子、窗帘。选择什么道具，等于说明自己是谁。工人穿工作服来拍照，会被劝换衣服——“拍好看点”。服装因此掩盖了阶层。
+
+### 全身与半身
+
+全身照需要更大的版面和更长的曝光，也更贵；半身照便宜、清楚、适合交换。格式的选择直接反映了照片的用途：挂在家里，还是寄给朋友。
+
+### 身体的政治
+
+20 世纪的肖像开始处理身份：性别、族群、残障、年龄。被拍者不再只是被描述的对象，也开始提出条件。肖像因此从“像不像”变成“谁有权定义这张脸”。
+
+{{figure:cle-d73f3388}}
+
+{{figure:1840s-priest}}
+
+{{figure:auto-9958c214}}
+
+{{figure:auto-b3321765}}
+
+{{figure:cle-95534321}}
+
+{{figure:cle-b4dcac33}}
+
+{{figure:auto-4c1be3bf}}
+
+{{figure:auto-63faa2a2}}
+
+{{figure:auto-6d0ec663}}
+
+{{figure:auto-b6af4fb2}}
+
+{{figure:auto-f1401665}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 12 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 ## English
 
-**问题**
+To photograph a face is to decide: look at the lens or away, smile or not, what to wear, what stands behind, where the hands go. Those decisions recur across 180 years and form the grammar of portraiture. The body adds more: from the formal full-length stance to twentieth-century rearrangements of pose and identity.
 
-How does a face become identity, commodity and evidence?
+### Looking at the lens
 
-**论点**
+Early portraits required stillness, and the gaze often went straight ahead, which made sitters look grave and tense. After the twentieth century, looking away, down or with eyes closed became common, and photographs were allowed to be imperfect.
 
-Portrait photography began with long exposures that demanded stillness; faster shutters later made expression and gesture capturable. A portrait is never only likeness but who has the power to decide how a person looks.
+### Dress and setting
+
+Studios supplied coats, books, flowers, columns, curtains. Choosing props amounted to stating who one was. Workers who arrived in work clothes were urged to change so as to look nice. Dress therefore concealed class.
+
+### Full length and half
+
+Full-length portraits needed larger plates, longer exposures and more money; half-length were cheaper, clearer and easy to exchange. Format followed use: something to hang at home or to send to a friend.
+
+### The politics of the body
+
+Twentieth-century portraiture began to address identity: gender, ethnicity, disability, age. Sitters stopped being merely described and started setting terms. The portrait moved from likeness to the question of who may define a face.
+
+{{figure:cle-d73f3388}}
+
+{{figure:1840s-priest}}
+
+{{figure:auto-9958c214}}
+
+{{figure:auto-b3321765}}
+
+{{figure:cle-95534321}}
+
+{{figure:cle-b4dcac33}}
+
+{{figure:auto-4c1be3bf}}
+
+{{figure:auto-63faa2a2}}
+
+{{figure:auto-6d0ec663}}
+
+{{figure:auto-b6af4fb2}}
+
+{{figure:auto-f1401665}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

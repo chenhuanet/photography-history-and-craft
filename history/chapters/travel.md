@@ -1,41 +1,237 @@
 ---
 id: travel
 collection: chapters
-source_module: photo-history/photo_data.py
-'no': '15'
-years: 1880–2026
-selector:
-  text:
-  - view
-  - souvenir
-  - beach
-  - hotel
-  - tour
-  - postcard
-  - harbour
-  - port
+site: photo
+tier: S
 title_zh: 旅游与休闲
 title_en: Travel and Leisure
+dek_zh: 旅游照片从一开始就在做同一件事：证明我到过，并说服别人也想去。
+dek_en: 'Travel photographs have always done the same two things: prove that I was there, and persuade others to go.'
+years_zh: 1860–2000
+years_en: 1860–2000
+difficulty: 进阶
+hero: cle-9d68727e
+hero_caption_zh: Carlo Naya，“Venice in Moonlight”，1870s，克利夫兰艺术博物馆。
+hero_caption_en: Carlo Naya, Venice in Moonlight, 1870s, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/travel.json
+figures:
+- id: cle-9d68727e
+  kind: record
+  record: cle-9d68727e
+  caption_zh: Carlo Naya，“Venice in Moonlight”，1870s，克利夫兰艺术博物馆。
+  caption_en: Carlo Naya, Venice in Moonlight, 1870s, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-6c4aadaa
+  kind: record
+  record: auto-6c4aadaa
+  caption_zh: Clement Lindley Wragge，“Comparative dimensions of the Earth and Moon”，1890，维基共享资源。
+  caption_en: Clement Lindley Wragge, Comparative dimensions of the Earth and Moon, 1890, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-842331b8
+  kind: record
+  record: auto-842331b8
+  caption_zh: Clement Lindley Wragge，“Cluster M13 Herculis”，1890，维基共享资源。
+  caption_en: Clement Lindley Wragge, Cluster M13 Herculis, 1890, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: cle-090935c5
+  kind: record
+  record: cle-090935c5
+  caption_zh: 'Maurice Loewy，“Photographie Lunaire: Copernic-Képler-Aristarique”，1896，克利夫兰艺术博物馆。'
+  caption_en: 'Maurice Loewy, Photographie Lunaire: Copernic-Képler-Aristarique, 1896, Cleveland Museum of Art.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-75536b48
+  kind: record
+  record: auto-75536b48
+  caption_zh: Agence Rol. Agence photographique，“Parc des Princes (1er) mai 1910, Tourcoing contre Marseille (football) (association)
+    (match) - btv1b6914300d”，1910，维基共享资源。
+  caption_en: Agence Rol. Agence photographique, Parc des Princes (1er) mai 1910, Tourcoing contre Marseille (football) (association)
+    (match) - btv1b6914300d, 1910, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-d955c200
+  kind: record
+  record: auto-d955c200
+  caption_zh: Agence Rol. Agence photographique，“Parc des Princes (1er) mai 1910, Tourcoing contre Marseille (football) (association)
+    (match) - btv1b6914301t”，1910，维基共享资源。
+  caption_en: Agence Rol. Agence photographique, Parc des Princes (1er) mai 1910, Tourcoing contre Marseille (football) (association)
+    (match) - btv1b6914301t, 1910, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-31ad0720
+  kind: record
+  record: auto-31ad0720
+  caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“Tractors from US) - (Marshall Plan
+    Financed Tractors Arrive in France - DPLA - 43e1ae20c441005a708ff110e5537e8d”，1948，维基共享资源。
+  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, Tractors from US) - (Marshall Plan
+    Financed Tractors Arrive in France - DPLA - 43e1ae20c441005a708ff110e5537e8d, 1948, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-450b3d58
+  kind: record
+  record: auto-450b3d58
+  caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“Marshall Plan Aid to French Tourism
+    Shown at Paris Exhibition - DPLA - 0095045da669c5fb355ee8c9cc768991”，1948，维基共享资源。
+  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, Marshall Plan Aid to French Tourism
+    Shown at Paris Exhibition - DPLA - 0095045da669c5fb355ee8c9cc768991, 1948, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-711f3631
+  kind: record
+  record: auto-711f3631
+  caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“Tractor) - (Marshall Plan Financed
+    Tractors Arrive in France - DPLA - 97fd8543c33a076050221e2496e3377f”，1948，维基共享资源。
+  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, Tractor) - (Marshall Plan Financed
+    Tractors Arrive in France - DPLA - 97fd8543c33a076050221e2496e3377f, 1948, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-87aad6ae
+  kind: record
+  record: auto-87aad6ae
+  caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“Life of a Marshall plan Secretary
+    in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d”，1948，维基共享资源。
+  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, Life of a Marshall plan Secretary
+    in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d, 1948, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-91185cfe
+  kind: record
+  record: auto-91185cfe
+  caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“Dunkirk) - (Marshall Plan Helps Revive”，1948，维基共享资源。
+  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, Dunkirk) - (Marshall Plan Helps Revive,
+    1948, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-91c1dd15
+  kind: record
+  record: auto-91c1dd15
+  caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“U. S. Farmers in Europe) - (American
+    Farmers Visit Marshall Plan Countries - DPLA - f0fa78457e1dd580df0a08be0addd5cd”，1948，维基共享资源。
+  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, U. S. Farmers in Europe) - (American
+    Farmers Visit Marshall Plan Countries - DPLA - f0fa78457e1dd580df0a08be0addd5cd, 1948, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 旅行摄影与交通、休假制度的扩张同步
+  en: Travel photography expanded with transport and paid holidays
+- zh: 明信片与相册把远方变成可收藏的物品
+  en: Postcards and albums turned distance into collectable objects
+- zh: 游客的镜头与职业摄影师的镜头常常重叠
+  en: The tourist's lens and the professional's often overlap
+sources:
+- title: 馆藏对象页：Venice in Moonlight
+  url: https://www.clevelandart.org/art/2022.354
+- title: 馆藏对象页：Comparative dimensions of the Earth and Moon
+  url: https://commons.wikimedia.org/wiki/File:Comparative_dimensions_of_the_Earth_and_Moon.jpg
+- title: 馆藏对象页：Cluster M13 Herculis
+  url: https://commons.wikimedia.org/wiki/File:Cluster_M13_Herculis.jpg
+- title: '馆藏对象页：Photographie Lunaire: Copernic-Képler-Aristarique'
+  url: https://www.clevelandart.org/art/2011.172
+- title: 馆藏对象页：Parc des Princes (1er) mai 1910, Tourcoing contre Marseille (football) (association) (mat…
+  url: https://commons.wikimedia.org/wiki/File:Parc_des_Princes_(1er)_mai_1910,_Tourcoing_contre_Marseille_(football)_(association)_(match)_-_btv1b6914300d.jpg
+- title: 馆藏对象页：Parc des Princes (1er) mai 1910, Tourcoing contre Marseille (football) (association) (mat…
+  url: https://commons.wikimedia.org/wiki/File:Parc_des_Princes_(1er)_mai_1910,_Tourcoing_contre_Marseille_(football)_(association)_(match)_-_btv1b6914301t.jpg
+related:
+- type: chapters
+  id: war
+  title: 战争与灾难
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: chapters
+  id: everyday
+  title: 日常与纪实
+- type: chapters
+  id: family
+  title: 家庭与童年
+- type: chapters
+  id: labour
+  title: 劳动与工业
+- type: chapters
+  id: landscape
+  title: 风景与领土
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**问题**
+铁路、轮船和休假制度让旅行成为中产生活的一部分，相机则让旅行可以被带回家里。19 世纪的旅行摄影师背着设备走远路，20 世纪的游客拿着小相机走同样的路。两种人拍的东西常常一样：名胜、街道、当地人。
 
-明信片如何把地方变成可消费的风景？
+### 证明
 
-**论点**
+早期旅行者会在名胜前留影，人和建筑必须同时在画面里。这类照片功能明确：证明到达。今天自拍杆做的仍是同一件事，只是把优先级从建筑换成了脸。
 
-旅游摄影把地方压缩成几个可识别的符号：塔、桥、海滩、日落。它让远方变得可达，也让远方变成重复的图像。
+### 明信片
 
----
+明信片是旅行影像的第一个大众形式：便宜、可邮寄、可收藏。它规定了什么值得拍——教堂、广场、港口、穿民族服装的人。这些选择至今影响着旅游宣传。
+
+### 当地人
+
+旅行照片里的居民常被拍成风景的一部分：挑担的人、门口的老人、赶车的小孩。他们很少被问名字。这种“布景化”的处理，是旅行摄影最需要反省的地方。
+
+### 休闲
+
+20 世纪，海滩、滑雪场、露营地成为新的拍摄对象。照片从“我看过世界”转向“我过得很好”。旅游摄影的重心，从地点移到了状态。
+
+{{figure:auto-6c4aadaa}}
+
+{{figure:auto-842331b8}}
+
+{{figure:cle-090935c5}}
+
+{{figure:auto-75536b48}}
+
+{{figure:auto-d955c200}}
+
+{{figure:auto-31ad0720}}
+
+{{figure:auto-450b3d58}}
+
+{{figure:auto-711f3631}}
+
+{{figure:auto-87aad6ae}}
+
+{{figure:auto-91185cfe}}
+
+{{figure:auto-91c1dd15}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 12 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 ## English
 
-**问题**
+Railways, steamships and paid holidays made travel part of middle-class life, and cameras let the journey be brought home. Nineteenth-century travel photographers carried equipment over long distances; twentieth-century tourists carried small cameras along the same routes. They often photographed the same things: landmarks, streets, locals.
 
-How does the postcard turn a place into consumable scenery?
+### Proof
 
-**论点**
+Early travellers posed before monuments with person and building in one frame. The function was explicit: proof of arrival. Selfie sticks do the same today, only the priority has shifted from building to face.
 
-Travel photography compresses place into a few recognisable signs: tower, bridge, beach, sunset. It makes distance reachable and turns distance into a repeated image.
+### Postcards
+
+Postcards were the first mass form of travel imagery: cheap, mailable, collectable. They defined what was worth photographing — churches, squares, harbours, people in national dress. Those choices still shape tourism promotion.
+
+### Locals
+
+Residents appear as part of the scenery: a carrier, an old man in a doorway, a child with a cart. They are seldom asked their names. That treatment as backdrop is where travel photography most needs to examine itself.
+
+### Leisure
+
+In the twentieth century beaches, ski slopes and campsites became new subjects. Photographs shifted from I have seen the world to I am having a good time. The centre of gravity moved from place to condition.
+
+{{figure:auto-6c4aadaa}}
+
+{{figure:auto-842331b8}}
+
+{{figure:cle-090935c5}}
+
+{{figure:auto-75536b48}}
+
+{{figure:auto-d955c200}}
+
+{{figure:auto-31ad0720}}
+
+{{figure:auto-450b3d58}}
+
+{{figure:auto-711f3631}}
+
+{{figure:auto-87aad6ae}}
+
+{{figure:auto-91185cfe}}
+
+{{figure:auto-91c1dd15}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

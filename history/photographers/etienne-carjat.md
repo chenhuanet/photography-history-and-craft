@@ -1,20 +1,143 @@
 ---
 id: etienne-carjat
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Etienne Carjat
-name_zh: 艾蒂安·卡尔雅
-years: 1828–1906
-country_zh: 法国
-country_en: France
+site: photo
+tier: B
+title_zh: 艾蒂安·卡尔雅
+title_en: Étienne Carjat
+dek_zh: 他先画漫画，再拍肖像：巴黎的诗人、画家和演员，在他镜头里都带着一点舞台外的疲态。
+dek_en: 'He drew caricatures before he made portraits: the poets, painters and actors of Paris appear with a fatigue beyond
+  the stage.'
+years_zh: 1828–1906
+years_en: 1828–1906
+difficulty: 入门
+hero: cle-b0e63714
+hero_caption_zh: Étienne Carjat，“Sarah Bernhardt in "Zaire" by Voltaire”，1874，克利夫兰艺术博物馆。
+hero_caption_en: Étienne Carjat, Sarah Bernhardt in "Zaire" by Voltaire, 1874, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/etienne-carjat.json
+figures:
+- id: cle-b0e63714
+  kind: record
+  record: cle-b0e63714
+  caption_zh: Étienne Carjat，“Sarah Bernhardt in "Zaire" by Voltaire”，1874，克利夫兰艺术博物馆。
+  caption_en: Étienne Carjat, Sarah Bernhardt in "Zaire" by Voltaire, 1874, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-12b15de1
+  kind: record
+  record: cle-12b15de1
+  caption_zh: Etienne Carjat，“Untitled (Portrait of a Woman)”，1879，克利夫兰艺术博物馆。
+  caption_en: Etienne Carjat, Untitled (Portrait of a Woman), 1879, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-1c5aefb5
+  kind: record
+  record: cle-1c5aefb5
+  caption_zh: Etienne Carjat，“Untitled (Pair of Portraits)”，1879，克利夫兰艺术博物馆。
+  caption_en: Etienne Carjat, Untitled (Pair of Portraits), 1879, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-f8db429d
+  kind: record
+  record: cle-f8db429d
+  caption_zh: Etienne Carjat，“Untitled (Portrait of a Man)”，1879，克利夫兰艺术博物馆。
+  caption_en: Etienne Carjat, Untitled (Portrait of a Man), 1879, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-35c7b966
+  kind: record
+  record: cle-35c7b966
+  caption_zh: David B. Woodbury，“Military Bridge, Across the Chickahominy, Virginia”，1862，克利夫兰艺术博物馆。
+  caption_en: David B. Woodbury, Military Bridge, Across the Chickahominy, Virginia, 1862, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 1828 年生于法国
+  en: Born in France in 1828
+- zh: 1860 年代在巴黎经营肖像照相馆
+  en: Ran a portrait studio in Paris in the 1860s
+- zh: 以文学家与艺术家肖像闻名
+  en: Known for portraits of writers and artists
+sources:
+- title: 馆藏对象页：Sarah Bernhardt in "Zaire" by Voltaire
+  url: https://www.clevelandart.org/art/1996.245
+- title: 馆藏对象页：Untitled (Portrait of a Woman)
+  url: https://www.clevelandart.org/art/2017.8.2
+- title: 馆藏对象页：Untitled (Pair of Portraits)
+  url: https://www.clevelandart.org/art/2017.8
+related:
+- type: photographers
+  id: eadweard-muybridge
+  title: 埃德沃德·迈布里奇
+- type: photographers
+  id: felice-beato
+  title: 费利切·贝亚托
+- type: photographers
+  id: william-saunders
+  title: 威廉·桑德斯
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: photographers
+  id: bruno-braquehais
+  title: 布吕诺·布拉凯
+- type: photographers
+  id: francis-frith
+  title: 弗朗西斯·弗里斯
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+卡尔雅是法国漫画家、作家和摄影师。1860 年代他经营照相馆，为文艺界人物拍肖像，包括诗人、评论家和演员。他的照片多用深色背景、侧光和半身构图，人物不看镜头，像在思考或刚停下说话。
 
-巴黎肖像摄影家与漫画家，拍摄作家、演员和艺术家。
+页末另附 1 张同期影像，只作年代参照，不是这位作者的作品。
 
----
+### 漫画家的眼睛
+
+画漫画要先抓住一个人的特征，再夸张。卡尔雅拍肖像时反过来：先保留特征，再让表情放松。鼻子、额头和胡子的形状仍然清楚，但不再被变形。这种“减法”让照片比漫画更耐看。
+
+### 深色背景
+
+他很少用布景或道具。背景是一块深色布，光从一侧来，人物从暗处浮出。衣服的褶皱和手的姿势成为主要信息。看这类肖像，可以先看手：放在膝上、夹着烟、扶着椅背，性格常在那里。
+
+### 文学与记忆
+
+他拍过的人物后来成为法国文学史的标准形象：人们记住某位诗人，往往记住的是卡尔雅那张照片。这让肖像摄影有了另一层权力——它不只是记录一个人，也在替后代决定这个人“应该长什么样”。
+
+{{figure:cle-12b15de1}}
+
+{{figure:cle-1c5aefb5}}
+
+{{figure:cle-f8db429d}}
+
+{{figure:cle-35c7b966}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 ## English
+
+Carjat was a French caricaturist, writer and photographer. In the 1860s he ran a studio and portrayed figures from literary and artistic life, including poets, critics and actors. His pictures usually use a dark ground, side light and a half-length frame; the sitter looks away, as if thinking or just interrupted.
+
+The last 1 plates are period reference images, not works by the subject.
+
+### A caricaturist's eye
+
+Caricature begins by seizing a feature and exaggerating it. Carjat reversed the process: keep the feature, relax the expression. Nose, forehead and beard remain distinct without distortion. This subtraction makes the photographs last longer than the drawings.
+
+### The dark ground
+
+He used few sets or props. A dark cloth serves as ground, light comes from one side, and the figure rises out of shadow. Folds of clothing and the position of hands carry the information. Look at the hands first: on a knee, holding a cigarette, resting on a chair, character is often there.
+
+### Literature and memory
+
+His sitters later became the standard images of French literary history: a poet is often remembered through Carjat's photograph. That gives portraiture another power. It does not merely record a person; it decides for later generations what that person should look like.
+
+{{figure:cle-12b15de1}}
+
+{{figure:cle-1c5aefb5}}
+
+{{figure:cle-f8db429d}}
+
+{{figure:cle-35c7b966}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

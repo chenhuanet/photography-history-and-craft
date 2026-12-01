@@ -1,20 +1,142 @@
 ---
 id: frank-chauvassaignes
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Frank Chauvassaignes
-name_zh: 弗兰克·肖瓦萨涅
-years: 19世纪
-country_zh: 法国
-country_en: France
+site: photo
+tier: B
+title_zh: 弗兰克·肖瓦萨涅
+title_en: Frank Chauvassaignes
+dek_zh: 他留下的照片不多，却几乎都在处理同一个问题：风景里那个人到底该站哪里。
+dek_en: 'He left few photographs, and nearly all of them ask the same question: where in a landscape should a person stand?'
+years_zh: 19世纪
+years_en: 19世纪
+difficulty: 入门
+hero: cle-e6a72d67
+hero_caption_zh: Frank Chauvassaignes，“Artist (or Assistant) with Pipe”，1853–1857，克利夫兰艺术博物馆。
+hero_caption_en: Frank Chauvassaignes, Artist (or Assistant) with Pipe, 1853–1857, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/frank-chauvassaignes.json
+figures:
+- id: cle-e6a72d67
+  kind: record
+  record: cle-e6a72d67
+  caption_zh: Frank Chauvassaignes，“Artist (or Assistant) with Pipe”，1853–1857，克利夫兰艺术博物馆。
+  caption_en: Frank Chauvassaignes, Artist (or Assistant) with Pipe, 1853–1857, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-01fc05ab
+  kind: record
+  record: cle-01fc05ab
+  caption_zh: Frank Chauvassaignes，“Landscape with Seated Figure on Stream Bank”，c. 1856，克利夫兰艺术博物馆。
+  caption_en: Frank Chauvassaignes, Landscape with Seated Figure on Stream Bank, c. 1856, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-2169a0ee
+  kind: record
+  record: cle-2169a0ee
+  caption_zh: Frank Chauvassaignes，“Dark Landscape with Hills”，c. 1857，克利夫兰艺术博物馆。
+  caption_en: Frank Chauvassaignes, Dark Landscape with Hills, c. 1857, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-af3c7c10
+  kind: record
+  record: cle-af3c7c10
+  caption_zh: William Henry Fox Talbot，“Winter Trees Reflected in a Pond”，1841–42，克利夫兰艺术博物馆。
+  caption_en: William Henry Fox Talbot, Winter Trees Reflected in a Pond, 1841–42, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-3e2bb507
+  kind: record
+  record: cle-3e2bb507
+  caption_zh: Louis-Auguste Bisson，“Cleveland”，c. 1842–1843，克利夫兰艺术博物馆。
+  caption_en: Louis-Auguste Bisson, Cleveland, c. 1842–1843, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 19 世纪法国业余摄影师
+  en: A nineteenth-century French amateur photographer
+- zh: 作品以盐纸与蛋白照片为主
+  en: His work is mainly salt and albumen prints
+- zh: 存世量少，生平资料有限
+  en: Few works and scant biographical records survive
+sources:
+- title: 馆藏对象页：Artist (or Assistant) with Pipe
+  url: https://www.clevelandart.org/art/1998.174
+- title: 馆藏对象页：Landscape with Seated Figure on Stream Bank
+  url: https://www.clevelandart.org/art/1999.51
+- title: 馆藏对象页：Dark Landscape with Hills
+  url: https://www.clevelandart.org/art/1999.196
+related:
+- type: photographers
+  id: karl-bulla
+  title: 卡尔·布拉
+- type: photographers
+  id: peter-henry-emerson
+  title: 彼得·亨利·埃默森
+- type: photographers
+  id: eugene-atget
+  title: 欧仁·阿杰
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: photographers
+  id: george-wharton-james
+  title: 乔治·沃顿·詹姆斯
+- type: photographers
+  id: c-c-pierce
+  title: C.C. 皮尔斯
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+肖瓦萨涅是19世纪法国业余摄影师，生平资料很少，作品以盐纸和蛋白照片为主。他拍林间小路、河边岩石和带人物的风景，画面安静，尺度不大。因为存世量少，他常被写进早期风景摄影的边角，而不是主线。
 
-法国早期摄影家，档案中有建筑与城市影像。
+页末另附 2 张同期影像，只作年代参照，不是这位作者的作品。
 
----
+### 小风景
+
+他的照片尺寸接近一本书，适合拿在手里看，而不是挂在墙上。构图常把地平线放低，让树和岩石占满画面。人物很小，像不小心走进来的。
+
+### 人在景中
+
+有一张照片里，一个人坐在溪边，背对镜头。他不看风景，也不看我们，只是坐着。这种“无事发生”的状态，让风景不再是背景，而成了一个人待着的地方。
+
+### 业余的意义
+
+业余摄影师不必赶订单，可以反复试同一角度。肖瓦萨涅的照片因此有一种慢：曝光慢，决定也慢。工业化的摄影史常忽略这种人，但很多观看方式正是他们试出来的。
+
+{{figure:cle-01fc05ab}}
+
+{{figure:cle-2169a0ee}}
+
+{{figure:cle-af3c7c10}}
+
+{{figure:cle-3e2bb507}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 ## English
+
+Chauvassaignes was a nineteenth-century French amateur photographer about whom little is known; his surviving work is mainly salt and albumen prints. He photographed forest paths, river rocks and landscapes with figures, quiet in mood and modest in scale. Because so little survives, he appears at the edge rather than the centre of early landscape photography.
+
+The last 2 plates are period reference images, not works by the subject.
+
+### Small landscapes
+
+His prints are close to book size, made to be held rather than hung. The horizon often sits low, letting trees and rocks fill the frame. Figures are small, as if they had wandered in by accident.
+
+### The figure in the landscape
+
+In one picture a man sits by a stream with his back to the camera. He is not looking at the view or at us, only sitting. This state of nothing happening turns landscape from backdrop into a place where someone stays.
+
+### The meaning of amateur
+
+An amateur did not have to meet orders and could return to the same angle. Chauvassaignes's pictures therefore feel slow in exposure and in decision. Industrial histories of photography often overlook such figures, yet many ways of seeing were tested by them.
+
+{{figure:cle-01fc05ab}}
+
+{{figure:cle-2169a0ee}}
+
+{{figure:cle-af3c7c10}}
+
+{{figure:cle-3e2bb507}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

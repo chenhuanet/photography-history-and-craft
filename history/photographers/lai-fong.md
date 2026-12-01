@@ -1,20 +1,174 @@
 ---
 id: lai-fong
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Lai Fong (Afong Studio) (Chinese, c. 1839–1890)
-name_zh: 赖阿芳（阿芳照相馆）
-years: c. 1839–1890
-country_zh: 中国
-country_en: China
+site: photo
+tier: B
+title_zh: 赖阿芳（阿芳照相馆）
+title_en: Lai Fong (Afong Studio)
+dek_zh: 他在香港开照相馆，拍街景也拍肖像：中国商人、英国官员和游客都坐在同一块背景布前。
+dek_en: 'He ran a studio in Hong Kong, photographing streets and sitters: Chinese merchants, British officials and tourists
+  sat before the same backdrop.'
+years_zh: 约1839–1890
+years_en: 约1839–1890
+difficulty: 入门
+hero: cle-62a7a7c2
+hero_caption_zh: Lai Fong (Afong Studio)，“Commercial Street, Canton (recto)”，c. 1860s，克利夫兰艺术博物馆。
+hero_caption_en: Lai Fong (Afong Studio), Commercial Street, Canton (recto), c. 1860s, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/lai-fong.json
+figures:
+- id: cle-62a7a7c2
+  kind: record
+  record: cle-62a7a7c2
+  caption_zh: Lai Fong (Afong Studio)，“Commercial Street, Canton (recto)”，c. 1860s，克利夫兰艺术博物馆。
+  caption_en: Lai Fong (Afong Studio), Commercial Street, Canton (recto), c. 1860s, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-c56cad85
+  kind: record
+  record: cle-c56cad85
+  caption_zh: Lai Fong (Afong Studio)，“Commercial Street, Canton (recto); Untitled (man being carried in sedan chair, verso)”，c.
+    1860s & c. 1880s，克利夫兰艺术博物馆。
+  caption_en: Lai Fong (Afong Studio), Commercial Street, Canton (recto); Untitled (man being carried in sedan chair, verso),
+    c. 1860s & c. 1880s, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-117289d5
+  kind: record
+  record: cle-117289d5
+  caption_zh: Lai Fong (Afong Studio)，“Untitled (Hong Kong, St. John’s Cathedral, from the Parade Ground, H.M. Regiment on
+    Parade)”，1866–73，克利夫兰艺术博物馆。
+  caption_en: Lai Fong (Afong Studio), Untitled (Hong Kong, St. John’s Cathedral, from the Parade Ground, H.M. Regiment on
+    Parade), 1866–73, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-19f34e5e
+  kind: record
+  record: cle-19f34e5e
+  caption_zh: Lai Fong (Afong Studio)，“Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses”，c. 1870，克利夫兰艺术博物馆。
+  caption_en: Lai Fong (Afong Studio), Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses, c. 1870, Cleveland
+    Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-908a68a2
+  kind: record
+  record: cle-908a68a2
+  caption_zh: Lai Fong (Afong Studio)，“Performers”，c. 1870，克利夫兰艺术博物馆。
+  caption_en: Lai Fong (Afong Studio), Performers, c. 1870, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-c034ba81
+  kind: record
+  record: cle-c034ba81
+  caption_zh: Lai Fong (Afong Studio)，“Portrait of a Man at Nanking Tombs/Stone Warriors”，c. 1870，克利夫兰艺术博物馆。
+  caption_en: Lai Fong (Afong Studio), Portrait of a Man at Nanking Tombs/Stone Warriors, c. 1870, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-e46d123b
+  kind: record
+  record: cle-e46d123b
+  caption_zh: Lai Fong (Afong Studio)，“Stone Horses”，c. 1870，克利夫兰艺术博物馆。
+  caption_en: Lai Fong (Afong Studio), Stone Horses, c. 1870, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-ffc39443
+  kind: record
+  record: cle-ffc39443
+  caption_zh: Lai Fong (Afong Studio)，“Portrait of a Naval Officer”，1870s，克利夫兰艺术博物馆。
+  caption_en: Lai Fong (Afong Studio), Portrait of a Naval Officer, 1870s, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 约 1839 年生于中国
+  en: Born in China around 1839
+- zh: 在香港经营阿芳照相馆
+  en: Ran the Afong Studio in Hong Kong
+- zh: 客户包括中外商人、官员与游客
+  en: Clients included Chinese and foreign merchants, officials and travellers
+sources:
+- title: 馆藏对象页：Commercial Street, Canton (recto)
+  url: https://www.clevelandart.org/art/2022.425.a
+- title: 馆藏对象页：Commercial Street, Canton (recto); Untitled (man being carried in sedan chair, verso)
+  url: https://www.clevelandart.org/art/2022.425
+- title: 馆藏对象页：Untitled (Hong Kong, St. John’s Cathedral, from the Parade Ground, H.M. Regiment on Parad…
+  url: https://www.clevelandart.org/art/2020.234
+related:
+- type: photographers
+  id: claude-monet
+  title: 莫奈与摄影
+- type: photographers
+  id: john-thomson
+  title: 约翰·汤姆逊
+- type: photographers
+  id: thomas-child
+  title: 托马斯·奇尔德
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: photographers
+  id: raja-deen-dayal
+  title: 拉贾·迪恩·达亚尔
+- type: photographers
+  id: samuel-bourne
+  title: 塞缪尔·伯恩
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+赖阿芳是19世纪香港最著名的华人摄影师之一，经营阿芳照相馆。他拍港口、街道、建筑和人物，也为中外客户拍肖像。作品在构图和用光上兼有中国肖像画习惯与欧洲商业摄影规范，是早期跨文化视觉实践的重要样本。
 
-香港早期商业摄影工作室阿芳照相馆的摄影师，拍摄香港、广州、福州与东亚城市肖像。
+### 港口与街道
 
----
+他拍香港的码头、船只和依山而建的街道，画面层次多，远景常被雾或曝光压淡。这些照片既卖给游客，也被机构收藏，成为城市早期形象的基础。
+
+### 两块背景布
+
+给华人客户拍照时，他常用中式家具、花瓶和书画作背景；给欧洲客户拍照时，背景换成圆柱、窗帘和地毯。同一个人，两套舞台。这种切换说明肖像不仅是记录，也是身份表演。
+
+### 技术的限制
+
+湿版和长曝光要求被拍者坐稳，孩子和动物很难拍。他的照片里人物姿势偏正式，不完全是因为审美，也是因为不能动。技术条件直接写进了身体语言。
+
+{{figure:cle-c56cad85}}
+
+{{figure:cle-117289d5}}
+
+{{figure:cle-19f34e5e}}
+
+{{figure:cle-908a68a2}}
+
+{{figure:cle-c034ba81}}
+
+{{figure:cle-e46d123b}}
+
+{{figure:cle-ffc39443}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 ## English
+
+Lai Fong was among the best-known Chinese photographers in nineteenth-century Hong Kong, running the Afong Studio. He photographed the harbour, streets, buildings and people, and made portraits for Chinese and foreign clients. His work combines habits from Chinese portraiture with European commercial practice, an important case of early cross-cultural image-making.
+
+### Harbour and streets
+
+He photographed Hong Kong's wharves, boats and streets built against the slope, with layered depth and distant views faded by mist or exposure. Sold to tourists and collected by institutions, they became the base image of the early city.
+
+### Two backdrops
+
+For Chinese clients he often used Chinese furniture, vases and painting; for European clients, columns, curtains and carpets. One photographer, two stages. The switch shows that portraiture is a performance of identity as much as a record.
+
+### Technical limits
+
+Wet plates and long exposures demanded stillness; children and animals were difficult. The formal postures in his portraits are not only aesthetic but technical: sitters could not move. Technique is written into body language.
+
+{{figure:cle-c56cad85}}
+
+{{figure:cle-117289d5}}
+
+{{figure:cle-19f34e5e}}
+
+{{figure:cle-908a68a2}}
+
+{{figure:cle-c034ba81}}
+
+{{figure:cle-e46d123b}}
+
+{{figure:cle-ffc39443}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

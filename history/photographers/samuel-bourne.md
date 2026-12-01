@@ -1,20 +1,175 @@
 ---
 id: samuel-bourne
 collection: photographers
-source_module: photo-history/photo_data.py
-name_en: Samuel Bourne
-name_zh: 塞缪尔·伯恩
-years: 1834–1912
-country_zh: 英国
-country_en: Britain
+site: photo
+tier: B
+title_zh: 塞缪尔·伯恩
+title_en: Samuel Bourne
+dek_zh: 他在印度走了七年，背着暗房翻山，拍下喜马拉雅和莫卧儿建筑。
+dek_en: He spent seven years in India, carrying a darkroom over mountains, photographing the Himalaya and Mughal architecture.
+years_zh: 1834–1912
+years_en: 1834–1912
+difficulty: 入门
+hero: cle-09ea3bc0
+hero_caption_zh: Samuel Bourne，“Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle”，1863–70，克利夫兰艺术博物馆。
+hero_caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum
+  of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/samuel-bourne.json
+figures:
+- id: cle-09ea3bc0
+  kind: record
+  record: cle-09ea3bc0
+  caption_zh: Samuel Bourne，“Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of
+    Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-0d92f1c7
+  kind: record
+  record: cle-0d92f1c7
+  caption_zh: Samuel Bourne，“Shimla. The Church Through the Trees, from Jakko”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, Shimla. The Church Through the Trees, from Jakko, 1863–70, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-10acabe2
+  kind: record
+  record: cle-10acabe2
+  caption_zh: Samuel Bourne，“Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter, 1863–70,
+    Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-1233d2c3
+  kind: record
+  record: cle-1233d2c3
+  caption_zh: Samuel Bourne，“The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House, 1863–70,
+    Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-1d5901cf
+  kind: record
+  record: cle-1d5901cf
+  caption_zh: Samuel Bourne，“Delhi. Gateway of Allahood Deen's Palace, Old Delhi”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, Delhi. Gateway of Allahood Deen's Palace, Old Delhi, 1863–70, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-26411205
+  kind: record
+  record: cle-26411205
+  caption_zh: Samuel Bourne，“Agra. View of the Taj from the Garden”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, Agra. View of the Taj from the Garden, 1863–70, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-29a4f29c
+  kind: record
+  record: cle-29a4f29c
+  caption_zh: Samuel Bourne，“The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above
+    the Level of the Sea”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above
+    the Level of the Sea, 1863–70, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-2e4f1ddc
+  kind: record
+  record: cle-2e4f1ddc
+  caption_zh: Samuel Bourne，“Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse,
+    1863–70, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 1834 年生于英国
+  en: Born in Britain in 1834
+- zh: 1863–1870 年在印度长途拍摄
+  en: Photographed extensively in India, 1863–70
+- zh: 参与创办 Bourne & Shepherd 照相馆
+  en: Co-founded the studio Bourne & Shepherd
+sources:
+- title: 馆藏对象页：Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle
+  url: https://www.clevelandart.org/art/2024.5.42
+- title: 馆藏对象页：Shimla. The Church Through the Trees, from Jakko
+  url: https://www.clevelandart.org/art/2024.5.11
+- title: 馆藏对象页：Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter
+  url: https://www.clevelandart.org/art/2024.5.10
+related:
+- type: photographers
+  id: william-pryor-floyd
+  title: 威廉·普赖尔·弗洛伊德
+- type: photographers
+  id: felice-beato
+  title: 费利切·贝亚托
+- type: photographers
+  id: william-saunders
+  title: 威廉·桑德斯
+- type: chapters
+  id: architecture
+  title: 建筑与空间
+- type: photographers
+  id: john-thomson
+  title: 约翰·汤姆逊
+- type: photographers
+  id: eadweard-muybridge
+  title: 埃德沃德·迈布里奇
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**小传**
+伯恩是英国摄影师，1863 至 1870 年在印度工作，后与合伙人创办 Bourne & Shepherd 照相馆。他长途旅行，拍摄喜马拉雅山、克什米尔、寺庙和城市，作品以清晰、宏大著称，大量销往欧洲。
 
-19世纪印度风景与遗址摄影家，Bourne & Shepherd 工作室的核心人物。
+### 带暗房上山
 
----
+他雇几十个脚夫搬运设备、玻璃版和帐篷暗房，在海拔几千米处涂版曝光。每张照片的成本极高，因此构图必须一次成功。这种条件造就了他照片的“稳”。
+
+### 喜马拉雅
+
+他拍雪峰时把前景的岩石、经幡或人影放进去，让远山有尺度。照片里的山常显得比实际更近，因为长焦和压缩透视。这种“可接近的崇高”很受欧洲市场欢迎。
+
+### 照相馆与后继
+
+1870 年他回国经营丝绸生意，照相馆由合伙人继续，存续到20世纪。今天流通的许多“伯恩”照片其实出自照相馆其他摄影师之手。署名再一次比作者活得更久。
+
+{{figure:cle-0d92f1c7}}
+
+{{figure:cle-10acabe2}}
+
+{{figure:cle-1233d2c3}}
+
+{{figure:cle-1d5901cf}}
+
+{{figure:cle-26411205}}
+
+{{figure:cle-29a4f29c}}
+
+{{figure:cle-2e4f1ddc}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 ## English
+
+Bourne was a British photographer who worked in India from 1863 to 1870 and later co-founded the studio Bourne & Shepherd. He travelled long distances, photographing the Himalaya, Kashmir, temples and cities. His work is known for clarity and grandeur and sold widely in Europe.
+
+### A darkroom in the mountains
+
+He hired dozens of porters to carry equipment, glass plates and a tent darkroom, coating and exposing at thousands of metres. Each image was expensive, so composition had to work first time. The conditions produced his steadiness.
+
+### The Himalaya
+
+He put rocks, prayer flags or figures in the foreground so distant peaks had scale. The mountains often look closer than they are because of long lenses and compressed perspective. This accessible sublime sold well in Europe.
+
+### Studio and afterlife
+
+In 1870 he returned to Britain to trade in silk while his partners continued the studio, which lasted into the twentieth century. Many photographs circulating as Bourne were made by others in the firm. The name again outlived the author.
+
+{{figure:cle-0d92f1c7}}
+
+{{figure:cle-10acabe2}}
+
+{{figure:cle-1233d2c3}}
+
+{{figure:cle-1d5901cf}}
+
+{{figure:cle-26411205}}
+
+{{figure:cle-29a4f29c}}
+
+{{figure:cle-2e4f1ddc}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
