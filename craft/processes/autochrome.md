@@ -1,0 +1,175 @@
+---
+id: autochrome
+collection: processes
+site: photo
+tier: A
+title_zh: 奥托克罗姆
+title_en: Autochrome
+dek_zh: 第一张真正走进家庭的彩色照片：土豆淀粉做的滤色屏。
+dek_en: 'The first colour photograph that entered the home: a filter screen made of potato starch.'
+years_zh: 1907–1935
+years_en: 1907–1935
+difficulty: 进阶
+hero: auto-1b2f8015
+hero_caption_zh: Herbert Ponting，“Greatwall large”，1907，维基共享资源。
+hero_caption_en: Herbert Ponting, Greatwall large, 1907, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/autochrome.json
+figures:
+- id: auto-1b2f8015
+  kind: record
+  record: auto-1b2f8015
+  caption_zh: Herbert Ponting，“Greatwall large”，1907，维基共享资源。
+  caption_en: Herbert Ponting, Greatwall large, 1907, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-34c11ee6
+  kind: record
+  record: auto-34c11ee6
+  caption_zh: Underwood & Underwood.，“View of interior of grocery store, from outside, Guayaquil, Ecuador”，1907，维基共享资源。
+  caption_en: Underwood & Underwood., View of interior of grocery store, from outside, Guayaquil, Ecuador, 1907, Wikimedia
+    Commons.
+  credit: 维基共享资源 · Public domain
+- id: cle-3b5971ba
+  kind: record
+  record: cle-3b5971ba
+  caption_zh: Frédéric Boissonnas，“The Parthenon”，c. 1907–20，克利夫兰艺术博物馆。
+  caption_en: Frédéric Boissonnas, The Parthenon, c. 1907–20, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: today-07-07-img1
+  kind: record
+  record: today-07-07-img1
+  caption_zh: Walery, Polish-British, 1863-1929，《女神遊樂廳 · 影像 1》，1907-07-07，Commons。
+  caption_en: Walery, Polish-British, 1863-1929, 1907-07-07, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-07-07-img2
+  kind: record
+  record: today-07-07-img2
+  caption_zh: Jules Chéret，《女神遊樂廳 · 影像 2》，1907-07-07，Commons。
+  caption_en: Jules Chéret, 1907-07-07, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-07-07-img3
+  kind: record
+  record: today-07-07-img3
+  caption_zh: Lucien Waléry，《女神遊樂廳 · 影像 3》，1907-07-07，Commons。
+  caption_en: Lucien Waléry, 1907-07-07, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-07-07-img4
+  kind: record
+  record: today-07-07-img4
+  caption_zh: Jean de Paleologu，《女神遊樂廳 · 影像 4》，1907-07-07，Commons。
+  caption_en: Jean de Paleologu, 1907-07-07, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-07-07-img5
+  kind: record
+  record: today-07-07-img5
+  caption_zh: Unknown authorUnknown author，《女神遊樂廳 · 影像 5》，1907-07-07，Commons。
+  caption_en: Unknown authorUnknown author, 1907-07-07, Wikimedia Commons.
+  credit: Commons · Public domain
+key_facts:
+- zh: 奥托克罗姆是加色法彩色摄影
+  en: Autochrome is an additive colour process
+- zh: 染色淀粉颗粒充当滤色屏
+  en: Dyed starch grains act as the colour filter screen
+- zh: 必须透光观看，颜色偏柔和
+  en: It must be seen by transmitted light and looks softly coloured
+sources:
+- title: 馆藏对象页：Greatwall large
+  url: https://commons.wikimedia.org/wiki/File:Greatwall_large.jpg
+- title: 馆藏对象页：View of interior of grocery store, from outside, Guayaquil, Ecuador
+  url: https://commons.wikimedia.org/wiki/File:View_of_interior_of_grocery_store,_from_outside,_Guayaquil,_Ecuador_LCCN92515804.jpg
+- title: 馆藏对象页：The Parthenon
+  url: https://www.clevelandart.org/art/2021.56
+- title: 馆藏对象页：女神遊樂廳 · 影像 1
+  url: https://commons.wikimedia.org/wiki/File:Baker_Charleston.jpg
+related:
+- type: processes
+  id: medium-format
+  title: 中画幅
+- type: processes
+  id: gelatin-silver
+  title: 明胶银盐
+- type: processes
+  id: 35mm
+  title: 35 毫米
+- type: processes
+  id: colour-transparency
+  title: 彩色反转片
+- type: processes
+  id: dye-transfer
+  title: 染料转印
+- type: processes
+  id: platinum
+  title: 铂金印相
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+奥托克罗姆在玻璃板上铺一层染成红、绿、蓝的土豆淀粉微粒，再涂全色乳剂。光线穿过微粒再感光，冲洗后反转成正像。看片时要透光，颜色由微粒的分布决定，颗粒感明显。
+
+### 加色而非减色
+
+奥托克罗姆没有青、品红、黄三层，而是靠红绿蓝微粒混合。因此它不能放大复制，只能原尺寸观看。这也是它后来被减色法取代的原因之一。
+
+### 上手看
+
+玻璃正像要对着光看，背面常贴黑纸。颜色不饱和，皮肤偏橙，天空偏紫，这些偏差成了奥托克罗姆的标志性气质。
+
+### 家庭与旅行
+
+1907 年后，富裕家庭用它记录旅行与花园。它把彩色摄影从实验室带到客厅，也让“彩色是奢侈品”这句话又流行了三十年。
+
+{{figure:auto-34c11ee6}}
+
+{{figure:cle-3b5971ba}}
+
+{{figure:today-07-07-img1}}
+
+{{figure:today-07-07-img2}}
+
+{{figure:today-07-07-img3}}
+
+{{figure:today-07-07-img4}}
+
+{{figure:today-07-07-img5}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
+
+**图版说明**　本页图版为同一时期的相关影像，用于呈现当时的出品面貌与材质感，并非该工艺的直接样张。
+
+## English
+
+Autochrome spreads potato-starch grains dyed red, green and blue on glass, then coats a panchromatic emulsion. Light passes through the grains before exposing the plate, and reversal processing yields a positive. The plate is viewed by transmitted light; colour comes from the grain distribution, and the grain is visible.
+
+### Additive, not subtractive
+
+Autochrome has no cyan, magenta and yellow layers; it mixes red, green and blue grains. It therefore cannot be enlarged for reproduction and must be seen at plate size, one reason subtractive colour displaced it.
+
+### Handling a plate
+
+The glass positive is held against the light, usually backed with black paper. Colours are muted, skin tends orange and skies violet, and these shifts became its signature mood.
+
+### Home and travel
+
+After 1907 well-off households used it for travel and gardens. It carried colour photography from the laboratory into the drawing room and kept the idea of colour as luxury alive for another thirty years.
+
+{{figure:auto-34c11ee6}}
+
+{{figure:cle-3b5971ba}}
+
+{{figure:today-07-07-img1}}
+
+{{figure:today-07-07-img2}}
+
+{{figure:today-07-07-img3}}
+
+{{figure:today-07-07-img4}}
+
+{{figure:today-07-07-img5}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Note on plates**  The plates are period images chosen to show the look and material character of the era; they are not specimens of the process itself.
