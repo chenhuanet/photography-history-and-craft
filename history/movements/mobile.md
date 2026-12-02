@@ -105,7 +105,7 @@ updated: '2026-12-01'
 
 ## 中文
 
-2000 年代手机摄像头普及，拍摄、编辑、发送和发布被压进同一块屏幕。照片不再需要专门的设备或仪式，数量爆炸，观看变成滑动；同时，位置、时间和社交关系被写进每张图。
+2000 年代手机摄像头普及，拍摄、编辑、发送和发布被压进同一块屏幕。照片不再需要专门的设备或仪式，数量爆炸，观看变成滑动；同时，位置、时间和社交关系被写进每张图。本页只有一张记录图版（火星车自拍），它不是手机照片；放在这里，是为了对照“自拍”如何从人的手势变成机器臂的合成。
 
 ### 竖屏
 
@@ -133,13 +133,13 @@ updated: '2026-12-01'
 
 {{figure:mobile-archive}}
 
-本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；图版按图注著录，未标“同期图版（非本页作者作品）”者为本页主题的站内记录，不必然等同于同一作者的亲笔原作。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
 
 把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
 
 ## English
 
-Phone cameras spread in the 2000s, compressing shooting, editing, sending and publishing into one screen. Photographs no longer need a dedicated device or ritual; quantity explodes and viewing becomes swiping, while location, time and social relations are written into every image.
+Phone cameras spread in the 2000s, compressing shooting, editing, sending and publishing into one screen. Photographs no longer need a dedicated device or ritual; quantity explodes and viewing becomes swiping, while location, time and social relations are written into every image. The only plate here is a rover selfie, not a phone photograph; it is included to contrast how the selfie shifts from a human gesture to a robot arm's composite.
 
 ### Vertical
 
@@ -167,4 +167,4 @@ Algorithms decide which photograph is seen and filters which face is accepted. T
 
 {{figure:mobile-archive}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
