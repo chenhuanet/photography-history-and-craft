@@ -20,51 +20,58 @@ figures:
 - id: auto-06fb6b4c
   kind: record
   record: auto-06fb6b4c
-  caption_zh: Photochrom Print Collection，“Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland”，1890，维基共享资源。
-  caption_en: Photochrom Print Collection, Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland, 1890, Wikimedia
-    Commons.
+  caption_zh: 同期图版（非作者作品）：Photochrom Print Collection，“Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland”，1890，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, Bernese Alps, from Stanserhorn, Bernese
+    Oberland, Switzerland, 1890, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-09600962
   kind: record
   record: auto-09600962
-  caption_zh: Photochrom Print Collection，“Castle Hohenschwangau and Algau Alps, Bavaria, Germany”，1890，维基共享资源。
-  caption_en: Photochrom Print Collection, Castle Hohenschwangau and Algau Alps, Bavaria, Germany, 1890, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Photochrom Print Collection，“Castle Hohenschwangau and Algau Alps, Bavaria, Germany”，1890，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, Castle Hohenschwangau and Algau Alps, Bavaria,
+    Germany, 1890, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-0b0252e5
   kind: record
   record: auto-0b0252e5
-  caption_zh: Photochrom Print Collection，“Einsiedeln, interior of Church, Schwyz”，1890，维基共享资源。
-  caption_en: Photochrom Print Collection, Einsiedeln, interior of Church, Schwyz, 1890, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Photochrom Print Collection，“Einsiedeln, interior of Church, Schwyz”，1890，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, Einsiedeln, interior of Church, Schwyz,
+    1890, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-13bd4cec
   kind: record
   record: auto-13bd4cec
-  caption_zh: Photochrom Print Collection，“The Alps, Berne, Switzerland-LCCN20017”，1890，维基共享资源。
-  caption_en: Photochrom Print Collection, The Alps, Berne, Switzerland-LCCN20017, 1890, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Photochrom Print Collection，“The Alps, Berne, Switzerland-LCCN20017”，1890，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, The Alps, Berne, Switzerland-LCCN20017,
+    1890, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-515427d2
   kind: record
   record: auto-515427d2
-  caption_zh: Photochrom Print Collection，“Opera House staircase, Paris, France-L”，1890，维基共享资源。
-  caption_en: Photochrom Print Collection, Opera House staircase, Paris, France-L, 1890, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Photochrom Print Collection，“Opera House staircase, Paris, France-L”，1890，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, Opera House staircase, Paris, France-L,
+    1890, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-68a7e90a
   kind: record
   record: auto-68a7e90a
-  caption_zh: Photochrom Print Collection，“The theatre, interior, Monte Carlo, Riviera”，1890，维基共享资源。
-  caption_en: Photochrom Print Collection, The theatre, interior, Monte Carlo, Riviera, 1890, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Photochrom Print Collection，“The theatre, interior, Monte Carlo, Riviera”，1890，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, The theatre, interior, Monte Carlo, Riviera,
+    1890, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-843ff6a2
   kind: record
   record: auto-843ff6a2
-  caption_zh: Rijksmuseum，“Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap”，1910，维基共享资源。
-  caption_en: Rijksmuseum, Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap, 1910, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Rijksmuseum，“Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap”，1910，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Rijksmuseum, Portret van een vrouw met hoed, zittend voor een wandtapijt
+    met landschap, 1910, Wikimedia Commons.'
   credit: 维基共享资源 · CC0 1.0
 - id: auto-2901fe40
   kind: record
   record: auto-2901fe40
-  caption_zh: Sergei Prokudin-Gorskii，“Jewish Children with their Teacher in Samarkand”，1905，维基共享资源。
-  caption_en: Sergei Prokudin-Gorskii, Jewish Children with their Teacher in Samarkand, 1905, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Sergei Prokudin-Gorskii，“Jewish Children with their Teacher in Samarkand”，1905，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Sergei Prokudin-Gorskii, Jewish Children with their Teacher in Samarkand,
+    1905, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 1935 年柯达克罗姆上市
@@ -109,6 +116,8 @@ updated: '2026-12-01'
 
 彩色摄影在十九世纪已有实验，但直到 1935 年柯达克罗姆、1936 年爱克发彩色等胶片上市，才成为稳定的工业媒介。杂志、广告和战争宣传先大规模使用它；艺术摄影则长期怀疑颜色太甜、太像广告。
 
+页末另附 8 张同期图版（非本页作者作品），只作年代与风格参照。
+
 ### 色层
 
 彩色胶片把红、绿、蓝分成不同感光层，再在显影中生成染料。颜色不是直接记录，而是三层黑白信息 later 合成；真实感从一开始就是制造出来的。
@@ -142,6 +151,8 @@ updated: '2026-12-01'
 ## English
 
 Colour photography was experimented with in the nineteenth century, but only with films such as Kodachrome (1935) and Agfacolor (1936) did it become a stable industrial medium. Magazines, advertising and wartime propaganda used it at scale first; art photography long suspected colour of being too sweet, too much like advertising.
+
+The last 8 plates are period references, not works by the subject of this page.
 
 ### Dye layers
 

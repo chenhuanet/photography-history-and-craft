@@ -1,10 +1,16 @@
 ---
+license_en: CC BY-NC-SA 4.0
+medium_en: external link (no image)
+source_short_en: The British Museum
+date_label_en: 19th–20th century
+creator_en: The British Museum
 id: lnk-bm
 collection: links
 content_type: link
 type_evidence: 仅外链卡
 review_status: clean
 title: 大英博物馆 · 馆藏影像
+title_en: The British Museum · collection images
 year: 1850
 date_label: 19–20 世纪
 era: 19世纪

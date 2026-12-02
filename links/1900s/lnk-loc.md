@@ -1,10 +1,16 @@
 ---
+license_en: Rights status not evaluated
+medium_en: external link (no image)
+source_short_en: Library of Congress
+date_label_en: 19th–20th century
+creator_en: Library of Congress
 id: lnk-loc
 collection: links
 content_type: link
 type_evidence: 仅外链卡
 review_status: clean
 title: 美国国会图书馆 · 未评估影像
+title_en: Library of Congress · unassessed images
 year: 1900
 date_label: 19–20 世纪
 era: 20世纪

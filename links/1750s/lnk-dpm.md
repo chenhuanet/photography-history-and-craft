@@ -1,10 +1,16 @@
 ---
+license_en: All rights reserved; bulk harvesting prohibited
+medium_en: external link (no image)
+source_short_en: The Palace Museum
+date_label_en: Former Qing court collection
+creator_en: The Palace Museum
 id: lnk-dpm
 collection: links
 content_type: link
 type_evidence: 仅外链卡
 review_status: clean
 title: 故宫博物院 · 数字文物库
+title_en: The Palace Museum · Digital Collection
 year: 1750
 date_label: 清宫旧藏
 era: 18世纪

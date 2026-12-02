@@ -20,44 +20,47 @@ figures:
 - id: auto-2c18eb8a
   kind: record
   record: auto-2c18eb8a
-  caption_zh: NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew).，“The Blue Marble 4463x4163”，1972，维基共享资源。
-  caption_en: NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew)., The Blue Marble 4463x4163,
-    1972, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew).，“The Blue Marble
+    4463x4163”，1972，维基共享资源。
+  caption_en: 'Period reference (not by the subject): NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo
+    17 crew)., The Blue Marble 4463x4163, 1972, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-d4c0bef5
   kind: record
   record: auto-d4c0bef5
-  caption_zh: NASA，“Apollo 17 Blue Marble original orientation (AS17-148-22727)”，1972，维基共享资源。
-  caption_en: NASA, Apollo 17 Blue Marble original orientation (AS17-148-22727), 1972, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：NASA，“Apollo 17 Blue Marble original orientation (AS17-148-22727)”，1972，维基共享资源。
+  caption_en: 'Period reference (not by the subject): NASA, Apollo 17 Blue Marble original orientation (AS17-148-22727), 1972,
+    Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-f83edb0e
   kind: record
   record: auto-f83edb0e
-  caption_zh: 'NASA’s Terra satellite for the MODIS imageries, combined by Meow . Credit: NASA Goddard Space Flight Center
-    Image by Ret，“Blue Marble 2002”，2002，维基共享资源。'
-  caption_en: 'NASA’s Terra satellite for the MODIS imageries, combined by Meow . Credit: NASA Goddard Space Flight Center
-    Image by Ret, Blue Marble 2002, 2002, Wikimedia Commons.'
+  caption_zh: '同期图版（非作者作品）：NASA’s Terra satellite for the MODIS imageries, combined by Meow . Credit: NASA Goddard Space Flight
+    Center Image by Ret，“Blue Marble 2002”，2002，维基共享资源。'
+  caption_en: 'Period reference (not by the subject): NASA’s Terra satellite for the MODIS imageries, combined by Meow . Credit:
+    NASA Goddard Space Flight Center Image by Ret, Blue Marble 2002, 2002, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-6bea2f0e
   kind: record
   record: auto-6bea2f0e
-  caption_zh: NASA images by Reto Stöckli, based on data from NASA and NOAA，“Blue Marble Eastern Hemisphere”，2007，维基共享资源。
-  caption_en: NASA images by Reto Stöckli, based on data from NASA and NOAA, Blue Marble Eastern Hemisphere, 2007, Wikimedia
-    Commons.
+  caption_zh: 同期图版（非作者作品）：NASA images by Reto Stöckli, based on data from NASA and NOAA，“Blue Marble Eastern Hemisphere”，2007，维基共享资源。
+  caption_en: 'Period reference (not by the subject): NASA images by Reto Stöckli, based on data from NASA and NOAA, Blue
+    Marble Eastern Hemisphere, 2007, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-6eddacc9
   kind: record
   record: auto-6eddacc9
-  caption_zh: NASA/Scott Kelly，“ISS-44 Night Earth Observation of an Aurora Australis”，2015，维基共享资源。
-  caption_en: NASA/Scott Kelly, ISS-44 Night Earth Observation of an Aurora Australis, 2015, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：NASA/Scott Kelly，“ISS-44 Night Earth Observation of an Aurora Australis”，2015，维基共享资源。
+  caption_en: 'Period reference (not by the subject): NASA/Scott Kelly, ISS-44 Night Earth Observation of an Aurora Australis,
+    2015, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-42a5b765
   kind: record
   record: auto-42a5b765
-  caption_zh: Astronaut photographs ISS006-E-47517 and ISS006-E-51691, and those comprising the movie were taken with a Kodak
-    DCS760 d，“Photographs of Auroras from Space (4106 - 47517 lrg)”，2004，维基共享资源。
-  caption_en: Astronaut photographs ISS006-E-47517 and ISS006-E-51691, and those comprising the movie were taken with a Kodak
-    DCS760 d, Photographs of Auroras from Space (4106 - 47517 lrg), 2004, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Astronaut photographs ISS006-E-47517 and ISS006-E-51691, and those comprising the movie were taken
+    with a Kodak DCS760 d，“Photographs of Auroras from Space (4106 - 47517 lrg)”，2004，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Astronaut photographs ISS006-E-47517 and ISS006-E-51691, and those comprising
+    the movie were taken with a Kodak DCS760 d, Photographs of Auroras from Space (4106 - 47517 lrg), 2004, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: sat-bands
   kind: diagram
@@ -114,6 +117,8 @@ updated: '2026-12-01'
 
 1972 年 Landsat 1 开始持续拍摄地球，卫星影像从军事侦察进入民用环境监测。多光谱传感器能看见肉眼看不到的波段；地图不再只画边界，也画温度、湿度和植被变化。
 
+页末另附 6 张同期图版（非本页作者作品），只作年代与风格参照。
+
 ### 尺度
 
 一张卫星图可以覆盖一个国家，细节被压成像素。尺度改变问题：洪水、森林砍伐和城市扩张只能在大范围里被看见。
@@ -147,6 +152,8 @@ updated: '2026-12-01'
 ## English
 
 Landsat 1 began continuous Earth imaging in 1972, and satellite imagery moved from military reconnaissance into civilian environmental monitoring. Multispectral sensors see bands invisible to the eye; maps now show temperature, moisture and vegetation change as well as borders.
+
+The last 6 plates are period references, not works by the subject of this page.
 
 ### Scale
 

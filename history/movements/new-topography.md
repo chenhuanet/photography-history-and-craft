@@ -19,38 +19,38 @@ figures:
 - id: today-11-01-img1
   kind: record
   record: today-11-01-img1
-  caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 1》，1941-11-01，Commons。
-  caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Ansel Adams，《安塞尔·亚当斯 · 影像 1》，1941-11-01，Commons。
+  caption_en: 'Period reference (not by the subject): Ansel Adams, 1941-11-01, Wikimedia Commons.'
   credit: Commons · Public domain
 - id: today-11-01-img2
   kind: record
   record: today-11-01-img2
-  caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 2》，1941-11-01，Commons。
-  caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Ansel Adams，《安塞尔·亚当斯 · 影像 2》，1941-11-01，Commons。
+  caption_en: 'Period reference (not by the subject): Ansel Adams, 1941-11-01, Wikimedia Commons.'
   credit: Commons · Public domain
 - id: today-11-01-img3
   kind: record
   record: today-11-01-img3
-  caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 3》，1941-11-01，Commons。
-  caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Ansel Adams，《安塞尔·亚当斯 · 影像 3》，1941-11-01，Commons。
+  caption_en: 'Period reference (not by the subject): Ansel Adams, 1941-11-01, Wikimedia Commons.'
   credit: Commons · Public domain
 - id: today-11-01-img4
   kind: record
   record: today-11-01-img4
-  caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 4》，1941-11-01，Commons。
-  caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Ansel Adams，《安塞尔·亚当斯 · 影像 4》，1941-11-01，Commons。
+  caption_en: 'Period reference (not by the subject): Ansel Adams, 1941-11-01, Wikimedia Commons.'
   credit: Commons · Public domain
 - id: today-11-01-img5
   kind: record
   record: today-11-01-img5
-  caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 5》，1941-11-01，Commons。
-  caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Ansel Adams，《安塞尔·亚当斯 · 影像 5》，1941-11-01，Commons。
+  caption_en: 'Period reference (not by the subject): Ansel Adams, 1941-11-01, Wikimedia Commons.'
   credit: Commons · Public domain
 - id: today-11-01-img6
   kind: record
   record: today-11-01-img6
-  caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 6》，1941-11-01，Commons。
-  caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Ansel Adams，《安塞尔·亚当斯 · 影像 6》，1941-11-01，Commons。
+  caption_en: 'Period reference (not by the subject): Ansel Adams, 1941-11-01, Wikimedia Commons.'
   credit: Commons · Public domain
 - id: newtopo-view
   kind: diagram
@@ -107,6 +107,8 @@ updated: '2026-12-01'
 
 1960 年代末，美国摄影师开始用冷静、正面、无戏剧性的构图拍城市边缘和基础设施。1975 年“新地形：人为改变的风景”展览给这一倾向命名；照片像证据，拒绝把开发拍成悲剧或进步。
 
+页末另附 6 张同期图版（非本页作者作品），只作年代与风格参照。
+
 ### 正面
 
 摄影师常把相机端平，像测量员一样面对房屋、围墙和停车场。没有英雄角度，也没有风景画的远景诱惑。
@@ -140,6 +142,8 @@ updated: '2026-12-01'
 ## English
 
 In the late 1960s American photographers began using cool, frontal, undramatic compositions for urban edges and infrastructure. The 1975 exhibition New Topographics: Photographs of a Man-Altered Landscape named the tendency; pictures worked as evidence and refused to make development tragedy or progress.
+
+The last 6 plates are period references, not works by the subject of this page.
 
 ### Frontal
 

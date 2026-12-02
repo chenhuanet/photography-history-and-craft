@@ -19,50 +19,54 @@ figures:
 - id: today-11-01-img1
   kind: record
   record: today-11-01-img1
-  caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 1》，1941-11-01，Commons。
-  caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Ansel Adams，《安塞尔·亚当斯 · 影像 1》，1941-11-01，Commons。
+  caption_en: 'Period reference (not by the subject): Ansel Adams, 1941-11-01, Wikimedia Commons.'
   credit: Commons · Public domain
 - id: today-11-01-img2
   kind: record
   record: today-11-01-img2
-  caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 2》，1941-11-01，Commons。
-  caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Ansel Adams，《安塞尔·亚当斯 · 影像 2》，1941-11-01，Commons。
+  caption_en: 'Period reference (not by the subject): Ansel Adams, 1941-11-01, Wikimedia Commons.'
   credit: Commons · Public domain
 - id: today-11-01-img3
   kind: record
   record: today-11-01-img3
-  caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 3》，1941-11-01，Commons。
-  caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Ansel Adams，《安塞尔·亚当斯 · 影像 3》，1941-11-01，Commons。
+  caption_en: 'Period reference (not by the subject): Ansel Adams, 1941-11-01, Wikimedia Commons.'
   credit: Commons · Public domain
 - id: today-11-01-img4
   kind: record
   record: today-11-01-img4
-  caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 4》，1941-11-01，Commons。
-  caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Ansel Adams，《安塞尔·亚当斯 · 影像 4》，1941-11-01，Commons。
+  caption_en: 'Period reference (not by the subject): Ansel Adams, 1941-11-01, Wikimedia Commons.'
   credit: Commons · Public domain
 - id: auto-13ff8082
   kind: record
   record: auto-13ff8082
-  caption_zh: Arthur Rothstein，“Heavy black clouds of dust rising over”，1936，维基共享资源。
-  caption_en: Arthur Rothstein, Heavy black clouds of dust rising over, 1936, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Arthur Rothstein，“Heavy black clouds of dust rising over”，1936，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Arthur Rothstein, Heavy black clouds of dust rising over, 1936, Wikimedia
+    Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-1c8b5c60
   kind: record
   record: auto-1c8b5c60
-  caption_zh: Arthur Rothstein，“Oklahoman boy during the Dust Bowl era”，1936，维基共享资源。
-  caption_en: Arthur Rothstein, Oklahoman boy during the Dust Bowl era, 1936, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Arthur Rothstein，“Oklahoman boy during the Dust Bowl era”，1936，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Arthur Rothstein, Oklahoman boy during the Dust Bowl era, 1936, Wikimedia
+    Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-62bc4676
   kind: record
   record: auto-62bc4676
-  caption_zh: Arthur Rothstein，“Dust Bowl winds pile up against barn in Kansas”，1936，维基共享资源。
-  caption_en: Arthur Rothstein, Dust Bowl winds pile up against barn in Kansas, 1936, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Arthur Rothstein，“Dust Bowl winds pile up against barn in Kansas”，1936，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Arthur Rothstein, Dust Bowl winds pile up against barn in Kansas, 1936,
+    Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-c448c198
   kind: record
   record: auto-c448c198
-  caption_zh: Arthur Rothstein，“Farmer walking in dust storm Cimarron County Oklahoma2”，1936，维基共享资源。
-  caption_en: Arthur Rothstein, Farmer walking in dust storm Cimarron County Oklahoma2, 1936, Wikimedia Commons.
+  caption_zh: 同期图版（非作者作品）：Arthur Rothstein，“Farmer walking in dust storm Cimarron County Oklahoma2”，1936，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Arthur Rothstein, Farmer walking in dust storm Cimarron County Oklahoma2,
+    1936, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 强调清晰焦点与完整画面
@@ -107,6 +111,8 @@ updated: '2026-12-01'
 
 直接摄影强调清晰焦点、完整画面和摄影自身的媒介特性，不模仿绘画。斯特兰德、韦斯顿和亚当斯把日常物体、城市和风景拍成强烈的形式；它后来成为现代主义摄影的主流语言。
 
+页末另附 8 张同期图版（非本页作者作品），只作年代与风格参照。
+
 ### 清晰
 
 清晰不是客观，而是一种选择：把对象从叙事和装饰里拿出来，让它的形状、结构和光直接占据画面。
@@ -140,6 +146,8 @@ updated: '2026-12-01'
 ## English
 
 Straight photography emphasized sharp focus, the full frame and photography's own medium, without imitating painting. Strand, Weston and Adams made ordinary objects, cities and landscape into strong form; it became the mainstream language of modernist photography.
+
+The last 8 plates are period references, not works by the subject of this page.
 
 ### Sharpness
 
