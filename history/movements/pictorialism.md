@@ -1,40 +1,174 @@
 ---
 id: pictorialism
 collection: movements
-source_module: photo-history/photo_data.py
-years: 1885–1915
-selector:
-  creator_any:
-  - Peter Henry Emerson
-  - Clarence H. White
-  - Gertrude Käsebier
-  - Nadar
+site: photo
+tier: A
 title_zh: 画意摄影
 title_en: Pictorialism
+dek_zh: 画意摄影想让照片进入艺术殿堂，办法是先把照片做得像画。
+dek_en: Pictorialism wanted photographs in the art museum and began by making them look like paintings.
+years_zh: 1885–1915
+years_en: 1885–1915
+difficulty: 进阶
+hero: cle-6192e219
+hero_caption_zh: Clarence H. White，“At the Window”，1896，克利夫兰艺术博物馆。
+hero_caption_en: Clarence H. White, At the Window, 1896, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/pictorialism.json
+figures:
+- id: cle-6192e219
+  kind: record
+  record: cle-6192e219
+  caption_zh: Clarence H. White，“At the Window”，1896，克利夫兰艺术博物馆。
+  caption_en: Clarence H. White, At the Window, 1896, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-99d2a31a
+  kind: record
+  record: cle-99d2a31a
+  caption_zh: Clarence H. White，“Julia Hall McCune”，c. 1897，克利夫兰艺术博物馆。
+  caption_en: Clarence H. White, Julia Hall McCune, c. 1897, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-41548604
+  kind: record
+  record: cle-41548604
+  caption_zh: Clarence H. White，“The Peacock Feather”，c. 1902，克利夫兰艺术博物馆。
+  caption_en: Clarence H. White, The Peacock Feather, c. 1902, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-54d5662f
+  kind: record
+  record: cle-54d5662f
+  caption_zh: Clarence H. White，“Winter Landscape”，c. 1900，克利夫兰艺术博物馆。
+  caption_en: Clarence H. White, Winter Landscape, c. 1900, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-229c7f87
+  kind: record
+  record: cle-229c7f87
+  caption_zh: Gertrude Käsebier，“Italy”，c. 1889，克利夫兰艺术博物馆。
+  caption_en: Gertrude Käsebier, Italy, c. 1889, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-f9ffbdab
+  kind: record
+  record: cle-f9ffbdab
+  caption_zh: Gertrude Käsebier，“Portrait of Honoré Willsie Morrow”，c. 1917，克利夫兰艺术博物馆。
+  caption_en: Gertrude Käsebier, Portrait of Honoré Willsie Morrow, c. 1917, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-948a1c7e
+  kind: record
+  record: auto-948a1c7e
+  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-S-NPG 95 393 (cropped)”，1920，维基共享资源。
+  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-S-NPG 95 393 (cropped), 1920, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-d8931f93
+  kind: record
+  record: auto-d8931f93
+  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-S-NPG 95 393”，1920，维基共享资源。
+  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-S-NPG 95 393, 1920, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 柔焦、铂金印相、手工涂布
+  en: Soft focus, platinum prints and hand coating
+- zh: 组织沙龙、杂志与美术馆展览
+  en: Organized salons, magazines and museum exhibitions
+- zh: 以绘画标准争取艺术身份
+  en: Sought art status through painterly standards
+sources:
+- title: 馆藏对象页：At the Window
+  url: https://www.clevelandart.org/art/1980.129
+- title: 馆藏对象页：Julia Hall McCune
+  url: https://www.clevelandart.org/art/1980.135
+- title: 馆藏对象页：The Peacock Feather
+  url: https://www.clevelandart.org/art/1980.145
+- title: 馆藏对象页：Winter Landscape
+  url: https://www.clevelandart.org/art/1980.141
+related:
+- type: movements
+  id: naturalism
+  title: 自然主义摄影
+- type: movements
+  id: documentary
+  title: 社会纪实
+- type: movements
+  id: expedition
+  title: 极地与探险摄影
+- type: chapters
+  id: everyday
+  title: 日常与纪实
+- type: movements
+  id: postcard
+  title: 明信片与大众影像
+- type: movements
+  id: social-reform
+  title: 社会改良摄影
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**摘要**
+画意摄影师用柔焦、铂金印相、手工涂布和拼贴，让照片有绘画的肌理和情绪。他们组织沙龙、出版杂志、争取美术馆收藏；但“像画”也让他们长期被质疑：摄影为什么要借绘画的标准？
 
-画意摄影模仿绘画的柔焦、色调和构图，主张摄影也可以是“艺术”。它把照片从记录推向氛围和情绪。
+### 柔
 
-**特征**
+柔焦让轮廓化开，照片不再像证据，而像记忆。模糊是一种修辞：它让日常场景获得情绪和距离。
 
-- 柔焦
-- 手工印相
-- 氛围
+### 手工
 
----
+涂布、印相和装裱都留下手的痕迹，摄影师因此更像画家。可复制性被压低，独一无二的作品感被抬高。
+
+### 争论
+
+画意摄影争取到美术馆，却也把摄影推入“绘画是否更高”的旧等级。后来的直接摄影正是以反对这套等级来定义自己。
+
+{{figure:cle-99d2a31a}}
+
+{{figure:cle-41548604}}
+
+{{figure:cle-54d5662f}}
+
+{{figure:cle-229c7f87}}
+
+{{figure:cle-f9ffbdab}}
+
+{{figure:auto-948a1c7e}}
+
+{{figure:auto-d8931f93}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+读一个流派，先别急着记年份：看它解决了什么技术问题，又得罪了谁。风格往往只是这些争论留在画面上的痕迹。
 
 ## English
 
-**摘要**
+Pictorialists used soft focus, platinum printing, hand coating and collage to give photographs painterly texture and mood. They organized salons, published magazines and sought museum collection; but looking like painting left them open to the question: why should photography borrow painting's standards?
 
-Pictorialism imitates painting's soft focus, tone and composition, arguing that photography can be 'art'. It pushes the photograph from record toward atmosphere and mood.
+### Softness
 
-**特征**
+Soft focus dissolves contour until the photograph resembles memory rather than evidence. Blur is rhetoric: it gives ordinary scenes mood and distance.
 
-- Soft focus
-- Hand printing
-- Atmosphere
+### Hand
+
+Coating, printing and mounting leave traces of the hand, making the photographer more like a painter. Reproducibility is suppressed and the unique artwork is elevated.
+
+### Quarrel
+
+Pictorialism won museum space but pushed photography into the old hierarchy of whether painting is higher. Straight photography later defined itself against that hierarchy.
+
+{{figure:cle-99d2a31a}}
+
+{{figure:cle-41548604}}
+
+{{figure:cle-54d5662f}}
+
+{{figure:cle-229c7f87}}
+
+{{figure:cle-f9ffbdab}}
+
+{{figure:auto-948a1c7e}}
+
+{{figure:auto-d8931f93}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

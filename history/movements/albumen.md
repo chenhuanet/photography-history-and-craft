@@ -1,36 +1,175 @@
 ---
 id: albumen
 collection: movements
-source_module: photo-history/photo_data.py
-years: 1850–1900
-selector:
-  medium: 蛋白印相
+site: photo
+tier: A
 title_zh: 蛋白印相
 title_en: Albumen Print
+dek_zh: 蛋白纸让照片第一次可以大量印在纸上，也让建筑和帝国一起变得可复制。
+dek_en: Albumen paper made photographs printable in quantity and made architecture and empire reproducible together.
+years_zh: 1850–1900
+years_en: 1850–1900
+difficulty: 进阶
+hero: cle-09ea3bc0
+hero_caption_zh: Samuel Bourne，“Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle”，1863–70，克利夫兰艺术博物馆。
+hero_caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum
+  of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/albumen.json
+figures:
+- id: cle-09ea3bc0
+  kind: record
+  record: cle-09ea3bc0
+  caption_zh: Samuel Bourne，“Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of
+    Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-0d92f1c7
+  kind: record
+  record: cle-0d92f1c7
+  caption_zh: Samuel Bourne，“Shimla. The Church Through the Trees, from Jakko”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, Shimla. The Church Through the Trees, from Jakko, 1863–70, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-26411205
+  kind: record
+  record: cle-26411205
+  caption_zh: Samuel Bourne，“Agra. View of the Taj from the Garden”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, Agra. View of the Taj from the Garden, 1863–70, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-30d7dd5e
+  kind: record
+  record: cle-30d7dd5e
+  caption_zh: Samuel Bourne，“Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi, 1863–70, Cleveland Museum of
+    Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-39b9b5da
+  kind: record
+  record: cle-39b9b5da
+  caption_zh: John Burke，“Bhuddist Temple at Ali Musjid”，1878–80，克利夫兰艺术博物馆。
+  caption_en: John Burke, Bhuddist Temple at Ali Musjid, 1878–80, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-43af4872
+  kind: record
+  record: cle-43af4872
+  caption_zh: Louis-Théophile Marie Rousselet，“An Indigo Factory, Allahabad”，1865–68, published 1869–70，克利夫兰艺术博物馆。
+  caption_en: Louis-Théophile Marie Rousselet, An Indigo Factory, Allahabad, 1865–68, published 1869–70, Cleveland Museum
+    of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-7cbe18f0
+  kind: record
+  record: cle-7cbe18f0
+  caption_zh: Louis-Théophile Marie Rousselet，“The Kootub Minar, Delhi”，1865–68, published 1869–70，克利夫兰艺术博物馆。
+  caption_en: Louis-Théophile Marie Rousselet, The Kootub Minar, Delhi, 1865–68, published 1869–70, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-1233d2c3
+  kind: record
+  record: cle-1233d2c3
+  caption_zh: Samuel Bourne，“The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House, 1863–70,
+    Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 1850 年前后成为商业主流
+  en: Became the commercial standard around 1850
+- zh: 可从一个负片复制多张
+  en: Multiple prints from one negative
+- zh: 常用于旅行、建筑与殖民调查
+  en: Used for travel, architecture and colonial survey
+sources:
+- title: 馆藏对象页：Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle
+  url: https://www.clevelandart.org/art/2024.5.42
+- title: 馆藏对象页：Shimla. The Church Through the Trees, from Jakko
+  url: https://www.clevelandart.org/art/2024.5.11
+- title: 馆藏对象页：Agra. View of the Taj from the Garden
+  url: https://www.clevelandart.org/art/2024.5.40
+- title: 馆藏对象页：Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi
+  url: https://www.clevelandart.org/art/2024.5.31
+related:
+- type: movements
+  id: institutional
+  title: 机构与档案摄影
+- type: movements
+  id: portrait-studio
+  title: 工作室肖像
+- type: movements
+  id: stereograph
+  title: 立体照片
+- type: chapters
+  id: animal
+  title: 动物与人
+- type: movements
+  id: wet-plate
+  title: 湿版摄影
+- type: movements
+  id: war-photography
+  title: 战争摄影
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**摘要**
+蛋白印相用蛋清把感光盐固定在纸上，再夹在玻璃负片下曝光。它比银版便宜、可复制，成为十九世纪旅行、建筑和殖民调查最常用的正片工艺；但纸基会泛黄，细节也不如铂金或银盐稳定。
 
-蛋白印相用蛋清涂层纸，表面光滑、色调温暖，适合大尺寸和商业发行。19世纪下半叶的旅行、遗址和肖像大多用它。
+### 纸基
 
-**特征**
+蛋清涂层让影像停在纸面上，也让照片第一次像印刷品一样进入书籍和档案。纸张的纹理和泛黄后来成为年代判断的线索。
 
-- 蛋清涂层
-- 暖色调
-- 商业发行
+### 复制
 
----
+一张玻璃负片可以印出许多张，同一座神庙、同一条街道因此出现在不同收藏里。复制带来传播，也带来重复和标准化的观看。
+
+### 帝国
+
+Bourne、Burke 和 Baldus 的相机跟着贸易、铁路和军队移动。画面里的建筑越精确，背后的土地和劳动力就越容易被当成可记录的资产。
+
+{{figure:cle-0d92f1c7}}
+
+{{figure:cle-26411205}}
+
+{{figure:cle-30d7dd5e}}
+
+{{figure:cle-39b9b5da}}
+
+{{figure:cle-43af4872}}
+
+{{figure:cle-7cbe18f0}}
+
+{{figure:cle-1233d2c3}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
 
 ## English
 
-**摘要**
+Albumen paper used egg white to bind light-sensitive salts to paper, exposed under a glass negative. Cheaper and reproducible than the daguerreotype, it became the standard positive for nineteenth-century travel, architecture and colonial survey; the paper base yellows and detail is less stable than platinum or gelatin silver.
 
-Albumen prints coat paper with egg white, giving a smooth surface and warm tone suited to large formats and commercial distribution. Most later nineteenth-century travel, ruin and portrait photographs use it.
+### Paper base
 
-**特征**
+The egg-white coating holds the image on paper and lets photographs enter books and archives like printed matter. Paper texture and yellowing later become clues for dating.
 
-- Egg-white coating
-- Warm tone
-- Commercial distribution
+### Reproduction
+
+One glass negative could yield many prints, so the same temple or street appeared in different collections. Reproduction brought circulation and also repetition and standardized looking.
+
+### Empire
+
+Cameras by Bourne, Burke and Baldus travelled with trade, railways and armies. The more precise the architecture, the more easily the land and labour behind it could be treated as recordable assets.
+
+{{figure:cle-0d92f1c7}}
+
+{{figure:cle-26411205}}
+
+{{figure:cle-30d7dd5e}}
+
+{{figure:cle-39b9b5da}}
+
+{{figure:cle-43af4872}}
+
+{{figure:cle-7cbe18f0}}
+
+{{figure:cle-1233d2c3}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

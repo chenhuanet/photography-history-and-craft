@@ -1,42 +1,183 @@
 ---
 id: conceptual
 collection: movements
-source_module: photo-history/photo_data.py
-years: 1960–1990
-selector:
-  text:
-  - archive
-  - record
-  - copy
-  - document
-  - museum
-  - collection
+site: photo
+tier: A
 title_zh: 观念摄影
 title_en: Conceptual Photography
+dek_zh: 观念摄影把“拍什么”换成“照片作为观念如何成立”。
+dek_en: Conceptual photography replaced what to photograph with how a photograph works as an idea.
+years_zh: 1960–1990
+years_en: 1960–1990
+difficulty: 进阶
+hero: auto-18bef42e
+hero_caption_zh: Syracuse University，“Von Ranke Library Interiors circa 1900”，1900，维基共享资源。
+hero_caption_en: Syracuse University, Von Ranke Library Interiors circa 1900, 1900, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/conceptual.json
+figures:
+- id: auto-18bef42e
+  kind: record
+  record: auto-18bef42e
+  caption_zh: 同期图版（非作者作品）：Syracuse University，“Von Ranke Library Interiors circa 1900”，1900，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Syracuse University, Von Ranke Library Interiors circa 1900, 1900, Wikimedia
+    Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-46800749
+  kind: record
+  record: auto-46800749
+  caption_zh: 同期图版（非作者作品）：C. C. Pierce，“Interior view of the Pomona Public Library, ca.1900 (CHS-5274)”，1900，维基共享资源。
+  caption_en: 'Period reference (not by the subject): C. C. Pierce, Interior view of the Pomona Public Library, ca.1900 (CHS-5274),
+    1900, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-ad1dd333
+  kind: record
+  record: auto-ad1dd333
+  caption_zh: 同期图版（非作者作品）：African American Photographs Assembled for 1900 Paris Exposition，“Fisk University, Nashville, Tenn.,
+    1900 - library interior LCCN2001705788”，1900，维基共享资源。
+  caption_en: 'Period reference (not by the subject): African American Photographs Assembled for 1900 Paris Exposition, Fisk
+    University, Nashville, Tenn., 1900 - library interior LCCN2001705788, 1900, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-9565ffef
+  kind: record
+  record: auto-9565ffef
+  caption_zh: 同期图版（非作者作品）：Eugène Atget，“Eugène Atget, Staircase, Hôtel de Brinvilliers, rue Charles V - Getty Museum”，1900，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Eugène Atget, Eugène Atget, Staircase, Hôtel de Brinvilliers, rue Charles
+    V - Getty Museum, 1900, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-ec30368b
+  kind: record
+  record: auto-ec30368b
+  caption_zh: 同期图版（非作者作品）：作者不详，“Seattle Daily Times newspaper office, ca. 1896”，1896，维基共享资源。
+  caption_en: 'Period reference (not by the subject): 作者不详, Seattle Daily Times newspaper office, ca. 1896, 1896, Wikimedia
+    Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-29488e99
+  kind: record
+  record: auto-29488e99
+  caption_zh: 同期图版（非作者作品）：作者不详，“Seattle Daily Star newspaper office, circa 1900 - P17061coll21 15488 full (cropped)”，1900，维基共享资源。
+  caption_en: 'Period reference (not by the subject): 作者不详, Seattle Daily Star newspaper office, circa 1900 - P17061coll21
+    15488 full (cropped), 1900, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-84795fb0
+  kind: record
+  record: auto-84795fb0
+  caption_zh: 同期图版（非作者作品）：Detroit Publishing Co.，“Newspaper Row, New York City, 1900”，1900，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Detroit Publishing Co., Newspaper Row, New York City, 1900, 1900, Wikimedia
+    Commons.'
+  credit: 维基共享资源 · Public domain
+- id: cle-a04e11d2
+  kind: record
+  record: cle-a04e11d2
+  caption_zh: 同期图版（非作者作品）：Giorgio Sommer，“Farnese Hercules, Museum of Naples, Italy”，c. 1860s，克利夫兰艺术博物馆。
+  caption_en: 'Period reference (not by the subject): Giorgio Sommer, Farnese Hercules, Museum of Naples, Italy, c. 1860s,
+    Cleveland Museum of Art.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 1960 年代随观念艺术兴起
+  en: Emerged with Conceptual art in the 1960s
+- zh: 照片常记录行为、文字与指令
+  en: Photographs often record actions, texts and instructions
+- zh: 工艺退后，观念优先
+  en: Craft recedes and the idea leads
+sources:
+- title: 馆藏对象页：Von Ranke Library Interiors circa 1900
+  url: https://commons.wikimedia.org/wiki/File:Von_Ranke_Library_Interiors_circa_1900.png
+- title: 馆藏对象页：Interior view of the Pomona Public Library, ca.1900 (CHS-5274)
+  url: https://commons.wikimedia.org/wiki/File:Interior_view_of_the_Pomona_Public_Library,_ca.1900_(CHS-5274).jpg
+- title: 馆藏对象页：Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788
+  url: https://commons.wikimedia.org/wiki/File:Fisk_University,_Nashville,_Tenn.,_1900_-_library_interior_LCCN2001705788.jpg
+- title: 馆藏对象页：Eugène Atget, Staircase, Hôtel de Brinvilliers, rue Charles V - Getty Museum
+  url: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Staircase,_H%C3%B4tel_de_Brinvilliers,_rue_Charles_V_-_Getty_Museum.jpg
+related:
+- type: movements
+  id: space-imaging
+  title: 太空影像
+- type: movements
+  id: new-topography
+  title: 新地形摄影
+- type: movements
+  id: satellite
+  title: 卫星遥感
+- type: movements
+  id: colour
+  title: 彩色摄影
+- type: movements
+  id: f64
+  title: f/64 小组
+- type: movements
+  id: digital
+  title: 数字摄影
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**摘要**
+1960 年代以后，艺术家开始用照片记录行为、文字、指令和档案，而不是追求一张好照片。照片可以是证据、备忘录、广告或拒绝图像本身；观念优先，手艺退后，摄影因此进入画廊和艺术学院。
 
-观念摄影把想法、指令、文字和制度放在图像之前或之上。它质疑“作者”“原作”和“照片即现实”的假设。
+页末另附 8 张同期图版（非本页作者作品），只作年代与风格参照。
 
-**特征**
+### 记录
 
-- 指令
-- 文字
-- 制度
+行为艺术只发生一次，照片让它进入画廊和档案。但照片不是行为本身，它只是剩余物；观众看到的是被挑选的一刻。
 
----
+### 文字
+
+许多作品把文字和照片并置，让说明成为主体。图像不再自足，它需要标题、指令或合同来完成意义。
+
+### 机构
+
+观念摄影质疑博物馆和作者身份，却也迅速被博物馆收藏。反叛变成档案，档案再变成价值，这是它最尖锐的矛盾。
+
+{{figure:auto-46800749}}
+
+{{figure:auto-ad1dd333}}
+
+{{figure:auto-9565ffef}}
+
+{{figure:auto-ec30368b}}
+
+{{figure:auto-29488e99}}
+
+{{figure:auto-84795fb0}}
+
+{{figure:cle-a04e11d2}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
 
 ## English
 
-**摘要**
+After the 1960s artists used photographs to record actions, texts, instructions and archives rather than to make a good picture. A photograph could be evidence, memo, advertisement or a refusal of the image; the idea came first and craft receded, and photography entered galleries and art schools.
 
-Conceptual photography puts idea, instruction, text and institution before or above the image. It questions 'author', 'original' and 'photograph as reality'.
+The last 8 plates are period references, not works by the subject of this page.
 
-**特征**
+### Record
 
-- Instruction
-- Text
-- Institution
+Performance happens once, and the photograph carries it into the gallery and archive. But the photograph is not the act, only a remainder; viewers see a chosen moment.
+
+### Text
+
+Many works place text beside photographs until the caption becomes the subject. The image is no longer self-sufficient; it needs a title, instruction or contract to mean.
+
+### Institution
+
+Conceptual photography questioned museums and authorship yet was quickly collected by museums. Rebellion became archive, and archive became value: this is its sharpest contradiction.
+
+{{figure:auto-46800749}}
+
+{{figure:auto-ad1dd333}}
+
+{{figure:auto-9565ffef}}
+
+{{figure:auto-ec30368b}}
+
+{{figure:auto-29488e99}}
+
+{{figure:auto-84795fb0}}
+
+{{figure:cle-a04e11d2}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

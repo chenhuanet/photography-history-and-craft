@@ -1,42 +1,170 @@
 ---
 id: new-topography
 collection: movements
-source_module: photo-history/photo_data.py
-years: 1966–1985
-selector:
-  text:
-  - highway
-  - parking
-  - suburb
-  - road
-  - industrial
-  - canal
+site: photo
+tier: A
 title_zh: 新地形摄影
 title_en: New Topography
+dek_zh: 新地形摄影拍下被公路、停车场和住宅区改写的风景，不赞美也不控诉。
+dek_en: New Topography photographed landscape rewritten by highways, parking lots and subdivisions without praise or indictment.
+years_zh: 1966–1985
+years_en: 1966–1985
+difficulty: 进阶
+hero: today-11-01-img1
+hero_caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 1》，1941-11-01，Commons。
+hero_caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+hero_credit: Commons · Public domain
+image_pack: curation/image-packs/photo/new-topography.json
+figures:
+- id: today-11-01-img1
+  kind: record
+  record: today-11-01-img1
+  caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 1》，1941-11-01，Commons。
+  caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-11-01-img2
+  kind: record
+  record: today-11-01-img2
+  caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 2》，1941-11-01，Commons。
+  caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-11-01-img3
+  kind: record
+  record: today-11-01-img3
+  caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 3》，1941-11-01，Commons。
+  caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-11-01-img4
+  kind: record
+  record: today-11-01-img4
+  caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 4》，1941-11-01，Commons。
+  caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-11-01-img5
+  kind: record
+  record: today-11-01-img5
+  caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 5》，1941-11-01，Commons。
+  caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-11-01-img6
+  kind: record
+  record: today-11-01-img6
+  caption_zh: Ansel Adams，《安塞尔·亚当斯 · 影像 6》，1941-11-01，Commons。
+  caption_en: Ansel Adams, 1941-11-01, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: newtopo-view
+  kind: diagram
+  src: /assets/diagrams/architecture-viewpoint.svg
+  caption_zh: 示意图：正面、斜角与仰拍：同一对象的三种视点
+  caption_en: 'Diagram: front, oblique and low angle: three views of one object'
+  credit: 本站绘制 · 示意图
+- id: newtopo-perspective
+  kind: diagram
+  src: /assets/diagrams/one-point-perspective.svg
+  caption_zh: 示意图：一点透视把视线收进灭点
+  caption_en: 'Diagram: one-point perspective pulls sight to a vanishing point'
+  credit: 本站绘制 · 示意图
+key_facts:
+- zh: 1975 年展览命名
+  en: Named by the 1975 exhibition
+- zh: 拍城市边缘、公路与基础设施
+  en: Photographed urban edges, highways and infrastructure
+- zh: 冷静、正面、无戏剧性
+  en: Cool, frontal and undramatic
+sources:
+- title: 馆藏对象页：安塞尔·亚当斯 · 影像 1
+  url: https://commons.wikimedia.org/wiki/File:Ansel_Adams_-_National_Archives_79-AA-M17.jpg
+- title: 馆藏对象页：安塞尔·亚当斯 · 影像 2
+  url: https://commons.wikimedia.org/wiki/File:Ansel_Adams_-_National_Archives_79-AA-N04.jpg
+- title: 馆藏对象页：安塞尔·亚当斯 · 影像 3
+  url: https://commons.wikimedia.org/wiki/File:Ansel_Adams_-_National_Archives_79-AA-J02.jpg
+- title: 馆藏对象页：安塞尔·亚当斯 · 影像 4
+  url: https://commons.wikimedia.org/wiki/File:Ansel_Adams_-_National_Archives_79-AA-E09.jpg
+related:
+- type: movements
+  id: conceptual
+  title: 观念摄影
+- type: movements
+  id: satellite
+  title: 卫星遥感
+- type: movements
+  id: space-imaging
+  title: 太空影像
+- type: movements
+  id: digital
+  title: 数字摄影
+- type: movements
+  id: colour
+  title: 彩色摄影
+- type: movements
+  id: f64
+  title: f/64 小组
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**摘要**
+1960 年代末，美国摄影师开始用冷静、正面、无戏剧性的构图拍城市边缘和基础设施。1975 年“新地形：人为改变的风景”展览给这一倾向命名；照片像证据，拒绝把开发拍成悲剧或进步。
 
-新地形摄影以冷静、平视的方式拍郊区、公路、停车场和工业边缘。它不把风景浪漫化，而把人类改造过的土地当作新的自然。
+### 正面
 
-**特征**
+摄影师常把相机端平，像测量员一样面对房屋、围墙和停车场。没有英雄角度，也没有风景画的远景诱惑。
 
-- 平视
-- 郊区
-- 人类改造
+### 平庸
 
----
+题材是刚建好的住宅、空停车场、仓库和公路。平庸不是失误，而是拒绝把被改造的地方拍成值得赞叹的风景。
+
+### 政治
+
+照片不直接抗议，却让开发的结构变得可见。观众必须自己判断：这是进步、损失，还是两者同时发生。
+
+{{figure:today-11-01-img2}}
+
+{{figure:today-11-01-img3}}
+
+{{figure:today-11-01-img4}}
+
+{{figure:today-11-01-img5}}
+
+{{figure:today-11-01-img6}}
+
+{{figure:newtopo-view}}
+
+{{figure:newtopo-perspective}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+读一个流派，先别急着记年份：看它解决了什么技术问题，又得罪了谁。风格往往只是这些争论留在画面上的痕迹。
 
 ## English
 
-**摘要**
+In the late 1960s American photographers began using cool, frontal, undramatic compositions for urban edges and infrastructure. The 1975 exhibition New Topographics: Photographs of a Man-Altered Landscape named the tendency; pictures worked as evidence and refused to make development tragedy or progress.
 
-New Topography photographs suburb, highway, parking lot and industrial edge in a cool, level way. It does not romanticise landscape but treats human-modified land as the new nature.
+### Frontal
 
-**特征**
+Photographers often hold the camera level, facing houses, walls and parking lots like surveyors. There is no heroic angle and no picturesque distance.
 
-- Level view
-- Suburb
-- Human-modified
+### Banality
+
+Subjects are new subdivisions, empty lots, warehouses and highways. Banality is not failure but a refusal to make altered places picturesque.
+
+### Politics
+
+The pictures do not protest directly but make the structure of development visible. Viewers must decide whether it is progress, loss, or both at once.
+
+{{figure:today-11-01-img2}}
+
+{{figure:today-11-01-img3}}
+
+{{figure:today-11-01-img4}}
+
+{{figure:today-11-01-img5}}
+
+{{figure:today-11-01-img6}}
+
+{{figure:newtopo-view}}
+
+{{figure:newtopo-perspective}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

@@ -1,36 +1,174 @@
 ---
 id: war-photography
 collection: movements
-source_module: photo-history/photo_data.py
-years: 1855–2026
-selector:
-  topic: 战火
+site: photo
+tier: A
 title_zh: 战争摄影
 title_en: War Photography
+dek_zh: 战争摄影把战场带到远方，也把摄影师变成战争的一部分。
+dek_en: War photography brought the battlefield to distant viewers and made the photographer part of war.
+years_zh: 1855–2026
+years_en: 1855–2026
+difficulty: 进阶
+hero: auto-70c8121e
+hero_caption_zh: Civil War Glass Negatives，“"Pine Cottage", Civil War soldiers winter quarters”，1863，维基共享资源。
+hero_caption_en: Civil War Glass Negatives, "Pine Cottage", Civil War soldiers winter quarters, 1863, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/war-photography.json
+figures:
+- id: auto-70c8121e
+  kind: record
+  record: auto-70c8121e
+  caption_zh: Civil War Glass Negatives，“"Pine Cottage", Civil War soldiers winter quarters”，1863，维基共享资源。
+  caption_en: Civil War Glass Negatives, "Pine Cottage", Civil War soldiers winter quarters, 1863, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-9373ce7f
+  kind: record
+  record: auto-9373ce7f
+  caption_zh: Timothy H. O'Sullivan / Mathew Benjamin Brady，“Camp of Confederate Prisoners at Belle”，1863，维基共享资源。
+  caption_en: Timothy H. O'Sullivan / Mathew Benjamin Brady, Camp of Confederate Prisoners at Belle, 1863, Wikimedia Commons.
+  credit: 维基共享资源 · CC0
+- id: cle-35c7b966
+  kind: record
+  record: cle-35c7b966
+  caption_zh: David B. Woodbury，“Military Bridge, Across the Chickahominy, Virginia”，1862，克利夫兰艺术博物馆。
+  caption_en: David B. Woodbury, Military Bridge, Across the Chickahominy, Virginia, 1862, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-04e368e3
+  kind: record
+  record: auto-04e368e3
+  caption_zh: Henry Armytage Sanders，“NZ troops in trenches, May 1917”，1917，维基共享资源。
+  caption_en: Henry Armytage Sanders, NZ troops in trenches, May 1917, 1917, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-4bd19dbc
+  kind: record
+  record: auto-4bd19dbc
+  caption_zh: 作者不详，“Aerial view Loos-Hulluch trench system”，1917，维基共享资源。
+  caption_en: 作者不详, Aerial view Loos-Hulluch trench system, 1917, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-1dc35f40
+  kind: record
+  record: auto-1dc35f40
+  caption_zh: No 5 Army Film & Photographic Unit, Hewitt，“Ruins of the Reichstag in Berlin, 3 June 1945. BU8573”，1945，维基共享资源。
+  caption_en: No 5 Army Film & Photographic Unit, Hewitt, Ruins of the Reichstag in Berlin, 3 June 1945. BU8573, 1945, Wikimedia
+    Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-874e13e3
+  kind: record
+  record: auto-874e13e3
+  caption_zh: Christie (Sgt), No 5 Army Film & Photographic Unit，“The British Army in Normandy 1944 B5198”，1944，维基共享资源。
+  caption_en: Christie (Sgt), No 5 Army Film & Photographic Unit, The British Army in Normandy 1944 B5198, 1944, Wikimedia
+    Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-ccac2df7
+  kind: record
+  record: auto-ccac2df7
+  caption_zh: 'Hewitt (Sergeant), No 5 Army Film & Photographic Unit Post-Work: User:W.wolny，“Graffiti inside the ruins of
+    the German Reichstag building”，1945，维基共享资源。'
+  caption_en: 'Hewitt (Sergeant), No 5 Army Film & Photographic Unit Post-Work: User:W.wolny, Graffiti inside the ruins of
+    the German Reichstag building, 1945, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1855 年芬顿拍摄克里米亚战争
+  en: Fenton photographed the Crimean War in 1855
+- zh: 布雷迪记录美国内战
+  en: Brady recorded the American Civil War
+- zh: 卡帕的诺曼底登陆成为经典
+  en: Capa's Normandy landing became canonical
+sources:
+- title: 馆藏对象页："Pine Cottage", Civil War soldiers winter quarters
+  url: https://commons.wikimedia.org/wiki/File:%22Pine_Cottage%22,_Civil_War_soldiers_winter_quarters_LCCN2012649019.jpg
+- title: 馆藏对象页：Camp of Confederate Prisoners at Belle
+  url: https://commons.wikimedia.org/wiki/File:Camp_of_Confederate_Prisoners_at_Belle_Plain,_May_12,_1863_MET_DP70599.jpg
+- title: 馆藏对象页：Military Bridge, Across the Chickahominy, Virginia
+  url: https://www.clevelandart.org/art/1991.283
+- title: 馆藏对象页：NZ troops in trenches, May 1917
+  url: https://commons.wikimedia.org/wiki/File:NZ_troops_in_trenches,_May_1917.jpg
+related:
+- type: movements
+  id: wet-plate
+  title: 湿版摄影
+- type: movements
+  id: albumen
+  title: 蛋白印相
+- type: movements
+  id: colonial-survey
+  title: 殖民测绘与档案
+- type: chapters
+  id: animal
+  title: 动物与人
+- type: movements
+  id: institutional
+  title: 机构与档案摄影
+- type: movements
+  id: portrait-studio
+  title: 工作室肖像
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**摘要**
+从芬顿的克里米亚、布雷迪的美国内战，到卡帕的诺曼底，战争摄影一直在处理距离：让后方看见前线，又不让暴力变成可消费的奇观。技术、审查和风险共同决定哪些画面能到达公众。
 
-战争摄影从克里米亚开始随军记录，后来成为新闻、宣传和纪念的核心。它让后方看见前线，也让暴力变成可复制的图像。
+### 距离
 
-**特征**
+早期摄影师必须用马车运设备，曝光长，只能拍战后现场。技术限制让战争照片更像静物，而不是交火。
 
-- 随军
-- 证词
-- 审查
+### 审查
 
----
+军方决定谁能进入、能拍什么、何时能发。战争照片从来不是自由流通的窗口，而是被许可的视图。
+
+### 创伤
+
+照片让后方看见尸体和废墟，也可能让死亡变成远处的图像。战争摄影的伦理问题不是“是否真实”，而是“真实被谁、以什么代价看见”。
+
+{{figure:auto-9373ce7f}}
+
+{{figure:cle-35c7b966}}
+
+{{figure:auto-04e368e3}}
+
+{{figure:auto-4bd19dbc}}
+
+{{figure:auto-1dc35f40}}
+
+{{figure:auto-874e13e3}}
+
+{{figure:auto-ccac2df7}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
 
 ## English
 
-**摘要**
+From Fenton in the Crimea and Brady in the American Civil War to Capa at Normandy, war photography has handled distance: letting the home front see the front without turning violence into consumable spectacle. Technology, censorship and risk decide which images reach the public.
 
-War photography began with Crimea and became central to news, propaganda and memorial. It shows the front to the home front and turns violence into reproducible images.
+### Distance
 
-**特征**
+Early photographers hauled equipment by wagon and needed long exposures, so they photographed aftermaths. Technical limits made war images closer to still life than firefight.
 
-- Embedded
-- Testimony
-- Censorship
+### Censorship
+
+The military decides who enters, what can be shot and when it can be published. War photographs are never freely circulating windows but licensed views.
+
+### Trauma
+
+Photographs show the home front corpses and ruins and can turn death into a distant image. The ethical question is not whether it is real but who sees the real, and at what cost.
+
+{{figure:auto-9373ce7f}}
+
+{{figure:cle-35c7b966}}
+
+{{figure:auto-04e368e3}}
+
+{{figure:auto-4bd19dbc}}
+
+{{figure:auto-1dc35f40}}
+
+{{figure:auto-874e13e3}}
+
+{{figure:auto-ccac2df7}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

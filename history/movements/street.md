@@ -1,36 +1,181 @@
 ---
 id: street
 collection: movements
-source_module: photo-history/photo_data.py
-years: 1900–2026
-selector:
-  topic: 街巷
+site: photo
+tier: A
 title_zh: 街头摄影
 title_en: Street Photography
+dek_zh: 街头摄影在人群里等一个瞬间，让偶然看起来像必然。
+dek_en: Street photography waits in the crowd for an instant that makes accident look inevitable.
+years_zh: 1900–2026
+years_en: 1900–2026
+difficulty: 进阶
+hero: cle-e95e47a1
+hero_caption_zh: Auguste Salzmann，“Street in the Arab Quarter, Jerusalem”，1854，克利夫兰艺术博物馆。
+hero_caption_en: Auguste Salzmann, Street in the Arab Quarter, Jerusalem, 1854, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/street.json
+figures:
+- id: cle-e95e47a1
+  kind: record
+  record: cle-e95e47a1
+  caption_zh: 同期图版（非作者作品）：Auguste Salzmann，“Street in the Arab Quarter, Jerusalem”，1854，克利夫兰艺术博物馆。
+  caption_en: 'Period reference (not by the subject): Auguste Salzmann, Street in the Arab Quarter, Jerusalem, 1854, Cleveland
+    Museum of Art.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-05f027bb
+  kind: record
+  record: cle-05f027bb
+  caption_zh: 同期图版（非作者作品）：Augustus Kelham，“Bridge Street, Chester”，1865，克利夫兰艺术博物馆。
+  caption_en: 'Period reference (not by the subject): Augustus Kelham, Bridge Street, Chester, 1865, Cleveland Museum of Art.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-2fc7fb34
+  kind: record
+  record: cle-2fc7fb34
+  caption_zh: 同期图版（非作者作品）：Felice A. Beato，“Streets and Shops in the Tartar city of Pekin”，October 1860，克利夫兰艺术博物馆。
+  caption_en: 'Period reference (not by the subject): Felice A. Beato, Streets and Shops in the Tartar city of Pekin, October
+    1860, Cleveland Museum of Art.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-62a7a7c2
+  kind: record
+  record: cle-62a7a7c2
+  caption_zh: 同期图版（非作者作品）：Lai Fong (Afong Studio)，“Commercial Street, Canton (recto)”，c. 1860s，克利夫兰艺术博物馆。
+  caption_en: 'Period reference (not by the subject): Lai Fong (Afong Studio), Commercial Street, Canton (recto), c. 1860s,
+    Cleveland Museum of Art.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-d0a84352
+  kind: record
+  record: auto-d0a84352
+  caption_zh: 同期图版（非作者作品）：Frank and Frances Carpenter Collection，“Street scene, Nairobi, Kenya LCCN93516”，1900，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Frank and Frances Carpenter Collection, Street scene, Nairobi, Kenya
+    LCCN93516, 1900, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: cle-93c7b623
+  kind: record
+  record: cle-93c7b623
+  caption_zh: 同期图版（非作者作品）：Lai Fong (Afong Studio)，“A Commercial Street in Guangzhou”，c. 1880，克利夫兰艺术博物馆。
+  caption_en: 'Period reference (not by the subject): Lai Fong (Afong Studio), A Commercial Street in Guangzhou, c. 1880,
+    Cleveland Museum of Art.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-84795fb0
+  kind: record
+  record: auto-84795fb0
+  caption_zh: 同期图版（非作者作品）：Detroit Publishing Co.，“Newspaper Row, New York City, 1900”，1900，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Detroit Publishing Co., Newspaper Row, New York City, 1900, 1900, Wikimedia
+    Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-0dcc1a55
+  kind: record
+  record: auto-0dcc1a55
+  caption_zh: 同期图版（非作者作品）：Associated Press，“Crowds gathering outside New York Stock Exchange”，1929，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Associated Press, Crowds gathering outside New York Stock Exchange,
+    1929, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 小型相机让摄影师混入人群
+  en: Small cameras let photographers blend into crowds
+- zh: 靠走动与等待捕捉偶然
+  en: Walking and waiting catch the accidental
+- zh: 同意与尊严是长期争议
+  en: Consent and dignity remain contested
+sources:
+- title: 馆藏对象页：Street in the Arab Quarter, Jerusalem
+  url: https://www.clevelandart.org/art/1990.120
+- title: 馆藏对象页：Bridge Street, Chester
+  url: https://www.clevelandart.org/art/1996.246
+- title: 馆藏对象页：Streets and Shops in the Tartar city of Pekin
+  url: https://www.clevelandart.org/art/2026.60
+- title: 馆藏对象页：Commercial Street, Canton (recto)
+  url: https://www.clevelandart.org/art/2022.425.a
+related:
+- type: movements
+  id: straight
+  title: 直接摄影
+- type: movements
+  id: photo-secession
+  title: 摄影分离派
+- type: movements
+  id: documentary
+  title: 社会纪实
+- type: chapters
+  id: everyday
+  title: 日常与纪实
+- type: movements
+  id: expedition
+  title: 极地与探险摄影
+- type: movements
+  id: postcard
+  title: 明信片与大众影像
+review_status: ai_pre_review
+updated: '2026-12-01'
 ---
 
 ## 中文
 
-**摘要**
+小型相机让摄影师混入街道，不摆布、不邀请，靠走动和等待捕捉陌生人。画面常倾斜、裁切、失焦，却保留城市的偶然节奏；伦理问题也随之而来：被拍的人是否同意成为构图的一部分？
 
-街头摄影在公共空间里等待偶然：一个眼神、一次错身、一块广告牌和一个人。它依赖快门的时机，也依赖摄影师的停留。
+页末另附 8 张同期图版（非本页作者作品），只作年代与风格参照。
 
-**特征**
+### 瞬间
 
-- 偶然
-- 公共空间
-- 时机
+布列松的“决定性瞬间”让动作、构图和意义在同一秒对齐。但多数街头照片靠连续拍摄和事后挑选，瞬间也是编辑出来的。
 
----
+### 城市
+
+街道、橱窗、广告、汽车和行人组成不断变化的背景。摄影师不是拍建筑，而是拍人与城市互相擦过的样子。
+
+### 伦理
+
+陌生人被拍下、放大、展览，可能从未同意。街头摄影的自由与被拍者的隐私持续冲突；今天手机和监控让这场冲突更尖锐。
+
+{{figure:cle-05f027bb}}
+
+{{figure:cle-2fc7fb34}}
+
+{{figure:cle-62a7a7c2}}
+
+{{figure:auto-d0a84352}}
+
+{{figure:cle-93c7b623}}
+
+{{figure:auto-84795fb0}}
+
+{{figure:auto-0dcc1a55}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 8 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+读一个流派，先别急着记年份：看它解决了什么技术问题，又得罪了谁。风格往往只是这些争论留在画面上的痕迹。
 
 ## English
 
-**摘要**
+Small cameras let photographers disappear into the street, not staging or inviting but walking and waiting to catch strangers. Frames tilt, crop and blur yet keep the city's accidental rhythm; ethical questions follow: did the photographed agree to become part of a composition?
 
-Street photography waits for accident in public space: a glance, a passing, a billboard and a person. It depends on shutter timing and on the photographer's lingering.
+The last 8 plates are period references, not works by the subject of this page.
 
-**特征**
+### Instant
 
-- Accident
-- Public space
-- Timing
+Bresson's 'decisive moment' aligns gesture, composition and meaning in one second. But most street photographs rely on bursts and later selection; the instant is also edited.
+
+### City
+
+Streets, windows, advertisements, cars and pedestrians form a changing backdrop. Photographers shoot not architecture but the way people and city brush past each other.
+
+### Ethics
+
+Strangers are photographed, enlarged and exhibited, perhaps without consent. Street photography's freedom conflicts with the privacy of the photographed; phones and surveillance sharpen the conflict today.
+
+{{figure:cle-05f027bb}}
+
+{{figure:cle-2fc7fb34}}
+
+{{figure:cle-62a7a7c2}}
+
+{{figure:auto-d0a84352}}
+
+{{figure:cle-93c7b623}}
+
+{{figure:auto-84795fb0}}
+
+{{figure:auto-0dcc1a55}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
