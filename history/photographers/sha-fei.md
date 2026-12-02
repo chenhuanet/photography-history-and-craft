@@ -1,0 +1,145 @@
+---
+id: sha-fei
+collection: photographers
+site: photo
+tier: B
+title_zh: 沙飞
+title_en: Sha Fei
+dek_zh: 他拍八路军、白求恩和战地百姓，把新闻照片变成动员工具。
+dek_en: He photographed the Eighth Route Army, Norman Bethune and wartime villagers, turning news photographs into instruments
+  of mobilization.
+years_zh: 1912–1950
+years_en: 1912–1950
+difficulty: 入门
+hero: auto-027727b9
+hero_caption_zh: Cofod, Arthur Jr，“Hindenburg disaster (1)”，1937，维基共享资源。
+hero_caption_en: Cofod, Arthur Jr, Hindenburg disaster (1), 1937, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/sha-fei.json
+figures:
+- id: auto-027727b9
+  kind: record
+  record: auto-027727b9
+  caption_zh: 同期影像（非作者作品）：Cofod, Arthur Jr，“Hindenburg disaster (1)”，1937，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Cofod, Arthur Jr, Hindenburg disaster (1), 1937, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-03df0857
+  kind: record
+  record: auto-03df0857
+  caption_zh: 同期影像（非作者作品）：Sam Shere，“Hindenburg disaster”，1937，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Sam Shere, Hindenburg disaster, 1937, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-0943f0b8
+  kind: record
+  record: auto-0943f0b8
+  caption_zh: 同期影像（非作者作品）：Associated Press，“Hindenburg wreckage closeup 1937”，1937，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Associated Press, Hindenburg wreckage closeup 1937, 1937, Wikimedia
+    Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-105dafe6
+  kind: record
+  record: auto-105dafe6
+  caption_zh: 同期影像（非作者作品）：Wide World Photos，“Burning Hindenburg wreckage 1937”，1937，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Wide World Photos, Burning Hindenburg wreckage 1937, 1937, Wikimedia
+    Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-1e01cc77
+  kind: record
+  record: auto-1e01cc77
+  caption_zh: 同期影像（非作者作品）：Cofod, Arthur Jr，“Hindenburg disaster (2)”，1937，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Cofod, Arthur Jr, Hindenburg disaster (2), 1937, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1912 年生于广东
+  en: Born in Guangdong in 1912
+- zh: 抗战期间在晋察冀根据地拍摄
+  en: Photographed in the Jin-Cha-Ji base during the war
+- zh: 参与编辑画报并培养摄影员
+  en: Edited pictorials and trained photographers
+sources:
+- title: 馆藏对象页：Hindenburg disaster (1)
+  url: https://commons.wikimedia.org/wiki/File:Hindenburg_disaster_(1).jpg
+- title: 馆藏对象页：Hindenburg disaster
+  url: https://commons.wikimedia.org/wiki/File:Hindenburg_disaster.jpg
+- title: 馆藏对象页：Hindenburg wreckage closeup 1937
+  url: https://commons.wikimedia.org/wiki/File:Hindenburg_wreckage_closeup_1937.jpg
+related:
+- type: photographers
+  id: arthur-rothstein
+  title: 阿瑟·罗思坦
+- type: photographers
+  id: yamahata-yosuke
+  title: 山端祥介
+- type: photographers
+  id: horacio-coppola
+  title: 奥拉西奥·科波拉
+- type: photographers
+  id: cecil-beaton
+  title: 塞西尔·比顿
+- type: photographers
+  id: ansel-adams
+  title: 安塞尔·亚当斯
+- type: photographers
+  id: dorothea-lange
+  title: 多萝西娅·兰格
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+沙飞原名司徒传，广东人，1930 年代在上海学摄影，抗战爆发后赴晋察冀根据地，成为中共敌后根据地最重要的摄影工作者之一。他拍战斗、生产、识字班和军民关系，也编辑画报、培养摄影员。
+
+页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
+
+### 现场
+
+他拍战斗后的废墟、抬担架的农民、树下上课的孩子。条件艰苦，底片珍贵，很多画面必须在事件刚结束时迅速完成。
+
+### 组织
+
+照片不只被观看，还被张贴、展览、印进画报，配合征兵与生产运动。摄影因此是组织工作的一部分，而不是独立的艺术。
+
+### 结局
+
+1950 年他因精神疾病被处决，1986 年获得平反。一个人的影像曾经服务宏大叙事，他本人的命运却被同一套机制吞没。
+
+{{figure:auto-03df0857}}
+
+{{figure:auto-0943f0b8}}
+
+{{figure:auto-105dafe6}}
+
+{{figure:auto-1e01cc77}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
+
+## English
+
+Born Situ Chuan in Guangdong, Sha Fei studied photography in Shanghai in the 1930s and joined the Jin-Cha-Ji base after the war with Japan began, becoming one of the Communist base areas' most important photographers. He covered combat, production, literacy classes and army-civilian relations, and edited pictorials and trained photographers.
+
+The last 5 plates are period reference images, not works by the subject.
+
+### The scene
+
+He photographed ruins after fighting, peasants carrying stretchers and children in a class under a tree. Conditions were hard and film precious, so many frames had to be made right after the event.
+
+### Organization
+
+Photographs were not only viewed but posted, exhibited and printed in pictorials alongside recruitment and production campaigns. Photography was part of organizing, not an independent art.
+
+### Ending
+
+He was executed in 1950 while mentally ill and rehabilitated in 1986. His images served a grand narrative, while his own life was swallowed by the same machinery.
+
+{{figure:auto-03df0857}}
+
+{{figure:auto-0943f0b8}}
+
+{{figure:auto-105dafe6}}
+
+{{figure:auto-1e01cc77}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

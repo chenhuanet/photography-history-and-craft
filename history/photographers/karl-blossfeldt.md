@@ -1,0 +1,152 @@
+---
+id: karl-blossfeldt
+collection: photographers
+site: photo
+tier: B
+title_zh: 卡尔·布洛斯费尔特
+title_en: Karl Blossfeldt
+dek_zh: 他拍植物，却像在拍建筑：茎是柱，叶脉是桁架，花苞是尖顶。
+dek_en: 'He photographed plants as if they were architecture: stems as columns, veins as trusses, buds as spires.'
+years_zh: 1865–1932
+years_en: 1865–1932
+difficulty: 入门
+hero: auto-21d2b671
+hero_caption_zh: Adam Cuerden，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925 (MIT
+  Museum) - Restoration”，1925，维基共享资源。
+hero_caption_en: Adam Cuerden, Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925 (MIT
+  Museum) - Restoration, 1925, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/karl-blossfeldt.json
+figures:
+- id: auto-21d2b671
+  kind: record
+  record: auto-21d2b671
+  caption_zh: 同期影像（非作者作品）：Adam Cuerden，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station,
+    1925 (MIT Museum) - Restoration”，1925，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Adam Cuerden, Li Fu Lee at the Massachusetts Institute of Technology''s
+    radio experiment station, 1925 (MIT Museum) - Restoration, 1925, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-2264ae53
+  kind: record
+  record: auto-2264ae53
+  caption_zh: 同期影像（非作者作品）：The Philadelphia Inquirer，“Brandamore railroad station, Chester County, Penn., 1925”，1925，维基共享资源。
+  caption_en: 'Period reference (not by the subject): The Philadelphia Inquirer, Brandamore railroad station, Chester County,
+    Penn., 1925, 1925, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-634ce834
+  kind: record
+  record: auto-634ce834
+  caption_zh: 同期影像（非作者作品）：The Philadelphia Inquirer，“Views of WGY's radio station, 1925”，1925，维基共享资源。
+  caption_en: 'Period reference (not by the subject): The Philadelphia Inquirer, Views of WGY''s radio station, 1925, 1925,
+    Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-768d5a68
+  kind: record
+  record: auto-768d5a68
+  caption_zh: 同期影像（非作者作品）：Underwood & Underwood，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment
+    station, 1925”，1925，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Underwood & Underwood, Li Fu Lee at the Massachusetts Institute of Technology''s
+    radio experiment station, 1925, 1925, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-8946f96e
+  kind: record
+  record: auto-8946f96e
+  caption_zh: 同期影像（非作者作品）：Underwood & Underwood，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment
+    station, 1925 (MIT Museum)”，1925，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Underwood & Underwood, Li Fu Lee at the Massachusetts Institute of Technology''s
+    radio experiment station, 1925 (MIT Museum), 1925, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1865 年生于德国
+  en: Born in Germany in 1865
+- zh: 为工艺教学自制相机拍摄植物结构
+  en: Built a camera to record plant structure for craft teaching
+- zh: 1928 年《自然的艺术形式》出版
+  en: Urformen der Kunst appeared in 1928
+sources:
+- title: 馆藏对象页：Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925 (…
+  url: https://commons.wikimedia.org/wiki/File:Li_Fu_Lee_at_the_Massachusetts_Institute_of_Technology%27s_radio_experiment_station,_1925_(MIT_Museum)_-_Restoration.jpg
+- title: 馆藏对象页：Brandamore railroad station, Chester County, Penn., 1925
+  url: https://commons.wikimedia.org/wiki/File:Brandamore_railroad_station,_Chester_County,_Penn.,_1925.jpg
+- title: 馆藏对象页：Views of WGY's radio station, 1925
+  url: https://commons.wikimedia.org/wiki/File:Views_of_WGY%27s_radio_station,_1925.jpg
+related:
+- type: photographers
+  id: sven-hellstrom
+  title: 斯文·赫定
+- type: photographers
+  id: edvard-munch
+  title: 爱德华·蒙克
+- type: photographers
+  id: horace-nicholls
+  title: 霍勒斯·尼科尔斯
+- type: chapters
+  id: animal
+  title: 动物与人
+- type: photographers
+  id: arnold-genthe
+  title: 阿诺德·根特
+- type: photographers
+  id: c-c-pierce
+  title: C.C. 皮尔斯
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+布洛斯费尔特本是雕塑与工艺学校的教师，为教学自制相机拍摄植物结构，放大数十倍。1928 年《自然的艺术形式》出版，这些教学照片被前卫圈当作抽象摄影的范本。
+
+页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
+
+### 教学
+
+他需要让学生看清叶脉怎样分叉、种荚怎样开裂，于是把标本放大到墙上。照片首先是一张教具，不是艺术品。
+
+### 抽象
+
+当植物被放大到失去尺度，观众看到的是重复、对称与结构。前卫艺术家据此宣称自然本身就在做构成，布洛斯费尔特自己却始终说这是记录。
+
+### 误读
+
+这批照片后来被用作“德意志形式感”的证据，也被商业设计大量挪用。一个人拍的教学资料，可能在身后被赋予完全不同的政治与美学意义。
+
+{{figure:auto-2264ae53}}
+
+{{figure:auto-634ce834}}
+
+{{figure:auto-768d5a68}}
+
+{{figure:auto-8946f96e}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
+
+## English
+
+Blossfeldt taught at a school of applied arts and built his own camera to photograph plant structures for teaching, enlarged many times. When Urformen der Kunst appeared in 1928, these teaching plates were taken up by the avant-garde as models of abstract photography.
+
+The last 5 plates are period reference images, not works by the subject.
+
+### Teaching
+
+He needed students to see how veins branch and seed pods split, so he enlarged specimens onto the wall. The photograph was a teaching aid before it was art.
+
+### Abstraction
+
+Enlarged past scale, plants show repetition, symmetry and structure. The avant-garde claimed nature itself was composing; Blossfeldt always said he was recording.
+
+### Misreading
+
+The plates were later used as evidence of a German sense of form and borrowed widely by commercial design. Teaching material can be given entirely different political and aesthetic meanings after its maker's death.
+
+{{figure:auto-2264ae53}}
+
+{{figure:auto-634ce834}}
+
+{{figure:auto-768d5a68}}
+
+{{figure:auto-8946f96e}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

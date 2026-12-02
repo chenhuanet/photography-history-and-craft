@@ -1,0 +1,146 @@
+---
+id: gertrude-kasebier
+collection: photographers
+site: photo
+tier: B
+title_zh: 格特鲁德·卡塞比尔
+title_en: Gertrude Käsebier
+dek_zh: 她让肖像里的母亲和孩子不再摆成标本，而是带着疲惫和体温。
+dek_en: She let mothers and children in portraits carry fatigue and warmth instead of posing as specimens.
+years_zh: 1852–1934
+years_en: 1852–1934
+difficulty: 入门
+hero: cle-f9ffbdab
+hero_caption_zh: Gertrude Käsebier，“Portrait of Honoré Willsie Morrow”，c. 1917，克利夫兰艺术博物馆。
+hero_caption_en: Gertrude Käsebier, Portrait of Honoré Willsie Morrow, c. 1917, Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/photo/gertrude-kasebier.json
+figures:
+- id: cle-f9ffbdab
+  kind: record
+  record: cle-f9ffbdab
+  caption_zh: Gertrude Käsebier，“Portrait of Honoré Willsie Morrow”，c. 1917，克利夫兰艺术博物馆。
+  caption_en: Gertrude Käsebier, Portrait of Honoré Willsie Morrow, c. 1917, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-1d2f28ec
+  kind: record
+  record: auto-1d2f28ec
+  caption_zh: 同期影像（非作者作品）：Rijksmuseum，“Blinde vrouwelijke straatmuzikant A Blind Street Musician”，1895，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Rijksmuseum, Blinde vrouwelijke straatmuzikant A Blind Street Musician,
+    1895, Wikimedia Commons.'
+  credit: 维基共享资源 · CC0
+- id: auto-212f1149
+  kind: record
+  record: auto-212f1149
+  caption_zh: 同期影像（非作者作品）：作者不详，“Photograph with caption "Lock 5, Oct. 30 [18]95."”，1895，维基共享资源。
+  caption_en: 'Period reference (not by the subject): 作者不详, Photograph with caption "Lock 5, Oct. 30 [18]95.", 1895, Wikimedia
+    Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-5371cf6c
+  kind: record
+  record: auto-5371cf6c
+  caption_zh: 同期影像（非作者作品）：作者不详，“Vineyard near harvest, southern California, ca.1900 (CHS-2041)”，1895，维基共享资源。
+  caption_en: 'Period reference (not by the subject): 作者不详, Vineyard near harvest, southern California, ca.1900 (CHS-2041),
+    1895, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-5aabd50c
+  kind: record
+  record: auto-5aabd50c
+  caption_zh: 同期影像（非作者作品）：作者不详，“Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030)”，1895，维基共享资源。
+  caption_en: 'Period reference (not by the subject): 作者不详, Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030),
+    1895, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1852 年生于美国
+  en: Born in the United States in 1852
+- zh: 四十岁后正式学习摄影并在纽约开工作室
+  en: Trained in photography after forty and opened a New York studio
+- zh: 摄影分离派创始成员之一
+  en: A founding member of Photo-Secession
+sources:
+- title: 馆藏对象页：Portrait of Honoré Willsie Morrow
+  url: https://www.clevelandart.org/art/2022.115
+- title: 馆藏对象页：Blinde vrouwelijke straatmuzikant A Blind Street Musician
+  url: https://commons.wikimedia.org/wiki/File:Blinde_vrouwelijke_straatmuzikant_A_Blind_Street_Musician_(titel_op_object),_RP-F-2001-7-1570-47.jpg
+- title: 馆藏对象页：Photograph with caption "Lock 5, Oct. 30 [18]95."
+  url: https://commons.wikimedia.org/wiki/File:Photograph_with_caption_%22Lock_5,_Oct._30_(18)95.%22_-_NARA_-_282356.jpg
+related:
+- type: photographers
+  id: karl-bulla
+  title: 卡尔·布拉
+- type: photographers
+  id: peter-henry-emerson
+  title: 彼得·亨利·埃默森
+- type: photographers
+  id: eugene-atget
+  title: 欧仁·阿杰
+- type: chapters
+  id: animal
+  title: 动物与人
+- type: photographers
+  id: george-wharton-james
+  title: 乔治·沃顿·詹姆斯
+- type: photographers
+  id: john-burke
+  title: 约翰·伯克
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+卡塞比尔四十岁才正式学摄影，在纽约开工作室，靠肖像养活一家人。她被施蒂格利茨拉进摄影分离派，却始终把家庭、母性与印第安人肖像拍得比流派标签更具体。
+
+页末另附 4 张同期影像，只作年代参照，不是这位作者的作品。
+
+### 谋生
+
+她的工作室接上流社会肖像，也接普通家庭。客户要好看，她要保住人的神色；两边拉扯的结果，是照片里那种不完全顺从的安静。
+
+### 母与子
+
+她反复拍母亲抱孩子，不回避衣褶的凌乱和身体的重量。当时的主流儿童照要求干净、乖巧，她的照片却让“照顾”这件劳动显形。
+
+### 谁被拍
+
+她拍印第安人时坚持记下姓名与部落，而不是当作“类型”。这在 1900 年前后并不常见，也让这批肖像在今天必须被重新讨论。
+
+{{figure:auto-1d2f28ec}}
+
+{{figure:auto-212f1149}}
+
+{{figure:auto-5371cf6c}}
+
+{{figure:auto-5aabd50c}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
+
+## English
+
+Käsebier only trained seriously in photography at forty, opened a New York studio and supported her family on portraits. Stieglitz brought her into Photo-Secession, yet she kept family, motherhood and Native American portraits more specific than any label.
+
+The last 4 plates are period reference images, not works by the subject.
+
+### Making a living
+
+Her studio took society portraits and ordinary families alike. Clients wanted to look well; she wanted to keep a person's expression. The result of that tug is the slightly uncompliant quiet in her sitters.
+
+### Mother and child
+
+She photographed mothers holding children repeatedly, not hiding creased clothes or the weight of the body. Mainstream child portraits wanted cleanliness and obedience; hers made the labour of care visible.
+
+### Who sits
+
+When photographing Native Americans she insisted on names and nations rather than types. That was unusual around 1900 and makes these portraits necessary to reconsider today.
+
+{{figure:auto-1d2f28ec}}
+
+{{figure:auto-212f1149}}
+
+{{figure:auto-5371cf6c}}
+
+{{figure:auto-5aabd50c}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

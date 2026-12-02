@@ -1,0 +1,144 @@
+---
+id: jacob-riis
+collection: photographers
+site: photo
+tier: B
+title_zh: 雅各布·里斯
+title_en: Jacob Riis
+dek_zh: 他用闪光粉照亮纽约的暗巷，让贫民窟第一次无处可躲。
+dek_en: He lit New York's dark alleys with flash powder and left the slums nowhere to hide.
+years_zh: 1849–1914
+years_en: 1849–1914
+difficulty: 入门
+hero: 1888-eiffel-construction
+hero_caption_zh: Louis-Emile Durandelle，《铁塔长到一半的时候》，1888，维基共享资源。
+hero_caption_en: Louis-Emile Durandelle, 1888, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/jacob-riis.json
+figures:
+- id: 1888-eiffel-construction
+  kind: record
+  record: 1888-eiffel-construction
+  caption_zh: 同期影像（非作者作品）：Louis-Emile Durandelle，《铁塔长到一半的时候》，1888，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Louis-Emile Durandelle, 1888, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-12c0c20c
+  kind: record
+  record: auto-12c0c20c
+  caption_zh: 同期影像（非作者作品）：Théophile Féau，“Eiffel Tower 1888-04-10”，1888-04-10，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Théophile Féau, Eiffel Tower 1888-04-10, 1888-04-10, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-bdf8d9f7
+  kind: record
+  record: auto-bdf8d9f7
+  caption_zh: 同期影像（非作者作品）：Louis-Emile Durandelle，“Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888”，1888，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Louis-Emile Durandelle, Louis-Emile Durandelle, The Eiffel Tower - State
+    of the Construction, 1888, 1888, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-c31b8c07
+  kind: record
+  record: auto-c31b8c07
+  caption_zh: 同期影像（非作者作品）：Théophile Féau，“Eiffel Tower 1888-12-26”，1888-12-26，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Théophile Féau, Eiffel Tower 1888-12-26, 1888-12-26, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-c4c32260
+  kind: record
+  record: auto-c4c32260
+  caption_zh: 同期影像（非作者作品）：James Guthrie Harbord Collection，“Interior of the café in the opera house, T'bilisi, Georgia (Republic)”，1888，维基共享资源。
+  caption_en: 'Period reference (not by the subject): James Guthrie Harbord Collection, Interior of the café in the opera
+    house, T''bilisi, Georgia (Republic), 1888, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1849 年生于丹麦，1870 年移居美国
+  en: Born in Denmark in 1849, emigrated to the US in 1870
+- zh: 《另一半人怎样生活》1890 年出版
+  en: How the Other Half Lives appeared in 1890
+- zh: 推动纽约早期住房改革立法
+  en: Helped drive early New York housing reform
+sources:
+- title: 馆藏对象页：铁塔长到一半的时候
+  url: https://commons.wikimedia.org/wiki/File:Louis-Emile_Durandelle,_The_Eiffel_Tower_-_State_of_the_Construction,_1888,_grayscale.jpg
+- title: 馆藏对象页：Eiffel Tower 1888-04-10
+  url: https://commons.wikimedia.org/wiki/File:Eiffel_Tower_1888-04-10.jpg
+- title: 馆藏对象页：Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888
+  url: https://commons.wikimedia.org/wiki/File:Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg
+related:
+- type: photographers
+  id: john-burke
+  title: 约翰·伯克
+- type: photographers
+  id: louis-rousselet
+  title: 路易·鲁斯莱
+- type: photographers
+  id: raja-deen-dayal
+  title: 拉贾·迪恩·达亚尔
+- type: chapters
+  id: animal
+  title: 动物与人
+- type: photographers
+  id: karl-bulla
+  title: 卡尔·布拉
+- type: photographers
+  id: peter-henry-emerson
+  title: 彼得·亨利·埃默森
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+里斯是丹麦移民、记者，不是职业摄影师。他拍下下东区的出租屋、巷道和童工，配以演讲与《另一半人怎样生活》，推动纽约通过最早的住房改革法。
+
+页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
+
+### 闪光
+
+镁粉闪光让他在没有电灯的房间里也能拍。代价是烟雾、惊吓和一次只能拍一张；好处是那些原本不可见的生活被强行曝光。
+
+### 版面
+
+他的照片先是在报纸、杂志和幻灯片讲座里流通，书里的木刻版画又把这些场景二次传播。图像与文字、演讲一起工作，才构成压力。
+
+### 局限
+
+里斯常把穷人拍成等待救助的对象，也带着移民精英的优越感。改革确实发生了，但被拍者很少有机会反驳。这种不对等，是纪实摄影长期要面对的问题。
+
+{{figure:auto-12c0c20c}}
+
+{{figure:auto-bdf8d9f7}}
+
+{{figure:auto-c31b8c07}}
+
+{{figure:auto-c4c32260}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
+
+## English
+
+Riis was a Danish immigrant and reporter, not a professional photographer. He photographed Lower East Side tenements, alleys and child labour, paired the images with lectures and How the Other Half Lives, and helped push New York into its first housing reform laws.
+
+The last 5 plates are period reference images, not works by the subject.
+
+### Flash
+
+Magnesium flash let him photograph rooms without electric light. The cost was smoke, alarm and one frame at a time; the gain was that lives otherwise invisible were forcibly exposed.
+
+### The page
+
+His photographs circulated first in newspapers, magazines and slide lectures, then in book engravings that spread the scenes again. Image, text and speech worked together to create pressure.
+
+### Limits
+
+Riis often pictured the poor as objects awaiting rescue, with the superiority of an immigrant who had risen. Reform did happen, but those photographed rarely had a chance to answer. That asymmetry is documentary photography's long problem.
+
+{{figure:auto-12c0c20c}}
+
+{{figure:auto-bdf8d9f7}}
+
+{{figure:auto-c31b8c07}}
+
+{{figure:auto-c4c32260}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

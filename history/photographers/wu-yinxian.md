@@ -1,0 +1,148 @@
+---
+id: wu-yinxian
+collection: photographers
+site: photo
+tier: B
+title_zh: 吴印咸
+title_en: Wu Yinxian
+dek_zh: 他拍延安、工厂和领袖，也拍普通人手上的老茧。
+dek_en: He photographed Yan'an, factories and leaders, as well as the calluses on ordinary hands.
+years_zh: 1900–1994
+years_en: 1900–1994
+difficulty: 入门
+hero: auto-5c9dcb88
+hero_caption_zh: Mainichi Shimbun，“Soba-Noodles-Deliveryman-Tokyo-1935”，1935，维基共享资源。
+hero_caption_en: Mainichi Shimbun, Soba-Noodles-Deliveryman-Tokyo-1935, 1935, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/wu-yinxian.json
+figures:
+- id: auto-5c9dcb88
+  kind: record
+  record: auto-5c9dcb88
+  caption_zh: 同期影像（非作者作品）：Mainichi Shimbun，“Soba-Noodles-Deliveryman-Tokyo-1935”，1935，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Mainichi Shimbun, Soba-Noodles-Deliveryman-Tokyo-1935, 1935, Wikimedia
+    Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-5cd23f0c
+  kind: record
+  record: auto-5cd23f0c
+  caption_zh: 同期影像（非作者作品）：National Archives, Herbert Hoover Presidential Library and Museum，“Hoover Dam 1935”，1935-05-27，维基共享资源。
+  caption_en: 'Period reference (not by the subject): National Archives, Herbert Hoover Presidential Library and Museum, Hoover
+    Dam 1935, 1935-05-27, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-6450a0cf
+  kind: record
+  record: auto-6450a0cf
+  caption_zh: 同期影像（非作者作品）：National Archives, Herbert Hoover Presidential Library and Museum，“Intake Towers Hoover Dam Lake
+    Mead 1935”，1935，维基共享资源。
+  caption_en: 'Period reference (not by the subject): National Archives, Herbert Hoover Presidential Library and Museum, Intake
+    Towers Hoover Dam Lake Mead 1935, 1935, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-72271429
+  kind: record
+  record: auto-72271429
+  caption_zh: '同期影像（非作者作品）：Credit : NOAA George E. Marsh Album，“Dust-storm-Texas-1935 (cropped)”，1935，维基共享资源。'
+  caption_en: 'Period reference (not by the subject): Credit : NOAA George E. Marsh Album, Dust-storm-Texas-1935 (cropped),
+    1935, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-7792a971
+  kind: record
+  record: auto-7792a971
+  caption_zh: 同期影像（非作者作品）：Bureau of Reclamation photographer，“Hoover Dæmning, 1935”，1935-05，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Bureau of Reclamation photographer, Hoover Dæmning, 1935, 1935-05, Wikimedia
+    Commons.'
+  credit: 维基共享资源 · CC0
+key_facts:
+- zh: 1900 年生于江苏
+  en: Born in Jiangsu in 1900
+- zh: 抗战时期在延安拍摄
+  en: Photographed in Yan'an during the war
+- zh: 后任教于北京电影学院
+  en: Later taught at the Beijing Film Academy
+sources:
+- title: 馆藏对象页：Soba-Noodles-Deliveryman-Tokyo-1935
+  url: https://commons.wikimedia.org/wiki/File:Soba-Noodles-Deliveryman-Tokyo-1935.png
+- title: 馆藏对象页：Hoover Dam 1935
+  url: https://commons.wikimedia.org/wiki/File:Hoover_Dam_1935.jpg
+- title: 馆藏对象页：Intake Towers Hoover Dam Lake Mead 1935
+  url: https://commons.wikimedia.org/wiki/File:Intake_Towers_Hoover_Dam_Lake_Mead_1935.jpg
+related:
+- type: photographers
+  id: ansel-adams
+  title: 安塞尔·亚当斯
+- type: photographers
+  id: cecil-beaton
+  title: 塞西尔·比顿
+- type: photographers
+  id: dorothea-lange
+  title: 多萝西娅·兰格
+- type: chapters
+  id: everyday
+  title: 日常与纪实
+- type: photographers
+  id: horacio-coppola
+  title: 奥拉西奥·科波拉
+- type: photographers
+  id: arthur-rothstein
+  title: 阿瑟·罗思坦
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+吴印咸是中国早期电影与摄影教育的重要人物，抗战时期到延安，拍下大量中共领导人与根据地生活照片，也包括《白求恩大夫》等作品。他后来在北京电影学院任教，影响中国摄影教育数十年。
+
+页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
+
+### 延安
+
+窑洞、纺车、开荒、会议，他拍根据地的日常生产与政治生活。条件简陋，照片却讲究构图和光线，不像单纯的宣传快照。
+
+### 人
+
+他拍领袖，也拍农民、士兵和工人，常让手和工具占据前景。劳动被具体化为一双手、一把锄头，而不是抽象口号。
+
+### 教育
+
+战后他把经验带进电影学院，编写教材、培养学生。中国纪实摄影的组织化与技术标准，有一部分是从他的课堂里长出来的。
+
+{{figure:auto-5cd23f0c}}
+
+{{figure:auto-6450a0cf}}
+
+{{figure:auto-72271429}}
+
+{{figure:auto-7792a971}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
+
+## English
+
+A key figure in early Chinese film and photography education, Wu Yinxian went to Yan'an during the war and made many photographs of Communist leaders and base-area life, including Dr. Bethune. He later taught at the Beijing Film Academy and shaped Chinese photography education for decades.
+
+The last 5 plates are period reference images, not works by the subject.
+
+### Yan'an
+
+Cave dwellings, spinning wheels, land clearing and meetings: he photographed daily production and political life in the base. Equipment was crude, yet the framing and light are careful, not mere publicity snapshots.
+
+### People
+
+He photographed leaders but also peasants, soldiers and workers, often letting hands and tools fill the foreground. Labour becomes a hand and a hoe rather than an abstract slogan.
+
+### Teaching
+
+After the war he brought his experience into the film academy, writing textbooks and training students. Part of Chinese documentary photography's organization and technical standards grew from his classroom.
+
+{{figure:auto-5cd23f0c}}
+
+{{figure:auto-6450a0cf}}
+
+{{figure:auto-72271429}}
+
+{{figure:auto-7792a971}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

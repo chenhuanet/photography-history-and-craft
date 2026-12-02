@@ -1,0 +1,147 @@
+---
+id: shomei-tomatsu
+collection: photographers
+site: photo
+tier: B
+title_zh: 东松照明
+title_en: Shomei Tomatsu
+dek_zh: 他拍长崎的伤疤、美军基地和口香糖，追问战后的日本到底是谁。
+dek_en: He photographed Nagasaki's scars, US bases and chewing gum, asking who postwar Japan actually was.
+years_zh: 1930–2012
+years_en: 1930–2012
+difficulty: 入门
+hero: auto-e909a8b1
+hero_caption_zh: Gardiner & James Families，“Priory Street School for boys, class of 1956”，1956，维基共享资源。
+hero_caption_en: Gardiner & James Families, Priory Street School for boys, class of 1956, 1956, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/shomei-tomatsu.json
+figures:
+- id: auto-e909a8b1
+  kind: record
+  record: auto-e909a8b1
+  caption_zh: 同期影像（非作者作品）：Gardiner & James Families，“Priory Street School for boys, class of 1956”，1956，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Gardiner & James Families, Priory Street School for boys, class of 1956,
+    1956, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-5d38b298
+  kind: record
+  record: auto-5d38b298
+  caption_zh: 同期影像（非作者作品）：Ettore Giovetti，“Sputnik a Cerano 1957”，1957，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Ettore Giovetti, Sputnik a Cerano 1957, 1957, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: today-05-16-img1
+  kind: record
+  record: today-05-16-img1
+  caption_zh: 同期影像（非作者作品）：U.S. Navy，《F-104星式戰鬥機 · 影像 1》，1958-05-16，Commons。
+  caption_en: 'Period reference (not by the subject): U.S. Navy, 1958-05-16, Wikimedia Commons.'
+  credit: Commons · Public domain
+- id: today-05-16-img2
+  kind: record
+  record: today-05-16-img2
+  caption_zh: 同期影像（非作者作品）：USAF，《F-104星式戰鬥機 · 影像 2》，1958-05-16，Commons。
+  caption_en: 'Period reference (not by the subject): USAF, 1958-05-16, Wikimedia Commons.'
+  credit: Commons · Public domain
+- id: today-05-16-img3
+  kind: record
+  record: today-05-16-img3
+  caption_zh: '同期影像（非作者作品）：Turkmenistan.airlines.frontview.arp.jpg: elfuser
+
+    derivative work: Elfuser，《F-104星式戰鬥機 · 影像 3》，1958-05-16，Commons。'
+  caption_en: 'Period reference (not by the subject): Turkmenistan.airlines.frontview.arp.jpg: elfuser
+
+    derivative work: Elfuser, 1958-05-16, Wikimedia Commons.'
+  credit: Commons · Public domain
+key_facts:
+- zh: 1930 年生于日本
+  en: Born in Japan in 1930
+- zh: 1950 年代拍摄长崎原爆后景象
+  en: Photographed post-atomic Nagasaki in the 1950s
+- zh: 记录美军基地与冲绳的日常
+  en: Recorded US bases and everyday life in Okinawa
+sources:
+- title: 馆藏对象页：Priory Street School for boys, class of 1956
+  url: https://commons.wikimedia.org/wiki/File:Priory_Street_School_for_boys,_class_of_1956.jpg
+- title: 馆藏对象页：Sputnik a Cerano 1957
+  url: https://commons.wikimedia.org/wiki/File:Sputnik_a_Cerano_1957.png
+- title: 馆藏对象页：F-104星式戰鬥機 · 影像 1
+  url: https://commons.wikimedia.org/wiki/File:F-104A_US_Navy_with_AIM-9_NWC_China_Lake_1960.jpeg
+related:
+- type: photographers
+  id: yamahata-yosuke
+  title: 山端祥介
+- type: photographers
+  id: arthur-rothstein
+  title: 阿瑟·罗思坦
+- type: photographers
+  id: horacio-coppola
+  title: 奥拉西奥·科波拉
+- type: photographers
+  id: cecil-beaton
+  title: 塞西尔·比顿
+- type: photographers
+  id: pete-souza
+  title: 皮特·索萨
+- type: photographers
+  id: ansel-adams
+  title: 安塞尔·亚当斯
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+东松照明是战后日本摄影的代表，1950 年代拍长崎原爆幸存者与废墟，后来记录美军基地、冲绳和消费社会。他不以事件为中心，而用物件、皮肤和招牌拼出占领与现代化的日常痕迹。
+
+页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
+
+### 物
+
+他拍融化的玻璃瓶、烧焦的饭盒、墙上的影子，而不是尸体。物件替人承受了观看，也让灾难的尺度变得可触摸。
+
+### 基地
+
+美军基地周围的铁丝网、酒吧、混血孩子和英文招牌，是他反复拍的题材。占领不是历史章节，而是每天经过的街景。
+
+### 口香糖
+
+他拍嘴里嚼着的口香糖、穿西装的年轻人、霓虹灯下的脸。现代化被拍成一种外来物，被日本含在嘴里，吞不下去也吐不出来。
+
+{{figure:auto-5d38b298}}
+
+{{figure:today-05-16-img1}}
+
+{{figure:today-05-16-img2}}
+
+{{figure:today-05-16-img3}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
+
+## English
+
+A leading postwar Japanese photographer, Tomatsu photographed Nagasaki survivors and ruins in the 1950s, then US bases, Okinawa and consumer society. Rather than events, he used objects, skin and signs to compose the everyday traces of occupation and modernization.
+
+The last 5 plates are period reference images, not works by the subject.
+
+### Objects
+
+He photographed melted bottles, burnt lunch boxes and shadows on walls rather than corpses. Objects bear the looking and make the scale of disaster touchable.
+
+### Bases
+
+Wire fences, bars, mixed-race children and English signs around US bases recur in his work. Occupation is not a history chapter but a street view passed daily.
+
+### Chewing gum
+
+He photographed chewing gum in a mouth, young men in suits, faces under neon. Modernization becomes a foreign object held in the mouth, neither swallowed nor spat out.
+
+{{figure:auto-5d38b298}}
+
+{{figure:today-05-16-img1}}
+
+{{figure:today-05-16-img2}}
+
+{{figure:today-05-16-img3}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

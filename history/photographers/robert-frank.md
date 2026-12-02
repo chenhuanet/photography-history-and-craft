@@ -1,0 +1,147 @@
+---
+id: robert-frank
+collection: photographers
+site: photo
+tier: B
+title_zh: 罗伯特·弗兰克
+title_en: Robert Frank
+dek_zh: 一个瑞士人开车穿过美国，拍下了宣传照里没有的那个国家。
+dek_en: A Swiss man drove across America and photographed the country the publicity images left out.
+years_zh: 1924–2019
+years_en: 1924–2019
+difficulty: 入门
+hero: auto-e909a8b1
+hero_caption_zh: Gardiner & James Families，“Priory Street School for boys, class of 1956”，1956，维基共享资源。
+hero_caption_en: Gardiner & James Families, Priory Street School for boys, class of 1956, 1956, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/robert-frank.json
+figures:
+- id: auto-e909a8b1
+  kind: record
+  record: auto-e909a8b1
+  caption_zh: 同期影像（非作者作品）：Gardiner & James Families，“Priory Street School for boys, class of 1956”，1956，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Gardiner & James Families, Priory Street School for boys, class of 1956,
+    1956, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-5d38b298
+  kind: record
+  record: auto-5d38b298
+  caption_zh: 同期影像（非作者作品）：Ettore Giovetti，“Sputnik a Cerano 1957”，1957，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Ettore Giovetti, Sputnik a Cerano 1957, 1957, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: today-05-16-img1
+  kind: record
+  record: today-05-16-img1
+  caption_zh: 同期影像（非作者作品）：U.S. Navy，《F-104星式戰鬥機 · 影像 1》，1958-05-16，Commons。
+  caption_en: 'Period reference (not by the subject): U.S. Navy, 1958-05-16, Wikimedia Commons.'
+  credit: Commons · Public domain
+- id: today-05-16-img2
+  kind: record
+  record: today-05-16-img2
+  caption_zh: 同期影像（非作者作品）：USAF，《F-104星式戰鬥機 · 影像 2》，1958-05-16，Commons。
+  caption_en: 'Period reference (not by the subject): USAF, 1958-05-16, Wikimedia Commons.'
+  credit: Commons · Public domain
+- id: today-05-16-img3
+  kind: record
+  record: today-05-16-img3
+  caption_zh: '同期影像（非作者作品）：Turkmenistan.airlines.frontview.arp.jpg: elfuser
+
+    derivative work: Elfuser，《F-104星式戰鬥機 · 影像 3》，1958-05-16，Commons。'
+  caption_en: 'Period reference (not by the subject): Turkmenistan.airlines.frontview.arp.jpg: elfuser
+
+    derivative work: Elfuser, 1958-05-16, Wikimedia Commons.'
+  credit: Commons · Public domain
+key_facts:
+- zh: 1924 年生于瑞士
+  en: Born in Switzerland in 1924
+- zh: 1955–56 年自驾穿越美国拍摄
+  en: Drove across the US photographing in 1955–56
+- zh: 《美国人》1958 年在法国首版
+  en: The Americans first appeared in France in 1958
+sources:
+- title: 馆藏对象页：Priory Street School for boys, class of 1956
+  url: https://commons.wikimedia.org/wiki/File:Priory_Street_School_for_boys,_class_of_1956.jpg
+- title: 馆藏对象页：Sputnik a Cerano 1957
+  url: https://commons.wikimedia.org/wiki/File:Sputnik_a_Cerano_1957.png
+- title: 馆藏对象页：F-104星式戰鬥機 · 影像 1
+  url: https://commons.wikimedia.org/wiki/File:F-104A_US_Navy_with_AIM-9_NWC_China_Lake_1960.jpeg
+related:
+- type: photographers
+  id: yamahata-yosuke
+  title: 山端祥介
+- type: photographers
+  id: arthur-rothstein
+  title: 阿瑟·罗思坦
+- type: photographers
+  id: horacio-coppola
+  title: 奥拉西奥·科波拉
+- type: photographers
+  id: cecil-beaton
+  title: 塞西尔·比顿
+- type: photographers
+  id: ansel-adams
+  title: 安塞尔·亚当斯
+- type: photographers
+  id: dorothea-lange
+  title: 多萝西娅·兰格
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+弗兰克 1955 年拿到古根海姆基金，开车环游美国，拍下种族隔离、汽车文化、酒吧和孤独的家庭。1958 年《美国人》在法国出版，美国版次年问世，初受猛烈批评，后来成为纪实摄影的分水岭。
+
+页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
+
+### 外來者
+
+他不是美国人，因此不被爱国叙事说服。照片里的国旗、汽车和教堂总带一点不对劲； outsider 的眼睛看见的是神话的裂缝。
+
+### 顺序
+
+《美国人》不是散页合集，83 张照片按公路行进的节奏编排。相邻画面互相解释，翻页本身成为叙事，单张离开书就失去一半力量。
+
+### 接受
+
+初版被批评为反美、丑陋、技术粗糙。今天它被当作经典，说明经典不是当时的一致同意，而是后来者不断回到的争论现场。
+
+{{figure:auto-5d38b298}}
+
+{{figure:today-05-16-img1}}
+
+{{figure:today-05-16-img2}}
+
+{{figure:today-05-16-img3}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
+
+## English
+
+With a Guggenheim grant in 1955 Frank drove around the US, photographing segregation, car culture, bars and lonely families. The Americans appeared in France in 1958 and in the US a year later, initially attacked and later a watershed of documentary photography.
+
+The last 5 plates are period reference images, not works by the subject.
+
+### Outsider
+
+He was not American and was not persuaded by the patriotic story. Flags, cars and churches always sit slightly wrong; the outsider's eye sees the crack in the myth.
+
+### Sequence
+
+The Americans is not a loose collection: 83 photographs are sequenced to the rhythm of a road trip. Adjacent frames explain each other, the page turn becomes narrative, and a single image loses half its force outside the book.
+
+### Reception
+
+The first edition was called anti-American, ugly and technically careless. It is now a classic, which shows that a classic is not immediate agreement but an argument later generations keep returning to.
+
+{{figure:auto-5d38b298}}
+
+{{figure:today-05-16-img1}}
+
+{{figure:today-05-16-img2}}
+
+{{figure:today-05-16-img3}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

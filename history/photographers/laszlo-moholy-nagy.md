@@ -1,0 +1,142 @@
+---
+id: laszlo-moholy-nagy
+collection: photographers
+site: photo
+tier: B
+title_zh: 拉斯洛·莫霍利-纳吉
+title_en: László Moholy-Nagy
+dek_zh: 他说不懂摄影的人不能算 literate：相机是一种新的感官。
+dek_en: 'He argued that anyone ignorant of photography was illiterate: the camera was a new sense.'
+years_zh: 1895–1946
+years_en: 1895–1946
+difficulty: 入门
+hero: auto-016d6fdc
+hero_caption_zh: 作者不详，“Drag Ball in Webster Hall--1920s”，1920，维基共享资源。
+hero_caption_en: 作者不详, Drag Ball in Webster Hall--1920s, 1920, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/laszlo-moholy-nagy.json
+figures:
+- id: auto-016d6fdc
+  kind: record
+  record: auto-016d6fdc
+  caption_zh: 同期影像（非作者作品）：作者不详，“Drag Ball in Webster Hall--1920s”，1920，维基共享资源。
+  caption_en: 'Period reference (not by the subject): 作者不详, Drag Ball in Webster Hall--1920s, 1920, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-099e36ba
+  kind: record
+  record: auto-099e36ba
+  caption_zh: 同期影像（非作者作品）：投稿者がスキャン，“Kuni-no-miya Family”，1920，维基共享资源。
+  caption_en: 'Period reference (not by the subject): 投稿者がスキャン, Kuni-no-miya Family, 1920, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-0c48b86e
+  kind: record
+  record: auto-0c48b86e
+  caption_zh: 同期影像（非作者作品）：作者不详，“Circular Quay and ferries 1920”，1920，维基共享资源。
+  caption_en: 'Period reference (not by the subject): 作者不详, Circular Quay and ferries 1920, 1920, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-0eb053e8
+  kind: record
+  record: auto-0eb053e8
+  caption_zh: 同期影像（非作者作品）：作者不详，“Photograph of the Lachiber Tree Golden”，1920，维基共享资源。
+  caption_en: 'Period reference (not by the subject): 作者不详, Photograph of the Lachiber Tree Golden, 1920, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-28475497
+  kind: record
+  record: auto-28475497
+  caption_zh: 同期影像（非作者作品）：Harold Cazneaux，“SLNSW FL9218951”，1920，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Harold Cazneaux, SLNSW FL9218951, 1920, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1895 年生于匈牙利
+  en: Born in Hungary in 1895
+- zh: 包豪斯基础课教师
+  en: Taught the Bauhaus foundation course
+- zh: 物影照片与摄影理论的重要作者
+  en: A key maker of photograms and writer on photography
+sources:
+- title: 馆藏对象页：Drag Ball in Webster Hall--1920s
+  url: https://commons.wikimedia.org/wiki/File:Drag_Ball_in_Webster_Hall--1920s.jpg
+- title: 馆藏对象页：Kuni-no-miya Family
+  url: https://commons.wikimedia.org/wiki/File:Kuni-no-miya_Family.jpg
+- title: 馆藏对象页：Circular Quay and ferries 1920
+  url: https://commons.wikimedia.org/wiki/File:Circular_Quay_and_ferries_1920.jpg
+related:
+- type: photographers
+  id: dorothea-lange
+  title: 多萝西娅·兰格
+- type: photographers
+  id: ansel-adams
+  title: 安塞尔·亚当斯
+- type: photographers
+  id: cecil-beaton
+  title: 塞西尔·比顿
+- type: chapters
+  id: everyday
+  title: 日常与纪实
+- type: photographers
+  id: frank-hurley
+  title: 弗兰克·赫尔利
+- type: photographers
+  id: edith-irvine
+  title: 伊迪丝·欧文
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+莫霍利-纳吉在包豪斯教基础课，把摄影、排版、电影和设计放在同一张桌上。他拍物影、俯拍、极端角度，也写理论，主张用技术扩展人的知觉而不是模仿绘画。
+
+页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
+
+### 新视觉
+
+俯拍、仰拍、对角线，他故意破坏人眼习惯的透视。相机不是用来把世界拍正的，而是用来制造一种肉眼看不到的秩序。
+
+### 物影
+
+和曼·雷一样，他也把物件直接放在相纸上，但更关心透明、叠加与节奏。物影照片在他手里是构成练习，不是神秘图像。
+
+### 教育
+
+他把摄影写进设计教育：学生必须理解镜头、光线和复制。后来逃到美国创办新包豪斯，这套课程影响了整个现代设计教育。
+
+{{figure:auto-099e36ba}}
+
+{{figure:auto-0c48b86e}}
+
+{{figure:auto-0eb053e8}}
+
+{{figure:auto-28475497}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
+
+## English
+
+Moholy-Nagy taught the Bauhaus foundation course, putting photography, typography, film and design on one table. He made photograms, bird's-eye views and extreme angles, and wrote theory arguing that technology should extend perception rather than imitate painting.
+
+The last 5 plates are period reference images, not works by the subject.
+
+### New vision
+
+High angles, low angles, diagonals: he deliberately broke habitual perspective. The camera was not for straightening the world but for producing an order the eye cannot see.
+
+### Photograms
+
+Like Man Ray he laid objects on paper, but cared more about transparency, overlay and rhythm. In his hands the photogram was a composition exercise, not a mysterious image.
+
+### Teaching
+
+He wrote photography into design education: students had to understand lens, light and reproduction. Fleeing to America, he founded the New Bauhaus, and the curriculum shaped modern design teaching.
+
+{{figure:auto-099e36ba}}
+
+{{figure:auto-0c48b86e}}
+
+{{figure:auto-0eb053e8}}
+
+{{figure:auto-28475497}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

@@ -1,0 +1,152 @@
+---
+id: edward-weston
+collection: photographers
+site: photo
+tier: B
+title_zh: 爱德华·韦斯顿
+title_en: Edward Weston
+dek_zh: 他把一只青椒拍成裸体，把沙丘拍成身体，让物体脱离名字。
+dek_en: He made a pepper look like a nude and dunes like a body, freeing objects from their names.
+years_zh: 1886–1958
+years_en: 1886–1958
+difficulty: 入门
+hero: auto-21d2b671
+hero_caption_zh: Adam Cuerden，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925 (MIT
+  Museum) - Restoration”，1925，维基共享资源。
+hero_caption_en: Adam Cuerden, Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925 (MIT
+  Museum) - Restoration, 1925, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/edward-weston.json
+figures:
+- id: auto-21d2b671
+  kind: record
+  record: auto-21d2b671
+  caption_zh: 同期影像（非作者作品）：Adam Cuerden，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station,
+    1925 (MIT Museum) - Restoration”，1925，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Adam Cuerden, Li Fu Lee at the Massachusetts Institute of Technology''s
+    radio experiment station, 1925 (MIT Museum) - Restoration, 1925, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-2264ae53
+  kind: record
+  record: auto-2264ae53
+  caption_zh: 同期影像（非作者作品）：The Philadelphia Inquirer，“Brandamore railroad station, Chester County, Penn., 1925”，1925，维基共享资源。
+  caption_en: 'Period reference (not by the subject): The Philadelphia Inquirer, Brandamore railroad station, Chester County,
+    Penn., 1925, 1925, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-634ce834
+  kind: record
+  record: auto-634ce834
+  caption_zh: 同期影像（非作者作品）：The Philadelphia Inquirer，“Views of WGY's radio station, 1925”，1925，维基共享资源。
+  caption_en: 'Period reference (not by the subject): The Philadelphia Inquirer, Views of WGY''s radio station, 1925, 1925,
+    Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-768d5a68
+  kind: record
+  record: auto-768d5a68
+  caption_zh: 同期影像（非作者作品）：Underwood & Underwood，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment
+    station, 1925”，1925，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Underwood & Underwood, Li Fu Lee at the Massachusetts Institute of Technology''s
+    radio experiment station, 1925, 1925, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-8946f96e
+  kind: record
+  record: auto-8946f96e
+  caption_zh: 同期影像（非作者作品）：Underwood & Underwood，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment
+    station, 1925 (MIT Museum)”，1925，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Underwood & Underwood, Li Fu Lee at the Massachusetts Institute of Technology''s
+    radio experiment station, 1925 (MIT Museum), 1925, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1886 年生于美国
+  en: Born in the United States in 1886
+- zh: Group f/64 创始成员
+  en: A founding member of Group f/64
+- zh: 青椒、贝壳与沙丘系列成为现代摄影经典
+  en: His pepper, shell and dune series became modern classics
+sources:
+- title: 馆藏对象页：Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925 (…
+  url: https://commons.wikimedia.org/wiki/File:Li_Fu_Lee_at_the_Massachusetts_Institute_of_Technology%27s_radio_experiment_station,_1925_(MIT_Museum)_-_Restoration.jpg
+- title: 馆藏对象页：Brandamore railroad station, Chester County, Penn., 1925
+  url: https://commons.wikimedia.org/wiki/File:Brandamore_railroad_station,_Chester_County,_Penn.,_1925.jpg
+- title: 馆藏对象页：Views of WGY's radio station, 1925
+  url: https://commons.wikimedia.org/wiki/File:Views_of_WGY%27s_radio_station,_1925.jpg
+related:
+- type: photographers
+  id: frank-hurley
+  title: 弗兰克·赫尔利
+- type: photographers
+  id: edith-irvine
+  title: 伊迪丝·欧文
+- type: photographers
+  id: henry-bowers
+  title: 亨利·鲍尔斯
+- type: chapters
+  id: everyday
+  title: 日常与纪实
+- type: photographers
+  id: carl-van-vechten
+  title: 卡尔·范·韦克滕
+- type: photographers
+  id: dorothea-lange
+  title: 多萝西娅·兰格
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+韦斯顿是 Group f/64 的核心人物，主张全焦、直接印相、不做暗房花招。他拍青椒、贝壳、沙丘和裸体，用极近的取景和精确的明暗把日常物变成形式。
+
+页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
+
+### 近
+
+他把青椒放进铁罐，用长时间曝光和极小的光圈，让每一道反光都清楚。物体被放大到失去用途，观众只能看它的形。
+
+### 身体
+
+沙丘的曲线、贝壳的开口、裸体的背，在他照片里互相指认。这不是偶然的联想，而是他有意的类比：自然与人共享同一套造型语言。
+
+### 伦理
+
+他称相机应该揭示“事物本身”，但也承认选择角度就是解释。纯粹摄影并不纯粹，它只是把解释藏得更深。
+
+{{figure:auto-2264ae53}}
+
+{{figure:auto-634ce834}}
+
+{{figure:auto-768d5a68}}
+
+{{figure:auto-8946f96e}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
+
+## English
+
+A central figure of Group f/64, Weston insisted on full focus, contact printing and no darkroom tricks. He photographed peppers, shells, dunes and nudes, using extreme closeness and precise tone to turn ordinary things into form.
+
+The last 5 plates are period reference images, not works by the subject.
+
+### Closeness
+
+He put peppers in a tin can and used long exposures and tiny apertures so every reflection was clear. Enlarged past use, the object can only be seen as form.
+
+### Body
+
+Dune curves, shell openings and a nude's back point to one another in his work. This is not accidental association but deliberate analogy: nature and the body share a formal language.
+
+### Ethics
+
+He said the camera should reveal the thing itself, yet admitted that choosing an angle is interpretation. Pure photography is not pure; it only hides interpretation deeper.
+
+{{figure:auto-2264ae53}}
+
+{{figure:auto-634ce834}}
+
+{{figure:auto-768d5a68}}
+
+{{figure:auto-8946f96e}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

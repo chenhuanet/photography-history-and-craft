@@ -1,0 +1,142 @@
+---
+id: william-klein
+collection: photographers
+site: photo
+tier: B
+title_zh: 威廉·克莱因
+title_en: William Klein
+dek_zh: 他用广角、闪光和粗颗粒把纽约拍成一场拥挤的事故。
+dek_en: He used wide angle, flash and coarse grain to make New York look like a crowded accident.
+years_zh: 1926–2022
+years_en: 1926–2022
+difficulty: 入门
+hero: today-11-03-img1
+hero_caption_zh: Toho Co., Ltd.，《哥吉拉 (1954年) · 影像 1》，1954-11-03，Commons。
+hero_caption_en: Toho Co., Ltd., 1954-11-03, Wikimedia Commons.
+hero_credit: Commons · Public domain
+image_pack: curation/image-packs/photo/william-klein.json
+figures:
+- id: today-11-03-img1
+  kind: record
+  record: today-11-03-img1
+  caption_zh: 同期影像（非作者作品）：Toho Co., Ltd.，《哥吉拉 (1954年) · 影像 1》，1954-11-03，Commons。
+  caption_en: 'Period reference (not by the subject): Toho Co., Ltd., 1954-11-03, Wikimedia Commons.'
+  credit: Commons · Public domain
+- id: today-11-03-img2
+  kind: record
+  record: today-11-03-img2
+  caption_zh: 同期影像（非作者作品）：Unknown authorUnknown author，《哥吉拉 (1954年) · 影像 2》，1954-11-03，Commons。
+  caption_en: 'Period reference (not by the subject): Unknown authorUnknown author, 1954-11-03, Wikimedia Commons.'
+  credit: Commons · Public domain
+- id: today-11-03-img3
+  kind: record
+  record: today-11-03-img3
+  caption_zh: 同期影像（非作者作品）：Unknown，《哥吉拉 (1954年) · 影像 3》，1954-11-03，Commons。
+  caption_en: 'Period reference (not by the subject): Unknown, 1954-11-03, Wikimedia Commons.'
+  credit: Commons · Public domain
+- id: today-11-03-img4
+  kind: record
+  record: today-11-03-img4
+  caption_zh: 同期影像（非作者作品）：Toho Company Ltd.，《哥吉拉 (1954年) · 影像 4》，1954-11-03，Commons。
+  caption_en: 'Period reference (not by the subject): Toho Company Ltd., 1954-11-03, Wikimedia Commons.'
+  credit: Commons · Public domain
+- id: today-11-03-img5
+  kind: record
+  record: today-11-03-img5
+  caption_zh: 同期影像（非作者作品）：Toho Company Ltd.，《哥吉拉 (1954年) · 影像 5》，1954-11-03，Commons。
+  caption_en: 'Period reference (not by the subject): Toho Company Ltd., 1954-11-03, Wikimedia Commons.'
+  credit: Commons · Public domain
+key_facts:
+- zh: 1926 年生于纽约
+  en: Born in New York in 1926
+- zh: 1956 年出版《纽约的生活对你有利……》
+  en: Published Life Is Good & Good for You in New York in 1956
+- zh: 以广角、闪光和粗颗粒形成个人风格
+  en: Built a style from wide angle, flash and grain
+sources:
+- title: 馆藏对象页：哥吉拉 (1954年) · 影像 1
+  url: https://commons.wikimedia.org/wiki/File:Godzilla_(1954)_cast.jpg
+- title: 馆藏对象页：哥吉拉 (1954年) · 影像 2
+  url: https://commons.wikimedia.org/wiki/File:Inoshiro_Honda_and_Godzilla.jpg
+- title: 馆藏对象页：哥吉拉 (1954年) · 影像 3
+  url: https://commons.wikimedia.org/wiki/File:Godzilla_1954_Promotional_Display.jpg
+related:
+- type: photographers
+  id: yamahata-yosuke
+  title: 山端祥介
+- type: photographers
+  id: arthur-rothstein
+  title: 阿瑟·罗思坦
+- type: photographers
+  id: horacio-coppola
+  title: 奥拉西奥·科波拉
+- type: photographers
+  id: cecil-beaton
+  title: 塞西尔·比顿
+- type: photographers
+  id: ansel-adams
+  title: 安塞尔·亚当斯
+- type: photographers
+  id: dorothea-lange
+  title: 多萝西娅·兰格
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+克莱因是纽约出生的画家，在巴黎成名。1956 年《纽约的生活对你有利，但你会被吃掉》以广角、动感模糊和粗野印相打破纪实摄影的规矩；后来拍罗马、莫斯科、东京，也拍时装与电影。
+
+页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
+
+### 广角
+
+他贴着人脸拍，让近处的手和远处的高楼同时变形。空间被压扁，城市显得没有退路；这种不适感正是他要的。
+
+### 印刷
+
+他故意保留粗颗粒、划痕和过黑的阴影，让照片像街头小报而不是展览作品。技术上的“不干净”，是对精致资产阶级趣味的攻击。
+
+### 后来
+
+他拍时装也拍黑豹党，商业与政治在同一条生涯里并存。克莱因不承认纯粹摄影，他更关心图像怎样在印刷和街头流通。
+
+{{figure:today-11-03-img2}}
+
+{{figure:today-11-03-img3}}
+
+{{figure:today-11-03-img4}}
+
+{{figure:today-11-03-img5}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
+
+## English
+
+A New York-born painter who made his name in Paris, Klein broke documentary rules in 1956 with Life Is Good & Good for You in New York, using wide angle, motion blur and rough printing. He went on to Rome, Moscow and Tokyo, as well as fashion and film.
+
+The last 5 plates are period reference images, not works by the subject.
+
+### Wide angle
+
+He shot close to faces so a near hand and a distant tower distort together. Space is flattened and the city has no exit; the discomfort is the point.
+
+### Printing
+
+He kept grain, scratches and blocked shadows, making photographs look like tabloids rather than exhibition prints. Technical dirt was an attack on polished bourgeois taste.
+
+### Afterwards
+
+He shot fashion and the Black Panthers, commerce and politics in one career. Klein did not believe in pure photography; he cared how images circulate in print and on the street.
+
+{{figure:today-11-03-img2}}
+
+{{figure:today-11-03-img3}}
+
+{{figure:today-11-03-img4}}
+
+{{figure:today-11-03-img5}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

@@ -1,0 +1,147 @@
+---
+id: frances-benjamin-johnston
+collection: photographers
+site: photo
+tier: B
+title_zh: 弗朗西斯·本杰明·约翰斯顿
+title_en: Frances Benjamin Johnston
+dek_zh: 她先拍华盛顿的权力人物，后来开着车去拍南方快要塌掉的老房子。
+dek_en: She first photographed Washington's powerful, then drove south to record old houses before they fell.
+years_zh: 1864–1952
+years_en: 1864–1952
+difficulty: 入门
+hero: auto-6ce3fabe
+hero_caption_zh: Frances Benjamin Johnston，“Alice Roosevelt Longworth wedding gown”，1906，维基共享资源。
+hero_caption_en: Frances Benjamin Johnston, Alice Roosevelt Longworth wedding gown, 1906, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/frances-benjamin-johnston.json
+figures:
+- id: auto-6ce3fabe
+  kind: record
+  record: auto-6ce3fabe
+  caption_zh: Frances Benjamin Johnston，“Alice Roosevelt Longworth wedding gown”，1906，维基共享资源。
+  caption_en: Frances Benjamin Johnston, Alice Roosevelt Longworth wedding gown, 1906, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-40c3d6f1
+  kind: record
+  record: auto-40c3d6f1
+  caption_zh: Johnston, Frances Benjamin, 1864-1952, photographer，“Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining
+    room with table setting for four”，1920，维基共享资源。
+  caption_en: Johnston, Frances Benjamin, 1864-1952, photographer, Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining
+    room with table setting for four, 1920, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-01073712
+  kind: record
+  record: auto-01073712
+  caption_zh: 同期影像（非作者作品）：作者不详，“Hallstatt um 1900 (postcard cropped)”，1890，维基共享资源。
+  caption_en: 'Period reference (not by the subject): 作者不详, Hallstatt um 1900 (postcard cropped), 1890, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-03139350
+  kind: record
+  record: auto-03139350
+  caption_zh: 同期影像（非作者作品）：National Media Museum from UK，“Two young girls (2781022364)”，1890，维基共享资源。
+  caption_en: 'Period reference (not by the subject): National Media Museum from UK, Two young girls (2781022364), 1890, Wikimedia
+    Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-0609da38
+  kind: record
+  record: auto-0609da38
+  caption_zh: 同期影像（非作者作品）：George Fiske，“Panoramic view of Yosemite Valley and Half Dome in Yosemite National Park, ca.1890-1900
+    (CHS-1210)”，1890，维基共享资源。
+  caption_en: 'Period reference (not by the subject): George Fiske, Panoramic view of Yosemite Valley and Half Dome in Yosemite
+    National Park, ca.1890-1900 (CHS-1210), 1890, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1864 年生于美国
+  en: Born in the United States in 1864
+- zh: 为白宫与华盛顿政界拍摄肖像
+  en: Photographed the White House and Washington society
+- zh: 晚年系统记录南方历史建筑
+  en: Later systematically recorded Southern historic architecture
+sources:
+- title: 馆藏对象页：Alice Roosevelt Longworth wedding gown
+  url: https://commons.wikimedia.org/wiki/File:Alice_Roosevelt_Longworth_wedding_gown.jpg
+- title: 馆藏对象页：Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for …
+  url: https://commons.wikimedia.org/wiki/File:Mrs._Phoebe_Apperson_Hearst%27s_home,_Pleasanton,_Cal.-_dining_room_with_table_setting_for_four_LCCN2004677152.jpg
+- title: 馆藏对象页：Hallstatt um 1900 (postcard cropped)
+  url: https://commons.wikimedia.org/wiki/File:Hallstatt_um_1900_(postcard_cropped).jpg
+related:
+- type: photographers
+  id: edvard-munch
+  title: 爱德华·蒙克
+- type: photographers
+  id: sven-hellstrom
+  title: 斯文·赫定
+- type: photographers
+  id: c-c-pierce
+  title: C.C. 皮尔斯
+- type: chapters
+  id: animal
+  title: 动物与人
+- type: photographers
+  id: horace-nicholls
+  title: 霍勒斯·尼科尔斯
+- type: photographers
+  id: arnold-genthe
+  title: 阿诺德·根特
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+约翰斯顿是早期少数靠摄影独立谋生的女性之一。她拍白宫、社会名流和学校，也留下大量南方种植园建筑照片；晚年把底片捐出，成为研究美国建筑的重要档案。
+
+页末另附 3 张同期影像，只作年代参照，不是这位作者的作品。
+
+### 进入
+
+她懂得怎样让自己被允许进入权力现场：得体的衣着、明确的用途、可靠的交付。女性身份是障碍，也被她转化成“不具威胁”的通行证。
+
+### 南方
+
+1930 年代，她带着相机开车跑遍南方，拍门廊、柱式、楼梯和失修的屋顶。她不是在做怀旧，而是在建筑消失前建立可核对的清单。
+
+### 档案
+
+她把底片和印片捐给美国国会图书馆，允许后人免费查阅。一个摄影师最长远的工作，有时不是名作，而是让资料活下来。
+
+{{figure:auto-40c3d6f1}}
+
+{{figure:auto-01073712}}
+
+{{figure:auto-03139350}}
+
+{{figure:auto-0609da38}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
+
+## English
+
+Johnston was one of the few women of her era to make an independent living from photography. She photographed the White House, society and schools, left a large record of Southern plantation architecture, and donated her negatives as a key archive of American building.
+
+The last 3 plates are period reference images, not works by the subject.
+
+### Access
+
+She understood how to be allowed into rooms of power: proper dress, a clear use, reliable delivery. Being a woman was an obstacle and also a passport of seeming harmlessness.
+
+### The South
+
+In the 1930s she drove across the South photographing porches, columns, stairs and failing roofs. This was not nostalgia but a checkable inventory made before buildings disappeared.
+
+### Archive
+
+She donated negatives and prints to the Library of Congress for public use. A photographer's longest work is sometimes not the famous image but the survival of the material.
+
+{{figure:auto-40c3d6f1}}
+
+{{figure:auto-01073712}}
+
+{{figure:auto-03139350}}
+
+{{figure:auto-0609da38}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

@@ -1,0 +1,147 @@
+---
+id: rinko-kawauchi
+collection: photographers
+site: photo
+tier: B
+title_zh: 川内伦子
+title_en: Rinko Kawauchi
+dek_zh: 她拍露水、烟花、婴儿和厨房，让最轻的事物发出微光。
+dek_en: She photographs dew, fireworks, babies and kitchens, letting the lightest things glow.
+years_zh: 1972–
+years_en: 1972–
+difficulty: 入门
+hero: auto-221fe4a6
+hero_caption_zh: NASA，“ISS on 9 December 2000”，2000，维基共享资源。
+hero_caption_en: NASA, ISS on 9 December 2000, 2000, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/rinko-kawauchi.json
+figures:
+- id: auto-221fe4a6
+  kind: record
+  record: auto-221fe4a6
+  caption_zh: 同期影像（非作者作品）：NASA，“ISS on 9 December 2000”，2000，维基共享资源。
+  caption_en: 'Period reference (not by the subject): NASA, ISS on 9 December 2000, 2000, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-b9cbae33
+  kind: record
+  record: auto-b9cbae33
+  caption_zh: 同期影像（非作者作品）：NASA，“Unity-Zarya-Zvezda STS-106 (2)”，2000-09-18，维基共享资源。
+  caption_en: 'Period reference (not by the subject): NASA, Unity-Zarya-Zvezda STS-106 (2), 2000-09-18, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-be0e7d35
+  kind: record
+  record: auto-be0e7d35
+  caption_zh: 同期影像（非作者作品）：Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center，“ISS001-E-5011 - First Image
+    of Earth from the International Space Station”，2000，维基共享资源。
+  caption_en: 'Period reference (not by the subject): Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center,
+    ISS001-E-5011 - First Image of Earth from the International Space Station, 2000, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-e4984222
+  kind: record
+  record: auto-e4984222
+  caption_zh: 同期影像（非作者作品）：This image was provided by the Earth Sciences and Image Analysis Laboratory at Johnson Space Center.，“San
+    Francisco from the International Space Station”，2000，维基共享资源。
+  caption_en: 'Period reference (not by the subject): This image was provided by the Earth Sciences and Image Analysis Laboratory
+    at Johnson Space Center., San Francisco from the International Space Station, 2000, Wikimedia Commons.'
+  credit: 维基共享资源 · Public domain
+- id: auto-eac1c1e1
+  kind: record
+  record: auto-eac1c1e1
+  caption_zh: 同期影像（非作者作品）：NASA，“The International Space Station's Expedition 1 crew”，2000，维基共享资源。
+  caption_en: 'Period reference (not by the subject): NASA, The International Space Station''s Expedition 1 crew, 2000, Wikimedia
+    Commons.'
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 1972 年生于日本
+  en: Born in Japan in 1972
+- zh: 2001 年同时出版三本摄影集
+  en: Published three photobooks at once in 2001
+- zh: 以淡色彩与日常微光形成风格
+  en: Known for pale colour and the glow of ordinary things
+sources:
+- title: 馆藏对象页：ISS on 9 December 2000
+  url: https://commons.wikimedia.org/wiki/File:ISS_on_9_December_2000.jpg
+- title: 馆藏对象页：Unity-Zarya-Zvezda STS-106 (2)
+  url: https://commons.wikimedia.org/wiki/File:Unity-Zarya-Zvezda_STS-106_%282%29.jpg
+- title: 馆藏对象页：ISS001-E-5011 - First Image of Earth from the International Space Station
+  url: https://commons.wikimedia.org/wiki/File:ISS001-E-5011_-_First_Image_of_Earth_from_the_International_Space_Station_(972).jpg
+related:
+- type: photographers
+  id: pete-souza
+  title: 皮特·索萨
+- type: photographers
+  id: yamahata-yosuke
+  title: 山端祥介
+- type: photographers
+  id: arthur-rothstein
+  title: 阿瑟·罗思坦
+- type: photographers
+  id: horacio-coppola
+  title: 奥拉西奥·科波拉
+- type: photographers
+  id: cecil-beaton
+  title: 塞西尔·比顿
+- type: photographers
+  id: ansel-adams
+  title: 安塞尔·亚当斯
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+川内伦子 2001 年同时出版《花火》《花子》《假寐》三本摄影集，以淡色彩、小事件和碎片化编排受到关注。她拍日常里的出生、死亡、昆虫与光线，把家庭记忆和自然循环放在同一尺度。
+
+页末另附 5 张同期影像，只作年代参照，不是这位作者的作品。
+
+### 小
+
+她常拍不起眼的东西：水槽里的光、地上的死虫、孩子的手。照片不解释它们为什么重要，只是把注意力停留得久一点。
+
+### 编排
+
+她的摄影集不按时间或地点排列，而让画面之间产生呼吸：一张婴儿接一张烟花，再接到一只鸟。意义在翻页的空隙里，而不是单张里。
+
+### 生与死
+
+她拍自己孩子出生，也拍祖父母衰老和昆虫尸体。生与死被放在同一本相册里，没有高低，只有循环。
+
+{{figure:auto-b9cbae33}}
+
+{{figure:auto-be0e7d35}}
+
+{{figure:auto-e4984222}}
+
+{{figure:auto-eac1c1e1}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在这位作者名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
+
+## English
+
+Kawauchi published three books at once in 2001—Hanabi, Hanako and Utatane—and drew attention for pale colour, small events and fragmentary sequencing. She photographs birth, death, insects and light in daily life, holding family memory and natural cycles at one scale.
+
+The last 5 plates are period reference images, not works by the subject.
+
+### Small
+
+She often photographs the unremarkable: light in a sink, a dead insect, a child's hand. The pictures do not explain why these matter; they simply hold attention a little longer.
+
+### Sequencing
+
+Her books are not ordered by time or place but let images breathe between each other: a baby, then fireworks, then a bird. Meaning sits in the gaps between pages, not in a single frame.
+
+### Birth and death
+
+She photographed her child's birth as well as her grandparents' ageing and dead insects. Birth and death share one album without hierarchy, only cycle.
+
+{{figure:auto-b9cbae33}}
+
+{{figure:auto-be0e7d35}}
+
+{{figure:auto-e4984222}}
+
+{{figure:auto-eac1c1e1}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
