@@ -1,0 +1,220 @@
+---
+id: sea
+collection: chapters
+site: photo
+tier: S
+title_zh: 海洋与港口
+title_en: Sea and Harbour
+dek_zh: 港口是 19 世纪摄影最忙的现场：船、货、移民与告别都挤在同一条码头上。
+dek_en: 'The harbour was photography''s busiest nineteenth-century set: ships, cargo, migrants and farewells on one quay.'
+years_zh: 1840–2000
+years_en: 1840–2000
+difficulty: 进阶
+hero: auto-6d0ec663
+hero_caption_zh: 作者不详，“Robert Louis Stevenson daguerreotype portrait as a child”，1850，维基共享资源。
+hero_caption_en: 作者不详, Robert Louis Stevenson daguerreotype portrait as a child, 1850, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/sea.json
+figures:
+- id: auto-6d0ec663
+  kind: record
+  record: auto-6d0ec663
+  caption_zh: 作者不详，“Robert Louis Stevenson daguerreotype portrait as a child”，1850，维基共享资源。
+  caption_en: 作者不详, Robert Louis Stevenson daguerreotype portrait as a child, 1850, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: cle-0c59af24
+  kind: record
+  record: cle-0c59af24
+  caption_zh: John Dillwyn Llewelyn，“Rocks at Livermead near Torquay (England)”，c. 1852，克利夫兰艺术博物馆。
+  caption_en: John Dillwyn Llewelyn, Rocks at Livermead near Torquay (England), c. 1852, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-833d345e
+  kind: record
+  record: cle-833d345e
+  caption_zh: Samuel Bourne，“Delhi. View of North Side of the Jamma Musjid in Principal Mabonedau Place of Worship”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, Delhi. View of North Side of the Jamma Musjid in Principal Mabonedau Place of Worship, 1863–70,
+    Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-43bd5cc7
+  kind: record
+  record: cle-43bd5cc7
+  caption_zh: 作者不详，“Untitled (Case with portraits of a man and woman and hair ornaments)”，c. 1870s，克利夫兰艺术博物馆。
+  caption_en: 作者不详, Untitled (Case with portraits of a man and woman and hair ornaments), c. 1870s, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-7acebf16
+  kind: record
+  record: cle-7acebf16
+  caption_zh: Emil Tiedemann，“Untitled (studio portrait of a family)”，1870s，克利夫兰艺术博物馆。
+  caption_en: Emil Tiedemann, Untitled (studio portrait of a family), 1870s, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-77deb069
+  kind: record
+  record: auto-77deb069
+  caption_zh: Rijksmuseum，“HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26”，1875，维基共享资源。
+  caption_en: Rijksmuseum, HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26, 1875,
+    Wikimedia Commons.
+  credit: 维基共享资源 · CC0
+- id: cle-40c52b59
+  kind: record
+  record: cle-40c52b59
+  caption_zh: A.H. Fell，“Untitled (seated portrait of two men, one with a book, the other reading a magazine)”，1880s-1890s，克利夫兰艺术博物馆。
+  caption_en: A.H. Fell, Untitled (seated portrait of two men, one with a book, the other reading a magazine), 1880s-1890s,
+    Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-cd526ab4
+  kind: record
+  record: cle-cd526ab4
+  caption_zh: H.J. Neick，“Untitled (marriage portrait)”，early 1880s，克利夫兰艺术博物馆。
+  caption_en: H.J. Neick, Untitled (marriage portrait), early 1880s, Cleveland Museum of Art.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-387b13c4
+  kind: record
+  record: auto-387b13c4
+  caption_zh: Aussie~mobs，“Golden Portal of the Transportation Building - Chicago World's Fair 1893”，1893，维基共享资源。
+  caption_en: Aussie~mobs, Golden Portal of the Transportation Building - Chicago World's Fair 1893, 1893, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-fa22908c
+  kind: record
+  record: auto-fa22908c
+  caption_zh: Aussie~mobs，“Approach and Portico of the Transportation Building - Chicago World's Fair 1893”，1893，维基共享资源。
+  caption_en: Aussie~mobs, Approach and Portico of the Transportation Building - Chicago World's Fair 1893, 1893, Wikimedia
+    Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-07caef34
+  kind: record
+  record: auto-07caef34
+  caption_zh: 作者不详，“Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.1900-1919”，1900，维基共享资源。
+  caption_en: 作者不详, Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.1900-1919, 1900, Wikimedia
+    Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-2037a8ec
+  kind: record
+  record: auto-2037a8ec
+  caption_zh: File URL IIIF manifest Catalog record，“Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561”，1900，维基共享资源。
+  caption_en: File URL IIIF manifest Catalog record, Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561,
+    1900, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 港口摄影最早服务于航运、保险与工程记录
+  en: Harbour photography first served shipping, insurance and engineering
+- zh: 长曝光把运动的海面变成平静的灰面
+  en: Long exposure turned a moving sea into a calm grey field
+- zh: 移民与告别让港口照片进入家庭叙事
+  en: Migration and farewell brought harbour images into family narratives
+sources:
+- title: 馆藏对象页：Robert Louis Stevenson daguerreotype portrait as a child
+  url: https://commons.wikimedia.org/wiki/File:Robert_Louis_Stevenson_daguerreotype_portrait_as_a_child.jpg
+- title: 馆藏对象页：Rocks at Livermead near Torquay (England)
+  url: https://www.clevelandart.org/art/1987.29
+- title: 馆藏对象页：Delhi. View of North Side of the Jamma Musjid in Principal Mabonedau Place of Worship
+  url: https://www.clevelandart.org/art/2024.5.29
+- title: 馆藏对象页：Untitled (Case with portraits of a man and woman and hair ornaments)
+  url: https://www.clevelandart.org/art/2017.9
+- title: 馆藏对象页：Untitled (studio portrait of a family)
+  url: https://www.clevelandart.org/art/2022.357
+- title: 馆藏对象页：HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26
+  url: https://commons.wikimedia.org/wiki/File:HMS_Boadicea,_under_repair_in_the_graving_dock,_Table_Bay,_Cape_of_Good_Hope,_NG-2005-26.jpg
+related:
+- type: chapters
+  id: animal
+  title: 动物与人
+- type: chapters
+  id: child
+  title: 童年与学校
+- type: chapters
+  id: death
+  title: 死亡与纪念
+- type: chapters
+  id: family
+  title: 家庭与童年
+- type: chapters
+  id: food
+  title: 食物与市场
+- type: chapters
+  id: labour
+  title: 劳动与工业
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+从利物浦到上海，港口照片先服务于航运与保险，再进入明信片与移民叙事。长曝光把波浪抹平，把船固定成剪影；码头工人、旅客与送行的人则常常糊成一片。海因此在照片里既危险又安静。
+
+### 船的名字
+
+港口照片常以船名、吨位、航线作图注，因为委托方要的是可核对的记录。船身占满画面，人物退到边缘。这种构图后来被航运广告继承，只是把货船换成了邮轮。
+
+### 移民的箱子
+
+19 世纪后期，移民船前的家庭合影成为常见题材：箱子、标签、孩子和抬头看镜头的人。照片寄回故乡，证明“到了”或“要走了”。港口的离别因此被拍成可以邮寄的物件。
+
+### 工业的海
+
+20 世纪，港口摄影转向起重机、油轮、集装箱与疏浚工程。海不再是风景，而是物流的一段。彩色广告里的港口干净、有序，与码头工人的实际劳动相去甚远。
+
+{{figure:cle-0c59af24}}
+
+{{figure:cle-833d345e}}
+
+{{figure:cle-43bd5cc7}}
+
+{{figure:cle-7acebf16}}
+
+{{figure:auto-77deb069}}
+
+{{figure:cle-40c52b59}}
+
+{{figure:cle-cd526ab4}}
+
+{{figure:auto-387b13c4}}
+
+{{figure:auto-fa22908c}}
+
+{{figure:auto-07caef34}}
+
+{{figure:auto-2037a8ec}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 12 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
+
+## English
+
+From Liverpool to Shanghai, harbour photographs served shipping and insurance before entering postcards and migration narratives. Long exposures smoothed waves and fixed ships as silhouettes, while dockers, passengers and those seeing them off blurred together. The sea in photographs is both dangerous and calm.
+
+### The name of the ship
+
+Harbour pictures were captioned with ship name, tonnage and route because clients wanted checkable records. The hull fills the frame and people move to the edge. Shipping advertising inherited the composition, replacing freighters with liners.
+
+### The emigrant's trunk
+
+From the late nineteenth century, family groups before emigrant ships became a genre: trunks, labels, children and faces turned to the lens. Prints went home to prove arrival or departure. Harbour farewells became objects that could be posted.
+
+### The industrial sea
+
+In the twentieth century harbour photography turned to cranes, tankers, containers and dredging. The sea was no longer scenery but a segment of logistics. Colour advertising showed clean, orderly ports far from the actual labour of the quay.
+
+{{figure:cle-0c59af24}}
+
+{{figure:cle-833d345e}}
+
+{{figure:cle-43bd5cc7}}
+
+{{figure:cle-7acebf16}}
+
+{{figure:auto-77deb069}}
+
+{{figure:cle-40c52b59}}
+
+{{figure:cle-cd526ab4}}
+
+{{figure:auto-387b13c4}}
+
+{{figure:auto-fa22908c}}
+
+{{figure:auto-07caef34}}
+
+{{figure:auto-2037a8ec}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

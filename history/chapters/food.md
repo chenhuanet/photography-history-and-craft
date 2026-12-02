@@ -1,0 +1,220 @@
+---
+id: food
+collection: chapters
+site: photo
+tier: S
+title_zh: 食物与市场
+title_en: Food and Market
+dek_zh: 食物照片先是为了卖东西，后来才变成生活方式。
+dek_en: Food photographs began as selling tools and only later became lifestyle.
+years_zh: 1840–2000
+years_en: 1840–2000
+difficulty: 进阶
+hero: auto-448810d8
+hero_caption_zh: 作者不详，“Chinese butcher shop, San Francisco, Cal, from Robert N. Dennis collection of stereoscopic views”，1868，维基共享资源。
+hero_caption_en: 作者不详, Chinese butcher shop, San Francisco, Cal, from Robert N. Dennis collection of stereoscopic views, 1868,
+  Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/food.json
+figures:
+- id: auto-448810d8
+  kind: record
+  record: auto-448810d8
+  caption_zh: 作者不详，“Chinese butcher shop, San Francisco, Cal, from Robert N. Dennis collection of stereoscopic views”，1868，维基共享资源。
+  caption_en: 作者不详, Chinese butcher shop, San Francisco, Cal, from Robert N. Dennis collection of stereoscopic views, 1868,
+    Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-4beb0b11
+  kind: record
+  record: auto-4beb0b11
+  caption_zh: 作者不详，“Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930”，1900，维基共享资源。
+  caption_en: 作者不详, Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930, 1900, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-7242f68c
+  kind: record
+  record: auto-7242f68c
+  caption_zh: American Colony (Jerusalem). Photo Dept., photographer，“Watermelon market. Jerusalem. approximately 1900 to
+    1920. matpc.05613.II”，1900，维基共享资源。
+  caption_en: American Colony (Jerusalem). Photo Dept., photographer, Watermelon market. Jerusalem. approximately 1900 to
+    1920. matpc.05613.II, 1900, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-afd8f04d
+  kind: record
+  record: auto-afd8f04d
+  caption_zh: American Colony (Jerusalem). Photo Dept., photographer，“Watermelon market. Jerusalem. approximately 1900 to
+    1920. matpc.05613”，1900，维基共享资源。
+  caption_en: American Colony (Jerusalem). Photo Dept., photographer, Watermelon market. Jerusalem. approximately 1900 to
+    1920. matpc.05613, 1900, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-b848438a
+  kind: record
+  record: auto-b848438a
+  caption_zh: 作者不详，“Vegetable market, Zacateca, Mexico, ca”，1900，维基共享资源。
+  caption_en: 作者不详, Vegetable market, Zacateca, Mexico, ca, 1900, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-f4dd03d0
+  kind: record
+  record: auto-f4dd03d0
+  caption_zh: National Photo Company Collection，“Mexico. Street market, Mexico City LCC”，1909，维基共享资源。
+  caption_en: National Photo Company Collection, Mexico. Street market, Mexico City LCC, 1909, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-0a8e366c
+  kind: record
+  record: auto-0a8e366c
+  caption_zh: SAS Scandinavian Airlines，“Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s”，1950，维基共享资源。
+  caption_en: SAS Scandinavian Airlines, Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s, 1950, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-168ffa33
+  kind: record
+  record: auto-168ffa33
+  caption_zh: SAS Scandinavian Airlines，“Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s”，1950，维基共享资源。
+  caption_en: SAS Scandinavian Airlines, Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s, 1950, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-2427df41
+  kind: record
+  record: auto-2427df41
+  caption_zh: SAS Scandinavian Airlines，“Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s”，1950，维基共享资源。
+  caption_en: SAS Scandinavian Airlines, Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s, 1950, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-2f209499
+  kind: record
+  record: auto-2f209499
+  caption_zh: SAS Scandinavian Airlines，“Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s”，1950，维基共享资源。
+  caption_en: SAS Scandinavian Airlines, Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s, 1950, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-6d750ce2
+  kind: record
+  record: auto-6d750ce2
+  caption_zh: SAS Scandinavian Airlines，“Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s”，1950，维基共享资源。
+  caption_en: SAS Scandinavian Airlines, Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s, 1950, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-ca3d2c62
+  kind: record
+  record: auto-ca3d2c62
+  caption_zh: SAS Scandinavian Airlines，“Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s”，1950，维基共享资源。
+  caption_en: SAS Scandinavian Airlines, Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s, 1950, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 早期食物摄影服务市场管理与卫生检查
+  en: Early food photography served market regulation and hygiene inspection
+- zh: 广告与杂志把食物变成欲望对象
+  en: Advertising and magazines turned food into desire
+- zh: 摆盘与道具制造“可复制的日常”
+  en: Plating and props produced a reproducible everyday
+sources:
+- title: 馆藏对象页：Chinese butcher shop, San Francisco, Cal, from Robert N. Dennis collection of stereoscopi…
+  url: https://commons.wikimedia.org/wiki/File:Chinese_butcher_shop,_San_Francisco,_Cal,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png
+- title: 馆藏对象页：Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930
+  url: https://commons.wikimedia.org/wiki/File:Young_man_carrying_fruit_of_a_breadfruit_tree,_Fiji,_ca.1900-1930.jpg
+- title: 馆藏对象页：Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613.II
+  url: https://commons.wikimedia.org/wiki/File:Watermelon_market._Jerusalem._approximately_1900_to_1920._matpc.05613.II.jpg
+- title: 馆藏对象页：Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613
+  url: https://commons.wikimedia.org/wiki/File:Watermelon_market._Jerusalem._approximately_1900_to_1920._matpc.05613.jpg
+- title: 馆藏对象页：Vegetable market, Zacateca, Mexico, ca
+  url: https://commons.wikimedia.org/wiki/File:Vegetable_market,_Zacateca,_Mexico,_ca.1900_(CHS-632).jpg
+- title: 馆藏对象页：Mexico. Street market, Mexico City LCC
+  url: https://commons.wikimedia.org/wiki/File:Mexico._Street_market,_Mexico_City_LCCN2016826961.jpg
+related:
+- type: chapters
+  id: animal
+  title: 动物与人
+- type: chapters
+  id: child
+  title: 童年与学校
+- type: chapters
+  id: death
+  title: 死亡与纪念
+- type: chapters
+  id: family
+  title: 家庭与童年
+- type: chapters
+  id: labour
+  title: 劳动与工业
+- type: chapters
+  id: landscape
+  title: 风景与领土
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+19 世纪的市场与厨房照片多用于记录物价、卫生与城市管理；20 世纪的广告与杂志把食物拍成欲望对象。摆盘、灯光与道具因此进入画面，真实的一餐被替换成可复制的样子。
+
+### 市场的秩序
+
+摊位、价签、秤与排队的人构成市场照片的基本元素。它们记录的不只是食物，还有交易规则、性别分工与城市空间。清晨的市场比正午更适合拍摄，因为货最全、人最忙。
+
+### 厨房的劳动
+
+厨房照片常把劳动者放在边缘，把炉灶与锅具放在中心。这种构图延续了“设备比人重要”的视觉习惯，也掩盖了做饭的时间与疲惫。
+
+### 广告的光
+
+20 世纪的食物广告用强光、近景与饱和色，让面包看起来热、让蔬菜看起来冷。食物摄影因此发展出一套独立的技术：喷雾、甘油、替代材料与后期修色。
+
+{{figure:auto-4beb0b11}}
+
+{{figure:auto-7242f68c}}
+
+{{figure:auto-afd8f04d}}
+
+{{figure:auto-b848438a}}
+
+{{figure:auto-f4dd03d0}}
+
+{{figure:auto-0a8e366c}}
+
+{{figure:auto-168ffa33}}
+
+{{figure:auto-2427df41}}
+
+{{figure:auto-2f209499}}
+
+{{figure:auto-6d750ce2}}
+
+{{figure:auto-ca3d2c62}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 12 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
+
+## English
+
+Nineteenth-century market and kitchen photographs recorded prices, hygiene and city management; twentieth-century advertising and magazines made food an object of desire. Plating, lighting and props entered the frame, and a real meal was replaced by something reproducible.
+
+### The order of the market
+
+Stalls, price tags, scales and queues form the basic elements of market pictures. They record not only food but rules of exchange, gender division and urban space. Early morning suits the market best: fullest stock, busiest people.
+
+### Kitchen labour
+
+Kitchen photographs often place the worker at the edge and the stove and pans at the centre. The composition continues a habit of valuing equipment over people and hides the time and fatigue of cooking.
+
+### Advertising light
+
+Twentieth-century food advertising used hard light, close framing and saturated colour to make bread look hot and vegetables cold. Food photography developed its own techniques: spray, glycerine, substitutes and colour retouching.
+
+{{figure:auto-4beb0b11}}
+
+{{figure:auto-7242f68c}}
+
+{{figure:auto-afd8f04d}}
+
+{{figure:auto-b848438a}}
+
+{{figure:auto-f4dd03d0}}
+
+{{figure:auto-0a8e366c}}
+
+{{figure:auto-168ffa33}}
+
+{{figure:auto-2427df41}}
+
+{{figure:auto-2f209499}}
+
+{{figure:auto-6d750ce2}}
+
+{{figure:auto-ca3d2c62}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

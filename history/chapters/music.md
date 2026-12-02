@@ -1,0 +1,222 @@
+---
+id: music
+collection: chapters
+site: photo
+tier: S
+title_zh: 音乐与舞台
+title_en: Music and Stage
+dek_zh: 音乐表演很难拍：声音不在画面里，摄影师只能拍身体、乐器与听众。
+dek_en: 'Musical performance is hard to photograph: sound is not in the frame, so photographers show bodies, instruments and
+  audiences.'
+years_zh: 1840–2000
+years_en: 1840–2000
+difficulty: 进阶
+hero: auto-c4c32260
+hero_caption_zh: James Guthrie Harbord Collection，“Interior of the café in the opera house, T'bilisi, Georgia (Republic)”，1888，维基共享资源。
+hero_caption_en: James Guthrie Harbord Collection, Interior of the café in the opera house, T'bilisi, Georgia (Republic),
+  1888, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/music.json
+figures:
+- id: auto-c4c32260
+  kind: record
+  record: auto-c4c32260
+  caption_zh: James Guthrie Harbord Collection，“Interior of the café in the opera house, T'bilisi, Georgia (Republic)”，1888，维基共享资源。
+  caption_en: James Guthrie Harbord Collection, Interior of the café in the opera house, T'bilisi, Georgia (Republic), 1888,
+    Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-c550ed04
+  kind: record
+  record: auto-c550ed04
+  caption_zh: Rijksmuseum，“Blind woman musician in 1890s photograph - Blinde vrouwelijke straatmuzikant A Blind Street Musician,
+    RP-F-2001-7-1570-47 (cropped)”，1895，维基共享资源。
+  caption_en: Rijksmuseum, Blind woman musician in 1890s photograph - Blinde vrouwelijke straatmuzikant A Blind Street Musician,
+    RP-F-2001-7-1570-47 (cropped), 1895, Wikimedia Commons.
+  credit: 维基共享资源 · CC0 1.0
+- id: auto-452feda3
+  kind: record
+  record: auto-452feda3
+  caption_zh: 作者不详，“Musicians Jilala music in Morocco, 1900”，1900，维基共享资源。
+  caption_en: 作者不详, Musicians Jilala music in Morocco, 1900, 1900, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-5313e057
+  kind: record
+  record: auto-5313e057
+  caption_zh: Talma Studios，“Adelina de Lara, concert pianist, Sydney, 1900 - photograph by Talma Studios”，1900，维基共享资源。
+  caption_en: Talma Studios, Adelina de Lara, concert pianist, Sydney, 1900 - photograph by Talma Studios, 1900, Wikimedia
+    Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-0d876268
+  kind: record
+  record: auto-0d876268
+  caption_zh: 作者不详，“Coin operated radio in Paris cafe 1923”，1923，维基共享资源。
+  caption_en: 作者不详, Coin operated radio in Paris cafe 1923, 1923, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: today-12-27-img1
+  kind: record
+  record: today-12-27-img1
+  caption_zh: Gottscho, Samuel H.，《无线电城音乐厅 · 影像 1》，1932-12-27，Commons。
+  caption_en: Gottscho, Samuel H., 1932-12-27, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-12-27-img2
+  kind: record
+  record: today-12-27-img2
+  caption_zh: Jonathunder，《无线电城音乐厅 · 影像 2》，1932-12-27，Commons。
+  caption_en: Jonathunder, 1932-12-27, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-12-27-img3
+  kind: record
+  record: today-12-27-img3
+  caption_zh: 'Photo: Andreas Praefcke，《无线电城音乐厅 · 影像 3》，1932-12-27，Commons。'
+  caption_en: 'Photo: Andreas Praefcke, 1932-12-27, Wikimedia Commons.'
+  credit: Commons · Public domain
+- id: today-12-27-img4
+  kind: record
+  record: today-12-27-img4
+  caption_zh: 'Photo: Andreas Praefcke，《无线电城音乐厅 · 影像 4》，1932-12-27，Commons。'
+  caption_en: 'Photo: Andreas Praefcke, 1932-12-27, Wikimedia Commons.'
+  credit: Commons · Public domain
+- id: today-12-27-img5
+  kind: record
+  record: today-12-27-img5
+  caption_zh: Lambtron，《无线电城音乐厅 · 影像 5》，1932-12-27，Commons。
+  caption_en: Lambtron, 1932-12-27, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: today-12-27-img6
+  kind: record
+  record: today-12-27-img6
+  caption_zh: Lambtron，《无线电城音乐厅 · 影像 6》，1932-12-27，Commons。
+  caption_en: Lambtron, 1932-12-27, Wikimedia Commons.
+  credit: Commons · Public domain
+- id: auto-310f603a
+  kind: record
+  record: auto-310f603a
+  caption_zh: 作者不详，“A full house, seen from the rear of the stage, at the Metropolitan Opera House for a concert by pianist
+    Josef Hofmann, 1 - NARA - 541890”，1937，维基共享资源。
+  caption_en: 作者不详, A full house, seen from the rear of the stage, at the Metropolitan Opera House for a concert by pianist
+    Josef Hofmann, 1 - NARA - 541890, 1937, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 早期音乐摄影以摆拍肖像为主
+  en: Early music photography was mainly posed portraiture
+- zh: 现场演出依赖闪光与高感胶片
+  en: Live performance depended on flash and fast film
+- zh: 爵士与摇滚摄影把身体与气氛变成风格
+  en: Jazz and rock photography made body and atmosphere into style
+sources:
+- title: 馆藏对象页：Interior of the café in the opera house, T'bilisi, Georgia (Republic)
+  url: https://commons.wikimedia.org/wiki/File:Interior_of_the_caf%C3%A9_in_the_opera_house,_T%27bilisi,_Georgia_(Republic).jpg
+- title: 馆藏对象页：Blind woman musician in 1890s photograph - Blinde vrouwelijke straatmuzikant A Blind Stre…
+  url: https://commons.wikimedia.org/wiki/File:Blind_woman_musician_in_1890s_photograph_-_Blinde_vrouwelijke_straatmuzikant_A_Blind_Street_Musician_(titel_op_object),_RP-F-2001-7-1570-47_(cropped).jpg
+- title: 馆藏对象页：Musicians Jilala music in Morocco, 1900
+  url: https://commons.wikimedia.org/wiki/File:Musicians_Jilala_music_in_Morocco,_1900.png
+- title: 馆藏对象页：Adelina de Lara, concert pianist, Sydney, 1900 - photograph by Talma Studios
+  url: https://commons.wikimedia.org/wiki/File:Adelina_de_Lara,_concert_pianist,_Sydney,_1900_-_photograph_by_Talma_Studios_(4272639381).jpg
+- title: 馆藏对象页：Coin operated radio in Paris cafe 1923
+  url: https://commons.wikimedia.org/wiki/File:Coin_operated_radio_in_Paris_cafe_1923.jpg
+- title: 馆藏对象页：无线电城音乐厅 · 影像 1
+  url: https://commons.wikimedia.org/wiki/File:International_Music_Hall,_Radio_City,_New_York,_New_York._LOC_gsc.5a02032.jpg
+related:
+- type: chapters
+  id: animal
+  title: 动物与人
+- type: chapters
+  id: child
+  title: 童年与学校
+- type: chapters
+  id: death
+  title: 死亡与纪念
+- type: chapters
+  id: family
+  title: 家庭与童年
+- type: chapters
+  id: food
+  title: 食物与市场
+- type: chapters
+  id: labour
+  title: 劳动与工业
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+19 世纪的音乐照片多是肖像：作曲家坐在钢琴旁，歌手穿着演出服。现场演出要等到闪光与高感胶片才可拍。20 世纪的爵士与摇滚摄影把汗、烟雾与近距离变成风格。
+
+### 钢琴旁的作曲家
+
+作曲家肖像常以钢琴、乐谱与书架为道具，暗示职业身份。手放在琴键上但不一定在弹，照片要的是“像音乐家”，不是演奏证据。
+
+### 舞台的光
+
+舞台灯光反差极大，早期胶片难以兼顾脸部与背景。摄影师因此靠近、用闪光或等谢幕。20 世纪 60 年代后，可推高感光度让现场光成为可能，照片也更脏、更真。
+
+### 听众
+
+听众的表情、手势与拥挤程度是音乐摄影的另一半。照片把声音变成集体反应：鼓掌、闭眼、举手、流泪。看演出照片时，听众往往比舞台更能说明现场。
+
+{{figure:auto-c550ed04}}
+
+{{figure:auto-452feda3}}
+
+{{figure:auto-5313e057}}
+
+{{figure:auto-0d876268}}
+
+{{figure:today-12-27-img1}}
+
+{{figure:today-12-27-img2}}
+
+{{figure:today-12-27-img3}}
+
+{{figure:today-12-27-img4}}
+
+{{figure:today-12-27-img5}}
+
+{{figure:today-12-27-img6}}
+
+{{figure:auto-310f603a}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 12 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
+
+## English
+
+Nineteenth-century music photographs were mostly portraits: composers at the piano, singers in costume. Live performance waited for flash and fast film. Twentieth-century jazz and rock photography made sweat, smoke and proximity into style.
+
+### The composer at the piano
+
+Composer portraits used piano, scores and bookshelves as props to signal profession. A hand rests on the keys without necessarily playing; the picture wants a musician, not proof of performance.
+
+### Stage light
+
+Stage lighting is high contrast, and early film struggled to hold face and background together. Photographers moved close, used flash or waited for the curtain call. After the 1960s, push-processed fast film made available light possible and pictures dirtier, truer.
+
+### The audience
+
+Audience faces, hands and density are the other half of music photography. Pictures turn sound into collective response: clapping, closed eyes, raised hands, tears. In concert photographs the audience often explains the event better than the stage.
+
+{{figure:auto-c550ed04}}
+
+{{figure:auto-452feda3}}
+
+{{figure:auto-5313e057}}
+
+{{figure:auto-0d876268}}
+
+{{figure:today-12-27-img1}}
+
+{{figure:today-12-27-img2}}
+
+{{figure:today-12-27-img3}}
+
+{{figure:today-12-27-img4}}
+
+{{figure:today-12-27-img5}}
+
+{{figure:today-12-27-img6}}
+
+{{figure:auto-310f603a}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

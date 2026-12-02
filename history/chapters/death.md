@@ -1,0 +1,218 @@
+---
+id: death
+collection: chapters
+site: photo
+tier: S
+title_zh: 死亡与纪念
+title_en: Death and Remembrance
+dek_zh: 摄影与死亡几乎同时成熟：它既能留住将逝者，也能记录葬礼与墓碑。
+dek_en: 'Photography and death matured together: it could hold the dying and record funerals and graves.'
+years_zh: 1840–2000
+years_en: 1840–2000
+difficulty: 进阶
+hero: auto-7396b14d
+hero_caption_zh: Pierce, C.C. (Charles C.), 1861-1946，“Paiute indian funeral, showing two horses in the background, ca.1900
+  (CHS-919)”，1900，维基共享资源。
+hero_caption_en: Pierce, C.C. (Charles C.), 1861-1946, Paiute indian funeral, showing two horses in the background, ca.1900
+  (CHS-919), 1900, Wikimedia Commons.
+hero_credit: 维基共享资源 · Public domain
+image_pack: curation/image-packs/photo/death.json
+figures:
+- id: auto-7396b14d
+  kind: record
+  record: auto-7396b14d
+  caption_zh: Pierce, C.C. (Charles C.), 1861-1946，“Paiute indian funeral, showing two horses in the background, ca.1900 (CHS-919)”，1900，维基共享资源。
+  caption_en: Pierce, C.C. (Charles C.), 1861-1946, Paiute indian funeral, showing two horses in the background, ca.1900 (CHS-919),
+    1900, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-eeb24209
+  kind: record
+  record: auto-eeb24209
+  caption_zh: Pierce, C.C. (Charles C.), 1861-1946，“Paiute indian funeral, showing a dog in the foreground, ca.1900 (CHS-918)”，1900，维基共享资源。
+  caption_en: Pierce, C.C. (Charles C.), 1861-1946, Paiute indian funeral, showing a dog in the foreground, ca.1900 (CHS-918),
+    1900, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-82efe2ec
+  kind: record
+  record: auto-82efe2ec
+  caption_zh: Blunt，“Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890)”，1901，维基共享资源。
+  caption_en: Blunt, Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890), 1901, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-09af8dda
+  kind: record
+  record: auto-09af8dda
+  caption_zh: Bain News Service, publisher，“Count Zeppelin at grave of airship victims”，1910，维基共享资源。
+  caption_en: Bain News Service, publisher, Count Zeppelin at grave of airship victims, 1910, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: auto-b8808798
+  kind: record
+  record: auto-b8808798
+  caption_zh: 作者不详，“Meiji University memorial hall (the 3rd generation) in 1931”，1931，维基共享资源。
+  caption_en: 作者不详, Meiji University memorial hall (the 3rd generation) in 1931, 1931, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: commons-1944-dday
+  kind: record
+  record: commons-1944-dday
+  caption_zh: Chief Photographer's Mate (CPHoM) Robert F. Sargent，《「走进死亡之口」》，1944-06-06，维基共享资源。
+  caption_en: Chief Photographer's Mate (CPHoM) Robert F. Sargent, 1944-06-06, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+- id: today-05-26-img1
+  kind: record
+  record: today-05-26-img1
+  caption_zh: Leonhard Lenz，《乔治·弗洛伊德之死引发的示威活动 · 影像 1》，2020-05-26，Commons。
+  caption_en: Leonhard Lenz, 2020-05-26, Wikimedia Commons.
+  credit: Commons · CC0
+- id: today-05-26-img2
+  kind: record
+  record: today-05-26-img2
+  caption_zh: Hungryogrephotos，《乔治·弗洛伊德之死引发的示威活动 · 影像 2》，2020-05-26，Commons。
+  caption_en: Hungryogrephotos, 2020-05-26, Wikimedia Commons.
+  credit: Commons · CC0
+- id: today-05-26-img3
+  kind: record
+  record: today-05-26-img3
+  caption_zh: Thomas Elliott from Alma, USA，《乔治·弗洛伊德之死引发的示威活动 · 影像 3》，2020-05-26，Commons。
+  caption_en: Thomas Elliott from Alma, USA, 2020-05-26, Wikimedia Commons.
+  credit: Commons · CC0
+- id: today-05-26-img4
+  kind: record
+  record: today-05-26-img4
+  caption_zh: Lorie Shaull from St Paul, United States，《乔治·弗洛伊德之死引发的示威活动 · 影像 4》，2020-05-26，Commons。
+  caption_en: Lorie Shaull from St Paul, United States, 2020-05-26, Wikimedia Commons.
+  credit: Commons · CC BY-SA 2.0
+- id: today-05-26-img5
+  kind: record
+  record: today-05-26-img5
+  caption_zh: Tony Webster，《乔治·弗洛伊德之死引发的示威活动 · 影像 5》，2020-05-26，Commons。
+  caption_en: Tony Webster, 2020-05-26, Wikimedia Commons.
+  credit: Commons · CC BY 2.0
+- id: today-05-26-img6
+  kind: record
+  record: today-05-26-img6
+  caption_zh: Daniel Arauz，《乔治·弗洛伊德之死引发的示威活动 · 影像 6》，2020-05-26，Commons。
+  caption_en: Daniel Arauz, 2020-05-26, Wikimedia Commons.
+  credit: Commons · CC BY 2.0
+key_facts:
+- zh: 遗容照是 19 世纪常见的家庭影像
+  en: Post-mortem portraits were common family images in the nineteenth century
+- zh: 墓地摄影连接家族记忆与旅游
+  en: Cemetery photography linked family memory and tourism
+- zh: 战争纪念把死亡变成公共景观
+  en: War memorials turned death into public landscape
+sources:
+- title: 馆藏对象页：Paiute indian funeral, showing two horses in the background, ca.1900 (CHS-919)
+  url: https://commons.wikimedia.org/wiki/File:Paiute_indian_funeral,_showing_two_horses_in_the_background,_ca.1900_(CHS-919).jpg
+- title: 馆藏对象页：Paiute indian funeral, showing a dog in the foreground, ca.1900 (CHS-918)
+  url: https://commons.wikimedia.org/wiki/File:Paiute_indian_funeral,_showing_a_dog_in_the_foreground,_ca.1900_(CHS-918).jpg
+- title: 馆藏对象页：Mission Santa Barbara bell tower viewed from the cemetery, 1901 (CHS-1890)
+  url: https://commons.wikimedia.org/wiki/File:Mission_Santa_Barbara_bell_tower_viewed_from_the_cemetery,_1901_(CHS-1890).jpg
+- title: 馆藏对象页：Count Zeppelin at grave of airship victims
+  url: https://commons.wikimedia.org/wiki/File:Count_Zeppelin_at_grave_of_airship_victims_LCCN2014694756.jpg
+- title: 馆藏对象页：Meiji University memorial hall (the 3rd generation) in 1931
+  url: https://commons.wikimedia.org/wiki/File:Meiji_University_memorial_hall_(the_3rd_generation)_in_1931.jpg
+- title: 馆藏对象页：「走进死亡之口」
+  url: https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg
+related:
+- type: chapters
+  id: family
+  title: 家庭与童年
+- type: chapters
+  id: labour
+  title: 劳动与工业
+- type: chapters
+  id: landscape
+  title: 风景与领土
+- type: chapters
+  id: portrait
+  title: 肖像与身体
+- type: chapters
+  id: rail
+  title: 工程与铁路
+- type: chapters
+  id: religion
+  title: 宗教与仪式
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+19 世纪的“遗容照”让家庭在亲人下葬前留下最后一张像；墓碑与墓地摄影则服务于家族记忆与旅游。战争纪念把死亡变成公共景观，照片在其中承担辨认与哀悼的双重工作。
+
+### 最后的像
+
+遗容照常让孩子与父母同框，看起来像睡着。照片既是纪念，也是确认死亡的法律文件。不同文化对它的接受度差别很大，今天看它需要放下“猎奇”的眼光。
+
+### 墓碑的文字
+
+墓地照片的图注会抄下碑文、生卒年与地点，因为研究者需要可核对的信息。石头的风化也被记录，成为地方史与家谱的材料。
+
+### 纪念的政治
+
+阵亡者名单、无名墓与纪念碑落成式被系统拍摄。谁被列入、谁被省略，决定了公共记忆的形状。照片在这里不是背景，而是纪念制度的一部分。
+
+{{figure:auto-eeb24209}}
+
+{{figure:auto-82efe2ec}}
+
+{{figure:auto-09af8dda}}
+
+{{figure:auto-b8808798}}
+
+{{figure:commons-1944-dday}}
+
+{{figure:today-05-26-img1}}
+
+{{figure:today-05-26-img2}}
+
+{{figure:today-05-26-img3}}
+
+{{figure:today-05-26-img4}}
+
+{{figure:today-05-26-img5}}
+
+{{figure:today-05-26-img6}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期影像”者外，图版均著录在本栏目所讨论的对象名下。全页共 12 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
+
+## English
+
+Nineteenth-century post-mortem portraits gave families a last likeness before burial; gravestone and cemetery photography served family memory and tourism. War memorials turned death into public landscape, and photographs did the double work of identification and mourning.
+
+### The last likeness
+
+Post-mortem portraits often placed children with parents, looking asleep. The picture was both memorial and legal confirmation of death. Acceptance varied widely across cultures; looking at them today requires setting aside curiosity.
+
+### Words on stone
+
+Captions to cemetery photographs transcribe inscriptions, dates and places because researchers need checkable information. Weathering of stone is recorded too, making the images material for local history and genealogy.
+
+### The politics of memorial
+
+Casualty lists, unknown graves and memorial inaugurations were systematically photographed. Who is included and who omitted shapes public memory. The photograph is not background but part of the memorial system.
+
+{{figure:auto-eeb24209}}
+
+{{figure:auto-82efe2ec}}
+
+{{figure:auto-09af8dda}}
+
+{{figure:auto-b8808798}}
+
+{{figure:commons-1944-dday}}
+
+{{figure:today-05-26-img1}}
+
+{{figure:today-05-26-img2}}
+
+{{figure:today-05-26-img3}}
+
+{{figure:today-05-26-img4}}
+
+{{figure:today-05-26-img5}}
+
+{{figure:today-05-26-img6}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
