@@ -2,20 +2,89 @@
 id: vignetting
 collection: glossary
 site: photo
+tier: A
 title_zh: 暗角
 title_en: Vignetting
+dek_zh: 画面四角比中心暗：光学上是像差，审美上是把视线推向中心。
+dek_en: 'Corners darker than the centre: an aberration optically, a way to steer the eye aesthetically.'
+difficulty: 入门
+hero: craft-vignetting-01
+hero_caption_zh: Randall, A. Frank. (but see [1] )，《San Carlos Apache woman (F24259 DPLW).jpg》，1883，维基共享资源。
+hero_caption_en: Randall, A. Frank. (but see [1] ), San Carlos Apache woman (F24259 DPLW).jpg, 1883, Wikimedia
+  Commons.
+hero_credit: 维基共享资源 · Public domain
+figures:
+- id: craft-vignetting-01
+  kind: record
+  record: craft-vignetting-01
+  caption_zh: Randall, A. Frank. (but see [1] )，《San Carlos Apache woman (F24259 DPLW).jpg》，1883，维基共享资源。
+  caption_en: Randall, A. Frank. (but see [1] ), San Carlos Apache woman (F24259 DPLW).jpg, 1883, Wikimedia
+    Commons.
+  credit: 维基共享资源 · Public domain
+- id: craft-vignetting-02
+  kind: record
+  record: craft-vignetting-02
+  caption_zh: Anthony Berger in Washington, D.C.，《Abraham Lincoln O-90 by Berger, 1864.jpg》，1864，维基共享资源。
+  caption_en: Anthony Berger in Washington, D.C., Abraham Lincoln O-90 by Berger, 1864.jpg, 1864, Wikimedia
+    Commons.
+  credit: 维基共享资源 · Public domain
+- id: craft-vignetting-03
+  kind: record
+  record: craft-vignetting-03
+  caption_zh: A. Pasetti, St. Petersburg，《Dowager Empress Maria Fyodorovna.jpg》，1898，维基共享资源。
+  caption_en: A. Pasetti, St. Petersburg, Dowager Empress Maria Fyodorovna.jpg, 1898, Wikimedia Commons.
+  credit: 维基共享资源 · Public domain
+key_facts:
+- zh: 光学暗角大光圈常见，收两档就消失；机械暗角是遮光罩或滤镜装错
+  en: Optical vignetting eases two stops down; mechanical vignetting comes from hoods or stacked filters
+- zh: 晕影（有意退晕）是 19 世纪肖像的标配审美
+  en: Deliberate vignetting was standard portrait taste in the 19th century
+- zh: 数码时代暗角被镜头校正与“复古滤镜”双向拉扯
+  en: 'Digital era pulls vignetting both ways: lens correction and retro filters'
+sources:
+- title: 馆藏对象页：圣卡洛斯 Apache 女性柔边肖像
+  url: https://commons.wikimedia.org/wiki/File:San_Carlos_Apache_woman_(F24259_DPLW).jpg
+- title: 馆藏对象页：Lincoln CDV 肖像（1864）
+  url: https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-90_by_Berger,_1864.jpg
+- title: 馆藏对象页：Maria Fyodorovna 皇太后肖像
+  url: https://commons.wikimedia.org/wiki/File:Dowager_Empress_Maria_Fyodorovna.jpg
+related:
+- type: glossary
+  id: flare
+  title: 眩光
+- type: glossary
+  id: carte-de-visite
+  title: 名片照
+- type: glossary
+  id: bokeh
+  title: 焦外
+- type: glossary
+  id: diffraction
+  title: 衍射
+review_status: ai_pre_review
+updated: '2026-12-10'
 ---
 
 ## 中文
 
-**定义**
+暗角（vignetting）是画面四角比中心暗的现象，分两种。光学暗角：镜头边缘进光少，大光圈常见，收两档光圈就基本消失，属于像差。机械暗角：遮光罩装反、滤镜叠太厚、挡光板位置不对，四角被物理挡住。晕影（有意退晕）：第三种，审美选择——让边缘柔和退晕，把视线推向中心，19 世纪肖像的标配：下面几张 1860–1890 年代的 CDV 与工作室肖像，边缘都是柔的。
 
-画面四角变暗。
+### 怎么识别与处理
 
----
+判断方法：看暗角是否随光圈变化（变=光学）、是否对称（不对称=机械）。处理：光学暗角可以收光圈、或在后期轻度提角；机械暗角换薄滤镜、装对遮光罩。晕影要不要去，取决于你想不想要"中心感"：证件照要去，肖像可以留。
+
+### 常见错误
+
+第一是把镜头装配问题当风格：遮光罩没装反、UV 镜叠 ND 镜，四角黑得没有渐变，那是事故不是审美。第二是过度后期：把光学暗角拉没了，边缘反差也跟着乱。第三是忽视传感器尺寸：小传感器+大像场镜头暗角更明显，这是物理，不是镜头坏了。
+
+### 历史注脚
+
+晕影在达盖尔时代就是印相师的常规手法：用纸板遮挡镜头边缘，让肖像边缘退晕。1860 年代名片照（carte-de-visite）流行，柔边晕影成了"体面"的代名词。今天手机的人像模式用算法模拟边缘虚化，本质是同一种"把中心推给观众"的冲动。
+
+{{figure:craft-vignetting-02}}
+
+{{figure:craft-vignetting-03}}
 
 ## English
 
-**Definition**
-
-Darkening toward the corners.
+Corners darker than the centre.

@@ -1,0 +1,66 @@
+---
+id: craft-three-point-lighting-01
+collection: photos
+content_type: photograph
+type_evidence: 开放馆藏采集，来源页明确标注许可
+review_status: clean
+title: Three point lighting back.jpg
+title_zh: 三点布光设置（背面视角）
+year: 2020
+date_label: '2020-01-23 12:43:52'
+era: 21世纪
+kind: 当代
+theme: 技艺
+region: 跨地域
+medium: 彩色照片
+period: 2020s
+place: 跨地域
+china: false
+creator: SweetCanadianMullet
+creator_status: named
+source: Wikimedia Commons
+source_short: 维基共享资源
+source_url: https://commons.wikimedia.org/wiki/File:Three_point_lighting_back.jpg
+page_url: https://commons.wikimedia.org/wiki/File:Three_point_lighting_back.jpg
+page_url_basis: 文件页著录
+license: CC BY-SA 4.0
+license_raw: null
+license_url: https://creativecommons.org/licenses/by-sa/4/
+tier: L1
+rights_status: CC 授权
+commercial_ok: true
+fetched_at: '2026-12-10T20:35:41'
+upstream: commons
+classification: heuristic（按检索词与题名推断，可校正）
+license_snapshot:
+  fetched_at: '2026-12-10T20:35:41'
+  raw_license: CC BY-SA 4.0
+  credit: Own work
+  description: An example of a three point lighting setup.
+  date_original: '2020-01-23 12:43:52'
+  source_ref: 'File:Three point lighting back.jpg'
+  file_or_record: 'File:Three point lighting back.jpg'
+evidence:
+  claim: 2020 三点布光设置（背面视角）
+  basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
+  catalog_id: 'File:Three point lighting back.jpg'
+  reference_url: https://commons.wikimedia.org/wiki/File:Three_point_lighting_back.jpg
+  checked_at: '2026-12-10'
+  status: 已核对源站著录
+audit:
+  run_id: review-20261210-203541
+  reviewer: AI 自动审核 v0.1（无人工复核）
+  human_review: false
+  checked_at: '2026-12-10T20:35:41'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: 全部适用的交叉校验通过（4 项）
+  checks_passed: 4
+  checks_applicable: 4
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Three_point_lighting_back.jpg/1920px-Three_point_lighting_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+source_image: https://upload.wikimedia.org/wikipedia/commons/a/ab/Three_point_lighting_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+---
+
+![三点布光设置（背面视角）](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Three_point_lighting_back.jpg/1920px-Three_point_lighting_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+2020，跨地域。SweetCanadianMullet；来源：维基共享资源，馆藏编号 File:Three point lighting back.jpg。三点布光设置的背面视角：主光、辅光、轮廓光的位置关系一目了然。

@@ -2,20 +2,77 @@
 id: srgb
 collection: glossary
 site: photo
+tier: A
 title_zh: sRGB
 title_en: sRGB
+dek_zh: 互联网默认的色彩空间：你拍的颜色能不能被别人正确看到，由它说了算。
+dek_en: 'The internet''s default colour space: whether your colours survive depends on it.'
+difficulty: 进阶
+hero: craft-srgb-01
+hero_caption_zh: Jacek Halicki，《2024 X-Rite ColorChecker Passport Photo 2 (1).jpg》，2024，维基共享资源。
+hero_caption_en: Jacek Halicki, 2024 X-Rite ColorChecker Passport Photo 2 (1).jpg, 2024, Wikimedia Commons.
+hero_credit: 维基共享资源 · CC BY-SA 4.0
+figures:
+- id: craft-srgb-01
+  kind: record
+  record: craft-srgb-01
+  caption_zh: Jacek Halicki，《2024 X-Rite ColorChecker Passport Photo 2 (1).jpg》，2024，维基共享资源。
+  caption_en: Jacek Halicki, 2024 X-Rite ColorChecker Passport Photo 2 (1).jpg, 2024, Wikimedia Commons.
+  credit: 维基共享资源 · CC BY-SA 4.0
+- id: craft-srgb-02
+  kind: record
+  record: craft-srgb-02
+  caption_zh: Wolfgang Lonien from Moerfelden-Walldorf, Germany，《X-Rite ColorChecker Passport (detail).jpg》，2013，维基共享资源。
+  caption_en: Wolfgang Lonien from Moerfelden-Walldorf, Germany, X-Rite ColorChecker Passport (detail).jpg,
+    2013, Wikimedia Commons.
+  credit: 维基共享资源 · CC BY-SA 2.0
+key_facts:
+- zh: sRGB 由惠普与微软在 1996 年制定，覆盖约 NTSC 色域的 72%
+  en: sRGB was defined by HP and Microsoft in 1996, covering about 72% of the NTSC gamut
+- zh: 不嵌配置的 JPEG 会被浏览器当作 sRGB 解释，颜色由不得你
+  en: A JPEG without an embedded profile is read as sRGB by browsers
+- zh: AdobeRGB 色域更宽，直接上传网络会发灰，必须先转 sRGB
+  en: AdobeRGB is wider; uploaded as-is it looks washed out and must be converted
+sources:
+- title: 馆藏对象页：ColorChecker Passport 色卡
+  url: https://commons.wikimedia.org/wiki/File:2024_X-Rite_ColorChecker_Passport_Photo_2_(1).jpg
+- title: 馆藏对象页：ColorChecker 试拍细部
+  url: https://commons.wikimedia.org/wiki/File:X-Rite_ColorChecker_Passport_(detail).jpg
+related:
+- type: glossary
+  id: color-space
+  title: 色彩空间
+- type: glossary
+  id: icc-profile
+  title: ICC 配置
+- type: glossary
+  id: gamut
+  title: 色域
+- type: glossary
+  id: color-checker
+  title: 色卡
+review_status: ai_pre_review
+updated: '2026-12-10'
 ---
 
 ## 中文
 
-**定义**
+sRGB 是 1996 年由惠普和微软共同制定的标准色彩空间，目标是让不同厂商的显示器、打印机和浏览器看到同一份颜色。它覆盖了 NTSC 色域约 72%，比 AdobeRGB 窄，但赢在通用：Windows、浏览器、绝大多数相机默认都认它。对拍照的人来说，sRGB 是"交付标准"——照片最终在哪里被看，就决定了该用什么空间。
 
-网络与屏幕的通用色彩空间。
+### 怎么用自己的色彩空间
 
----
+相机里选 sRGB，JPEG 直出就是为屏幕准备的。RAW 没有这个问题，白平衡和色彩空间都是元数据，导出时再定。要出印刷品，用 AdobeRGB 或 ProPhoto RGB 保留更多青色和绿色，导出前再转 sRGB 或直接交印刷厂的配置。关键动作：发网络前确认文件嵌入的是 sRGB 配置。
+
+### 不嵌配置会发生什么
+
+浏览器和社交平台的默认行为是把"没有配置文件的图"按 sRGB 解释。一张 AdobeRGB 的图如果不转换就上传，颜色会被按 sRGB 重新解读，结果发灰发淡——不是平台bug，是色彩管理断链。识别方法：看文件属性里的色彩配置字段。
+
+### 怎么校
+
+用标准色卡（如 ColorChecker）在同一光源下拍一张，软件里对色块生成修正配置，比凭感觉调白平衡可靠得多。色卡二十多个色块里，中灰排和肤色排最有诊断价值。
+
+{{figure:craft-srgb-02}}
 
 ## English
 
-**Definition**
-
-The standard space for screens and web.
+The default colour space of the web.

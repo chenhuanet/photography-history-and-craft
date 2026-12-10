@@ -2,20 +2,63 @@
 id: tiff
 collection: glossary
 site: photo
+tier: A
 title_zh: TIFF
 title_en: TIFF
+dek_zh: 无损、带标签、适合印刷与存档的位图格式：大、稳、通用。
+dek_en: 'Lossless, tag-based and archive-friendly: big, steady, universal.'
+difficulty: 入门
+figures:
+- id: tiff-diagram
+  kind: diagram
+  src: /assets/diagrams/pixel-scale.svg
+  caption_zh: 示意图：像素是图像的最小单位，TIFF 把每个像素的颜色原样存下，不丢数据。非历史照片，用于说明概念。
+  caption_en: 'Diagram: pixels are the smallest units of an image; TIFF stores each pixel''s colour as-is.
+    Not a historical photograph.'
+  credit: 本站绘制 · 示意图
+key_facts:
+- zh: TIFF 由 Aldus 与 Microsoft 于 1986 年为桌面出版开发
+  en: TIFF was developed by Aldus and Microsoft in 1986 for desktop publishing
+- zh: 标签式结构：缩略图、ICC 配置、多页都能塞进一个文件
+  en: Its tag structure can hold thumbnails, ICC profiles and even multiple pages
+- zh: 4500 万像素 8 位 RGB 的 TIFF 超过 130MB，这是“无损”的代价
+  en: A 45MP 8-bit RGB TIFF exceeds 130MB; that is the price of lossless
+sources: []
+related:
+- type: glossary
+  id: dng
+  title: DNG
+- type: glossary
+  id: jpeg
+  title: JPEG
+- type: glossary
+  id: bit-depth
+  title: 位深
+- type: glossary
+  id: raw
+  title: RAW
+review_status: ai_pre_review
+updated: '2026-12-10'
 ---
 
 ## 中文
 
-**定义**
+TIFF（Tagged Image File Format）是标签式位图格式：图像数据按"标签"组织，分辨率、位深、色彩配置、甚至缩略图都写进文件里。1986 年由 Aldus 和 Microsoft 为桌面出版开发，目标是让排版软件读到一致的图片。它无损（或用 LZW 无损压缩），因此印刷、存档、医学影像都认它。
 
-无损、适合印刷与存档的格式。
+### 什么时候用
 
----
+三个场景：一，RAW 导出后的中间文件——给修图软件留最大信息量；二，印刷交付——印刷厂通常要 TIFF 或带 ICC 配置的等效格式；三，长期存档——TIFF 6.0 规范公开、无专利费、几十年来软件都能读。8 位还是 16 位：修图过程用 16 位保层次，交付用 8 位省空间。
+
+### 常见错误
+
+最大的错误是拿 TIFF 当传输格式：一封邮件、一次上传，几十上百兆的文件谁都受不了。网上发照片用 JPEG 或 WebP，TIFF 只留在本地和印刷链。第二个错误是"存档=安全"：TIFF 无损不代表安全，文件会坏、磁盘会死，存档要配校验和与多副本。第三个是忽视变体：TIFF 规范允许厂商自定义标签，老软件读新软件写的文件可能报错，跨软件流转时选"基线 TIFF"最稳。
+
+### 一个数字
+
+一张 4500 万像素、8 位 RGB 的 TIFF 约 130MB；16 位约 260MB。这是无损的代价，也是它存在的理由：每一个像素都还在。
+
+{{figure:tiff-diagram}}
 
 ## English
-
-**Definition**
 
 A lossless format for print and archive.

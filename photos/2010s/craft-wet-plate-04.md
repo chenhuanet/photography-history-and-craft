@@ -1,0 +1,67 @@
+---
+id: craft-wet-plate-04
+collection: photos
+content_type: photograph
+type_evidence: 开放馆藏采集，来源页明确标注许可
+review_status: clean
+title: Beautiful early 1860s wet plate collodion portrait of lady 2.jpg
+title_zh: 现代复刻湿版玻璃干版
+year: 2010
+date_label: '2010-09-10 21:17:17'
+era: 21世纪
+kind: 当代
+theme: 技艺
+topic: 面孔
+region: 欧洲
+medium: 彩色照片
+period: 2010s
+place: 欧洲
+china: false
+creator: whatsthatpicture
+creator_status: named
+source: Wikimedia Commons
+source_short: 维基共享资源
+source_url: https://commons.wikimedia.org/wiki/File:Beautiful_early_1860s_wet_plate_collodion_portrait_of_lady_2.jpg
+page_url: https://commons.wikimedia.org/wiki/File:Beautiful_early_1860s_wet_plate_collodion_portrait_of_lady_2.jpg
+page_url_basis: 文件页著录
+license: CC BY 2.0
+license_raw: null
+license_url: https://creativecommons.org/licenses/by/2.0/
+tier: L1
+rights_status: CC 授权
+commercial_ok: true
+fetched_at: '2026-12-10T20:35:41'
+upstream: commons
+classification: heuristic（按检索词与题名推断，可校正）
+license_snapshot:
+  fetched_at: '2026-12-10T20:35:41'
+  raw_license: CC BY 2.0
+  credit: 'https://www.flickr.com/photos/whatsthatpicture/4984139462/'
+  description: Stunning, stunning, stunning! I usually wait for other people's comments and opinions, but this has to be my favourite discovery in a long long time. It came to me in a very mixed batch of glass plat…
+  date_original: '2010-09-10 21:17:17'
+  source_ref: 'File:Beautiful early 1860s wet plate collodion portrait of lady 2.jpg'
+  file_or_record: 'File:Beautiful early 1860s wet plate collodion portrait of lady 2.jpg'
+evidence:
+  claim: 2010 现代复刻湿版玻璃干版
+  basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
+  catalog_id: 'File:Beautiful early 1860s wet plate collodion portrait of lady 2.jpg'
+  reference_url: https://commons.wikimedia.org/wiki/File:Beautiful_early_1860s_wet_plate_collodion_portrait_of_lady_2.jpg
+  checked_at: '2026-12-10'
+  status: 已核对源站著录
+audit:
+  run_id: review-20261210-203541
+  reviewer: AI 自动审核 v0.1（无人工复核）
+  human_review: false
+  checked_at: '2026-12-10T20:35:41'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: 全部适用的交叉校验通过（4 项）
+  checks_passed: 4
+  checks_applicable: 4
+image: https://upload.wikimedia.org/wikipedia/commons/c/c0/Beautiful_early_1860s_wet_plate_collodion_portrait_of_lady_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+source_image: https://upload.wikimedia.org/wikipedia/commons/c/c0/Beautiful_early_1860s_wet_plate_collodion_portrait_of_lady_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+---
+
+![现代复刻湿版玻璃干版](https://upload.wikimedia.org/wikipedia/commons/c/c0/Beautiful_early_1860s_wet_plate_collodion_portrait_of_lady_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+2010，欧洲。whatsthatpicture；来源：维基共享资源，馆藏编号 File:Beautiful early 1860s wet plate collodion portrait of lady 2.jpg。现代对 1860 年代早期湿版火棉胶工艺的复刻：玻璃干版肖像，展示湿版的影调与表面特征。

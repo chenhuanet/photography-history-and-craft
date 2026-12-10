@@ -1,0 +1,66 @@
+---
+id: craft-toning-02
+collection: photos
+content_type: photograph
+type_evidence: 开放馆藏采集，来源页明确标注许可
+review_status: clean
+title: Photographic papers. Whitening and toning photos.jpg
+title_zh: 相纸漂白与调色样张
+year: 1995
+date_label: '1995'
+era: 20世纪
+kind: 当代
+theme: 技艺
+region: 跨地域
+medium: 彩色照片
+period: 1990s
+place: 跨地域
+china: false
+creator: Dmitry Makeev
+creator_status: named
+source: Wikimedia Commons
+source_short: 维基共享资源
+source_url: https://commons.wikimedia.org/wiki/File:Photographic_papers._Whitening_and_toning_photos.jpg
+page_url: https://commons.wikimedia.org/wiki/File:Photographic_papers._Whitening_and_toning_photos.jpg
+page_url_basis: 文件页著录
+license: CC BY-SA 4.0
+license_raw: null
+license_url: https://creativecommons.org/licenses/by-sa/4/
+tier: L1
+rights_status: CC 授权
+commercial_ok: true
+fetched_at: '2026-12-10T20:35:41'
+upstream: commons
+classification: heuristic（按检索词与题名推断，可校正）
+license_snapshot:
+  fetched_at: '2026-12-10T20:35:41'
+  raw_license: CC BY-SA 4.0
+  credit: Own work
+  description: Photographic papers. Whitening and toning photos.
+  date_original: 1995
+  source_ref: 'File:Photographic papers. Whitening and toning photos.jpg'
+  file_or_record: 'File:Photographic papers. Whitening and toning photos.jpg'
+evidence:
+  claim: 1995 相纸漂白与调色样张
+  basis: Wikimedia Commons 文件页著录（题名、年代、许可逐项核对）
+  catalog_id: 'File:Photographic papers. Whitening and toning photos.jpg'
+  reference_url: https://commons.wikimedia.org/wiki/File:Photographic_papers._Whitening_and_toning_photos.jpg
+  checked_at: '2026-12-10'
+  status: 已核对源站著录
+audit:
+  run_id: review-20261210-203541
+  reviewer: AI 自动审核 v0.1（无人工复核）
+  human_review: false
+  checked_at: '2026-12-10T20:35:41'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: 全部适用的交叉校验通过（4 项）
+  checks_passed: 4
+  checks_applicable: 4
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Photographic_papers._Whitening_and_toning_photos.jpg/1920px-Photographic_papers._Whitening_and_toning_photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+source_image: https://upload.wikimedia.org/wikipedia/commons/0/09/Photographic_papers._Whitening_and_toning_photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+---
+
+![相纸漂白与调色样张](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Photographic_papers._Whitening_and_toning_photos.jpg/1920px-Photographic_papers._Whitening_and_toning_photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+1995，跨地域。Dmitry Makeev；来源：维基共享资源，馆藏编号 File:Photographic papers. Whitening and toning photos.jpg。相纸漂白与调色的工艺样张页，1995 年。调色在定影前后都有做法，金、硒、铁系配方各给出不同色相。
