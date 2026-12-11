@@ -1,49 +1,72 @@
 ---
 id: reading-today-06-16-img5
 collection: readings
+site: photo
 source_module: photo-history/photo_data.py
 work: today-06-16-img5
+tier: A
+dek_zh: 华沙咖啡馆里的鲍伊吉他：照片拍的是物，固定的是人。
+dek_en: 'Bowie''s guitar in a Warsaw café: the photo takes the object, fixes the persona.'
+hero: today-06-16-img5
+hero_caption_zh: 大卫·鲍伊的 Vox 吉他，华沙硬石咖啡馆藏。
+hero_caption_en: David Bowie's Vox guitar, Hard Rock Café Warsaw.
+hero_credit: Aloba Øyvind Vik · CC BY-SA 3.0 · 维基共享资源
+figures:
+- id: today-06-16-img5
+  record: today-06-16-img5
+  caption_zh: 大卫·鲍伊的 Vox 吉他，华沙硬石咖啡馆藏。
+  caption_en: David Bowie's Vox guitar, Hard Rock Café Warsaw.
+  credit: Aloba Øyvind Vik · CC BY-SA 3.0 · 维基共享资源
+review_status: ai_pre_review
+updated: '2026-12-11'
 ---
+
 ## 中文
 
-**问题**
+### 问题
 
 舞台人格如何在照片里被固定下来？
 
-**怎么看**
+### 怎么看
 
-- 先看标题，再看画面，最后看说明。
+- 先看物体：一把吉他，铭牌与护板各说各话。
+- 再看说明里的地点——华沙的摇滚咖啡馆。
+- 最后想：照片拍的是吉他，还是吉他代表的人。
 
-**记录**
+### 记录
 
-与「大卫·鲍伊」相关的历史影像。来源：Wikimedia Commons。
+大卫·鲍伊的 Vox Mark VI 吉他，现存华沙硬石咖啡馆。值得注意：铭牌写着 Gibson，琴身护板却是 Vox 的标志——物件的档案本身就带着矛盾。来源：维基共享资源。
 
-**背景**
+### 背景
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+舞台人格一半长在身体里，一半长在物件里：一把吉他、一件外套、一个手势。物件进了主题咖啡馆，人格就换了容器——照片记录的是容器，不是人格本身。
 
-**为什么**
+### 为什么
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+舞台人格在照片里被固定，靠的不是脸而是物：铭牌、护板、磨损的位置。把问题放回记录字段，“大卫·鲍伊”这个标题标错了主体——照片的主体是一把吉他，这正是人格商品化的证据。
+
 
 ## English
 
-**Question**
+### Question
 
+How does a stage persona get fixed into a photograph?
 
+### How to look
 
-**How to look**
+- First the object: a guitar whose plaque and pickguard tell different stories.
+- Then the caption's location — a rock café in Warsaw.
+- Finally ask: is this a photo of a guitar, or of the person the guitar stood for?
 
-- Start with the title, then the frame, then the caption.
+### Record
 
-**Record**
+David Bowie's Vox guitar, now at the Hard Rock Café Warsaw. Note how the plaque says it's a Gibson guitar, while the pickguard of the guitar itself holds a Vox logo.
 
-David Bowie's Vox guitar. Located in Hard Rock Café Warsaw. Note how the plaquette says it´s a Gibson guitar, while the pickguard of the guitar itself holds a Vox logo.
+### Context
 
-**Context**
+A stage persona lives half in the body, half in objects: a guitar, a coat, a gesture. Once the object enters a themed café, the persona changes containers — the photo records the container, not the persona.
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+### Why it matters
 
-**Why it matters**
+A stage persona is fixed in photographs not by the face but by things: plaque, pickguard, worn spots. Set the question back beside the fields and note the title mislabels the subject — the photo's subject is a guitar, which is precisely the persona's commodification.
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.

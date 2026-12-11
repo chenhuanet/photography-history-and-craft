@@ -1,49 +1,70 @@
 ---
 id: reading-today-05-25-img4
 collection: readings
+site: photo
 source_module: photo-history/photo_data.py
 work: today-05-25-img4
+tier: A
+dek_zh: 争吵之后的和解合影：作曲家照片首先是一门生意。
+dek_en: 'A reconciliation shot after the quarrel: composer portraits are first a business.'
+hero: today-05-25-img4
+hero_caption_zh: 卡特、吉尔伯特与萨利文为《乌托邦有限公司》重聚的合影。
+hero_caption_en: Carte, Gilbert and Sullivan reunited for Utopia, Limited.
+hero_credit: Alfred Bryan · Public domain · 维基共享资源
+figures:
+- id: today-05-25-img4
+  record: today-05-25-img4
+  caption_zh: 卡特、吉尔伯特与萨利文为《乌托邦有限公司》重聚的合影。
+  caption_en: Carte, Gilbert and Sullivan reunited for Utopia, Limited.
+  credit: Alfred Bryan · Public domain · 维基共享资源
+review_status: ai_pre_review
+updated: '2026-12-11'
 ---
+
 ## 中文
 
-**问题**
+### 问题
 
 作曲家肖像如何被商业使用？
 
-**怎么看**
+### 怎么看
 
-- 先看标题，再看画面，最后看说明。
+- 先看三个人的站位与视线——和解的合影里，谁也不看谁。
+- 再看标题里的剧名，最后回到记录：这张照片为谁而拍、卖给谁。
 
-**记录**
+### 记录
 
-与「吉爾伯特與薩利文」相关的历史影像。来源：Wikimedia Commons。
+理查德·多伊尔·卡特、W.S. 吉尔伯特与阿瑟·萨利文为《乌托邦有限公司》重聚的合影——这对搭档长期不和之后的和解影像。来源：维基共享资源。
 
-**背景**
+### 背景
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+吉尔伯特与萨利文的搭档以长期争吵著称，剧院经理卡特的角色是调停人兼出资人。合影本身就是商业事件：卖给报刊、印进节目单，为下一轮演出预热。
 
-**为什么**
+### 为什么
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+作曲家肖像的商业用途远多于艺术用途：报刊需要它、节目单需要它、后世的传记需要它。把问题放回记录字段，照片的拍摄目的往往就写在标题里。
+
 
 ## English
 
-**Question**
+### Question
 
+How do composer portraits get put to commercial work?
 
+### How to look
 
-**How to look**
+- First the three figures' placement and gazes — in a reconciliation photo, nobody looks at anybody.
+- Then the show title in the caption, and back to the record: who commissioned this photo, who was it sold to.
 
-- Start with the title, then the frame, then the caption.
+### Record
 
-**Record**
+Richard D'Oyly Carte, W. S. Gilbert and Arthur Sullivan together again for Utopia, Limited — the trio reunited after a long quarrel.
 
-Richard D'Oyly Carte, W. S. Gibert, and Arthur Sullivan together again for Utopia, Limited, after a long quarrel.
+### Context
 
-**Context**
+Gilbert and Sullivan's partnership was famous for its quarrels; impresario D'Oyly Carte acted as mediator and backer. The group portrait was itself a commercial event: sold to the papers, printed in playbills, warming up the next season.
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+### Why it matters
 
-**Why it matters**
+Composer portraits do more commercial work than artistic one: papers need them, playbills need them, later biographies need them. Set the question back beside the fields — the photo's purpose is usually written into its title.
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.

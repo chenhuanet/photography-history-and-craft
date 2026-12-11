@@ -1,49 +1,72 @@
 ---
 id: reading-today-12-09-img4
 collection: readings
+site: photo
 source_module: photo-history/photo_data.py
 work: today-12-09-img4
+tier: A
+dek_zh: 一页合同长的许可条款：照片的法律边界比画面更长。
+dek_en: 'Licence terms a page long: the photo''s legal boundary outlasts the frame.'
+hero: today-12-09-img4
+hero_caption_zh: 尹锡悦就职典礼，2022 年 5 月 10 日，首尔国会议事堂，韩国政府影像。
+hero_caption_en: The inauguration of President Yoon Suk Yeol, 10 May 2022, National Assembly, Seoul.
+hero_credit: Republic of Korea from Seoul, Republic of Korea · CC BY-SA 2.0 · 维基共享资源
+figures:
+- id: today-12-09-img4
+  record: today-12-09-img4
+  caption_zh: 尹锡悦就职典礼，2022 年 5 月 10 日，首尔国会议事堂，韩国政府影像。
+  caption_en: The inauguration of President Yoon Suk Yeol, 10 May 2022, National Assembly, Seoul.
+  credit: Republic of Korea from Seoul, Republic of Korea · CC BY-SA 2.0 · 维基共享资源
+review_status: ai_pre_review
+updated: '2026-12-11'
 ---
+
 ## 中文
 
-**问题**
+### 问题
 
-新闻照片如何在一夜之间改变含义？
+官方典礼照片的许可条款，如何约束新闻与公众的使用？
 
-**怎么看**
+### 怎么看
 
-- 先看标题，再看画面，最后看说明。
+- 先看画面：就职典礼的仪式空间与人群。
+- 再读到记录里超长的许可文本——这不是照片的附注，是照片的法律边界。
+- 最后数一数条款：署名、新闻与公益用途、禁止篡改与转售。
 
-**记录**
+### 记录
 
-与「朴槿惠」相关的历史影像。来源：Wikimedia Commons。
+韩国第 20 届总统尹锡悦的就职典礼，2022 年 5 月 10 日于首尔国会议事堂。官方摄影师：杨东旭，国防宣传媒体处。政府影像账号的照片仅限新闻机构与公益用途，须正确署名；禁止歪曲原意、部分复制、篡改或转售。来源：维基共享资源。
 
-**背景**
+### 背景
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+多数照片的许可是一行字，这张的许可是一页合同。官方影像的许可条款把新闻自由与机构权利写在一起：可以报、不可以改、必须署名。字段里的摄影师与机构不是装饰，是条款的执行主体。
 
-**为什么**
+### 为什么
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+新闻照片如何在一夜之间改变含义？这张照片提供了另一种答案：照片的含义不止由画面决定，还由条款决定——同一张就职照，在署名报道里是新闻，在篡改转售里就是越界。把问题放回记录字段，许可文本就是答案的一部分。
+
 
 ## English
 
-**Question**
+### Question
 
+How do licence terms on an official ceremony photo bind news and public use?
 
+### How to look
 
-**How to look**
+- First the frame: the ceremonial space and crowd of an inauguration.
+- Then the record's unusually long licence text — not an annotation but a legal boundary.
+- Count the clauses: attribution, news and public-purpose use, no distortion, no resale.
 
-- Start with the title, then the frame, then the caption.
+### Record
 
-**Record**
+Yoon Suk Yeol, the 20th President of the Republic of Korea, at his inauguration ceremony, 10 May 2022, the National Assembly, Seoul. Official photographer: Yang Dong-wook, Defense Media Agency. Government photographs may be used by news organizations and for public purposes with proper attribution; distortion, partial reproduction, alteration or resale require express written permission.
 
-Yoon Suk Yeol, the 20th President of Republic of Korea The Inauguration Ceremony May 10, 2022 The National Assembly, Seoul DEMA(Defense Media Agency) Official Photographer : YANG DONG WOOK All photographs in the official Flikr account of the Republic of Korea are available only for publication by news organizations and/or for public purposes with proper attribution to the correct source (photographer and organizations mentioned above). Any distortion to the original meaning of a photograph for provision to a third party through posting and resale, partial reproduction, falsification or use of the photograph with other images is strictly prohibited without the express written permission of the government of the Republic of Korea. Thank you. 윤석열 대한민국 제20대 대통령 취임식 2022-05-10 국회의사당 국방홍보원 양동욱 플리커 채널 ‘Republic of Korea’에 게재되는 대한민국정부 사진은 올바른 저작권 이름 (촬영자 / 상기 명기된 기관)으로 표기한 이후 보도 혹은 공익목적으로 사용하실 수 있습니다. 의미를 왜곡하는 맥락에서 사진을 게시하고 재판매, 부분 복제, 변조 또는 다른 이미지에 통합하는 것과 같은 사진의 모든 수정, 자료를 제3자에게 제공하는 것은 대한민국정부(운영자/저작권자)의 명시적인 허가 없이 금지됩니다.
+### Context
 
-**Context**
+Most photo licences run to one line; this one runs to a page. Official imagery's terms bind press freedom and institutional rights together: reportable, unalterable, must be attributed. The photographer and institution in the fields are not decoration — they are the clauses' enforcement.
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+### Why it matters
 
-**Why it matters**
+How do news photographs change meaning overnight? This one answers differently: meaning is set by terms as well as by the frame — the same inauguration photo is news under attribution and a breach under distortion. Set the question back beside the fields, and the licence text becomes part of the answer.
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.

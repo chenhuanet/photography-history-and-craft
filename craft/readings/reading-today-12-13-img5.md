@@ -1,49 +1,72 @@
 ---
 id: reading-today-12-13-img5
 collection: readings
+site: photo
 source_module: photo-history/photo_data.py
 work: today-12-13-img5
+tier: A
+dek_zh: 体育场里的光与位：灯光显影，构图叙事。
+dek_en: 'Light and position in a stadium: lighting reveals, composition narrates.'
+hero: today-12-13-img5
+hero_caption_zh: 碧昂丝文艺复兴巡演，伦敦托特纳姆热刺球场，2023 年 6 月 1 日。
+hero_caption_en: Beyoncé on the Renaissance World Tour, Tottenham Hotspur Stadium, London, 1 June 2023.
+hero_credit: Raph_PH · CC BY 2.0 · 维基共享资源
+figures:
+- id: today-12-13-img5
+  record: today-12-13-img5
+  caption_zh: 碧昂丝文艺复兴巡演，伦敦托特纳姆热刺球场，2023 年 6 月 1 日。
+  caption_en: Beyoncé on the Renaissance World Tour, Tottenham Hotspur Stadium, London, 1 June 2023.
+  credit: Raph_PH · CC BY 2.0 · 维基共享资源
+review_status: ai_pre_review
+updated: '2026-12-11'
 ---
+
 ## 中文
 
-**问题**
+### 问题
 
 舞台摄影里，灯光能代替构图吗？
 
-**怎么看**
+### 怎么看
 
-- 先看标题，再看画面，最后看说明。
+- 先看光的来源：舞台灯把主体从黑暗里雕刻出来。
+- 再看构图：人物在画面里的位置与留白。
+- 最后比较：灯光决定“看得见”，构图决定“怎么看见”。
 
-**记录**
+### 记录
 
-与「碧昂絲」相关的历史影像。来源：Wikimedia Commons。
+碧昂丝（Beyoncé）“文艺复兴”世界巡回演唱会，2023 年 6 月 1 日，伦敦托特纳姆热刺球场。体育场巡演摄影：灯光、舞台机械与观众席共同构成画面。来源：维基共享资源。
 
-**背景**
+### 背景
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+体育场巡演摄影有一套工业惯例：长焦、高速追光、固定机位与内场机位交替。灯光是主角，但主角的位置是构图决定的——同一盏追光，放在三分线或正中央，情绪完全不同。
 
-**为什么**
+### 为什么
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+灯光能代替构图吗？不能——灯光负责“显影”，构图负责“叙事”。把问题放回记录字段：巡演的日期与场地决定了机位权限，机位权限决定了构图的自由度。
+
 
 ## English
 
-**Question**
+### Question
 
+In stage photography, can lighting replace composition?
 
+### How to look
 
-**How to look**
+- First the light: stage lamps carve the subject out of darkness.
+- Then the composition: the figure's position and the space around it.
+- Finally compare: lighting decides what is seen; composition decides how.
 
-- Start with the title, then the frame, then the caption.
+### Record
 
-**Record**
+Beyoncé on the Renaissance World Tour at Tottenham Hotspur Stadium in London on 1 June 2023 — stadium-tour photography where light, stage machinery and the crowd together make the frame.
 
-Beyoncé on the Renaissance World Tour at Tottenham Hotspur Stadium in London on June 1, 2023
+### Context
 
-**Context**
+Stadium-tour photography runs on industrial convention: long lenses, fast follow-spots, fixed and pit positions alternating. Light is the star, but the star's position is composition — the same follow-spot on a third or dead centre reads entirely differently.
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+### Why it matters
 
-**Why it matters**
+Can lighting replace composition? No — lighting reveals, composition narrates. Set the question back beside the fields: the tour's date and venue decide press-position access, and access decides how much composition is possible.
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.

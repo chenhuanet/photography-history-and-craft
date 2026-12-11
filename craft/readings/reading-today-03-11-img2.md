@@ -1,49 +1,71 @@
 ---
 id: reading-today-03-11-img2
 collection: readings
+site: photo
 source_module: photo-history/photo_data.py
 work: today-03-11-img2
+tier: A
+dek_zh: 震后十二天的就任影像：官方照片在哀悼与接管之间选边。
+dek_en: 'Inauguration imagery twelve days after the quake: official photos choose between mourning and
+  transition.'
+hero: today-03-11-img2
+hero_caption_zh: 2010 年智利总统就任周的影像，维基共享资源。
+hero_caption_en: Inauguration-week imagery from Chile, 2010, Wikimedia Commons.
+hero_credit: Wiki Romi · Public domain · 维基共享资源
+figures:
+- id: today-03-11-img2
+  record: today-03-11-img2
+  caption_zh: 2010 年智利总统就任周的影像，维基共享资源。
+  caption_en: Inauguration-week imagery from Chile, 2010, Wikimedia Commons.
+  credit: Wiki Romi · Public domain · 维基共享资源
+review_status: ai_pre_review
+updated: '2026-12-11'
 ---
+
 ## 中文
 
-**问题**
+### 问题
 
 灾难之后的领导人照片承担什么功能？
 
-**怎么看**
+### 怎么看
 
-- 先看标题，再看画面，最后看说明。
+- 先看画面里的服饰与徽章，再看标题给出的场合与年代。
+- 最后回到记录：灾难后的官方影像，通常在“稳定”与“哀悼”之间选边。
 
-**记录**
+### 记录
 
-与「塞瓦斯蒂安·皮涅拉」相关的历史影像。来源：Wikimedia Commons。
+2010 年，智利南部地震后十二天，新总统塞瓦斯蒂安·皮涅拉的就任影像之一，与贝尔纳多·奥希金斯勋章大奖级相关的记录在案。来源：维基共享资源。
 
-**背景**
+### 背景
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+记录字段之外，日期本身就是语境：2010 年 2 月 27 日智利发生 8.8 级地震，3 月 11 日皮涅拉就任。官方影像在灾难与权力交接之间被生产、被归档，字段决定它们日后如何被检索与引用。
 
-**为什么**
+### 为什么
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+灾难之后的领导人照片承担的功能不是记录表情，而是记录姿态：谁在哀悼、谁在接管、谁有资格被看见。把问题放回记录字段，答案往往藏在日期与标题里。
+
 
 ## English
 
-**Question**
+### Question
 
+What work do photographs of a leader do in the aftermath of a disaster?
 
+### How to look
 
-**How to look**
+- Look first at the dress and insignia in the frame, then at the occasion and date in the title.
+- Return to the record last: post-disaster official imagery usually picks a side between stability and mourning.
 
-- Start with the title, then the frame, then the caption.
+### Record
 
-**Record**
+Order of Bernardo O'Higgins - Grand Cross. Chile, 2010: imagery from the inauguration week of President Sebastián Piñera, twelve days after the magnitude 8.8 earthquake.
 
-Order of Bernardo O'Higgins - Grand Cross
+### Context
 
-**Context**
+Beyond the fields, the date is the context: an 8.8-magnitude earthquake struck southern Chile on 27 February 2010; Piñera took office on 11 March. Official imagery produced between disaster and transition is archived in that gap — the fields decide how it is later found and cited.
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+### Why it matters
 
-**Why it matters**
+Post-disaster leader photographs do not record expressions; they record posture: who mourns, who takes over, who is allowed to be seen. Put the question back beside the fields and the answer usually sits in the date and the title.
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.

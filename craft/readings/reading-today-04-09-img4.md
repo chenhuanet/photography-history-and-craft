@@ -1,49 +1,72 @@
 ---
 id: reading-today-04-09-img4
 collection: readings
+site: photo
 source_module: photo-history/photo_data.py
 work: today-04-09-img4
+tier: A
+dek_zh: 一张囚犯登记照：画面删掉的东西，和历史要追问的东西一样多。
+dek_en: 'A prisoner registration photo: it deletes as much as history must ask.'
+hero: today-04-09-img4
+hero_caption_zh: 威廉·布拉斯拍摄的奥斯维辛囚犯登记照，奥斯维辛-比克瑙国家博物馆藏。
+hero_caption_en: Auschwitz prisoner registration photo by Wilhelm Brasse, Auschwitz-Birkenau State Museum.
+hero_credit: Wilhelm Brasse · Public domain · 维基共享资源
+figures:
+- id: today-04-09-img4
+  record: today-04-09-img4
+  caption_zh: 威廉·布拉斯拍摄的奥斯维辛囚犯登记照，奥斯维辛-比克瑙国家博物馆藏。
+  caption_en: Auschwitz prisoner registration photo by Wilhelm Brasse, Auschwitz-Birkenau State Museum.
+  credit: Wilhelm Brasse · Public domain · 维基共享资源
+review_status: ai_pre_review
+updated: '2026-12-11'
 ---
+
 ## 中文
 
-**问题**
+### 问题
 
 战争影像里的空白说明了什么？
 
-**怎么看**
+### 怎么看
 
-- 先看标题，再看画面，最后看说明。
+- 先看照片的形制：正面、平光、无背景——这是集中营的囚犯登记照。
+- 再看说明里的名字、编号与拍摄者。
+- 最后问：画面没说什么。
 
-**记录**
+### 记录
 
-与「第二次世界大战」相关的历史影像。来源：Wikimedia Commons。
+切斯瓦娃·科什卡（Czesława Kwoka），奥斯维辛的儿童受害者，1942 或 1943 年的囚犯登记照。照片归于威廉·布拉斯（Wilhelm Brasse）拍摄，现陈列于奥斯维辛-比克瑙国家博物馆。来源：维基共享资源。
 
-**背景**
+### 背景
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+布拉斯是奥斯维辛的囚犯摄影师，被迫为每位新到的囚犯拍照登记。这些照片的“空白”——没有姓名、没有生平、只有编号与一张正面脸——正是制度试图制造的东西：把人行成档案。
 
-**为什么**
+### 为什么
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+战争影像里的空白不是缺席，是痕迹：制度删掉了什么，历史就要追问什么。把这张照片放回记录字段——拍摄者、年代、馆藏——追问才有落点。
+
 
 ## English
 
-**Question**
+### Question
 
+What do the silences in a war image tell us?
 
+### How to look
 
-**How to look**
+- First the format: frontal, flat light, no context — a concentration-camp registration photo.
+- Then the caption's name, number and photographer.
+- Finally ask: what does the frame not say?
 
-- Start with the title, then the frame, then the caption.
+### Record
 
-**Record**
+Czesława Kwoka, child victim of Auschwitz, as shown in her prisoner identification photo taken in 1942 or 1943. Photograph attributed to Wilhelm Brasse, exhibited at the Auschwitz-Birkenau State Museum.
 
-Czesława Kwoka, child victim of Auschwitz, as shown in her prisoner identification photo taken in 1942 or 1943. Photograph attributed to Wilhelm Brasse, taken in 1942 or 1943, exhibited at Auschwitz-Birkenau State Museum.
+### Context
 
-**Context**
+Brasse was a prisoner photographer at Auschwitz, forced to register every arrival with a portrait. The silences in these photos — no name, no life, only a number and a frontal face — are what the system was manufacturing: people turned into files.
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+### Why it matters
 
-**Why it matters**
+The silences in war imagery are not absences but traces: whatever the system deleted, history must ask about. Set the photo back beside its fields — photographer, date, collection — and the question gains a footing.
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.

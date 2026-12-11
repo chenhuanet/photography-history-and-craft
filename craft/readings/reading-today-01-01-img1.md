@@ -1,49 +1,71 @@
 ---
 id: reading-today-01-01-img1
 collection: readings
+site: photo
 source_module: photo-history/photo_data.py
 work: today-01-01-img1
+tier: A
+dek_zh: 一颗几乎只有几个像素的天体，靠记录字段才被看见。
+dek_en: An object of barely a few pixels, made visible by its record fields.
+hero: today-01-01-img1
+hero_caption_zh: 新视野号巡航期间拍摄的柯伊伯带天体，维基共享资源。
+hero_caption_en: A Kuiper Belt object imaged by NASA's New Horizons during its cruise phase, Wikimedia
+  Commons.
+hero_credit: NASA · Public domain · 维基共享资源
+figures:
+- id: today-01-01-img1
+  record: today-01-01-img1
+  caption_zh: 新视野号巡航期间拍摄的柯伊伯带天体，维基共享资源。
+  caption_en: A Kuiper Belt object imaged by NASA's New Horizons during its cruise phase, Wikimedia Commons.
+  credit: NASA · Public domain · 维基共享资源
+review_status: ai_pre_review
+updated: '2026-12-11'
 ---
+
 ## 中文
 
-**问题**
+### 问题
 
 远离地球的相机如何决定我们看见什么？
 
-**怎么看**
+### 怎么看
 
-- 先看标题，再看画面，最后看说明。
+- 先看记录里的年代与任务名，再看画面里的暗点与星场。
+- 最后回到说明：这颗天体小到几乎只是几个像素，没有说明就什么都不是。
 
-**记录**
+### 记录
 
-与「新视野号」相关的历史影像。来源：Wikimedia Commons。
+新视野号在飞往冥王星的漫长巡航中拍摄的一颗小型柯伊伯带天体：任务的相机在 2015 年飞越冥王星之前，就已在远距离目标上反复受测。来源：维基共享资源。
 
-**背景**
+### 背景
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的“远”是双重的：天体远在太阳系边缘，相机远在几十亿公里外。记录字段——年代、任务、来源、许可——决定的是我们能否检索到它、能否引用它；画面本身几乎不提供信息。
 
-**为什么**
+### 为什么
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+远离地球的相机决定我们看见什么：它选择拍什么、在什么亮度下拍、把什么交给公众。把问题放回记录字段，画面就不再是中性风景——是任务、归档与许可共同决定了这颗小天体的可见性。
+
 
 ## English
 
-**Question**
+### Question
 
+How does a camera far from Earth decide what we get to see?
 
+### How to look
 
-**How to look**
+- Start with the date and mission in the record, then the faint dot among stars in the frame.
+- Finish with the caption: the object is barely a few pixels — without the caption it is nothing.
 
-- Start with the title, then the frame, then the caption.
+### Record
 
-**Record**
+A small Kuiper Belt object imaged by NASA's New Horizons spacecraft during its long cruise to Pluto. The mission's camera was tested on distant targets years before the 2015 flyby.
 
-A small Kuiper Belt object imaged by NASA’s New Horizons spacecraft during its long cruise to Pluto. The mission’s camera was tested on distant targets years before the 2015 flyby.
+### Context
 
-**Context**
+The distance in this image is doubled: the object sits at the solar system's edge, the camera billions of kilometres away. The record fields — date, mission, source, licence — decide whether the image can be found and cited; the frame itself carries almost no information.
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+### Why it matters
 
-**Why it matters**
+A camera far from Earth decides what we see: what to point at, at what exposure, what to hand to the public. Put the question back beside the record fields and the frame stops being neutral scenery — mission, archive and licence together decide this small body's visibility.
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
