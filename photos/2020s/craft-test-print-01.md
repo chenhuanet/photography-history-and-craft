@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Photographic_pri
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0c/Photographic_printing_BW_645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![中画幅黑白试印](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Photographic_printing_BW_645.jpg/1920px-Photographic_printing_BW_645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2025，跨地域。ArildV；来源：维基共享资源，馆藏编号 File:Photographic printing BW 645.jpg。用美能达645中画幅相机拍摄、依尔福HP5冲洗的黑白试印：一格一格的试印是暗房的例行公事。
+
+试印是暗房的例行公事：一格一格的试印确定曝光与显影时间，正式放大前先在试纸上验证。中画幅黑白试印的网格，是暗房纪律的体现——不试印就放大，等于赌博。看试条先数格数：一格一格试出曝光与显影时间——不试印就放大等于赌博，试条是暗房的保险单。

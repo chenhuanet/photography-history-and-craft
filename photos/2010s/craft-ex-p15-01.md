@@ -62,6 +62,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/5/5f/Friends_-_Bergen%2C_N
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5f/Friends_-_Bergen%2C_Norway_-_Black_and_white_street_photography_%2821278482230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![卑尔根的朋友](https://upload.wikimedia.org/wikipedia/commons/5/5f/Friends_-_Bergen%2C_Norway_-_Black_and_white_street_photography_%2821278482230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2015，欧洲。Giuseppe Milo from Lisbon, Portugal；来源：维基共享资源，馆藏编号 File:Friends - Bergen, Norway - Black and white street photography (21278482230).jpg。卑尔根街头的黑白人像：拿走颜色之后，明暗把朋友从背景里请出来。
+
+黑白之眼练习：雾是天然的柔光罩，黑白把层次让给影调；卑尔根的朋友在黑白里只剩形状与光。黑白不是去掉颜色，是重新分配影调。看黑白先找影调分层：雾把远景压成灰、人物压成黑——黑白摄影比的就是灰阶的层次，颜色退场后影调独奏。

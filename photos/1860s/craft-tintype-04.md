@@ -62,6 +62,10 @@ image: https://openaccess-cdn.clevelandart.org/2003.303/2003.303_web.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2003.303/2003.303_full.tif
 ---
 
+
 ![影室摆拍斗殴（锡版）](https://openaccess-cdn.clevelandart.org/2003.303/2003.303_web.jpg)
 
+
 1860，北美。Unknown author；来源：克利夫兰艺术博物馆，馆藏编号 2003.303。两名男子在影室摆拍斗殴，约 1860 年，克利夫兰艺术博物馆藏。这类虚构场景照是锡版时代的流行 genres。
+
+锡版（tintype）：铁皮上的湿版火棉胶正像，1850–1900 年代的大众肖像工艺。便宜、耐用、可直接观看（正像无底片），影室摆拍斗殴等虚构场景照是锡版时代的流行 genre——它是“平民的湿版”。

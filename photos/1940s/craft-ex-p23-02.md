@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/6/6c/Feature._Printing_a_B
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6c/Feature._Printing_a_Book_BAnQ_P48S1P13332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![1946年的印书现场](https://upload.wikimedia.org/wikipedia/commons/6/6c/Feature._Printing_a_Book_BAnQ_P48S1P13332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 1946，北美。Conrad Poirier；来源：维基共享资源，馆藏编号 File:Feature. Printing a Book BAnQ P48S1P13332.jpg。1946年魁北克图书馆的印书专题：从页面到成册的工艺现场——图片书的最后一百米。
+
+图片书排序练习：把照片编进册子的最早形态——排序与编号从那时就是书的语言。1861年瑞典要塞相册与1946年印书现场，都是“照片成书”的工艺现场。

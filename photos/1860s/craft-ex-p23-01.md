@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ur_Photografiskt
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/93/Ur_Photografiskt_Album_f%C3%B6r_%C3%A5r_1861_%C3%B6fver_f%C3%A5ngar_f%C3%B6rvarade_%C3%A5_Landskrona_f%C3%A4stning_-_NMA.0056768_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![1861年摄影相册](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ur_Photografiskt_Album_f%C3%B6r_%C3%A5r_1861_%C3%B6fver_f%C3%A5ngar_f%C3%B6rvarade_%C3%A5_Landskrona_f%C3%A4stning_-_NMA.0056768_%281%29.jpg/1920px-Ur_Photografiskt_Album_f%C3%B6r_%C3%A5r_1861_%C3%B6fver_f%C3%A5ngar_f%C3%B6rvarade_%C3%A5_Landskrona_f%C3%A4stning_-_NMA.0056768_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1861，欧洲。Mats Landin；来源：维基共享资源，馆藏编号 File:Ur Photografiskt Album för år 1861 öfver fångar förvarade å Landskrona fästning - NMA.0056768 (1).jpg。1861年瑞典 Landskrona 要塞的摄影相册页：把照片编进册子的最早形态——排序与编号从那时就是书的语言。
+
+图片书排序练习：把照片编进册子的最早形态——排序与编号从那时就是书的语言。1861年瑞典要塞相册与1946年印书现场，都是“照片成书”的工艺现场。

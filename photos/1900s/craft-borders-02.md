@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/6/6e/Postcard%2C_photograp
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6e/Postcard%2C_photographic_print_%28BM_Am%2CB59.60%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![原住民领袖肖像明信片](https://upload.wikimedia.org/wikipedia/commons/6/6e/Postcard%2C_photographic_print_%28BM_Am%2CB59.60%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 1900，北美。；来源：维基共享资源，馆藏编号 File:Postcard, photographic print (BM Am,B59.60).jpg。约1900年的照片明信片：斯夸米什领袖的肖像，印制边距围着画面——明信片是最早的大众化带边照片。
+
+明信片的印制边距是最早的大众化设计语言：画面被边距围住，正反面各有一个功能分区——图与信各占一半。边距不是浪费，是给书写与装订留的位置，也是“这是一张明信片”的身份标记。

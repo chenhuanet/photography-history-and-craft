@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Greengate_DS3_Ap
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/78/Greengate_DS3_Apple_II_software_audio_waveform_display.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![绿色荧光屏上的波形](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Greengate_DS3_Apple_II_software_audio_waveform_display.jpg/1920px-Greengate_DS3_Apple_II_software_audio_waveform_display.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2026，欧洲。Sébastien Pourcel；来源：维基共享资源，馆藏编号 File:Greengate DS3 Apple II software audio waveform display.jpg。绿色荧光屏上跑着音频采样软件的波形界面：参数设定与输出预览的老派组合——预设解决的就是这种重复劳动。
+
+预设与导出：早期编辑机器把参数与流程固化成预设，今天的导出预设同理——把重复的调整存下来，下次一键调用。但预设是起点不是终点：每张光况不同，导出前仍要肉眼过一遍。

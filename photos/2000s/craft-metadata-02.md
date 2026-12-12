@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/a/a4/LCD_TFT_Screen_Closeu
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a4/LCD_TFT_Screen_Closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![TFT 屏幕特写](https://upload.wikimedia.org/wikipedia/commons/a/a4/LCD_TFT_Screen_Closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2008，跨地域。Edward Xuereb；来源：维基共享资源，馆藏编号 File:LCD TFT Screen Closeup.jpg。TFT 屏幕像素特写：元数据住在文件头里，屏幕是读取它的第一现场——没有元数据，照片的时间地点全靠猜。
+
+元数据住在文件头里：拍摄参数、时间、地点、版权信息。没有元数据，照片的时间地点全靠猜——屏幕是读取它的第一现场，文件重命名、EXIF 清洗都会让它丢失。看照片先查文件头：拍摄参数、时间、版权——元数据是照片的身份档案，丢了它照片就成了无名氏。

@@ -63,6 +63,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Sgt._Samuel_Smit
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/bf/Sgt._Samuel_Smith%2C_African_American_soldier_in_Union_uniform_with_wife_and_two_daughters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![联邦军士兵塞缪尔·史密斯锡版照](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Sgt._Samuel_Smith%2C_African_American_soldier_in_Union_uniform_with_wife_and_two_daughters.jpg/1920px-Sgt._Samuel_Smith%2C_African_American_soldier_in_Union_uniform_with_wife_and_two_daughters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1863，北美。unattributed；来源：维基共享资源，馆藏编号 File:Sgt. Samuel Smith, African American soldier in Union uniform with wife and two daughters.jpg。联邦军非裔美国士兵塞缪尔·史密斯的锡版肖像，1863–1865 年间拍摄。内战时期锡版照是士兵与家人留影的主要形式。
+
+锡版（tintype）：铁皮上的湿版火棉胶正像，1850–1900 年代的大众肖像工艺。便宜、耐用、可直接观看（正像无底片），影室摆拍斗殴等虚构场景照是锡版时代的流行 genre——它是“平民的湿版”。

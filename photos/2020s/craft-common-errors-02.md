@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Person_holds_a_m
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8b/Person_holds_a_modern_camera_while_preparing_to_capture_moments_in_a_cozy_indoor_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![拍摄前检查相机](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Person_holds_a_modern_camera_while_preparing_to_capture_moments_in_a_cozy_indoor_setting.jpg/1920px-Person_holds_a_modern_camera_while_preparing_to_capture_moments_in_a_cozy_indoor_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2023，跨地域。Shixart1985；来源：维基共享资源，馆藏编号 File:Person holds a modern camera while preparing to capture moments in a cozy indoor setting.jpg。举起相机拍摄前的检查姿态：取景、对焦点与曝光参数在按下快门前逐项过一遍，能挡住大多数低级失误。
+
+拍摄前检查相机是最被低估的习惯：电量、存储卡、日期、白平衡、模式转盘——每项一秒钟，省下的是整趟白拍。常见错误不是技术难度高，而是根本没检查。

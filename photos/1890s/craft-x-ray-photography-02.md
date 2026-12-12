@@ -62,6 +62,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/5/5a/X-Ray_of_a_hand_injur
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5a/X-Ray_of_a_hand_injured_by_shot-gun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![霰弹伤手 X 光（1896）](https://upload.wikimedia.org/wikipedia/commons/5/5a/X-Ray_of_a_hand_injured_by_shot-gun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 1896，跨地域。Mihajlo Pupin；来源：维基共享资源，馆藏编号 File:X-Ray of a hand injured by shot-gun.jpg。Mihajlo Pupin 1896 年 3 月 2 日拍的霰弹枪伤手 X 光——X 光发现次年即被用于临床诊断。
+
+X 光摄影：1896 年伦勃发现 X 射线后不久，Pupin 就拍了霰弹枪伤手的 X 光片。X光穿透软组织显示骨骼与异物——医学影像的起点，也是摄影记录不可见世界的起点。

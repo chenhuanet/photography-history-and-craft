@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/EGG_PACKAGING_LC
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6a/EGG_PACKAGING_LCCN2016865122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![鸡蛋包装玻璃底片](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/EGG_PACKAGING_LCCN2016865122.jpg/1920px-EGG_PACKAGING_LCCN2016865122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1915，北美。Harris & Ewing, photographer；来源：维基共享资源，馆藏编号 File:EGG PACKAGING LCCN2016865122.jpg。1915年的鸡蛋包装玻璃底片：易碎品的包装与寄送——交付环节最操心的就是这类东西。
+
+交付环节常被忽视：包装、寄送、签收，每一步都决定作品能否完好到达。易碎品的包装讲究缓冲与固定，玻璃底片更是怕震怕潮——交付不是拍摄后的琐事，是作品生命的一部分。

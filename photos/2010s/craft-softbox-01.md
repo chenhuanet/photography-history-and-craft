@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Softbox_flash_bo
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/70/Softbox_flash_bowens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![博维斯柔光箱影室灯](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Softbox_flash_bowens.jpg/1920px-Softbox_flash_bowens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2019，跨地域。Dmitry Makeev；来源：维基共享资源，馆藏编号 File:Softbox flash bowens.jpg。影室闪光灯头装上圆形柔光箱的器材照。柔光箱把闪光的硬光变成大面积柔光，是影室人像最常用的修饰方式。
+
+柔光箱把闪光的硬光变成大面积柔光：光源面积越大，阴影越软。圆形出光面在眼中形成圆形眼神光，方形（squarebox）形成方形眼神光——柔光箱是影室人像最常用的修饰方式。看柔光箱先看出光面形状：圆形眼神光圆、方形眼神光方——光的面貌写在被摄者的眼睛里。

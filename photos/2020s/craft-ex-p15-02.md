@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%28Night_Fog%29_
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/fe/%28Night_Fog%29_-_Flickr_-_Tero_Karppinen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![夜雾](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%28Night_Fog%29_-_Flickr_-_Tero_Karppinen.jpg/1920px-%28Night_Fog%29_-_Flickr_-_Tero_Karppinen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2024，欧洲。Tero Karppinen from Finland；来源：维基共享资源，馆藏编号 File:(Night Fog) - Flickr - Tero Karppinen.jpg。夜雾里的影调练习：雾是天然的柔光罩，黑白把层次压进灰阶——黑白之眼的安静考题。
+
+黑白之眼练习：雾是天然的柔光罩，黑白把层次让给影调；卑尔根的朋友在黑白里只剩形状与光。黑白不是去掉颜色，是重新分配影调。看黑白先找影调分层：雾把远景压成灰、人物压成黑——黑白摄影比的就是灰阶的层次，颜色退场后影调独奏。

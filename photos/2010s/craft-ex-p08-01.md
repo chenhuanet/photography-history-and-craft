@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Pedestrian_Cross
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d6/Pedestrian_Crossing_New_York_Black_And_White_Street_Photography_%28239013123%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![纽约斑马线](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Pedestrian_Crossing_New_York_Black_And_White_Street_Photography_%28239013123%29.jpeg/1920px-Pedestrian_Crossing_New_York_Black_And_White_Street_Photography_%28239013123%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2017，北美。Giuseppe Milo；来源：维基共享资源，馆藏编号 File:Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg。纽约斑马线上的黑白街拍：构图先定、等人入位——决定性瞬间的老配方。
+
+街头时机练习：斑马线上的伞、影子与行人擦肩——关系在错身的半秒。街头摄影的核心是预判：在关系发生之前站好位，等它走进框里。看街头照片先找决定性的半秒：伞张开的一瞬、两人擦肩的一瞬——早一秒晚一秒，关系就不成立。

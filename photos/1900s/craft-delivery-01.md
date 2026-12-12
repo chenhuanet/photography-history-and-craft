@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Packaging_department%
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Packaging_department%2C_Borzhom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![博尔若姆的包装车间](https://upload.wikimedia.org/wikipedia/commons/6/6d/Packaging_department%2C_Borzhom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 1905，欧洲。Sergei Prokudin-Gorskii；来源：维基共享资源，馆藏编号 File:Packaging department, Borzhom.jpg。1905至1915年，普罗库丁-戈尔斯基镜头下的博尔若姆包装车间：包装与发运是商品的最后一公里——照片交付同理。
+
+交付环节常被忽视：包装、寄送、签收，每一步都决定作品能否完好到达。易碎品的包装讲究缓冲与固定，玻璃底片更是怕震怕潮——交付不是拍摄后的琐事，是作品生命的一部分。

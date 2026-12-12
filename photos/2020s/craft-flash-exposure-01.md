@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Germany_Squad_34
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/c2/Germany_Squad_343rd_MPAD_practices_Flash_Photography_%288053054%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![外场闪光摄影训练](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Germany_Squad_343rd_MPAD_practices_Flash_Photography_%288053054%29.jpg/1920px-Germany_Squad_343rd_MPAD_practices_Flash_Photography_%288053054%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2023，欧洲。U.S. Army Reserve photo by Spc. William Kuang；来源：维基共享资源，馆藏编号 File:Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg。陆军摄影兵练习外场闪光：灯头、引闪与被摄体的相对位置决定闪光曝光的成败，快门只控制环境光。
+
+闪光曝光不靠估计靠测量：入射式闪光测光表读的是被摄体接收到的闪光量，与距离和附件无关。外场训练与影室布光的核心都是同一件事——让光量可控、可复现。

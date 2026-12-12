@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/CompactFlash_Sec
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/ec/CompactFlash_SecureDigital_Adapter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![CF 转 SD 适配器](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/CompactFlash_SecureDigital_Adapter.jpg/1920px-CompactFlash_SecureDigital_Adapter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2009，跨地域。Afrank99；来源：维基共享资源，馆藏编号 File:CompactFlash SecureDigital Adapter.jpg。CompactFlash 转 SD 适配器：卡口规格的更替期，适配器是过渡期的桥。
+
+存储卡是消耗件也是瓶颈：速度决定连拍与视频上限，容量决定带多少帧出门。从 8MB CF 卡到 CFexpress，卡口规格更替期适配器是过渡的桥——但别把适配器当常态，它多一个故障点。

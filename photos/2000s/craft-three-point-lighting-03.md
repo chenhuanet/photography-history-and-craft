@@ -62,6 +62,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/8/8d/Example_portrait_with
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8d/Example_portrait_with_three-point_lighting%2C_by_James_Jeffrey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![三点布光人像样张](https://upload.wikimedia.org/wikipedia/commons/8/8d/Example_portrait_with_three-point_lighting%2C_by_James_Jeffrey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2007，跨地域。James Jeffrey；来源：维基共享资源，馆藏编号 File:Example portrait with three-point lighting, by James Jeffrey.jpg。三点布光的人像样张。原图说明记录了配置：300 瓦主光加 150 瓦轮廓光。
+
+三点布光：主光定调、辅光补暗、轮廓光分离背景。主光与辅光的光比决定反差，轮廓光把主体从背景里拎出来——这是人像布光的最小完整方案，从背面与正面两个视角看灯位关系一目了然。看三点布光先找三角：主光、辅光、轮廓光围着被摄体成三角——光比定反差，轮廓光定分离。

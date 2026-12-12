@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Photographer_wit
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/78/Photographer_with_Camera_and_Tripod_%2851832409816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![持相机与三脚架的摄影师](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Photographer_with_Camera_and_Tripod_%2851832409816%29.jpg/1920px-Photographer_with_Camera_and_Tripod_%2851832409816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2014，跨地域。ShenandoahNPS；来源：维基共享资源，馆藏编号 File:Photographer with Camera and Tripod (51832409816).jpg。携带相机与三脚架的摄影师：支撑系统的另一面是背负——重量、展开速度与地形适应性同样重要。
+
+三脚架是长曝光与延时的地基：云台阻尼决定微调精度，中轴锁定决定稳定性。携带相机与三脚架的摄影师，背的是整套支撑系统——支撑不稳，曝光再长也白搭。看三脚架先查锁定：云台阻尼、中轴锁定、脚管角度——支撑不稳，长曝光就是模糊曝光。

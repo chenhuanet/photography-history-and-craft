@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/2/2d/Fine_Art_Print_1-3_%E
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/2d/Fine_Art_Print_1-3_%E2%80%94_Light_and_Relic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![限量艺术微喷 1/3](https://upload.wikimedia.org/wikipedia/commons/2/2d/Fine_Art_Print_1-3_%E2%80%94_Light_and_Relic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2025，欧洲。SebastianBlumeArt；来源：维基共享资源，馆藏编号 File:Fine Art Print 1-3 — Light and Relic.jpg。概念艺术项目《光与遗物》的限量微喷：编号 1/3 的手写标记——版次、编号与签名，收藏品身份的三件套。
+
+限量版画的意义在编号与签名：1/3 的手写标记承诺了稀缺性与作者责任。版数一旦卖完就不再加印，编号是藏品的身份，也是作者对作品流通的控制。数字微喷时代，限量靠的是承诺而非物理限制。

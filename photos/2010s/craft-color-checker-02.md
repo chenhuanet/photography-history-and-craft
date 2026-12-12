@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/X-Rite_ColorChec
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/19/X-Rite_ColorChecker_Passport_%28detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![ColorChecker Passport 细部](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/X-Rite_ColorChecker_Passport_%28detail%29.jpg/1920px-X-Rite_ColorChecker_Passport_%28detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2013，跨地域。Wolfgang Lonien from Moerfelden-Walldorf, Germany；来源：维基共享资源，馆藏编号 File:X-Rite ColorChecker Passport (detail).jpg。ColorChecker Passport 的细部实拍：色块排列与灰阶过渡，肉眼判色之前先让色卡说话。
+
+ColorChecker 色卡是色彩还原的物理基准：二十四块标准色块覆盖常见肤色与材质，拍一张、在软件里取样，白平衡与色彩曲线就有了锚点。没有基准的“准确”只是感觉，有了基准的偏差才能被量化修正。

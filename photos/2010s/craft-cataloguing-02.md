@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Namaka_-_Contact
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Namaka_-_Contact_sheet_art_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![艺术摄影接触印相](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Namaka_-_Contact_sheet_art_photography.jpg/1920px-Namaka_-_Contact_sheet_art_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2018，跨地域。Alexandre Dulaunoy；来源：维基共享资源，馆藏编号 File:Namaka - Contact sheet art photography.jpg。当代艺术摄影的接触印相页：一版多帧的排布方便比较取舍，编目时记录版次与状态，数码时代依然沿用这套逻辑。
+
+接触印相是底片的“目录页”：一版多帧缩略排成网格，候选与废弃一目了然。编目的纪律体现在编号与排序上——机构藏品的接触印相册按序装订、编页归档，找帧靠编号不靠记忆。

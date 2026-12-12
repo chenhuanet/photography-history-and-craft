@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/4/43/55mm_Tiffen_Polarizin
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/43/55mm_Tiffen_Polarizing_filter_%286979503930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![Tiffen 55mm 偏振镜](https://upload.wikimedia.org/wikipedia/commons/4/43/55mm_Tiffen_Polarizing_filter_%286979503930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2012，跨地域。teresatrimm from Olympia, USA；来源：维基共享资源，馆藏编号 File:55mm Tiffen Polarizing filter (6979503930).jpg。Tiffen 55mm 圆偏振镜：压反光、提饱和度、穿透大气，转一圈看变化是它的标准用法。
+
+ND 减光镜让长时间曝光成为可能：六秒 ND400 把水面拉成雾，白天也能慢门。偏振镜压反光、提饱和度，旋转前框找到最强效果——但会损失一到两档光，且天空与水面效果不均。

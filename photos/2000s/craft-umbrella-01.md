@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/c/cd/Photographic_studio_s
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/cd/Photographic_studio_setup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![伞灯影室设置](https://upload.wikimedia.org/wikipedia/commons/c/cd/Photographic_studio_setup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2008，欧洲。Aunt Owwee；来源：维基共享资源，馆藏编号 File:Photographic studio setup.jpg。影室布光设置实拍：主光经深色伞以 45° 打向被摄体，辅光用柔光箱，另加轮廓光。伞作为控光修饰器的典型示例。
+
+伞灯：主光经深色伞以 45° 打向被摄体，辅光用柔光箱，另加轮廓光。伞作为控光修饰器的典型——比柔光箱便宜、比裸灯柔和，外拍影室的性价比之选。看伞灯先算角度：45° 主光定调、柔光箱辅光补暗、轮廓光分离——伞比柔光箱便宜，效果接近，外拍首选。

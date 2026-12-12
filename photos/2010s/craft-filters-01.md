@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Wu_Kai_Sha_Seren
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/46/Wu_Kai_Sha_Serenity_%286-sec_ND400_LE%29_-_SML.20130416.6D.00721.SQ_%288653839299%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![ND400 六秒长曝](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Wu_Kai_Sha_Serenity_%286-sec_ND400_LE%29_-_SML.20130416.6D.00721.SQ_%288653839299%29.jpg/1920px-Wu_Kai_Sha_Serenity_%286-sec_ND400_LE%29_-_SML.20130416.6D.00721.SQ_%288653839299%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2013，东亚。See-ming Lee from Hong Kong SAR, China；来源：维基共享资源，馆藏编号 File:Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (8653839299).jpg。ND400 减 13 档镜下的六秒长曝：白昼海面拉成雾状，滤镜是白昼长曝的门票。
+
+ND 减光镜让长时间曝光成为可能：六秒 ND400 把水面拉成雾，白天也能慢门。偏振镜压反光、提饱和度，旋转前框找到最强效果——但会损失一到两档光，且天空与水面效果不均。

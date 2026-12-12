@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/a/ad/Photography_Studio_wi
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/ad/Photography_Studio_with_Lights%2C_Barn_Doors_%2816805857923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![带束光筒的影室灯](https://upload.wikimedia.org/wikipedia/commons/a/ad/Photography_Studio_with_Lights%2C_Barn_Doors_%2816805857923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2008，跨地域。Tony Webster from Minneapolis, Minnesota, United States；来源：维基共享资源，馆藏编号 File:Photography Studio with Lights, Barn Doors (16805857923).jpg。装束光筒的影室灯组：束光筒收出硬光斑，影室布光从控制光的边界开始。
+
+影室灯光设备：灯架、引闪、柔光箱、反光罩各就各位。器材的完好与归位是布光效率的前提——灯架不锁紧、引闪不配对，再好的光位也摆不出来。看影室设备先查完好的归位：灯架锁紧、引闪配对、附件齐全——布光效率藏在器材纪律里。

@@ -63,6 +63,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Niagara_Falls_by
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/55/Niagara_Falls_by_Underwood_and_Underwood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![尼亚加拉瀑布立体照片](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Niagara_Falls_by_Underwood_and_Underwood.jpg/1920px-Niagara_Falls_by_Underwood_and_Underwood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1903，北美。Underwood & Underwood；来源：维基共享资源，馆藏编号 File:Niagara Falls by Underwood and Underwood.jpg。Underwood & Underwood 1903 年出版的尼亚加拉瀑布立体照片。Underwood 是当时最大的立体照片公司，把美国风景卖向全世界的客厅。
+
+立体照片（stereograph）：从略微不同的角度拍摄的两张照片，经立体镜观看融合成有深度的影像。19 世纪最流行的居家观图设备——玻璃负片立体蛋白照片，是那个年代的“3D 电影”。看立体照片先想立体镜：两张略不同的照片经双镜融合成有深度的影像——19 世纪的 3D 不靠眼镜靠大脑。

@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Woman_adjusting_
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d2/Woman_adjusting_camera_settings_while_seated_in_a_cozy_indoor_space_during_a_photography_session.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![室内调整相机设置](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Woman_adjusting_camera_settings_while_seated_in_a_cozy_indoor_space_during_a_photography_session.jpg/1920px-Woman_adjusting_camera_settings_while_seated_in_a_cozy_indoor_space_during_a_photography_session.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2023，跨地域。Shixart1985；来源：维基共享资源，馆藏编号 File:Woman adjusting camera settings while seated in a cozy indoor space during a photography session.jpg。拍摄间隙坐着调整相机参数：确认曝光补偿、感光度与白平衡设置，是避免“回来才发现废片”的关键一步。
+
+拍摄前检查相机是最被低估的习惯：电量、存储卡、日期、白平衡、模式转盘——每项一秒钟，省下的是整趟白拍。常见错误不是技术难度高，而是根本没检查。

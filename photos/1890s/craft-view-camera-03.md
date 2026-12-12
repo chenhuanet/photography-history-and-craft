@@ -63,6 +63,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Luigi_nono%2C_co
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a6/Luigi_nono%2C_contadinella_%28studio_per_il_funerale_di_un_bambino%29%2C_1895-97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![Luigi Nono 农女工作室肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Luigi_nono%2C_contadinella_%28studio_per_il_funerale_di_un_bambino%29%2C_1895-97.jpg/1920px-Luigi_nono%2C_contadinella_%28studio_per_il_funerale_di_un_bambino%29%2C_1895-97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1895，欧洲。Luigi Nono；来源：维基共享资源，馆藏编号 File:Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg。意大利摄影师 Luigi Nono 的工作室研究肖像：年轻农女，1895–1899 年间。为葬礼壁画做的习作。
+
+座机相机（view camera）：皮腔、毛玻璃对焦、干版或湿版。1890 年代的市场摄影师工作照是野外作业的形态——座机加三脚架，慢节奏、大画幅、每一张都是工程。

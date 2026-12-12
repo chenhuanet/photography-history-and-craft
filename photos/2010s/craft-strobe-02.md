@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Photo_studio_equ
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/40/Photo_studio_equipment_-_flash_and_reflectors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![影室闪光灯与反光罩](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Photo_studio_equipment_-_flash_and_reflectors.jpg/1920px-Photo_studio_equipment_-_flash_and_reflectors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2019，跨地域。Dmitry Makeev；来源：维基共享资源，馆藏编号 File:Photo studio equipment - flash and reflectors.jpg。影室里的闪光灯头与金属反光罩：裸灯加标准罩是影室闪光最基础的打法，光线硬、方向性强。
+
+影室闪光（strobe）：瞬间放电的光，凝固运动。裸灯加标准罩是影室闪光最基础的形态，造型灯让你提前看到光效——闪光的色温稳定、亮度可控，是影室的标准光源。

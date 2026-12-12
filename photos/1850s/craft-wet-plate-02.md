@@ -63,6 +63,10 @@ image: https://openaccess-cdn.clevelandart.org/1992.236/1992.236_web.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1992.236/1992.236_full.tif
 ---
 
+
 ![卢克索 fallen statue（1857）](https://openaccess-cdn.clevelandart.org/1992.236/1992.236_web.jpg)
 
+
 1857，西亚·北非。Francis Frith (British, 1822–1898); William Mackenzie；来源：克利夫兰艺术博物馆，馆藏编号 1992.236。埃及卢克索拉美西姆寝庙的倒伏巨像，1857 年，湿版负片蛋白照片，克利夫兰艺术博物馆藏。
+
+湿版火棉胶（wet plate collodion）：1850–1900 年代的主流工艺。从浇版、曝光到显影全程在版干涸前完成（约十分钟），所以叫“湿版”。玻璃干版是湿版的改进版，但影调与表面特征仍带湿版的痕迹——现代复刻是对那个年代质感的致敬。

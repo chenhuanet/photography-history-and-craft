@@ -63,6 +63,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/4/49/Market_photographer%2
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/49/Market_photographer%2C_1890s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![1890 年代市场摄影师](https://upload.wikimedia.org/wikipedia/commons/4/49/Market_photographer%2C_1890s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 1890，欧洲。Unknown author Unknown author；来源：维基共享资源，馆藏编号 File:Market photographer, 1890s.jpg。1890 年代的市场摄影师工作照：座机相机与三脚架的野外作业方式。
+
+座机相机（view camera）：皮腔、毛玻璃对焦、干版或湿版。1890 年代的市场摄影师工作照是野外作业的形态——座机加三脚架，慢节奏、大画幅、每一张都是工程。

@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Tripod_with_Came
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/15/Tripod_with_Camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![相机与三脚架](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Tripod_with_Camera.jpg/1920px-Tripod_with_Camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2018，跨地域。Bert_Niehaus；来源：维基共享资源，馆藏编号 File:Tripod with Camera.jpg。相机架在三脚架上：长曝光与延时的地基，云台阻尼与中轴锁定决定构图的精度。
+
+三脚架是长曝光与延时的地基：云台阻尼决定微调精度，中轴锁定决定稳定性。携带相机与三脚架的摄影师，背的是整套支撑系统——支撑不稳，曝光再长也白搭。看三脚架先查锁定：云台阻尼、中轴锁定、脚管角度——支撑不稳，长曝光就是模糊曝光。

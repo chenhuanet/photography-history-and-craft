@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/f/f5/Photo_studio_flash.jp
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f5/Photo_studio_flash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![方形柔光箱影室灯](https://upload.wikimedia.org/wikipedia/commons/f/f5/Photo_studio_flash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2019，跨地域。Dmitry Makeev；来源：维基共享资源，馆藏编号 File:Photo studio flash.jpg。方形柔光箱（squarebox）与影室灯头。方形出光面比圆形更易在眼中形成方形眼神光。
+
+柔光箱把闪光的硬光变成大面积柔光：光源面积越大，阴影越软。圆形出光面在眼中形成圆形眼神光，方形（squarebox）形成方形眼神光——柔光箱是影室人像最常用的修饰方式。看柔光箱先看出光面形状：圆形眼神光圆、方形眼神光方——光的面貌写在被摄者的眼睛里。

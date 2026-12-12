@@ -63,6 +63,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/3/37/Dowager_Empress_Maria
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/37/Dowager_Empress_Maria_Fyodorovna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![Maria Fyodorovna 皇太后肖像](https://upload.wikimedia.org/wikipedia/commons/3/37/Dowager_Empress_Maria_Fyodorovna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 1898，欧洲。A. Pasetti, St. Petersburg；来源：维基共享资源，馆藏编号 File:Dowager Empress Maria Fyodorovna.jpg。俄罗斯摄政皇太后 Maria Fyodorovna 肖像，圣彼得堡 A. Pasetti 约 1898 年拍。宫廷肖像同样受柔边晕影风尚影响。
+
+晕影（vignetting）：画面边缘自然变暗。19 世纪肖像的柔边晕影是镜头与工艺的特性，也是审美选择——把视线引向中心。圣卡洛斯 Apache 女性、林肯的 CDV 肖像，柔边让面孔成为唯一清晰的存在。

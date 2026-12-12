@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Studio_Lighting_
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/33/Studio_Lighting_Equipment_WMDE_IMG_3227_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![影室灯光设备（WMDE）](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Studio_Lighting_Equipment_WMDE_IMG_3227_edit.jpg/1920px-Studio_Lighting_Equipment_WMDE_IMG_3227_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2012，跨地域。Christoph Braun；来源：维基共享资源，馆藏编号 File:Studio Lighting Equipment WMDE IMG 3227 edit.jpg。影室灯光设备实拍：灯架、引闪与附件各就各位，器材的完整性决定布光的自由度。
+
+影室灯光设备：灯架、引闪、柔光箱、反光罩各就各位。器材的完好与归位是布光效率的前提——灯架不锁紧、引闪不配对，再好的光位也摆不出来。看影室设备先查完好的归位：灯架锁紧、引闪配对、附件齐全——布光效率藏在器材纪律里。

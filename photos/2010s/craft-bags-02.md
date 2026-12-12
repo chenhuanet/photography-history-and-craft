@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Camera_FKD_13x30
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0e/Camera_FKD_13x30._Bag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![相机内胆包](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Camera_FKD_13x30._Bag.jpg/1920px-Camera_FKD_13x30._Bag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2019，跨地域。Dmitry Makeev；来源：维基共享资源，馆藏编号 File:Camera FKD 13x30. Bag.jpg。相机内胆包（FKD 13x30）：软包中包，把机身与镜头分隔缓冲，大包里的秩序靠它维持。
+
+摄影包的背负系统决定一天拍摄的手感：重心贴背、取放顺手、隔层缓冲。双机双镜加灯加电脑的重量全压在肩带上，好的分配让重量落在胯而不是肩。内胆包是包中之包，把机身与镜头分隔缓冲，大包里的秩序靠它维持。

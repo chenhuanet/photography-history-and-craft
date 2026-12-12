@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/The_Photographer
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/c4/The_Photographers_Backpack_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![摄影师背包](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/The_Photographers_Backpack_%28Unsplash%29.jpg/1920px-The_Photographers_Backpack_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2017，跨地域。Alexander Andrews alex_andrews；来源：维基共享资源，馆藏编号 File:The Photographers Backpack (Unsplash).jpg。摄影师背包：双机双镜加灯加电脑的家，背负系统的重心与取放顺序，决定一天拍摄的手感。
+
+摄影包的背负系统决定一天拍摄的手感：重心贴背、取放顺手、隔层缓冲。双机双镜加灯加电脑的重量全压在肩带上，好的分配让重量落在胯而不是肩。内胆包是包中之包，把机身与镜头分隔缓冲，大包里的秩序靠它维持。

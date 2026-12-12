@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/036_Milky_Way_du
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/2f/036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![湖上的银河倒影](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg/1920px-036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2022，欧洲。Giles Laurent；来源：维基共享资源，馆藏编号 File:036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg。厄希嫩湖上空的英仙座流星雨银河：长曝光把星光与湖面倒影一起收下——夜景长曝的满分答卷。
+
+夜景长曝练习：高感光度+大光圈+星空跟踪是银河摄影的三件套；光绘是慢门里的主动用光——旧弹药库的光绘把建筑与光轨叠在一起。湖上的银河倒影多一层水面反射，曝光要兼顾星点与倒影。

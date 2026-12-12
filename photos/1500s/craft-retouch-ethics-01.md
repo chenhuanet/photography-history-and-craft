@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![C2RMF 修复版蒙娜丽莎](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1920px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1503，欧洲。Leonardo da Vinci；来源：维基共享资源，馆藏编号 File:Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg。法国修复中心（C2RMF）藏的修复版蒙娜丽莎影像：修版与改画从古典时代就难分彼此，伦理讨论古已有之。
+
+修版与改画从古典时代就难分彼此：C2RMF 的修复版蒙娜丽莎、菲茨杰拉德肖像的修复版，都在问同一个问题——修复与篡改的边界在哪。伦理讨论古已有之，技术只是让边界更模糊。

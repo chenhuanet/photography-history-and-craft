@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/e/e6/Frame_styles_at_Alacr
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e6/Frame_styles_at_Alacrity_Frame_%2834945184885%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![画框工坊的框样墙](https://upload.wikimedia.org/wikipedia/commons/e/e6/Frame_styles_at_Alacrity_Frame_%2834945184885%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2017，北美。Henry Bellagnome from Troy, New York, United States；来源：维基共享资源，馆藏编号 File:Frame styles at Alacrity Frame (34945184885).jpg。奥尔巴尼的画框工坊：各种样式、颜色与形状的框样摆满工作台——选框像选纸，先看清所有选项再定。
+
+画框是作品的最后一层包装：卡纸窗口压住画边，纸面与作品之间留呼吸的空间。框样墙是装裱工坊的陈列逻辑——不同材质与颜色的框条对应不同作品气质，装裱不是附属品，是作品与观众之间的第一层对话。

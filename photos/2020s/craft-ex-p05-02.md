@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/D%C3%BClmen%2C_K
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/54/D%C3%BClmen%2C_Kirchspiel%2C_Sondermunitionslager_D%C3%BClmen-Visbeck%2C_Light_painting_--_2024_--_5913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![旧弹药库的光绘](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/D%C3%BClmen%2C_Kirchspiel%2C_Sondermunitionslager_D%C3%BClmen-Visbeck%2C_Light_painting_--_2024_--_5913.jpg/1920px-D%C3%BClmen%2C_Kirchspiel%2C_Sondermunitionslager_D%C3%BClmen-Visbeck%2C_Light_painting_--_2024_--_5913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2024，欧洲。Dietmar Rabich；来源：维基共享资源，馆藏编号 File:Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light painting -- 2024 -- 5913.jpg。杜尔门旧弹药库的光绘作业：光源就是画笔，长时间曝光就是画布——夜景长曝的实验形态。
+
+夜景长曝练习：高感光度+大光圈+星空跟踪是银河摄影的三件套；光绘是慢门里的主动用光——旧弹药库的光绘把建筑与光轨叠在一起。湖上的银河倒影多一层水面反射，曝光要兼顾星点与倒影。

@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Crossing_In_Cent
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4a/Crossing_In_Central_San_Francisco_%2884006163%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![旧金山过街](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Crossing_In_Central_San_Francisco_%2884006163%29.jpeg/1920px-Crossing_In_Central_San_Francisco_%2884006163%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2014，北美。Oliver Propst；来源：维基共享资源，馆藏编号 File:Crossing In Central San Francisco (84006163).jpeg。旧金山的过街瞬间：伞、影子与行人擦肩——关系在错身的半秒里发生。
+
+街头时机练习：斑马线上的伞、影子与行人擦肩——关系在错身的半秒。街头摄影的核心是预判：在关系发生之前站好位，等它走进框里。看街头照片先找决定性的半秒：伞张开的一瞬、两人擦肩的一瞬——早一秒晚一秒，关系就不成立。

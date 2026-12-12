@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Working_on_a_pla
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/51/Working_on_a_planning_session_with_stationery_items%2C_notebook%2C_and_colorful_pencils_on_a_wooden_desk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![计划会桌面](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Working_on_a_planning_session_with_stationery_items%2C_notebook%2C_and_colorful_pencils_on_a_wooden_desk.jpg/1920px-Working_on_a_planning_session_with_stationery_items%2C_notebook%2C_and_colorful_pencils_on_a_wooden_desk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2019，跨地域。Shixart1985；来源：维基共享资源，馆藏编号 File:Working on a planning session with stationery items, notebook, and colorful pencils on a wooden desk.jpg。一场计划会的桌面：笔记本、便签与彩笔——拍摄计划写在这一页纸上，也能交给别人执行。
+
+拍摄计划练习：计划会桌面是拍摄计划的前身——拍什么、怎么拍、按什么顺序，开拍前写在纸上。手绘故事板是拍摄清单的视觉版。

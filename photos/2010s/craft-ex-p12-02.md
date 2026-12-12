@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Still_life_-_var
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b7/Still_life_-_various_objects_on_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![桌面静物](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Still_life_-_various_objects_on_table.jpg/1920px-Still_life_-_various_objects_on_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2015，跨地域。Ruth Hartnup from Vancouver, Canada；来源：维基共享资源，馆藏编号 File:Still life - various objects on table.jpg。桌面上的杂物静物：一件主件、几件配角、一块板——单灯布光的最低成本配置。
+
+静物布光练习：单灯侧上、反光板补暗是静物最小布光；水晶碗的透明与反光、桌面杂物的主次关系，都是布光要回答的问题。一件主件、若干陪衬、一处留白。看静物布光先分主次：一件主件最亮、陪衬次之、留白透气——三档亮度排好，画面才有秩序。

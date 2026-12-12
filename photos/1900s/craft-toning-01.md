@@ -63,6 +63,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/A_Jicarilla_Man%
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f6/A_Jicarilla_Man%2C_1904%2C_Edward_S._Curtis_%28sepia_restored%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![Jicarilla 男子棕调肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/A_Jicarilla_Man%2C_1904%2C_Edward_S._Curtis_%28sepia_restored%29.jpg/1920px-A_Jicarilla_Man%2C_1904%2C_Edward_S._Curtis_%28sepia_restored%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1904，北美。Edward S. Curtis；来源：维基共享资源，馆藏编号 File:A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg。Edward S. Curtis 1904 年拍摄的 Jicarilla 男子肖像，棕调（sepia）修复版。棕调是照片印相最普遍的调色工艺，既延缓慢化又改变气质。
+
+调色（toning）：把银影转化成更耐久的色调——棕调（sepia）、蓝调、硒调。调色不只为了美观，还为了档案保存：硒调银盐照片的耐光年限翻倍。卡尔雅 1876 年为雨果拍的肖像，棕调气质是那个年代的签名。

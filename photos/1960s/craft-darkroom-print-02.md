@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/a/a1/Photographic_darkroom
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a1/Photographic_darkroom%2C_probably_Geoff_Charles%27s_darkroom%2C_Bangor_%281532104%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![班戈的摄影暗房](https://upload.wikimedia.org/wikipedia/commons/a/a1/Photographic_darkroom%2C_probably_Geoff_Charles%27s_darkroom%2C_Bangor_%281532104%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 1969，欧洲。Geoff Charles；来源：维基共享资源，馆藏编号 File:Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg。1996年地质学家 Geoff Charles 在班戈的暗房：放大机、显影盘与安全灯各司其位——业余暗房的标准配置，照片的影调在这里定型。
+
+暗房是摄影的另一半：显影、停显、定影、水洗，每一步的温度与时间决定影调。从报纸照片到个人暗房，暗房既是技术也是仪式——照片在药水里慢慢浮现的过程，是数字时代稀缺的“等待”。

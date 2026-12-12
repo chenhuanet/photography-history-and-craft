@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Colorful_neon_st
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/dc/Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![新宿歌舞伎町霓虹](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg/1920px-Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2019，东亚。Basile Morin；来源：维基共享资源，馆藏编号 File:Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg。东京歌舞伎町的霓虹街景：夜间人工光源色温混杂，白平衡与色彩分离在夜景里最见功力。
+
+夜间人工光源色温复杂：霓虹的品红、钠灯的橙黄、LED 的冷白混在一条街上。白平衡怎么设都“不对”——夜间的色彩管理不是还原，是选择保留哪种光源的情绪。

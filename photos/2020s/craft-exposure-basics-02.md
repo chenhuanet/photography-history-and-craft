@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Fujifilm_X-E4_to
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/00/Fujifilm_X-E4_top_dial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![富士 X-E4 顶部拨盘](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Fujifilm_X-E4_top_dial.jpg/1920px-Fujifilm_X-E4_top_dial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2021，东亚。金琛玮；来源：维基共享资源，馆藏编号 File:Fujifilm X-E4 top dial.jpg。富士 X-E4 顶部拨盘：快门速度与曝光补偿直接用拨盘控制，是理解“先定哪一项”的直观教具。
+
+曝光三角：快门、光圈、感光度三者联动，动一个角另外两个替你付账。机身顶盖的转盘布局就是这三要素的物理映射——熟悉布局，等于把曝光逻辑长在手上。看机身顶盖先找三要素转盘：快门、光圈、曝光补偿各占一个位置——布局就是逻辑，摸熟了闭眼也能调。

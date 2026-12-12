@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Felsenegg_sunris
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e5/Felsenegg_sunrise_HDR_20200115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![Felsenegg 日出 HDR](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Felsenegg_sunrise_HDR_20200115.jpg/1920px-Felsenegg_sunrise_HDR_20200115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2020，欧洲。Daniel Kraft；来源：维基共享资源，馆藏编号 File:Felsenegg sunrise HDR 20200115.jpg。瑞士 Felsenegg 日出 HDR：单帧拍不全的日出光比，用包围曝光序列合成后天空与地面细节兼得。
+
+高动态范围合成：单帧拍不全的光比，用包围曝光序列合成。天空与地面同时压住，高光与阴影都保留细节——城市题材与日出日落的常用做法，但要小心光晕与噪点放大。看 HDR 先查光晕：天空与地面交界处的亮边是合成的破绽——好的 HDR 让光比消失得无痕。

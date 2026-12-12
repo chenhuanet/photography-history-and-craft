@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/X-rite_ColorChec
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/69/X-rite_ColorChecker_Passport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![X-Rite ColorChecker Passport](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/X-rite_ColorChecker_Passport.jpg/1920px-X-rite_ColorChecker_Passport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2014，跨地域。MrDerrik；来源：维基共享资源，馆藏编号 File:X-rite ColorChecker Passport.jpg。X-Rite ColorChecker Passport 实拍：灰阶与标准色块是白平衡的物理基准，对着它定义“白”，其他颜色才不会偏。
+
+白平衡是色彩还原的基准：灰阶与标准色块是物理参照。没有基准的白平衡只是“看起来不蓝”，有了基准才能量化偏色并修正——色卡是白平衡的物理锚点。

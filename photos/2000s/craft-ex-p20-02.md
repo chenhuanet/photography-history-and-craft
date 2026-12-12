@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/0/0c/Negative_Positive-Pic
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0c/Negative_Positive-Picture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![负片与正片对照](https://upload.wikimedia.org/wikipedia/commons/0/0c/Negative_Positive-Picture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2006，跨地域。No machine-readable author provided. Lozère assumed (based on copyright claims).；来源：维基共享资源，馆藏编号 File:Negative Positive-Picture.jpg。负片与正片的并排对照：扫描的输出端就是对照表的右边——黑白场定了，右边才成立。
+
+底片扫描练习：彩色负片的橙色系片基包裹银影，扫描的第一课是把负像读回正像。负片与正片对照让你理解扫描的反转逻辑——橙色片基是彩色负片的身份证。看负片先认橙色片基：彩色负片的橙色是片基颜色不是影像颜色，扫描反转后才会还原真色——负像读正像是扫描的第一课。

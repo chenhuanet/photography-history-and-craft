@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Camera_technicia
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4d/Camera_technician.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![相机技师](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Camera_technician.jpg/1920px-Camera_technician.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2024，跨地域。Amuzujoe；来源：维基共享资源，馆藏编号 File:Camera technician.jpg。工作台上的相机技师：快门组与反光板箱是消耗件，定期保养把故障挡在拍摄之前。
+
+相机是机械设备：快门组与反光板箱是消耗件，定期保养把故障挡在拍摄之前。技师的工作台是摄影行业的另一半——让每一台在役设备多活几年。看技师工作台先找消耗件：快门组、反光板箱、密封圈——保养就是把更换频率高的零件挡在故障之前。

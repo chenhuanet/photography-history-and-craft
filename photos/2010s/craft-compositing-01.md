@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Double_Exposure_
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7b/Double_Exposure_Splitzer_Taipei_Taiwan_Fujifi_%28165248943%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![双重曝光（Splitzer）](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Double_Exposure_Splitzer_Taipei_Taiwan_Fujifi_%28165248943%29.jpeg/1920px-Double_Exposure_Splitzer_Taipei_Taiwan_Fujifi_%28165248943%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2016，东亚。Toomore Chiang；来源：维基共享资源，馆藏编号 File:Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg。用 Splitzer 半遮幅在同张底片上两次曝光：台北街景的双重曝光实验，合成不是加滤镜，而是让两个现场共用一次显影。
+
+双重曝光与有意相机移动（ICM）是“一次曝光、多次记录”的两种玩法：前者用 Splitzer 半遮幅分次曝光，后者在慢门中移动相机把清晰主体与流动背景叠在一起。合成不是造假，是把时间压缩进一张照片。

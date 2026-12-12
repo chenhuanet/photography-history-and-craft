@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/b/bb/Acer_Aspire_One_Netbo
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/bb/Acer_Aspire_One_Netbook_first_impressions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![外拍现场的上网本](https://upload.wikimedia.org/wikipedia/commons/b/bb/Acer_Aspire_One_Netbook_first_impressions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2009，跨地域。Ryan McFarland；来源：维基共享资源，馆藏编号 File:Acer Aspire One Netbook first impressions.jpg。一台 Acer Aspire One 上网本：外拍现场的工作站——轻便、省电、能跑备份软件，现场三件套里最常被忽略的一件。
+
+外拍现场的工作流：上网本与高速存储卡是两个时代的备份节点。CFexpress 的高速让 RAW 连拍不卡顿，但现场备份的纪律不变——拍一张备一张，卡里不留原件。

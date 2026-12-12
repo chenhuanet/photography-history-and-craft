@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Star_trails_%28s
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7d/Star_trails_%28starstax%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![星轨堆栈（starstax）](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Star_trails_%28starstax%29.jpg/1920px-Star_trails_%28starstax%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2014，跨地域。A. Duro/ESO；来源：维基共享资源，馆藏编号 File:Star trails (starstax).jpg。星轨堆栈（starstax）：把多张夜空叠加成星轨图，延时摄影的极端形态——时间本身成了快门。
+
+延时摄影：把长时间压缩成短视频。星轨堆栈（starstax）是极端形态——多张夜空叠加成星轨图，时间本身成了快门。延时的核心是间隔一致与序列完整，断一帧就是一道闪。看延时先查序列完整：断一帧就是一道闪——间隔一致与序列完整，是延时的两条铁律。

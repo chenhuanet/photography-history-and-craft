@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Detailed_view_of
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/02/Detailed_view_of_a_camera_flash_trigger_held_in_hand_with_settings_displayed_on_screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![手持引闪器设置屏](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Detailed_view_of_a_camera_flash_trigger_held_in_hand_with_settings_displayed_on_screen.jpg/1920px-Detailed_view_of_a_camera_flash_trigger_held_in_hand_with_settings_displayed_on_screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2020，跨地域。Shixart1985；来源：维基共享资源，馆藏编号 File:Detailed view of a camera flash trigger held in hand with settings displayed on screen.jpg。手持引闪器的设置屏幕：参数屏与直方图同理，都是把“感觉”换成“读数”，曝光判断从此有据可依。
+
+直方图是曝光的客观读数：左端是阴影、右端是高光，山峰靠右说明曝光充分（在不过曝前提下）。机身屏幕上的直方图比回放图像更可靠——屏幕亮度会骗人，直方图不会。

@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/7/74/Canon_EOS-1D_X_body.J
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/74/Canon_EOS-1D_X_body.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![Canon EOS-1D X 机身](https://upload.wikimedia.org/wikipedia/commons/7/74/Canon_EOS-1D_X_body.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2013，跨地域。decltype；来源：维基共享资源，馆藏编号 File:Canon EOS-1D X body.JPG。佳能 EOS-1D X 专业机身：体育与新闻机的标杆，备份机身的经典答案——同卡口同操作，坏了换上不重新学。
+
+备份机身不是买更贵的，是买一模一样的：同卡口、同按键布局、同菜单逻辑，故障时换上不用重新学。体育与新闻机之所以常备双机，就是因为它把“换机成本”压到最低——操作肌肉记忆比参数更重要。

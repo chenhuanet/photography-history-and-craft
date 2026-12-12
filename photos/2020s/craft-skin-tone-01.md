@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kazakh_ethnic_po
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8b/Kazakh_ethnic_portrait_studio_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![哈萨克族影室肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kazakh_ethnic_portrait_studio_1.jpg/1920px-Kazakh_ethnic_portrait_studio_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2026，中亚。Aktanbay；来源：维基共享资源，馆藏编号 File:Kazakh ethnic portrait studio 1.jpg。影室里的哈萨克族肖像：柔光箱下的肤色还原，依赖白平衡基准与皮肤色块的准确判断。
+
+肤色还原依赖白平衡基准与皮肤色块的准确判断：柔光箱下的肤色最接近肉眼所见，色卡灰阶是参照。不同肤色的色相范围很宽，“正确肤色”不是某一个值，是一个合理的范围。看肤色先找基准：色卡灰阶与标准色块是参照，柔光箱下的肤色最接近肉眼——正确肤色是一个合理范围不是一个值。

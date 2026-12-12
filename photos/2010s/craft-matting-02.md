@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/0/0f/Lev_Matusovsky%E2%80%
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0f/Lev_Matusovsky%E2%80%99s_passe-partout_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![摄影师的卡纸装裱](https://upload.wikimedia.org/wikipedia/commons/0/0f/Lev_Matusovsky%E2%80%99s_passe-partout_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2013，欧洲。na；来源：维基共享资源，馆藏编号 File:Lev Matusovsky’s passe-partout (cropped).jpg。摄影师 Lev Matusovsky 的卡纸装裱作品：职业摄影师的成品展示方式——卡纸决定照片被观看的距离与姿态。
+
+卡纸装裱（passe-partout）：窗口压住画边，纸面与作品之间留呼吸空间。卡纸决定作品的“气质”——颜色、宽度、材质都在替作品说话。职业摄影师的成品展示方式，装裱是作品与观众的第一层对话。

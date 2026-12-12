@@ -62,6 +62,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/1/16/Zelda_Fitzgerald_%281
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/16/Zelda_Fitzgerald_%281923_Portrait%29_Retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![菲茨杰拉德肖像（修复版）](https://upload.wikimedia.org/wikipedia/commons/1/16/Zelda_Fitzgerald_%281923_Portrait%29_Retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 1923，北美。Alfred Cheney Johnston；来源：维基共享资源，馆藏编号 File:Zelda Fitzgerald (1923 Portrait) Retouched.jpg。1923 年塞尔达·菲茨杰拉德肖像的修复版：老照片修复是还原还是重写，边界由用途与告知决定。
+
+修版与改画从古典时代就难分彼此：C2RMF 的修复版蒙娜丽莎、菲茨杰拉德肖像的修复版，都在问同一个问题——修复与篡改的边界在哪。伦理讨论古已有之，技术只是让边界更模糊。

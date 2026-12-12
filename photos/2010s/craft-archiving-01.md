@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/General_view_of_
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/34/General_view_of_the_box_storage_area%2C_London_Museum_Stores.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![伦敦博物馆库房](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/General_view_of_the_box_storage_area%2C_London_Museum_Stores.jpg/1920px-General_view_of_the_box_storage_area%2C_London_Museum_Stores.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2011，欧洲。Maggie Jones；来源：维基共享资源，馆藏编号 File:General view of the box storage area, London Museum Stores.jpg。伦敦博物馆的藏品库房一景：成排的档案盒在受控环境里存放，照片等纸质载体的长期保存正是靠这样的空间与制度。
+
+档案保存的核心是环境与制度：温度湿度受控的库房、避光防尘的盒柜、可检索的编号体系，三者缺一都会让载体慢慢坏掉。照片等银盐载体还怕酸与残留硫，现代档案多用无酸盒与聚酯套。看库房照片先找成排的盒与标签——秩序本身就是保存的一部分。

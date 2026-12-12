@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/X-Rite_ColorChec
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/19/X-Rite_ColorChecker_Passport_%28detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![ColorChecker 试拍细部](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/X-Rite_ColorChecker_Passport_%28detail%29.jpg/1920px-X-Rite_ColorChecker_Passport_%28detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2013，跨地域。Wolfgang Lonien from Moerfelden-Walldorf, Germany；来源：维基共享资源，馆藏编号 File:X-Rite ColorChecker Passport (detail).jpg。ColorChecker 色卡试拍的细部，24 个色块的还原质量决定校色的可信度。
+
+sRGB 是屏幕色彩的最大公约数：绝大多数显示器与浏览器以 sRGB 为基准。Adobe RGB 色域更宽但兼容性差——没有广色域输出链路，sRGB 是最安全的工作空间。

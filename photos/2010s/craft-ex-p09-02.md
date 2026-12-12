@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/2/21/Jay_Rowden_creative_w
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/21/Jay_Rowden_creative_wedding_reportage_photography_London-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![伦敦婚礼纪实](https://upload.wikimedia.org/wikipedia/commons/2/21/Jay_Rowden_creative_wedding_reportage_photography_London-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2010，欧洲。Jayrowden；来源：维基共享资源，馆藏编号 File:Jay Rowden creative wedding reportage photography London-2.jpg。伦敦婚礼的纪实一瞥：仪式、人群与细节各就各位——一场小事的完整叙事，从入场到送别。
+
+纪实序列练习：一张纪实肖像背后是一条赶骡路，一场婚礼有仪式、人群与细节各一个层次。纪实不是单张，是序列——人物各有来处，场景各有节奏。看纪实序列先看人物来处：骡夫背后是赶骡路，婚礼背后是仪式流程——单张照片是点，序列才是线。

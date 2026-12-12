@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Gossen_Sixtar-75
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/11/Gossen_Sixtar-7593.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![Gossen Sixtar 入射式测光表](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Gossen_Sixtar-7593.jpg/1920px-Gossen_Sixtar-7593.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2020，跨地域。Raimond Spekking；来源：维基共享资源，馆藏编号 File:Gossen Sixtar-7593.jpg。高森 Sixtar 测光表，1960 年代经典型号，表身带入射光罩与反射式测光窗。
+
+点测光允许你对画面某一小块读数：1% 或 5% 的点测区域，让你对逆光下的人脸、舞台上的主角精确曝光。入射光罩与反射式测光窗并存的设计，是测光表的全能形态。看点测先想读哪块：1% 点测对人脸、5% 点测对场景——点测的精度来自你把光圈得多小。

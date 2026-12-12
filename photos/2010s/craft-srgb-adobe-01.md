@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nuancier_Pantone
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/dd/Nuancier_Pantone_2_%28Cut_out%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![潘通色卡裁切样本](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nuancier_Pantone_2_%28Cut_out%29.jpg/1920px-Nuancier_Pantone_2_%28Cut_out%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2015，跨地域。Unknown Unknown origial uploader: Céréales Killer derivative work: MagentaGreen；来源：维基共享资源，馆藏编号 File:Nuancier Pantone 2 (Cut out).jpg。潘通色卡裁切样本：色域比较的实体教具——同一片色彩，在不同空间里坐标不同、去向不同。
+
+潘通色卡裁切样本：专色系统的物理载体。sRGB 与 Adobe RGB 是设备色彩空间，潘通是油墨色彩空间——三者之间的翻译靠 ICC 与人工校色，没有automatic 的完美转换。

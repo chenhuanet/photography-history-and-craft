@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Carl_Zeiss_Jena_
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/57/Carl_Zeiss_Jena_Triotar_135_mm_fr_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![蔡司 Triotar 135mm 镜头](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Carl_Zeiss_Jena_Triotar_135_mm_fr_02.jpg/1920px-Carl_Zeiss_Jena_Triotar_135_mm_fr_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2022，欧洲。Alexey V. Kurochkin；来源：维基共享资源，馆藏编号 File:Carl Zeiss Jena Triotar 135 mm fr 02.jpg。卡尔·蔡司·延那 Triotar 135mm 中远摄镜头，东德时期的经典设计，三层结构校正至大光圈。
+
+长焦镜头压缩空间、夸张背景：同一距离，长焦把远处拉近、把前后景压扁。135mm、200mm 的人像长焦与体育长焦，核心都是“隔离”——把主体从杂乱背景里拎出来。看长焦样张先找压缩感：远处山体像贴在背景上——长焦把空间压扁，这是它隔离主体的副作用也是魅力。

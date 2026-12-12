@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/War_Eagle_Bridge
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a6/War_Eagle_Bridge_in_silhouette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![War Eagle 桥剪影](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/War_Eagle_Bridge_in_silhouette.jpg/1920px-War_Eagle_Bridge_in_silhouette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2007，北美。Alejandro Forero Cuervo from Zurich, Switzerland；来源：维基共享资源，馆藏编号 File:War Eagle Bridge in silhouette.jpg。晨雾中的桥梁剪影：测光对亮部还是暗部，决定剪影还是细节，高反差场景的曝光决策从这里开始。
+
+强逆光把人物与建筑压成纯黑轮廓，剪影是极端的影调简化：去掉细节，只留形状。晨雾中的桥梁剪影同理——雾是天然柔光罩，黑白把层次让给轮廓。

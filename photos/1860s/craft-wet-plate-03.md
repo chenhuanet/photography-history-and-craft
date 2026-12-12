@@ -63,6 +63,10 @@ image: https://openaccess-cdn.clevelandart.org/1995.78/1995.78_web.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1995.78/1995.78_full.tif
 ---
 
+
 ![优胜美地 Cathedral Rocks（1864）](https://openaccess-cdn.clevelandart.org/1995.78/1995.78_web.jpg)
 
+
 1864，北美。Charles Leander Weed (American, 1824–1903)；来源：克利夫兰艺术博物馆，馆藏编号 1995.78。优胜美地 Cathedral Rocks 与水中倒影，1864 年，湿版负片蛋白照片，克利夫兰艺术博物馆藏。
+
+湿版火棉胶（wet plate collodion）：1850–1900 年代的主流工艺。从浇版、曝光到显影全程在版干涸前完成（约十分钟），所以叫“湿版”。玻璃干版是湿版的改进版，但影调与表面特征仍带湿版的痕迹——现代复刻是对那个年代质感的致敬。

@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Three_point_ligh
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/ab/Three_point_lighting_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![三点布光设置（背面视角）](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Three_point_lighting_back.jpg/1920px-Three_point_lighting_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2020，跨地域。SweetCanadianMullet；来源：维基共享资源，馆藏编号 File:Three point lighting back.jpg。三点布光设置的背面视角：主光、辅光、轮廓光的位置关系一目了然。
+
+三点布光：主光定调、辅光补暗、轮廓光分离背景。主光与辅光的光比决定反差，轮廓光把主体从背景里拎出来——这是人像布光的最小完整方案，从背面与正面两个视角看灯位关系一目了然。看三点布光先找三角：主光、辅光、轮廓光围着被摄体成三角——光比定反差，轮廓光定分离。

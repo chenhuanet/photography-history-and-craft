@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/LFP_Color_Manage
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6f/LFP_Color_Management_Charts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![喷墨介质色彩管理色标](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/LFP_Color_Management_Charts.jpg/1920px-LFP_Color_Management_Charts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2014，跨地域。Smokeonthewater；来源：维基共享资源，馆藏编号 File:LFP Color Management Charts.jpg。喷墨输出的色彩管理色标组：纺织、陶瓷、纸张、转印膜各一份色标——同一段程序，不同介质各要一份剖面。
+
+色彩管理链路：相机、显示器、打印机各有色彩特性文件（ICC），链路验证靠标准色块。IT8 校准目标片与喷墨介质色标组，是让“所见即所得”成为可能的基础设施——没有校准，色彩只是运气。

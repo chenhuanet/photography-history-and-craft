@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Traffic_light_tr
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f6/Traffic_light_trails_in_LA_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![洛杉矶车灯轨迹](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Traffic_light_trails_in_LA_%28Unsplash%29.jpg/1920px-Traffic_light_trails_in_LA_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2016，北美。Kyle Murfin kwmurf；来源：维基共享资源，馆藏编号 File:Traffic light trails in LA (Unsplash).jpg。洛杉矶夜间的车灯轨迹：秒级快门把车流写成光的书法——静止的路面是骨骼，光带是笔迹。
+
+慢门运动练习：秒级快门把运动拉成光带，车架结构仍然清晰——运动与轨迹同框。夜骑者与洛杉矶车灯轨迹是两种形态：前者主体清晰背景成带，后者全画面成光的书法。看慢门样张先分两层：车架结构是凝固的点，光带是流动的线——点线同框，慢门才算拍对了。

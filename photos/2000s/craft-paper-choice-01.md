@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/d/d7/Fotopapier-orwo.jpg?u
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d7/Fotopapier-orwo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![ORWO 相纸包装](https://upload.wikimedia.org/wikipedia/commons/d/d7/Fotopapier-orwo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2006，欧洲。No machine-readable author provided. Marcela assumed (based on copyright claims).；来源：维基共享资源，馆藏编号 File:Fotopapier-orwo.jpg。ORWO 相纸包装：东德老厂的相纸产品线——相纸的选择从包装上的品牌、面名与克重开始。
+
+相纸是输出的最后一环：光面、亚光、绒面、纤维基，各自不同的反差与质感。ORWO 与依尔福的样张册是暗房的选择依据——同一段影像，换一种纸就是换一种气质。

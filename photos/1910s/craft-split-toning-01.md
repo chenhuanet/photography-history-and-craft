@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/George_Washingto
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d0/George_Washington_Carver_c1910_-_Restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![乔治·华盛顿·卡普弗（约1910）](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/George_Washington_Carver_c1910_-_Restoration.jpg/1920px-George_Washington_Carver_c1910_-_Restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1910，北美。Adam Cuerden；来源：维基共享资源，馆藏编号 File:George Washington Carver c1910 - Restoration.jpg。卡弗肖像的棕调修复版：暗部偏冷、亮部偏暖的双色调处理，是分离调色在历史影像上的直观样例。
+
+分离调色（split-toning）：暗部与亮部用不同色调——暗部偏冷、亮部偏暖，或反过来。棕调是银盐照片的经典气质，卡弗肖像的棕调修复版、卡尔雅为雨果拍的肖像，都在说同一件事：色调是情绪，不是装饰。

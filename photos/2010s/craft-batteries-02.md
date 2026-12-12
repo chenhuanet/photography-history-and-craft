@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/a/a7/Nikon_D700_with_AF-S_
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a7/Nikon_D700_with_AF-S_Nikkor_85mm_F1.4G_lens%2C_Lens_hood_and_Battery_grip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![尼康 D700 电池手柄](https://upload.wikimedia.org/wikipedia/commons/a/a7/Nikon_D700_with_AF-S_Nikkor_85mm_F1.4G_lens%2C_Lens_hood_and_Battery_grip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2010，跨地域。CHIN.DENG；来源：维基共享资源，馆藏编号 File:Nikon D700 with AF-S Nikkor 85mm F1.4G lens, Lens hood and Battery grip.jpg。装电池手柄的尼康 D700：竖拍快门与双倍电量，手柄是长曝光与人像竖构图的续航方案。
+
+电池是摄影系统的消耗件：低温掉电快、长期满电或空电都伤寿命。手柄的意义不止多装一块电池——竖拍快门、对焦拨盘与配重都按专业习惯设计。出门前满电备用、触点清洁，是最便宜的保养。

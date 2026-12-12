@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/7/7e/Color_proof_of_Alley_
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7e/Color_proof_of_Alley_beer_advertisement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![啤酒广告彩色打样](https://upload.wikimedia.org/wikipedia/commons/7/7e/Color_proof_of_Alley_beer_advertisement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2007，北美。Boston Public Library (BPL)；来源：维基共享资源，馆藏编号 File:Color proof of Alley beer advertisement.jpg。约1880年的 Alley 啤酒广告彩色打样：印刷前的色彩确认——打样的逻辑从石版印刷时代就存在，屏幕只是新载体。
+
+软打样是屏幕上的模拟输出：用打印机的 ICC 特性文件在屏幕上预览成品效果。正式打印前先在屏幕上“打”一遍，省纸省墨省等待——但屏幕永远不等于纸，最终验证还得靠试印。

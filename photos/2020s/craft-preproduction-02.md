@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Location_Scoutin
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f4/Location_Scouting_%28crater-052025-loiacono-2854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![火山口勘察队](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Location_Scouting_%28crater-052025-loiacono-2854%29.jpg/1920px-Location_Scouting_%28crater-052025-loiacono-2854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2025，北美。NASA/Milan Loiacono；来源：维基共享资源，馆藏编号 File:Location Scouting (crater-052025-loiacono-2854).jpg。CRATER 团队在哥斯达黎加徒步勘察火山口场地：为大气研究选定观测点——实地踩点就是拍摄前期准备的科研版。
+
+前期准备把拍什么提前画出来：分镜草图是画面的预演，勘察队是现场的预演。CRATER 团队徒步勘察火山口，为的是行星模拟场的拍摄计划——好照片在按下快门之前就已经决定了一半。看分镜先排优先级：哪格必拍、哪格可弃——清单不是限制，是把创意提前排好序，现场才有余地给意外。

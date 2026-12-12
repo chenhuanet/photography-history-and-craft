@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/4/41/Storyboard_draft_rs.j
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/41/Storyboard_draft_rs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![分镜草图](https://upload.wikimedia.org/wikipedia/commons/4/41/Storyboard_draft_rs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2009，跨地域。DanaJill Photography；来源：维基共享资源，馆藏编号 File:Storyboard draft rs.jpg。一张手绘分镜草图：开拍前的画面预演——前期准备把拍什么提前画出来。
+
+前期准备把拍什么提前画出来：分镜草图是画面的预演，勘察队是现场的预演。CRATER 团队徒步勘察火山口，为的是行星模拟场的拍摄计划——好照片在按下快门之前就已经决定了一半。看分镜先排优先级：哪格必拍、哪格可弃——清单不是限制，是把创意提前排好序，现场才有余地给意外。

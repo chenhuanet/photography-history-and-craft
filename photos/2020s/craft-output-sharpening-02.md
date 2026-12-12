@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/7/79/Macro_photograph_of_a
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/79/Macro_photograph_of_an_ant_foraging_on_a_flower_bud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![花苞上的蚂蚁微距](https://upload.wikimedia.org/wikipedia/commons/7/79/Macro_photograph_of_an_ant_foraging_on_a_flower_bud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2025，亚洲。AswinMaheswaran；来源：维基共享资源，馆藏编号 File:Macro photograph of an ant foraging on a flower bud.jpg。印度花苞上觅食的蚂蚁微距：触角与复眼纤毫毕现——放大的细节同时放大锐化不足与过锐，输出前必须按尺寸校锐。
+
+输出锐化是最后一步：屏幕锐度不等于打印锐度，喷墨会吃掉一点边缘。微距的锐度以复眼为极限考题——触角与复眼纤毫毕现，靠的是光学分辨率与锐化的平衡，锐化过度就是白边。

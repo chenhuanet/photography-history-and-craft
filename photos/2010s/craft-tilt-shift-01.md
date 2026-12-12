@@ -62,6 +62,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Hong_Kong_Peak_Tilt_S
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Hong_Kong_Peak_Tilt_Shift_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![移轴镜头未 shift（维多利亚峰）](https://upload.wikimedia.org/wikipedia/commons/6/6d/Hong_Kong_Peak_Tilt_Shift_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2012，东亚。ChristianSchd Christian Schröder；来源：维基共享资源，馆藏编号 File:Hong Kong Peak Tilt Shift Lens.jpg。香港维多利亚峰景，移轴镜头未做 shift：垂直线会向顶部收敛。
+
+移轴镜头：shift 控制透视（垂直线不收敛），tilt 控制焦平面（选择性清晰）。建筑摄影用 upward shift 把垂直线拉直，微距用 tilt 做沙姆定律景深——移轴是把相机后背的光学 playground。

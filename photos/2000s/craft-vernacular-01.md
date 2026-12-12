@@ -63,6 +63,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/e/e4/WorldsLargestRedwoodT
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e4/WorldsLargestRedwoodTreeServiceStation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![世界最大红杉树旁服务站](https://upload.wikimedia.org/wikipedia/commons/e/e4/WorldsLargestRedwoodTreeServiceStation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2007，北美。Binksternet at English Wikipedia；来源：维基共享资源，馆藏编号 File:WorldsLargestRedwoodTreeServiceStation.jpg。加州 Ukiah「世界最大红杉树」旁的路边服务站，2007 年拍。民用影像不为艺术，而为记录：路边 Americana 的典型样本。
+
+民间摄影（vernacular photography）：非艺术意图的记录——服务站旁的红杉树、明信片里的海滨浴场。这些照片没有作者署名、没有参展意图，却是时代日常最诚实的证据。

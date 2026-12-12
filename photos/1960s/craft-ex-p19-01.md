@@ -62,6 +62,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/7/75/Melvyn_Douglas_vintag
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/75/Melvyn_Douglas_vintage_1940s_studio_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![四十年代的影棚肖像](https://upload.wikimedia.org/wikipedia/commons/7/75/Melvyn_Douglas_vintage_1940s_studio_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 1963，北美。Columbia Pictures Corp.；来源：维基共享资源，馆藏编号 File:Melvyn Douglas vintage 1940s studio portrait.jpg。1940年代的美尔文·道格拉斯影棚肖像：银盐印相的暖褐基调——那个年代的调色就是药液配方。
+
+调色对照练习：1940年代影棚肖像的棕调与中性灰对照，说明调色是情绪选择。同一张底片，棕调显年代、灰调显当代——对照让你看清调色的作用。

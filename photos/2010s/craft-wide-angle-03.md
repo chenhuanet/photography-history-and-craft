@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Odd_Paraphernali
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/74/Odd_Paraphernalia_%28262284947%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![广角镜头器材杂项](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Odd_Paraphernalia_%28262284947%29.jpeg/1920px-Odd_Paraphernalia_%28262284947%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2018，跨地域。Alex Stargazer；来源：维基共享资源，馆藏编号 File:Odd Paraphernalia (262284947).jpeg。相机器材杂项收藏，其中包含广角镜头。广角镜头在相同距离收入更多场景，边缘畸变也更大。
+
+广角镜头在相同距离收入更多场景，边缘畸变也更大。超广角变焦（11-22mm）在 APS-C 上等效约 22-44mm——广角的力量是包容，代价是边缘的拉伸与透视的夸张。

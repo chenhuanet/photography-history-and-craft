@@ -62,6 +62,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/7/76/A_Brown_Study_LACMA_A
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/76/A_Brown_Study_LACMA_AC1992.197.58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![褐色的研究（1895）](https://upload.wikimedia.org/wikipedia/commons/7/76/A_Brown_Study_LACMA_AC1992.197.58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 1895，北美。Dallet Fuguet (United States, 1868-1933)；来源：维基共享资源，馆藏编号 File:A Brown Study LACMA AC1992.197.58.jpg。《A Brown Study》，1895 年，画意派风格代表：柔焦、棕调、手工痕迹。纯粹摄影主张的焦点锐利与影调纯净，恰好是它的反面。
+
+直拍（straight photography）：不 manipulation、不合成，尊重相机记录能力的摄影美学。《A Brown Study》的褐色调性说明——直拍不等于客观，色调与构图仍然是选择。

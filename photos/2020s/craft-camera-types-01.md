@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Camera-compariso
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6b/Camera-comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![相机类型对比](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Camera-comparison.jpg/1920px-Camera-comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2020，跨地域。MikeRun；来源：维基共享资源，馆藏编号 File:Camera-comparison.jpg。各类相机并排对比：单反、无反、旁轴、中画幅各占一行，选型先认清形态差异再谈参数。
+
+单反、无反、旁轴、中画幅的形态差异先于参数：反光镜箱决定取景方式，法兰距决定镜头设计自由度，幅面决定画质与体积的取舍。选型先认清形态，再谈像素与对焦——形态错了，参数再好也不顺手。看器材对比图先找形态差异：反光镜箱的有无、取景窗的位置、握把的深浅——这些决定你怎么拿它，比像素数字更先影响手感。

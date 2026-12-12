@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Victor_Hugo_by_%
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![雨果肖像（1876）](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg/1920px-Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1876，欧洲。Étienne Carjat；来源：维基共享资源，馆藏编号 File:Victor Hugo by Étienne Carjat 1876 - full.jpg。卡尔雅 1876 年为雨果拍的肖像：银盐照片的棕调气质，说明“单色调”本身就是调色选择而非物理必然。
+
+分离调色（split-toning）：暗部与亮部用不同色调——暗部偏冷、亮部偏暖，或反过来。棕调是银盐照片的经典气质，卡弗肖像的棕调修复版、卡尔雅为雨果拍的肖像，都在说同一件事：色调是情绪，不是装饰。

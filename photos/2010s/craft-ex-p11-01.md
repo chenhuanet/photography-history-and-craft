@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Wien%2C_Volksgar
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/72/Wien%2C_Volksgarten%2C_Theseustempel_--_2018_--_3128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![忒修斯神庙](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Wien%2C_Volksgarten%2C_Theseustempel_--_2018_--_3128.jpg/1920px-Wien%2C_Volksgarten%2C_Theseustempel_--_2018_--_3128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2018，欧洲。Dietmar Rabich；来源：维基共享资源，馆藏编号 File:Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg。维也纳人民公园的忒修斯神庙：柱廊的垂直线是建筑照的考卷——机位端正，线条才站得住。
+
+建筑透视练习：柱廊的垂直线是建筑照片的命脉——线条向哪边倾斜，透视就向哪边歪。移轴或后期矫正，本质都是把垂直线还给眼睛。看建筑照片先查垂直线：柱廊歪向一边，透视就错了——眼睛默认垂直线是垂直的，画面替它歪了就会被察觉。

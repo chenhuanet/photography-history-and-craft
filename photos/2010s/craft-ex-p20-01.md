@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Color_print_film
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/61/Color_print_film_strip_01_-_negative.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![彩色负片条](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Color_print_film_strip_01_-_negative.jpg/1920px-Color_print_film_strip_01_-_negative.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2018，跨地域。LoMit；来源：维基共享资源，馆藏编号 File:Color print film strip 01 - negative.jpg。一条彩色负片的原始负像：橙色系片基包裹银影——扫描的第一课是把负像读回正像。
+
+底片扫描练习：彩色负片的橙色系片基包裹银影，扫描的第一课是把负像读回正像。负片与正片对照让你理解扫描的反转逻辑——橙色片基是彩色负片的身份证。看负片先认橙色片基：彩色负片的橙色是片基颜色不是影像颜色，扫描反转后才会还原真色——负像读正像是扫描的第一课。

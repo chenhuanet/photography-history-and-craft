@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Notebook_with_sk
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/88/Notebook_with_sketches_and_notes_MET_DP802756.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![素描与笔记本](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Notebook_with_sketches_and_notes_MET_DP802756.jpg/1920px-Notebook_with_sketches_and_notes_MET_DP802756.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2017，欧洲。Félicien Rops；来源：维基共享资源，馆藏编号 File:Notebook with sketches and notes MET DP802756.jpg。大都会博物馆藏画家罗普的笔记素描本：涂改、批注与草图并存的页子——复盘要的就是这种不修边幅的真实记录。
+
+复盘是进步的阶梯：素描本上的涂改与批注、手稿里的规划与推翻，都是“当时怎么想的”的记录。画家的笔记与作曲家的手稿证明——创作不是一次成型，是反复修改的结果。

@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/SD_card_reader.j
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4d/SD_card_reader.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![SD 卡读卡器](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/SD_card_reader.jpg/1920px-SD_card_reader.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2022，跨地域。Dineshkumar Nallaveerappan；来源：维基共享资源，馆藏编号 File:SD card reader.jpg。SD 卡读卡器：导入环节的中转站，速度决定效率；RAW 文件大，读卡器与接口带宽是瓶颈常客。
+
+RAW 工作流的第一课是导入：存储卡、读卡器、电脑接口，每一环的带宽都决定效率。RAW 文件大，导入是瓶颈常客——备份完成前，卡里的帧不能删。看导入先查带宽：读卡器、接口、硬盘，每一环都决定 RAW 入库速度——备份完成前，卡里的帧一帧都不能删。

@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Beneath_the_Milk
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/fe/Beneath_the_Milky_Way.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![ESO 银河之下](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Beneath_the_Milky_Way.jpg/1920px-Beneath_the_Milky_Way.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2016，欧洲。ESO/Luis Calçada/Herbert Zodet；来源：维基共享资源，馆藏编号 File:Beneath the Milky Way.jpg。ESO 天文台摄影：银河从地平线升起，暗空保护下的长曝光把星点与气辉一并记录。
+
+夜空曝光：高感光度+大光圈+星空跟踪。银河从地平线升起，暗空保护下的长曝光把星点与气辉一并记录——光污染是夜空摄影最大的敌人，暗空是资源。看银河先找暗空：光污染会把星点淹掉——银心从地平线升起的那段曝光，是暗空资源给摄影人的礼物。

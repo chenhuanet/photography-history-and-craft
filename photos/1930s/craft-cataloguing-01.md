@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Contact_prints_M
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/ed/Contact_prints_Marcia_AM_Clark_slnsw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![接触印相样本册](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Contact_prints_Marcia_AM_Clark_slnsw.jpg/1920px-Contact_prints_Marcia_AM_Clark_slnsw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1939，大洋洲。Marcia AM Clark；来源：维基共享资源，馆藏编号 File:Contact prints Marcia AM Clark slnsw.jpg。澳大利亚州图书馆藏的职业摄影接触印相册：底片按序接触印放、编页归档，是前数码时代照片目录化的标准做法。
+
+接触印相是底片的“目录页”：一版多帧缩略排成网格，候选与废弃一目了然。编目的纪律体现在编号与排序上——机构藏品的接触印相册按序装订、编页归档，找帧靠编号不靠记忆。

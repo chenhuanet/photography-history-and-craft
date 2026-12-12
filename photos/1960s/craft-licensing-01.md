@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/541_Cameron_revi
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/11/541_Cameron_reviewing_contract_documents_-_USACE-p15141coll5-15675.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![审阅合同文件](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/541_Cameron_reviewing_contract_documents_-_USACE-p15141coll5-15675.jpeg/1920px-541_Cameron_reviewing_contract_documents_-_USACE-p15141coll5-15675.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1968，亚洲。Cameron, Harry F.；来源：维基共享资源，馆藏编号 File:541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg。美国陆军工兵团队审阅合同文件：项目代表签字前的最后一页——报价与授权落在纸面才作数。
+
+摄影授权与版税写在合同与书页之间：署名、用途、期限、地域，四个维度决定一张照片能怎么用。签字前的最后一页，是报价与授权落在纸面才作数——没有授权条款的作品，流通全靠信任。看授权先问四个问题：署名给谁、用在哪、用多久、在哪些地区——四个答案决定一张照片的商业生命。

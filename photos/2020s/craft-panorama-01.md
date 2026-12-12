@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Badlands_from_Za
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a2/Badlands_from_Zabriskie_Point%2C_panorama%2C_Death_Valley_National_Park%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![死亡谷全景](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Badlands_from_Zabriskie_Point%2C_panorama%2C_Death_Valley_National_Park%2C_California.jpg/1920px-Badlands_from_Zabriskie_Point%2C_panorama%2C_Death_Valley_National_Park%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2026，北美。Christian David；来源：维基共享资源，馆藏编号 File:Badlands from Zabriskie Point, panorama, Death Valley National Park, California.jpg。死亡谷扎布里斯基角的接片全景：多帧拼出广角视野，荒原的层次在横幅里才展得开。
+
+全景接片：多帧合成宽幅画面。死亡谷的荒原与冰岛的海蚀拱门都需要超宽视角——接片的难点在重叠区对齐与透视一致，节点 rotation 没调好，接出来就是断裂的地平线。

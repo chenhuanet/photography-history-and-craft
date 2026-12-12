@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/b/b0/Antonio_Gramsci_-_Arc
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b0/Antonio_Gramsci_-_Archive_documents_and_photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![档案文献与照片](https://upload.wikimedia.org/wikipedia/commons/b/b0/Antonio_Gramsci_-_Archive_documents_and_photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 1938，欧洲。Unknown author Unknown author . Antonio Gramsci；来源：维基共享资源，馆藏编号 File:Antonio Gramsci - Archive documents and photos.jpg。名人档案中的文献与照片混存现场：档案保存讲究载体分类与环境控制，照片档案同样怕光、怕潮、怕酸。
+
+档案保存的核心是环境与制度：温度湿度受控的库房、避光防尘的盒柜、可检索的编号体系，三者缺一都会让载体慢慢坏掉。照片等银盐载体还怕酸与残留硫，现代档案多用无酸盒与聚酯套。看库房照片先找成排的盒与标签——秩序本身就是保存的一部分。

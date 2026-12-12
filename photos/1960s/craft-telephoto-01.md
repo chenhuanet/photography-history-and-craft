@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Camera%2C_plate_
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d6/Camera%2C_plate_%28AM_1966.222-6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![1966 年自行车长焦相机](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Camera%2C_plate_%28AM_1966.222-6%29.jpg/1920px-Camera%2C_plate_%28AM_1966.222-6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1966，大洋洲。Rochester Optical & Camera Co；来源：维基共享资源，馆藏编号 File:Camera, plate (AM 1966.222-6).jpg。Telephoto Cycle 长焦自行车相机，1966 年，澳大利亚博物馆藏。把长焦镜头装在自行车上，用于运动与野生动物拍摄。
+
+长焦镜头压缩空间、夸张背景：同一距离，长焦把远处拉近、把前后景压扁。135mm、200mm 的人像长焦与体育长焦，核心都是“隔离”——把主体从杂乱背景里拎出来。看长焦样张先找压缩感：远处山体像贴在背景上——长焦把空间压扁，这是它隔离主体的副作用也是魅力。

@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Print%2C_Trial_P
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f1/Print%2C_Trial_Proof_for_a_Flower_Chintz%2C_1790%E2%80%931800_%28CH_18102903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![花卉印花布试印样张](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Print%2C_Trial_Proof_for_a_Flower_Chintz%2C_1790%E2%80%931800_%28CH_18102903%29.jpg/1920px-Print%2C_Trial_Proof_for_a_Flower_Chintz%2C_1790%E2%80%931800_%28CH_18102903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1790，欧洲。Unknown artist Unknown artist；来源：维基共享资源，馆藏编号 File:Print, Trial Proof for a Flower Chintz, 1790–1800 (CH 18102903).jpg。1790至1800年的花卉印花布试印样张：郁金香与牵牛花的缠枝纹样——试印就是出厂前的软打样。
+
+软打样是屏幕上的模拟输出：用打印机的 ICC 特性文件在屏幕上预览成品效果。正式打印前先在屏幕上“打”一遍，省纸省墨省等待——但屏幕永远不等于纸，最终验证还得靠试印。

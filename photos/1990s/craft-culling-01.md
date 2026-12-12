@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/1994_contact_she
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/32/1994_contact_sheet_New_Orleans_by_Infrogmation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![新奥尔良接触印相](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/1994_contact_sheet_New_Orleans_by_Infrogmation.jpg/1920px-1994_contact_sheet_New_Orleans_by_Infrogmation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1994，北美。Infrogmation of New Orleans；来源：维基共享资源，馆藏编号 File:1994 contact sheet New Orleans by Infrogmation.jpg。1994年夏天新奥尔良的彩色接触印相：一格一格的小样排成网——选片就是在这张网上做判决。
+
+选片是摄影工作流里最被低估的环节：从几百帧里挑出能放大的十帧，靠的是接触印相的网格比较与果断放弃。烂胶片也值得印一版小样——废片里的构图教训比好片里的经验更直接。

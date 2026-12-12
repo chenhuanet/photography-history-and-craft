@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/D%C3%BClmen%2C_K
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5f/D%C3%BClmen%2C_Kirchspiel%2C_Felder_und_Wiesen_--_2021_--_7415_%28bw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![田野的黑白影调](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/D%C3%BClmen%2C_Kirchspiel%2C_Felder_und_Wiesen_--_2021_--_7415_%28bw%29.jpg/1920px-D%C3%BClmen%2C_Kirchspiel%2C_Felder_und_Wiesen_--_2021_--_7415_%28bw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2021，欧洲。Dietmar Rabich；来源：维基共享资源，馆藏编号 File:Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg。杜尔门田野的黑白版：天空压暗、前景提亮，影调的轻重全靠手——加减光练习的风景卷。
+
+局部加减光练习：放大时局部遮挡或额外曝光，压暗天空或提亮主体。田野的黑白版天空压暗、夜航道的灯带提亮——减光与加光是暗房的局部权力。

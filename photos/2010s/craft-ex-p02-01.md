@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Vintage_Minox_Li
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4e/Vintage_Minox_Light_Exposure_Meter%2C_Made_In_Germany%2C_Circa_1950s_%2827279850682%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![米诺克斯测光表](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Vintage_Minox_Light_Exposure_Meter%2C_Made_In_Germany%2C_Circa_1950s_%2827279850682%29.jpg/1920px-Vintage_Minox_Light_Exposure_Meter%2C_Made_In_Germany%2C_Circa_1950s_%2827279850682%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2016，跨地域。Joe Haupt from USA；来源：维基共享资源，馆藏编号 File:Vintage Minox Light Exposure Meter, Made In Germany, Circa 1950s (27279850682).jpg。1950年代西德产的 Minox 手持测光表：独立的测光工具，指针与刻度之间没有自动化——分区曝光的时代，测光表就是裁判。
+
+区域测光练习：点测光对画面小块区域读数，逆光与暗场景下比全局测光更准。米诺克斯测光表是 1950 年代的经典入射式测光——读的是照向被摄体的光，不反光测光，暗场景与逆光下更稳。

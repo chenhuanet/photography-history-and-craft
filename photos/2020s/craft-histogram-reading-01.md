@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sony_Alpha_7R_IV
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/66/Sony_Alpha_7R_IV_rear_view_from_elevated_position%2C_display_extended.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![索尼 A7R IV 背面视图](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sony_Alpha_7R_IV_rear_view_from_elevated_position%2C_display_extended.jpg/1920px-Sony_Alpha_7R_IV_rear_view_from_elevated_position%2C_display_extended.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2021，跨地域。Franz van Duns；来源：维基共享资源，馆藏编号 File:Sony Alpha 7R IV rear view from elevated position, display extended.jpg。索尼 A7R IV 背面视图：翻转屏展开，回放时调出直方图核对曝光，是数码时代读直方图的标准姿势。
+
+直方图是曝光的客观读数：左端是阴影、右端是高光，山峰靠右说明曝光充分（在不过曝前提下）。机身屏幕上的直方图比回放图像更可靠——屏幕亮度会骗人，直方图不会。

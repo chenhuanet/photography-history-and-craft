@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/c/cd/HypertextEditingSyste
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/cd/HypertextEditingSystemConsoleBrownUniv1969.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![超文本编辑系统控制台](https://upload.wikimedia.org/wikipedia/commons/c/cd/HypertextEditingSystemConsoleBrownUniv1969.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 1969，北美。Gregory Lloyd；来源：维基共享资源，馆藏编号 File:HypertextEditingSystemConsoleBrownUniv1969.jpg。1969年布朗大学的超文本编辑系统控制台：早期编辑机器把参数与操作固化成流程——预设的概念比图形界面早了三十年。
+
+预设与导出：早期编辑机器把参数与流程固化成预设，今天的导出预设同理——把重复的调整存下来，下次一键调用。但预设是起点不是终点：每张光况不同，导出前仍要肉眼过一遍。

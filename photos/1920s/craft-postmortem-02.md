@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Notes_et_plans_p
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/90/Notes_et_plans_pour_Rel%C3%A2che_%28manuscrit_autographe%29_-_btv1b108791600_%2810_of_13%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![萨蒂的手稿笔记](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Notes_et_plans_pour_Rel%C3%A2che_%28manuscrit_autographe%29_-_btv1b108791600_%2810_of_13%29.jpg/1920px-Notes_et_plans_pour_Rel%C3%A2che_%28manuscrit_autographe%29_-_btv1b108791600_%2810_of_13%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1924，欧洲。Satie, Erik (1866-1925). Compositeur；来源：维基共享资源，馆藏编号 File:Notes et plans pour Relâche (manuscrit autographe) - btv1b108791600 (10 of 13).jpg。1924年萨蒂为戏剧《Relâche》写的手稿笔记与计划：作曲家的排练笔记——复盘的记录方式古已有之。
+
+复盘是进步的阶梯：素描本上的涂改与批注、手稿里的规划与推翻，都是“当时怎么想的”的记录。画家的笔记与作曲家的手稿证明——创作不是一次成型，是反复修改的结果。

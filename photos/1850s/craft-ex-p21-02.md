@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/9/9d/Brooklyn_Museum_2000.
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/9d/Brooklyn_Museum_2000.38.5_Storage_Box_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![博物馆的收藏盒](https://upload.wikimedia.org/wikipedia/commons/9/9d/Brooklyn_Museum_2000.38.5_Storage_Box_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 1850，北美。Unknown author Unknown author；来源：维基共享资源，馆藏编号 File:Brooklyn Museum 2000.38.5 Storage Box (2).jpg。布鲁克林博物馆的藏品收纳盒：馆藏编号写在盒上——机构保存的编号纪律值得私人照抄。
+
+档案保存练习：布鲁克林博物馆的藏品收纳盒，馆藏编号写在盒上——机构保存的编号纪律值得私人照抄。档案保存是三件事：环境、容器、编号。

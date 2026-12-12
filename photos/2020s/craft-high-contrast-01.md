@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Albi-cathedral-s
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/2d/Albi-cathedral-silhouette-people-sun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![阿尔比大教堂剪影](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Albi-cathedral-silhouette-people-sun.jpg/1920px-Albi-cathedral-silhouette-people-sun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2025，欧洲。Marc-Julien-Photography；来源：维基共享资源，馆藏编号 File:Albi-cathedral-silhouette-people-sun.jpg。阳光下的剪影：强逆光把人物与建筑压成纯黑轮廓，高光与阴影的天差地别正是高反差场景的定义。
+
+强逆光把人物与建筑压成纯黑轮廓，剪影是极端的影调简化：去掉细节，只留形状。晨雾中的桥梁剪影同理——雾是天然柔光罩，黑白把层次让给轮廓。

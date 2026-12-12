@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Circumpolar_star
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0a/Circumpolar_stars_in_star_trails_over_antennas_in_Tuntorp%2C_Brastad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![天线上空拱极星轨](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Circumpolar_stars_in_star_trails_over_antennas_in_Tuntorp%2C_Brastad.jpg/1920px-Circumpolar_stars_in_star_trails_over_antennas_in_Tuntorp%2C_Brastad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2024，欧洲。W.carter；来源：维基共享资源，馆藏编号 File:Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg。瑞典天线上空的拱极星轨：恒星绕北极旋转的弧线，长时间序列记录让地球自转肉眼可见。
+
+延时摄影：把长时间压缩成短视频。星轨堆栈（starstax）是极端形态——多张夜空叠加成星轨图，时间本身成了快门。延时的核心是间隔一致与序列完整，断一帧就是一道闪。看延时先查序列完整：断一帧就是一道闪——间隔一致与序列完整，是延时的两条铁律。

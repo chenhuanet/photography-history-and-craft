@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Norderney%2C_Pro
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/72/Norderney%2C_Promenade%2C_Wegbeleuchtung_--_2025_--_9013_%28bw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![夜航道的黑白灯带](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Norderney%2C_Promenade%2C_Wegbeleuchtung_--_2025_--_9013_%28bw%29.jpg/1920px-Norderney%2C_Promenade%2C_Wegbeleuchtung_--_2025_--_9013_%28bw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2025，欧洲。Dietmar Rabich；来源：维基共享资源，馆藏编号 File:Norderney, Promenade, Wegbeleuchtung -- 2025 -- 9013 (bw).jpg。诺德奈海滨步道的黑白夜景：灯带与暗部的层次全靠印相时的手——加减光练习的夜景卷。
+
+局部加减光练习：放大时局部遮挡或额外曝光，压暗天空或提亮主体。田野的黑白版天空压暗、夜航道的灯带提亮——减光与加光是暗房的局部权力。

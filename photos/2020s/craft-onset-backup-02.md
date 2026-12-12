@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Transcend_Inform
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/98/Transcend_Information_CFexpress_card-top_PNr%C2%B00910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![CFexpress 存储卡](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Transcend_Information_CFexpress_card-top_PNr%C2%B00910.jpg/1920px-Transcend_Information_CFexpress_card-top_PNr%C2%B00910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2022，跨地域。D-Kuru；来源：维基共享资源，馆藏编号 File:Transcend Information CFexpress card-top PNr°0910.jpg。创见 256GB CFexpress Type B 卡：高速卡的速度与容量是现场同录的底气——双卡同录，换卡即备份。
+
+外拍现场的工作流：上网本与高速存储卡是两个时代的备份节点。CFexpress 的高速让 RAW 连拍不卡顿，但现场备份的纪律不变——拍一张备一张，卡里不留原件。

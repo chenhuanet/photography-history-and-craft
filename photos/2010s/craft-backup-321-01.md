@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/USB-Hard-Drive.j
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f1/USB-Hard-Drive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![外接机械硬盘](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/USB-Hard-Drive.jpg/1920px-USB-Hard-Drive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2010，跨地域。Evan-Amos；来源：维基共享资源，馆藏编号 File:USB-Hard-Drive.jpg。外接 USB 机械硬盘：3-2-1 备份原则里的本地副本，容量大价钱低，但要防摔防潮，不能当永久保险。
+
+3-2-1 备份原则：三份副本、两种介质、一份异地。机械硬盘便宜大碗但怕摔怕潮，NAS 多盘互备可远程访问， clouds 解决异地。任何单一介质都不是保险——副本的意义在于让任何一场事故都只损失一份。

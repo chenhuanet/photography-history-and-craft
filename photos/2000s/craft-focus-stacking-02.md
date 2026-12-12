@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Focus_stacking_T
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/59/Focus_stacking_Tachinid_fly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![焦点堆栈：寄生蝇](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Focus_stacking_Tachinid_fly.jpg/1920px-Focus_stacking_Tachinid_fly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2009，跨地域。Muhammad Mahdi Karim；来源：维基共享资源，馆藏编号 File:Focus stacking Tachinid fly.jpg。焦点堆栈的寄生蝇：复眼、刚毛到足尖逐层清晰，单张最大光圈也换不来的全景深。
+
+焦点堆栈：多张不同焦点的照片合成全景深。微距摄影里单张最大光圈也换不来的全景深，靠的是逐层清晰后期合成——复眼、刚毛到足尖，每一层都对上焦再合并。看堆栈样张先找全景深：从复眼到足尖每一层都清晰——单张做不到，堆栈做得到，这就是多帧合成的意义。

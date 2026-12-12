@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/0/0f/Scales_of_a_moth_-_Ma
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0f/Scales_of_a_moth_-_Macro_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![蛾鳞微距](https://upload.wikimedia.org/wikipedia/commons/0/0f/Scales_of_a_moth_-_Macro_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2013，跨地域。Maximilian Schönherr；来源：维基共享资源，馆藏编号 File:Scales of a moth - Macro photography.jpg。蛾翅鳞片的微距：一片鳞是一排细瓦——微距把肉眼忽略的秩序放大成主角。
+
+微距细节练习：黄蜂复眼的小格里藏着整个成像系统，蛾翅鳞片是一排细瓦——微距把肉眼忽略的秩序放大给你看。倒接环加变焦是高倍放大的入门方案。看微距先找焦平面上的结构：复眼的小格、鳞片的细瓦——微距的锐度考题不是拍得到，是拍得清结构。

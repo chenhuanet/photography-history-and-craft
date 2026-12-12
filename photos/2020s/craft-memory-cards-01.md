@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/SanDisk_CompactF
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/eb/SanDisk_CompactFlash_card_8MB_for_Nikon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![尼康用 SanDisk 8MB CF 卡](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/SanDisk_CompactFlash_card_8MB_for_Nikon.jpg/1920px-SanDisk_CompactFlash_card_8MB_for_Nikon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2021，跨地域。Threecharlie；来源：维基共享资源，馆藏编号 File:SanDisk CompactFlash card 8MB for Nikon.jpg。SanDisk 8MB CompactFlash 卡（尼康用）：从 8MB 到 2TB，存储卡的容量史就是像素史的注脚。
+
+存储卡是消耗件也是瓶颈：速度决定连拍与视频上限，容量决定带多少帧出门。从 8MB CF 卡到 CFexpress，卡口规格更替期适配器是过渡的桥——但别把适配器当常态，它多一个故障点。

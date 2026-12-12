@@ -62,6 +62,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/2/20/IR_HDR_%283053247687%
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/20/IR_HDR_%283053247687%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![红外 HDR 山景](https://upload.wikimedia.org/wikipedia/commons/2/20/IR_HDR_%283053247687%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2008，北美。David from Colorado Springs, United States；来源：维基共享资源，馆藏编号 File:IR HDR (3053247687).jpg。多帧包围曝光合成的红外高动态范围山景：暗部天空与亮部山体同时保留细节，是包围曝光+HDR 合成的典型结果。
+
+包围曝光：同一场景连拍数张不同曝光，后期合成高动态范围。红外摄影把可见光外的波段记录下来，天空与植被的呈现与肉眼完全不同——暗天空配亮植被，是红外 HDR 的招牌影调。

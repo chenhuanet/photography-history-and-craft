@@ -62,6 +62,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/7/75/Available_light_portr
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/75/Available_light_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![环境光肖像](https://upload.wikimedia.org/wikipedia/commons/7/75/Available_light_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2022，跨地域。Danieljksn；来源：维基共享资源，馆藏编号 File:Available light portrait.jpg。一张只用环境光的肖像：没有灯、没有附件，光的方向决定脸的体积——环境光肖像的最小样本。
+
+环境光肖像练习：只用环境光、没有灯没有附件，光的方向决定脸的体积。侧光塑体积、顶光造眼窝、顺光平——环境光肖像是用现有光 sculpting 的最小样本。看环境光肖像先找光源方向：窗在左则右脸暗，顶光则眼窝深——光的方向就是脸的立体图，附件一个都不需要。

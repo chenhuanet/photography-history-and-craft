@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/The_built_in_fla
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/3d/The_built_in_flash_of_a_SLR_camera%2C_Pentax_MZ-30%2C_firing_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![MZ-30 内置闪光触发](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/The_built_in_flash_of_a_SLR_camera%2C_Pentax_MZ-30%2C_firing_1.jpg/1920px-The_built_in_flash_of_a_SLR_camera%2C_Pentax_MZ-30%2C_firing_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2023，跨地域。W.carter；来源：维基共享资源，馆藏编号 File:The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg。宾得 MZ-30 的内置闪光灯正在触发：机顶弹起的瞬间——补光从机顶第一灯开始学起。
+
+闪光补光练习：闪灯加慢门拖影，主体被闪光凝固、环境被慢门拉成光带——前帘同步与后帘同步决定拖影在主体前还是后。内置闪光触发是闪光系统的最小单元。

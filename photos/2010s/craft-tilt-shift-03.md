@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/6/64/Hartblei_.jpg?utm_sou
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/64/Hartblei_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![Hartblei TS-PC 移轴镜头](https://upload.wikimedia.org/wikipedia/commons/6/64/Hartblei_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2015，欧洲。Opiumus；来源：维基共享资源，馆藏编号 File:Hartblei .jpg。Hartblei 80mm f/2.8 TS-PC Super-Rotator 移轴旋转镜头，可旋转 tilt/shift 方向。
+
+移轴镜头：shift 控制透视（垂直线不收敛），tilt 控制焦平面（选择性清晰）。建筑摄影用 upward shift 把垂直线拉直，微距用 tilt 做沙姆定律景深——移轴是把相机后背的光学 playground。

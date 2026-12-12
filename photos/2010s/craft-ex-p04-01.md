@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Man_On_Bike_Nigh
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8a/Man_On_Bike_Night_%2898372045%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![夜骑者](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Man_On_Bike_Night_%2898372045%29.jpeg/1920px-Man_On_Bike_Night_%2898372045%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2014，跨地域。Sascha Kohlmann；来源：维基共享资源，馆藏编号 File:Man On Bike Night (98372045).jpeg。夜里的骑车人：慢门把车轮与背景拉成光带，车架结构仍然清晰——运动与轨迹同框的教科书。
+
+慢门运动练习：秒级快门把运动拉成光带，车架结构仍然清晰——运动与轨迹同框。夜骑者与洛杉矶车灯轨迹是两种形态：前者主体清晰背景成带，后者全画面成光的书法。看慢门样张先分两层：车架结构是凝固的点，光带是流动的线——点线同框，慢门才算拍对了。

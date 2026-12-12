@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Balancing_Stones
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5a/Balancing_Stones_by_the_Stormy_Shore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![风暴岸边的叠石](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Balancing_Stones_by_the_Stormy_Shore.jpg/1920px-Balancing_Stones_by_the_Stormy_Shore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2025，跨地域。Derk29；来源：维基共享资源，馆藏编号 File:Balancing Stones by the Stormy Shore.jpg。风暴岸边的人手叠石：低机位、近前景、远海天——三层纵深在一块石头里排好。
+
+风光前景练习：近处岩群是入口，远处山脊是目的；低机位、近前景、远海天，三层纵深在一块石头里排好。前景决定画面的纵深，没有前景的风光只有一半。看风光前景先数纵深：近景岩石、中景营地、远景山脊，三层都在框里——前景塌了，纵深就没了。

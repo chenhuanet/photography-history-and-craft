@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Giottos_Rocket_B
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/ce/Giottos_Rocket_Blower_Sensor_Cleaning_Tool_%2845541985575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![Giottos 火箭气吹](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Giottos_Rocket_Blower_Sensor_Cleaning_Tool_%2845541985575%29.jpg/1920px-Giottos_Rocket_Blower_Sensor_Cleaning_Tool_%2845541985575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2018，跨地域。Tony Webster from Minneapolis, Minnesota, United States；来源：维基共享资源，馆藏编号 File:Giottos Rocket Blower Sensor Cleaning Tool (45541985575).jpg。Giottos 火箭气吹：传感器清洁的第一工具，非接触吹尘不动镀膜，比任何湿式清洁都先试。
+
+镜头清洁的铁律是先吹后擦：气吹带走颗粒，镜头纸加少量清洁液处理指纹油污。干擦等于用颗粒打磨镀膜——镀膜比玻璃软，一次粗心就是一道细纹。传感器清洁同理，火箭气吹是入门第一件。买清洁套装先看齐全度：气吹、清洁液、镜头纸、棉签四件缺一不可，缺哪件都会逼你用手或衣角凑合——那正是镀膜杀手。

@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Amber_frame_with
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5e/Amber_frame_with_florentine_mosaic_Taste_%28modern_reconstruction%29_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![琥珀嵌花画框](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Amber_frame_with_florentine_mosaic_Taste_%28modern_reconstruction%29_01.JPG/1920px-Amber_frame_with_florentine_mosaic_Taste_%28modern_reconstruction%29_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2012，欧洲。Shakko；来源：维基共享资源，馆藏编号 File:Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG。大尺寸的琥珀嵌花画框：佛罗伦萨马赛克工艺的现代复原件——框可以是作品的一部分，也可以只是背景。
+
+画框是作品的最后一层包装：卡纸窗口压住画边，纸面与作品之间留呼吸的空间。框样墙是装裱工坊的陈列逻辑——不同材质与颜色的框条对应不同作品气质，装裱不是附属品，是作品与观众之间的第一层对话。

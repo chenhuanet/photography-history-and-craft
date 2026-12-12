@@ -63,6 +63,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Ambrose_Burnside
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/42/Ambrose_Burnside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![Burnside 将军湿版肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Ambrose_Burnside.jpg/1920px-Ambrose_Burnside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1860，北美。Mathew Benjamin Brady；来源：维基共享资源，馆藏编号 File:Ambrose Burnside.jpg。联邦军将领 Ambrose Burnside 的湿版火棉胶肖像，Brady 工作室 1860–1862 年间拍。湿版要求从浇版到显影全程在版干涸前完成。
+
+湿版火棉胶（wet plate collodion）：1850–1900 年代的主流工艺。从浇版、曝光到显影全程在版干涸前完成（约十分钟），所以叫“湿版”。玻璃干版是湿版的改进版，但影调与表面特征仍带湿版的痕迹——现代复刻是对那个年代质感的致敬。

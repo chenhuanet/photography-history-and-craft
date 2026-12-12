@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Owl_Photographer
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8a/Owl_Photographer_Volha_Nikon_D850_Nikkor_200-400_%C5%81azienki_Kr%C3%B3lewskie_Warsaw_May_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![华沙公园的长焦拍鸮者](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Owl_Photographer_Volha_Nikon_D850_Nikkor_200-400_%C5%81azienki_Kr%C3%B3lewskie_Warsaw_May_2026.jpg/1920px-Owl_Photographer_Volha_Nikon_D850_Nikkor_200-400_%C5%81azienki_Kr%C3%B3lewskie_Warsaw_May_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2026，欧洲。Siarhei V；来源：维基共享资源，馆藏编号 File:Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May 2026.jpg。华沙皇家浴场公园拍鸮的摄影师与 200-400 长焦：生态摄影的焦距焦虑——距离越远，焦段越长。
+
+镜头收藏的逻辑：每支镜头是一种看世界的方式。长焦压缩空间、广角夸张透视、标准镜头接近肉眼——选型先想清楚要什么空间感，再谈焦段与光圈。

@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Contact_sheet_Ho
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/40/Contact_sheet_Honeybucket_play.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![剧社演出接触印相](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Contact_sheet_Honeybucket_play.jpg/1920px-Contact_sheet_Honeybucket_play.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2019，北美。Nancy Wong；来源：维基共享资源，馆藏编号 File:Contact sheet Honeybucket play.jpg。1970年代旧金山亚裔剧社的演出接触印相：第12A格是主角——排片与节奏在印相网上先成型，编号是顺序的语言。
+
+编辑节奏：选片不是一次性决定，而是多轮收敛——先粗筛去废片，再细挑比较，最后排序成序列。接触印相的网格帮你看全局，图片社的编辑台帮你看流程：好照片是选出来的，不是拍出来的。

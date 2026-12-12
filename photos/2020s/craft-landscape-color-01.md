@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Karst_mountains_
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/cd/Karst_mountains_colorful_clouds_and_mist_at_sunrise_from_the_top_of_Mount_Nam_Xay_Vang_Vieng_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![琅勃拉邦喀斯特日出](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Karst_mountains_colorful_clouds_and_mist_at_sunrise_from_the_top_of_Mount_Nam_Xay_Vang_Vieng_Laos.jpg/1920px-Karst_mountains_colorful_clouds_and_mist_at_sunrise_from_the_top_of_Mount_Nam_Xay_Vang_Vieng_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2020，东亚。Basile Morin；来源：维基共享资源，馆藏编号 File:Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vieng Laos.jpg。老挝琅勃拉邦考斯特山日出：晨雾、彩云与山体层次，风景色彩最丰沛的时刻往往只有日出后半小时。
+
+风光色彩的关键在光线时段：日出日落的低色温把天空染暖，喀斯特地貌的雾气温和了岩壁硬度。色彩不是后期调出来的，是等出来的——等光、等雾、等云。

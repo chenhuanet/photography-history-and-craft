@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gov%27t._Printin
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/60/Gov%27t._Printing_Office%2C_postal_card_printing_machine_LOC_hec.14451.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![明信片印刷机](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gov%27t._Printing_Office%2C_postal_card_printing_machine_LOC_hec.14451.jpg/1920px-Gov%27t._Printing_Office%2C_postal_card_printing_machine_LOC_hec.14451.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1905，北美。Harris & Ewing Collection；来源：维基共享资源，馆藏编号 File:Gov't. Printing Office, postal card printing machine LOC hec.14451.jpg。1905至1915年间政府印刷局的明信片印刷机：流水线上的印速与精度——输出分辨率的概念，工业印刷早想了一百年。
+
+印刷分辨率决定成品的细腻程度：明信片印刷机时代的分辨率有限，数字时代 300dpi 是底线。但分辨率不是唯一——相纸、墨水、观察距离共同决定“够不够清晰”。

@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flash_shutter_dr
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/79/Flash_shutter_dragging_with_a_tortoiseshell_cat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![闪灯慢门的玳瑁猫](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flash_shutter_dragging_with_a_tortoiseshell_cat.jpg/1920px-Flash_shutter_dragging_with_a_tortoiseshell_cat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2026，跨地域。Yoshyoshyoshyosh；来源：维基共享资源，馆藏编号 File:Flash shutter dragging with a tortoiseshell cat.jpg。闪灯加慢门拖影的玳瑁猫：主体被闪光凝固、环境被慢门记录——补光与拖影的一次同框示范。
+
+闪光补光练习：闪灯加慢门拖影，主体被闪光凝固、环境被慢门拉成光带——前帘同步与后帘同步决定拖影在主体前还是后。内置闪光触发是闪光系统的最小单元。

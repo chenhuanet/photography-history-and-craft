@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/7/7f/Agfa%2C_logo_on_photo
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7f/Agfa%2C_logo_on_photographic_paper_used_for_postcards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![明信片相纸上的厂标](https://upload.wikimedia.org/wikipedia/commons/7/7f/Agfa%2C_logo_on_photographic_paper_used_for_postcards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 1965，欧洲。Unknown author Unknown author；来源：维基共享资源，馆藏编号 File:Agfa, logo on photographic paper used for postcards.jpg。约1965年明信片相纸上的 Agfa 标识：相纸的品牌与面名印在纸背——选纸从认纸开始。
+
+试条练习：暗房里用相纸小条测试曝光与显影时间，正式放大前先在试条上验证。明信片相纸上的厂标提醒你：相纸也是工业品，不同批次的反差可能不同。

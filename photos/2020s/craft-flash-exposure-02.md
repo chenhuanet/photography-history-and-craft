@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Professionelle_P
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/cb/Professionelle_Produktfotografie_im_Fotostudio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![影室产品布光](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Professionelle_Produktfotografie_im_Fotostudio.jpg/1920px-Professionelle_Produktfotografie_im_Fotostudio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2026，欧洲。Klaus Ohlenschläger；来源：维基共享资源，馆藏编号 File:Professionelle Produktfotografie im Fotostudio.jpg。影室里的产品摄影现场：柔光箱与反光板围出的光域，闪光输出与光圈配合决定产品表面的明暗分布。
+
+闪光曝光不靠估计靠测量：入射式闪光测光表读的是被摄体接收到的闪光量，与距离和附件无关。外场训练与影室布光的核心都是同一件事——让光量可控、可复现。

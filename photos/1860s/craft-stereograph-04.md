@@ -63,6 +63,10 @@ image: https://openaccess-cdn.clevelandart.org/2019.71/2019.71_web.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2019.71/2019.71_full.tif
 ---
 
+
 ![泰米尔 Nadu 寺门立体照片](https://openaccess-cdn.clevelandart.org/2019.71/2019.71_web.jpg)
 
+
 1860，南亚。Unknown author；来源：克利夫兰艺术博物馆，馆藏编号 2019.71。玻璃负片立体蛋白照片，南印度泰米尔纳德邦的寺门（gopura），约 1860 年，克利夫兰艺术博物馆藏。
+
+立体照片（stereograph）：从略微不同的角度拍摄的两张照片，经立体镜观看融合成有深度的影像。19 世纪最流行的居家观图设备——玻璃负片立体蛋白照片，是那个年代的“3D 电影”。看立体照片先想立体镜：两张略不同的照片经双镜融合成有深度的影像——19 世纪的 3D 不靠眼镜靠大脑。

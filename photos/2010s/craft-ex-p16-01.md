@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Example_of_conta
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/3c/Example_of_contact_sheet_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![接触样张示例](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Example_of_contact_sheet_print.jpg/1920px-Example_of_contact_sheet_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2010，跨地域。Ggia；来源：维基共享资源，馆藏编号 File:Example of contact sheet print.jpg。一张接触样张的教学示例：整卷缩略排成网格，候选与废弃一目了然——选片的桌面形态。
+
+接触样张练习：整卷缩略排成网格，候选与废弃一目了然——选片的桌面形态。布什总统样张是机构档案的接触印相：编号与排序就是编目纪律。看接触样张先练三秒扫视：整版网格一眼扫过，先被抓住的那帧就是候选——选片练的就是这种直觉速度。

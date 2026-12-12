@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sekonic_L-308S_F
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/1e/Sekonic_L-308S_Flashmate_digital_light_meter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![世光 L-308S 测光表](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sekonic_L-308S_Flashmate_digital_light_meter.jpg/1920px-Sekonic_L-308S_Flashmate_digital_light_meter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2012，跨地域。Wolfgang Lonien from Moerfelden-Walldorf, Germany；来源：维基共享资源，馆藏编号 File:Sekonic L-308S Flashmate digital light meter.jpg。世光 L-308S 数字测光表：中央重点与点测光一键切换，测光模式的选择直接改变读数的含义。
+
+测光模式：评价测光看全局、中央重点看中心、点测看小块。双指针测光表分别指示光圈与快门组合，模式差异在表盘上一目了然——模式选错，读数再准也白搭。看表盘先分指针：双指针表分别指示光圈与快门，模式差异在表盘上一目了然——读对模式才读得对数。

@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Empire_State_Bui
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/45/Empire_State_Building_pano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![帝国大厦全景 HDR](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Empire_State_Building_pano.jpg/1920px-Empire_State_Building_pano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2008，北美。Daniel Schwen；来源：维基共享资源，馆藏编号 File:Empire State Building pano.jpg。帝国大厦全景 HDR 拼接：多帧合成加全景接片，高光与阴影同时压住，是城市题材常用的做法。
+
+高动态范围合成：单帧拍不全的光比，用包围曝光序列合成。天空与地面同时压住，高光与阴影都保留细节——城市题材与日出日落的常用做法，但要小心光晕与噪点放大。看 HDR 先查光晕：天空与地面交界处的亮边是合成的破绽——好的 HDR 让光比消失得无痕。

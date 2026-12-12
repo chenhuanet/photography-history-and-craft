@@ -63,6 +63,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Green_River%2C_i
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7e/Green_River%2C_in_Browns_Hole_Daggett_County%2C_Utah_1870_%28Stereoscopic_view%29_%2830464449182%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![绿河立体照片视图](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Green_River%2C_in_Browns_Hole_Daggett_County%2C_Utah_1870_%28Stereoscopic_view%29_%2830464449182%29.jpg/1920px-Green_River%2C_in_Browns_Hole_Daggett_County%2C_Utah_1870_%28Stereoscopic_view%29_%2830464449182%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1870，北美。U.S. Geological Survey；来源：维基共享资源，馆藏编号 File:Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (30464449182).jpg。犹他州达格特县布朗斯霍洛的绿河，1870 年拍摄，出自美国西部勘测摄影的立体照片版本。
+
+立体照片（stereograph）：从略微不同的角度拍摄的两张照片，经立体镜观看融合成有深度的影像。19 世纪最流行的居家观图设备——玻璃负片立体蛋白照片，是那个年代的“3D 电影”。看立体照片先想立体镜：两张略不同的照片经双镜融合成有深度的影像——19 世纪的 3D 不靠眼镜靠大脑。

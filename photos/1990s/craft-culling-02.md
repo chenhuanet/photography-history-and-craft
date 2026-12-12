@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Contact_Sheet_Au
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f0/Contact_Sheet_Autumn_1993_-_Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![米兰秋天接触印相](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Contact_Sheet_Autumn_1993_-_Milan.jpg/1920px-Contact_Sheet_Autumn_1993_-_Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1993，欧洲。Infrogmation；来源：维基共享资源，馆藏编号 File:Contact Sheet Autumn 1993 - Milan.jpg。1993年中欧旅行用廉价东欧胶片拍的米兰接触印相：黑白小样里挑出能放大的帧——烂胶片照样能选出好照片。
+
+选片是摄影工作流里最被低估的环节：从几百帧里挑出能放大的十帧，靠的是接触印相的网格比较与果断放弃。烂胶片也值得印一版小样——废片里的构图教训比好片里的经验更直接。

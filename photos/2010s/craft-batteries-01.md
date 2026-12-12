@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Sony_NP-FZ100_ca
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/ce/Sony_NP-FZ100_camera_battery_pack_with_BC-QZ1_battery_charger_%2834514009901%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![索尼 NP-FZ100 电池与充电器](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Sony_NP-FZ100_camera_battery_pack_with_BC-QZ1_battery_charger_%2834514009901%29.jpg/1920px-Sony_NP-FZ100_camera_battery_pack_with_BC-QZ1_battery_charger_%2834514009901%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2017，跨地域。Tinh tế Photo；来源：维基共享资源，馆藏编号 File:Sony NP-FZ100 camera battery pack with BC-QZ1 battery charger (34514009901).jpg。索尼 NP-FZ100 电池与 BC-QZ1 充电器：无反耗电大，备电数量与充电排班是外拍的基本功。
+
+电池是摄影系统的消耗件：低温掉电快、长期满电或空电都伤寿命。手柄的意义不止多装一块电池——竖拍快门、对焦拨盘与配重都按专业习惯设计。出门前满电备用、触点清洁，是最便宜的保养。

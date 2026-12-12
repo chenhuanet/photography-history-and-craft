@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Winter_in_Tatry_
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4e/Winter_in_Tatry_Mountains_-_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![塔特拉山冬景](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Winter_in_Tatry_Mountains_-_Poland.jpg/1920px-Winter_in_Tatry_Mountains_-_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2026，欧洲。Radek Kucharski；来源：维基共享资源，馆藏编号 File:Winter in Tatry Mountains - Poland.jpg。波兰塔特拉山冬景：大面积反光把测光表骗向“中灰”，雪地拍摄必须加曝光补偿。
+
+大面积反光会把测光表骗向“中灰”：雪地与沙滩的反射率远高于中灰，机身测光会欠曝。雪地拍摄必须加曝光补偿（+1 到 +2 档），或者用入射式测光——白色不等于错误曝光。

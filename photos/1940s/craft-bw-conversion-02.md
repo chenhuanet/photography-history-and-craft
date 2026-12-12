@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ansel_Adams_-_Fa
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/94/Ansel_Adams_-_Farm_workers_and_Mt._Williamson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![亚当斯：农工与威廉姆森山](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ansel_Adams_-_Farm_workers_and_Mt._Williamson.jpg/1920px-Ansel_Adams_-_Farm_workers_and_Mt._Williamson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1943，北美。Ansel Adams；来源：维基共享资源，馆藏编号 File:Ansel Adams - Farm workers and Mt. Williamson.jpg。亚当斯 1943 年的农工与威廉姆森山：从彩色场景到黑白影调的转换，本质是红绿蓝通道的加权重组。
+
+黑白不是去掉颜色，是重新分配影调。彩色场景转黑白时，红镜压暗天空、黄镜提亮皮肤、绿镜拉开植被——滤镜决定哪种颜色变亮哪种变暗。亚当斯的区域曝光法把黑白影调分级推到极致：从纯黑到纯白分十个区，每个区有独立的曝光与显影策略。

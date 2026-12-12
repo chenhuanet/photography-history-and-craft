@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/West_front_of_Br
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/37/West_front_of_Bristol_Cathedral_tilted_up_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![布里斯托大教堂西立面 shift](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/West_front_of_Bristol_Cathedral_tilted_up_view.jpg/1920px-West_front_of_Bristol_Cathedral_tilted_up_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2011，欧洲。NotFromUtrecht；来源：维基共享资源，馆藏编号 File:West front of Bristol Cathedral tilted up view.jpg。布里斯托大教堂西立面，用 upward shift 拍摄：拍竖立面而垂直线不收敛。
+
+移轴镜头：shift 控制透视（垂直线不收敛），tilt 控制焦平面（选择性清晰）。建筑摄影用 upward shift 把垂直线拉直，微距用 tilt 做沙姆定律景深——移轴是把相机后背的光学 playground。

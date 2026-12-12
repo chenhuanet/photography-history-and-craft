@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Sony_Cyber-shot_
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/64/Sony_Cyber-shot_DSC-S650_face_2010-09-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![索尼 Cyber-shot DSC-S650](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Sony_Cyber-shot_DSC-S650_face_2010-09-13.jpg/1920px-Sony_Cyber-shot_DSC-S650_face_2010-09-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2010，东亚。Alistair Paterson from Dunedin, New Zealand；来源：维基共享资源，馆藏编号 File:Sony Cyber-shot DSC-S650 face 2010-09-13.jpg。索尼 Cyber-shot DSC-S650 正面：相机屏幕上的拍摄参数就是元数据的可视化入口，EXIF 记录快门、光圈、ISO 与时间。
+
+元数据住在文件头里：拍摄参数、时间、地点、版权信息。没有元数据，照片的时间地点全靠猜——屏幕是读取它的第一现场，文件重命名、EXIF 清洗都会让它丢失。看照片先查文件头：拍摄参数、时间、版权——元数据是照片的身份档案，丢了它照片就成了无名氏。

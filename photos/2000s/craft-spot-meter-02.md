@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/b/b5/My_Weston_Master_V_%2
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b5/My_Weston_Master_V_%283912298288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![Weston Master V 测光表](https://upload.wikimedia.org/wikipedia/commons/b/b5/My_Weston_Master_V_%283912298288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2009，北美。George Rex from London, England；来源：维基共享资源，馆藏编号 File:My Weston Master V (3912298288).jpg。Sangamo Weston Master V 测光表，硒光电池供电，无需电池即可工作，是胶片时代的经典工具。
+
+点测光允许你对画面某一小块读数：1% 或 5% 的点测区域，让你对逆光下的人脸、舞台上的主角精确曝光。入射光罩与反射式测光窗并存的设计，是测光表的全能形态。看点测先想读哪块：1% 点测对人脸、5% 点测对场景——点测的精度来自你把光圈得多小。

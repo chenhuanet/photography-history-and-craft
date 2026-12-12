@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Photographic_pap
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/09/Photographic_papers._Whitening_and_toning_photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![相纸漂白与调色样张](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Photographic_papers._Whitening_and_toning_photos.jpg/1920px-Photographic_papers._Whitening_and_toning_photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1995，跨地域。Dmitry Makeev；来源：维基共享资源，馆藏编号 File:Photographic papers. Whitening and toning photos.jpg。相纸漂白与调色的工艺样张页，1995 年。调色在定影前后都有做法，金、硒、铁系配方各给出不同色相。
+
+调色（toning）：把银影转化成更耐久的色调——棕调（sepia）、蓝调、硒调。调色不只为了美观，还为了档案保存：硒调银盐照片的耐光年限翻倍。卡尔雅 1876 年为雨果拍的肖像，棕调气质是那个年代的签名。

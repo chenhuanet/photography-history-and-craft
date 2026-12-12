@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/My_growing_lens_
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/27/My_growing_lens_collection._%2840429205344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![镜头收藏](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/My_growing_lens_collection._%2840429205344%29.jpg/1920px-My_growing_lens_collection._%2840429205344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2018，跨地域。John Brighenti from Rockville, MD, United States；来源：维基共享资源，馆藏编号 File:My growing lens collection. (40429205344).jpg。不断增长的镜头收藏：定焦与变焦各占一角，选镜头的本质是用场景倒推焦距与光圈。
+
+镜头收藏的逻辑：每支镜头是一种看世界的方式。长焦压缩空间、广角夸张透视、标准镜头接近肉眼——选型先想清楚要什么空间感，再谈焦段与光圈。

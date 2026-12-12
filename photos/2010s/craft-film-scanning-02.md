@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/2015_04_08_009_A
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/c0/2015_04_08_009_Analogfilme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![胶片（Analogfilme）](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/2015_04_08_009_Analogfilme.jpg/1920px-2015_04_08_009_Analogfilme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2015，欧洲。Friedrich Haag；来源：维基共享资源，馆藏编号 File:2015 04 08 009 Analogfilme.jpg。平铺的各类胶片：135、120 与即时成像并存，扫描前要先分清幅面与类型，决定扫描精度与流程。
+
+扫描是胶片数字化的关口：尘点划痕在放大后无所遁形，清洁与修复由此开始。扫描前先分清幅面与类型（135/120/即时成像），决定扫描精度与流程——幅面越大、颗粒越细，扫描分辨率要求越高。

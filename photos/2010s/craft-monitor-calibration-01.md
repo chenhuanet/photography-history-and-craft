@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/ColorHug2_-_03.j
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/9d/ColorHug2_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![ColorHug2 校色仪](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/ColorHug2_-_03.jpg/1920px-ColorHug2_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2017，跨地域。MathieuMD；来源：维基共享资源，馆藏编号 File:ColorHug2 - 03.jpg。ColorHug2 开源校色仪实拍：挂在屏幕上测出显示器的色彩偏差，再生成 ICC 特性文件校正。
+
+校色仪挂在屏幕上测出显示器的色彩偏差，再生成 ICC 特性文件校正。没校准的屏幕，你看到的颜色不是文件里的颜色——色彩管理的第一步永远是校准显示器。看校色先校屏幕：没校准的屏幕看到的不是文件里的颜色——色彩管理的第一步永远是让显示器说谎最少。

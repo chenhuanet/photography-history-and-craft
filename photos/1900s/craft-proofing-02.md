@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Odilon_Redon_-_P
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/fe/Odilon_Redon_-_Portrait_of_Bonnard_%28Artist%27s_Proof%29_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![博纳尔肖像艺术版](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Odilon_Redon_-_Portrait_of_Bonnard_%28Artist%27s_Proof%29_-_Google_Art_Project.jpg/1920px-Odilon_Redon_-_Portrait_of_Bonnard_%28Artist%27s_Proof%29_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1902，欧洲。Odilon Redon；来源：维基共享资源，馆藏编号 File:Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Project.jpg。奥迪隆·雷东1902年为博纳尔画的肖像艺术版印样：艺术家自留的校样——看样文化的祖先在版画工坊里。
+
+校样是正式输出前的验证：印刷校样版检查颜色与版式，艺术家的 artist's proof 检查版本质量。试印就是出厂前的软打样——正式印之前，先让颜色落在纸上看一眼。

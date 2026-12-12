@@ -63,6 +63,10 @@ image: https://openaccess-cdn.clevelandart.org/2019.51/2019.51_web.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2019.51/2019.51_full.tif
 ---
 
+
 ![伦敦七岔街旧衣店](https://openaccess-cdn.clevelandart.org/2019.51/2019.51_web.jpg)
 
+
 1877，欧洲。John Thomson (Scottish, 1837–1921)；来源：克利夫兰艺术博物馆，馆藏编号 2019.51。伦敦七岔街（Seven Dials）的旧衣店，1877 年，woodburytype 照片，克利夫兰艺术博物馆藏。
+
+伍德伯里型（woodburytype）：1860–1890 年代的photo-mechanical reproduction 工艺，用明胶浮雕转印墨水，影调连续无网点。约翰·汤姆逊 1877 年在伦敦拍的七岔街旧衣店与 Covent Garden 卖花女，是 woodburytype 记录街头日常的代表。

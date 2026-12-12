@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/PhotoSEL_LS21E52
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f9/PhotoSEL_LS21E52_Softbox_Studio_Lighting_Kit.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![柔光箱影室灯光套组](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/PhotoSEL_LS21E52_Softbox_Studio_Lighting_Kit.JPG/1920px-PhotoSEL_LS21E52_Softbox_Studio_Lighting_Kit.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2013，跨地域。Katie Chan；来源：维基共享资源，馆藏编号 File:PhotoSEL LS21E52 Softbox Studio Lighting Kit.JPG。一套完整的柔光箱灯光设备，含灯架、柔光箱与灯头，适合外拍人像的便携布光。
+
+柔光箱把闪光的硬光变成大面积柔光：光源面积越大，阴影越软。圆形出光面在眼中形成圆形眼神光，方形（squarebox）形成方形眼神光——柔光箱是影室人像最常用的修饰方式。看柔光箱先看出光面形状：圆形眼神光圆、方形眼神光方——光的面貌写在被摄者的眼睛里。

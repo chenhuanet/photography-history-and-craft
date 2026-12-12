@@ -63,6 +63,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/1947-07-24a_vyko
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/eb/1947-07-24a_vykort_Helsingborg_Terrassen_och_K%C3%A4rnan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![1947 年赫尔辛堡明信片](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/1947-07-24a_vykort_Helsingborg_Terrassen_och_K%C3%A4rnan.jpg/1920px-1947-07-24a_vykort_Helsingborg_Terrassen_och_K%C3%A4rnan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1947，欧洲。Unknown author Unknown author；来源：维基共享资源，馆藏编号 File:1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg。1947 年 7 月邮戳的瑞典赫尔辛堡明信片，Terrassen 与 Kärnan 塔街景。明信片是 20 世纪前期最典型的民用影像载体。
+
+民间摄影（vernacular photography）：非艺术意图的记录——服务站旁的红杉树、明信片里的海滨浴场。这些照片没有作者署名、没有参展意图，却是时代日常最诚实的证据。

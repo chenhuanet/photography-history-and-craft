@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sheet_no._101_%2
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/db/Sheet_no._101_%28proof_sheet_of_trade_cards_for_whiskey%29_LCCN2003654189.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![威士忌酒卡片校样版](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sheet_no._101_%28proof_sheet_of_trade_cards_for_whiskey%29_LCCN2003654189.jpg/1920px-Sheet_no._101_%28proof_sheet_of_trade_cards_for_whiskey%29_LCCN2003654189.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1864，北美。Popular Graphic Arts；来源：维基共享资源，馆藏编号 File:Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg。1864年的威士忌贸易卡片校样版：一版多格的商业校样——印刷前的确认，比客户看样早了一百年。
+
+校样是正式输出前的验证：印刷校样版检查颜色与版式，艺术家的 artist's proof 检查版本质量。试印就是出厂前的软打样——正式印之前，先让颜色落在纸上看一眼。

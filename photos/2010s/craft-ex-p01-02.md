@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/7/76/Nikon_camera_top_angl
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/76/Nikon_camera_top_angle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![尼康相机顶视图](https://upload.wikimedia.org/wikipedia/commons/7/76/Nikon_camera_top_angle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2015，跨地域。Paxtons Camera Video Digital；来源：维基共享资源，馆藏编号 File:Nikon camera top angle.jpg。尼康机顶俯视图：模式转盘、曝光补偿与快门速度各就各位——熟悉顶盖布局，是盲操曝光的第一步。
+
+曝光三角练习：快门、光圈、感光度三者的联动关系是摄影曝光的基础。尼康机顶俯视图里，模式转盘、曝光补偿与快门速度各就各位——熟悉顶盖布局，等于把曝光逻辑长在手上。练习时先固定一个角，观察另外两个角如何替你付账。

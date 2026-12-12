@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/LSST_2016_Camera
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a9/LSST_2016_Camera_Workshop_Group_Photo_%28rubin-camera-team-2016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![LSST 相机工作组](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/LSST_2016_Camera_Workshop_Group_Photo_%28rubin-camera-team-2016%29.jpg/1920px-LSST_2016_Camera_Workshop_Group_Photo_%28rubin-camera-team-2016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2018，跨地域。NOIRLab/ Vera C. Rubin Observatory/ NSF/ AURA；来源：维基共享资源，馆藏编号 File:LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg。LSST 巡天相机工作组合影（2016）：人类大型数码相机的维护是团队工程，保养与校准写在流程里。
+
+相机是机械设备：快门组与反光板箱是消耗件，定期保养把故障挡在拍摄之前。技师的工作台是摄影行业的另一半——让每一台在役设备多活几年。看技师工作台先找消耗件：快门组、反光板箱、密封圈——保养就是把更换频率高的零件挡在故障之前。

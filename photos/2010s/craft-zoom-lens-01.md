@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Canon_Zoom-Lens_
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/2a/Canon_Zoom-Lens_EF_70-200_F2.8L_IS_II_USM-01a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![Canon EF 70-200mm f/2.8L](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Canon_Zoom-Lens_EF_70-200_F2.8L_IS_II_USM-01a.jpg/1920px-Canon_Zoom-Lens_EF_70-200_F2.8L_IS_II_USM-01a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2015，跨地域。CEphoto, Uwe Aranas；来源：维基共享资源，馆藏编号 File:Canon Zoom-Lens EF 70-200 F2.8L IS II USM-01a.jpg。Canon EF 70-200mm f/2.8L IS II USM 远摄变焦镜头，大三元代表。变焦覆盖中远摄常用段。
+
+变焦镜头：一支镜头覆盖多个焦段。70-200mm f/2.8 是体育与活动的万能焦段，11-22mm 超广角变焦是风光与建筑的备选——变焦的便利是构图自由，代价通常是光圈小一档、体积大一号。

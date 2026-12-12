@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nuancier_Pantone
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/21/Nuancier_Pantone_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![潘通色卡样本册](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nuancier_Pantone_2.jpg/1920px-Nuancier_Pantone_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2005，跨地域。；来源：维基共享资源，馆藏编号 File:Nuancier Pantone 2.jpg。潘通色卡样本册：每一种专色都是一个坐标，色域就是这些坐标能覆盖的空间范围。
+
+色域是颜色能覆盖的空间范围：屏幕的 sRGB、印刷的 CMYK、专色的潘通，各自的色域不同。每一种专色都是一个坐标，色域就是这些坐标能覆盖的空间——超出色域的颜色，设备只能放弃或近似。看色卡先翻目标色号：专色的价值就是把差不多变成就是这个色——编号是色卡的字母表。

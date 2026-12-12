@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/a/a6/Storyboard_-_Iv%C3%A1
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a6/Storyboard_-_Iv%C3%A1n_L%C3%B3pez_Fuente.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![手绘故事板](https://upload.wikimedia.org/wikipedia/commons/a/a6/Storyboard_-_Iv%C3%A1n_L%C3%B3pez_Fuente.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 2021，欧洲。Iván López Fuente；来源：维基共享资源，馆藏编号 File:Storyboard - Iván López Fuente.jpg。手绘故事板教学图：一格一格把镜头预先画出来——拍摄清单的视觉版，现场按优先级执行。
+
+拍摄清单是画面的优先级表：手绘故事板一格一格把镜头预先画出来，现场按优先级执行。清单不是限制创意，是把创意提前排好序——现场 improvisation 的空间留给真正的意外。

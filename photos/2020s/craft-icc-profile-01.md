@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/35mm_IT8_Calibra
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/57/35mm_IT8_Calibration_Target_LaserSoft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![IT8 校准目标](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/35mm_IT8_Calibration_Target_LaserSoft.jpg/1920px-35mm_IT8_Calibration_Target_LaserSoft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2026，跨地域。DYVER；来源：维基共享资源，馆藏编号 File:35mm IT8 Calibration Target LaserSoft.jpg。35毫米IT8校准目标片：为色彩校准而生的标准色块——链路验证的第一件工具，一张胶片就是一次体检。
+
+色彩管理链路：相机、显示器、打印机各有色彩特性文件（ICC），链路验证靠标准色块。IT8 校准目标片与喷墨介质色标组，是让“所见即所得”成为可能的基础设施——没有校准，色彩只是运气。

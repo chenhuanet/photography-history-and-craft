@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Tranquil_White_B
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/43/Tranquil_White_Blossoms_in_Soft_Focus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![柔焦中的白花](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Tranquil_White_Blossoms_in_Soft_Focus.jpg/1920px-Tranquil_White_Blossoms_in_Soft_Focus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2025，跨地域。Derk29；来源：维基共享资源，馆藏编号 File:Tranquil White Blossoms in Soft Focus.jpg。柔焦里的白色花簇：虚化不是失败，是选择——同一支镜头收小光圈，这些花会全部站直。
+
+景深控制练习：大光圈浅景深让主体锐利、焦平面之外全部溶解；柔焦是选择不是失败——同一支镜头收小光圈，虚化的花会全部站直。熊蜂停花是浅景深的标准样本：主体在焦平面上，背景成色块。看景深样张先找焦平面：熊蜂的复眼在焦平面上根根分明，花蕊之外全部融化——这条清晰与模糊的分界线就是光圈写下的。

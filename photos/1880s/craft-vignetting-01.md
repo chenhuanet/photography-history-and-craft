@@ -63,6 +63,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/San_Carlos_Apach
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/90/San_Carlos_Apache_woman_%28F24259_DPLW%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![圣卡洛斯 Apache 女性柔边肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/San_Carlos_Apache_woman_%28F24259_DPLW%29.jpg/1920px-San_Carlos_Apache_woman_%28F24259_DPLW%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 1883，北美。Randall, A. Frank. (but see [1] )；来源：维基共享资源，馆藏编号 File:San Carlos Apache woman (F24259 DPLW).jpg。圣卡洛斯 Apache 女性的工作室肖像，1883–1890 年代间。原图说明明确标注 vignette 肖像：边缘柔和退晕是当时的审美惯例。
+
+晕影（vignetting）：画面边缘自然变暗。19 世纪肖像的柔边晕影是镜头与工艺的特性，也是审美选择——把视线引向中心。圣卡洛斯 Apache 女性、林肯的 CDV 肖像，柔边让面孔成为唯一清晰的存在。

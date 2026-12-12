@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Digital_studio_f
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/c8/Digital_studio_flash._Energy_600_j.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![影室闪光灯头](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Digital_studio_flash._Energy_600_j.jpg/1920px-Digital_studio_flash._Energy_600_j.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2019，跨地域。Dmitry Makeev；来源：维基共享资源，馆藏编号 File:Digital studio flash. Energy 600 j.jpg。影室闪光灯头正面实拍：大面积控制面板与造型灯开关，是影室闪光（strobe）本体的典型样子。
+
+影室闪光（strobe）：瞬间放电的光，凝固运动。裸灯加标准罩是影室闪光最基础的形态，造型灯让你提前看到光效——闪光的色温稳定、亮度可控，是影室的标准光源。

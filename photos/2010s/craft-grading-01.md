@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Editatona_Mujere
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/34/Editatona_Mujeres_en_el_cine_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![影像编辑工作坊](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Editatona_Mujeres_en_el_cine_-_8.jpg/1920px-Editatona_Mujeres_en_el_cine_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2016，跨地域。ProtoplasmaKid；来源：维基共享资源，馆藏编号 File:Editatona Mujeres en el cine - 8.jpg。影像编辑工作坊现场：多人同屏调色，数码调色的协作形态——调色从个人暗房手艺变成流水线工序。
+
+调色是从个人暗房手艺到团队协作的转变：多人同屏调色、参数共享、版本管理。数码调色让“暗房”变成了可以协作的空间，但核心没变——用影调与色彩讲情绪。

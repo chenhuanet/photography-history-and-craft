@@ -61,6 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/0/05/Ida_Wyman_in_the_ACME
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/05/Ida_Wyman_in_the_ACME_Darkroom_%281943_ACME_press_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![艾达·怀曼在暗房](https://upload.wikimedia.org/wikipedia/commons/0/05/Ida_Wyman_in_the_ACME_Darkroom_%281943_ACME_press_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 1943，北美。ACME Newspictures；来源：维基共享资源，馆藏编号 File:Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg。1943年，艾达·怀曼在ACME新闻图片社暗房工作：她从世界博览会买来第一台相机，后来成为摄影团队成员——暗房是那个年代照片的出生地。
+
+暗房是摄影的另一半：显影、停显、定影、水洗，每一步的温度与时间决定影调。从报纸照片到个人暗房，暗房既是技术也是仪式——照片在药水里慢慢浮现的过程，是数字时代稀缺的“等待”。

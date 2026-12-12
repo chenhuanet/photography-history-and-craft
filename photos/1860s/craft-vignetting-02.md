@@ -63,6 +63,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/a/ae/Abraham_Lincoln_O-90_
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/ae/Abraham_Lincoln_O-90_by_Berger%2C_1864.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![Lincoln CDV 肖像（1864）](https://upload.wikimedia.org/wikipedia/commons/a/ae/Abraham_Lincoln_O-90_by_Berger%2C_1864.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+
 1864，北美。Anthony Berger in Washington, D.C.；来源：维基共享资源，馆藏编号 File:Abraham Lincoln O-90 by Berger, 1864.jpg。Berger 工作室 1864 年 2 月的 Lincoln 名片式肖像（carte-de-visite）。这一时期的 CDV 普遍用柔边晕影处理边缘。
+
+晕影（vignetting）：画面边缘自然变暗。19 世纪肖像的柔边晕影是镜头与工艺的特性，也是审美选择——把视线引向中心。圣卡洛斯 Apache 女性、林肯的 CDV 肖像，柔边让面孔成为唯一清晰的存在。

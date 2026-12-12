@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2013-08-14_23-15
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/21/2013-08-14_23-15-05-startrails-malsaucy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![马尔索星轨](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2013-08-14_23-15-05-startrails-malsaucy.jpg/1920px-2013-08-14_23-15-05-startrails-malsaucy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2013，欧洲。Thomas Bresson；来源：维基共享资源，馆藏编号 File:2013-08-14 23-15-05-startrails-malsaucy.jpg。法国马尔索的星轨长曝：三脚架+长时间曝光+低感光度，暗光拍摄的三件套缺一不可。
+
+暗光拍摄的三件套：三脚架、长时间曝光、低感光度。星轨是极端形态——长时曝光把星星的运行轨迹画成圆弧，国际空间站上的星轨连地球的光都盖不住。看星轨先找圆心：所有弧线绕着天极转——圆心的位置决定曝光时长与跟踪方式，星轨是地球的自转签名。

@@ -62,6 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Stars_and_Milky_
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d0/Stars_and_Milky_Way_over_%C3%85byfjorden_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![Åbyfjorden 银河](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Stars_and_Milky_Way_over_%C3%85byfjorden_1.jpg/1920px-Stars_and_Milky_Way_over_%C3%85byfjorden_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2019，欧洲。W.carter；来源：维基共享资源，馆藏编号 File:Stars and Milky Way over Åbyfjorden 1.jpg。挪威 Åbyfjorden 上空的银河长曝：高感光度+大光圈+星空跟踪，夜空曝光的参数组合范本。
+
+夜空曝光：高感光度+大光圈+星空跟踪。银河从地平线升起，暗空保护下的长曝光把星点与气辉一并记录——光污染是夜空摄影最大的敌人，暗空是资源。看银河先找暗空：光污染会把星点淹掉——银心从地平线升起的那段曝光，是暗空资源给摄影人的礼物。

@@ -61,6 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Wasp_eye.jpg/192
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4a/Wasp_eye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 ---
 
+
 ![黄蜂复眼](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Wasp_eye.jpg/1920px-Wasp_eye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+
 2015，跨地域。Nunzio Santisi；来源：维基共享资源，馆藏编号 File:Wasp eye.jpg。黄蜂复眼的微距：小格里藏着整个成像系统——微距的锐度以复眼为极限考题。
+
+微距细节练习：黄蜂复眼的小格里藏着整个成像系统，蛾翅鳞片是一排细瓦——微距把肉眼忽略的秩序放大给你看。倒接环加变焦是高倍放大的入门方案。看微距先找焦平面上的结构：复眼的小格、鳞片的细瓦——微距的锐度考题不是拍得到，是拍得清结构。
