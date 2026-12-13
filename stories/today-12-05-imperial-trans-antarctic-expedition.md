@@ -12,10 +12,6 @@ cover: today-12-05-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Imperial Trans-Antarctic Expedition
-  url: https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition
-- title: 中文维基 · 大英帝國橫越南極遠征
-  url: https://zh.wikipedia.org/wiki/大英帝國橫越南極遠征
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:19160602_Sir_E._Shackleton_Safe_-_The_Times_(London).jpg

@@ -12,10 +12,6 @@ cover: today-08-01-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · I-35W Mississippi River bridge
-  url: https://en.wikipedia.org/wiki/I-35W_Mississippi_River_bridge
-- title: 中文维基 · I-35W密西西比河大桥
-  url: https://zh.wikipedia.org/wiki/I-35W密西西比河大桥
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:I-35W-officials-Minneapolis-20070810.jpg

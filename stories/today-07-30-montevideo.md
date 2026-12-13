@@ -12,10 +12,6 @@ cover: today-07-30-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Montevideo
-  url: https://en.wikipedia.org/wiki/Montevideo
-- title: 中文维基 · 蒙得维的亚
-  url: https://zh.wikipedia.org/wiki/蒙得维的亚
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Bay_View_(139649779).jpeg

@@ -12,10 +12,6 @@ cover: today-07-01-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Grant Park Music Festival
-  url: https://en.wikipedia.org/wiki/Grant_Park_Music_Festival
-- title: 中文维基 · 格蘭特公園音樂節
-  url: https://zh.wikipedia.org/wiki/格蘭特公園音樂節
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Helen_Morgan.jpg

@@ -12,10 +12,6 @@ cover: today-05-15-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Vincent van Gogh
-  url: https://en.wikipedia.org/wiki/Vincent_van_Gogh
-- title: 中文维基 · 文森特·梵高
-  url: https://zh.wikipedia.org/wiki/文森特·梵高
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Kee_Vos_met_zoon_Jan-cropped.jpg

@@ -20,17 +20,17 @@ c. 1860s，欧洲。Giorgio Sommer (Italian, 1834–1914)；来源：克利夫�
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。1860 年代索默尔在那不勒斯拍摄了大量雕塑与考古遗存照片：雕塑照片的兴起与考古学、旅游业和复制需求同步。照片可以传播原作形象，但不能替代原作——材质、尺度与光影体验是照片无法传递的。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看标题：作品与馆藏的官方命名；再看画面：光影与角度如何塑造形体；最后看说明：工艺与年代。雕塑照片的价值不在替代，而在传播与记录：它让无法到场的人「看见」原作，也为雕塑保存了影像档案——但观看照片时，要记得照片是转译，不是原作。
 
 ## English
 
 **Question**
 
-
+Can a sculpture photograph replace the original?
 
 **How to look**
 
@@ -38,12 +38,13 @@ c. 1860s，欧洲。Giorgio Sommer (Italian, 1834–1914)；来源：克利夫�
 
 **Record**
 
-Farnese Hercules, Museum of Naples, Italy, c. 1860s. Giorgio Sommer (Italian, 1834–1914) and Europe. Medium: documentary photograph. Source: Cleveland Museum of Art. Licence: CC0 1.0. This English entry records the object metadata; it adds no attribution, condition report or provenance claim beyond the cited source.
+Untitled sculpture photograph, c. 1860s, Europe. Giorgio Sommer (Italian, 1834–1914). Source: Cleveland Museum of Art. This English entry records the object metadata; it adds no attribution, condition report or provenance claim beyond the cited source.
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. In the 1860s Sommer photographed many sculptures and archaeological remains in Naples: the rise of sculpture photography went together with archaeology, tourism and the demand for reproductions. A photograph can spread the image of an original but cannot replace it — material, scale and the experience of light and shade are beyond the photograph's reach.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the title first: the official naming of work and holdings; then the frame: how light and angle shape the figure; finally the record: process and date. The photograph lets those who cannot attend see the original — it is a translation, not the original.
+

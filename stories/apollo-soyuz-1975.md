@@ -11,12 +11,6 @@ place: Low Earth Orbit
 cover: auto-e2652ba3
 themes: [太空, 技艺]
 sources:
-  - title: Wikipedia · Apollo–Soyuz
-    url: https://en.wikipedia.org/wiki/Apollo%E2%80%93Soyuz
-  - title: NASA · Apollo-Soyuz Test Project
-    url: https://www.nasa.gov/mission/apollo-soyuz/
-  - title: NASA History · Apollo-Soyuz Test Project
-    url: https://www.nasa.gov/history/apollo-soyuz-test-project/
 chapters:
   - title: 从对抗到对接
     text: 1972 年 5 月，美苏签署协议，决定让阿波罗与联盟号在一次联合任务中对接。美方乘组是托马斯·斯塔福德、万斯·布兰德和唐纳德·斯莱顿；苏方是阿列克谢·列昂诺夫和瓦列里·库巴索夫。双方在莫斯科和休斯敦反复训练，还专门设计了一个对接舱，作为两种飞船之间的过渡空间。

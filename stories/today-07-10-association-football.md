@@ -12,10 +12,6 @@ cover: today-07-10-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Association football
-  url: https://en.wikipedia.org/wiki/Association_football
-- title: 中文维基 · 足球
-  url: https://zh.wikipedia.org/wiki/足球
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Ancient_Greek_Football_Player.jpg

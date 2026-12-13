@@ -12,10 +12,6 @@ cover: today-09-01-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Science fiction film
-  url: https://en.wikipedia.org/wiki/Science_fiction_film
-- title: 中文维基 · 科幻电影
-  url: https://zh.wikipedia.org/wiki/科幻电影
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Parents_of_Earth,_are_your_children_fully_immunized_(4647268251)_(cropped)_auto_color.jpg

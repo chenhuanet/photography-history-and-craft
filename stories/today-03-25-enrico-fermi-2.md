@@ -12,10 +12,6 @@ cover: today-03-25-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Enrico Fermi
-  url: https://en.wikipedia.org/wiki/Enrico_Fermi
-- title: 中文维基 · 恩里科·费米
-  url: https://zh.wikipedia.org/wiki/恩里科·费米
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Atomic_physicists_Ernest_O._Lawrence,_Enrico_Fermi,_and_Isidor_Rabi_-_NARA_-_558595.jpg

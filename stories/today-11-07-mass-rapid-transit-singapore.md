@@ -12,10 +12,6 @@ cover: today-11-07-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Mass Rapid Transit (Singapore)
-  url: https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)
-- title: 中文维基 · 新加坡地鐵
-  url: https://zh.wikipedia.org/wiki/新加坡地鐵
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Adi_Sumarmo_Arport_Line.png

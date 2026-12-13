@@ -12,10 +12,6 @@ cover: today-08-05-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Juno (spacecraft)
-  url: https://en.wikipedia.org/wiki/Juno_(spacecraft)
-- title: 中文维基 · 朱诺号
-  url: https://zh.wikipedia.org/wiki/朱诺号
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg

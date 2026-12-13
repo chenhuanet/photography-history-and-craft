@@ -12,10 +12,6 @@ cover: today-08-18-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Russian Civil War
-  url: https://en.wikipedia.org/wiki/Russian_Civil_War
-- title: 中文维基 · 俄国内战
-  url: https://zh.wikipedia.org/wiki/俄国内战
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Dismembered_Russia_%E2%80%94_Some_Fragments_(NYT_article,_Feb._17,_1918).png

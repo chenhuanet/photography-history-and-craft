@@ -14,12 +14,19 @@ title_en: Daguerreotype
 
 判断年代要看铜板厚度、保护玻璃和盒内衬纸，1860 年代后出现更薄的板。修复交给专业机构，不要自行抛光或上蜡，汞残留有毒。拍摄角度改变反光，翻拍用柔光要避开镜面反射，否则只见相机。
 
-翻拍别用机顶闪光。
+**历史与位置**
 
+达盖尔版一般认为于 1839 年公布，是世界上第一个实用的摄影工艺，流通数十年后被湿版取代；存世银版是摄影史研究的重要实物。
+
+**常见误区**
+
+自行抛光上蜡试图擦亮图像，会彻底毁掉画面；翻拍用机顶闪光，只拍到反光和相机；忽视汞残留的毒性。
+
+**检查点**
+
+翻拍用柔光避开镜面反射；研究看版型、封条和盒体；修复交专业机构；装盒避湿，别用强光直射扫描。
 ---
 
 ## English
 
-**Definition**
-
-The 1839 silver-on-copper process, unique and unreproducible.
+The daguerreotype is a direct positive made on a silvered copper plate sensitized in iodine vapour, developed with mercury vapour and fixed with hypo. Like a mirror, the image appears only when the plate is tilted, and the surface is extremely fragile, never to be wiped. Plates are housed under glass in a case to protect them from fingerprints and moisture. Study the plate format, seal, maker's mark and case construction for dating; thinner plates became common from the 1860s. Mercury residues are toxic, so restoration belongs to professional labs, never to polishing or waxing. When photographing a plate, use soft light angled away from the specular reflection, or the frame will show only the camera. Do not scan with harsh direct light.

@@ -12,10 +12,6 @@ cover: today-08-28-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Galileo (spacecraft)
-  url: https://en.wikipedia.org/wiki/Galileo_(spacecraft)
-- title: 中文维基 · 伽利略号探测器
-  url: https://zh.wikipedia.org/wiki/伽利略号探测器
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg

@@ -13,10 +13,6 @@ cover: today-12-14-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Giacomo Puccini
-  url: https://en.wikipedia.org/wiki/Giacomo_Puccini
-- title: 中文维基 · 贾科莫·普契尼
-  url: https://zh.wikipedia.org/wiki/贾科莫·普契尼
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:A.Villa_(Ravello,_12_febbraio_1865_%E2%80%93_Milano,_31_dicembre_1906),_Giacomo_Puccini_a_Cavallo_al_lago_di_Massaciuccoli.jpg

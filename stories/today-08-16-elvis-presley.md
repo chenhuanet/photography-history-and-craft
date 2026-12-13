@@ -12,10 +12,6 @@ cover: today-08-16-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Elvis Presley
-  url: https://en.wikipedia.org/wiki/Elvis_Presley
-- title: 中文维基 · 艾維斯·皮禮士利
-  url: https://zh.wikipedia.org/wiki/艾維斯·皮禮士利
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Elvis-nixon.jpg

@@ -12,10 +12,6 @@ cover: today-05-20-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · 2013 Moore tornado
-  url: https://en.wikipedia.org/wiki/2013_Moore_tornado
-- title: 中文维基 · 2013年穆尔龙卷风
-  url: https://zh.wikipedia.org/wiki/2013年穆尔龙卷风
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:A_wooden_cross_stands_as_a_monument_to_one_of_the_students_killed_at_the_Plaza_Towers_Elementary_School_in_Moore,_Okla.,_May_28,_2013_130528-Z-VF620-4060.jpg

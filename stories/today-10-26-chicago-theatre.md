@@ -12,10 +12,6 @@ cover: today-10-26-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Chicago Theatre
-  url: https://en.wikipedia.org/wiki/Chicago_Theatre
-- title: 中文维基 · 芝加哥劇院
-  url: https://zh.wikipedia.org/wiki/芝加哥劇院
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:HistoricPlacesNationalRegisterPlaque.JPG

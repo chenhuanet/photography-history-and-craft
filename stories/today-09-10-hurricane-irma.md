@@ -12,10 +12,6 @@ cover: today-09-10-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Hurricane Irma
-  url: https://en.wikipedia.org/wiki/Hurricane_Irma
-- title: 中文维基 · 颶風艾瑪
-  url: https://zh.wikipedia.org/wiki/颶風艾瑪
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Florida_night-time_satellite_image_before-and-after_Hurricane_Irma.jpg

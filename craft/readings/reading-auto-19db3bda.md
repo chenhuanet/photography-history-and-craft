@@ -20,17 +20,17 @@ work: auto-19db3bda
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。庄园影像常同时呈现两种视线：劳动者在画面中劳作，所有者的视线在画面之外。标题里的名字把土地与家族绑定，画面则记录收获场景——谁被拍成劳动者，谁被拍成风景的主人，是这类照片的核心问题。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看标题：名字属于谁；再看画面：劳动动作集中在谁身上；最后看说明：庄园主是否在场。记录字段提醒我们：收获场景的「丰收叙事」，往往掩盖了劳动与土地的所有权关系。
 
 ## English
 
 **Question**
 
-
+In the estate image, who works and who watches?
 
 **How to look**
 
@@ -38,12 +38,13 @@ work: auto-19db3bda
 
 **Record**
 
-Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán Colm's vineyard, Mendoza, Argentina, harvest scene), 1900. （）. Medium: documentary photograph. Source: Wikimedia Commons. Licence: Public domain. This English entry records the object metadata; it adds no attribution, condition report or provenance claim beyond the cited source.
+Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán Colm's vineyard, Mendoza, Argentina, harvest scene), 1900. Medium: documentary photograph. Source: Wikimedia Commons. Licence: Public domain. This English entry records the object metadata; it adds no attribution, condition report or provenance claim beyond the cited source.
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Estate imagery often presents two gazes at once: labourers working inside the frame, the owner's gaze outside it. The name in the title binds land to family; the frame records a harvest scene. Who is photographed as labourer and who as master of the landscape is the core question of such images.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the title first: whose name; then the frame: on whom the labour concentrates; finally the caption: is the owner present. The harvest narrative often covers the relations of labour and land ownership.
+

@@ -11,12 +11,6 @@ place: San Francisco, USA
 cover: auto-9da87c55
 themes: [技艺, 街巷]
 sources:
-  - title: Wikipedia · Golden Gate Bridge
-    url: https://en.wikipedia.org/wiki/Golden_Gate_Bridge
-  - title: Golden Gate Bridge Highway & Transportation District · History
-    url: https://www.goldengate.org/bridge/history-research/
-  - title: Library of Congress · Golden Gate Bridge
-    url: https://www.loc.gov/pictures/search/?q=golden%20gate%20bridge
 chapters:
   - title: 海峡
     text: 金门海峡把旧金山半岛和马林县隔开。在桥建成之前，两岸往来主要靠渡轮。1933 年 1 月，金门大桥开工。工程师约瑟夫·斯特劳斯负责整体工程，欧文·莫罗确定装饰艺术风格的桥塔造型。

@@ -12,10 +12,6 @@ cover: today-03-20-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Eyjafjallajökull
-  url: https://en.wikipedia.org/wiki/Eyjafjallajökull
-- title: 中文维基 · 埃亚菲亚德拉冰盖
-  url: https://zh.wikipedia.org/wiki/埃亚菲亚德拉冰盖
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:%C3%9E%C3%B3rsm%C3%B6rk_Eyjafjallaj%C3%B6kull_1_Iceland_(cropped).jpg

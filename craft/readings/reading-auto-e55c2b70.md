@@ -22,17 +22,17 @@ Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。2024 年国际空间站上的宇航员拍到南半球极光把联盟号飞船剪影衬托出来：大气发光现象成为背景屏幕，人造物成为前景轮廓。这类影像属于空间站常规记录，同时是极佳的公共传播素材。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看尺度：轨道视角提示高度；再看仪器：拍摄设备与记录机构；最后看色彩：真实光色与处理。极光照片把大气层变成屏幕的关键在于视角：从轨道上看，极光不是天空现象，而是环绕地球的系统——人造飞船因此成为测量这个系统的参照物。
 
 ## English
 
 **Question**
 
-How does an aurora turn the atmosphere into a screen?
+How does the aurora turn the atmosphere into a screen?
 
 **How to look**
 
@@ -46,8 +46,9 @@ Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. In 2024 astronauts on the International Space Station photographed the southern aurora silhouetting the Soyuz spacecraft: the glowing atmosphere becomes a background screen and the man-made object becomes a foreground outline. Such imagery belongs to the station's routine records while serving as excellent public-communication material.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read scale first: the orbital view suggests altitude; then the instrument: camera and recording institution; finally the colour: real light colour against processing. The man-made ship becomes the reference by which the auroral system is measured.
+

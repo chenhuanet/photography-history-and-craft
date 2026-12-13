@@ -12,10 +12,6 @@ cover: today-08-02-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · California Institute of Technology
-  url: https://en.wikipedia.org/wiki/California_Institute_of_Technology
-- title: 中文维基 · 加州理工學院
-  url: https://zh.wikipedia.org/wiki/加州理工學院
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Bridge_Laboratory_1921.png

@@ -12,10 +12,6 @@ cover: today-09-29-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Walt Disney Animation Studios
-  url: https://en.wikipedia.org/wiki/Walt_Disney_Animation_Studios
-- title: 中文维基 · 華特迪士尼動畫工作室
-  url: https://zh.wikipedia.org/wiki/華特迪士尼動畫工作室
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Mickey_Mouse_in_Plane_Crazy_(1928).jpg

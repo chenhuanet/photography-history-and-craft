@@ -12,10 +12,6 @@ cover: today-05-16-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Lockheed F-104 Starfighter
-  url: https://en.wikipedia.org/wiki/Lockheed_F-104_Starfighter
-- title: 中文维基 · F-104星式戰鬥機
-  url: https://zh.wikipedia.org/wiki/F-104星式戰鬥機
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:F-104A_US_Navy_with_AIM-9_NWC_China_Lake_1960.jpeg

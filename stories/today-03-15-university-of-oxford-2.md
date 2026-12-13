@@ -12,10 +12,6 @@ cover: today-03-15-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · University of Oxford
-  url: https://en.wikipedia.org/wiki/University_of_Oxford
-- title: 中文维基 · 牛津大学
-  url: https://zh.wikipedia.org/wiki/牛津大学
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:CS_Lewis_photo_on_dust_jacket.jpg

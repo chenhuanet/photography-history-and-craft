@@ -13,10 +13,6 @@ cover: today-04-28-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · University of Santo Tomas
-  url: https://en.wikipedia.org/wiki/University_of_Santo_Tomas
-- title: 中文维基 · 聖多默大學 (菲律賓)
-  url: https://zh.wikipedia.org/wiki/聖多默大學_(菲律賓)
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:FvfUST9617_43.JPG

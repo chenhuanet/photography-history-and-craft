@@ -14,10 +14,19 @@ title_en: HDR
 
 包围张数按场景跨度定，通常三到五张，间隔一档；先拍一张正常曝光看直方图。合成后用蒙版控制局部，别把天空压成塑料，暗部提亮要留噪点。手持 HDR 要开自动对齐，运动物体别用，拍 RAW，三脚架，快门线。
 
+**常见误区**
+
+包围时动光圈导致合成错位；合成过度把天空压成塑料感；手持 HDR 拍运动场景出重影。
+
+**检查点**
+
+三脚架固定光圈只变快门；张数按跨度定；合成后蒙版局部控制；运动物体别用 HDR。
+
+**历史与位置**
+
+HDR 合成在世纪之交随数码摄影普及，早期靠专业软件，今天已内置于相机与修图软件；它让单张无法容纳的大光比场景重新可行。
 ---
 
 ## English
 
-**Definition**
-
-Combining exposures to extend range.
+High dynamic range imaging merges several bracketed exposures into one file that keeps highlight and shadow detail. Shoot on a tripod with the aperture fixed, changing only shutter speed, so frames align and moving subjects do not ghost. Three to five frames at one-stop intervals cover most scenes; take a normal exposure first and read the histogram. Blend software then aligns and merges, but local control remains necessary: masks prevent plastic skies and preserve noise in lifted shadows. Handheld HDR needs auto-alignment and unsuitable motion. Single RAW files can be pushed, but only so far; bracketing is not a substitute for exposure judgement, and over-merging turns a scene into grey fog rather than a believable wide-range view.

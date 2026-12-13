@@ -13,10 +13,6 @@ cover: today-09-08-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Elizabeth II
-  url: https://en.wikipedia.org/wiki/Elizabeth_II
-- title: 中文维基 · 伊丽莎白二世
-  url: https://zh.wikipedia.org/wiki/伊丽莎白二世
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:ElizabethIItroopingcolour_crop.jpg

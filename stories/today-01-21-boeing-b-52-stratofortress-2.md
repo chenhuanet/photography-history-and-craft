@@ -12,10 +12,6 @@ cover: today-01-21-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Boeing B-52 Stratofortress
-  url: https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress
-- title: 中文维基 · B-52同溫層堡壘戰略轟炸機
-  url: https://zh.wikipedia.org/wiki/B-52同溫層堡壘戰略轟炸機
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:B-52H_Bomb_Bay_-_1984_at_Ellsworth_AFB.jpg

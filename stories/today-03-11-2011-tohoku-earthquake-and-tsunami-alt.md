@@ -13,10 +13,6 @@ cover: today-03-11-alt1
 themes:
 - 历史
 sources:
-- title: Wikipedia · 2011 Tōhoku earthquake and tsunami
-  url: https://en.wikipedia.org/wiki/2011_Tōhoku_earthquake_and_tsunami
-- title: 中文维基 · 2011年日本東北地方太平洋近海地震
-  url: https://zh.wikipedia.org/wiki/2011年日本東北地方太平洋近海地震
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:2011TsunamiFireVehicles.jpg

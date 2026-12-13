@@ -12,10 +12,6 @@ cover: today-03-12-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · St. Francis Dam
-  url: https://en.wikipedia.org/wiki/St._Francis_Dam
-- title: 中文维基 · 聖法蘭西斯水壩
-  url: https://zh.wikipedia.org/wiki/聖法蘭西斯水壩
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:St._Francis_Dam_after_the_1928_failure.jpg

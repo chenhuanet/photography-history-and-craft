@@ -12,10 +12,6 @@ cover: today-12-13-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Beyoncé
-  url: https://en.wikipedia.org/wiki/Beyoncé
-- title: 中文维基 · 碧昂絲
-  url: https://zh.wikipedia.org/wiki/碧昂絲
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Beyonce_-_The_Formation_World_Tour,_at_Wembley_Stadium_in_London,_England.jpg

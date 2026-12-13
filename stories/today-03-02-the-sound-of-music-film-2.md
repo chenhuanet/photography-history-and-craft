@@ -12,10 +12,6 @@ cover: today-03-02-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · The Sound of Music (film)
-  url: https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)
-- title: 中文维基 · 音乐之声 (电影)
-  url: https://zh.wikipedia.org/wiki/音乐之声_(电影)
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:The_Sound_of_Music_Christopher_Plummer_and_Julie_Andrews.jpg

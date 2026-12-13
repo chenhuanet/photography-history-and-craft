@@ -12,10 +12,6 @@ cover: today-01-25-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Avatar (2009 film)
-  url: https://en.wikipedia.org/wiki/Avatar_(2009_film)
-- title: 中文维基 · 阿凡达
-  url: https://zh.wikipedia.org/wiki/阿凡达
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Zoe_Saldana_(Headshot).jpg

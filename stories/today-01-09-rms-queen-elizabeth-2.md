@@ -12,10 +12,6 @@ cover: today-01-09-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · RMS Queen Elizabeth
-  url: https://en.wikipedia.org/wiki/RMS_Queen_Elizabeth
-- title: 中文维基 · 伊利沙伯皇后號郵輪
-  url: https://zh.wikipedia.org/wiki/伊利沙伯皇后號郵輪
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Postcard_Stevens_with_RMS_Queen_Elizabeth.jpg

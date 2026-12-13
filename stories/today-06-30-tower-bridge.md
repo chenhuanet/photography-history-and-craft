@@ -12,10 +12,6 @@ cover: today-06-30-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Tower Bridge
-  url: https://en.wikipedia.org/wiki/Tower_Bridge
-- title: 中文维基 · 倫敦塔橋
-  url: https://zh.wikipedia.org/wiki/倫敦塔橋
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:London_Blitz_791940.jpg

@@ -12,10 +12,6 @@ cover: today-02-10-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Roy Lichtenstein
-  url: https://en.wikipedia.org/wiki/Roy_Lichtenstein
-- title: 中文维基 · 罗伊·利希滕斯坦
-  url: https://zh.wikipedia.org/wiki/罗伊·利希滕斯坦
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Roy_Lichtenstein,_painter_1969_(cropped).jpg

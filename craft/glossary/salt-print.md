@@ -12,6 +12,8 @@ title_en: Salt Print
 
 盐印，1840 年代最早的摄影印相工艺之一，用食盐和硝酸银敏化纸，阳光曝光后定影。它呈暖褐、哑光、层次柔，纸纹明显。曝光靠太阳，阴影要长时间。定影不足会变黑，水洗要充分。看原作注意纸边和色调。盐印和氰版、铂金同属接触印相，底片要和纸等大；现代复兴用数字负片。配方里盐的纯度和纸的施胶影响很大，先小样。阳光强弱变化快，用试条定时间。收藏避光防潮，别用胶带。戴手套，标注工艺，留小样，防折，平放，防潮，轻拿。
 
+盐印在摄影史中是第一批可商业化的印相工艺，与达盖尔银版同年公开，早期摄影书籍与旅行相册多用它。它与蛋白、火棉胶工艺的区别在于影像位于纸纤维表层，质感粗犷、色调暖褐。常见误区：水洗不足导致影像后期变黑；或忽视纸的施胶，药液渗进纸基造成不均。练习建议：从涂布到曝光建立流程卡，记录盐浓度、施胶方式与日照时间，先小样定参数，再正式印相。
+
 防潮。
 
 ---
@@ -20,4 +22,5 @@ title_en: Salt Print
 
 **Definition**
 
-Early paper sensitised with salt and silver nitrate.
+Salt printing is one of the earliest photographic processes, from the 1840s: paper sensitized with salt and silver nitrate, exposed in sunlight and fixed. It gives warm brown, matte images with soft tone and visible paper texture. Exposure relies on the sun, needing long times in shadow. Under-fixed images darken; wash thoroughly. Look for paper edges and tonality in originals. Like cyanotype and platinum, salt printing is a contact process, so the negative must match the paper. It was among the first commercial print processes, published the same year as the daguerreotype, and early books and travel albums used it. Test salt purity and sizing with small samples first, and build a process card recording concentration, sizing and exposure time. Record the salt concentration, the sizing and the sunlight hours for each print, and retest on new paper.
+

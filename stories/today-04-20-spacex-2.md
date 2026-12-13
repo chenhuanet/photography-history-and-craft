@@ -12,10 +12,6 @@ cover: today-04-20-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · SpaceX
-  url: https://en.wikipedia.org/wiki/SpaceX
-- title: 中文维基 · SpaceX
-  url: https://zh.wikipedia.org/wiki/SpaceX
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg

@@ -12,10 +12,6 @@ cover: today-12-18-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · On Her Majesty's Secret Service (film)
-  url: https://en.wikipedia.org/wiki/On_Her_Majesty's_Secret_Service_(film)
-- title: 中文维基 · 鐵金剛勇破雪山堡
-  url: https://zh.wikipedia.org/wiki/鐵金剛勇破雪山堡
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Est%C3%A1tua_de_Dom_Carlos_I.JPG

@@ -12,10 +12,6 @@ cover: today-12-24-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · North Island
-  url: https://en.wikipedia.org/wiki/North_Island
-- title: 中文维基 · 北島 (紐西蘭)
-  url: https://zh.wikipedia.org/wiki/北島_(紐西蘭)
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:NewZealand.A2002296.2220.250m_North_Island_crop.jpg

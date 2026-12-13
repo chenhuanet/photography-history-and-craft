@@ -12,10 +12,6 @@ cover: today-11-03-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Godzilla (1954 film)
-  url: https://en.wikipedia.org/wiki/Godzilla_(1954_film)
-- title: 中文维基 · 哥吉拉 (1954年)
-  url: https://zh.wikipedia.org/wiki/哥吉拉_(1954年)
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Godzilla_(1954)_cast.jpg

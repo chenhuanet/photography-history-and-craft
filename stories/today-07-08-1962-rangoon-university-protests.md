@@ -12,10 +12,6 @@ cover: today-07-08-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · 1962 Rangoon University protests
-  url: https://en.wikipedia.org/wiki/1962_Rangoon_University_protests
-- title: 中文维基 · 1962年仰光大學抗議事件
-  url: https://zh.wikipedia.org/wiki/1962年仰光大學抗議事件
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:1962_Rangoon_University_Protests3.jpg

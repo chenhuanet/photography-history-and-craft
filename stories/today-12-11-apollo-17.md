@@ -12,10 +12,6 @@ cover: today-12-11-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Apollo 17
-  url: https://en.wikipedia.org/wiki/Apollo_17
-- title: 中文维基 · 阿波罗17号
-  url: https://zh.wikipedia.org/wiki/阿波罗17号
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg

@@ -12,10 +12,6 @@ cover: today-05-25-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Gilbert and Sullivan
-  url: https://en.wikipedia.org/wiki/Gilbert_and_Sullivan
-- title: 中文维基 · 吉爾伯特與薩利文
-  url: https://zh.wikipedia.org/wiki/吉爾伯特與薩利文
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:George_Grossmith_as_Reginald_Bunthorne_in_Gilbert_and_Sullivan%27s_Patience_(1881).jpg

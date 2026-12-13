@@ -12,10 +12,6 @@ cover: today-08-08-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Zebra crossing
-  url: https://en.wikipedia.org/wiki/Zebra_crossing
-- title: 中文维基 · 斑馬線
-  url: https://zh.wikipedia.org/wiki/斑馬線
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Abbey_Road_Zebra.jpg

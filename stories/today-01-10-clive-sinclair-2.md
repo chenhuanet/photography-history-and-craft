@@ -12,10 +12,6 @@ cover: today-01-10-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Clive Sinclair
-  url: https://en.wikipedia.org/wiki/Clive_Sinclair
-- title: 中文维基 · 克莱夫·辛克莱
-  url: https://zh.wikipedia.org/wiki/克莱夫·辛克莱
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Sinclair.600pix.crop.jpg

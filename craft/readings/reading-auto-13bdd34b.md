@@ -22,11 +22,11 @@ STS-51-L preflight breakfast；NASA；1986；来源：Wikimedia Commons。页面
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。航天机构档案里的早餐照片属于「计划影像」：它记录的是发射前例行的一天。灾难发生之后，这类日常照片被重新检索，与后来的事件并置，产生了强烈的事后意义——这是档案摄影特有的时间性。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。观看时先确认现场：这是发射前还是发射后；再看谁被拍、谁在拍：机构摄影的意图是什么；最后看时间：照片本身不知道未来。记录字段提醒我们：日常照片的价值，常常是事后被赋予的。
 
 ## English
 
@@ -46,8 +46,9 @@ STS-51-L preflight breakfast; NASA; 1986; source: Wikimedia Commons. The page us
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Breakfast photographs in space-agency archives belong to planned imagery: they record the routine of a launch day. After the disaster, such everyday photographs were searched again and set beside later events, acquiring a strong after-the-fact meaning — a temporality peculiar to archival photography.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Confirm the site first: before or after the launch; then who is photographed and who photographs; finally the time: the photograph itself does not know the future. The value of everyday photographs is often assigned afterwards.
+

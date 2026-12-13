@@ -20,17 +20,17 @@ work: auto-18b380fb
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。1900 年前后的家庭合影多为影室拍摄：站位、座位与姿态遵循当时的礼仪规范，谁坐中间、谁站后排、谁被抱着，都对应家庭内部的等级与亲密关系。合影因此既是肖像，也是家庭结构的可视化。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看标题与馆藏信息，再看画面中的站位次序，最后读说明：三步能把「一张全家福」读成「一套关系图」。站位不是偶然安排，而是当时社会规范在镜头前的呈现；理解这一点，照片才从私人记忆变成公共档案。
 
 ## English
 
 **Question**
 
-
+What does the arrangement of a family group portrait tell us?
 
 **How to look**
 
@@ -42,8 +42,9 @@ StateLibQld 1 200935 Family posing for, 1900. Item is held by John Oxley Library
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Family group portraits around 1900 were mostly studio-made: arrangement, seating and posture followed the etiquette of the time. Who sat in the centre, who stood behind, who was held — each corresponded to family rank and intimacy. The portrait is therefore both likeness and a visualization of family structure.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the title and holdings first, then the order of standing and sitting, then the caption: three steps turn a family photo into a diagram of relations. The arrangement was no accident but the presentation of social norms before the lens.
+

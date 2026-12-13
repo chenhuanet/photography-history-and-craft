@@ -13,10 +13,6 @@ themes:
 - 战火
 - 街巷
 sources:
-- title: Wikipedia · Armistice of 11 November 1918
-  url: https://en.wikipedia.org/wiki/Armistice_of_11_November_1918
-- title: Wikipedia · World War I
-  url: https://en.wikipedia.org/wiki/World_War_I
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Armistice_-_Armistice_-_Armistice_celebration_in_New_York_City_on_Nov._11,_1918_-_NARA_-_20807050.jpg

@@ -12,10 +12,6 @@ cover: today-07-25-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Viking 1
-  url: https://en.wikipedia.org/wiki/Viking_1
-- title: 中文维基 · 維京1號
-  url: https://zh.wikipedia.org/wiki/維京1號
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Mars_Viking_12a002.png

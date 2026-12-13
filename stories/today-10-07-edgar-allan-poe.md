@@ -12,10 +12,6 @@ cover: today-10-07-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Edgar Allan Poe
-  url: https://en.wikipedia.org/wiki/Edgar_Allan_Poe
-- title: 中文维基 · 艾德加·愛倫·坡
-  url: https://zh.wikipedia.org/wiki/艾德加·愛倫·坡
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Edgar_Allan_Poe_by_Samuel_S_Osgood,_1845.png

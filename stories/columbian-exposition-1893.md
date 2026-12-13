@@ -13,10 +13,6 @@ themes:
 - 街巷
 - 技艺
 sources:
-- title: Wikipedia · World's Columbian Exposition
-  url: https://en.wikipedia.org/wiki/World%27s_Columbian_Exposition
-- title: Wikipedia · Chicago
-  url: https://en.wikipedia.org/wiki/Chicago
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Approach_and_Portico_of_the_Transportation_Building_-_Chicago_World%27s_Fair_1893.jpg

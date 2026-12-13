@@ -12,10 +12,6 @@ cover: today-01-13-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Costa Concordia
-  url: https://en.wikipedia.org/wiki/Costa_Concordia
-- title: 中文维基 · 歌詩達協和號
-  url: https://zh.wikipedia.org/wiki/歌詩達協和號
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Costa_Concordia_Abwracken.jpg

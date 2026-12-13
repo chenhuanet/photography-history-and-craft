@@ -12,10 +12,6 @@ cover: today-08-10-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Louvre
-  url: https://en.wikipedia.org/wiki/Louvre
-- title: 中文维基 · 卢浮宫博物馆
-  url: https://zh.wikipedia.org/wiki/卢浮宫博物馆
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Commode_de_la_comtesse_du_Barry_(Louvre,_OA_11293).jpg

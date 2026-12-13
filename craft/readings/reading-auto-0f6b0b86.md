@@ -20,17 +20,17 @@ work: auto-0f6b0b86
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。立体照片以双影像成对呈现，借助眼镜产生深度感，19 世纪末曾大量进入家庭与博物馆，成为「观看远方」的普及工具。标题、地域与作者字段，决定了这张石像卡片如何被检索、引用与再次使用。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先读标题，再读画面，最后读说明：三步顺序能把「异域奇观」还原为具体语境。博物馆收藏它，既因为它记录了一件文物，也因为它记录了 19 世纪的观看方式——观看本身，也是被收藏的对象。
 
 ## English
 
 **Question**
 
-
+Why does the stereograph suit the museum?
 
 **How to look**
 
@@ -42,8 +42,9 @@ Tizoc Stone on Display in Mexico City Stereo Card, 1877. Alfred "Abel" Saint-Ang
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Stereographs present paired images that yield depth through viewers; in the late nineteenth century they entered homes and museums in large numbers, becoming a popular tool for seeing distant places. The title, region and creator fields decide how this stone card is searched, cited and reused.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the title first, then the frame, then the caption: the order turns exotic spectacle back into a specific context. The museum collects it because it records an artifact and because it records a nineteenth-century way of seeing — the act of viewing is itself collected.
+

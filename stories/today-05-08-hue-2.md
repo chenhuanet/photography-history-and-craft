@@ -12,10 +12,6 @@ cover: today-05-08-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Huế
-  url: https://en.wikipedia.org/wiki/Huế
-- title: 中文维基 · 順化市
-  url: https://zh.wikipedia.org/wiki/順化市
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Burning_buildings_in_Hue.jpg

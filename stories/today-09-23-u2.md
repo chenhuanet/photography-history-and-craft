@@ -12,10 +12,6 @@ cover: today-09-23-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · U2
-  url: https://en.wikipedia.org/wiki/U2
-- title: 中文维基 · U2樂團
-  url: https://zh.wikipedia.org/wiki/U2樂團
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Bush_and_Bono.jpg

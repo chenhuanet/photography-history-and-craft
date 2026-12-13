@@ -12,10 +12,6 @@ cover: today-08-27-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Comair Flight 5191
-  url: https://en.wikipedia.org/wiki/Comair_Flight_5191
-- title: 中文维基 · 美国康姆航空5191号班机空难
-  url: https://zh.wikipedia.org/wiki/美国康姆航空5191号班机空难
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:KLEX_USGS_Comair_Paths.jpg

@@ -12,10 +12,6 @@ cover: today-06-04-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Old St Paul's Cathedral
-  url: https://en.wikipedia.org/wiki/Old_St_Paul's_Cathedral
-- title: 中文维基 · 舊聖保羅座堂
-  url: https://zh.wikipedia.org/wiki/舊聖保羅座堂
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Great_Fire_London.jpg

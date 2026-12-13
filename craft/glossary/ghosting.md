@@ -14,10 +14,15 @@ title_en: Ghosting
 
 拍建筑长曝光时，行人和车流可以用多张中值合成去掉，比单张 ND 更灵活；但水面和树叶会留下残影。视频重影先检查快门角度和去闪设置。HDR 用 deghost 选项，运动大时改拍单张，保留原片，再合成。
 
+**常见误区**
+
+HDR 拍运动场景，合成后出现拖影；长曝光不用快门线，机身震动带出虚影；视频重影靠后期硬修，锐度全失。
+
+**检查点**
+
+长曝光用三脚架快门线；HDR 拍静止场景；运动物体改单张；视频先查快门角度。拍前想清楚画面里什么会动，动就用单张，不动才堆叠。
 ---
 
 ## English
 
-**Definition**
-
-Repeated images from internal reflections.
+Ghosting is the semi-transparent double image that appears when the same scene is recorded at slightly different moments. Causes include movement during long exposures, displacement between bracketed frames merged into HDR, mixing of flash and ambient light, and frame blending in video. Use a tripod and remote release for long exposures; shoot HDR only on static scenes, and treat moving subjects with single frames or masks. Median stacking across several frames can remove passers-by and traffic, though water and foliage still leave trails. Video ghosting is best checked against shutter angle and flicker settings. Use the deghost option in HDR software, fall back to a single frame when motion is large, and remember that deghosting costs sharpness, so control movement before capture rather than after.

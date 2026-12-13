@@ -12,10 +12,6 @@ cover: today-08-23-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · World Wide Web
-  url: https://en.wikipedia.org/wiki/World_Wide_Web
-- title: 中文维基 · 万维网
-  url: https://zh.wikipedia.org/wiki/万维网
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:United_States_Antarctic_Program_website_from_2018_02_22.png

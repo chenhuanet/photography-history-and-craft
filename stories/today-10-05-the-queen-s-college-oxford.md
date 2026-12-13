@@ -12,10 +12,6 @@ cover: today-10-05-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · The Queen's College, Oxford
-  url: https://en.wikipedia.org/wiki/The_Queen's_College,_Oxford
-- title: 中文维基 · 牛津大学王后学院
-  url: https://zh.wikipedia.org/wiki/牛津大学王后学院
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Studio_portrait_photograph_of_Edwin_Powell_Hubble_(cropped).JPG

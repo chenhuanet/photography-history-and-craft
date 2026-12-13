@@ -22,17 +22,17 @@ Sarah Bernhardt in "Zaire" by Voltaire；Étienne Carjat (French, 1828–1906)�
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。1874 年卡雅拍摄的莎拉·伯恩哈特是著名舞台剧照：演员在戏剧角色中的姿势被镜头固定，成为角色与演员双重身份的图像。剧照因此处于舞台与摄影的交界：它记录表演，也创造表演——照片让角色获得超越剧场的生命。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看路面：舞台空间的提示；再看招牌与门：剧目的官方命名；最后看边缘：谁被裁掉——剧场观众的存在。姿势同时属于舞台与镜头的原因在于：舞台姿势本来是为观众设计的，镜头只是把这种设计固定下来——剧照因此是「被观看的观看」。
 
 ## English
 
 **Question**
 
-How does an actor's pose belong to both stage and lens?
+How does an actor's posture belong to both stage and lens?
 
 **How to look**
 
@@ -46,8 +46,9 @@ Sarah Bernhardt in "Zaire" by Voltaire; Étienne Carjat (French, 1828–1906); 1
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Carjat's 1874 photograph of Sarah Bernhardt is a famous stage still: the actor's posture in a dramatic role is fixed by the lens into an image of the dual identity of role and performer. The theatrical still stands at the border of stage and photography: it records the performance and also creates it, giving the role a life beyond the theatre.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the ground first: the hints of stage space; then the signs and doors: the official naming of the play; finally the edge: who is cropped out — the theatre audience. Stage posture was designed for an audience; the lens only fixes that design.
+

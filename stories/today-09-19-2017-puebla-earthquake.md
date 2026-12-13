@@ -12,10 +12,6 @@ cover: today-09-19-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · 2017 Puebla earthquake
-  url: https://en.wikipedia.org/wiki/2017_Puebla_earthquake
-- title: 中文维基 · 2017年普埃布拉州地震
-  url: https://zh.wikipedia.org/wiki/2017年普埃布拉州地震
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17_with_transparent_background.png
@@ -45,7 +41,7 @@ chapters:
     caption: 2017年普埃布拉州地震 · 影像 6
 ---
 
-2017年9月19日上午11点14分（北美中部时区），墨西哥普埃布拉州发生矩震级（Mw）7.1级地震，震源深度约51千米。据美国地质调查局，本次地震最大烈度达到8（VIII）度。。 此次地震，刚好是1985年墨西哥城大地震发生后的32周年。在地震发生的数小时前，当地民众还正在进行地震防灾演习。
+2017年9月19日上午11点14分（北美中部时区），墨西哥普埃布拉州发生矩震级（Mw）7.1级地震，震源深度约51千米。据美国地质调查局，本次地震最大烈度达到8（VIII）度。 此次地震，刚好是1985年墨西哥城大地震发生后的32周年。在地震发生的数小时前，当地民众还正在进行地震防灾演习。
 
 ## 史料补记
 

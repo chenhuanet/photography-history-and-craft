@@ -12,10 +12,6 @@ cover: today-05-29-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Portland, Oregon
-  url: https://en.wikipedia.org/wiki/Portland,_Oregon
-- title: 中文维基 · 波特蘭 (俄勒岡州)
-  url: https://zh.wikipedia.org/wiki/波特蘭_(俄勒岡州)
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:1886_Pioneer_Post_Office.jpeg

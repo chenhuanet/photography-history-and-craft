@@ -12,10 +12,6 @@ cover: today-08-06-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Meteorite
-  url: https://en.wikipedia.org/wiki/Meteorite
-- title: 中文维基 · 隕石
-  url: https://zh.wikipedia.org/wiki/隕石
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg

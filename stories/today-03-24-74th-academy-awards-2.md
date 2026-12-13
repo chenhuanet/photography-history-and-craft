@@ -12,10 +12,6 @@ cover: today-03-24-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · 74th Academy Awards
-  url: https://en.wikipedia.org/wiki/74th_Academy_Awards
-- title: 中文维基 · 第74届奥斯卡金像奖
-  url: https://zh.wikipedia.org/wiki/第74届奥斯卡金像奖
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Robert_Redford_(cropped).jpg

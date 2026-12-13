@@ -12,10 +12,6 @@ cover: today-09-09-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Lick Observatory
-  url: https://en.wikipedia.org/wiki/Lick_Observatory
-- title: 中文维基 · 利克天文台
-  url: https://zh.wikipedia.org/wiki/利克天文台
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg

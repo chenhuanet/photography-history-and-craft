@@ -12,10 +12,6 @@ cover: today-07-07-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Folies Bergère
-  url: https://en.wikipedia.org/wiki/Folies_Bergère
-- title: 中文维基 · 女神遊樂廳
-  url: https://zh.wikipedia.org/wiki/女神遊樂廳
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Baker_Charleston.jpg

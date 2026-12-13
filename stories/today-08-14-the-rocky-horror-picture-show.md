@@ -12,10 +12,6 @@ cover: today-08-14-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · The Rocky Horror Picture Show
-  url: https://en.wikipedia.org/wiki/The_Rocky_Horror_Picture_Show
-- title: 中文维基 · 洛基恐怖秀
-  url: https://zh.wikipedia.org/wiki/洛基恐怖秀
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Garrett3.jpg

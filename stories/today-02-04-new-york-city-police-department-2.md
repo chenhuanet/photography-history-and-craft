@@ -13,10 +13,6 @@ cover: today-02-04-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · New York City Police Department
-  url: https://en.wikipedia.org/wiki/New_York_City_Police_Department
-- title: 中文维基 · 纽约市警察局
-  url: https://zh.wikipedia.org/wiki/纽约市警察局
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:NYPD_Dodge_Charger_in_november_2022_file_03.jpg

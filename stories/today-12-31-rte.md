@@ -12,10 +12,6 @@ cover: today-12-31-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · RTÉ
-  url: https://en.wikipedia.org/wiki/RTÉ
-- title: 中文维基 · 愛爾蘭廣播電視
-  url: https://zh.wikipedia.org/wiki/愛爾蘭廣播電視
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:RT%C3%89_Outside_Broadcast_Unit_December_2009_2.jpg

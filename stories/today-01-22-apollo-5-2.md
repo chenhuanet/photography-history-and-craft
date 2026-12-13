@@ -12,10 +12,6 @@ cover: today-01-22-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Apollo 5
-  url: https://en.wikipedia.org/wiki/Apollo_5
-- title: 中文维基 · 阿波罗5号
-  url: https://zh.wikipedia.org/wiki/阿波罗5号
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Solar_system.jpg

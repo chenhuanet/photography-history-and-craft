@@ -12,10 +12,6 @@ cover: today-01-01-alt1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Adam Air Flight 574
-  url: https://en.wikipedia.org/wiki/Adam_Air_Flight_574
-- title: 中文维基 · 亞當航空574號班機空難
-  url: https://zh.wikipedia.org/wiki/亞當航空574號班機空難
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Adam_air_parking.jpg

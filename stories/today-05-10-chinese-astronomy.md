@@ -12,10 +12,6 @@ cover: today-05-10-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Chinese astronomy
-  url: https://en.wikipedia.org/wiki/Chinese_astronomy
-- title: 中文维基 · 中国天文学史
-  url: https://zh.wikipedia.org/wiki/中国天文学史
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg

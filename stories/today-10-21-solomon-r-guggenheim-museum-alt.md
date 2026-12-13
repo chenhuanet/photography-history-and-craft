@@ -12,10 +12,6 @@ cover: today-10-21-alt1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Solomon R. Guggenheim Museum
-  url: https://en.wikipedia.org/wiki/Solomon_R._Guggenheim_Museum
-- title: 中文维基 · 所羅門·古根漢美術館
-  url: https://zh.wikipedia.org/wiki/所羅門·古根漢美術館
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Dancers_in_Green_and_Yellow_by_Edgar_Degas,_c._1903.jpg

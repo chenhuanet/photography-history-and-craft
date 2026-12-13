@@ -12,10 +12,6 @@ cover: today-05-28-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Falklands War
-  url: https://en.wikipedia.org/wiki/Falklands_War
-- title: 中文维基 · 福克兰战争
-  url: https://zh.wikipedia.org/wiki/福克兰战争
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Action_stations_Falklands_1982.JPG

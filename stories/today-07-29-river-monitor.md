@@ -12,10 +12,6 @@ cover: today-07-29-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · River monitor
-  url: https://en.wikipedia.org/wiki/River_monitor
-- title: 中文维基 · 内河重炮舰
-  url: https://zh.wikipedia.org/wiki/内河重炮舰
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:USS_Neosho_(1863-1873)_-_NH_60617.jpg

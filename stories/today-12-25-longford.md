@@ -12,10 +12,6 @@ cover: today-12-25-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Longford
-  url: https://en.wikipedia.org/wiki/Longford
-- title: 中文维基 · 朗福德
-  url: https://zh.wikipedia.org/wiki/朗福德
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Longford_Shopping_Centre_-_geograph.org.uk_-_1405168.jpg

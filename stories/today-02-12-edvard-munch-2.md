@@ -12,10 +12,6 @@ cover: today-02-12-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Edvard Munch
-  url: https://en.wikipedia.org/wiki/Edvard_Munch
-- title: 中文维基 · 爱德华·蒙克
-  url: https://zh.wikipedia.org/wiki/爱德华·蒙克
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aase_and_Harald_N%C3%B8rregaard.jpeg

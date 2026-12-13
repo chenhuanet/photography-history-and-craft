@@ -12,10 +12,6 @@ cover: today-05-02-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Chaitén (volcano)
-  url: https://en.wikipedia.org/wiki/Chaitén_(volcano)
-- title: 中文维基 · 柴滕火山
-  url: https://zh.wikipedia.org/wiki/柴滕火山
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Chaiten_ali_2009065_lrg.jpg

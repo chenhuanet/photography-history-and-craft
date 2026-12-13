@@ -12,10 +12,6 @@ cover: today-01-03-alt1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Flash Airlines Flight 604
-  url: https://en.wikipedia.org/wiki/Flash_Airlines_Flight_604
-- title: 中文维基 · Flash Airlines Flight 604
-  url: https://zh.wikipedia.org/wiki/Flash_Airlines_Flight_604
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:145ea_-_Flash_Airlines_Boeing_737-3Q8,_SU-ZCF@CDG,11.08.2001_-_Flickr_-_Aero_Icarus.jpg

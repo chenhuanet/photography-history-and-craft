@@ -12,10 +12,6 @@ cover: today-02-16-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Taoyuan International Airport
-  url: https://en.wikipedia.org/wiki/Taoyuan_International_Airport
-- title: 中文维基 · 中国台湾桃园国际机场
-  url: https://zh.wikipedia.org/wiki/臺灣桃園國際機場
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aviacionavion.png

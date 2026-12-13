@@ -12,10 +12,6 @@ cover: today-02-02-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · General Dynamics F-16 Fighting Falcon
-  url: https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon
-- title: 中文维基 · F-16戰隼戰鬥機
-  url: https://zh.wikipedia.org/wiki/F-16戰隼戰鬥機
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:170614-F-RH756-282_(34929964880)_crop.jpg

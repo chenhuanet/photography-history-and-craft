@@ -12,10 +12,6 @@ cover: today-07-19-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · NASA
-  url: https://en.wikipedia.org/wiki/NASA
-- title: 中文维基 · 美国国家航空航天局
-  url: https://zh.wikipedia.org/wiki/美国国家航空航天局
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Apollo_8_Image_of_the_Moon_(AS08-14-2506).jpg

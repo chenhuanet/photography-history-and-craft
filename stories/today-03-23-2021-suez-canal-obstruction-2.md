@@ -12,10 +12,6 @@ cover: today-03-23-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · 2021 Suez Canal obstruction
-  url: https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction
-- title: 中文维基 · 2021年蘇伊士運河阻塞事件
-  url: https://zh.wikipedia.org/wiki/2021年蘇伊士運河阻塞事件
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:SuezCanal-EO.JPG

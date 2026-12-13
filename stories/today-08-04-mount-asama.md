@@ -12,10 +12,6 @@ cover: today-08-04-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Mount Asama
-  url: https://en.wikipedia.org/wiki/Mount_Asama
-- title: 中文维基 · 淺間山
-  url: https://zh.wikipedia.org/wiki/淺間山
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Mt_asama.jpg

@@ -12,10 +12,6 @@ cover: today-10-28-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · St. Louis
-  url: https://en.wikipedia.org/wiki/St._Louis
-- title: 中文维基 · 圣路易斯 (密苏里州)
-  url: https://zh.wikipedia.org/wiki/圣路易斯_(密苏里州)
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:City_of_Saint_Louis_and_Riverfront,_1874.jpg

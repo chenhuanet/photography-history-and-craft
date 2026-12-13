@@ -12,10 +12,6 @@ cover: today-03-07-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Kepler space telescope
-  url: https://en.wikipedia.org/wiki/Kepler_space_telescope
-- title: 中文维基 · 克卜勒太空望遠鏡
-  url: https://zh.wikipedia.org/wiki/克卜勒太空望遠鏡
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:KeplerExoplanets-NearEarthSize-HabitableZone-20150106.png

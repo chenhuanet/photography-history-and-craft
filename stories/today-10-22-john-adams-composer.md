@@ -12,10 +12,6 @@ cover: today-10-22-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · John Adams (composer)
-  url: https://en.wikipedia.org/wiki/John_Adams_(composer)
-- title: 中文维基 · 约翰·库利奇·亚当斯
-  url: https://zh.wikipedia.org/wiki/约翰·库利奇·亚当斯
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Pulitzer_Medal_-_reverse.png

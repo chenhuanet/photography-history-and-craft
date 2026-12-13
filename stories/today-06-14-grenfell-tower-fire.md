@@ -12,10 +12,6 @@ cover: today-06-14-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Grenfell Tower fire
-  url: https://en.wikipedia.org/wiki/Grenfell_Tower_fire
-- title: 中文维基 · 格伦费尔塔火灾
-  url: https://zh.wikipedia.org/wiki/格伦费尔塔火灾
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Grenfell_Tower_in_May_2018_07.jpg

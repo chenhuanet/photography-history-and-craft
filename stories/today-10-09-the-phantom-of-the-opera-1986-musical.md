@@ -12,10 +12,6 @@ cover: today-10-09-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · The Phantom of the Opera (1986 musical)
-  url: https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)
-- title: 中文维基 · 歌劇魅影 (音樂劇)
-  url: https://zh.wikipedia.org/wiki/歌劇魅影_(音樂劇)
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Her_Majesty%27s_Theatre_-_The_Phantom_of_the_Opera.jpg

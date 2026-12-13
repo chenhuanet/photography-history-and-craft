@@ -12,10 +12,6 @@ cover: today-08-24-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · War of 1812
-  url: https://en.wikipedia.org/wiki/War_of_1812
-- title: 中文维基 · 1812年战争
-  url: https://zh.wikipedia.org/wiki/1812年战争
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:A_View_of_Halifax_-_Thomas_Davies.jpg

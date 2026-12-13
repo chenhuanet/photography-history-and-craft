@@ -12,10 +12,6 @@ cover: today-10-11-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Apollo 7
-  url: https://en.wikipedia.org/wiki/Apollo_7
-- title: 中文维基 · 阿波罗7号
-  url: https://zh.wikipedia.org/wiki/阿波罗7号
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:AS07-3-1545.jpg

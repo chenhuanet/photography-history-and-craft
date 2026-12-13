@@ -12,10 +12,6 @@ cover: today-01-24-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Vietnam War
-  url: https://en.wikipedia.org/wiki/Vietnam_War
-- title: 中文维基 · 越南战争
-  url: https://zh.wikipedia.org/wiki/越南战争
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:903aafd6079a3ed1_landing.jpg

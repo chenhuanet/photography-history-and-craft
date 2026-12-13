@@ -12,10 +12,6 @@ cover: today-08-07-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · IBM
-  url: https://en.wikipedia.org/wiki/IBM
-- title: 中文维基 · IBM
-  url: https://zh.wikipedia.org/wiki/IBM
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:IBM360-67AtUmichWithMikeAlexander.jpg

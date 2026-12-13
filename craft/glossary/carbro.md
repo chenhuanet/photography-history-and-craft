@@ -16,10 +16,19 @@ title_en: Carbro
 
 套准再压。
 
+**历史与位置**
+
+碳溴印相在 20 世纪初用于广告和商业彩色印刷，是早期彩色印刷工艺的代表之一；因流程复杂被取代，今天主要出现在收藏研究与高端手工复制中。
+
+**常见误区**
+
+跳过单色练习直接做彩色，套准失败；pH 与水温不稳，转印量失控；中间体鞣化不均，颜色斑驳。
+
+**检查点**
+
+先做单色；控制 pH 与水温稳定；分色转印时逐层套准；记录每张配方；失败可重来但明胶会损。
 ---
 
 ## English
 
-**Definition**
-
-A pigment process driven by a silver bromide image.
+A branch of carbon printing: a silver bromide intermediate is made first, then a pigment gelatin layer is pressed onto it, and the tanning of the silver image controls how much pigment transfers. It can produce colour, rich and heavy, suited to advertising and pictorial work. The process is more complex than monochrome carbon and today serves mainly restoration and collection research. Make the bromide intermediate, press the pigment tissue, and let the degree of tanning decide transfer. Colour carbro requires three transfers and careful registration. Start with monochrome, control pH, keep water temperature stable, be patient, and test several sheets. Carbro was used in early twentieth-century advertising and commercial colour printing; because of its complexity it was displaced and now appears in collection research.

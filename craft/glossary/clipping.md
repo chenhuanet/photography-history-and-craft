@@ -16,10 +16,19 @@ title_en: Clipping
 
 拍 RAW 留余量。
 
+**历史与位置**
+
+溢出问题随数码传感器普及而突出：胶片时代靠乳剂特性与冲洗控制，数码时代高光溢出不可逆，「宁欠勿过」成为数字拍摄的默认原则。
+
+**常见误区**
+
+依赖 RAW 后期硬拉死白；只看屏幕亮度不看直方图；单通道溢出被忽略，颜色失真。
+
+**检查点**
+
+看直方图两端与单通道；拍时看斑马纹；宁欠勿过；重要场景包围曝光；后期别硬拉死白。
 ---
 
 ## English
 
-**Definition**
-
-Lost detail at either end of the scale.
+Clipping: pixels whose brightness exceeds what the sensor or file can record become pure white, unrecoverable. A wall at the right end of the histogram means highlight clipping, at the left shadow clipping. RAW keeps more margin, but severe overexposure still cannot be rescued. Better to expose slightly under and keep highlights than let the subject go dead white. Check the histogram at both ends; single-channel clipping shifts colour, for example red dying first. RAW can recover a little, but do not rely on it. Watch zebra patterns, expose to the left, bracket important scenes, pull back in post, check skin tones, and never force dead white. Clipping became prominent with digital sensors: in the film era emulsion and development controlled it, but digital highlight clipping is irreversible, making expose-to-the-left the default principle.

@@ -12,10 +12,6 @@ cover: today-06-05-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Tropical Storm Allison
-  url: https://en.wikipedia.org/wiki/Tropical_Storm_Allison
-- title: 中文维基 · 热带风暴阿利森
-  url: https://zh.wikipedia.org/wiki/热带风暴阿利森
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Allison_2001_path.png

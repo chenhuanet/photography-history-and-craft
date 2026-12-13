@@ -12,10 +12,6 @@ cover: today-02-22-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · 2012 Buenos Aires rail disaster
-  url: https://en.wikipedia.org/wiki/2012_Buenos_Aires_rail_disaster
-- title: 中文维基 · 2012年布宜諾斯艾利斯火車事故
-  url: https://zh.wikipedia.org/wiki/2012年布宜諾斯艾利斯火車事故
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Mauricio_Macri_felicit%C3%B3_a_los_equipos_de_emergencia_que_trabajaron_en_la_tragedia_de_Once_(6792570622).jpg

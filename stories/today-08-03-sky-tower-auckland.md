@@ -12,10 +12,6 @@ cover: today-08-03-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Sky Tower (Auckland)
-  url: https://en.wikipedia.org/wiki/Sky_Tower_(Auckland)
-- title: 中文维基 · 天空塔
-  url: https://zh.wikipedia.org/wiki/天空塔
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Sky_Tower_u_Aucklandu.jpg

@@ -14,12 +14,15 @@ title_en: Grain
 
 扫描时分辨率过高会把颗粒当细节，锐化后更明显；输出小尺寸时颗粒会被压掉。数码加颗粒要克制，先看纸样，别在屏幕上判断。黑白胶片颗粒比彩色明显，迫冲会更大，显影温度别过高，搅动轻一点，定影充分，水洗干净。
 
-留原片。
+**常见误区**
 
+扫描分辨率过高把颗粒当细节放大；数码加颗粒过量，纸样发脏；迫冲后抱怨颗粒粗糙，却不控制显影条件。
+
+**检查点**
+
+按输出尺寸定扫描分辨率；数码加颗粒先看纸样；迫冲控制温度搅动；看颗粒用放大镜不用屏幕。颗粒是质感的一部分，不是缺陷，控制到输出尺寸可接受即可。
 ---
 
 ## English
 
-**Definition**
-
-Visible silver or dye particles.
+Grain is the random texture formed by silver halide crystals in film emulsion. Fast films carry larger grains, and high developer temperature or vigorous agitation increases its visibility; scanning and sharpening amplify it further. Digital noise differs from grain, being signal error rather than physical structure. Judge grain with a loupe on the original rather than on a screen, and remember that output size changes its apparent scale: small prints suppress it, large prints reveal it. Add simulated grain sparingly and check a paper proof, not the display. Black-and-white film shows grain more than colour, and pushing increases it, so control temperature and agitation, fix thoroughly and wash well before blaming the emulsion. Grain is texture, not a defect.

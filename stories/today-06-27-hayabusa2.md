@@ -12,10 +12,6 @@ cover: today-06-27-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Hayabusa2
-  url: https://en.wikipedia.org/wiki/Hayabusa2
-- title: 中文维基 · 隼鸟2号
-  url: https://zh.wikipedia.org/wiki/隼鸟2号
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:243_ida_crop.jpg

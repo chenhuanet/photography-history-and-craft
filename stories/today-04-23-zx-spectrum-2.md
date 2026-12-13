@@ -12,10 +12,6 @@ cover: today-04-23-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · ZX Spectrum
-  url: https://en.wikipedia.org/wiki/ZX_Spectrum
-- title: 中文维基 · Sinclair ZX Spectrum
-  url: https://zh.wikipedia.org/wiki/Sinclair_ZX_Spectrum
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Micro-computer_wordt_uitgeleend_bij_biobliotheek,_bij_wizej_van_experiment,_Bestanddeelnr_933-0448_(colour).jpg

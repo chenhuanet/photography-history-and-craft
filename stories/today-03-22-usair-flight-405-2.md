@@ -12,10 +12,6 @@ cover: today-03-22-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · USAir Flight 405
-  url: https://en.wikipedia.org/wiki/USAir_Flight_405
-- title: 中文维基 · 全美航空405号班机空难
-  url: https://zh.wikipedia.org/wiki/全美航空405号班机空难
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Icing_Research_Tunnel_GPN-2000-001452.jpg

@@ -12,10 +12,6 @@ cover: today-08-26-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Russo-Georgian War
-  url: https://en.wikipedia.org/wiki/Russo-Georgian_War
-- title: 中文维基 · 俄格戰爭
-  url: https://zh.wikipedia.org/wiki/俄格戰爭
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:A_Russian_missile_lies_largely_intact_in_a_home_in_Gori.jpg

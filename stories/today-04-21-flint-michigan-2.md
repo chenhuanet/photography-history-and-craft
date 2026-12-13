@@ -12,10 +12,6 @@ cover: today-04-21-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Flint, Michigan
-  url: https://en.wikipedia.org/wiki/Flint,_Michigan
-- title: 中文维基 · 弗林特 (密西根州)
-  url: https://zh.wikipedia.org/wiki/弗林特_(密西根州)
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Flint_hallsflats.JPG

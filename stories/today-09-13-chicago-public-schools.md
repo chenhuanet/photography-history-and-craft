@@ -12,10 +12,6 @@ cover: today-09-13-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Chicago Public Schools
-  url: https://en.wikipedia.org/wiki/Chicago_Public_Schools
-- title: 中文维基 · 芝加哥公立學校
-  url: https://zh.wikipedia.org/wiki/芝加哥公立學校
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:YOUNGSTERS_RETURNING_TO_CLASS_FOLLOWING_A_FIRE_DRILL_IN_A_CHICAGO_ELEMENTARY_SCHOOL._FIRE_DRILLS_ASSUME_A_GREATER..._-_NARA_-_556265.jpg

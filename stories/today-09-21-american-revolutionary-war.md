@@ -12,10 +12,6 @@ cover: today-09-21-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · American Revolutionary War
-  url: https://en.wikipedia.org/wiki/American_Revolutionary_War
-- title: 中文维基 · 美國獨立戰爭
-  url: https://zh.wikipedia.org/wiki/美國獨立戰爭
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Evacuation_Day_and_Washington%27s_Triumphal_Entry.jpg

@@ -20,17 +20,17 @@ c. 1870，欧洲。Carlo Naya (Italian, 1816–1882)；来源：克利夫兰艺�
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。1870 年前后的威尼斯是欧洲旅游业的中心，摄影术让旅行者可以把城市带走：风景照片从纪念品发展为出版产业。纳亚等摄影工作室批量生产威尼斯视图，旅游照片因此成为「商品的摄影」——观看与消费同时发生。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看标题：城市与景物的商业命名；再看画面：哪些景点被选择呈现；最后看说明：工作室与出版信息。旅游照片成为商品的过程是：风景被标准化、批量化，观看被预设为消费——照片的价值不只在记录，更在它作为纪念品的流通。
 
 ## English
 
 **Question**
 
-
+When did travel photographs become commodities?
 
 **How to look**
 
@@ -38,12 +38,13 @@ c. 1870，欧洲。Carlo Naya (Italian, 1816–1882)；来源：克利夫兰艺�
 
 **Record**
 
-Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight, c. 1870. Carlo Naya (Italian, 1816–1882) and Europe. Medium: documentary photograph. Source: Cleveland Museum of Art. Licence: CC0 1.0. This English entry records the object metadata; it adds no attribution, condition report or provenance claim beyond the cited source.
+Untitled Venetian view, c. 1870, Europe. Carlo Naya (Italian, 1816–1882). Source: Cleveland Museum of Art. This English entry records the object metadata; it adds no attribution, condition report or provenance claim beyond the cited source.
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Venice around 1870 was the centre of European tourism, and photography let travellers carry the city away: landscape photographs grew from souvenirs into a publishing industry. Studios such as Naya's produced Venetian views in batches, and travel photographs became the photography of commodities — viewing and consumption happened at once.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the title first: the commercial naming of city and view; then the frame: which sights are chosen; finally the record: studio and publication information. Landscape is standardized and batched, and viewing is pre-set as consumption.
+

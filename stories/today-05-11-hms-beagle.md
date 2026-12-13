@@ -12,10 +12,6 @@ cover: today-05-11-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · HMS Beagle
-  url: https://en.wikipedia.org/wiki/HMS_Beagle
-- title: 中文维基 · 小獵犬號
-  url: https://zh.wikipedia.org/wiki/小獵犬號
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:HMS_Beagle_by_Conrad_Martens.jpg

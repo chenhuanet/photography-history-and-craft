@@ -16,10 +16,19 @@ title_en: Collotype
 
 印完等墨干透再叠放。
 
+**历史与位置**
+
+珂罗版由 19 世纪末的阿尔斯普特等人发展，因细节极细而长期用于复制书画与画册；在亚洲它被大量用于复制中国古画与书法，是印刷史的重要一页。
+
+**常见误区**
+
+把龟裂纹当印刷缺陷；叠放时墨未干透，蹭脏画面；版子久放后印不出好版。
+
+**检查点**
+
+放大看龟裂纹判断工艺；无酸纸、避光、别压；印完等墨干透再叠放；看原版而非后期复制。
 ---
 
 ## English
 
-**Definition**
-
-Gelatine reticulation holds ink for screenless continuous tone.
+Coating glass with a gelatin dichromate sensitized layer: exposure hardens the gelatin in proportion to light, and the resulting fine wrinkles hold ink. It is continuous tone with extremely fine detail, suited to reproducing paintings and book illustration. The plate is fragile, the edition limited, and each print differs slightly. Under magnification, collotype shows a fine reticulation crackle. Hardened gelatin repels water and ink; the plate cannot be kept long, editions run to a few hundred prints. Colour requires several passes and careful registration. Use acid-free paper, keep dry and dark, never stack wet ink. Collotype was developed in the late nineteenth century and long used to reproduce paintings and albums; in Asia it was heavily used for Chinese paintings and calligraphy.

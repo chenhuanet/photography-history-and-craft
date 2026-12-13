@@ -22,11 +22,11 @@ Ruins of the Reichstag in Berlin, 3 June 1945. BU8573；No 5 Army Film & Photogr
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。1945 年的柏林废墟是战争结束的第一批视觉证据：军用摄影单位记录废墟，不是为了审美，而是为了存档与证明。建筑从功能体变成废墟的过程，本身就是战败的可视化；拍摄者身份提示了「谁有资格记录胜利」。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看废墟的原功能，再看画面里的人：救援、清理还是旁观；最后看标题：命名权掌握在谁手里。记录字段与画面并置后，国会大厦废墟就不再只是残垣，而是一个国家战败时刻的官方证词。
 
 ## English
 
@@ -46,8 +46,9 @@ Ruins of the Reichstag in Berlin, 3 June 1945. BU8573; No 5 Army Film & Photogra
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. The Berlin ruins of 1945 were the first visual evidence of the war's end: military photographic units recorded the rubble not for beauty but for archive and proof. The transformation of a building from function to ruin is itself the visualization of defeat; the photographer's identity hints at who had the standing to record victory.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the ruin's former function first; then the people: rescuing, clearing or watching; finally the caption: whose hand names it. The Reichstag ruin becomes an official testimony of a nation's defeat.
+

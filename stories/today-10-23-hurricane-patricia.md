@@ -12,10 +12,6 @@ cover: today-10-23-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Hurricane Patricia
-  url: https://en.wikipedia.org/wiki/Hurricane_Patricia
-- title: 中文维基 · 颶風派翠莎
-  url: https://zh.wikipedia.org/wiki/颶風派翠莎
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Patricia_2015_path.png

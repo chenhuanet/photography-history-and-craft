@@ -12,10 +12,6 @@ cover: today-09-26-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Francis Drake
-  url: https://en.wikipedia.org/wiki/Francis_Drake
-- title: 中文维基 · 法蘭西斯·德瑞克
-  url: https://zh.wikipedia.org/wiki/法蘭西斯·德瑞克
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:English_Ships_and_the_Spanish_Armada,_August_1588_RMG_BHC0262.jpg

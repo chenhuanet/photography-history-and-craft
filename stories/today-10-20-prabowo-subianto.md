@@ -12,10 +12,6 @@ cover: today-10-20-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Prabowo Subianto
-  url: https://en.wikipedia.org/wiki/Prabowo_Subianto
-- title: 中文维基 · 普拉博沃·苏比延多
-  url: https://zh.wikipedia.org/wiki/普拉博沃·苏比延多
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:APEC_Peru_2024_family_photo.jpg

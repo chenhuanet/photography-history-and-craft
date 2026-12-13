@@ -12,10 +12,6 @@ cover: today-05-31-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Sinhalese people
-  url: https://en.wikipedia.org/wiki/Sinhalese_people
-- title: 中文维基 · 僧伽羅人
-  url: https://zh.wikipedia.org/wiki/僧伽羅人
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Sinhala_palm-leaf_medical_manuscripts,_open_leaves,_large_image..JPG

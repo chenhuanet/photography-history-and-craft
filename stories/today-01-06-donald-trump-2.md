@@ -12,10 +12,6 @@ cover: today-01-06-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Donald Trump
-  url: https://en.wikipedia.org/wiki/Donald_Trump
-- title: 中文维基 · 唐納·川普
-  url: https://zh.wikipedia.org/wiki/唐納·川普
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:-G7Biarritz_(48616362963).jpg

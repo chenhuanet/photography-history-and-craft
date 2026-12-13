@@ -12,10 +12,6 @@ cover: today-09-18-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · War of the First Coalition
-  url: https://en.wikipedia.org/wiki/War_of_the_First_Coalition
-- title: 中文维基 · 第一次反法同盟
-  url: https://zh.wikipedia.org/wiki/第一次反法同盟
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Les_coalises_evacuent_Toulon_en_decembre_1793_(cropped).jpg

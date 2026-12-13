@@ -12,10 +12,6 @@ cover: today-07-22-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Soviet space dogs
-  url: https://en.wikipedia.org/wiki/Soviet_space_dogs
-- title: 中文维基 · 蘇聯太空犬
-  url: https://zh.wikipedia.org/wiki/蘇聯太空犬
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aurora-SpaceShuttle-EO.jpg

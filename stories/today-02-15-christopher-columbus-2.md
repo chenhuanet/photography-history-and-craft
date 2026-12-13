@@ -12,10 +12,6 @@ cover: today-02-15-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Christopher Columbus
-  url: https://en.wikipedia.org/wiki/Christopher_Columbus
-- title: 中文维基 · 克里斯托弗·哥伦布
-  url: https://zh.wikipedia.org/wiki/克里斯托弗·哥伦布
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Christopher_Columbus_Face.jpg

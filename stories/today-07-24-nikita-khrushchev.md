@@ -12,10 +12,6 @@ cover: today-07-24-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Nikita Khrushchev
-  url: https://en.wikipedia.org/wiki/Nikita_Khrushchev
-- title: 中文维基 · 尼基塔·赫魯曉夫
-  url: https://zh.wikipedia.org/wiki/尼基塔·赫魯曉夫
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:20111110-OC-AMW-0013_-_Flickr_-_USDAgov.jpg

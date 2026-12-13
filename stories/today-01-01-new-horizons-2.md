@@ -12,10 +12,6 @@ cover: today-01-01-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · New Horizons
-  url: https://en.wikipedia.org/wiki/New_Horizons
-- title: 中文维基 · 新视野号
-  url: https://zh.wikipedia.org/wiki/新视野号
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:2012_HE85_by_New_Horizons.jpg

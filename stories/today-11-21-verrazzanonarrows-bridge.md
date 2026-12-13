@@ -12,10 +12,6 @@ cover: today-11-21-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Verrazzano–Narrows Bridge
-  url: https://en.wikipedia.org/wiki/Verrazzano–Narrows_Bridge
-- title: 中文维基 · 韋拉札諾海峽大橋
-  url: https://zh.wikipedia.org/wiki/韋拉札諾海峽大橋
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Verbridge1.jpg

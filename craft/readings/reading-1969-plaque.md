@@ -22,11 +22,11 @@ work: 1969-plaque
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。月面铭牌不是风景照片，而是一件人类学意义上的物：它在另一个世界留下地球的名字。尺度、仪器与色彩三个字段提示我们：这不是「自然照片」，而是装置、数据与公共想象的合成。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。观看时先判断尺度：画面里的光比与阴影说明什么天体；再看仪器痕迹：谁记录的、为谁记录；最后看色彩是否经过处理。把问题放回记录字段，铭牌就不再是金属板，而是人类把自己变成「访客」的声明。
 
 ## English
 
@@ -46,8 +46,9 @@ The plaque left on the Moon; NASA; 1969; source: NASA. The page uses only this r
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. The lunar plaque is not a landscape photograph but an object of sorts: Earth's name left on another world. Scale, instrument and colour fields remind us: this is not a nature photograph but a composite of apparatus, data and public imagination.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Judge the scale first: what light ratio and shadows tell you about the body; then look for instrument traces: who records, for whom; finally whether the colour is processed. The plaque becomes humanity's declaration of becoming a visitor.
+

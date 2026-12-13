@@ -12,10 +12,6 @@ cover: today-04-11-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Midwestern United States
-  url: https://en.wikipedia.org/wiki/Midwestern_United_States
-- title: 中文维基 · 美國中西部
-  url: https://zh.wikipedia.org/wiki/美國中西部
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:00DI0943_-_Flickr_-_USDAgov.jpg

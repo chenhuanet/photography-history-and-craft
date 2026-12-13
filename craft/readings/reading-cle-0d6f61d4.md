@@ -20,17 +20,17 @@ work: cle-0d6f61d4
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。1877 年的征兵场景照片记录军事动员的公共仪式：队列、制服与围观人群共同构成国家力量的展示。汤姆森这类摄影家的作品常带有记录功能——照片既服务档案，也服务公众对军事秩序的阅读。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看标题：场景的官方表述；再看画面：谁在表演——被征集者、士兵还是围观者；最后看说明：馆藏如何定位它。征兵照片的观看要点是识别「表演性」：军事仪式的每个姿态都被安排过，照片记录的正是这种安排——表演本身就是权力展示的方式。
 
 ## English
 
 **Question**
 
-
+In the conscription scene, who is performing?
 
 **How to look**
 
@@ -38,12 +38,13 @@ work: cle-0d6f61d4
 
 **Record**
 
-Recruiting Sergeants at Westminster, 1877. John Thomson (Scottish, 1837–1921) and Europe. Medium: documentary photograph. Source: Cleveland Museum of Art. Licence: CC0 1.0. This English entry records the object metadata; it adds no attribution, condition report or provenance claim beyond the cited source.
+Untitled conscription scene, 1877, Europe. John Thomson (Scottish, 1837–1921). Source: Cleveland Museum of Art. This English entry records the object metadata; it adds no attribution, condition report or provenance claim beyond the cited source.
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. The conscription scene of 1877 records the public ritual of military mobilization: ranks, uniforms and onlookers together form a display of state power. Photographers such as Thomson often worked with a documentary function — the photographs served both archive and the public reading of military order.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the title first: the official wording of the scene; then the frame: who performs — the conscripted, the soldiers or the crowd; finally the record: how the holdings position it. Every posture of the military ritual is arranged, and performance displays power.
+

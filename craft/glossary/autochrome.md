@@ -16,10 +16,19 @@ title_en: Autochrome
 
 原片不要外借。
 
+**历史与位置**
+
+它与同时期的自动彩色工艺一起，构成早期彩色摄影的重要一支；由于工序复杂、成品脆弱，后来被更稳定的彩色负片取代，今天主要存在于收藏与研究领域。
+
+**常见误区**
+
+按普通照片用反射光扫描，图像全黑；把颗粒噪点当扫描缺陷；长期照射或用手触摸原片。
+
+**检查点**
+
+透射光扫描、背光观看；避光恒湿保存，装框用无酸材料；别外借原片；复制品偏色属正常。
 ---
 
 ## English
 
-**Definition**
-
-Additive colour through dyed starch grains.
+A colour process introduced by the Lumière brothers in 1907: a glass plate coated with potato-starch grains dyed red, green and violet, then covered with a panchromatic emulsion. It is additive, so the plate must be viewed by transmitted light; the colours are soft and the grains resemble pointillism. The originals are fragile, sensitive to light and damp; scanning must use backlighting, not the reflected-light handling of ordinary prints. The random starch grains look like colour noise under magnification; this is the source of the colour, not a scanning defect. Keep originals away from light and humidity, frame with acid-free materials, and never handle them. Autochrome stands beside other early colour processes as a major branch of early colour photography, later displaced by more stable colour negatives.

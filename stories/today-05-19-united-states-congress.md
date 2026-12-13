@@ -12,10 +12,6 @@ cover: today-05-19-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · United States Congress
-  url: https://en.wikipedia.org/wiki/United_States_Congress
-- title: 中文维基 · 美国国会
-  url: https://zh.wikipedia.org/wiki/美国国会
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:USS_Bon_Homme_Richard_(CVA-31)_underway_in_the_Gulf_of_Tonkin_on_2_November_1964.jpg

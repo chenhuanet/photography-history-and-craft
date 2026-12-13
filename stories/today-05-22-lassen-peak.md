@@ -12,10 +12,6 @@ cover: today-05-22-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Lassen Peak
-  url: https://en.wikipedia.org/wiki/Lassen_Peak
-- title: 中文维基 · 拉森火山
-  url: https://zh.wikipedia.org/wiki/拉森火山
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_by_the_Pach_Bros.jpg

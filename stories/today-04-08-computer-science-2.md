@@ -12,10 +12,6 @@ cover: today-04-08-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Computer science
-  url: https://en.wikipedia.org/wiki/Computer_science
-- title: 中文维基 · 计算机科学
-  url: https://zh.wikipedia.org/wiki/计算机科学
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg

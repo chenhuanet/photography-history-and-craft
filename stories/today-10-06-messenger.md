@@ -13,10 +13,6 @@ cover: today-10-06-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · MESSENGER
-  url: https://en.wikipedia.org/wiki/MESSENGER
-- title: 中文维基 · 信使号
-  url: https://zh.wikipedia.org/wiki/信使号
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:CW0131775256F_Kuiper_Crater.png

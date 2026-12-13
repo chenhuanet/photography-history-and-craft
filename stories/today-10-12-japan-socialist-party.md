@@ -12,10 +12,6 @@ cover: today-10-12-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Japan Socialist Party
-  url: https://en.wikipedia.org/wiki/Japan_Socialist_Party
-- title: 中文维基 · 日本社会党
-  url: https://zh.wikipedia.org/wiki/日本社会党
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Inejiro_Asanuma_Salvaged_(cropped).jpg

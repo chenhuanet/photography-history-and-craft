@@ -22,17 +22,17 @@ Versailles, Fountain of Triumphant France；Eugène Atget (French, 1857–1927)�
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。1904 年阿热拍摄凡尔赛喷泉：他毕生记录巴黎及周边历史建筑，作品后来被现代主义摄影奉为经典。喷泉在凡尔赛不是水利设施，而是王权象征——水被控制、被分配，正如权力被展示；照片把这种象征关系拍成可见的形式。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看路面：谁在移动——园丁与游客的秩序；再看招牌与门：空间面向的权威；最后看边缘：谁被裁掉——凡尔赛之外的法国。喷泉被拍成「权力的水」，因为水在凡尔赛就是政治：喷泉的规模、方位与水流控制，都是王权叙事的组成部分——观看喷泉，就是观看权力被设计。
 
 ## English
 
 **Question**
 
-How is the Versailles fountain photographed as the water of power?
+How was the fountain of Versailles photographed as water of power?
 
 **How to look**
 
@@ -46,8 +46,9 @@ Versailles, Fountain of Triumphant France; Eugène Atget (French, 1857–1927); 
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Atget photographed the fountains of Versailles in 1904, spending his life recording the historic buildings of Paris and its surroundings. At Versailles a fountain is not a hydraulic facility but a symbol of royal power — water is controlled and distributed just as power is displayed.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the ground first: who moves — gardeners and visitors; then the signs and doors: the authority the space faces; finally the edge: who is cropped out — France beyond Versailles. The scale, placement and control of the jets are parts of the royal narrative.
+

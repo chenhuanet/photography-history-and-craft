@@ -12,10 +12,6 @@ cover: today-06-17-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Detroit
-  url: https://en.wikipedia.org/wiki/Detroit
-- title: 中文维基 · 底特律
-  url: https://zh.wikipedia.org/wiki/底特律
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Campus_Martius,_Detroit,_MI.jpg

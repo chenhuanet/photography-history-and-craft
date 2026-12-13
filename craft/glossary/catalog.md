@@ -16,10 +16,19 @@ title_en: Catalog
 
 别改号。
 
+**历史与位置**
+
+图库目录从纸质卡片目录发展而来，20 世纪后期随数据库普及成为数字系统；它是图片资产可检索、可授权、可追溯的基础设施。
+
+**常见误区**
+
+边录边改字段，目录失去一致性；图片与编号脱节，无法互查；只用一个平台，不做 CSV 导出备份。
+
+**检查点**
+
+字段提前定好；编号确定后不改；图片文件名与编号一致；写清版权；导出 CSV 定期备份。
 ---
 
 ## English
 
-**Definition**
-
-A database of images and metadata.
+A catalog built for a collection, library or exhibition, recording number, title, author, date, material, size, source and condition. It is not just a list; it needs consistent fields and a retrieval method. A digitized catalog must keep original numbers and never rename arbitrarily; images and records must correspond. Define fields before recording; number, title, author, date, material, size, source and condition are all required. File names should match numbers, copyright should be clear, and backups kept. Export CSV for migration; use hyphens rather than spaces and write notes so the catalog stays searchable. Library catalogs grew from paper card systems into database systems in the late twentieth century, and remain the infrastructure for searchable, licensable, traceable image assets. A catalog without stable numbering cannot support retrieval or licensing.

@@ -12,10 +12,6 @@ cover: today-01-03-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Siege of Sidney Street
-  url: https://en.wikipedia.org/wiki/Siege_of_Sidney_Street
-- title: 中文维基 · 围攻西德尼街
-  url: https://zh.wikipedia.org/wiki/围攻西德尼街
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Britain_Before_the_First_World_War_Q81835.jpg

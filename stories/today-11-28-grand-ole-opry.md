@@ -12,10 +12,6 @@ cover: today-11-28-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Grand Ole Opry
-  url: https://en.wikipedia.org/wiki/Grand_Ole_Opry
-- title: 中文维基 · 大奥普里
-  url: https://zh.wikipedia.org/wiki/大奥普里
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Dolly_parton_grand_ole_opry.jpg

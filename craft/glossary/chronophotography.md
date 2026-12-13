@@ -16,10 +16,19 @@ title_en: Chronophotography
 
 先看每格的间隔。
 
+**历史与位置**
+
+连续摄影是 19 世纪末科学实验与电影前史的关键环节：迈布里奇研究马的步态，马雷研究飞行与运动；这些实验直接启发了活动影像的发明。
+
+**常见误区**
+
+只看单格图像，忽略时间间隔；把叠印照片当单张照片；不查原始版与说明，误读运动顺序。
+
+**检查点**
+
+看每格的间隔与背景尺度；区分并置与叠印；查原始版本与说明；结合运动方向理解分解方式。
 ---
 
 ## English
 
-**Definition**
-
-Recording successive movements in one image.
+Successive movements recorded as separate frames, then juxtaposed or superimposed. Muybridge photographed a galloping horse with a row of cameras; Marey used a photographic gun and continuous film to study bird flight. It is both scientific record and the prehistory of cinema; when viewing, note time intervals, background scale and how movement is decomposed. Muybridge's tripwire cameras and Marey's stacking produce completely different spatial feelings. Chronophotography cuts time into frames, and cinema joins them again. Look at background scale and intervals, distinguish juxtaposition from superimposition, find the original version, and read the label. Chronophotography was key to late nineteenth-century science and the cinema's prehistory: Muybridge studied horse gait, Marey flight and movement, experiments that directly inspired motion pictures and animated sequence work.

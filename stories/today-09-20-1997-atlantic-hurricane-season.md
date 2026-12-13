@@ -12,10 +12,6 @@ cover: today-09-20-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · 1997 Atlantic hurricane season
-  url: https://en.wikipedia.org/wiki/1997_Atlantic_hurricane_season
-- title: 中文维基 · 1997年大西洋飓风季
-  url: https://zh.wikipedia.org/wiki/1997年大西洋飓风季
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Claudette_1997_path.png

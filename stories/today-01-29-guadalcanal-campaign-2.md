@@ -13,10 +13,6 @@ cover: today-01-29-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Guadalcanal campaign
-  url: https://en.wikipedia.org/wiki/Guadalcanal_campaign
-- title: 中文维基 · 瓜達爾卡納爾島戰役
-  url: https://zh.wikipedia.org/wiki/瓜達爾卡納爾島戰役
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:USS_Enterprise_(CV-6)_under_attack_and_burning_during_the_Battle_of_the_Eastern_Solomons_on_24_August_1942_(NH_97778).jpg

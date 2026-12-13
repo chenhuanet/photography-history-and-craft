@@ -22,23 +22,23 @@ India. Calcutta. Harrison Road I with Group of Jogees, after photo by；Photoglo
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。Photoglob 公司是苏黎世的摄影出版商，其明信片批量生产世界城市景观：加尔各答街道被拍成「类型」——苦行僧、市集与街道生活被归为可预期的异域图景。类型化照片服务旅游市场，也固化了观看方式。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看眼睛：谁在看谁——镜头外的游客视角；再看手：人物动作的类型化呈现；最后看背景：谁被留在画面外——现代生活的痕迹常被排除。街道照片成为「类型」的过程是：多样性被压缩为可销售的图式——观看加尔各答，先要看穿这套图式的来源。
 
 ## English
 
 **Question**
 
-How is a Calcutta street photographed as 'type'?
+How were the streets of Calcutta photographed as types?
 
 **How to look**
 
 - Read the eyes: who looks at whom?
-- Then the hands: where are they placed?
-- Finally the background: who is left outside?
+- Then the hands: where are they?
+- Finally the background: who is left outside the frame?
 
 **Record**
 
@@ -46,8 +46,9 @@ India. Calcutta. Harrison Road I with Group of Jogees, after photo by; Photoglob
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Photoglob was a Zurich photography publisher whose postcards reproduced city views of the world in batches: the streets of Calcutta were photographed as types — jogees, markets and street life sorted into an expected exotic picture. Typological photographs served the tourism market and also fixed the way of seeing.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the eyes first: who looks at whom — the tourist viewpoint outside the lens; then the hands: the typological presentation of gestures; finally the background: who is left outside — traces of modern life are often excluded. Diversity is compressed into a saleable schema.
+

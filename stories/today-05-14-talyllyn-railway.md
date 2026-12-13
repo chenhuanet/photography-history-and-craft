@@ -13,10 +13,6 @@ cover: today-05-14-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Talyllyn Railway
-  url: https://en.wikipedia.org/wiki/Talyllyn_Railway
-- title: 中文维基 · 泰爾依鐵路
-  url: https://zh.wikipedia.org/wiki/泰爾依鐵路
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Rev_W_Awdry_and_Peter_Sam_-_1988-05-14.jpg

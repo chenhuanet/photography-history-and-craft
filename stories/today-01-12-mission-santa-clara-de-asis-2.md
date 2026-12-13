@@ -12,10 +12,6 @@ cover: today-01-12-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Mission Santa Clara de Asís
-  url: https://en.wikipedia.org/wiki/Mission_Santa_Clara_de_Asís
-- title: 中文维基 · 圣克拉拉传教所
-  url: https://zh.wikipedia.org/wiki/圣克拉拉传教所
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Santa_Clara_de_Asis_circa_1897_Adam_Clark_Vroman.jpg

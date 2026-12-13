@@ -12,10 +12,6 @@ cover: today-12-01-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Boeing 727
-  url: https://en.wikipedia.org/wiki/Boeing_727
-- title: 中文维基 · 波音727
-  url: https://zh.wikipedia.org/wiki/波音727
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aviacionavion.png

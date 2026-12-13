@@ -12,10 +12,6 @@ cover: today-09-02-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Swissair Flight 111
-  url: https://en.wikipedia.org/wiki/Swissair_Flight_111
-- title: 中文维基 · 瑞士航空111號班機空難
-  url: https://zh.wikipedia.org/wiki/瑞士航空111號班機空難
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_980913-N-3093M-012.jpg

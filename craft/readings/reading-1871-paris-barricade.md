@@ -22,11 +22,11 @@ work: 1871-paris-barricade
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。1871 年巴黎的街垒既是军事工事也是日常街道的临时改造，照片把冲突现场固定成可检索的档案；拍摄点与视角决定了我们看见哪一部分战斗、哪一部分居民。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。观看时注意三点：废墟的原功能是什么，谁在画面里被赋予行动，标题是否替代了画面说话。把这三点与记录字段并置，街垒照片就从「风景」变成「证据」：它记录的不是战场本身，而是战场如何被命名、归档与传播。
 
 ## English
 
@@ -46,8 +46,9 @@ The barricade on Rue de Castiglione; Attribué à Braquehais, Auguste Bruno (Die
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. The barricade of 1871 Paris was both a military work and a temporary alteration of the everyday street; the photograph fixed the scene as a searchable archive, and the vantage point decided which part of the fighting — and which part of the residents — we see.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Note three things: the former function of the ruin, who is given agency in the frame, and whether the caption speaks for the image. The barricade photograph becomes evidence: it records not the battle itself but how the battle was named, archived and circulated.
+

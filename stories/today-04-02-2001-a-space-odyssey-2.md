@@ -12,10 +12,6 @@ cover: today-04-02-img1
 themes:
 - 历史
 sources:
-- title: 'Wikipedia · 2001: A Space Odyssey'
-  url: https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey
-- title: 中文维基 · 2001太空漫遊 (電影)
-  url: https://zh.wikipedia.org/wiki/2001太空漫遊_(電影)
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Walt_Crowley_illustration_for_2001_A_Space_Odyssey.jpg

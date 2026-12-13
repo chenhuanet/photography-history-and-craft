@@ -12,10 +12,6 @@ cover: today-03-21-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Phra Phrom
-  url: https://en.wikipedia.org/wiki/Phra_Phrom
-- title: 中文维基 · 梵天 (佛教)
-  url: https://zh.wikipedia.org/wiki/梵天_(佛教)
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Erawan_Shrine_of_Xixin_Chan_Temple,_picture3.jpg

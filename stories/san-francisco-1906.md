@@ -13,8 +13,6 @@ themes:
 - 灾变
 - 街巷
 sources:
-- title: Wikipedia · 1906 San Francisco earthquake
-  url: https://en.wikipedia.org/wiki/1906_San_Francisco_earthquake
 - title: Library of Congress · San Francisco Earthquake and Fire
   url: https://www.loc.gov/collections/san-francisco-earthquake-and-fire/
 - title: Wikimedia Commons · 图像原始档案

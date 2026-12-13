@@ -12,10 +12,6 @@ cover: today-03-09-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Washington, D.C.
-  url: https://en.wikipedia.org/wiki/Washington,_D.C.
-- title: 中文维基 · 华盛顿哥伦比亚特区
-  url: https://zh.wikipedia.org/wiki/华盛顿哥伦比亚特区
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:2009_DC_Proof.png

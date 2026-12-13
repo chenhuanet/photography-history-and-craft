@@ -12,10 +12,6 @@ cover: today-06-18-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Lockheed F-117 Nighthawk
-  url: https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk
-- title: 中文维基 · F-117夜鷹攻擊機
-  url: https://zh.wikipedia.org/wiki/F-117夜鷹攻擊機
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:A_U.S._Air_Force_F-117_Nighthawk_lands_during_Northern_Edge_23-1_at_Joint_Base_Elmendorf-Richardson,_Alaska,_May_10,_2023.jpg

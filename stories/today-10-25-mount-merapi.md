@@ -12,10 +12,6 @@ cover: today-10-25-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Mount Merapi
-  url: https://en.wikipedia.org/wiki/Mount_Merapi
-- title: 中文维基 · 默拉皮火山
-  url: https://zh.wikipedia.org/wiki/默拉皮火山
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:KITLV_-_50H8_-_Junghuhn,_Franz_Wilhelm_(1809-1864)_-_Mieling,_C.W._-_Mount_Merapi_(Gunung_Merapi)_-_Colour_lithography_-_1853-1854.tif

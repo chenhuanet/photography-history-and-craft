@@ -12,10 +12,6 @@ cover: today-09-27-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Locomotion No. 1
-  url: https://en.wikipedia.org/wiki/Locomotion_No._1
-- title: 中文维基 · 機車一號
-  url: https://zh.wikipedia.org/wiki/機車一號
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Stephenson-No.1-engine.jpg

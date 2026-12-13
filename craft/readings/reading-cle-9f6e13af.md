@@ -22,11 +22,11 @@ Daniel Maclise (1806-1870)；William Lake Price (British, 1810–1896)；1857；
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。1857 年普莱斯拍摄的肖像对象是画家麦克拉里斯：照片中的姿态、服装与道具提示了艺术家的公共身份。演员或艺术家的肖像常带有角色性——镜头前的姿态不是自然状态，而是职业身份的表演，照片因此成为「身份的构建」。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看路面：画面的空间提示场合；再看招牌与门：展示面向的观众；最后看边缘：谁被裁掉——工作室背景提示摄影的职业性。肖像把演员变成角色的过程是：姿态、服装与语境共同完成「表演」，照片记录的正是角色被建构的瞬间。
 
 ## English
 
@@ -46,8 +46,9 @@ Daniel Maclise (1806-1870); William Lake Price (British, 1810–1896); 1857; sou
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. The 1857 portrait taken by Price shows the painter Maclise: the posture, dress and props in the photograph suggest the artist's public identity. Portraits of actors or artists often carry a quality of role — the posture before the lens is not a natural state but a performance of professional identity, and the photograph thus becomes a construction of identity.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the ground first: the space of the frame suggests the occasion; then the signs and doors: the audience the display addresses; finally the edge: who is cropped out — the studio backdrop hints at the professionality of photography. Posture, dress and context complete the performance.
+

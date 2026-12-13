@@ -12,10 +12,6 @@ cover: today-05-12-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Event Horizon Telescope
-  url: https://en.wikipedia.org/wiki/Event_Horizon_Telescope
-- title: 中文维基 · 事件視界望遠鏡
-  url: https://zh.wikipedia.org/wiki/事件視界望遠鏡
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg

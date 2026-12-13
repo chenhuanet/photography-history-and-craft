@@ -12,10 +12,6 @@ cover: today-03-06-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · The Troubles
-  url: https://en.wikipedia.org/wiki/The_Troubles
-- title: 中文维基 · 北爱尔兰问题
-  url: https://zh.wikipedia.org/wiki/北爱尔兰问题
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:De_slag_aan_de_Boyne_(Ierland)_tussen_Jacobus_II_en_Willem_III,_12_juli_1690_Rijksmuseum_SK-A-605_(cropped).jpeg

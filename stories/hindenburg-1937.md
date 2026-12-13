@@ -13,10 +13,6 @@ themes:
 - 灾变
 - 技艺
 sources:
-- title: Wikipedia · Hindenburg disaster
-  url: https://en.wikipedia.org/wiki/Hindenburg_disaster
-- title: Wikipedia · LZ 129 Hindenburg
-  url: https://en.wikipedia.org/wiki/LZ_129_Hindenburg
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Hindenburg_disaster.jpg

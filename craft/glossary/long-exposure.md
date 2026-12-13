@@ -14,10 +14,19 @@ title_en: Long Exposure
 
 务必带备用电池，满电。
 
+**常见误区**
+
+ND 镜压光不算时间；长曝降噪占一倍时间没算进计划；架子被碰导致全盘作废。
+
+**检查点**
+
+三脚架快门线关防抖；先测环境再定参数；现场记参数；多带电池别碰架子。
+
+**历史与位置**
+
+长曝光从摄影术诞生起就存在，早期靠数分钟曝光记录天体； ND 镜和数码传感器普及后，它成为夜景与创意拍摄的日常手段。
 ---
 
 ## English
 
-**Definition**
-
-Exposures of several seconds or more.
+Long exposure records movement as trails, used for night scenes, star trails, traffic and water. Beyond a few seconds, reciprocity failure matters: film needs compensation, while digital work watches for noise and hot pixels. Use a tripod, remote release and stabilisation off, adding ND filters to control light. For traffic, meter the scene and protect highlights so trails stay clean. Lock bulb exposures, keep batteries full, and remember that noise reduction doubles the time. Star trails are better as stacked short frames, allowing cloud and aircraft frames to be dropped; water needs one to thirty seconds depending on flow. Record settings on site so results can be reproduced, carry spare batteries, and never touch the rig mid-exposure, since a bump ruins the frame.

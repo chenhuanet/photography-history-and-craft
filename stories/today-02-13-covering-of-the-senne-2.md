@@ -12,10 +12,6 @@ cover: today-02-13-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Covering of the Senne
-  url: https://en.wikipedia.org/wiki/Covering_of_the_Senne
-- title: 中文维基 · 覆蓋塞訥河
-  url: https://zh.wikipedia.org/wiki/覆蓋塞訥河
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Senne_slums.jpg

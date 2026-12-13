@@ -14,10 +14,15 @@ title_en: Light Meter
 
 带备用表，先比对，再拍。
 
+**常见误区**
+
+盲信 0 EV 不做补偿；雪景黑衣直接按相机表拍；老表不校准，读数偏低还照用。
+
+**检查点**
+
+定期与相机比对记录偏差；逆光先测背景再定补光；重要拍摄带备用表；老表读数会漂，测光后按创作意图补偿，别盲信 0 EV。
 ---
 
 ## English
 
-**Definition**
-
-A separate instrument for measuring brightness.
+Meters come in incident and reflected types. An incident meter reads the light falling on the subject and ignores the subject's own tone, while a reflected meter reads light bouncing from it. The built-in camera meter assumes mid-grey, so snow scenes end up underexposed and dark clothing overexposed; a grey card or incident meter fixes this. Compensate according to intent rather than trusting zero EV blindly. In backlight, meter the background first, then decide fill. Lock spot readings and re-measure after recomposing. Use a flash meter for flash and an ordinary meter for continuous light. Selenium cells age and read low, so compare against the camera periodically, record deviations, and carry a backup meter for important shoots instead of relying on experience alone.

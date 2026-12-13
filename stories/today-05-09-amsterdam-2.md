@@ -12,10 +12,6 @@ cover: today-05-09-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Amsterdam
-  url: https://en.wikipedia.org/wiki/Amsterdam
-- title: 中文维基 · 阿姆斯特丹
-  url: https://zh.wikipedia.org/wiki/阿姆斯特丹
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Algemeen_uitbreidingsplan_amsterdam1935.jpg

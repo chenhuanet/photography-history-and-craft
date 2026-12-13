@@ -12,10 +12,6 @@ cover: today-01-16-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Hello, Dolly! (musical)
-  url: https://en.wikipedia.org/wiki/Hello,_Dolly!_(musical)
-- title: 中文维基 · 你好，多莉！
-  url: https://zh.wikipedia.org/wiki/你好，多莉！
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Pearl_Bailey_Ed_Sullivan_Show_1968.JPG

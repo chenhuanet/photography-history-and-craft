@@ -12,10 +12,6 @@ cover: today-08-17-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Götterdämmerung
-  url: https://en.wikipedia.org/wiki/Götterdämmerung
-- title: 中文维基 · 諸神的黃昏 (歌劇)
-  url: https://zh.wikipedia.org/wiki/諸神的黃昏_(歌劇)
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Max_Br%C3%BCckner_-_Otto_Henning_-_Richard_Wagner_-_Final_scene_of_G%C3%B6tterd%C3%A4mmerung_-_crop.jpg

@@ -11,12 +11,6 @@ place: Boulder Canyon, USA
 cover: auto-5cd23f0c
 themes: [技艺, 劳作]
 sources:
-  - title: Wikipedia · Hoover Dam
-    url: https://en.wikipedia.org/wiki/Hoover_Dam
-  - title: U.S. Bureau of Reclamation · Hoover Dam
-    url: https://www.usbr.gov/lc/hooverdam/
-  - title: National Archives · Boulder Dam photographs
-    url: https://www.archives.gov/
 chapters:
   - title: 峡谷里的工地
     text: 1931 年，六家公司组成的联营体开始在黑峡谷施工。大萧条时期，成千上万的工人来到内华达，住进新建的博尔德城。工地上有原住民工人、黑人劳工和白人技工，工种和住宿按种族分开。官方记录显示，施工期间有 96 名工人死亡。

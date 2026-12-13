@@ -16,10 +16,19 @@ title_en: Colour Checker
 
 每次换灯重拍。
 
+**历史与位置**
+
+标准色卡随数字摄影与色彩管理发展，20 世纪后期成为影视与平面拍摄的常规工具；它把「还原颜色」从经验变成可重复的流程，是跨设备协作的基础。
+
+**常见误区**
+
+色卡放阴影里，读数失真；曝光溢出后仍读色卡；只拍一次就换场景，校正失效。
+
+**检查点**
+
+色卡与主体同光源；先确认曝光再读数；每次换灯重拍；记录角度；用偏振防反光；拍 RAW 存档。
 ---
 
 ## English
 
-**Definition**
-
-Standard patches for colour calibration.
+A reference board of standard colour patches and a grey scale, used to correct white balance, exposure and camera profiles. Shoot it near the subject under the same light; software reads the patches in post to generate a correction for that light and camera. It cannot replace artistic judgment, but gives different devices a common starting point. Keep the chart in the same light as the subject, never in shadow; confirm exposure has not clipped before reading it. A grey card can set white balance; a colour chart cannot change light quality. Shoot one every time the lights change, record angles, avoid reflections with a polarizer, shoot RAW, and archive. Standard charts grew with digital photography and colour management in the late twentieth century, turning colour accuracy into a repeatable workflow.

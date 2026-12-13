@@ -12,10 +12,6 @@ cover: today-01-30-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · World Health Organization
-  url: https://en.wikipedia.org/wiki/World_Health_Organization
-- title: 中文维基 · 世界卫生组织
-  url: https://zh.wikipedia.org/wiki/世界卫生组织
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Directors_of_Global_Smallpox_Eradication_Program.jpg

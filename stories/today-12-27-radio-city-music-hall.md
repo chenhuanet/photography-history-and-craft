@@ -12,10 +12,6 @@ cover: today-12-27-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Radio City Music Hall
-  url: https://en.wikipedia.org/wiki/Radio_City_Music_Hall
-- title: 中文维基 · 无线电城音乐厅
-  url: https://zh.wikipedia.org/wiki/无线电城音乐厅
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:International_Music_Hall,_Radio_City,_New_York,_New_York._LOC_gsc.5a02032.jpg

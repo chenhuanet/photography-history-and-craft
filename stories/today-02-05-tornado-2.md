@@ -12,10 +12,6 @@ cover: today-02-05-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Tornado
-  url: https://en.wikipedia.org/wiki/Tornado
-- title: 中文维基 · 龍捲風
-  url: https://zh.wikipedia.org/wiki/龍捲風
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG

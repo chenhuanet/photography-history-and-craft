@@ -12,10 +12,6 @@ cover: today-07-15-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Mario Mandžukić
-  url: https://en.wikipedia.org/wiki/Mario_Mandžukić
-- title: 中文维基 · 马里奥·曼朱基奇
-  url: https://zh.wikipedia.org/wiki/马里奥·曼朱基奇
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Juventus_Coppa_Italia_2017_-_Mario_Mand%C5%BEuki%C4%87.jpg

@@ -12,10 +12,6 @@ cover: today-10-04-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Texas A&M University
-  url: https://en.wikipedia.org/wiki/Texas_A&M_University
-- title: 中文维基 · 得克萨斯农工大学
-  url: https://zh.wikipedia.org/wiki/得克萨斯农工大学
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Bush_Family_Texas_A%26M_Commencement_Dec._12,_2008.jpg

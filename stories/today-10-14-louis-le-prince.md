@@ -12,10 +12,6 @@ cover: today-10-14-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Louis Le Prince
-  url: https://en.wikipedia.org/wiki/Louis_Le_Prince
-- title: 中文维基 · 路易·普林斯
-  url: https://zh.wikipedia.org/wiki/路易·普林斯
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Leprince-roundhay-framescopy-1930-nmpft.png

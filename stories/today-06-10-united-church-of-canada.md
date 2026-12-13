@@ -13,10 +13,6 @@ cover: today-06-10-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · United Church of Canada
-  url: https://en.wikipedia.org/wiki/United_Church_of_Canada
-- title: 中文维基 · 加拿大联合教会
-  url: https://zh.wikipedia.org/wiki/加拿大联合教会
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Southminster_United_Church,_Lethbridge.jpg

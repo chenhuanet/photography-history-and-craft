@@ -12,10 +12,6 @@ cover: today-02-28-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · London Underground
-  url: https://en.wikipedia.org/wiki/London_Underground
-- title: 中文维基 · 伦敦地铁
-  url: https://zh.wikipedia.org/wiki/伦敦地铁
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Baker_Street_Waterloo_Railway_platform_March_1906_(cropped).jpg

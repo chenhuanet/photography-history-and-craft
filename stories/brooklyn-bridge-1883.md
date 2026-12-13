@@ -11,12 +11,6 @@ place: New York, USA
 cover: auto-c804a5a8
 themes: [技艺, 街巷]
 sources:
-  - title: Wikipedia · Brooklyn Bridge
-    url: https://en.wikipedia.org/wiki/Brooklyn_Bridge
-  - title: NYC DOT · Brooklyn Bridge
-    url: https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml
-  - title: Wikipedia · 1883 Brooklyn Bridge stampede
-    url: https://en.wikipedia.org/wiki/1883_Brooklyn_Bridge_stampede
 chapters:
   - title: 一座桥的设想
     text: 19 世纪初，纽约与布鲁克林隔着东河相望，往来依赖渡船。约翰·罗布林提出用悬索桥连接两岸：两座花岗岩桥塔，钢缆悬吊桥面，主跨约 486 米。这个跨度在当时的桥梁工程里没有先例。

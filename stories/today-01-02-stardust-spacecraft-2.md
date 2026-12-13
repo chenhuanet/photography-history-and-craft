@@ -12,10 +12,6 @@ cover: today-01-02-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Stardust (spacecraft)
-  url: https://en.wikipedia.org/wiki/Stardust_(spacecraft)
-- title: 中文维基 · 星尘号
-  url: https://zh.wikipedia.org/wiki/星尘号
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:243_ida_crop.jpg

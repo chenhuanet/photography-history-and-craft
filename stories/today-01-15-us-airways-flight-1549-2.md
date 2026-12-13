@@ -12,10 +12,6 @@ cover: today-01-15-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · US Airways Flight 1549
-  url: https://en.wikipedia.org/wiki/US_Airways_Flight_1549
-- title: 中文维基 · 全美航空1549號班機事故
-  url: https://zh.wikipedia.org/wiki/全美航空1549號班機事故
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:US_Air_Flight_1549_rescue_efforts.jpg

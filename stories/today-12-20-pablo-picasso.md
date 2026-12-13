@@ -12,10 +12,6 @@ cover: today-12-20-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Pablo Picasso
-  url: https://en.wikipedia.org/wiki/Pablo_Picasso
-- title: 中文维基 · 巴勃羅·畢卡索
-  url: https://zh.wikipedia.org/wiki/巴勃羅·畢卡索
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:2004-09-07_1800x2400_chicago_picasso.jpg

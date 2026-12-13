@@ -11,12 +11,6 @@ place: Kennedy Space Center / Low Earth Orbit
 cover: auto-8c78510f
 themes: [太空, 技艺]
 sources:
-  - title: Wikipedia · Hubble Space Telescope
-    url: https://en.wikipedia.org/wiki/Hubble_Space_Telescope
-  - title: NASA · STS-31
-    url: https://www.nasa.gov/mission/sts-31/
-  - title: NASA · Hubble Servicing Mission 1
-    url: https://science.nasa.gov/mission/hubble/observatory/servicing-missions/servicing-mission-1/
 chapters:
   - title: 一面镜子
     text: 哈勃空间望远镜的主镜直径 2.4 米。它在 1970 年代被提出，1980 年代制造，原计划 1986 年发射，因挑战者号事故推迟。设计目标是把望远镜放到大气层之上，避开空气扰动，看到更远、更清楚的宇宙。

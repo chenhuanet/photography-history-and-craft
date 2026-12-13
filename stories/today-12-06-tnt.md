@@ -12,10 +12,6 @@ cover: today-12-06-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · TNT
-  url: https://en.wikipedia.org/wiki/TNT
-- title: 中文维基 · 三硝基甲苯
-  url: https://zh.wikipedia.org/wiki/三硝基甲苯
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:11th_Marine_Regiment_Desert_Fire_Exercise_130423-M-VH365-119.jpg

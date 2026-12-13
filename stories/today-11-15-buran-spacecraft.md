@@ -12,10 +12,6 @@ cover: today-11-15-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Buran (spacecraft)
-  url: https://en.wikipedia.org/wiki/Buran_(spacecraft)
-- title: 中文维基 · 暴風雪號穿梭機
-  url: https://zh.wikipedia.org/wiki/暴風雪號穿梭機
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Space_Shuttle_diagram.jpg

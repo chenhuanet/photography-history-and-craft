@@ -14,10 +14,19 @@ title_en: Colour Space
 
 网页交付用 sRGB，印刷问输出商要 CMYK 或广色域 RGB；转换前保留原文件，不要在原图上反复转。嵌入 ICC，软打样，看色域警告，别只看屏幕，打印小样，记录设置。
 
+**历史与位置**
+
+色彩空间概念随数字成像与桌面印刷在二十世纪后期成型。sRGB 由惠普与微软联合制定，目标是让屏幕显示尽量一致；Adobe RGB 随后由 Adobe 推出，覆盖更多印刷青色；ProPhoto RGB 则面向编辑流程，尽量保留原始数据。
+
+**常见误区**
+
+把广色域当画质保证，忘记浏览器会把未嵌入配置的文件当 sRGB 显示；反复转换不保留原文件；在没校准的屏幕上判断颜色。
+
+**检查点**
+
+看文件是否嵌入 ICC；转换前留副本；打印前软打样；交付前确认目标空间，先转再缩，最后锐化。
 ---
 
 ## English
 
-**Definition**
-
-Defines how colours are encoded.
+A colour space is a mathematical model that defines the range of colours a device or file can represent, such as sRGB, Adobe RGB or ProPhoto RGB. A wider gamut can hold more highly saturated colours, but converting between spaces always clips or shifts values that fall outside the target. sRGB is the safest choice for web delivery because nearly every screen and browser assumes it; for print, follow the ICC profile supplied by the output provider. Embed the profile, soft-proof before printing, watch the gamut warning, and keep the original file before any conversion. Do not leave space conversion to the last step, and never convert repeatedly without retaining a copy, because each pass loses values that the destination space cannot reproduce.

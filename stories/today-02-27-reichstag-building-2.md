@@ -12,10 +12,6 @@ cover: today-02-27-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Reichstag building
-  url: https://en.wikipedia.org/wiki/Reichstag_building
-- title: 中文维基 · 德國國會大廈
-  url: https://zh.wikipedia.org/wiki/德國國會大廈
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Reichstag-1870.jpg

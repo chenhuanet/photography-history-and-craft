@@ -12,10 +12,6 @@ cover: today-04-04-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Construction of the World Trade Center
-  url: https://en.wikipedia.org/wiki/Construction_of_the_World_Trade_Center
-- title: 中文维基 · 世界貿易中心工程
-  url: https://zh.wikipedia.org/wiki/世界貿易中心工程
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Radio_Row,_Cortlandt_Street,_Manhattan_(NYPL_b13668355-482561).jpg

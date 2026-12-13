@@ -12,10 +12,6 @@ cover: today-10-16-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Palace of Westminster
-  url: https://en.wikipedia.org/wiki/Palace_of_Westminster
-- title: 中文维基 · 威斯敏斯特宫
-  url: https://zh.wikipedia.org/wiki/威斯敏斯特宫
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Barack_Obama_in_the_Members%27_Lobby_of_the_Palace_of_Westminster,_2011.jpg

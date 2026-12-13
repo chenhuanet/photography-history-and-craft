@@ -13,8 +13,6 @@ themes:
 - 技艺
 - 街巷
 sources:
-- title: Wikipedia · Eiffel Tower
-  url: https://en.wikipedia.org/wiki/Eiffel_Tower
 - title: Official Eiffel Tower site · History
   url: https://www.toureiffel.paris/en/the-monument/history
 - title: Wikimedia Commons · 图像原始档案

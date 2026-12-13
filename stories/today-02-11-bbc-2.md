@@ -12,10 +12,6 @@ cover: today-02-11-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · BBC
-  url: https://en.wikipedia.org/wiki/BBC
-- title: 中文维基 · 英国广播公司
-  url: https://zh.wikipedia.org/wiki/英国广播公司
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:BBC_Big_Band_-_Town_Hall_Birmingham_-_May_2012.jpg

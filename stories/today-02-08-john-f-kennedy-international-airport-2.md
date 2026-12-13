@@ -12,10 +12,6 @@ cover: today-02-08-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · John F. Kennedy International Airport
-  url: https://en.wikipedia.org/wiki/John_F._Kennedy_International_Airport
-- title: 中文维基 · 約翰·甘迺迪國際機場
-  url: https://zh.wikipedia.org/wiki/約翰·甘迺迪國際機場
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aviacionavion.png

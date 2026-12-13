@@ -12,10 +12,6 @@ cover: today-02-06-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Lockheed Corporation
-  url: https://en.wikipedia.org/wiki/Lockheed_Corporation
-- title: 中文维基 · 洛克希德公司
-  url: https://zh.wikipedia.org/wiki/洛克希德公司
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:A_U.S._Air_Force_pilot_navigates_an_F-35A_Lightning_II_aircraft_assigned_to_the_58th_Fighter_Squadron,_33rd_Fighter_Wing_into_position_to_refuel_with_a_KC-135_Stratotanker_assigned_to_the_336th_Air_Refueling_130516-F-XL333-496.jpg

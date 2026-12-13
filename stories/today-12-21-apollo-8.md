@@ -12,10 +12,6 @@ cover: today-12-21-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Apollo 8
-  url: https://en.wikipedia.org/wiki/Apollo_8
-- title: 中文维基 · 阿波罗8号
-  url: https://zh.wikipedia.org/wiki/阿波罗8号
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Apollo_8_Image_of_the_Moon_(AS08-14-2506).jpg

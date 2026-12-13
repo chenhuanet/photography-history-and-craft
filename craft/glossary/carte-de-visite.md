@@ -16,10 +16,19 @@ title_en: Carte-de-Visite
 
 卡纸边角不要裁。
 
+**历史与位置**
+
+名片照是摄影商业化早期的代表产品：尺寸小、价格低、可批量印制，让肖像进入普通家庭；它也是研究 19 世纪社会肖像与名人文化的重要材料。
+
+**常见误区**
+
+裁掉卡纸边角，断代线索丢失；把褪色当风格；用普通塑料袋存放，照片粘黏。
+
+**检查点**
+
+看卡纸边角、印刷字体与蛋白光泽；保留背面工作室信息；别把褪色当风格；装无酸册保存。
 ---
 
 ## English
 
-**Definition**
-
-Small portrait cards that swept the nineteenth century.
+Small albumen photographs of about 2.5 by 4 inches, mounted on calling-card-sized card. They swept the period 1850 to 1870 and were used for portraits, celebrities and family albums. The card back often carries the photographer's studio name and address, key evidence for dating. Examine card corners, printed typefaces and the albumen sheen. The back often prints the photographer's name, studio address and medals, which are decisive for dating and edition. One negative could print many copies, so versions multiply. Do not treat fading as style; store in acid-free albums. Carte-de-visite was a signature product of early commercial photography: small, cheap, printable in batches, bringing portraits into ordinary families, and an important source for the social portrait culture of the nineteenth century.

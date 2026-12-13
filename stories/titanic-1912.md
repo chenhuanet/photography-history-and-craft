@@ -13,10 +13,6 @@ themes:
 - 灾变
 - 远方
 sources:
-- title: Wikipedia · Sinking of the Titanic
-  url: https://en.wikipedia.org/wiki/Sinking_of_the_Titanic
-- title: Wikipedia · Titanic
-  url: https://en.wikipedia.org/wiki/Titanic
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Titanic_departing_Southampton.png

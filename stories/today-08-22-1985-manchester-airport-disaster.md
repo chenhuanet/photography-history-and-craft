@@ -12,10 +12,6 @@ cover: today-08-22-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · 1985 Manchester Airport disaster
-  url: https://en.wikipedia.org/wiki/1985_Manchester_Airport_disaster
-- title: 中文维基 · 英國空旅航空28M號班機空難
-  url: https://zh.wikipedia.org/wiki/英國空旅航空28M號班機空難
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aviacionavion.png

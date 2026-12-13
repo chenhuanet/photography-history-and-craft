@@ -13,10 +13,6 @@ cover: today-11-05-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · ISRO
-  url: https://en.wikipedia.org/wiki/ISRO
-- title: 中文维基 · 印度空间研究组织
-  url: https://zh.wikipedia.org/wiki/印度空间研究组织
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Earth-moon.jpg

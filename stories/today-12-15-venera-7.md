@@ -12,10 +12,6 @@ cover: today-12-15-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Venera 7
-  url: https://en.wikipedia.org/wiki/Venera_7
-- title: 中文维基 · 金星7號
-  url: https://zh.wikipedia.org/wiki/金星7號
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Maat_Mons_on_Venus.jpg

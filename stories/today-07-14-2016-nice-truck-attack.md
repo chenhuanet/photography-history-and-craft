@@ -12,10 +12,6 @@ cover: today-07-14-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · 2016 Nice truck attack
-  url: https://en.wikipedia.org/wiki/2016_Nice_truck_attack
-- title: 中文维基 · 2016年尼斯襲擊事件
-  url: https://zh.wikipedia.org/wiki/2016年尼斯襲擊事件
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Watches_on_as_Russian_Foreign_Minister_Lavrov_Lays_a_Bouquet_of_Flowers_at_a_Memorial_in_Moscow_(28247853071).jpg

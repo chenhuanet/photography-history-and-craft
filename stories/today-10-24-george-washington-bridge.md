@@ -12,10 +12,6 @@ cover: today-10-24-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · George Washington Bridge
-  url: https://en.wikipedia.org/wiki/George_Washington_Bridge
-- title: 中文维基 · 喬治·華盛頓大橋
-  url: https://zh.wikipedia.org/wiki/喬治·華盛頓大橋
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:ENTRANCE_TO_THE_GEORGE_WASHINGTON_BRIDGE_FROM_THE_WEST_SIDE_HIGHWAY_IN_UPPER_MANHATTAN._THE_ROAD_PASSING_UNDER_THE..._-_NARA_-_548332_(edit).jpg

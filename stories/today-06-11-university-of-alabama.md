@@ -12,10 +12,6 @@ cover: today-06-11-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · University of Alabama
-  url: https://en.wikipedia.org/wiki/University_of_Alabama
-- title: 中文维基 · 阿拉巴马大学
-  url: https://zh.wikipedia.org/wiki/阿拉巴马大学
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:George_Wallace_(D-AL)_(3x4).jpg

@@ -12,10 +12,6 @@ cover: today-06-15-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Eadweard Muybridge
-  url: https://en.wikipedia.org/wiki/Eadweard_Muybridge
-- title: 中文维基 · 埃德沃德·迈布里奇
-  url: https://zh.wikipedia.org/wiki/埃德沃德·迈布里奇
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Alaska_Ter._-_Fort_Tongass._Group_of_Indians,_by_Muybridge,_Eadweard,_1830-1904.jpg

@@ -12,10 +12,6 @@ cover: today-02-29-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Tokyo Skytree
-  url: https://en.wikipedia.org/wiki/Tokyo_Skytree
-- title: 中文维基 · 東京晴空塔
-  url: https://zh.wikipedia.org/wiki/東京晴空塔
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Tokyo_Sky_Tree_under_construction_(4121825262).jpg

@@ -12,10 +12,6 @@ cover: today-11-24-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Sukhoi Su-24
-  url: https://en.wikipedia.org/wiki/Sukhoi_Su-24
-- title: 中文维基 · Su-24戰術轟炸機
-  url: https://zh.wikipedia.org/wiki/Su-24戰術轟炸機
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:A_Russian_Sukhoi_Su-24_attack_aircraft_flies_over_USS_Donald_Cook._(26426606725).jpg

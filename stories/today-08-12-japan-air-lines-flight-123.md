@@ -12,10 +12,6 @@ cover: today-08-12-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Japan Air Lines Flight 123
-  url: https://en.wikipedia.org/wiki/Japan_Air_Lines_Flight_123
-- title: 中文维基 · 日本航空123號班機空難
-  url: https://zh.wikipedia.org/wiki/日本航空123號班機空難
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aviacionavion.png

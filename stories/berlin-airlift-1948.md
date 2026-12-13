@@ -13,10 +13,6 @@ themes:
 - 战火
 - 远方
 sources:
-- title: Wikipedia · Berlin Blockade
-  url: https://en.wikipedia.org/wiki/Berlin_Blockade
-- title: Wikipedia · Berlin Airlift
-  url: https://en.wikipedia.org/wiki/Berlin_Airlift
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Avro_Tudor_-_Airflight_at_Wunstorf_-_The_Berlin_Airlift_1948_-_1949_HU98411.jpg

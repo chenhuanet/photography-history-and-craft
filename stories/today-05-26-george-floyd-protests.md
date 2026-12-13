@@ -12,10 +12,6 @@ cover: today-05-26-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · George Floyd protests
-  url: https://en.wikipedia.org/wiki/George_Floyd_protests
-- title: 中文维基 · 乔治·弗洛伊德之死引发的示威活动
-  url: https://zh.wikipedia.org/wiki/乔治·弗洛伊德之死引发的示威活动
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:BlackLivesMatter_protest_Alexanderplatz_Berlin_2020-06-06_26.jpg

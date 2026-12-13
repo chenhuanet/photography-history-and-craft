@@ -22,17 +22,17 @@ Arc de Triomphe de l'Etoile, Paris；Édouard Baldus (French, 1813–1889)；186
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。1860 年鲍尔杜斯拍摄的星门凯旋门照片呈现了街道与纪念碑的关系：空街、笔直的路面与尽头的拱门构成强烈的透视构图。凯旋门作为拿破仑时代的纪念建筑，其空间意义正在于「终点」——街道为它而存在，它因街道而被看见。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看路面：谁在移动——空街提示仪式化空间；再看招牌与门：建筑的功能标识；最后看边缘：谁被裁掉——巴黎的日常生活。凯旋门成为「空街终点」的方式是构图与权力共同作用：透视法把视线引向拱门，而拱门本身是帝国叙事的浓缩——观看即是阅读帝国的空间语言。
 
 ## English
 
 **Question**
 
-How is the Arc de Triomphe photographed as the end of an empty street?
+How was the Arc de Triomphe photographed as the end of an empty street?
 
 **How to look**
 
@@ -46,8 +46,9 @@ Arc de Triomphe de l'Etoile, Paris; Édouard Baldus (French, 1813–1889); 1860;
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Baldus' 1860 photograph of the Arc de Triomphe presents the relation of street and monument: the empty street, the straight paving and the arch at the end form a strong perspective composition. As a Napoleonic memorial, the arch's spatial meaning lies in being an end — the street exists for it and it is seen because of the street.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the ground first: who moves — the empty street suggests ritualized space; then the signs and doors: the signage; finally the edge: who is cropped out — the daily life of Paris. Perspective draws the eye to the arch, a condensation of imperial narrative.
+

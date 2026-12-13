@@ -12,10 +12,6 @@ cover: today-12-26-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Thespis (opera)
-  url: https://en.wikipedia.org/wiki/Thespis_(opera)
-- title: 中文维基 · 泰斯庇斯
-  url: https://zh.wikipedia.org/wiki/泰斯庇斯
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Thespis_-_He%27s_you%27re_brother.png

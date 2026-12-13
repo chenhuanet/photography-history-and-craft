@@ -12,10 +12,6 @@ cover: today-11-12-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · European Space Agency
-  url: https://en.wikipedia.org/wiki/European_Space_Agency
-- title: 中文维基 · 欧洲空间局
-  url: https://zh.wikipedia.org/wiki/欧洲空间局
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Columbus_module_delivered_to_KSC.jpg

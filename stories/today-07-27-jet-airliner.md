@@ -12,10 +12,6 @@ cover: today-07-27-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Jet airliner
-  url: https://en.wikipedia.org/wiki/Jet_airliner
-- title: 中文维基 · 喷气式民航客机
-  url: https://zh.wikipedia.org/wiki/喷气式民航客机
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Boeing_707_N68657_01.jpg

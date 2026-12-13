@@ -12,10 +12,6 @@ cover: today-01-08-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · George Frideric Handel
-  url: https://en.wikipedia.org/wiki/George_Frideric_Handel
-- title: 中文维基 · 格奥尔格·弗里德里希·亨德尔
-  url: https://zh.wikipedia.org/wiki/格奥尔格·弗里德里希·亨德尔
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Arms_of_the_Foundling_Hospital_with_an_admission_ticket_(BM_1858,0417.578).jpg

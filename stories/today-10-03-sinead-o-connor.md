@@ -13,10 +13,6 @@ cover: today-10-03-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Sinéad O'Connor
-  url: https://en.wikipedia.org/wiki/Sinéad_O'Connor
-- title: 中文维基 · 希妮德·奥康娜
-  url: https://zh.wikipedia.org/wiki/希妮德·奥康娜
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Sin%C3%A9ad_O%27Connor_-_The_Boston_Globe_(1988).jpg

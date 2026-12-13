@@ -12,10 +12,6 @@ cover: today-07-16-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Millennium Park
-  url: https://en.wikipedia.org/wiki/Millennium_Park
-- title: 中文维基 · 千禧公園
-  url: https://zh.wikipedia.org/wiki/千禧公園
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Lake_Shore_Park_1883.JPG

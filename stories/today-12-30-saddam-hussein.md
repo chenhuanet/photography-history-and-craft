@@ -13,10 +13,6 @@ cover: today-12-30-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Saddam Hussein
-  url: https://en.wikipedia.org/wiki/Saddam_Hussein
-- title: 中文维基 · 萨达姆·侯赛因
-  url: https://zh.wikipedia.org/wiki/萨达姆·侯赛因
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Saddam-family-Pre1995.jpg

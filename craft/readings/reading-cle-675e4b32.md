@@ -22,17 +22,17 @@ Street in Dijon；作者不详（源站未著录）；1870；来源：Cleveland 
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。1870 年的第戎街道照片没有具体街名记录：这类影像多为类型记录而非地点档案。没有名字的街道照片在摄影史中很常见——它们不是为定位而拍，而是为「街道」这一城市形态本身：建筑、路面与行人的普遍状态。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看路面：移动与停留的关系；再看招牌与门：商业标识的密度；最后看边缘：谁被裁掉。无名街道照片的价值在于普遍性：它不记录具体地点，而记录「街道」作为现代城市基本单元的形态——没有名字的街道，反而成为所有街道的样本。
 
 ## English
 
 **Question**
 
-Why does a French street photograph have almost no name?
+Why does a French street have almost no name?
 
 **How to look**
 
@@ -46,8 +46,9 @@ Street in Dijon; Unknown (not recorded by source); 1870; source: Cleveland Museu
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. The street photograph of Dijon in 1870 carries no specific street name: such images were mostly typological records rather than place archives. Unnamed street photographs are common in the history of the medium — they were not shot for locating but for the urban form of street itself: the universal state of buildings, paving and pedestrians.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the ground first: the relation of moving and standing; then the signs and doors: the density of commercial signage; finally the edge: who is cropped out. The street without a name becomes the specimen of all streets.
+

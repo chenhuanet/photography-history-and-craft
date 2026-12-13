@@ -12,10 +12,6 @@ cover: today-04-27-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · 2011 Super Outbreak
-  url: https://en.wikipedia.org/wiki/2011_Super_Outbreak
-- title: 中文维基 · 2011年龍捲風超級爆發
-  url: https://zh.wikipedia.org/wiki/2011年龍捲風超級爆發
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:2011_Hackleburg-Phil_Campbell_Tornado_Damage_(NWS).jpg

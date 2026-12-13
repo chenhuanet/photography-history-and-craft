@@ -12,10 +12,6 @@ cover: today-09-28-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Whaam!
-  url: https://en.wikipedia.org/wiki/Whaam!
-- title: 中文维基 · 空中火力
-  url: https://zh.wikipedia.org/wiki/空中火力
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Poetical_piety_or_poetry_made_pious._1677_(IA_bim_early-english-books-1641-1700_poetical-piety-or-poetry_williams-william-of-ca_1677).pdf

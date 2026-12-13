@@ -12,10 +12,6 @@ cover: today-04-03-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Buenos Aires Province
-  url: https://en.wikipedia.org/wiki/Buenos_Aires_Province
-- title: 中文维基 · 布宜诺斯艾利斯省
-  url: https://zh.wikipedia.org/wiki/布宜诺斯艾利斯省
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:1_decimo,_Argentina,_province_of_Buenos_Aires,_1822.jpg

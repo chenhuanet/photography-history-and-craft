@@ -12,10 +12,6 @@ cover: today-07-05-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Brian Jones
-  url: https://en.wikipedia.org/wiki/Brian_Jones
-- title: 中文维基 · 布萊恩·瓊斯
-  url: https://zh.wikipedia.org/wiki/布萊恩·瓊斯
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:MichaelCooper1967BenMerk.jpg

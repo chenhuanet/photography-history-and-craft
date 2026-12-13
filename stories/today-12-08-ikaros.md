@@ -12,10 +12,6 @@ cover: today-12-08-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · IKAROS
-  url: https://en.wikipedia.org/wiki/IKAROS
-- title: 中文维基 · IKAROS
-  url: https://zh.wikipedia.org/wiki/IKAROS
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Maat_Mons_on_Venus.jpg

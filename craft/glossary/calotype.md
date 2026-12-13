@@ -16,10 +16,19 @@ title_en: Calotype
 
 纸纹是特征。
 
+**历史与位置**
+
+卡罗法与达盖尔银版同年公布，代表了摄影的另一条路线：可复制的纸基负片。它奠定了负片-正片的工作方式，是今天所有印刷摄影的源头之一。
+
+**常见误区**
+
+把纸纹当缺陷；用强光直射老照片，加速褪色；装框用酸性卡纸，背面被腐蚀。
+
+**检查点**
+
+看纸纹与暖色调；显影定影上蜡流程完整；装无酸框、防潮、避免强光；保留边缘原始状态。
 ---
 
 ## English
 
-**Definition**
-
-Talbot's paper negative process, the first reproducible one.
+Talbot's paper-negative process, published in 1841 and also called the talbotype. Paper fibres give the image texture; sharpness is lower than a daguerreotype, but one negative can print many positives. Exposed paper was developed, fixed and waxed; the wax made it translucent. When examining originals, paper texture and warm tone are the clearest clues. Because the light-sensitive layer sits in the fibres, detail is softer than glass plates, which also suits pictorial and portrait work. The paper grain prints out and edges are often uneven. Use acid-free framing, keep dry, avoid strong light. Calotype was announced the same year as the daguerreotype and represents photography's other path: the reproducible paper negative, the ancestor of all printed photography today, from contact printing to modern digital files.

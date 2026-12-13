@@ -12,10 +12,6 @@ cover: today-11-01-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Ansel Adams
-  url: https://en.wikipedia.org/wiki/Ansel_Adams
-- title: 中文维基 · 安塞尔·亚当斯
-  url: https://zh.wikipedia.org/wiki/安塞尔·亚当斯
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Ansel_Adams_-_National_Archives_79-AA-M17.jpg

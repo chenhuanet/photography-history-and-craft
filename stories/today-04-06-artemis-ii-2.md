@@ -13,10 +13,6 @@ cover: today-04-06-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Artemis II
-  url: https://en.wikipedia.org/wiki/Artemis_II
-- title: 中文维基 · 阿提米絲2號
-  url: https://zh.wikipedia.org/wiki/阿提米絲2號
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Artemis_II_Payload_Integration_(KSC-20250917-PH-FMX02_0017).jpg

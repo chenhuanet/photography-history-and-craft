@@ -12,10 +12,6 @@ cover: today-03-03-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Metallica
-  url: https://en.wikipedia.org/wiki/Metallica
-- title: 中文维基 · 金属乐队
-  url: https://zh.wikipedia.org/wiki/金属乐队
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Lars_Ulrich_The_Rock_Copenhagen.JPG

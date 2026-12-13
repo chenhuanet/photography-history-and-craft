@@ -12,10 +12,6 @@ cover: today-11-08-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Australian Defence Force
-  url: https://en.wikipedia.org/wiki/Australian_Defence_Force
-- title: 中文维基 · 澳大利亚国防军
-  url: https://zh.wikipedia.org/wiki/澳大利亚国防军
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Able_Seaman_Maritime_Logistics-Support_Operations_Codie-Lee_Reid_on_HMAS_Canberra_at_RIMPAC_2016.jpg

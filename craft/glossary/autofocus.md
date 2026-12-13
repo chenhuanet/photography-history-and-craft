@@ -16,10 +16,19 @@ title_en: Autofocus
 
 拍完放大检查。
 
+**历史与位置**
+
+自动对焦在 20 世纪 70 年代进入相机，80 年代在单反上普及；无反时代与相位点、眼控和主体识别结合，对焦从「对得上」走向「跟得住」。
+
+**常见误区**
+
+一直用全区域自动，让相机猜脸；低光下硬拍不看结果；以为自动对焦永远可靠，拍完不检查。
+
+**检查点**
+
+对焦点放眼睛并确认锁定；低光先找反差面再构图；运动用连续对焦；拍完放大检查焦点。
 ---
 
 ## English
 
-**Definition**
-
-The camera setting focus itself.
+The camera focusing the lens itself. Contrast detection finds the point of maximum sharpness; phase detection measures distance by split light paths; modern mirrorless cameras mostly use hybrid or dual-pixel systems. Low light, low contrast and repetitive texture make focusing hesitate. Use continuous focus for moving subjects and single-shot for static ones; never leave full-area AF on all the time, or the camera will pick the wrong face. For portraits put the focus point on the eye and confirm which eye is locked; in low light focus on a contrasty spot first, then recompose. Check the result at full magnification after shooting. Autofocus entered cameras in the 1970s and spread through SLRs in the 1980s; in the mirrorless era it has combined with phase points, eye control and subject recognition.

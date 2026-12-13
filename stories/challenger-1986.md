@@ -11,12 +11,6 @@ place: Kennedy Space Center / Atlantic Ocean
 cover: auto-687fce3e
 themes: [太空, 灾变]
 sources:
-  - title: Wikipedia · Space Shuttle Challenger disaster
-    url: https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster
-  - title: NASA · STS-51-L
-    url: https://www.nasa.gov/mission/sts-51l/
-  - title: Rogers Commission Report
-    url: https://www.nasa.gov/history/rogersrep/genindex.htm
 chapters:
   - title: 教师上太空
     text: STS-51-L 的乘组共七人：弗朗西斯·斯科比、迈克尔·史密斯、罗纳德·麦克奈尔、埃利森·奥尼楚卡、朱迪思·雷斯尼克、格雷戈里·贾维斯，以及来自新罕布什尔州的中学教师克里斯塔·麦考利夫。她通过“太空教师”计划入选，原计划在轨道上给全美学生上课。

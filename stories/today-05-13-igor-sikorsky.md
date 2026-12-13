@@ -12,10 +12,6 @@ cover: today-05-13-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Igor Sikorsky
-  url: https://en.wikipedia.org/wiki/Igor_Sikorsky
-- title: 中文维基 · 伊戈爾·西科斯基
-  url: https://zh.wikipedia.org/wiki/伊戈爾·西科斯基
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:15-a_Yaroslaviv_Val,_Kiev_(Sikorsky_House).jpg

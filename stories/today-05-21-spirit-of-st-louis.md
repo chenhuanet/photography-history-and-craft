@@ -12,10 +12,6 @@ cover: today-05-21-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Spirit of St. Louis
-  url: https://en.wikipedia.org/wiki/Spirit_of_St._Louis
-- title: 中文维基 · 聖路易精神號
-  url: https://zh.wikipedia.org/wiki/聖路易精神號
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Lindbergh_check.jpg

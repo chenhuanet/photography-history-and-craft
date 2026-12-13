@@ -12,10 +12,6 @@ cover: today-08-31-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Typhoon Rusa
-  url: https://en.wikipedia.org/wiki/Typhoon_Rusa
-- title: 中文维基 · 颱風鹿莎
-  url: https://zh.wikipedia.org/wiki/颱風鹿莎
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Rusa_2002_track.png

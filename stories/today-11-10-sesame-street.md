@@ -12,10 +12,6 @@ cover: today-11-10-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Sesame Street
-  url: https://en.wikipedia.org/wiki/Sesame_Street
-- title: 中文维基 · 芝麻街
-  url: https://zh.wikipedia.org/wiki/芝麻街
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Jim_Henson,_creator,_The_Muppets.jpg

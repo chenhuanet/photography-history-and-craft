@@ -12,10 +12,6 @@ cover: today-01-19-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Antonov An-24
-  url: https://en.wikipedia.org/wiki/Antonov_An-24
-- title: 中文维基 · 安托諾夫An-24
-  url: https://zh.wikipedia.org/wiki/安托諾夫An-24
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Antonov_An-24.jpg

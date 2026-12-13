@@ -12,10 +12,6 @@ cover: today-06-13-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Pioneer 10
-  url: https://en.wikipedia.org/wiki/Pioneer_10
-- title: 中文维基 · 先驱者10号
-  url: https://zh.wikipedia.org/wiki/先驱者10号
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Pioneer_10_-_11,_reconstructed_full-scale_mock-up_-_DPLA_-_0ee5410618161a495925d68f2fc5e1fb_(page_13).jpg

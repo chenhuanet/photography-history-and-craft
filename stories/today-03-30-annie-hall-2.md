@@ -12,10 +12,6 @@ cover: today-03-30-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Annie Hall
-  url: https://en.wikipedia.org/wiki/Annie_Hall
-- title: 中文维基 · 安妮·霍尔
-  url: https://zh.wikipedia.org/wiki/安妮·霍尔
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Annie_Hall_te_Lissadell,_Surrey_Rijksmuseum_SK-C-1666.jpeg

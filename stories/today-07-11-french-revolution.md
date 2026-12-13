@@ -12,10 +12,6 @@ cover: today-07-11-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · French Revolution
-  url: https://en.wikipedia.org/wiki/French_Revolution
-- title: 中文维基 · 法国大革命
-  url: https://zh.wikipedia.org/wiki/法国大革命
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Carte_de_France_divis%C3%A9e_suivant_les_quatre_d%C3%A9partements_de_Messieurs_les_secretaires_d%27Etat_-_par_Philippe_Buache_-_btv1b8593230j.jpg

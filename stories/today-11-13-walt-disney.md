@@ -12,10 +12,6 @@ cover: today-11-13-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Walt Disney
-  url: https://en.wikipedia.org/wiki/Walt_Disney
-- title: 中文维基 · 華特·迪士尼
-  url: https://zh.wikipedia.org/wiki/華特·迪士尼
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Walt_Disney_with_Company_at_Press_Conference.jpg

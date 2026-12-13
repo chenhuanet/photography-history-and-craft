@@ -12,10 +12,6 @@ cover: today-11-23-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Arab Spring
-  url: https://en.wikipedia.org/wiki/Arab_Spring
-- title: 中文维基 · 阿拉伯之春
-  url: https://zh.wikipedia.org/wiki/阿拉伯之春
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Months_after_an_airstrike_on_a_neighborhood_populated_by_black_Yemenis_or_%22Muhamasheen%22_more_than_a_hundred_buildings_still_remain_in_rubble_and_survivors_continue_to_search_for_any_valuables_-_Sanaa_-_Yemen_-_Oct-9-2015.png

@@ -12,10 +12,6 @@ cover: today-03-28-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · 2025 Myanmar earthquake
-  url: https://en.wikipedia.org/wiki/2025_Myanmar_earthquake
-- title: 中文维基 · 2025年缅甸地震
-  url: https://zh.wikipedia.org/wiki/2025年缅甸地震
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:2025_Yunnan_Province_rooftop_infinity_pool_collapse.png

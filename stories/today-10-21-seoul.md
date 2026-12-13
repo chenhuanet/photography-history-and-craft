@@ -12,10 +12,6 @@ cover: today-10-21-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Seoul
-  url: https://en.wikipedia.org/wiki/Seoul
-- title: 中文维基 · 首爾特別市
-  url: https://zh.wikipedia.org/wiki/首爾特別市
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Chongno1905.jpg

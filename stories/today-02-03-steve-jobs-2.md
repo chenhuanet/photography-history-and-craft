@@ -13,10 +13,6 @@ cover: today-02-03-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Steve Jobs
-  url: https://en.wikipedia.org/wiki/Steve_Jobs
-- title: 中文维基 · 史蒂夫·乔布斯
-  url: https://zh.wikipedia.org/wiki/史蒂夫·乔布斯
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:A_Bug%27s_Life_crew_in_Oval_Office_1998.jpg

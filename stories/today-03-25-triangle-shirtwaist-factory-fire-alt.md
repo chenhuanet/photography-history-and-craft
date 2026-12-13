@@ -12,10 +12,6 @@ cover: today-03-25-alt1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Triangle Shirtwaist Factory fire
-  url: https://en.wikipedia.org/wiki/Triangle_Shirtwaist_Factory_fire
-- title: 中文维基 · 纽约三角内衣工厂火灾
-  url: https://zh.wikipedia.org/wiki/纽约三角内衣工厂火灾
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:TriangleTradeParade.jpg

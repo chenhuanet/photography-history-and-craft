@@ -108,18 +108,6 @@ key_facts:
   - zh: 工程摄影把“还没完成”变成主题：桥、塔、脚手架比成品更能说明现代性。
     en: "Engineering photography makes 'not yet finished' its subject: bridges, towers and scaffolding explain modernity better than the finished object."
 sources:
-  - title: "The Met · Heilbrunn Timeline of Art History: Early Photographers and Architecture"
-    url: https://www.metmuseum.org/toah/hd/phot/hd_phot.htm
-  - title: "MoMA · Photography"
-    url: https://www.moma.org/collection/departments/4
-  - title: "Getty · Photography"
-    url: https://www.getty.edu/art/collection/
-  - title: "Cleveland Museum of Art · Photography"
-    url: https://www.clevelandart.org/art/collection/search?department=Photography
-  - title: "Encyclopaedia Britannica · History of photography"
-    url: https://www.britannica.com/technology/history-of-photography
-  - title: "Cleveland Museum of Art · Lai Fong, St John's Cathedral, Hong Kong"
-    url: https://www.clevelandart.org/art/2020.234
 related:
   - type: movements
     id: new-topography

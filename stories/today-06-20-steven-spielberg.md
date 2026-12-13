@@ -12,17 +12,13 @@ cover: today-06-20-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Steven Spielberg
-  url: https://en.wikipedia.org/wiki/Steven_Spielberg
-- title: 中文维基 · 斯蒂芬·斯皮尔伯格
-  url: https://zh.wikipedia.org/wiki/斯蒂芬·斯皮尔伯格
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Steven_Spielberg_%26_Tom_Hanks_at_National_World_War_II_Memorial_for_premiere_of_The_Pacific_2010-03-11.jpg
 chapters:
 - title: 缘起
   text: 史蒂文被认为是20世纪美国新浪潮运动的重要人物之一。2006年，首映杂志将斯皮尔伯格列为电影业中最有权威与影响力的人物。《时代》杂志将他列入世纪百大最重要的人物的一员。20世纪末，《生活》杂志将斯皮尔伯格命名为他同代中最有影响力的人物。
-    1946年12月18日，斯皮尔伯格出生于俄亥俄州辛辛那提市的正统犹太人家庭，祖父来自于乌克兰卡缅涅茨-波多利斯基，祖母来自于苏季尔基夫。。高中时，由于斯皮尔伯格的犹太人外表和血统，他被同学欺负，人们经常对斯皮尔伯格大喊：“肮脏的犹太人”。
+    1946年12月18日，斯皮尔伯格出生于俄亥俄州辛辛那提市的正统犹太人家庭，祖父来自于乌克兰卡缅涅茨-波多利斯基，祖母来自于苏季尔基夫。高中时，由于斯皮尔伯格的犹太人外表和血统，他被同学欺负，人们经常对斯皮尔伯格大喊：“肮脏的犹太人”。
     少时他已对电影产生兴趣。1965年中学毕业后，他进入加州州立大学长滩分校，修读电影制作艺术学士。然而，在修读期间，斯皮尔伯格在一些片场担任兼职，由剪辑做起一路转为正式导演，进而辍学，因此直到成名多年后，于2002年才完成学位。另外，在1994年，他获得了南加大的荣誉学位。
   items:
   - id: today-06-20-img1

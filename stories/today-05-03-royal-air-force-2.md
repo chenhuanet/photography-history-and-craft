@@ -12,10 +12,6 @@ cover: today-05-03-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Royal Air Force
-  url: https://en.wikipedia.org/wiki/Royal_Air_Force
-- title: 中文维基 · 英國皇家空軍
-  url: https://zh.wikipedia.org/wiki/英國皇家空軍
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aviacionavion.png

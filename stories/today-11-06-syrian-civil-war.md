@@ -12,10 +12,6 @@ cover: today-11-06-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Syrian civil war
-  url: https://en.wikipedia.org/wiki/Syrian_civil_war
-- title: 中文维基 · 叙利亚内战
-  url: https://zh.wikipedia.org/wiki/叙利亚内战
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Deaths_in_the_Syrian_Civil_War_by_Year_2011_to_2024.png

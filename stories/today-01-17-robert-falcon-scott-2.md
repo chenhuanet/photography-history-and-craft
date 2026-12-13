@@ -12,10 +12,6 @@ cover: today-01-17-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Robert Falcon Scott
-  url: https://en.wikipedia.org/wiki/Robert_Falcon_Scott
-- title: 中文维基 · 羅伯特·法爾肯·史考特
-  url: https://zh.wikipedia.org/wiki/羅伯特·法爾肯·史考特
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Robert_Falcon_Scott_by_Daniel_Albert_Wehrschmidt_1905.jpg

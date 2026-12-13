@@ -12,10 +12,6 @@ cover: today-06-01-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Junkers Ju 88
-  url: https://en.wikipedia.org/wiki/Junkers_Ju_88
-- title: 中文维基 · Ju 88轟炸機
-  url: https://zh.wikipedia.org/wiki/Ju_88轟炸機
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:JU-88D_Trop_USAFM.jpg

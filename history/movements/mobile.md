@@ -74,12 +74,6 @@ key_facts:
 sources:
 - title: 馆藏对象页：Curiosity rover selfie at Namib Dune Sol 1128
   url: https://commons.wikimedia.org/wiki/File:Curiosity_rover_selfie_at_Namib_Dune_Sol_1128_(53678107023).jpg
-- title: Apple AVFoundation：相机采集
-  url: https://developer.apple.com/documentation/avfoundation/cameras_and_media_capture
-- title: Android CameraX 概览
-  url: https://developer.android.com/media/camera/camerax
-- title: Apple PhotoKit：照片库与编辑
-  url: https://developer.apple.com/documentation/photokit
 related:
 - type: movements
   id: digital

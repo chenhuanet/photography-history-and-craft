@@ -12,10 +12,6 @@ cover: today-03-01-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Pink Floyd
-  url: https://en.wikipedia.org/wiki/Pink_Floyd
-- title: 中文维基 · 平克·弗洛伊德
-  url: https://zh.wikipedia.org/wiki/平克·弗洛伊德
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Pink_Floyd_1967_with_Syd_Barrett_(higher_quality).jpg

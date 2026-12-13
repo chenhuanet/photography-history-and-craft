@@ -12,10 +12,6 @@ cover: today-09-24-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Supreme Court of the United Kingdom
-  url: https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_Kingdom
-- title: 中文维基 · 英国最高法院
-  url: https://zh.wikipedia.org/wiki/英国最高法院
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Dame_Ingrid_Simler_2013.jpg

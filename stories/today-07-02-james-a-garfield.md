@@ -12,10 +12,6 @@ cover: today-07-02-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · James A. Garfield
-  url: https://en.wikipedia.org/wiki/James_A._Garfield
-- title: 中文维基 · 詹姆斯·艾布拉姆·加菲尔德
-  url: https://zh.wikipedia.org/wiki/詹姆斯·艾布拉姆·加菲尔德
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Garfield_assassination_engraving_cropped.jpg

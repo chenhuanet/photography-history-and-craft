@@ -12,10 +12,6 @@ cover: today-03-18-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · World War I
-  url: https://en.wikipedia.org/wiki/World_War_I
-- title: 中文维基 · 第一次世界大战
-  url: https://zh.wikipedia.org/wiki/第一次世界大战
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:BVRC-Great-War-Contingent_1914.jpg

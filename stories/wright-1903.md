@@ -13,10 +13,6 @@ themes:
 - 技艺
 - 远方
 sources:
-- title: Wikipedia · Wright Flyer
-  url: https://en.wikipedia.org/wiki/Wright_Flyer
-- title: Wikipedia · Wright brothers
-  url: https://en.wikipedia.org/wiki/Wright_brothers
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:The_Wright_Brothers;_first_powered_flight_HU98267.jpg

@@ -12,10 +12,6 @@ cover: today-09-11-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Hurricane Iniki
-  url: https://en.wikipedia.org/wiki/Hurricane_Iniki
-- title: 中文维基 · 颶風伊尼基
-  url: https://zh.wikipedia.org/wiki/颶風伊尼基
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Iniki_1992_path.png

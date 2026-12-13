@@ -12,10 +12,6 @@ cover: today-01-23-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · International Space Station
-  url: https://en.wikipedia.org/wiki/International_Space_Station
-- title: 中文维基 · 国际空间站
-  url: https://zh.wikipedia.org/wiki/国际空间站
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg

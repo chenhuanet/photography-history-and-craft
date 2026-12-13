@@ -12,10 +12,6 @@ cover: today-10-08-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Great Chicago Fire
-  url: https://en.wikipedia.org/wiki/Great_Chicago_Fire
-- title: 中文维基 · 芝加哥大火
-  url: https://zh.wikipedia.org/wiki/芝加哥大火
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Chicago_in_Flames_by_Currier_%26_Ives,_1871_(cropped).jpg

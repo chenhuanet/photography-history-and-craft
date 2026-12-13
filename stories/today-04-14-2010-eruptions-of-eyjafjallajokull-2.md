@@ -12,10 +12,6 @@ cover: today-04-14-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · 2010 eruptions of Eyjafjallajökull
-  url: https://en.wikipedia.org/wiki/2010_eruptions_of_Eyjafjallajökull
-- title: 中文维基 · 2010年埃亚菲亚德拉火山爆发
-  url: https://zh.wikipedia.org/wiki/2010年埃亚菲亚德拉火山爆发
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Ash_plume_from_Eyjafjallajokull_Volcano_over_the_North_Atlantic,_April_15,_2010_-_A2010105.1330.250m.jpg

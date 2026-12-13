@@ -12,10 +12,6 @@ cover: today-08-30-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Space Shuttle Discovery
-  url: https://en.wikipedia.org/wiki/Space_Shuttle_Discovery
-- title: 中文维基 · 發現號太空梭
-  url: https://zh.wikipedia.org/wiki/發現號太空梭
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Concluding_the_STS-133_mission,_Space_Shuttle_Discovery_touches_down_at_the_Shuttle_Landing_Facility_-_cropped.jpg

@@ -9,10 +9,6 @@ status: published
 cover: auto-b5409a29
 themes: [太空, 技艺]
 sources:
-  - title: Wikipedia · Arecibo message
-    url: https://en.wikipedia.org/wiki/Arecibo_message
-  - title: SETI Institute · Arecibo Message
-    url: https://www.seti.org/arecibo-message
 chapters:
   - title: 先离开地表
     text: 1957 年，斯普特尼克把第一颗人造卫星送上天；1961 年，加加林和谢泼德先后进入太空；1965 年，怀特走出双子座 4 号舱门。人类第一次不再只是从地面仰望天空，而是开始从外面看自己。

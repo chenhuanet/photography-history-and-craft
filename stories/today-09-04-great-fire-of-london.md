@@ -12,10 +12,6 @@ cover: today-09-04-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Great Fire of London
-  url: https://en.wikipedia.org/wiki/Great_Fire_of_London
-- title: 中文维基 · 倫敦大火
-  url: https://zh.wikipedia.org/wiki/倫敦大火
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Great_Fire_London.jpg

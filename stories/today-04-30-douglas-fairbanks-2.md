@@ -12,10 +12,6 @@ cover: today-04-30-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Douglas Fairbanks
-  url: https://en.wikipedia.org/wiki/Douglas_Fairbanks
-- title: 中文维基 · 范朋克
-  url: https://zh.wikipedia.org/wiki/范朋克
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Douglas_Fairbanks_at_third_Liberty_Loan_rally_HD-SN-99-02174.JPEG

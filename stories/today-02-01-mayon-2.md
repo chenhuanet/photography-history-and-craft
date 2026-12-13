@@ -12,10 +12,6 @@ cover: today-02-01-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Mayon
-  url: https://en.wikipedia.org/wiki/Mayon
-- title: 中文维基 · 馬榮火山
-  url: https://zh.wikipedia.org/wiki/馬榮火山
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Pyroclastic_flows_at_Mayon_Volcano.jpg

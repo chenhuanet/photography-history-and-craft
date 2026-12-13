@@ -12,10 +12,6 @@ cover: today-04-25-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Flint water crisis
-  url: https://en.wikipedia.org/wiki/Flint_water_crisis
-- title: 中文维基 · 弗林特水危机
-  url: https://zh.wikipedia.org/wiki/弗林特水危机
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:President_Obama_sips_filtered_water_from_Flint.jpg

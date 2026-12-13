@@ -22,11 +22,11 @@ work: 1908-boy
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。20 世纪初的工业影像常把儿童与机器并置：手与工具说明劳动内容，身体姿势说明劳动强度，厂房环境说明劳动制度。这些字段共同构成对「劳动」的视觉定义。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。观看时先读手与工具：它们在完成什么动作；再读身体：姿势是自然还是被安排的；最后读环境：厂房的空间秩序提示了谁在管理。把记录字段放回画面，男孩就不再只是「一个男孩」，而是工业劳动结构中的一个位置。
 
 ## English
 
@@ -46,8 +46,9 @@ The boy at the loom; Unknown (not recorded by source); 1908; source: National Mu
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Early twentieth-century industrial images often set children beside machines: hands and tools describe the work, body posture describes its intensity, and the factory setting describes its system. Together the fields form a visual definition of labour.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the hands and tools first: what motion do they perform; then the body: natural posture or arranged display; finally the setting: the order of the factory space suggests who manages. The boy becomes a position within the structure of industrial labour.
+

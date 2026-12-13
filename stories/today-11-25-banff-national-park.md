@@ -12,10 +12,6 @@ cover: today-11-25-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Banff National Park
-  url: https://en.wikipedia.org/wiki/Banff_National_Park
-- title: 中文维基 · 班夫国家公园
-  url: https://zh.wikipedia.org/wiki/班夫国家公园
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Banff_from_Sulphur_Mtn_2005.jpg

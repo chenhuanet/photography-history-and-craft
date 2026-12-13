@@ -12,10 +12,6 @@ cover: today-03-04-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Voyager 1
-  url: https://en.wikipedia.org/wiki/Voyager_1
-- title: 中文维基 · 旅行者1号
-  url: https://zh.wikipedia.org/wiki/旅行者1号
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:8423_20181_1saturn2016.jpg

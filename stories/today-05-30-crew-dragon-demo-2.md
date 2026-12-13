@@ -12,10 +12,6 @@ cover: today-05-30-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Crew Dragon Demo-2
-  url: https://en.wikipedia.org/wiki/Crew_Dragon_Demo-2
-- title: 中文维基 · 载人龙飞船示范2号
-  url: https://zh.wikipedia.org/wiki/载人龙飞船示范2号
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:KSC-20200527-PH-KLS02_0180~orig.jpg

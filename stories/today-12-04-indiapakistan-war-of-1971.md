@@ -12,10 +12,6 @@ cover: today-12-04-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · India–Pakistan war of 1971
-  url: https://en.wikipedia.org/wiki/India–Pakistan_war_of_1971
-- title: 中文维基 · 1971年印巴战争
-  url: https://zh.wikipedia.org/wiki/1971年印巴战争
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Bangladesh_1971_Liberation.jpg

@@ -12,10 +12,6 @@ cover: today-03-17-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Libyan civil war (2011)
-  url: https://en.wikipedia.org/wiki/Libyan_civil_war_(2011)
-- title: 中文维基 · 第一次利比亞內戰
-  url: https://zh.wikipedia.org/wiki/第一次利比亞內戰
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Bengasi_court_square_0824b.jpg

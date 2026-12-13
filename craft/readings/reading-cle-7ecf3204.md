@@ -22,22 +22,22 @@ River Gorge Above Lalpura；John Burke (Irish, 1845–1915)；1878；来源：Cl
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。1878 年的印度峡谷影像出自伯克之手：他是英属印度早期重要的风景摄影家，作品多为旅行与测绘记录。峡谷被拍成「可通行路线」的过程，与铁路、道路与测绘工程同步——风景照片参与塑造了「可以被抵达的土地」这一现代观念。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看地平线：视线的尽头提示距离；再看道路或水：通行条件的呈现；最后看边缘：领土的归属提示。峡谷照片的价值在于双重阅读：它既是自然记录，也是工程叙事——被拍成路线的峡谷，正是被纳入治理与运输网络的地理。
 
 ## English
 
 **Question**
 
-How is a gorge photographed as a passable route?
+How was a gorge photographed as a passable route?
 
 **How to look**
 
 - Read the horizon: where is it?
-- Then road or water: who can enter?
+- Then road or water: who may enter?
 - Finally the edge: whose territory is this?
 
 **Record**
@@ -46,8 +46,9 @@ River Gorge Above Lalpura; John Burke (Irish, 1845–1915); 1878; source: Clevel
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. The 1878 Indian gorge image comes from Burke: an important early landscape photographer of British India whose works were travel and survey records. The process by which a gorge was photographed as a passable route went with railway, road and survey engineering — landscape photographs helped shape the modern idea of land that can be reached.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the horizon first: the end of the line suggests distance; then road or water: the presentation of passage conditions; finally the edge: the hint of territorial ownership. A gorge photographed as a route is geography brought into networks of governance and transport.
+

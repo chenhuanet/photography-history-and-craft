@@ -12,10 +12,6 @@ cover: today-12-29-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Ashtabula River railroad disaster
-  url: https://en.wikipedia.org/wiki/Ashtabula_River_railroad_disaster
-- title: 中文维基 · 阿什塔比拉河鐵路橋意外
-  url: https://zh.wikipedia.org/wiki/阿什塔比拉河鐵路橋意外
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Ashtabula_Bridge_braces_-_MacDonald.jpg

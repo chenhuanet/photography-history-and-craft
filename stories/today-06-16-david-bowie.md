@@ -13,10 +13,6 @@ cover: today-06-16-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · David Bowie
-  url: https://en.wikipedia.org/wiki/David_Bowie
-- title: 中文维基 · 大卫·鲍伊
-  url: https://zh.wikipedia.org/wiki/大卫·鲍伊
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:David_Bowie_(1967).png

@@ -12,10 +12,6 @@ cover: today-10-01-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · St Pancras railway station
-  url: https://en.wikipedia.org/wiki/St_Pancras_railway_station
-- title: 中文维基 · 聖潘克拉斯站
-  url: https://zh.wikipedia.org/wiki/聖潘克拉斯站
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Javelins_at_St_Pancras_International,_July_2020.jpg

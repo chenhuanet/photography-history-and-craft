@@ -12,10 +12,6 @@ cover: today-07-18-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Silvio Berlusconi
-  url: https://en.wikipedia.org/wiki/Silvio_Berlusconi
-- title: 中文维基 · 西尔维奥·贝卢斯科尼
-  url: https://zh.wikipedia.org/wiki/西尔维奥·贝卢斯科尼
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:3684018560_ca14639e91_o_Barack_Obama_with_Silvio_Berlusconi_ORIGINAL_SIZE.jpg

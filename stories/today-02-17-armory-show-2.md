@@ -12,10 +12,6 @@ cover: today-02-17-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Armory Show
-  url: https://en.wikipedia.org/wiki/Armory_Show
-- title: 中文维基 · 军械库展览会
-  url: https://zh.wikipedia.org/wiki/军械库展览会
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Adeline_Ravoux,_by_Vincent_van_Gogh,_Cleveland_Museum_of_Art,_1958.31.jpg

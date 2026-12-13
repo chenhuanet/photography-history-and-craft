@@ -13,10 +13,6 @@ themes:
 - 技艺
 - 远方
 sources:
-- title: Wikipedia · Panama Canal
-  url: https://en.wikipedia.org/wiki/Panama_Canal
-- title: Wikipedia · History of the Panama Canal
-  url: https://en.wikipedia.org/wiki/History_of_the_Panama_Canal
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Construction_of_Panama_Canal,_Isthmian_Historical_Society,_ca1913.jpg

@@ -12,10 +12,6 @@ cover: today-06-12-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Air India Flight 171
-  url: https://en.wikipedia.org/wiki/Air_India_Flight_171
-- title: 中文维基 · 印度航空171号班机空难
-  url: https://zh.wikipedia.org/wiki/印度航空171号班机空难
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aviacionavion.png

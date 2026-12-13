@@ -12,10 +12,6 @@ cover: today-05-06-alt1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Channel Tunnel
-  url: https://en.wikipedia.org/wiki/Channel_Tunnel
-- title: 中文维基 · 英法海底隧道
-  url: https://zh.wikipedia.org/wiki/英法海底隧道
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:AlbertMathieuFavierPlanOfCoachServiceThroughtTheChanneltunnel.png

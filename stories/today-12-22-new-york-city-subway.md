@@ -12,10 +12,6 @@ cover: today-12-22-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · New York City Subway
-  url: https://en.wikipedia.org/wiki/New_York_City_Subway
-- title: 中文维基 · 紐約地鐵
-  url: https://zh.wikipedia.org/wiki/紐約地鐵
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Heavily_tagged_subway_car_in_NY.jpg

@@ -12,10 +12,6 @@ cover: today-02-24-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Theatre Royal, Drury Lane
-  url: https://en.wikipedia.org/wiki/Theatre_Royal,_Drury_Lane
-- title: 中文维基 · 皇家劇院 (德魯里巷)
-  url: https://zh.wikipedia.org/wiki/皇家劇院_(德魯里巷)
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Shakespeare%27s_King_John_at_Drury_Lane_Theatre.jpg

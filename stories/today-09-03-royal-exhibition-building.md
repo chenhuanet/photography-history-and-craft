@@ -12,10 +12,6 @@ cover: today-09-03-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Royal Exhibition Building
-  url: https://en.wikipedia.org/wiki/Royal_Exhibition_Building
-- title: 中文维基 · 皇家展览馆
-  url: https://zh.wikipedia.org/wiki/皇家展览馆
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:J.R._Ashton_-_%D0%A2he_laying_of_the_Exhibition_Building%27s_foundation_stone.jpg

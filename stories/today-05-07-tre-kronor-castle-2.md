@@ -12,10 +12,6 @@ cover: today-05-07-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Tre Kronor (castle)
-  url: https://en.wikipedia.org/wiki/Tre_Kronor_(castle)
-- title: 中文维基 · 三王冠宮
-  url: https://zh.wikipedia.org/wiki/三王冠宮
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Stockholms_slott_Rehn_1770.jpg

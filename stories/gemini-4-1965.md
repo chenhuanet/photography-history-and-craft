@@ -11,12 +11,6 @@ place: Low Earth Orbit / Atlantic Ocean
 cover: auto-48867d97
 themes: [太空, 技艺]
 sources:
-  - title: Wikipedia · Gemini 4
-    url: https://en.wikipedia.org/wiki/Gemini_4
-  - title: NASA · Gemini 4
-    url: https://www.nasa.gov/mission/gemini-4/
-  - title: NASA · Edward H. White II
-    url: https://www.nasa.gov/people/edward-h-white-ii/
 chapters:
   - title: 两人乘组
     text: 双子座 4 号由詹姆斯·麦克迪维特担任指令长，爱德华·怀特担任驾驶员。任务原计划进行四天，主要目标是验证长时间飞行、尝试与火箭末级交会，并安排一次舱外活动。

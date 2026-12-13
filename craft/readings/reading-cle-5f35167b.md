@@ -22,22 +22,22 @@ View of Venice；Carlo Ponti (Italian, 1822–1893)；1860；来源：Cleveland 
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。1860 年的威尼斯影像常带有舞台感：水面、拱门与远景构成层层框架，仿佛为观众设计的布景。波恩蒂这类摄影家的作品面向游客——威尼斯被拍成「被观看的城市」，其空间本身就带有剧场性：广场、运河与桥梁都是表演场地。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看地平线：水与天的分界提示视角；再看道路或水：通行权属于谁；最后看边缘：领土的边界在哪里。威尼斯风景像舞台布景，是因为城市为游客而组织：观看被预设，空间被设计——照片记录的正是这种「为观看而建」的城市性。
 
 ## English
 
 **Question**
 
-Why does Venice look like a stage set?
+Why does Venetian landscape look like stage scenery?
 
 **How to look**
 
 - Read the horizon: where is it?
-- Then road or water: who can enter?
+- Then road or water: who may enter?
 - Finally the edge: whose territory is this?
 
 **Record**
@@ -46,8 +46,9 @@ View of Venice; Carlo Ponti (Italian, 1822–1893); 1860; source: Cleveland Muse
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Venetian imagery of 1860 often carried a sense of theatre: water, arches and distance formed layered frames as if a designed set for an audience. Photographers such as Ponti aimed at tourists — Venice was photographed as a city to be watched, and its space itself carries theatricality: squares, canals and bridges are all performance grounds.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the horizon first: the boundary of water and sky suggests the viewpoint; then road or water: whose right of passage; finally the edge: where the boundary of territory lies. The city is organized for tourists: viewing is pre-set and space is designed.
+

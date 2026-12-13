@@ -12,10 +12,6 @@ cover: today-06-28-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Stonewall Inn
-  url: https://en.wikipedia.org/wiki/Stonewall_Inn
-- title: 中文维基 · 石牆酒吧
-  url: https://zh.wikipedia.org/wiki/石牆酒吧
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:51-53_Christopher_Street,_NYC,_New_York_in_1928.png

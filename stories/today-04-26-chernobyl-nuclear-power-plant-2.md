@@ -12,10 +12,6 @@ cover: today-04-26-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Chernobyl Nuclear Power Plant
-  url: https://en.wikipedia.org/wiki/Chernobyl_Nuclear_Power_Plant
-- title: 中文维基 · 切尔诺贝利核电站
-  url: https://zh.wikipedia.org/wiki/切尔诺贝利核电站
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:ChernobylMIR.jpg

@@ -12,10 +12,6 @@ cover: today-03-11-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Sebastián Piñera
-  url: https://en.wikipedia.org/wiki/Sebastián_Piñera
-- title: 中文维基 · 塞瓦斯蒂安·皮涅拉
-  url: https://zh.wikipedia.org/wiki/塞瓦斯蒂安·皮涅拉
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aprobacion_Sebastian_Pi%C3%B1era.png

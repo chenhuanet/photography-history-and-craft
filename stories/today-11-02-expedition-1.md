@@ -12,10 +12,6 @@ cover: today-11-02-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Expedition 1
-  url: https://en.wikipedia.org/wiki/Expedition_1
-- title: 中文维基 · 遠征1
-  url: https://zh.wikipedia.org/wiki/遠征1
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:STS-97_ISS.jpg

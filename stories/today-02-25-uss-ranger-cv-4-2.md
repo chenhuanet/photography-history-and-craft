@@ -12,10 +12,6 @@ cover: today-02-25-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · USS Ranger (CV-4)
-  url: https://en.wikipedia.org/wiki/USS_Ranger_(CV-4)
-- title: 中文维基 · 遊騎兵號航空母艦 (CV-4)
-  url: https://zh.wikipedia.org/wiki/遊騎兵號航空母艦_(CV-4)
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:USS_Ranger_(CV-4)_flight_deck_Torch.jpg

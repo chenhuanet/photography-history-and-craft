@@ -12,10 +12,6 @@ cover: today-02-21-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Bengali language movement
-  url: https://en.wikipedia.org/wiki/Bengali_language_movement
-- title: 中文维基 · 孟加拉語言運動
-  url: https://zh.wikipedia.org/wiki/孟加拉語言運動
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Bengal._(to_accompany)_The_Cerographic_Missionary_Atlas._Published_By_Sidney_E._Morse_%26_Co..._1848,_(IA_dr_bengal-to-accompany-the-cerographic-missionary-atlas-published-by-sidne-4685013).jpg

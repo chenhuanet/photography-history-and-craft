@@ -12,10 +12,6 @@ cover: today-04-16-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · OECD
-  url: https://en.wikipedia.org/wiki/OECD
-- title: 中文维基 · 经济合作与发展组织
-  url: https://zh.wikipedia.org/wiki/经济合作与发展组织
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Angel_Gurria_-_World_Economic_Forum_Annual_Meeting_2012_(cropped).jpg

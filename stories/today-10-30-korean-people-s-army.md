@@ -12,10 +12,6 @@ cover: today-10-30-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Korean People's Army
-  url: https://en.wikipedia.org/wiki/Korean_People's_Army
-- title: 中文维基 · 朝鲜人民军
-  url: https://zh.wikipedia.org/wiki/朝鲜人民军
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Korean_People%27s_Army_Soldiers_prepare_to_repatriate_remains_during_a_repatriation_ceremony_at_the_Panmunjom_Joint_Security_Area_on_981106-F-AF179-013.jpg

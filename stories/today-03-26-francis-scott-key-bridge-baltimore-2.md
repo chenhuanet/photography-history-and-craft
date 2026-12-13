@@ -12,10 +12,6 @@ cover: today-03-26-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Francis Scott Key Bridge (Baltimore)
-  url: https://en.wikipedia.org/wiki/Francis_Scott_Key_Bridge_(Baltimore)
-- title: 中文维基 · 弗朗西斯·斯科特·基大橋 (巴爾的摩)
-  url: https://zh.wikipedia.org/wiki/弗朗西斯·斯科特·基大橋_(巴爾的摩)
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Francis_Scott_Key_Bridge_and_Cargo_Ship_Dali_NTSB_view.jpg

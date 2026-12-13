@@ -13,10 +13,6 @@ cover: today-11-26-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · University of Notre Dame
-  url: https://en.wikipedia.org/wiki/University_of_Notre_Dame
-- title: 中文维基 · 聖母大學
-  url: https://zh.wikipedia.org/wiki/聖母大學
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:2004_Notre_Dame-Navy_Game.jpg

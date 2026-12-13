@@ -12,10 +12,6 @@ cover: today-01-07-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Hot air balloon
-  url: https://en.wikipedia.org/wiki/Hot_air_balloon
-- title: 中文维基 · 热气球
-  url: https://zh.wikipedia.org/wiki/热气球
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:1900_Olympic_Ballooning_-_Pelouse_p_252_of_Report_on_Exposition_Universelle.png

@@ -12,10 +12,6 @@ cover: today-10-29-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Hurricane Sandy
-  url: https://en.wikipedia.org/wiki/Hurricane_Sandy
-- title: 中文维基 · 颶風桑迪
-  url: https://zh.wikipedia.org/wiki/颶風桑迪
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG

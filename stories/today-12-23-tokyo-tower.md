@@ -12,10 +12,6 @@ cover: today-12-23-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Tokyo Tower
-  url: https://en.wikipedia.org/wiki/Tokyo_Tower
-- title: 中文维基 · 东京铁塔
-  url: https://zh.wikipedia.org/wiki/东京铁塔
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Tokyo_Tower_M4854.jpg

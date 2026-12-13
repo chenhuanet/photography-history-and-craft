@@ -12,10 +12,6 @@ cover: today-07-28-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · North American B-25 Mitchell
-  url: https://en.wikipedia.org/wiki/North_American_B-25_Mitchell
-- title: 中文维基 · B-25米切尔型轰炸机
-  url: https://zh.wikipedia.org/wiki/B-25米切尔型轰炸机
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Army_B-25_(Doolittle_Raid).jpg

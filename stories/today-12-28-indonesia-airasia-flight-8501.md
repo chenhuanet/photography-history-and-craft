@@ -12,10 +12,6 @@ cover: today-12-28-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Indonesia AirAsia Flight 8501
-  url: https://en.wikipedia.org/wiki/Indonesia_AirAsia_Flight_8501
-- title: 中文维基 · 印尼亚洲航空8501号班机空难
-  url: https://zh.wikipedia.org/wiki/印尼亚洲航空8501号班机空难
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Crest_Onyx_with_the_tail_of_Air_Asia_Flight_QZ8501_on_its_stern.jpg

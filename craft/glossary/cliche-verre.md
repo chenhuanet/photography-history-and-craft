@@ -16,10 +16,19 @@ title_en: Cliché-Verre
 
 刻完先印一张试条看密度。
 
+**历史与位置**
+
+玻璃版画是 19 世纪摄影与版画交叉的试验场：柯罗等画家用它作画意风景，它也被用来复制绘画；随摄影印刷标准化而边缘化，今天是手工版画的实验工具。
+
+**常见误区**
+
+黑层涂得太厚，刻线困难；玻璃太厚导致清晰度下降；不做试条直接印，密度失控。
+
+**检查点**
+
+用安全玻璃并戴手套；黑层均匀；刻完先印试条看密度；接触印相压紧；记录玻璃与黑层配方。
 ---
 
 ## English
 
-**Definition**
-
-Drawing through blackened glass and printing it like a negative.
+Coating a glass plate with an opaque black layer, scratching lines into it with a needle, and printing it onto sensitized paper like a negative. It combines printmaking and photography; Corot and Millet both practiced it in the nineteenth century. The feel of the scratched line and the glass thickness remain in the image; line edges are harder than ordinary photographs. The black layer can be soot, asphalt or special paint; after scratching, light passes through the gaps and the plate is contact-printed like a negative. Corot used it for landscapes with pencil-like lines. Scratched edges are ragged and glass thickness affects sharpness. Use safety glass, wear gloves, scratch slowly, and test-print a strip first. Cliche-verre was a nineteenth-century crossroads of photography and printmaking, later marginalized by standardized printing and revived as an experimental tool.

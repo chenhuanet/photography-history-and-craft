@@ -12,10 +12,6 @@ cover: today-10-27-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Ronald Reagan
-  url: https://en.wikipedia.org/wiki/Ronald_Reagan
-- title: 中文维基 · 罗纳德·里根
-  url: https://zh.wikipedia.org/wiki/罗纳德·里根
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:1976_Republican_National_Convention.jpg

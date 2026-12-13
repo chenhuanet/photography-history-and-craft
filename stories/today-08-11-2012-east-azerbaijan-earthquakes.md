@@ -12,10 +12,6 @@ cover: today-08-11-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · 2012 East Azerbaijan earthquakes
-  url: https://en.wikipedia.org/wiki/2012_East_Azerbaijan_earthquakes
-- title: 中文维基 · 2012年东阿塞拜疆地震
-  url: https://zh.wikipedia.org/wiki/2012年东阿塞拜疆地震
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:2012_Iran_earthquake_6,3_-_Population_Exposure.png

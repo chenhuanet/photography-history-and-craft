@@ -13,10 +13,6 @@ cover: today-03-13-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · William Herschel
-  url: https://en.wikipedia.org/wiki/William_Herschel
-- title: 中文维基 · 威廉·赫歇爾
-  url: https://zh.wikipedia.org/wiki/威廉·赫歇爾
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:PIA06256_Mimas_full_view.jpg

@@ -12,10 +12,6 @@ cover: today-03-19-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Flydubai Flight 981
-  url: https://en.wikipedia.org/wiki/Flydubai_Flight_981
-- title: 中文维基 · 迪拜航空981号班机空难
-  url: https://zh.wikipedia.org/wiki/迪拜航空981号班机空难
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Aviacionavion.png

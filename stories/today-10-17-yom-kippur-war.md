@@ -12,10 +12,6 @@ cover: today-10-17-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Yom Kippur War
-  url: https://en.wikipedia.org/wiki/Yom_Kippur_War
-- title: 中文维基 · 贖罪日戰爭
-  url: https://zh.wikipedia.org/wiki/贖罪日戰爭
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Destroyed_Israeli_armor_near_Ismailia.jpg

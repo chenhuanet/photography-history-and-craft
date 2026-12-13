@@ -22,17 +22,17 @@ Fort of Futheypoor Sikre near Agra. The Residence of the Emperor Akbar；Samuel 
 
 **背景**
 
-这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。
+这张照片的记录字段包括年代、地域、作者、来源与许可；这些字段决定的不是“风格”，而是它如何被检索、引用和再次使用。1863 年伯克拍摄的阿格拉堡垒照片带有官方命名：「皇帝的住所」。堡垒被拍成帝国的住所，是殖民知识生产的一部分——建筑的功能被重新解释，历史叙事被影像重新编排。标题的选择决定了观众如何理解这座建筑。
 
 **为什么**
 
-把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。
+把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看路面：谁在移动——士兵、官员还是游客；再看招牌与门：标识系统的官方性；最后看边缘：谁被裁掉——当地居民的日常生活。堡垒照片的价值在于揭示「命名」的权力：同一座建筑，在不同标题下成为住所、遗迹或景点——观看就是阅读命名。
 
 ## English
 
 **Question**
 
-How is a fort photographed as an imperial residence?
+How was a fortress photographed as the empire's residence?
 
 **How to look**
 
@@ -46,8 +46,9 @@ Fort of Futheypoor Sikre near Agra. The Residence of the Emperor Akbar; Samuel B
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Bourne's 1863 photograph of the Agra fortress carries an official naming — the residence of the emperor. The fortress photographed as the empire's residence is part of colonial knowledge production — the building's function is reinterpreted and the narrative rearranged by the image. The choice of title decides how the audience understands it.
 
 **Why it matters**
 
-Put the question back beside those fields and the frame stops being a neutral landscape: vantage point, caption and archive together decide who is visible.
+Read the ground first: who moves — soldiers, officials or visitors; then the signs and doors: the officialness of the signage system; finally the edge: who is cropped out — the everyday life of local residents. The same building becomes residence, ruin or sight under different titles.
+

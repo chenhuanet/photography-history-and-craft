@@ -12,10 +12,6 @@ cover: today-04-05-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Boston University
-  url: https://en.wikipedia.org/wiki/Boston_University
-- title: 中文维基 · 波士頓大學
-  url: https://zh.wikipedia.org/wiki/波士頓大學
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:688_Boylston_St.jpg

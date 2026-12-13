@@ -12,10 +12,6 @@ cover: today-04-29-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Rodney King
-  url: https://en.wikipedia.org/wiki/Rodney_King
-- title: 中文维基 · 罗德尼·金
-  url: https://zh.wikipedia.org/wiki/罗德尼·金
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Books-aj.svg_aj_ashton_01.png

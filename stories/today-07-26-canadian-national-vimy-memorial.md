@@ -12,10 +12,6 @@ cover: today-07-26-img1
 themes:
 - 历史
 sources:
-- title: Wikipedia · Canadian National Vimy Memorial
-  url: https://en.wikipedia.org/wiki/Canadian_National_Vimy_Memorial
-- title: 中文维基 · 加拿大國家維米紀念碑
-  url: https://zh.wikipedia.org/wiki/加拿大國家維米紀念碑
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:Canadian_Battlefields_Memorials_Commission_-_Design_Comp.jpg
