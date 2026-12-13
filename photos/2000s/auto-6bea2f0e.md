@@ -16,7 +16,7 @@ medium: 航天影像
 period: 2000s
 place: 太空
 china: false
-creator: NASA images by Reto Stöckli, based on data from NASA and NOAA
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -72,8 +72,18 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 592ccc18e7cba33b14120648bd5f2cd07a814f664807fed5893f43ddb03735ac
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 2007 年的影像：「蓝色弹珠」东半球版，源站著录写明由 Terra 与 Aqua 卫星的 MODIS 仪器、国防气象卫星计划、奋进号航天飞机与 Radarsat 南极测绘项目等数据合成，由科学家与可视化人员合作完成，日期 2007 年 10 月 2 日，记录署名 Reto Stöckli/NASA，公有领域。
+  
+  东西两半球合成图是「孪生蓝色弹珠」计划的一部分：把全球卫星数据分两半呈现，各 180 度经度。与 2007 年的西半球版相同，这帧也是「一天的合成」而非单次拍摄——数据越多，地球越「完整」，完整到不需要任何一台相机在场。
+  
+  看这帧影像先找印度洋与澳洲的边界：海洋在合成图里是「均质」的，陆地才是有纹理的——数据图像的第一印象。
 ---
 
 ![Blue Marble Eastern Hemisphere](https://21century.chenhua.net/photos/2000s/auto-6bea2f0e-592ccc18.jpg)
 
-2007，太空。NASA images by Reto Stöckli, based on data from NASA and NOAA；来源：维基共享资源，馆藏编号 File:Blue Marble Eastern Hemisphere.jpg。这是一张航天影像。
+一帧 2007 年的影像：「蓝色弹珠」东半球版，源站著录写明由 Terra 与 Aqua 卫星的 MODIS 仪器、国防气象卫星计划、奋进号航天飞机与 Radarsat 南极测绘项目等数据合成，由科学家与可视化人员合作完成，日期 2007 年 10 月 2 日，记录署名 Reto Stöckli/NASA，公有领域。
+
+东西两半球合成图是「孪生蓝色弹珠」计划的一部分：把全球卫星数据分两半呈现，各 180 度经度。与 2007 年的西半球版相同，这帧也是「一天的合成」而非单次拍摄——数据越多，地球越「完整」，完整到不需要任何一台相机在场。
+
+看这帧影像先找印度洋与澳洲的边界：海洋在合成图里是「均质」的，陆地才是有纹理的——数据图像的第一印象。

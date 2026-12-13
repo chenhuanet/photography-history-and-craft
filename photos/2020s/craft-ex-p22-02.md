@@ -59,8 +59,18 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg/1920px-Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4a/Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2024 年 2 月 16 日拍摄的照片：圣加仑修道院档案馆与前州档案馆前厅的展览布置，Jules Verne Times Two 摄，CC BY-SA 4.0 授权；源站题名完整著录了地点：瑞士圣加仑。
+  
+  原注的读法是「作品集编辑的公共形态」：作品上墙之前的排列与呼吸——前厅展陈就是作品集编辑的公共版：哪些作品上墙、按什么顺序挂、彼此留多少空，都是「编辑」的判断。展览的排列逻辑与作品集的编排逻辑同构：节奏、密度、留白，决定观众走完全程的观感。
+  
+  看这个展陈先找排列的节奏：作品之间的间距与高度是否统一——上墙之前的排列与呼吸，就是这场展览的编辑逻辑。
 ---
 
 ![档案馆前厅展陈](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg/1920px-Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-2024，欧洲。Jules Verne Times Two；来源：维基共享资源，馆藏编号 File:Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. Gallen, Switzerland julesvernex2.jpg。圣加仑修道院档案馆前厅的展览布置：作品上墙之前的排列与呼吸——作品集编辑的公共形态。
+一张 2024 年 2 月 16 日拍摄的照片：圣加仑修道院档案馆与前州档案馆前厅的展览布置，Jules Verne Times Two 摄，CC BY-SA 4.0 授权；源站题名完整著录了地点：瑞士圣加仑。
+
+原注的读法是「作品集编辑的公共形态」：作品上墙之前的排列与呼吸——前厅展陈就是作品集编辑的公共版：哪些作品上墙、按什么顺序挂、彼此留多少空，都是「编辑」的判断。展览的排列逻辑与作品集的编排逻辑同构：节奏、密度、留白，决定观众走完全程的观感。
+
+看这个展陈先找排列的节奏：作品之间的间距与高度是否统一——上墙之前的排列与呼吸，就是这场展览的编辑逻辑。

@@ -16,8 +16,7 @@ medium: 航天影像
 period: 2000s
 place: 太空
 china: false
-creator: 'NASA images by Reto Stöckli, based on data from NASA and NOAA. Instrument:
-  Terra - MODIS'
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +76,18 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: f0837222f74d39c14a400fbe9645cac0370f8717e2bf72b96643340b68239fb3
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 2007 年的影像：「蓝色弹珠」西半球版，源站著录写明发布日期 2007 年 10 月 9 日，NASA 戈达德空间飞行中心的 Reto Stöckli 基于 Terra 卫星 MODIS 仪器与 NOAA 数据制作，记录署名 NASA，公有领域。源站描述写道：一天的云、陆地的形状、活着的海洋、城市灯光作为人类存在的灯塔——这是科学与艺术的融合。
+  
+  与 1972 年阿波罗 17 号随手拍下的「蓝色弹珠」不同，这帧是合成产品：用一年的卫星数据「拼」出一天的地球。它不是照片，是数据可视化——但它的观众不会在意区别，因为它承担了前者的全部情感功能。2007 年的「蓝色弹珠」提醒我们：看地球的方式，已经从「拍到」变成「算出来」。
+  
+  看这帧影像先找城市灯光：夜晚的西半球比白天更诚实——灯光的分布，就是人口的分布。
 ---
 
 ![Blue Marble Western Hemisphere](https://21century.chenhua.net/photos/2000s/auto-5f744d6c-f0837222.jpg)
 
-2007，太空。NASA images by Reto Stöckli, based on data from NASA and NOAA. Instrument: Terra - MODIS；来源：维基共享资源，馆藏编号 File:Blue Marble Western Hemisphere.jpg。这是一张航天影像。
+一帧 2007 年的影像：「蓝色弹珠」西半球版，源站著录写明发布日期 2007 年 10 月 9 日，NASA 戈达德空间飞行中心的 Reto Stöckli 基于 Terra 卫星 MODIS 仪器与 NOAA 数据制作，记录署名 NASA，公有领域。源站描述写道：一天的云、陆地的形状、活着的海洋、城市灯光作为人类存在的灯塔——这是科学与艺术的融合。
+
+与 1972 年阿波罗 17 号随手拍下的「蓝色弹珠」不同，这帧是合成产品：用一年的卫星数据「拼」出一天的地球。它不是照片，是数据可视化——但它的观众不会在意区别，因为它承担了前者的全部情感功能。2007 年的「蓝色弹珠」提醒我们：看地球的方式，已经从「拍到」变成「算出来」。
+
+看这帧影像先找城市灯光：夜晚的西半球比白天更诚实——灯光的分布，就是人口的分布。

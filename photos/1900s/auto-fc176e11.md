@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 跨地域
 china: false
-creator: Fred Pansing (1854-1912)
+creator: Fred Pansing
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -74,8 +74,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 6c2e4229794f4f442f084c59ce435d8d7d25ac2d9de239b6f6c3987a71141fc8
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1900 至 1910 年间的纪实照片：蒸汽船「Potsdam」号（波茨坦号，远洋班轮）。记录署名 Fred Pansing（1854–1912），来源维基共享资源，公有领域，藏于美国国会图书馆（编号 det.4a20379）；源站著录注明这是一艘 ocean liner（远洋邮轮）。
+  
+  Fred Pansing 是世纪之交活跃于纽约的摄影师与出版者，以拍摄港口、船舶与城市景观著称；这张照片记录的「Potsdam」号属于世纪之交的远洋班轮时代：蒸汽机帆索混合动力的邮轮定期横跨大西洋，把欧洲的移民与货物运往美洲。看这张照片先找船体特征：烟囱、桅杆与船身线条——世纪之交班轮的标志；再看船名与船籍标识。
+  
+  1900 年前后正是跨大西洋航运的黄金期；Pansing 的照片经国会图书馆编目，公有领域开放。
+  
+  看这张照片先找烟囱与桅杆的组合：蒸汽与帆索并存是 1900 年班轮的过渡形态；再看船体的尺度——远洋邮轮的体量在画面里的比例。
 ---
 
 ![Potsdam, steamship (1900) - LoC 4a2037](https://20century.chenhua.net/photos/1900s/auto-fc176e11-6c2e4229.jpg)
 
-1900，跨地域。Fred Pansing (1854-1912)；来源：维基共享资源，馆藏编号 File:Potsdam, steamship (1900) - LoC 4a20379u.jpg。这是一张摄影影像。
+一张 1900 至 1910 年间的纪实照片：蒸汽船「Potsdam」号（波茨坦号，远洋班轮）。记录署名 Fred Pansing（1854–1912），来源维基共享资源，公有领域，藏于美国国会图书馆（编号 det.4a20379）；源站著录注明这是一艘 ocean liner（远洋邮轮）。
+
+Fred Pansing 是世纪之交活跃于纽约的摄影师与出版者，以拍摄港口、船舶与城市景观著称；这张照片记录的「Potsdam」号属于世纪之交的远洋班轮时代：蒸汽机帆索混合动力的邮轮定期横跨大西洋，把欧洲的移民与货物运往美洲。看这张照片先找船体特征：烟囱、桅杆与船身线条——世纪之交班轮的标志；再看船名与船籍标识。
+
+1900 年前后正是跨大西洋航运的黄金期；Pansing 的照片经国会图书馆编目，公有领域开放。
+
+看这张照片先找烟囱与桅杆的组合：蒸汽与帆索并存是 1900 年班轮的过渡形态；再看船体的尺度——远洋邮轮的体量在画面里的比例。

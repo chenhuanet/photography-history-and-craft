@@ -60,12 +60,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Dyrh%C3%B3laey%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-17%2C_DD_149-151_PAN.JPG/1920px-Dyrh%C3%B3laey%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-17%2C_DD_149-151_PAN.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f1/Dyrh%C3%B3laey%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-17%2C_DD_149-151_PAN.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2014 年 8 月 17 日傍晚拍摄的全景照片：冰岛 Dyrhólaey 海蚀拱门的接片全景，Diego Delso 摄，CC BY-SA 4.0 授权；源站编号含「PAN」——即全景接片。
+  
+  原注的读法是「接片的难点」：多帧合成加透视校正，海岸线的弧度一览无余。全景接片用多帧拼出宽幅画面，难点在重叠区对齐与透视一致——节点 rotation 没调好，接出来就是断裂的地平线。冰岛南海岸的 Dyrhólaey 以海蚀拱门闻名，超宽视角正是它的正确打开方式：海岸线的弧度只有横幅才展得开，单帧无论如何也装不下。
+  
+  看这张全景先查地平线：拱门与海岸线是否连贯——接缝藏在重叠区里，接片的质量就在这一条线上；再看透视是否一致，透视对了，弧度才圆。
 ---
 
 
 ![冰岛 Dyrhólaey 全景](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Dyrh%C3%B3laey%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-17%2C_DD_149-151_PAN.JPG/1920px-Dyrh%C3%B3laey%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-17%2C_DD_149-151_PAN.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2014 年 8 月 17 日傍晚拍摄的全景照片：冰岛 Dyrhólaey 海蚀拱门的接片全景，Diego Delso 摄，CC BY-SA 4.0 授权；源站编号含「PAN」——即全景接片。
 
-2014，欧洲。Diego Delso；来源：维基共享资源，馆藏编号 File:Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG。冰岛 Dyrhólaey 海蚀拱门的接片全景：多帧合成加透视校正，海岸线的弧度一览无余。
+原注的读法是「接片的难点」：多帧合成加透视校正，海岸线的弧度一览无余。全景接片用多帧拼出宽幅画面，难点在重叠区对齐与透视一致——节点 rotation 没调好，接出来就是断裂的地平线。冰岛南海岸的 Dyrhólaey 以海蚀拱门闻名，超宽视角正是它的正确打开方式：海岸线的弧度只有横幅才展得开，单帧无论如何也装不下。
 
-全景接片：多帧合成宽幅画面。死亡谷的荒原与冰岛的海蚀拱门都需要超宽视角——接片的难点在重叠区对齐与透视一致，节点 rotation 没调好，接出来就是断裂的地平线。
+看这张全景先查地平线：拱门与海岸线是否连贯——接缝藏在重叠区里，接片的质量就在这一条线上；再看透视是否一致，透视对了，弧度才圆。

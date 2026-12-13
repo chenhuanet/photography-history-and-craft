@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1850s
 place: 跨地域
 china: false
-creator: Captain Linnaeus Tripe (British, 1822–1902)
+creator: Captain Linnaeus Tripe
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -67,8 +67,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 07cf2709dd940d644cdaddf742c2bc6be221d184a73231250d6fa4f72d4a1c71
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1858 年的照片：题名「马杜赖米纳克希·孙德什瓦拉寺的帕杜·曼达帕」（Pudhu Mandapa of Tirumal Nayak, Minakshi Sundareshvara Temple, Madurai），画面主体是寺庙中由蒂鲁马莱·奈克（1623–1659 年在位）建造的「新殿」。记录署名 Linnaeus Tripe 上尉（1822–1902），现藏克利夫兰艺术博物馆，编号 2020.211，CC0 开放。
+  
+  米纳克希·孙德什瓦拉寺是马杜赖的城市中心，历朝扩建，蒂鲁马莱·奈克（Tirumal Nayak）是 17 世纪马杜赖纳亚克王朝的君主，为其扩建的殿宇即「新殿」。Tripe 的印度建筑记录以「一寺多帧」为标准，题名精确到建造者与殿名——这是殖民时代知识生产的典型：建筑被逐帧登记，名字被逐一核对。曼达帕（mandapa）是寺庙中的柱厅，用于集会与仪式，柱头与梁架的雕刻密度往往最高；题名里精确到建造者，正是 Tripe 图志的体例。
+  
+  看这张照片先数列柱的间距与柱顶雕刻：帕杜·曼达帕的看点是「柱厅的节奏」——Tripe 的测绘式构图让雕刻细节可数可读。
 ---
 
 ![Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Te](https://19century.chenhua.net/photos/1850s/cle-ebf0564f-07cf2709.jpg)
 
-1858，跨地域。Captain Linnaeus Tripe (British, 1822–1902)；来源：克利夫兰艺术博物馆，馆藏编号 2020.211。这是一张摄影影像。
+一张 1858 年的照片：题名「马杜赖米纳克希·孙德什瓦拉寺的帕杜·曼达帕」（Pudhu Mandapa of Tirumal Nayak, Minakshi Sundareshvara Temple, Madurai），画面主体是寺庙中由蒂鲁马莱·奈克（1623–1659 年在位）建造的「新殿」。记录署名 Linnaeus Tripe 上尉（1822–1902），现藏克利夫兰艺术博物馆，编号 2020.211，CC0 开放。
+
+米纳克希·孙德什瓦拉寺是马杜赖的城市中心，历朝扩建，蒂鲁马莱·奈克（Tirumal Nayak）是 17 世纪马杜赖纳亚克王朝的君主，为其扩建的殿宇即「新殿」。Tripe 的印度建筑记录以「一寺多帧」为标准，题名精确到建造者与殿名——这是殖民时代知识生产的典型：建筑被逐帧登记，名字被逐一核对。曼达帕（mandapa）是寺庙中的柱厅，用于集会与仪式，柱头与梁架的雕刻密度往往最高；题名里精确到建造者，正是 Tripe 图志的体例。
+
+看这张照片先数列柱的间距与柱顶雕刻：帕杜·曼达帕的看点是「柱厅的节奏」——Tripe 的测绘式构图让雕刻细节可数可读。

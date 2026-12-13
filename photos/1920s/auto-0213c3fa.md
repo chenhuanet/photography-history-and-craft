@@ -17,7 +17,7 @@ medium: 纪实照片
 period: 1920s
 place: 欧洲
 china: false
-creator: Agence Rol. Agence photographique (commanditaire)
+creator: Agence Rol. Agence photographique
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -76,8 +76,18 @@ image_original_sha256: 66b1adb16a978598d47632f66bacb9020a755a8db49280b2405d479a5
 image_processing: long-edge-1600-q82
 title_original: 'Mosquée de Paris, la salle du café et '
 title_note: 按源站描述补全题名
+note: |-
+  一张 1927 年 4 月的新闻照片：巴黎清真寺（Mosquée de Paris）内的咖啡馆大厅与水烟（fourneau）区域。记录署名 Agence Rol 新闻摄影社，藏法国国家图书馆（编号 Rol, 118078），公有领域；主题词为巴黎咖啡馆与清真寺。
+  
+  巴黎清真寺 1926 年落成，是北非移民在法国社区宗教与社交生活的中心；寺内的咖啡馆与水烟区是男性访客的社交场所。ROL 图片社为报纸拍摄的内部场景照片，记录了这座建筑如何同时承担宗教、休闲与社区功能——一座清真寺的咖啡馆，是移民社群在异国的生活支点。
+  
+  来源为法国国家图书馆 Rol 影像档案，公有领域。看这张照片先注意空间装饰的元素：瓷砖、拱券与水烟座椅的布置，说明这是北非建筑传统在巴黎的移植——一张咖啡馆照片，拍下的是一座清真寺的公共生活面；注意顾客的位置与姿态，那是社交空间的日常使用。
 ---
 
 ![Mosquée de Paris, la salle du café et le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://20century.chenhua.net/photos/1920s/auto-0213c3fa-66b1adb1.jpg)
 
-1927，欧洲。Agence Rol. Agence photographique (commanditaire)；来源：维基共享资源，馆藏编号 File:Mosquée de Paris, la salle du café et le fourneau - btv1b531772910.jpg。这是一张摄影影像。
+一张 1927 年 4 月的新闻照片：巴黎清真寺（Mosquée de Paris）内的咖啡馆大厅与水烟（fourneau）区域。记录署名 Agence Rol 新闻摄影社，藏法国国家图书馆（编号 Rol, 118078），公有领域；主题词为巴黎咖啡馆与清真寺。
+
+巴黎清真寺 1926 年落成，是北非移民在法国社区宗教与社交生活的中心；寺内的咖啡馆与水烟区是男性访客的社交场所。ROL 图片社为报纸拍摄的内部场景照片，记录了这座建筑如何同时承担宗教、休闲与社区功能——一座清真寺的咖啡馆，是移民社群在异国的生活支点。
+
+来源为法国国家图书馆 Rol 影像档案，公有领域。看这张照片先注意空间装饰的元素：瓷砖、拱券与水烟座椅的布置，说明这是北非建筑传统在巴黎的移植——一张咖啡馆照片，拍下的是一座清真寺的公共生活面；注意顾客的位置与姿态，那是社交空间的日常使用。

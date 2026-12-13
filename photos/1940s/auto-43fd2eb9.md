@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1940s
 place: 欧洲
 china: false
-creator: Chief Photographer's Mate (CPHOM) Robert F. Sargent, U.S. Coast Guard
+creator: Chief
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -72,8 +72,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: bcae7786b71b30d1d67af3da7c2bbdc4cc872121bf964cf0eedba707e7ec77d5
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1944 年 6 月 6 日的诺曼底纪实照片：美国海岸警卫队操作的登陆艇 USS Samuel Chase 上放下一艘 LCVP（人员与车辆登陆艇），在法国奥马哈海滩送上美国陆军第一师（「大红一师」）的部队。记录署名海岸警卫队首席摄影师军士（CPHOM）罗伯特·F·萨金特（Robert F. Sargent），影像经维基共享资源开放，公有领域。
+  
+  奥马哈海滩是 D 日最惨烈的一处：地形陡峭、德军火力居高临下，登陆艇在浪涌与火力中接近滩头。LCVP 由较大的登陆舰携带，靠近海滩后放下、直冲浅水，把步兵成批送上滩。登陆艇上的操作者多为海岸警卫队成员，陆军步兵由他们送上滩头。
+  
+  看这张照片先看登陆艇与滩头的距离：浪头多高、艇身多近——一次抢滩的几秒钟，决定了步兵上岸时的姿态；这段航程正是 D 日最危险的几百米；而这段航程，正是 D 日最危险的几百米。
 ---
 
 ![1944 NormandyLST clean](https://20century.chenhua.net/photos/1940s/auto-43fd2eb9-bcae7786.jpg)
 
-1944，欧洲。Chief Photographer's Mate (CPHOM) Robert F. Sargent, U.S. Coast Guard；来源：维基共享资源，馆藏编号 File:1944 NormandyLST clean.jpg。这是一张摄影影像。
+一张 1944 年 6 月 6 日的诺曼底纪实照片：美国海岸警卫队操作的登陆艇 USS Samuel Chase 上放下一艘 LCVP（人员与车辆登陆艇），在法国奥马哈海滩送上美国陆军第一师（「大红一师」）的部队。记录署名海岸警卫队首席摄影师军士（CPHOM）罗伯特·F·萨金特（Robert F. Sargent），影像经维基共享资源开放，公有领域。
+
+奥马哈海滩是 D 日最惨烈的一处：地形陡峭、德军火力居高临下，登陆艇在浪涌与火力中接近滩头。LCVP 由较大的登陆舰携带，靠近海滩后放下、直冲浅水，把步兵成批送上滩。登陆艇上的操作者多为海岸警卫队成员，陆军步兵由他们送上滩头。
+
+看这张照片先看登陆艇与滩头的距离：浪头多高、艇身多近——一次抢滩的几秒钟，决定了步兵上岸时的姿态；这段航程正是 D 日最危险的几百米；而这段航程，正是 D 日最危险的几百米。

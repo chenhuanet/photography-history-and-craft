@@ -59,8 +59,18 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Scientist_working_with_personal_computer%2C_2013_%28Dell_Precision_T3500_Workstation%29.jpeg/1920px-Scientist_working_with_personal_computer%2C_2013_%28Dell_Precision_T3500_Workstation%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/cf/Scientist_working_with_personal_computer%2C_2013_%28Dell_Precision_T3500_Workstation%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2013 年 11 月 4 日拍摄的工作场景照片：研究员在戴尔 Precision T3500 工作站前工作，Flickr 用户 ipasadelaide 上传（艺术家 Jennie Groom），CC BY 2.0 授权。
+  
+  原注的读法是「工序的质量维持」：长时间盯着屏幕的工序，靠固定顺序与清单维持质量。工作站前的研究员，做的正是这类长时间、重复性高的屏幕工序——与修图质检同理：顺序固定、清单逐项过，质量才不会随疲劳漂移。器材著录的 Dell Precision T3500 是当年主流的工作站机型，屏幕前的一坐就是数小时；这台记录来自大洋洲，正是研究员日常的工作现场。
+  
+  看这张工作照先找「顺序」的证据：屏幕上的操作是否按固定步骤走——清单不是束缚，是把质量从运气变成流程。
 ---
 
 ![工作站前的研究员](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Scientist_working_with_personal_computer%2C_2013_%28Dell_Precision_T3500_Workstation%29.jpeg/1920px-Scientist_working_with_personal_computer%2C_2013_%28Dell_Precision_T3500_Workstation%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-2013，大洋洲。Flickr user ipasadelaide (artist: Jennie Groom)；来源：维基共享资源，馆藏编号 File:Scientist working with personal computer, 2013 (Dell Precision T3500 Workstation).jpeg。2013年，研究员在戴尔 Precision 工作站前工作：长时间盯着屏幕的工序，靠固定顺序与清单维持质量。
+一张 2013 年 11 月 4 日拍摄的工作场景照片：研究员在戴尔 Precision T3500 工作站前工作，Flickr 用户 ipasadelaide 上传（艺术家 Jennie Groom），CC BY 2.0 授权。
+
+原注的读法是「工序的质量维持」：长时间盯着屏幕的工序，靠固定顺序与清单维持质量。工作站前的研究员，做的正是这类长时间、重复性高的屏幕工序——与修图质检同理：顺序固定、清单逐项过，质量才不会随疲劳漂移。器材著录的 Dell Precision T3500 是当年主流的工作站机型，屏幕前的一坐就是数小时；这台记录来自大洋洲，正是研究员日常的工作现场。
+
+看这张工作照先找「顺序」的证据：屏幕上的操作是否按固定步骤走——清单不是束缚，是把质量从运气变成流程。

@@ -79,8 +79,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e409fb03ca6aaed56d8cb8fcdced185a04a893dbc5a0c89c9a197782dc771f44
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 1869 年的修复版历史影像：《东西握手：铺设最后铁轨》。记录署名拉塞尔（Andrew J. Russell）原作、Adam Cuerden 修复，经维基共享资源开放，公有领域。源站著录说明：此为 1869 年 5 月 10 日犹他州 promontory summit 金钉典礼，即第一条横贯大陆铁路完工仪式；画面中央偏左为中央太平洋方面的塞缪尔·S·蒙塔古。
+  
+  拉塞尔时任联合太平洋铁路的官方摄影师，典礼现场由他留影；「东西握手」是典礼的官方命名——两线会师象征被截开的海岸与海岸重新接合。本件经数字修复，去除了原底片的损斑。
+  
+  看这帧图先找握手的人与金色铁钉的位置：典礼把工程瞬间仪式化，修复版则让 1869 年的细节重新可读——原底片上的时间痕迹本身也是历史的一部分。
 ---
 
 ![East and West Shaking hands at the lay](https://19century.chenhua.net/photos/1860s/auto-d7ba2ffe-e409fb03.jpg)
 
-1869，跨地域。Andrew J. Russell / Adam Cuerden；来源：维基共享资源，馆藏编号 File:East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration.jpg。这是一张摄影影像。
+一帧 1869 年的修复版历史影像：《东西握手：铺设最后铁轨》。记录署名拉塞尔（Andrew J. Russell）原作、Adam Cuerden 修复，经维基共享资源开放，公有领域。源站著录说明：此为 1869 年 5 月 10 日犹他州 promontory summit 金钉典礼，即第一条横贯大陆铁路完工仪式；画面中央偏左为中央太平洋方面的塞缪尔·S·蒙塔古。
+
+拉塞尔时任联合太平洋铁路的官方摄影师，典礼现场由他留影；「东西握手」是典礼的官方命名——两线会师象征被截开的海岸与海岸重新接合。本件经数字修复，去除了原底片的损斑。
+
+看这帧图先找握手的人与金色铁钉的位置：典礼把工程瞬间仪式化，修复版则让 1869 年的细节重新可读——原底片上的时间痕迹本身也是历史的一部分。

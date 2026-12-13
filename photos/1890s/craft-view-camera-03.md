@@ -61,12 +61,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Luigi_nono%2C_contadinella_%28studio_per_il_funerale_di_un_bambino%29%2C_1895-97.jpg/1920px-Luigi_nono%2C_contadinella_%28studio_per_il_funerale_di_un_bambino%29%2C_1895-97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a6/Luigi_nono%2C_contadinella_%28studio_per_il_funerale_di_un_bambino%29%2C_1895-97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张意大利摄影师路易吉·诺诺（Luigi Nono）的工作室研究肖像，1895 至 1897 年间拍摄：记录题为「年轻农女（为婴儿葬礼壁画所做的习作）」，来源维基共享资源，公有领域。画面中一位年轻农女端坐入镜——这张照片不是成品肖像，而是壁画《婴儿葬礼》的习作：画家先让模特在工作室里摆出姿态、光线与表情，画稿再据此完成；研究肖像是 19 世纪学院传统的一部分，摄影在世纪末开始参与绘画的准备工作——照片成了画家的「素材库」。座机相机、影棚布光与大画幅玻璃干版是当时工作室研究的配置：每一帧都是一次「为图像而拍摄」的实验，模特的手位、头的角度都是可调的参数。
+  
+  这张照片先看姿态与手的位置：习作关注的是构图单元而非个性；再看与成品的距离——摄影如何从记录工具变成创作流程的一环。
 ---
 
 
 ![Luigi Nono 农女工作室肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Luigi_nono%2C_contadinella_%28studio_per_il_funerale_di_un_bambino%29%2C_1895-97.jpg/1920px-Luigi_nono%2C_contadinella_%28studio_per_il_funerale_di_un_bambino%29%2C_1895-97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张意大利摄影师路易吉·诺诺（Luigi Nono）的工作室研究肖像，1895 至 1897 年间拍摄：记录题为「年轻农女（为婴儿葬礼壁画所做的习作）」，来源维基共享资源，公有领域。画面中一位年轻农女端坐入镜——这张照片不是成品肖像，而是壁画《婴儿葬礼》的习作：画家先让模特在工作室里摆出姿态、光线与表情，画稿再据此完成；研究肖像是 19 世纪学院传统的一部分，摄影在世纪末开始参与绘画的准备工作——照片成了画家的「素材库」。座机相机、影棚布光与大画幅玻璃干版是当时工作室研究的配置：每一帧都是一次「为图像而拍摄」的实验，模特的手位、头的角度都是可调的参数。
 
-1895，欧洲。Luigi Nono；来源：维基共享资源，馆藏编号 File:Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg。意大利摄影师 Luigi Nono 的工作室研究肖像：年轻农女，1895–1899 年间。为葬礼壁画做的习作。
-
-座机相机（view camera）：皮腔、毛玻璃对焦、干版或湿版。1890 年代的市场摄影师工作照是野外作业的形态——座机加三脚架，慢节奏、大画幅、每一张都是工程。
+这张照片先看姿态与手的位置：习作关注的是构图单元而非个性；再看与成品的距离——摄影如何从记录工具变成创作流程的一环。

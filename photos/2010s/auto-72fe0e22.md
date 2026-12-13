@@ -16,7 +16,7 @@ medium: 航天影像
 period: 2010s
 place: 太空
 china: false
-creator: NASA / JPL - Caltech / Malin Space Science Systems .
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: f715b31436888c7baf2b8189106e2ddad8d42bd5da1f918424e815a727b933b0
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 2012 年 8 月的火星影像：好奇号火星车以桅杆相机（左）拍摄的火星表面，源站著录记为火星太阳日 3（2012 年 8 月 9 日世界时 5 时 56 分 37 秒），记录署名 NASA/JPL-加州理工/马尔文空间科学系统，公有领域。
+  
+  着陆后第三天，火星车已经在「习惯」一个新世界：每天定时开机、环拍、回传数据，把地球时间换算成 Sol（火星太阳日）。这批 Sol 3 影像是换算的第一批成果——从此「一天」不再是 24 小时，而是 24 小时 40 分钟；时间的重新定义，从相机开始：相机拍下的不只是画面，还有「现在」的定义。
+  
+  看这帧影像先找影子的长度：火星的日照角度与地球不同——影子也是行星的参数；影子长短里，藏着一天的长度。影子长短里藏着一天的长度，重新定义时间从相机开始。相机拍下的不只是画面还有现在的定义，Sol 因此诞生。
 ---
 
 ![Photograph of Mars by NASA's Curiosity](https://21century.chenhua.net/photos/2010s/auto-72fe0e22-f715b314.jpg)
 
-2012，太空。NASA / JPL - Caltech / Malin Space Science Systems .；来源：维基共享资源，馆藏编号 File:Photograph of Mars by NASA's Curiosity rover using Mastcam Left - 20120809-06.jpg。这是一张航天影像。
+一帧 2012 年 8 月的火星影像：好奇号火星车以桅杆相机（左）拍摄的火星表面，源站著录记为火星太阳日 3（2012 年 8 月 9 日世界时 5 时 56 分 37 秒），记录署名 NASA/JPL-加州理工/马尔文空间科学系统，公有领域。
+
+着陆后第三天，火星车已经在「习惯」一个新世界：每天定时开机、环拍、回传数据，把地球时间换算成 Sol（火星太阳日）。这批 Sol 3 影像是换算的第一批成果——从此「一天」不再是 24 小时，而是 24 小时 40 分钟；时间的重新定义，从相机开始：相机拍下的不只是画面，还有「现在」的定义。
+
+看这帧影像先找影子的长度：火星的日照角度与地球不同——影子也是行星的参数；影子长短里，藏着一天的长度。影子长短里藏着一天的长度，重新定义时间从相机开始。相机拍下的不只是画面还有现在的定义，Sol 因此诞生。

@@ -18,8 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 跨地域
 china: false
-creator: Book edited and compiled by Alfred D. Bowen. Photo is not explicitly credited,
-  but the initials or a monogram at lower r
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -78,8 +77,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: e7bcc8f9093454d421a9ec0e0b463bb65114ee702e5f4cb1d11f91e7ff526670
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1900 年的黑白纪实照片：华盛顿州布莱克利港（Port Blakeley）的霍尔兄弟造船厂，作者不详，出自 1900 年纪念册《西雅图与东方》（Seattle and the Orient）。记录按 Alfred D. Bowen 编辑的版本著录，照片未明确署名，公有领域。源站著录注明：布莱克利港位于华盛顿州班布里奇岛，今拼作 Port Blakely；照片刊于该册第 62 页。
+  
+  霍尔兄弟船厂是普吉特海湾木材与航运时代的代表——世纪之交，西雅图周边以道格拉斯冷杉为材料，向远东与沿海各港输出木帆船，布莱克利港的船台因此是当时西海岸木材工业的窗口。这本纪念册是 1900 年西雅图工商界的自我展示，造船厂与报纸、港口并列为城市实力的证据。照片经维基共享资源开放，公有领域。
+  
+  看这张照片先找船台与岸线：一家造船厂的空间布局，就是它接单能力的平面图。
 ---
 
 ![Port Blakeley - Hall Brothers' Shipyar](https://20century.chenhua.net/photos/1900s/auto-4f4cb36d-e7bcc8f9.jpg)
 
-1900，跨地域。Book edited and compiled by Alfred D. Bowen. Photo is not explicitly credited, but the initials or a monogram at lower r；来源：维基共享资源，馆藏编号 File:Port Blakeley - Hall Brothers' Shipyard - 1900.jpg。这是一张摄影影像。
+一张 1900 年的黑白纪实照片：华盛顿州布莱克利港（Port Blakeley）的霍尔兄弟造船厂，作者不详，出自 1900 年纪念册《西雅图与东方》（Seattle and the Orient）。记录按 Alfred D. Bowen 编辑的版本著录，照片未明确署名，公有领域。源站著录注明：布莱克利港位于华盛顿州班布里奇岛，今拼作 Port Blakely；照片刊于该册第 62 页。
+
+霍尔兄弟船厂是普吉特海湾木材与航运时代的代表——世纪之交，西雅图周边以道格拉斯冷杉为材料，向远东与沿海各港输出木帆船，布莱克利港的船台因此是当时西海岸木材工业的窗口。这本纪念册是 1900 年西雅图工商界的自我展示，造船厂与报纸、港口并列为城市实力的证据。照片经维基共享资源开放，公有领域。
+
+看这张照片先找船台与岸线：一家造船厂的空间布局，就是它接单能力的平面图。

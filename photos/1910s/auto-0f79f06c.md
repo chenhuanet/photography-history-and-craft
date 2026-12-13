@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1910s
 place: 中南美
 china: false
-creator: Ellwood C. Erdis (sub Director of the North American Scientific Expedition)
+creator: Ellwood C. Erdis
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -74,8 +74,10 @@ image_original_sha256: 01f0188bff845a40a95667099aa34545078170ca003f743afc802efcb
 image_processing: long-edge-1600-q82
 title_original: Hiram Bingham 1912 at Machu Picchu (cr…
 title_note: 按 Commons 文件名补全
+note: |-
+  一张 1912 年拍摄的纪实照片：马丘比丘营地的主帐篷与探险队长海勒姆·宾厄姆在工作季节结束时的休息时刻。作者为埃尔伍德·C·厄迪斯，北美科学远征队的副队长，来源为维基共享资源，公有领域。这次探险是宾厄姆在 1912 年组织的耶鲁大学与国家地理学会联合考察，照片后来被收录进宾厄姆本人撰写的探险记述。马丘比丘营地是探险队在遗址上搭建的临时驻地，主帐篷是工作的中心。这类探险照片多为银盐印相，属于当时科学考察的标准记录方式——队员、营地、工作场景都被系统记录，成为后续研究与公众传播的图像基础。看这张照片先找主帐篷与营地布局，再看宾厄姆的位置与姿态——那是探险队长在工作季节结束时的记录方式，也是马丘比丘早期影像史的一部分。
 ---
 
 ![Hiram Bingham 1912 at Machu Picchu (cropped)](https://20century.chenhua.net/photos/1910s/auto-0f79f06c-01f0188b.jpg)
 
-1912，中南美。Ellwood C. Erdis (sub Director of the North American Scientific Expedition)；来源：维基共享资源，馆藏编号 File:Hiram Bingham 1912 at Machu Picchu (cropped).jpg。这是一张摄影影像。
+一张 1912 年拍摄的纪实照片：马丘比丘营地的主帐篷与探险队长海勒姆·宾厄姆在工作季节结束时的休息时刻。作者为埃尔伍德·C·厄迪斯，北美科学远征队的副队长，来源为维基共享资源，公有领域。这次探险是宾厄姆在 1912 年组织的耶鲁大学与国家地理学会联合考察，照片后来被收录进宾厄姆本人撰写的探险记述。马丘比丘营地是探险队在遗址上搭建的临时驻地，主帐篷是工作的中心。这类探险照片多为银盐印相，属于当时科学考察的标准记录方式——队员、营地、工作场景都被系统记录，成为后续研究与公众传播的图像基础。看这张照片先找主帐篷与营地布局，再看宾厄姆的位置与姿态——那是探险队长在工作季节结束时的记录方式，也是马丘比丘早期影像史的一部分。

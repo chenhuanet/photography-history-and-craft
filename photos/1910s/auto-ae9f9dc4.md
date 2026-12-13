@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1910s
 place: 跨地域
 china: false
-creator: Item is held by John Oxley Library, State Library of Queensland.
+creator: State Library of Queensland
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 4b50503bc9be482d2a630c96b4f1aeebbfe24eac91559d2cbf12fe2a39429ee3
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1910 至 1920 年间的摄影棚肖像：椅子上的婴儿坐在带图案的靠垫上，头戴软帽、身穿开衫与蕾丝下摆的裙装。记录出自昆士兰州立图书馆 John Oxley 图书馆（编号 StateLibQld 2 132875），经维基共享资源开放，公有领域。
+  
+  世纪之交的婴儿肖像是摄影棚的标准业务：软帽、蕾丝与靠垫是那个年代儿童摄影的通用道具语言——照片不追求个性，而是呈现一种被社会认可的『可爱』范式。这类地方图书馆收藏的棚拍肖像，记录了普通家庭的仪式感。
+  
+  来源为昆士兰州立图书馆藏照片档案，公有领域。看这张照片先注意靠垫的图案与裙摆的蕾丝：道具的繁复程度反映了摄影师的棚内配置，也反映了雇主家庭对这次拍摄的郑重——一张婴儿照，就是一次小型的家庭事件。
 ---
 
 ![StateLibQld 2 132875 Studio portrait o](https://20century.chenhua.net/photos/1910s/auto-ae9f9dc4-4b50503b.jpg)
 
-1910，跨地域。Item is held by John Oxley Library, State Library of Queensland.；来源：维基共享资源，馆藏编号 File:StateLibQld 2 132875 Studio portrait of a baby on a cushion, 1910-1920.jpg。这是一张摄影影像。
+一张约 1910 至 1920 年间的摄影棚肖像：椅子上的婴儿坐在带图案的靠垫上，头戴软帽、身穿开衫与蕾丝下摆的裙装。记录出自昆士兰州立图书馆 John Oxley 图书馆（编号 StateLibQld 2 132875），经维基共享资源开放，公有领域。
+
+世纪之交的婴儿肖像是摄影棚的标准业务：软帽、蕾丝与靠垫是那个年代儿童摄影的通用道具语言——照片不追求个性，而是呈现一种被社会认可的『可爱』范式。这类地方图书馆收藏的棚拍肖像，记录了普通家庭的仪式感。
+
+来源为昆士兰州立图书馆藏照片档案，公有领域。看这张照片先注意靠垫的图案与裙摆的蕾丝：道具的繁复程度反映了摄影师的棚内配置，也反映了雇主家庭对这次拍摄的郑重——一张婴儿照，就是一次小型的家庭事件。

@@ -16,7 +16,7 @@ medium: 蛋白印相
 period: 1870s
 place: 跨地域
 china: false
-creator: John Burke (Irish, 1845–1915)
+creator: John Burke
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,26 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: d4af47f419499364de8c2da1d5c338a182f379cbb0845ab4f6060fb507950f7a
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1878 至 1880 年的蛋白印相照片，题名《Dakka Fort and Lalpura》，记录署名 John Burke，现藏克利夫兰艺术博物馆（馆藏编号 2024.6.z），CC0 1.0 开放。
+  
+  源站没有画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，第二次英阿战争（1878–1880）期间随英军远征拍摄，这批照片记录了沿途的堡垒、山口与城郭。「Dakka Fort」即达卡（Dhaka）的堡垒，「Lalpura」为其一带地名——题名本身就提示这是一张以防御工事为主体的风景记录。
+  
+  蛋白印相是当时随军记录与商业照片的主流工艺：影调细腻、便于 album 化收藏，是帝国边缘地带的视觉存档。
+  
+  这类影像的价值在于把军事行程转成可查阅的图像档案。
+  
+  看这张照片先找堡垒的城墙轮廓与周边地势，再看画面边缘有没有随行人员或营地痕迹——随军摄影师的记录常常顺带留下行军的一角。
 ---
 
 ![Dakka Fort and Lalpura](https://19century.chenhua.net/photos/1870s/cle-b4531eee-d4af47f4.jpg)
 
-1878–80，跨地域。John Burke (Irish, 1845–1915)；来源：克利夫兰艺术博物馆，馆藏编号 2024.6.z。这是一张蛋白印相照片。
+一张 1878 至 1880 年的蛋白印相照片，题名《Dakka Fort and Lalpura》，记录署名 John Burke，现藏克利夫兰艺术博物馆（馆藏编号 2024.6.z），CC0 1.0 开放。
+
+源站没有画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，第二次英阿战争（1878–1880）期间随英军远征拍摄，这批照片记录了沿途的堡垒、山口与城郭。「Dakka Fort」即达卡（Dhaka）的堡垒，「Lalpura」为其一带地名——题名本身就提示这是一张以防御工事为主体的风景记录。
+
+蛋白印相是当时随军记录与商业照片的主流工艺：影调细腻、便于 album 化收藏，是帝国边缘地带的视觉存档。
+
+这类影像的价值在于把军事行程转成可查阅的图像档案。
+
+看这张照片先找堡垒的城墙轮廓与周边地势，再看画面边缘有没有随行人员或营地痕迹——随军摄影师的记录常常顺带留下行军的一角。

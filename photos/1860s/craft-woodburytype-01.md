@@ -61,8 +61,14 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg/1920px-%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/16/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张法国摄影师艾蒂安·卡尔雅约 1862 年拍摄的夏尔·波德莱尔肖像（woodburytype 版）：记录来源维基共享资源，公有领域。画面中波德莱尔侧身而坐、目光斜出，神情阴郁而敏锐——这张脸后来成为《恶之花》诗人的标准形象，是摄影史上最著名的文人肖像之一；卡尔雅是 19 世纪巴黎文坛的「造像师」，为他同时代的诗人与画家拍了大量肖像，摄影第一次成了文学圈的公共记忆机器。woodburytype（伍德伯里型）是 1860–1870 年代质量最高的照相制版印相工艺：以明胶浮雕版转印油墨，影调连续、没有网点，能忠实还原底片的每一级灰阶——用它印诗人肖像，等于用当时最精细的语言为文学留影。
+  
+  这张肖像先看光影分配：深色背景吞掉肩部以下，面孔与手是仅有的亮部——木刻版工艺的连续影调让这种明暗过渡毫无阶梯感；再看眼神——卡尔雅最擅长抓住文人身上的对峙感。
 ---
 
 ![波德莱尔 woodburytype 肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg/1920px-%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-1862，欧洲。Étienne Carjat；来源：维基共享资源，馆藏编号 File:Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg。Étienne Carjat 约 1862 年拍摄的 Charles Baudelaire 肖像，woodburytype 版。Woodburytype 是 1860–70 年代质量最高的照相制版印相工艺。
+一张法国摄影师艾蒂安·卡尔雅约 1862 年拍摄的夏尔·波德莱尔肖像（woodburytype 版）：记录来源维基共享资源，公有领域。画面中波德莱尔侧身而坐、目光斜出，神情阴郁而敏锐——这张脸后来成为《恶之花》诗人的标准形象，是摄影史上最著名的文人肖像之一；卡尔雅是 19 世纪巴黎文坛的「造像师」，为他同时代的诗人与画家拍了大量肖像，摄影第一次成了文学圈的公共记忆机器。woodburytype（伍德伯里型）是 1860–1870 年代质量最高的照相制版印相工艺：以明胶浮雕版转印油墨，影调连续、没有网点，能忠实还原底片的每一级灰阶——用它印诗人肖像，等于用当时最精细的语言为文学留影。
+
+这张肖像先看光影分配：深色背景吞掉肩部以下，面孔与手是仅有的亮部——木刻版工艺的连续影调让这种明暗过渡毫无阶梯感；再看眼神——卡尔雅最擅长抓住文人身上的对峙感。

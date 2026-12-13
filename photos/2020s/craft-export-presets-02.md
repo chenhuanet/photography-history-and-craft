@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Greengate_DS3_Apple_II_software_audio_waveform_display.jpg/1920px-Greengate_DS3_Apple_II_software_audio_waveform_display.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/78/Greengate_DS3_Apple_II_software_audio_waveform_display.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2026 年 10 月 15 日上传的照片：绿色荧光屏上跑着音频采样软件的波形界面，Sébastien Pourcel 摄，CC BY-SA 4.0 授权；源站题名即「Greengate DS3 Apple II 软件音频波形显示」。
+  
+  原注的读法是「预设解决重复劳动」：参数设定与输出预览的老派组合——预设解决的就是这种重复劳动。早期编辑机器把参数与流程固化成预设，今天的导出预设同理：把重复的调整存下来，下次一键调用。但预设是起点不是终点——每张光况不同，导出前仍要肉眼过一遍。
+  
+  看这块绿屏先找「参数」与「预览」的分工：波形是设定的可视化，界面是流程的容器——预设的价值，就是把这两样从每次手动变成一次固化。
 ---
 
 
 ![绿色荧光屏上的波形](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Greengate_DS3_Apple_II_software_audio_waveform_display.jpg/1920px-Greengate_DS3_Apple_II_software_audio_waveform_display.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2026 年 10 月 15 日上传的照片：绿色荧光屏上跑着音频采样软件的波形界面，Sébastien Pourcel 摄，CC BY-SA 4.0 授权；源站题名即「Greengate DS3 Apple II 软件音频波形显示」。
 
-2026，欧洲。Sébastien Pourcel；来源：维基共享资源，馆藏编号 File:Greengate DS3 Apple II software audio waveform display.jpg。绿色荧光屏上跑着音频采样软件的波形界面：参数设定与输出预览的老派组合——预设解决的就是这种重复劳动。
+原注的读法是「预设解决重复劳动」：参数设定与输出预览的老派组合——预设解决的就是这种重复劳动。早期编辑机器把参数与流程固化成预设，今天的导出预设同理：把重复的调整存下来，下次一键调用。但预设是起点不是终点——每张光况不同，导出前仍要肉眼过一遍。
 
-预设与导出：早期编辑机器把参数与流程固化成预设，今天的导出预设同理——把重复的调整存下来，下次一键调用。但预设是起点不是终点：每张光况不同，导出前仍要肉眼过一遍。
+看这块绿屏先找「参数」与「预览」的分工：波形是设定的可视化，界面是流程的容器——预设的价值，就是把这两样从每次手动变成一次固化。

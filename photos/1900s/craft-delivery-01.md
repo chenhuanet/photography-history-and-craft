@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Packaging_department%2C_Borzhom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Packaging_department%2C_Borzhom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1905 至 1915 年间由谢尔盖·普罗库丁-戈尔斯基拍摄的博尔若姆包装车间照片：记录来源维基共享资源，公有领域。画面呈现工人包装与打箱的劳动场景——博尔若姆是高加索地区的重要工业城镇，普罗库丁-戈尔斯基在俄国各地拍摄了数万张玻璃底片，记录帝国境内的工厂、市集与民族志场景；包装与发运是商品的最后一公里，车间里的每一箱都对应着运输与签收。交付环节常被忽视：包装、寄送、签收，每一步都决定作品能否完好到达——易碎品的包装讲究缓冲与固定，玻璃底片更是怕震怕潮；交付不是拍摄后的琐事，是作品生命的一部分。
+  
+  这张照片先看包装工序：装箱、封盖与标签的排列——工业流程的节奏就在队列里；再看工人的手部动作——交付的质量藏在每一双手里。
 ---
 
 
 ![博尔若姆的包装车间](https://upload.wikimedia.org/wikipedia/commons/6/6d/Packaging_department%2C_Borzhom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 1905 至 1915 年间由谢尔盖·普罗库丁-戈尔斯基拍摄的博尔若姆包装车间照片：记录来源维基共享资源，公有领域。画面呈现工人包装与打箱的劳动场景——博尔若姆是高加索地区的重要工业城镇，普罗库丁-戈尔斯基在俄国各地拍摄了数万张玻璃底片，记录帝国境内的工厂、市集与民族志场景；包装与发运是商品的最后一公里，车间里的每一箱都对应着运输与签收。交付环节常被忽视：包装、寄送、签收，每一步都决定作品能否完好到达——易碎品的包装讲究缓冲与固定，玻璃底片更是怕震怕潮；交付不是拍摄后的琐事，是作品生命的一部分。
 
-1905，欧洲。Sergei Prokudin-Gorskii；来源：维基共享资源，馆藏编号 File:Packaging department, Borzhom.jpg。1905至1915年，普罗库丁-戈尔斯基镜头下的博尔若姆包装车间：包装与发运是商品的最后一公里——照片交付同理。
-
-交付环节常被忽视：包装、寄送、签收，每一步都决定作品能否完好到达。易碎品的包装讲究缓冲与固定，玻璃底片更是怕震怕潮——交付不是拍摄后的琐事，是作品生命的一部分。
+这张照片先看包装工序：装箱、封盖与标签的排列——工业流程的节奏就在队列里；再看工人的手部动作——交付的质量藏在每一双手里。

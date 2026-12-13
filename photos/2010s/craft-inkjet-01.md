@@ -59,8 +59,22 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG/1920px-Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/aa/Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2013 年 4 月 27 日在印度加尔各答拍摄的机器照片：广告标识展（MediaExpo）上的佳能 imagePROGRAF iPF8300 颜料墨大幅面打印机，Biswarup Ganguly 摄，CC BY 3.0 授权；源站题名完整著录了机型、颜料墨与展会信息。
+  
+  原注的定位是「广告级输出设备，颜料墨是它的底色」：iPF8300 是佳能面向广告标识与大幅面输出领域的机型，颜料墨水以耐光、耐水见长，是广告级输出的标准配置——展会上的这台机器，正是为海报、横幅这类要经日晒风吹的输出任务而设。
+  
+  这类设备与艺术微喷的分野在墨水：颜料墨管耐久，颜料墨加艺术纸管画质。
+  
+  看这台机器先找幅面与墨组：宽幅卷纸的走纸路径与多色墨组，就是「广告级」三个字的物理形态。
 ---
 
 ![颜料墨大幅面打印机](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG/1920px-Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-2013，亚洲。Biswarup Ganguly；来源：维基共享资源，馆藏编号 File:Canon imagePROGRAF iPF8300 - Pigment Inkjet Printer - MediaExpo 2013 - Milan Mela Complex - Kolkata 2013-04-27 6464.JPG。2013年广告标识展上的佳能 imagePROGRAF iPF8300 颜料墨大幅面打印机：广告级输出设备，颜料墨是它的底色。
+一张 2013 年 4 月 27 日在印度加尔各答拍摄的机器照片：广告标识展（MediaExpo）上的佳能 imagePROGRAF iPF8300 颜料墨大幅面打印机，Biswarup Ganguly 摄，CC BY 3.0 授权；源站题名完整著录了机型、颜料墨与展会信息。
+
+原注的定位是「广告级输出设备，颜料墨是它的底色」：iPF8300 是佳能面向广告标识与大幅面输出领域的机型，颜料墨水以耐光、耐水见长，是广告级输出的标准配置——展会上的这台机器，正是为海报、横幅这类要经日晒风吹的输出任务而设。
+
+这类设备与艺术微喷的分野在墨水：颜料墨管耐久，颜料墨加艺术纸管画质。
+
+看这台机器先找幅面与墨组：宽幅卷纸的走纸路径与多色墨组，就是「广告级」三个字的物理形态。

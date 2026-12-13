@@ -17,7 +17,7 @@ medium: 纪实照片
 period: 1880s
 place: Paris, France
 china: false
-creator: Blancard, Hippolyte (1843 - 1924), photographe
+creator: Blancard, Hippolyte
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -85,8 +85,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: cf322dd947b846f18f09c59959a349f3aa00a5206448a77f24e87758fdff5551
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1888 年 2 月 10 日拍摄的铂版印相（tirage au platine）摄影影像：巴黎第七区埃菲尔铁塔施工现场，记录者伊波利特·布朗卡尔（Hippolyte Blancard，1843–1924）；来源维基共享资源，CC0 开放。
+  
+  源站著录交代了载体与题记：照片有手写题记「La Seine 6628 / 721. Tour Eiffel en construction le 10 février 1888」，工艺为铂印相（platine）——铂版印相以氯铂酸盐感光，影调冷灰、层次极宽，是 19 世纪后半叶档案与艺术摄影的高端工艺；布朗卡尔是巴黎摄影师，这张照片记录了铁塔施工早期（1888 年 2 月）的塔基与下层钢结构。
+  
+  1888 年初，塔身尚处施工前半程，照片因此是工程最早期的图像记录之一。
+  
+  看这张照片先找塔基的钢架与施工设施，再看铂版印相特有的银灰色调——早期施工影像的质感，就藏在这种工艺里。早期施工影像的质感，就藏在铂版印相的银灰色调里。这张照片是铁塔影像中最早的记录之一，具有档案价值。
 ---
 
 ![Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle de 1889, 7ème arrondissement, PH73441](https://19century.chenhua.net/photos/1880s/auto-fcd97dac-cf322dd9.jpg)
 
-1888-02-10，Paris, France。Blancard, Hippolyte (1843 - 1924), photographe；来源：维基共享资源，馆藏编号 File:Vue de la tour Eiffel en construction le 10 février 1888 en vue de l'Exposition universelle de 1889, 7ème arrondissement, PH73441.jpg。
+一张 1888 年 2 月 10 日拍摄的铂版印相（tirage au platine）摄影影像：巴黎第七区埃菲尔铁塔施工现场，记录者伊波利特·布朗卡尔（Hippolyte Blancard，1843–1924）；来源维基共享资源，CC0 开放。
+
+源站著录交代了载体与题记：照片有手写题记「La Seine 6628 / 721. Tour Eiffel en construction le 10 février 1888」，工艺为铂印相（platine）——铂版印相以氯铂酸盐感光，影调冷灰、层次极宽，是 19 世纪后半叶档案与艺术摄影的高端工艺；布朗卡尔是巴黎摄影师，这张照片记录了铁塔施工早期（1888 年 2 月）的塔基与下层钢结构。
+
+1888 年初，塔身尚处施工前半程，照片因此是工程最早期的图像记录之一。
+
+看这张照片先找塔基的钢架与施工设施，再看铂版印相特有的银灰色调——早期施工影像的质感，就藏在这种工艺里。早期施工影像的质感，就藏在铂版印相的银灰色调里。这张照片是铁塔影像中最早的记录之一，具有档案价值。

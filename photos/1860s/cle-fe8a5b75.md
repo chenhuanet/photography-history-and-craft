@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e1bf593345a834a8a0aee591abff8cc43e5a7b4d113cbf81f722f321ea8178af
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1863 至 1870 年间拍摄的南亚纪实照片：加尔各答（Calcutta）旧法院街（Old Court House Street）。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.48），以 CC0 开放。
+  
+  源站著录只给出题名，画面细节待核。加尔各答是英属印度最重要的港口城市，旧法院街是行政与商业中心：临街的银行、商栈与办公建筑，构成殖民城市的核心区：行政、商业与居住在此叠合。Bourne 这批印度城市影像记录了 1860 年代南亚都会的表象——街道、建筑、行人与车辆，是读殖民城市空间的一手材料：街道照片的价值，在于保存了城市运行的表面，以及表面之下的等级与秩序。
+  
+  看这张照片先找建筑的立面：柱廊、窗的节奏与招牌，是读商业街道的基本线索；再看街道上的车辆与行人——城市照片的价值，正在于保存了日常流动的样子。
 ---
 
 ![Calcutta. Old Court House Street](https://19century.chenhua.net/photos/1860s/cle-fe8a5b75-e1bf5933.jpg)
 
-1863–70，南亚。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.48。这是一张摄影影像。
+一张 1863 至 1870 年间拍摄的南亚纪实照片：加尔各答（Calcutta）旧法院街（Old Court House Street）。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.48），以 CC0 开放。
+
+源站著录只给出题名，画面细节待核。加尔各答是英属印度最重要的港口城市，旧法院街是行政与商业中心：临街的银行、商栈与办公建筑，构成殖民城市的核心区：行政、商业与居住在此叠合。Bourne 这批印度城市影像记录了 1860 年代南亚都会的表象——街道、建筑、行人与车辆，是读殖民城市空间的一手材料：街道照片的价值，在于保存了城市运行的表面，以及表面之下的等级与秩序。
+
+看这张照片先找建筑的立面：柱廊、窗的节奏与招牌，是读商业街道的基本线索；再看街道上的车辆与行人——城市照片的价值，正在于保存了日常流动的样子。

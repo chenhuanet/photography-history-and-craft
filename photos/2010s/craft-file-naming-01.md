@@ -59,12 +59,23 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Desk_Setup_%28Unsplash%29.jpg/1920px-Desk_Setup_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/cc/Desk_Setup_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2014 年 10 月 30 日发布的桌面工作区照片，Luke Chesser 摄，CC0 授权，经维基共享资源以 Unsplash 来源上传——Unsplash 是 free 图片平台，CC0 意味着可自由使用。
+  
+  原注借它讲文件管理：整理后的桌面工作区，文件命名如同桌面整理——固定位置、固定格式，找得到才谈得上管理。日期前缀加主题关键词是最小可行方案；命名混乱的文件库等于没有文件库。桌面的物理秩序与文件的数字秩序，本质是同一件事：可检索。
+  
+  这张照片的价值在于把抽象的「整理习惯」变成看得见的画面——桌面上的每一件东西都有固定位置，文件也一样。
+  
+  看这张照片先注意物件的归位方式，再对照自己的文件库：日期前缀是否统一、关键词是否在文件名里——找不到的文件等于不存在，命名是管理的第一课。
 ---
 
 
 ![桌面工作区](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Desk_Setup_%28Unsplash%29.jpg/1920px-Desk_Setup_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2014 年 10 月 30 日发布的桌面工作区照片，Luke Chesser 摄，CC0 授权，经维基共享资源以 Unsplash 来源上传——Unsplash 是 free 图片平台，CC0 意味着可自由使用。
 
-2014，跨地域。Luke Chesser lukechesser；来源：维基共享资源，馆藏编号 File:Desk Setup (Unsplash).jpg。整理后的桌面工作区：文件命名如同桌面整理——固定位置、固定格式，找得到才谈得上管理。
+原注借它讲文件管理：整理后的桌面工作区，文件命名如同桌面整理——固定位置、固定格式，找得到才谈得上管理。日期前缀加主题关键词是最小可行方案；命名混乱的文件库等于没有文件库。桌面的物理秩序与文件的数字秩序，本质是同一件事：可检索。
 
-文件命名如同桌面整理：固定位置、固定格式、可检索。日期前缀加主题关键词是最小可行方案——找得到才谈得上管理，命名混乱的文件库等于没有文件库。看文件库先查命名规则：日期前缀是否统一、关键词是否在文件名里——找不到的文件等于不存在，命名是管理的第一课。
+这张照片的价值在于把抽象的「整理习惯」变成看得见的画面——桌面上的每一件东西都有固定位置，文件也一样。
+
+看这张照片先注意物件的归位方式，再对照自己的文件库：日期前缀是否统一、关键词是否在文件名里——找不到的文件等于不存在，命名是管理的第一课。

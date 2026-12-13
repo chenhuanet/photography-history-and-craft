@@ -60,12 +60,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/1994_contact_sheet_New_Orleans_by_Infrogmation.jpg/1920px-1994_contact_sheet_New_Orleans_by_Infrogmation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/32/1994_contact_sheet_New_Orleans_by_Infrogmation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1994 年新奥尔良的彩色接触印相照片：记录由 Infrogmation of New Orleans 上传，来源维基共享资源，授权 CC BY 2.0。画面呈现一格一格的彩色小样排成网格——1994 年夏天的城市影像被接触印相成一版小样，选片就是在这张网上做判决；彩色胶片的接触印相保留了色相信息，选片时既能看构图也能看色彩，一版网格就是一天的「考试卷」。选片是摄影工作流里最被低估的环节：从几百帧里挑出能放大的十帧，靠的是接触印相的网格比较与果断放弃；烂胶片也值得印一版小样——废片里的构图教训比好片里的经验更直接；敢放弃是选片的第一技能。
+  
+  这张样张先练网格扫视：整版一眼扫过，先被抓住的那帧就是候选；再看放弃的格子——废片不是浪费，是下一张的教训。1994 年的新奥尔良接触印相还保留着那个年代城市影像的质地：胶片的宽容度与颗粒感，是数字时代很难复刻的「城市肌理」。
 ---
 
 
 ![新奥尔良接触印相](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/1994_contact_sheet_New_Orleans_by_Infrogmation.jpg/1920px-1994_contact_sheet_New_Orleans_by_Infrogmation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 1994 年新奥尔良的彩色接触印相照片：记录由 Infrogmation of New Orleans 上传，来源维基共享资源，授权 CC BY 2.0。画面呈现一格一格的彩色小样排成网格——1994 年夏天的城市影像被接触印相成一版小样，选片就是在这张网上做判决；彩色胶片的接触印相保留了色相信息，选片时既能看构图也能看色彩，一版网格就是一天的「考试卷」。选片是摄影工作流里最被低估的环节：从几百帧里挑出能放大的十帧，靠的是接触印相的网格比较与果断放弃；烂胶片也值得印一版小样——废片里的构图教训比好片里的经验更直接；敢放弃是选片的第一技能。
 
-1994，北美。Infrogmation of New Orleans；来源：维基共享资源，馆藏编号 File:1994 contact sheet New Orleans by Infrogmation.jpg。1994年夏天新奥尔良的彩色接触印相：一格一格的小样排成网——选片就是在这张网上做判决。
-
-选片是摄影工作流里最被低估的环节：从几百帧里挑出能放大的十帧，靠的是接触印相的网格比较与果断放弃。烂胶片也值得印一版小样——废片里的构图教训比好片里的经验更直接。
+这张样张先练网格扫视：整版一眼扫过，先被抓住的那帧就是候选；再看放弃的格子——废片不是浪费，是下一张的教训。1994 年的新奥尔良接触印相还保留着那个年代城市影像的质地：胶片的宽容度与颗粒感，是数字时代很难复刻的「城市肌理」。

@@ -16,7 +16,7 @@ medium: 航天影像
 period: 2000s
 place: 太空
 china: false
-creator: NASA/JPL/Space Science Institute
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -78,8 +78,18 @@ image_original_sha256: 62cc432eef8a12e027dbfd104f5b33948f66794513ceff92890c11b7c
 image_processing: long-edge-1600-q82
 title_original: Saturn from Cassini Orbiter (2004-10-0…
 title_note: 按 Commons 文件名补全
+note: |-
+  一帧 2004 年 10 月的航天影像：卡西尼号土星轨道器拍摄并合成的土星及其光环最大、最详细的自然色全球视图，源站著录写明由 126 帧以瓦片方式拼接而成，覆盖从环的一端到另一端以及星体本身，记录署名 JPL/加州理工/空间科学研究所，公有领域。
+  
+  126 帧拼成一张「全家福」，是行星摄影的典型工作：单帧覆盖不了整个行星，就分块拍、再拼。自然色意味着颜色按人眼还原，不做艺术增强——这帧影像因此成为土星的「标准像」：此后所有关于土星的科普图，几乎都从这张出发。
+  
+  看这帧影像先找环的阴影：环投在星体上的暗带，是这张图里唯一的「立体」证据——平面照片里的三维结构。
 ---
 
 ![Saturn from Cassini Orbiter (2004-10-06)](https://21century.chenhua.net/photos/2000s/auto-6aa0b931-62cc432e.jpg)
 
-2004，太空。NASA/JPL/Space Science Institute；来源：维基共享资源，馆藏编号 File:Saturn from Cassini Orbiter (2004-10-06).jpg。这是一张航天影像。
+一帧 2004 年 10 月的航天影像：卡西尼号土星轨道器拍摄并合成的土星及其光环最大、最详细的自然色全球视图，源站著录写明由 126 帧以瓦片方式拼接而成，覆盖从环的一端到另一端以及星体本身，记录署名 JPL/加州理工/空间科学研究所，公有领域。
+
+126 帧拼成一张「全家福」，是行星摄影的典型工作：单帧覆盖不了整个行星，就分块拍、再拼。自然色意味着颜色按人眼还原，不做艺术增强——这帧影像因此成为土星的「标准像」：此后所有关于土星的科普图，几乎都从这张出发。
+
+看这帧影像先找环的阴影：环投在星体上的暗带，是这张图里唯一的「立体」证据——平面照片里的三维结构。

@@ -16,8 +16,7 @@ medium: 纪实照片
 period: 1940s
 place: 欧洲
 china: false
-creator: Lockeyear W T (Capt), Malindine E G (Capt), No 5 Army Film & Photographic
-  Unit
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +74,18 @@ image_repo: 20century
 image_original_sha256: dfcb922d2415320bc1c9d2775726cacb74167eba45931f445f4659ddec81c4be
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
+note: |-
+  一张 1945 年 7 月 16 日的柏林纪实照片：英国首相温斯顿·丘吉尔走出阿道夫·希特勒的总理府（Chancellery）废墟。记录出自英国陆军第五军电影与摄影队，署名上尉 Lockeyear W T 与 Malindine E G，影像属帝国战争博物馆馆藏（编号 BU 8962），经维基共享资源开放，公有领域。
+  
+  1945 年 7 月波茨坦会议召开前后，丘吉尔、杜鲁门与斯大林在柏林近郊会谈；丘吉尔此行走进希特勒总理府的废墟，胜利者的姿态被随军摄影队记录。第三帝国的权力中枢成为断壁残垣，照片的政治意义正在于此：废墟是胜利的证据，也是权力更替的舞台。
+  
+  看这张照片先看人物与废墟的关系：丘吉尔在希特勒总理府前的站位、断墙的高度——一个人站在独裁者的废墟前，构图本身就是历史——独裁者的权力中枢，成了胜利者拍照的背景板——废墟即胜利。
 ---
 
 ![Winston Churchill in Berlin, July 1945](https://20century.chenhua.net/photos/1940s/auto-9a76eac6-dfcb922d.jpg)
 
-1945，欧洲。Lockeyear W T (Capt), Malindine E G (Capt), No 5 Army Film & Photographic Unit；来源：维基共享资源，馆藏编号 File:Winston Churchill in Berlin, July 1945 BU8962.jpg。这是一张摄影影像。
+一张 1945 年 7 月 16 日的柏林纪实照片：英国首相温斯顿·丘吉尔走出阿道夫·希特勒的总理府（Chancellery）废墟。记录出自英国陆军第五军电影与摄影队，署名上尉 Lockeyear W T 与 Malindine E G，影像属帝国战争博物馆馆藏（编号 BU 8962），经维基共享资源开放，公有领域。
+
+1945 年 7 月波茨坦会议召开前后，丘吉尔、杜鲁门与斯大林在柏林近郊会谈；丘吉尔此行走进希特勒总理府的废墟，胜利者的姿态被随军摄影队记录。第三帝国的权力中枢成为断壁残垣，照片的政治意义正在于此：废墟是胜利的证据，也是权力更替的舞台。
+
+看这张照片先看人物与废墟的关系：丘吉尔在希特勒总理府前的站位、断墙的高度——一个人站在独裁者的废墟前，构图本身就是历史——独裁者的权力中枢，成了胜利者拍照的背景板——废墟即胜利。

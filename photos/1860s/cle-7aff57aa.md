@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 08e79ea124d96be74c3238053d73ede644a2dbb852296d54bcc9c5bfcd063b8f
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1863 至 1870 年间的阿格拉照片：《阿格拉。从庭院一角望泰姬陵》（View of the Taj from a Corner in the Quadrangle）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.41，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面不是泰姬陵的正面全景，而是从陵墓庭院一角的侧望：建筑的一角、庭院的地面与围墙构成局部构图。伯恩的阿格拉系列多次重访泰姬陵，从不同角度与距离拍摄——这张属于「庭院内」的少见视角。就年代推断，多为蛋白印相。
+  
+  1860 年代泰姬陵已是欧洲旅行者必到之地，伯恩的影集让它进入大众相册；但多数照片取正面全景，庭院内的角度反而少见。CC0 许可下，这张照片可自由使用。
+  
+  看这张照片先找画面边缘的墙体与地面：那是庭院的边界，提示观看的位置；再看穹顶在局部构图里的体量——少了全景的衬托，建筑反而显得更近。
 ---
 
 ![Agra. View of the Taj from a Corner in the Quadrangle](https://19century.chenhua.net/photos/1860s/cle-7aff57aa-08e79ea1.jpg)
 
-1863–70，南亚。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.41。这是一张摄影影像。
+一帧摄于 1863 至 1870 年间的阿格拉照片：《阿格拉。从庭院一角望泰姬陵》（View of the Taj from a Corner in the Quadrangle）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.41，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面不是泰姬陵的正面全景，而是从陵墓庭院一角的侧望：建筑的一角、庭院的地面与围墙构成局部构图。伯恩的阿格拉系列多次重访泰姬陵，从不同角度与距离拍摄——这张属于「庭院内」的少见视角。就年代推断，多为蛋白印相。
+
+1860 年代泰姬陵已是欧洲旅行者必到之地，伯恩的影集让它进入大众相册；但多数照片取正面全景，庭院内的角度反而少见。CC0 许可下，这张照片可自由使用。
+
+看这张照片先找画面边缘的墙体与地面：那是庭院的边界，提示观看的位置；再看穹顶在局部构图里的体量——少了全景的衬托，建筑反而显得更近。

@@ -77,8 +77,18 @@ image_original_sha256: 7e2671431dfd5b2eccb5c5c80ac8532aa94b2a39d2ab0de0ab55aef92
 image_processing: long-edge-1600-q82
 title_original: 'Spanish Government Building - Chicago '
 title_note: 按源站描述补全题名
+note: |-
+  一张 1893 年的纪实照片：「Spanish Government Building – Chicago World’s Fair」——芝加哥世博会上的西班牙政府馆。出自 1894 年 1 月 Historical Publishing Company 出版、J. W. Buel 所著的世博会图录，经维基共享资源开放，公有领域。
+  
+  1893 年的哥伦比亚博览会上，西班牙以政府名义建造国家馆参展，是各国借世博会展示国家形象的一部分：馆体风格、展品与陈列共同构成一场「国家演出」。世纪末的世博会是国际展示的竞技场，建筑是各国最先布置的台词——馆子立起来，国家叙事就开始了；照片把这场演出留成了档案。
+  
+  看这张照片先注意馆体的立面语言：拱券、瓷砖与塔楼的组合是西班牙风情的舞台化表达；再看它与周边展馆的尺度关系——在一排「白城」建筑里，西班牙馆如何让自己被认出来。 ——国家馆的照片因此不只是建筑记录，也是一份外交影像：馆子是给观众看的，照片是给历史看的。
 ---
 
 ![Spanish Government Building - Chicago World's Fair 1893](https://19century.chenhua.net/photos/1890s/auto-ec9dc23e-7e267143.jpg)
 
-1893，北美。Aussie~mobs；来源：维基共享资源，馆藏编号 File:Spanish Government Building - Chicago World's Fair 1893.jpg。这是一张摄影影像。
+一张 1893 年的纪实照片：「Spanish Government Building – Chicago World’s Fair」——芝加哥世博会上的西班牙政府馆。出自 1894 年 1 月 Historical Publishing Company 出版、J. W. Buel 所著的世博会图录，经维基共享资源开放，公有领域。
+
+1893 年的哥伦比亚博览会上，西班牙以政府名义建造国家馆参展，是各国借世博会展示国家形象的一部分：馆体风格、展品与陈列共同构成一场「国家演出」。世纪末的世博会是国际展示的竞技场，建筑是各国最先布置的台词——馆子立起来，国家叙事就开始了；照片把这场演出留成了档案。
+
+看这张照片先注意馆体的立面语言：拱券、瓷砖与塔楼的组合是西班牙风情的舞台化表达；再看它与周边展馆的尺度关系——在一排「白城」建筑里，西班牙馆如何让自己被认出来。 ——国家馆的照片因此不只是建筑记录，也是一份外交影像：馆子是给观众看的，照片是给历史看的。

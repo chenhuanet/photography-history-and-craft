@@ -72,8 +72,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 350785613b1da0b81719f384df3fa79a2a8a49e47817470ed9adcf9703b0a319
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1890 至 1900 年的照片：巴西里约热内卢的仁慈之家（Santa Casa da Misericórdia do Rio de Janeiro）。记录出自莫雷拉·塞斯研究所（Instituto Moreira Salles，IMS）藏品，数字部门著录，经维基共享资源开放，公有领域；编号 007A6P3F03-020。
+  
+  仁慈之家是葡萄牙式的慈善兄弟会（misericórdia）机构，在殖民时代的巴西承担医院、孤儿庇护与临终照料——「仁慈」之名即其职能。里约的仁慈之家大楼位于市中心，是城市慈善网络的枢纽；19 世纪末的里约正经历 abolition（废奴，1888）后的社会重组，慈善机构是少数仍在运转的公共部门。IMS 是巴西最重要的私人影像档案机构之一，其藏系以 19 世纪里约与欧洲影像著称，这张照片即其中一张城市档案。
+  
+  看这张照片先找建筑的立面：柱廊、拱窗与铭牌是判断机构等级的线索；再看门前的行人与车辆——慈善机构门口的人流，就是它服务对象的画像；最后看招牌文字，那是葡萄牙语城市景观的一部分。
 ---
 
 ![Santa Casa da Misericórdia do Rio de J](https://19century.chenhua.net/photos/1890s/auto-3b8d2be3-35078561.jpg)
 
-1890，中南美。Núcleo de digitalização / IMS；来源：维基共享资源，馆藏编号 File:Santa Casa da Misericórdia do Rio de Janeiro (007A6P3F03-020).jpg。这是一张摄影影像。
+一张约 1890 至 1900 年的照片：巴西里约热内卢的仁慈之家（Santa Casa da Misericórdia do Rio de Janeiro）。记录出自莫雷拉·塞斯研究所（Instituto Moreira Salles，IMS）藏品，数字部门著录，经维基共享资源开放，公有领域；编号 007A6P3F03-020。
+
+仁慈之家是葡萄牙式的慈善兄弟会（misericórdia）机构，在殖民时代的巴西承担医院、孤儿庇护与临终照料——「仁慈」之名即其职能。里约的仁慈之家大楼位于市中心，是城市慈善网络的枢纽；19 世纪末的里约正经历 abolition（废奴，1888）后的社会重组，慈善机构是少数仍在运转的公共部门。IMS 是巴西最重要的私人影像档案机构之一，其藏系以 19 世纪里约与欧洲影像著称，这张照片即其中一张城市档案。
+
+看这张照片先找建筑的立面：柱廊、拱窗与铭牌是判断机构等级的线索；再看门前的行人与车辆——慈善机构门口的人流，就是它服务对象的画像；最后看招牌文字，那是葡萄牙语城市景观的一部分。

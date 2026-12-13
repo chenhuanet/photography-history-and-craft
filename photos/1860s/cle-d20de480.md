@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 欧洲
 china: false
-creator: André Adolphe-Eugène Disdéri (French, 1819–1889)
+creator: André Adolphe-Eugène Disdéri
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a7a292acb0c992db5c468afe9a000394a0cfa6f5fed2cb72f8440f1152c239ac
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1860 年代中期的欧洲纪实照片：一组法国军事英雄与政治人物的群像。记录署名法国摄影家 André Adolphe-Eugène Disdéri（1819–1889），现藏克利夫兰艺术博物馆（编号 2017.12），以 CC0 开放。
+  
+  源站著录只给出题名，画面细节待核。第二帝国时期的法国，军事胜利与政治人物是公众图像的最大需求：报纸、版画、相册都需要人物影像，Disdéri 的名片照生意恰好接住了这种需求——把将军与政客拍成可流通的小照，是那个年代影像工业的典型做法。这张照片的价值在于「名录」性质：谁在画面里、以什么姿态入镜，本身就是 1860 年代法国权力结构的图像档案；对今天的读者，它是一份可以逐张辨认的名人录。
+  
+  看这张照片先认人：军装的徽章、绶带、职务标识是判断身份的主要线索；再看排列方式——合影的次序，往往比面孔更说明问题。
 ---
 
 ![Untitled (French Military Heroes and Political Leaders)](https://19century.chenhua.net/photos/1860s/cle-d20de480-a7a292ac.jpg)
 
-mid-1860s，欧洲。André Adolphe-Eugène Disdéri (French, 1819–1889)；来源：克利夫兰艺术博物馆，馆藏编号 2017.12。这是一张摄影影像。
+一张 1860 年代中期的欧洲纪实照片：一组法国军事英雄与政治人物的群像。记录署名法国摄影家 André Adolphe-Eugène Disdéri（1819–1889），现藏克利夫兰艺术博物馆（编号 2017.12），以 CC0 开放。
+
+源站著录只给出题名，画面细节待核。第二帝国时期的法国，军事胜利与政治人物是公众图像的最大需求：报纸、版画、相册都需要人物影像，Disdéri 的名片照生意恰好接住了这种需求——把将军与政客拍成可流通的小照，是那个年代影像工业的典型做法。这张照片的价值在于「名录」性质：谁在画面里、以什么姿态入镜，本身就是 1860 年代法国权力结构的图像档案；对今天的读者，它是一份可以逐张辨认的名人录。
+
+看这张照片先认人：军装的徽章、绶带、职务标识是判断身份的主要线索；再看排列方式——合影的次序，往往比面孔更说明问题。

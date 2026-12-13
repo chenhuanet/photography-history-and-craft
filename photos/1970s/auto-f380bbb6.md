@@ -17,7 +17,7 @@ medium: 航天影像
 period: 1970s
 place: Low Earth Orbit / Moscow / Central Pacific
 china: false
-creator: Unknown author Unknown author or not provided
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -80,8 +80,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: abac6615b12082507474f93c8262051fb400d27b722301a997b5f9fc157ec2b7
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1975 年 7 月的航天影像档案：阿波罗-联盟测试计划中的「联盟-阿波罗阴影、人工日食」拍摄记录，编号 AST-31-2611，出自美国国家档案与文件署（NARA），公有领域，作者未著录。源站著录保留了完整的技术参数：第 57 圈，世界时 20:12:05，入轨时间 88 小时 15 分，相机为尼康 35 毫米单镜头反光相机（NASA 改装版），胶片为 35 毫米 Ektachrome。
+  
+  「人工日食」是乘组主动创造的拍摄：让飞船自己挡住太阳，拍下另一艘飞船在阳光中的剪影——在轨道上，遮挡是可以被设计的。这帧档案的价值在参数：每一度曝光都被登记，档案的精确本身就是任务史的一部分。
+  
+  看这帧记录先读参数表：相机的改装痕迹，说明 NASA 为这次联合任务专门调整了设备。
 ---
 
 ![AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial Solar Eclipse (MA-148) - NARA - 16634529](https://20century.chenhua.net/photos/1970s/auto-f380bbb6-abac6615.jpg)
 
-1975-07，太空。Unknown author Unknown author or not provided；来源：维基共享资源，馆藏编号 File:AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial Solar Eclipse (MA-148) - NARA - 16634529.jpg。这是一张航天影像。
+一张 1975 年 7 月的航天影像档案：阿波罗-联盟测试计划中的「联盟-阿波罗阴影、人工日食」拍摄记录，编号 AST-31-2611，出自美国国家档案与文件署（NARA），公有领域，作者未著录。源站著录保留了完整的技术参数：第 57 圈，世界时 20:12:05，入轨时间 88 小时 15 分，相机为尼康 35 毫米单镜头反光相机（NASA 改装版），胶片为 35 毫米 Ektachrome。
+
+「人工日食」是乘组主动创造的拍摄：让飞船自己挡住太阳，拍下另一艘飞船在阳光中的剪影——在轨道上，遮挡是可以被设计的。这帧档案的价值在参数：每一度曝光都被登记，档案的精确本身就是任务史的一部分。
+
+看这帧记录先读参数表：相机的改装痕迹，说明 NASA 为这次联合任务专门调整了设备。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 跨地域
 china: false
-creator: Felice A. Beato (British, 1832–1909)
+creator: Felice A. Beato
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 7f4e7664d03d3d6e78b8baed6395940dac74e5dd7813ad54e0c2af4c3b0c75a7
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1860 年 10 月的照片：《北京鞑靼城的街市与商铺》。记录署名比托（Felice A. Beato，1832–1909），藏克利夫兰艺术博物馆（编号 2026.60），CC0 开放。源站未附著录描述，画面以题名为准。
+  
+  「鞑靼城」即元、明、清北京的内城（满城），与汉人居住的外城相对；1860 年 10 月英法联军逼近北京，比托以随军摄影师身份记录了天津至京郊的军事行进，其北京影像是最早的城市街景档案之一。街市与商铺同框，说明镜头对准了城内日常生活，而非单纯的战地纪实。
+  
+  看这张照片先找招牌、幌子与摊位的密度：街市照片读的是城市的经济肌理——1860 年的北京商铺如何在窄街两侧展开，比任何文字都直观。
 ---
 
 ![Streets and Shops in the Tartar city of Pekin](https://19century.chenhua.net/photos/1860s/cle-2fc7fb34-7f4e7664.jpg)
 
-October 1860，跨地域。Felice A. Beato (British, 1832–1909)；来源：克利夫兰艺术博物馆，馆藏编号 2026.60。这是一张摄影影像。
+一张 1860 年 10 月的照片：《北京鞑靼城的街市与商铺》。记录署名比托（Felice A. Beato，1832–1909），藏克利夫兰艺术博物馆（编号 2026.60），CC0 开放。源站未附著录描述，画面以题名为准。
+
+「鞑靼城」即元、明、清北京的内城（满城），与汉人居住的外城相对；1860 年 10 月英法联军逼近北京，比托以随军摄影师身份记录了天津至京郊的军事行进，其北京影像是最早的城市街景档案之一。街市与商铺同框，说明镜头对准了城内日常生活，而非单纯的战地纪实。
+
+看这张照片先找招牌、幌子与摊位的密度：街市照片读的是城市的经济肌理——1860 年的北京商铺如何在窄街两侧展开，比任何文字都直观。

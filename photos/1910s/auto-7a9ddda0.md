@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1910s
 place: 西亚·北非
 china: false
-creator: Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932
+creator: Walter Spencer-Stanhope Tyrwhitt 1859-1932
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: e02a41e5ec87b8b981ce716db94e366c0762fd230ce64f45ef3763eb43af27e2
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行图籍中的影像。记录署名 W. S. S. Tyrwhitt（1859–1932，插图作者，英国画家与摄影师），文字作者 D. S. Margoliouth（东方学者），1912 年由纽约 Dodd, Mead and Company 出版社刊行，经维基共享资源开放，公有领域。
+  
+  世纪之交，尼罗河与黎凡特是欧美旅行者最热门的东方线路，旅行图籍以文字加照片的方式向大众市场输出这一地区的城市与古迹。这本书正是此类出版物的代表——东方学者提供考据文字，Tyrwhitt 的插图把旅行所见的城市景观带进西方书房的视野，图文分工共同构成大众读者认识『东方』的框架。
+  
+  来源为 Internet Archive 图书扫描影像，公有领域。看这张照片先注意书名页与插图的版式关系：一页图像、一页文字，是那个年代旅行书的标配——图像负责满足猎奇，文字负责提供考据，两者共同构成西方对东方的想象框架；插图是摄影原片经制版转印的再生产物，观看时要记得这层中介。
 ---
 
 ![Cairo, Jerusalem, and Damascus- (1912)](https://20century.chenhua.net/photos/1910s/auto-7a9ddda0-e02a41e5.jpg)
 
-1912，西亚·北非。Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932；来源：维基共享资源，馆藏编号 File:Cairo, Jerusalem, and Damascus- (1912) (14596567447).jpg。这是一张摄影影像。
+一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行图籍中的影像。记录署名 W. S. S. Tyrwhitt（1859–1932，插图作者，英国画家与摄影师），文字作者 D. S. Margoliouth（东方学者），1912 年由纽约 Dodd, Mead and Company 出版社刊行，经维基共享资源开放，公有领域。
+
+世纪之交，尼罗河与黎凡特是欧美旅行者最热门的东方线路，旅行图籍以文字加照片的方式向大众市场输出这一地区的城市与古迹。这本书正是此类出版物的代表——东方学者提供考据文字，Tyrwhitt 的插图把旅行所见的城市景观带进西方书房的视野，图文分工共同构成大众读者认识『东方』的框架。
+
+来源为 Internet Archive 图书扫描影像，公有领域。看这张照片先注意书名页与插图的版式关系：一页图像、一页文字，是那个年代旅行书的标配——图像负责满足猎奇，文字负责提供考据，两者共同构成西方对东方的想象框架；插图是摄影原片经制版转印的再生产物，观看时要记得这层中介。

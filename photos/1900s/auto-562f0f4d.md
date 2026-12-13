@@ -77,8 +77,18 @@ image_original_sha256: 39d85a58a49a183b24c721d9552a14c6a6280b08b1ffd50dd669f85c8
 image_processing: long-edge-1600-q82
 title_original: 'A crucifix at Mission Santa Cruz, New '
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1900 年的黑白纪实照片：新墨西哥州圣克鲁斯传教站（Mission Santa Cruz）的一座十字架，编号 CHS-4352。记录署名 George Wharton James（1858–1923），公有领域。源站著录写道：一座大型十字架斜靠着外墙，像身上系着布；十字架立在木质门廊上，背景可见木门与堆放的木材。
+  
+  传教站是西班牙帝国在北美西南的宗教与行政据点，圣克鲁斯传教站今属加州，但源站著录标注为新墨西哥——这类 1900 年前后出版的影像集常把西南部的西班牙殖民遗址一并收录。George Wharton James 是世纪之交多产的旅行作家与摄影家，以记录美国西南部的印第安与西班牙殖民遗产著称。照片经维基共享资源开放，公有领域。
+  
+  看这张照片先找十字架的倾斜与系布：一件宗教器物在世俗环境里的位置，往往比它的姿态更能说明它的年代。
 ---
 
 ![A crucifix at Mission Santa Cruz, New Mexico, ca.1900 (CHS-4352)](https://20century.chenhua.net/photos/1900s/auto-562f0f4d-39d85a58.jpg)
 
-1900，北美。James, George Wharton；来源：维基共享资源，馆藏编号 File:A crucifix at Mission Santa Cruz, New Mexico, ca.1900 (CHS-4352).jpg。这是一张摄影影像。
+一张约 1900 年的黑白纪实照片：新墨西哥州圣克鲁斯传教站（Mission Santa Cruz）的一座十字架，编号 CHS-4352。记录署名 George Wharton James（1858–1923），公有领域。源站著录写道：一座大型十字架斜靠着外墙，像身上系着布；十字架立在木质门廊上，背景可见木门与堆放的木材。
+
+传教站是西班牙帝国在北美西南的宗教与行政据点，圣克鲁斯传教站今属加州，但源站著录标注为新墨西哥——这类 1900 年前后出版的影像集常把西南部的西班牙殖民遗址一并收录。George Wharton James 是世纪之交多产的旅行作家与摄影家，以记录美国西南部的印第安与西班牙殖民遗产著称。照片经维基共享资源开放，公有领域。
+
+看这张照片先找十字架的倾斜与系布：一件宗教器物在世俗环境里的位置，往往比它的姿态更能说明它的年代。

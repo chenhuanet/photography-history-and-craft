@@ -76,8 +76,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: cf1b8cdc2133fa46521fcd88185be51836376b77583de2831371cc193d9071fc
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1917 年 5 月 28 日的玻璃底片照片：摄影师 Sven Gustaf Hellström 与其未婚妻 Märta Bergvall 在马尔默 Villa Viking 花园中。记录出自 Hellström 的玻璃底片收藏，9×12 厘米，经维基共享资源开放，公有领域；源站著录：两人是 Doris Pettersson 夫妇及其未婚夫 Gustaf Lindahl 的朋友，五旬节期间受邀到花园聚会。
+  
+  这批底片由 Hellström 本人拥有并保存，记录了他与未婚妻参加朋友聚会的场景——玻璃干板时代，摄影师本人也是家庭影像的消费者；同一批照片里既有被拍的客人，也有自拍留念的摄影师，两种身份在同一场合重叠：相机在谁手里，谁就掌握叙事权。
+  
+  来源为维基共享资源，公有领域。看这张照片先注意 9×12 厘米小幅面的构图：小底片意味着近距拍摄与浅景深，人物的面部成为画面中心——这种『小底片的大脸』是那个年代私人照片的典型亲密感；注意未婚妻的姿态与表情，那是被拍摄者的自然状态。
 ---
 
 ![056 glass plate photograph by Sven Gus](https://20century.chenhua.net/photos/1910s/auto-e3314aa9-cf1b8cdc.jpg)
 
-1917，跨地域。Sven Gustaf Hellström；来源：维基共享资源，馆藏编号 File:056 glass plate photograph by Sven Gustaf Hellström.jpg。这是一张摄影影像。
+一张 1917 年 5 月 28 日的玻璃底片照片：摄影师 Sven Gustaf Hellström 与其未婚妻 Märta Bergvall 在马尔默 Villa Viking 花园中。记录出自 Hellström 的玻璃底片收藏，9×12 厘米，经维基共享资源开放，公有领域；源站著录：两人是 Doris Pettersson 夫妇及其未婚夫 Gustaf Lindahl 的朋友，五旬节期间受邀到花园聚会。
+
+这批底片由 Hellström 本人拥有并保存，记录了他与未婚妻参加朋友聚会的场景——玻璃干板时代，摄影师本人也是家庭影像的消费者；同一批照片里既有被拍的客人，也有自拍留念的摄影师，两种身份在同一场合重叠：相机在谁手里，谁就掌握叙事权。
+
+来源为维基共享资源，公有领域。看这张照片先注意 9×12 厘米小幅面的构图：小底片意味着近距拍摄与浅景深，人物的面部成为画面中心——这种『小底片的大脸』是那个年代私人照片的典型亲密感；注意未婚妻的姿态与表情，那是被拍摄者的自然状态。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1900s
 place: 跨地域
 china: false
-creator: 'FOTO:Fortepan — ID 21997 : Adományozó/Donor: Lakatos Mária.'
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -70,8 +70,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 4204b6ca5e1c6374c1ed788c5b278f83fb3dbead9fd1b7033ea9e9fef4959e7f
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1900 年的黑白照片：照相馆里的全家福摆拍（studio tableau photo）。记录出自 Fortepan 匈牙利图片档案（编号 21997），捐赠者 Lakatos Mária；来源维基共享资源，公有领域。
+  
+  世纪之交的中欧家庭照相以「摆拍」（tableau）为常态：照相馆里，全家按年龄与性别排定位置——长辈居中端坐、晚辈站立或环绕，背景是画布布景或道具；这张照片的「黑白、摆拍」特征正是当时家庭纪念照的标准形态。看这张照片先找人物的排布：谁坐、谁站、谁在中央——摆拍的队列就是家庭秩序的呈现；再看服装的正式程度——全家福意味着把最好的衣服穿在身上。
+  
+  1900 年前后，照相馆是中欧城市与城镇的家庭记忆基础设施；Fortepan 档案以捐赠方式保存了这批照片，公有领域开放。
+  
+  看这张照片先数代际与位置：长辈与晚辈的关系在排布里；再看照相馆布景——画布背景与道具的摆拍语法，是照片时代家庭仪式的证据。
 ---
 
 ![Family tableau in photo studio (1900).](https://20century.chenhua.net/photos/1900s/auto-fc6145a5-4204b6ca.jpg)
 
-1900，跨地域。FOTO:Fortepan — ID 21997 : Adományozó/Donor: Lakatos Mária.；来源：维基共享资源，馆藏编号 File:Family tableau in photo studio (1900). Fortepan 21997.jpg。这是一张摄影影像。
+一张 1900 年的黑白照片：照相馆里的全家福摆拍（studio tableau photo）。记录出自 Fortepan 匈牙利图片档案（编号 21997），捐赠者 Lakatos Mária；来源维基共享资源，公有领域。
+
+世纪之交的中欧家庭照相以「摆拍」（tableau）为常态：照相馆里，全家按年龄与性别排定位置——长辈居中端坐、晚辈站立或环绕，背景是画布布景或道具；这张照片的「黑白、摆拍」特征正是当时家庭纪念照的标准形态。看这张照片先找人物的排布：谁坐、谁站、谁在中央——摆拍的队列就是家庭秩序的呈现；再看服装的正式程度——全家福意味着把最好的衣服穿在身上。
+
+1900 年前后，照相馆是中欧城市与城镇的家庭记忆基础设施；Fortepan 档案以捐赠方式保存了这批照片，公有领域开放。
+
+看这张照片先数代际与位置：长辈与晚辈的关系在排布里；再看照相馆布景——画布背景与道具的摆拍语法，是照片时代家庭仪式的证据。

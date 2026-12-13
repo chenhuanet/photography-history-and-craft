@@ -16,7 +16,7 @@ medium: 海报
 period: 1880s
 place: New York, USA
 china: false
-creator: Forbes Co.
+creator: Forbes Co
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -78,8 +78,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 2040cff809001556156a574048604b0a5d04fbcaf7f34bc291fe2a808c4b0264
 image_processing: long-edge-1600-q82
+note: |-
+  一幅约 1883 至 1884 年的彩色石印海报：《Excelsior Poster 1883 Brooklyn Bridge New York City》（Excelsior 海报），由 Forbes Co.（波士顿与纽约）印制，与 Kiralfy 兄弟的马戏演出相关；来源维基共享资源，公有领域。
+  
+  源站著录交代了媒介与来源：彩色石印海报（lithograph, color），约 53×74 厘米，1883 年由 Imre Kiralfy  copyrights，Forbes Co. 承印，出自美国国会图书馆藏（编号 POS - TH - KIR, no. 21）。Excelsior 是 Kiralfy 兄弟在纽约演出的大型奇观剧名——1883 年大桥通车之际，以「大桥」为题的演出海报把工程奇观借入娱乐市场，海报画面多围绕大桥展开。
+  
+  19 世纪末的石印海报是大众娱乐广告的载体，彩色石印让海报在街头醒目。
+  
+  看这幅海报先找大桥的形象与标题字样，再看色彩与构图——海报的信息层级：先看什么、后看什么，是设计出来的。海报的图像层级设计——先看什么、后看什么，是街头广告的关键。标题字与画面的组合，决定了海报在街头的醒目程度。
 ---
 
 ![Excelsior Poster 1883 Brooklyn Bridge New York City](https://19century.chenhua.net/photos/1880s/auto-c4d62e3c-2040cff8.jpg)
 
-约 1883–1884，New York。Forbes Co.；来源：维基共享资源，馆藏编号 File:Excelsior Poster 1883 Brooklyn Bridge New York City.jpg。
+一幅约 1883 至 1884 年的彩色石印海报：《Excelsior Poster 1883 Brooklyn Bridge New York City》（Excelsior 海报），由 Forbes Co.（波士顿与纽约）印制，与 Kiralfy 兄弟的马戏演出相关；来源维基共享资源，公有领域。
+
+源站著录交代了媒介与来源：彩色石印海报（lithograph, color），约 53×74 厘米，1883 年由 Imre Kiralfy  copyrights，Forbes Co. 承印，出自美国国会图书馆藏（编号 POS - TH - KIR, no. 21）。Excelsior 是 Kiralfy 兄弟在纽约演出的大型奇观剧名——1883 年大桥通车之际，以「大桥」为题的演出海报把工程奇观借入娱乐市场，海报画面多围绕大桥展开。
+
+19 世纪末的石印海报是大众娱乐广告的载体，彩色石印让海报在街头醒目。
+
+看这幅海报先找大桥的形象与标题字样，再看色彩与构图——海报的信息层级：先看什么、后看什么，是设计出来的。海报的图像层级设计——先看什么、后看什么，是街头广告的关键。标题字与画面的组合，决定了海报在街头的醒目程度。

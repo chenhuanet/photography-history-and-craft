@@ -59,12 +59,23 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/0/0f/Lev_Matusovsky%E2%80%99s_passe-partout_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0f/Lev_Matusovsky%E2%80%99s_passe-partout_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2013 年 7 月 11 日夜间拍摄的卡纸装裱照片，作者未著录（记录署名 na），公有领域；源站题名注明这是摄影师 Lev Matusovsky 的卡纸装裱作品（裁切版）。
+  
+  原注的读法是「职业摄影师的成品展示方式」：卡纸装裱作品——卡纸决定照片被观看的距离与姿态。卡纸窗口压住画边、留呼吸空间；卡纸的颜色、宽度、材质都在替作品说话，装裱是作品与观众的第一层对话。
+  
+  这张照片记录的是摄影师本人的装裱成品——从拍摄到装裱，作品走完最后一公里。
+  
+  看这幅装裱先量窗口：卡纸留多宽、窗口压住画边多少——观看距离与姿态，就藏在这两个尺寸里。
 ---
 
 
 ![摄影师的卡纸装裱](https://upload.wikimedia.org/wikipedia/commons/0/0f/Lev_Matusovsky%E2%80%99s_passe-partout_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2013 年 7 月 11 日夜间拍摄的卡纸装裱照片，作者未著录（记录署名 na），公有领域；源站题名注明这是摄影师 Lev Matusovsky 的卡纸装裱作品（裁切版）。
 
-2013，欧洲。na；来源：维基共享资源，馆藏编号 File:Lev Matusovsky’s passe-partout (cropped).jpg。摄影师 Lev Matusovsky 的卡纸装裱作品：职业摄影师的成品展示方式——卡纸决定照片被观看的距离与姿态。
+原注的读法是「职业摄影师的成品展示方式」：卡纸装裱作品——卡纸决定照片被观看的距离与姿态。卡纸窗口压住画边、留呼吸空间；卡纸的颜色、宽度、材质都在替作品说话，装裱是作品与观众的第一层对话。
 
-卡纸装裱（passe-partout）：窗口压住画边，纸面与作品之间留呼吸空间。卡纸决定作品的“气质”——颜色、宽度、材质都在替作品说话。职业摄影师的成品展示方式，装裱是作品与观众的第一层对话。
+这张照片记录的是摄影师本人的装裱成品——从拍摄到装裱，作品走完最后一公里。
+
+看这幅装裱先量窗口：卡纸留多宽、窗口压住画边多少——观看距离与姿态，就藏在这两个尺寸里。

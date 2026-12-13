@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:HMS_Boadicea,_under_repair_in_
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -80,8 +80,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 97e035d270bf7d8005579ff8a2df7ac733b99728d1e017e9a9827bf7408e12fc
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1875 年的影像：好望角桌湾（Table Bay）干船坞中维修中的英国战舰 HMS Boadicea。记录出自荷兰国家博物馆（编号 NG-2005-26），经维基共享资源开放，CC0 许可。
+  
+  源站著录写明：照片下方手写题记——「H.M.S. BOADICEA，16 门后装炮铁壳巡防舰，4140 吨，正在好望角桌湾干船坞维修」。Boadicea 是英国海军的巡防舰，1870 年代在好望角接受维修——桌湾是绕航航线的重要补给点，战舰在此检修是帝国海军的日常——补给、维修与换员，决定一支舰队能走多远。这类照片的价值在「工业细节」：干船坞的结构、舰体的高度与题记的规格说明，共同构成 19 世纪海军后勤的图像档案——一张照片同时记录了船、坞与文字，是海军史与摄影史的交汇点。
+  
+  看这张照片先找干船坞的结构：坞墙、闸门与舰体的关系；再读题记——16 门炮、4140 吨，数字是读一艘战舰的入口。
 ---
 
 ![HMS Boadicea, under repair in the grav](https://19century.chenhua.net/photos/1870s/auto-77deb069-97e035d2.jpg)
 
-1875，撒哈拉以南非洲。Rijksmuseum；来源：维基共享资源，馆藏编号 File:HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26.jpg。这是一张摄影影像。
+一张 1875 年的影像：好望角桌湾（Table Bay）干船坞中维修中的英国战舰 HMS Boadicea。记录出自荷兰国家博物馆（编号 NG-2005-26），经维基共享资源开放，CC0 许可。
+
+源站著录写明：照片下方手写题记——「H.M.S. BOADICEA，16 门后装炮铁壳巡防舰，4140 吨，正在好望角桌湾干船坞维修」。Boadicea 是英国海军的巡防舰，1870 年代在好望角接受维修——桌湾是绕航航线的重要补给点，战舰在此检修是帝国海军的日常——补给、维修与换员，决定一支舰队能走多远。这类照片的价值在「工业细节」：干船坞的结构、舰体的高度与题记的规格说明，共同构成 19 世纪海军后勤的图像档案——一张照片同时记录了船、坞与文字，是海军史与摄影史的交汇点。
+
+看这张照片先找干船坞的结构：坞墙、闸门与舰体的关系；再读题记——16 门炮、4140 吨，数字是读一艘战舰的入口。

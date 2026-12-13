@@ -61,12 +61,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Ambrose_Burnside.jpg/1920px-Ambrose_Burnside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/42/Ambrose_Burnside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张联邦军将领安布罗斯·伯恩赛德的湿版火棉胶肖像，摄于 1860 至 1865 年间：记录署名马修·布雷迪（Brady 工作室负责人），来源维基共享资源，公有领域。画面中伯恩赛德以标志性的阔鬓须与军装入镜——他的发型后来甚至得了一种以他命名的称呼；布雷迪工作室是内战时期美国最大的摄影机构，为大批将领留下了标准像。湿版火棉胶是 1850–1900 年代的主流工艺：从在玻璃版上浇涂火棉胶与银盐、入银槽感光，到曝光、显影，全程必须在版干涸前完成（约十分钟），所以叫「湿版」；战地摄影师甚至把暗房帐篷支在前线。玻璃干版是湿版的改进版，可预先制备保存，但早期干版仍沿用了湿版时代的影调与表面特征。
+  
+  这张肖像先看布光：单侧主光塑造面部的立体感——布雷迪工作室的标准肖像语法；再看影调层次——湿版负片的灰阶厚重而温润，是那个年代的质感签名。
 ---
 
 
 ![Burnside 将军湿版肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Ambrose_Burnside.jpg/1920px-Ambrose_Burnside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张联邦军将领安布罗斯·伯恩赛德的湿版火棉胶肖像，摄于 1860 至 1865 年间：记录署名马修·布雷迪（Brady 工作室负责人），来源维基共享资源，公有领域。画面中伯恩赛德以标志性的阔鬓须与军装入镜——他的发型后来甚至得了一种以他命名的称呼；布雷迪工作室是内战时期美国最大的摄影机构，为大批将领留下了标准像。湿版火棉胶是 1850–1900 年代的主流工艺：从在玻璃版上浇涂火棉胶与银盐、入银槽感光，到曝光、显影，全程必须在版干涸前完成（约十分钟），所以叫「湿版」；战地摄影师甚至把暗房帐篷支在前线。玻璃干版是湿版的改进版，可预先制备保存，但早期干版仍沿用了湿版时代的影调与表面特征。
 
-1860，北美。Mathew Benjamin Brady；来源：维基共享资源，馆藏编号 File:Ambrose Burnside.jpg。联邦军将领 Ambrose Burnside 的湿版火棉胶肖像，Brady 工作室 1860–1862 年间拍。湿版要求从浇版到显影全程在版干涸前完成。
-
-湿版火棉胶（wet plate collodion）：1850–1900 年代的主流工艺。从浇版、曝光到显影全程在版干涸前完成（约十分钟），所以叫“湿版”。玻璃干版是湿版的改进版，但影调与表面特征仍带湿版的痕迹——现代复刻是对那个年代质感的致敬。
+这张肖像先看布光：单侧主光塑造面部的立体感——布雷迪工作室的标准肖像语法；再看影调层次——湿版负片的灰阶厚重而温润，是那个年代的质感签名。

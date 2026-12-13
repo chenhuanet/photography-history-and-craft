@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/c/cd/Photographic_studio_setup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/cd/Photographic_studio_setup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2008 年 10 月 15 日由 Aunt Owwee 拍摄的影室布光设置照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现影室布光设置实拍：主光经深色伞以 45° 打向被摄体，辅光用柔光箱，另加轮廓光——伞作为控光修饰器的典型示例；深色伞（伞面为黑色或深色反光布）比柔光箱便宜、比裸灯柔和，是外拍影室的性价比之选，伞的便携性让它成为外景布光的第一选择。伞灯的角度决定光质：45° 主光定调、柔光箱辅光补暗、轮廓光分离——伞比柔光箱便宜，效果接近，外拍首选；布光的性价比就藏在「用便宜的附件做够用的光」里。
+  
+  伞灯先算角度：45° 是经典的主光入射角，光从侧上方向下打；再看灯与伞的相对位置——跳伞（伞面反射）与直打（伞面透射）的光质完全不同。伞灯的角度与距离决定光斑大小：离被摄体越近光越散，越远光越聚——布光的几何学就是距离与角度的算术。
 ---
 
 
 ![伞灯影室设置](https://upload.wikimedia.org/wikipedia/commons/c/cd/Photographic_studio_setup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2008 年 10 月 15 日由 Aunt Owwee 拍摄的影室布光设置照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现影室布光设置实拍：主光经深色伞以 45° 打向被摄体，辅光用柔光箱，另加轮廓光——伞作为控光修饰器的典型示例；深色伞（伞面为黑色或深色反光布）比柔光箱便宜、比裸灯柔和，是外拍影室的性价比之选，伞的便携性让它成为外景布光的第一选择。伞灯的角度决定光质：45° 主光定调、柔光箱辅光补暗、轮廓光分离——伞比柔光箱便宜，效果接近，外拍首选；布光的性价比就藏在「用便宜的附件做够用的光」里。
 
-2008，欧洲。Aunt Owwee；来源：维基共享资源，馆藏编号 File:Photographic studio setup.jpg。影室布光设置实拍：主光经深色伞以 45° 打向被摄体，辅光用柔光箱，另加轮廓光。伞作为控光修饰器的典型示例。
-
-伞灯：主光经深色伞以 45° 打向被摄体，辅光用柔光箱，另加轮廓光。伞作为控光修饰器的典型——比柔光箱便宜、比裸灯柔和，外拍影室的性价比之选。看伞灯先算角度：45° 主光定调、柔光箱辅光补暗、轮廓光分离——伞比柔光箱便宜，效果接近，外拍首选。
+伞灯先算角度：45° 是经典的主光入射角，光从侧上方向下打；再看灯与伞的相对位置——跳伞（伞面反射）与直打（伞面透射）的光质完全不同。伞灯的角度与距离决定光斑大小：离被摄体越近光越散，越远光越聚——布光的几何学就是距离与角度的算术。

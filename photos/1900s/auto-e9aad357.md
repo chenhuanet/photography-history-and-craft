@@ -16,8 +16,7 @@ medium: 纪实照片
 period: 1900s
 place: 北美
 china: false
-creator: Still Picture Records LICON, Special Media Archives Services Division (NWCS-S),
-  National Archives at College Park. [1]
+creator: U.S. National Archives
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +74,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 89e9e827df0cb22c1811aa0114a04f76df7308987d1020f12bc3d196c5011648
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1906 年的纪实照片：旧金山大地震后的街道。记录署名美国国家档案馆（Still Picture Records LICON 系列），来源维基共享资源，公有领域；源站著录注明：从联合渡轮大楼（Union Ferry Building）的塔楼望下去——Market Street 在 Sacramento Street 与 Third Street 之间，城市仍在冒烟（smoldering）。
+  
+  1906 年 4 月 18 日的地震与随后的大火摧毁了旧金山的中心区；这张照片的记录视角极具体：渡轮大楼塔楼位于 Market Street 的起点，从那里看下去，灾后街道的烟与废墟构成城市的「横截面」。联合渡轮大楼是当时旧金山的地标建筑，其塔楼是灾后少数可用的制高点之一。看这张照片先找 Market Street 的走向：街道在废墟中仍保持直线——城市骨架的韧性；再看烟柱与残墙：火灾后的痕迹比地震更彻底。
+  
+  这张照片经国家档案馆 LICON 系列编目，公有领域开放；它是理解 1906 年灾难的城市影像。
+  
+  看这张照片先找渡轮大楼塔楼的视角：高处看下去，街道的宽度与废墟的分布一目了然；再看 Market Street 两侧的残存立面——哪些建筑还在。
 ---
 
 ![Sanfranciscoearthquake1906](https://20century.chenhua.net/photos/1900s/auto-e9aad357-89e9e827.jpg)
 
-1906，北美。Still Picture Records LICON, Special Media Archives Services Division (NWCS-S), National Archives at College Park. [1]；来源：维基共享资源，馆藏编号 File:Sanfranciscoearthquake1906.jpg。这是一张摄影影像。
+一张 1906 年的纪实照片：旧金山大地震后的街道。记录署名美国国家档案馆（Still Picture Records LICON 系列），来源维基共享资源，公有领域；源站著录注明：从联合渡轮大楼（Union Ferry Building）的塔楼望下去——Market Street 在 Sacramento Street 与 Third Street 之间，城市仍在冒烟（smoldering）。
+
+1906 年 4 月 18 日的地震与随后的大火摧毁了旧金山的中心区；这张照片的记录视角极具体：渡轮大楼塔楼位于 Market Street 的起点，从那里看下去，灾后街道的烟与废墟构成城市的「横截面」。联合渡轮大楼是当时旧金山的地标建筑，其塔楼是灾后少数可用的制高点之一。看这张照片先找 Market Street 的走向：街道在废墟中仍保持直线——城市骨架的韧性；再看烟柱与残墙：火灾后的痕迹比地震更彻底。
+
+这张照片经国家档案馆 LICON 系列编目，公有领域开放；它是理解 1906 年灾难的城市影像。
+
+看这张照片先找渡轮大楼塔楼的视角：高处看下去，街道的宽度与废墟的分布一目了然；再看 Market Street 两侧的残存立面——哪些建筑还在。

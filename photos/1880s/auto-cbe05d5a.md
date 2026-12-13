@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: Paris, France
 china: false
-creator: Unknown author Unknown author
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -68,8 +68,26 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9bca85e051746da2eaded860f40587691be66ccada5f302d4fcd78fa67ce1838
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1888 年的摄影影像：埃菲尔铁塔施工工地上的 Decauville 轻便铁路，巴黎，作者不详；来源维基共享资源，公有领域。
+  
+  源站著录交代了画面主体：Decauville railway 即法国工程师 Decauville 发明的标准轨距轻便铁路系统——19 世纪后半叶广泛用于工地、种植园与临时线路，可拆卸、可快速铺设，是工程运输的利器。铁塔工地用它把锻铁构件与石料运到各施工层，这张照片记录的正是施工 logistics 的一角。
+  
+  1888 年，铁塔上部结构接近完成，工地运输的密度达到峰值。
+  
+  这类照片的价值在于：工程史不只有塔，还有为塔服务的临时基础设施。
+  
+  看这张照片先找轻便铁路的轨道与机车位置，再看它与塔身钢架的关系——工地的「血管」，就藏在这些细轨里。工地的「血管」，就藏在这些细轨里，它们是工程史的另一半。
 ---
 
 ![Decauville railway on the construction site of the Eiffel Tower](https://19century.chenhua.net/photos/1880s/auto-cbe05d5a-9bca85e0.jpg)
 
-1888，Paris, France。Unknown author Unknown author；来源：维基共享资源，馆藏编号 File:Decauville railway on the construction site of the Eiffel Tower.jpg。
+一张 1888 年的摄影影像：埃菲尔铁塔施工工地上的 Decauville 轻便铁路，巴黎，作者不详；来源维基共享资源，公有领域。
+
+源站著录交代了画面主体：Decauville railway 即法国工程师 Decauville 发明的标准轨距轻便铁路系统——19 世纪后半叶广泛用于工地、种植园与临时线路，可拆卸、可快速铺设，是工程运输的利器。铁塔工地用它把锻铁构件与石料运到各施工层，这张照片记录的正是施工 logistics 的一角。
+
+1888 年，铁塔上部结构接近完成，工地运输的密度达到峰值。
+
+这类照片的价值在于：工程史不只有塔，还有为塔服务的临时基础设施。
+
+看这张照片先找轻便铁路的轨道与机车位置，再看它与塔身钢架的关系——工地的「血管」，就藏在这些细轨里。工地的「血管」，就藏在这些细轨里，它们是工程史的另一半。

@@ -61,12 +61,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/1947-07-24a_vykort_Helsingborg_Terrassen_och_K%C3%A4rnan.jpg/1920px-1947-07-24a_vykort_Helsingborg_Terrassen_och_K%C3%A4rnan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/eb/1947-07-24a_vykort_Helsingborg_Terrassen_och_K%C3%A4rnan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1947 年 7 月邮戳的瑞典赫尔辛堡明信片照片：内容为 Terrassen 与 Kärnan 塔的街景，记录署名作者不详，来源维基共享资源，公有领域。画面呈现赫尔辛堡海滨景观——Kärnan 是中世纪塔楼，Terrassen 是海滨浴场与休闲区，明信片的正面印着城市风景，背面留给寄信人书写；明信片是 20 世纪前期最典型的民用影像载体：印好的风景加手写的几行字，从小镇寄往大城市，图与信各占一半，是最早的「大众图像通讯」。民间摄影（vernacular photography）是非艺术意图的记录——服务站旁的红杉树、明信片里的海滨浴场：这些照片没有作者署名、没有参展意图，却是时代日常最诚实的证据；明信片上的风景就是被批量生产的「民间摄影」。
+  
+  这张明信片先看票面：寄信人与收信人的字迹——邮戳与手写是明信片作为「通讯」的体温；再看街景——城市形象如何被批量印制。
 ---
 
 
 ![1947 年赫尔辛堡明信片](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/1947-07-24a_vykort_Helsingborg_Terrassen_och_K%C3%A4rnan.jpg/1920px-1947-07-24a_vykort_Helsingborg_Terrassen_och_K%C3%A4rnan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 1947 年 7 月邮戳的瑞典赫尔辛堡明信片照片：内容为 Terrassen 与 Kärnan 塔的街景，记录署名作者不详，来源维基共享资源，公有领域。画面呈现赫尔辛堡海滨景观——Kärnan 是中世纪塔楼，Terrassen 是海滨浴场与休闲区，明信片的正面印着城市风景，背面留给寄信人书写；明信片是 20 世纪前期最典型的民用影像载体：印好的风景加手写的几行字，从小镇寄往大城市，图与信各占一半，是最早的「大众图像通讯」。民间摄影（vernacular photography）是非艺术意图的记录——服务站旁的红杉树、明信片里的海滨浴场：这些照片没有作者署名、没有参展意图，却是时代日常最诚实的证据；明信片上的风景就是被批量生产的「民间摄影」。
 
-1947，欧洲。Unknown author Unknown author；来源：维基共享资源，馆藏编号 File:1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg。1947 年 7 月邮戳的瑞典赫尔辛堡明信片，Terrassen 与 Kärnan 塔街景。明信片是 20 世纪前期最典型的民用影像载体。
-
-民间摄影（vernacular photography）：非艺术意图的记录——服务站旁的红杉树、明信片里的海滨浴场。这些照片没有作者署名、没有参展意图，却是时代日常最诚实的证据。
+这张明信片先看票面：寄信人与收信人的字迹——邮戳与手写是明信片作为「通讯」的体温；再看街景——城市形象如何被批量印制。

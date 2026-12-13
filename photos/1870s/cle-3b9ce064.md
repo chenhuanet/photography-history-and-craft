@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1870s
 place: 欧洲
 china: false
-creator: Adolphe Braun (French, 1812–1877)
+creator: Adolphe Braun
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e5e76a4f52b58c5fcd1b3b0a26c2e137bcdbea2c5ef08842a59d1b189e1ce3aa
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1870 年代的照片：「Kenilworth Castle, Warwickshire, England」——英格兰沃里克郡的肯尼尔沃思城堡。记录署名 Adolphe Braun（法国，1812–1877），来源克利夫兰艺术博物馆，馆藏编号 2021.62，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+  
+  Adolphe Braun 是阿尔萨斯的摄影先驱与艺术复制大王：他组织摄影棚批量拍摄建筑、风景与艺术品，制成相册与版刻行销全欧——肯尼尔沃思城堡这类中世纪废墟，正是他「古迹摄影」目录里的标准品类。城堡遗址在维多利亚时代兼具浪漫与考据两副面孔：浪漫派看它的苍凉，考据派数它的拱与墙。当时的照片多为蛋白印相：银褐色调里，石墙的粗糙面与常春藤的暗调形成质感对照。
+  
+  看这张照片先读建筑的残存逻辑：哪些墙还立着、哪些只剩基址——古迹摄影的看点是「时间读出来的图」；再看取景的远近：Braun 一系的复制摄影偏爱正面、全景、无遮蔽的「档案式」构图。
 ---
 
 ![Kenilworth Castle, Warwickshire, England](https://19century.chenhua.net/photos/1870s/cle-3b9ce064-e5e76a4f.jpg)
 
-c. 1870s，欧洲。Adolphe Braun (French, 1812–1877)；来源：克利夫兰艺术博物馆，馆藏编号 2021.62。这是一张摄影影像。
+一张约 1870 年代的照片：「Kenilworth Castle, Warwickshire, England」——英格兰沃里克郡的肯尼尔沃思城堡。记录署名 Adolphe Braun（法国，1812–1877），来源克利夫兰艺术博物馆，馆藏编号 2021.62，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+
+Adolphe Braun 是阿尔萨斯的摄影先驱与艺术复制大王：他组织摄影棚批量拍摄建筑、风景与艺术品，制成相册与版刻行销全欧——肯尼尔沃思城堡这类中世纪废墟，正是他「古迹摄影」目录里的标准品类。城堡遗址在维多利亚时代兼具浪漫与考据两副面孔：浪漫派看它的苍凉，考据派数它的拱与墙。当时的照片多为蛋白印相：银褐色调里，石墙的粗糙面与常春藤的暗调形成质感对照。
+
+看这张照片先读建筑的残存逻辑：哪些墙还立着、哪些只剩基址——古迹摄影的看点是「时间读出来的图」；再看取景的远近：Braun 一系的复制摄影偏爱正面、全景、无遮蔽的「档案式」构图。

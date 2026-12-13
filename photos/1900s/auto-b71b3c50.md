@@ -77,8 +77,14 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 41a90f1ed7ad0b48bf5f4778590eaae801fcc1bc51770287511c58b6e91897bc
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 至 1915 年间的幻灯照片（black and white lantern slide）：刚果 Baringa 的教堂内部。记录署名作者不详，经维基共享资源开放，公有领域，编号 IMP-CSCNWW33-OS10-76。
+  
+  源站著录交代了内容：Regions Beyond Missionary Union 在 Baringa（今刚果民主共和国境内）的教堂内部——长木椅对着一个小木祭坛。幻灯照片（lantern slide）是 19 世纪末 20 世纪初的观图媒介：玻璃干版上的影像经幻灯机投射，用于布道、教育与娱乐。传教士拍摄的教堂内部影像兼具记录与宣教功能。看这张照片先注意长椅与祭坛的排布，再想幻灯的观看场景——一间暗室里，光束把远方的教堂投在墙上。Regions Beyond Missionary Union 是英国的传教士组织，其在刚果的站点的影像多经幻灯 lecture 网络流通。教堂内部的空间排布——长椅朝向小祭坛——是传教建筑的标准形制。幻灯照片的流通依靠 lecture 网络：传教士与旅行家在各地放映幻灯片，配解说词讲述远方的故事。这间教堂的内部因此曾经出现在无数间暗室里——影像的传播史比建筑本身更漫长。
 ---
 
 ![Baringa chapel interior, Congo, ca. 19](https://20century.chenhua.net/photos/1900s/auto-b71b3c50-41a90f1e.jpg)
 
-1900，撒哈拉以南非洲。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:Baringa chapel interior, Congo, ca. 1900-1915 (IMP-CSCNWW33-OS10-76).jpg。这是一张摄影影像。
+一张约 1900 至 1915 年间的幻灯照片（black and white lantern slide）：刚果 Baringa 的教堂内部。记录署名作者不详，经维基共享资源开放，公有领域，编号 IMP-CSCNWW33-OS10-76。
+
+源站著录交代了内容：Regions Beyond Missionary Union 在 Baringa（今刚果民主共和国境内）的教堂内部——长木椅对着一个小木祭坛。幻灯照片（lantern slide）是 19 世纪末 20 世纪初的观图媒介：玻璃干版上的影像经幻灯机投射，用于布道、教育与娱乐。传教士拍摄的教堂内部影像兼具记录与宣教功能。看这张照片先注意长椅与祭坛的排布，再想幻灯的观看场景——一间暗室里，光束把远方的教堂投在墙上。Regions Beyond Missionary Union 是英国的传教士组织，其在刚果的站点的影像多经幻灯 lecture 网络流通。教堂内部的空间排布——长椅朝向小祭坛——是传教建筑的标准形制。幻灯照片的流通依靠 lecture 网络：传教士与旅行家在各地放映幻灯片，配解说词讲述远方的故事。这间教堂的内部因此曾经出现在无数间暗室里——影像的传播史比建筑本身更漫长。

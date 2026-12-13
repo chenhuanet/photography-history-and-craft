@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1900s
 place: 跨地域
 china: false
-creator: Graves, C. H. (Carleton H.), d. 1943., Philadeldelphia
+creator: Graves, C. H. , d. 1943., Philadeldelphia
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -72,8 +72,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 77b13e79c78d84789906b2d17c2359f48082eb19089dcb75ba8e84fa93d4a6fa
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1900 年的立体照片：弗拉基米尔教堂（Vladimirskaya Church）。记录署名 C. H. Graves（Carleton H. Graves，卒于 1943 年），费城；来源维基共享资源，公有领域，藏于美国国会图书馆（编号 cph.3c01811）；源站著录注明这是一张立体卡照片印相。
+  
+  立体卡照片是世纪之交美国最流行的观图商品：摄影师拍摄双影照片，制版印在卡片上，经立体镜观看时融合成有深度的影像；旅行、城市与宗教建筑是立体照片的三大题材。这张弗拉基米尔教堂的立体照片由费城的 Graves 拍摄，进入国会图书馆档案。看这张照片先找双影结构：左右并置的两幅画面就是立体感的来源；再看教堂的立面与周边环境——教堂在城市中的位置关系。
+  
+  弗拉基米尔教堂的题名未指明具体城市，按记录字段收敛为「Vladimirskaya Church」，不虚构地点细节；这张照片公有领域开放。
+  
+  看这张照片先对准双影：两幅略异的画面就是立体镜时代的「3D」；再找教堂与街道的关系——宗教建筑在 1900 年城市里的中心位置。
 ---
 
 ![Vladimirskaya Church 1900](https://20century.chenhua.net/photos/1900s/auto-eb9b2d9d-77b13e79.jpg)
 
-1900，跨地域。Graves, C. H. (Carleton H.), d. 1943., Philadeldelphia；来源：维基共享资源，馆藏编号 File:Vladimirskaya Church 1900.jpg。这是一张摄影影像。
+一张 1900 年的立体照片：弗拉基米尔教堂（Vladimirskaya Church）。记录署名 C. H. Graves（Carleton H. Graves，卒于 1943 年），费城；来源维基共享资源，公有领域，藏于美国国会图书馆（编号 cph.3c01811）；源站著录注明这是一张立体卡照片印相。
+
+立体卡照片是世纪之交美国最流行的观图商品：摄影师拍摄双影照片，制版印在卡片上，经立体镜观看时融合成有深度的影像；旅行、城市与宗教建筑是立体照片的三大题材。这张弗拉基米尔教堂的立体照片由费城的 Graves 拍摄，进入国会图书馆档案。看这张照片先找双影结构：左右并置的两幅画面就是立体感的来源；再看教堂的立面与周边环境——教堂在城市中的位置关系。
+
+弗拉基米尔教堂的题名未指明具体城市，按记录字段收敛为「Vladimirskaya Church」，不虚构地点细节；这张照片公有领域开放。
+
+看这张照片先对准双影：两幅略异的画面就是立体镜时代的「3D」；再找教堂与街道的关系——宗教建筑在 1900 年城市里的中心位置。

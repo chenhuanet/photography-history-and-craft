@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1930s
 place: Boulder Canyon, USA
 china: false
-creator: National Archives, Herbert Hoover Presidential Library and Museum
+creator: U.S. National Archives
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -68,8 +68,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: de103c100cca4c833f8644fa8690592432b69f02609807f3e2e9744a48f898b8
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1935 年 5 月 27 日的纪实照片：胡佛水坝（当时称 Boulder Dam）从亚利桑那侧向下游方向眺望。影像出自美国国家档案馆（编号 31-al21-244），地点为 Boulder Canyon。记录未详署名，经维基共享资源开放，公有领域。
+  
+  画面以大坝全景为主体：坝体、峡谷与水库构成场景；国家档案馆的系列编号（31-al21）说明这是系统性的工程记录照片，日期精确到日，照片因此是施工日志的图像部分。
+  
+  1935 年胡佛水坝接近完工（1936 年落成、1935 年开始蓄水）；国家档案馆与胡佛总统图书馆的收藏记录施工全程，这批照片既是工程档案也是新政（New Deal）视觉史——大萧条时期最大公共工程的影像日志。
+  
+  1935 年水坝开始蓄水，进水塔与坝体是画面核心；国家档案馆与胡佛总统图书馆的收藏覆盖施工全程，这批照片既是工程档案也是新政视觉史，日期精确到日是其特征。看这张照片先找坝体与峡谷的关系——混凝土坝在峡谷中的尺度；一张照片里的坝，是那个年代国家能力的物证。
 ---
 
 ![Hoover Dam 1935](https://20century.chenhua.net/photos/1930s/auto-5cd23f0c-de103c10.jpg)
 
-1935-05-27，Boulder Canyon, USA。National Archives, Herbert Hoover Presidential Library and Museum；来源：维基共享资源，馆藏编号 File:Hoover Dam 1935.jpg。
+一张 1935 年 5 月 27 日的纪实照片：胡佛水坝（当时称 Boulder Dam）从亚利桑那侧向下游方向眺望。影像出自美国国家档案馆（编号 31-al21-244），地点为 Boulder Canyon。记录未详署名，经维基共享资源开放，公有领域。
+
+画面以大坝全景为主体：坝体、峡谷与水库构成场景；国家档案馆的系列编号（31-al21）说明这是系统性的工程记录照片，日期精确到日，照片因此是施工日志的图像部分。
+
+1935 年胡佛水坝接近完工（1936 年落成、1935 年开始蓄水）；国家档案馆与胡佛总统图书馆的收藏记录施工全程，这批照片既是工程档案也是新政（New Deal）视觉史——大萧条时期最大公共工程的影像日志。
+
+1935 年水坝开始蓄水，进水塔与坝体是画面核心；国家档案馆与胡佛总统图书馆的收藏覆盖施工全程，这批照片既是工程档案也是新政视觉史，日期精确到日是其特征。看这张照片先找坝体与峡谷的关系——混凝土坝在峡谷中的尺度；一张照片里的坝，是那个年代国家能力的物证。

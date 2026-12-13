@@ -77,8 +77,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 6d03d54248a7f827ca25c590bd6d045397633c71cb3a8f6d47069a1d6f47dc36
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1917 年 5 月 28 日的玻璃底片照片：瑞典印刷厂主 Gustaf Adolf Petterson（1865–1942）与妻子 Hedvig（1869–1952）在马尔默 Villa Viking 夏日花园中。记录署名摄影师 Sven Gustaf Hellström，9×12 厘米玻璃底片，经维基共享资源开放，公有领域。
+  
+  Petterson 夫妇 1904 年从斯德哥尔摩移居马尔默；1917 年五旬节后第二天，他们在乡间别墅接待聚会，Hellström 在场拍摄了这批家庭照。玻璃干板是世纪之交业余与职业摄影的通用载体，9×12 厘米的小幅面适合便携拍摄，记录了北欧中产家庭的夏日社交——一张家庭合影，就是一次被镜头保存的家族聚会。
+  
+  来源为维基共享资源，公有领域。看这张照片先注意花园背景与人物衣着：五月末的北欧光线明亮而低角度，玻璃底片的宽容度让天空容易过曝——这种『过曝的夏天』正是小底片时代的影像特征；注意夫妇俩的姿态与距离，那是那个年代夫妻肖像的惯常分寸。
 ---
 
 ![055 glass plate photograph by Sven Gus](https://20century.chenhua.net/photos/1910s/auto-c33c934c-6d03d542.jpg)
 
-1917，跨地域。Sven Gustaf Hellström；来源：维基共享资源，馆藏编号 File:055 glass plate photograph by Sven Gustaf Hellström.jpg。这是一张摄影影像。
+一张 1917 年 5 月 28 日的玻璃底片照片：瑞典印刷厂主 Gustaf Adolf Petterson（1865–1942）与妻子 Hedvig（1869–1952）在马尔默 Villa Viking 夏日花园中。记录署名摄影师 Sven Gustaf Hellström，9×12 厘米玻璃底片，经维基共享资源开放，公有领域。
+
+Petterson 夫妇 1904 年从斯德哥尔摩移居马尔默；1917 年五旬节后第二天，他们在乡间别墅接待聚会，Hellström 在场拍摄了这批家庭照。玻璃干板是世纪之交业余与职业摄影的通用载体，9×12 厘米的小幅面适合便携拍摄，记录了北欧中产家庭的夏日社交——一张家庭合影，就是一次被镜头保存的家族聚会。
+
+来源为维基共享资源，公有领域。看这张照片先注意花园背景与人物衣着：五月末的北欧光线明亮而低角度，玻璃底片的宽容度让天空容易过曝——这种『过曝的夏天』正是小底片时代的影像特征；注意夫妇俩的姿态与距离，那是那个年代夫妻肖像的惯常分寸。

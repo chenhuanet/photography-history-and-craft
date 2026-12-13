@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 跨地域
 china: false
-creator: Augustus Kelham (British, 1819–1897)
+creator: Augustus Kelham
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 6c09b6163f3e4975563eb8a0d76780d9e83b0edc1dad82036597051a60c8c086
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1865 年的照片：《切斯特的桥街》（Bridge Street, Chester）。记录署名奥古斯塔斯·凯勒姆（Augustus Kelham，1819–1897），藏克利夫兰艺术博物馆（编号 1996.246），CC0 开放。源站未附著录描述，画面以题名为准。
+  
+  凯勒姆是英国切斯特的摄影师，1850–60 年代留下了一批本地街景影像，属英国早期职业摄影的档案层。切斯特的 Bridge Street 紧邻迪河桥，中世纪「街道」（street 在英格兰常指铺砌街道）是城内要道；照片记录的是维多利亚时代的街面，而非中世纪遗迹本身。
+  
+  看这张照片先找沿街立面与招牌：1865 年的英国街景照片往往兼有店铺、住宅与行人，街道是城市生活的剖面——这类影像的价值正在于它把「街」当作记录对象，而非背景。
 ---
 
 ![Bridge Street, Chester](https://19century.chenhua.net/photos/1860s/cle-05f027bb-6c09b616.jpg)
 
-1865，跨地域。Augustus Kelham (British, 1819–1897)；来源：克利夫兰艺术博物馆，馆藏编号 1996.246。这是一张摄影影像。
+一张 1865 年的照片：《切斯特的桥街》（Bridge Street, Chester）。记录署名奥古斯塔斯·凯勒姆（Augustus Kelham，1819–1897），藏克利夫兰艺术博物馆（编号 1996.246），CC0 开放。源站未附著录描述，画面以题名为准。
+
+凯勒姆是英国切斯特的摄影师，1850–60 年代留下了一批本地街景影像，属英国早期职业摄影的档案层。切斯特的 Bridge Street 紧邻迪河桥，中世纪「街道」（street 在英格兰常指铺砌街道）是城内要道；照片记录的是维多利亚时代的街面，而非中世纪遗迹本身。
+
+看这张照片先找沿街立面与招牌：1865 年的英国街景照片往往兼有店铺、住宅与行人，街道是城市生活的剖面——这类影像的价值正在于它把「街」当作记录对象，而非背景。

@@ -18,7 +18,7 @@ medium: 航天影像
 period: 1990s
 place: 太空
 china: false
-creator: NASA Hubble Space Telescope
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -74,8 +74,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 99d496c1a846aa837bbb5087c7454668362c86dbeeccedb48e099958e9d1a17c
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 1990 年 4 月 25 日的航天影像：哈勃空间望远镜的部署过程，源站著录写明由安装在发现号载荷舱左侧容器内的 IMAX 货舱相机（ICBC）拍摄，记录署名 NASA，公有领域。
+  
+  IMAX 货舱相机是航天飞机的「官方宣传机」：大画幅、高分辨率，专为关键瞬间与影院发行设计。哈勃释放是 STS-31 的高潮，这帧影像与 8 号记录的释放瞬间出自同一套设备——同一秒被两路记录，一路进档案，一路进电影。太空任务从此有了「双重生命」：任务影像既在 NASA 图库里，也在IMAX 影院里。
+  
+  看这帧影像先找货舱边缘与望远镜的距离：相机离目标只有几米——「现场感」是设备位置给的。
 ---
 
 ![Deployment of the Hubble Space Telesco](https://20century.chenhua.net/photos/1990s/auto-9faed094-99d496c1.jpg)
 
-1990，太空。NASA Hubble Space Telescope；来源：维基共享资源，馆藏编号 File:Deployment of the Hubble Space Telescope (28248653761).jpg。这是一张航天影像。
+一帧 1990 年 4 月 25 日的航天影像：哈勃空间望远镜的部署过程，源站著录写明由安装在发现号载荷舱左侧容器内的 IMAX 货舱相机（ICBC）拍摄，记录署名 NASA，公有领域。
+
+IMAX 货舱相机是航天飞机的「官方宣传机」：大画幅、高分辨率，专为关键瞬间与影院发行设计。哈勃释放是 STS-31 的高潮，这帧影像与 8 号记录的释放瞬间出自同一套设备——同一秒被两路记录，一路进档案，一路进电影。太空任务从此有了「双重生命」：任务影像既在 NASA 图库里，也在IMAX 影院里。
+
+看这帧影像先找货舱边缘与望远镜的距离：相机离目标只有几米——「现场感」是设备位置给的。

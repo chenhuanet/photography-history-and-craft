@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 大洋洲
 china: false
-creator: Item is held by John Oxley Library, State Library of Queensland.
+creator: State Library of Queensland
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -76,8 +76,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: bcc7a1e5cd2eb3a4f20fa7439a4953d93a8f0532fd46365affedca4a4fb24c20
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：布里斯班河汉密尔顿里奇段（Hamilton Reach）一艘帆船上的船员。记录署名澳大利亚昆士兰州立图书馆（State Library of Queensland），来源维基共享资源，公有领域，藏于 John Oxley Library（编号 1 91388）；源站著录只有一句画面说明：船员在布里斯班河汉密尔顿里奇段的帆船上。
+  
+  布里斯班河是布里斯班的母亲河：帆船与驳船在世纪之交仍是河上重要的运输与休闲方式；汉密尔顿里奇是河流靠近市区的河段，两岸的码头与住宅构成城市滨水景观。看这张照片先找船与帆的配置：帆船的桅杆、帆索与船员的位置；再看河面与两岸——船只与城市的关系。
+  
+  1900 年前后的布里斯班正经历港口城市的发展期；这批照片经昆士兰州立图书馆 John Oxley Library 保存，公有领域开放。
+  
+  看这张照片先找船员的位置：船上人员的分工与姿态；再看船与河岸的关系——汉密尔顿里奇的河面宽度与两岸景观。
 ---
 
 ![StateLibQld 1 91388 Crew aboard a sail](https://20century.chenhua.net/photos/1900s/auto-fda8dfc2-bcc7a1e5.jpg)
 
-1900，大洋洲。Item is held by John Oxley Library, State Library of Queensland.；来源：维基共享资源，馆藏编号 File:StateLibQld 1 91388 Crew aboard a sailing boat on the Brisbane River at Hamilton Reach, ca. 1900.jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：布里斯班河汉密尔顿里奇段（Hamilton Reach）一艘帆船上的船员。记录署名澳大利亚昆士兰州立图书馆（State Library of Queensland），来源维基共享资源，公有领域，藏于 John Oxley Library（编号 1 91388）；源站著录只有一句画面说明：船员在布里斯班河汉密尔顿里奇段的帆船上。
+
+布里斯班河是布里斯班的母亲河：帆船与驳船在世纪之交仍是河上重要的运输与休闲方式；汉密尔顿里奇是河流靠近市区的河段，两岸的码头与住宅构成城市滨水景观。看这张照片先找船与帆的配置：帆船的桅杆、帆索与船员的位置；再看河面与两岸——船只与城市的关系。
+
+1900 年前后的布里斯班正经历港口城市的发展期；这批照片经昆士兰州立图书馆 John Oxley Library 保存，公有领域开放。
+
+看这张照片先找船员的位置：船上人员的分工与姿态；再看船与河岸的关系——汉密尔顿里奇的河面宽度与两岸景观。

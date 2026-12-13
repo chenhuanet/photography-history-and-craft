@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/8_gb_sandisk_SD_card_from_a_Nikon_coolpics_camera_during_data_transfer.jpg/1920px-8_gb_sandisk_SD_card_from_a_Nikon_coolpics_camera_during_data_transfer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/2a/8_gb_sandisk_SD_card_from_a_Nikon_coolpics_camera_during_data_transfer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2025 年 7 月 21 日中午拍摄的照片：从相机取出、正在传输数据的 SD 卡，Magpieturtle 摄，CC BY 4.0 授权；源站题名即「尼康 Coolpics 相机 8GB SanDisk SD 卡传输数据中」。
+  
+  原注的读法是「RAW 流程的第一公里」：卡没备份前别格式化，这是铁律。RAW 工作流的第一课是导入：存储卡、读卡器、电脑接口，每一环的带宽都决定效率；RAW 文件大，导入是瓶颈常客——备份完成前，卡里的帧不能删。
+  
+  看这张照片先找传输状态：卡还在机器里、数据正在走——RAW 工作流的第一公里就是导入，备份完成前，卡里的帧一帧都不能删；这张记录里的 8GB SD 卡，正是「第一公里」的实物——导入的带宽与备份的纪律，决定 RAW 流程的起点是否干净。
 ---
 
 
 ![数据传输中的 SD 卡](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/8_gb_sandisk_SD_card_from_a_Nikon_coolpics_camera_during_data_transfer.jpg/1920px-8_gb_sandisk_SD_card_from_a_Nikon_coolpics_camera_during_data_transfer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2025 年 7 月 21 日中午拍摄的照片：从相机取出、正在传输数据的 SD 卡，Magpieturtle 摄，CC BY 4.0 授权；源站题名即「尼康 Coolpics 相机 8GB SanDisk SD 卡传输数据中」。
 
-2025，北美。Magpieturtle；来源：维基共享资源，馆藏编号 File:8 gb sandisk SD card from a Nikon coolpics camera during data transfer.jpg。从相机取出、正在传输数据的 SD 卡：RAW 流程的第一公里——卡没备份前别格式化，这是铁律。
+原注的读法是「RAW 流程的第一公里」：卡没备份前别格式化，这是铁律。RAW 工作流的第一课是导入：存储卡、读卡器、电脑接口，每一环的带宽都决定效率；RAW 文件大，导入是瓶颈常客——备份完成前，卡里的帧不能删。
 
-RAW 工作流的第一课是导入：存储卡、读卡器、电脑接口，每一环的带宽都决定效率。RAW 文件大，导入是瓶颈常客——备份完成前，卡里的帧不能删。看导入先查带宽：读卡器、接口、硬盘，每一环都决定 RAW 入库速度——备份完成前，卡里的帧一帧都不能删。
+看这张照片先找传输状态：卡还在机器里、数据正在走——RAW 工作流的第一公里就是导入，备份完成前，卡里的帧一帧都不能删；这张记录里的 8GB SD 卡，正是「第一公里」的实物——导入的带宽与备份的纪律，决定 RAW 流程的起点是否干净。

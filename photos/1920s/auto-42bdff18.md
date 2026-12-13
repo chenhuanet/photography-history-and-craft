@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1920s
 place: 跨地域
 china: false
-creator: Agence de presse Meurisse. Agence photographique (commanditaire)
+creator: Agence de presse Meurisse
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -76,8 +76,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: bef19a880aae2169083b2d84a3a6bfb4a32a0c5536885514e02373cbd5011f7d
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1921 年 1 月 27 日的新闻照片：法国布尔歇（Le Bourget）的降落伞试验——Carmen Soler 女士与降落伞发明者 Orlée 上尉。记录署名 Meurisse 新闻社，藏法国国家图书馆（编号 Meurisse, 86420），公有领域。
+  
+  1920 年代，降落伞从军事装备转向民用与表演用途；布尔歇是法国航空活动中心，这张照片记录了 Soler 女士与发明者的试验场景——女性在早期航空史中常以表演者与试验参与者身份出现，这张照片正是其中的一个案例：航空的早期历史，也是性别突破的历史。
+  
+  来源为法国国家图书馆 Meurisse 影像档案，公有领域。看这张照片先注意试验装备与人物姿态：降落伞的折叠状态与两人的位置关系，说明这是试验前后的准备场景——照片记录的是一次技术验证，也是一次公开表演；注意地面设备与人群，那是试验的公共性。
 ---
 
 ![Le Bourget - expérience de parachute -](https://20century.chenhua.net/photos/1920s/auto-42bdff18-bef19a88.jpg)
 
-1921，跨地域。Agence de presse Meurisse. Agence photographique (commanditaire)；来源：维基共享资源，馆藏编号 File:Le Bourget - expérience de parachute - Mme Carmen Soler et le capitaine Orrlees, inventeur du parachute - btv1b9038118n.jpg。这是一张摄影影像。
+一张 1921 年 1 月 27 日的新闻照片：法国布尔歇（Le Bourget）的降落伞试验——Carmen Soler 女士与降落伞发明者 Orlée 上尉。记录署名 Meurisse 新闻社，藏法国国家图书馆（编号 Meurisse, 86420），公有领域。
+
+1920 年代，降落伞从军事装备转向民用与表演用途；布尔歇是法国航空活动中心，这张照片记录了 Soler 女士与发明者的试验场景——女性在早期航空史中常以表演者与试验参与者身份出现，这张照片正是其中的一个案例：航空的早期历史，也是性别突破的历史。
+
+来源为法国国家图书馆 Meurisse 影像档案，公有领域。看这张照片先注意试验装备与人物姿态：降落伞的折叠状态与两人的位置关系，说明这是试验前后的准备场景——照片记录的是一次技术验证，也是一次公开表演；注意地面设备与人群，那是试验的公共性。

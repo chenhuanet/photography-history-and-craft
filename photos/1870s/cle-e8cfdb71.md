@@ -16,7 +16,7 @@ medium: 蛋白印相
 period: 1870s
 place: 跨地域
 china: false
-creator: John Burke (Irish, 1845–1915)
+creator: John Burke
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,26 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 4a1de3e6002341b45c979c5727b14fb605a01a2715fc0a0ca92d97ed9a364baf
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1878 至 1880 年的蛋白印相照片，题名《The 44th Hill, Looking Towards Jugdalluck》（第 44 岗 hill，望向贾格达勒克方向），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.qq），CC0 1.0 开放。
+  
+  源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，这批照片属于他在第二次英阿战争期间随英军拍摄的西北边境记录；题名中的「The 44th」提示编号或方位——英军行军记录常以岗地编号标识阵地，Jugdalluck 为地名音译。这张照片记录的正是从一处高地望向另一处山头的视野。
+  
+  蛋白印相是当时随军记录的主流工艺，这类视角照片常与军事报告互相印证。
+  
+  其价值在于：行军路线与地形关系被连续的图像记录下来。
+  
+  看这张照片先找远近山脊的层次与道路痕迹，再对照题名的方位——随军照片的编号系统，本身就是一份可视化的行军地图。
 ---
 
 ![The 44th Hill, Looking Towards Jugdalluck](https://19century.chenhua.net/photos/1870s/cle-e8cfdb71-4a1de3e6.jpg)
 
-1878–80，跨地域。John Burke (Irish, 1845–1915)；来源：克利夫兰艺术博物馆，馆藏编号 2024.6.qq。这是一张蛋白印相照片。
+一张 1878 至 1880 年的蛋白印相照片，题名《The 44th Hill, Looking Towards Jugdalluck》（第 44 岗 hill，望向贾格达勒克方向），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.qq），CC0 1.0 开放。
+
+源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，这批照片属于他在第二次英阿战争期间随英军拍摄的西北边境记录；题名中的「The 44th」提示编号或方位——英军行军记录常以岗地编号标识阵地，Jugdalluck 为地名音译。这张照片记录的正是从一处高地望向另一处山头的视野。
+
+蛋白印相是当时随军记录的主流工艺，这类视角照片常与军事报告互相印证。
+
+其价值在于：行军路线与地形关系被连续的图像记录下来。
+
+看这张照片先找远近山脊的层次与道路痕迹，再对照题名的方位——随军照片的编号系统，本身就是一份可视化的行军地图。

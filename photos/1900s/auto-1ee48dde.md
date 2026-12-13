@@ -75,8 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 05a2144d42d67f23aa68a9064fc4bd34c017ab1e291415761fec6249c68a696a
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1908 年 11 月 10 日拍摄的纪实照片：北卡罗来纳州切里维尔（Cherryville）维维安棉纺厂（Vivian Cotton Mills）里一名细纱工（spinner），底特律出版公司系档案，存于美国国家档案馆，编号 NARA 523111。记录署名刘易斯·海因（Lewis Hine）——美国儿童劳动运动的影像旗手，经维基共享资源开放，公有领域。
+  
+  源站著录保留了 accompanying 的文字：「她已经干了两年。十年之后她的美貌会在哪里？」——海因为美国全国儿童劳动委员会拍摄工厂里的童工，让镜头替沉默的工人发问。世纪之交的南方棉纺厂大量雇用少年男女工，长时stands在机器旁是常态；海因的影像直接推动了相关立法。这张照片因此属于「证据摄影」：画面是手段，改变是目的。
+  
+  看这张照片先看人物的年纪与工位——纺机前的站姿、手上的活；再想标题那句反问：摄影在当时不是审美，是证词。
 ---
 
 ![Spinner in Vivian Cotton Mills. Been a](https://20century.chenhua.net/photos/1900s/auto-1ee48dde-05a2144d.jpg)
 
-1908，跨地域。Lewis Hine；来源：维基共享资源，馆藏编号 File:Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^ Cherryville, N.C. - NARA - 523111.jpg。这是一张摄影影像。
+一张 1908 年 11 月 10 日拍摄的纪实照片：北卡罗来纳州切里维尔（Cherryville）维维安棉纺厂（Vivian Cotton Mills）里一名细纱工（spinner），底特律出版公司系档案，存于美国国家档案馆，编号 NARA 523111。记录署名刘易斯·海因（Lewis Hine）——美国儿童劳动运动的影像旗手，经维基共享资源开放，公有领域。
+
+源站著录保留了 accompanying 的文字：「她已经干了两年。十年之后她的美貌会在哪里？」——海因为美国全国儿童劳动委员会拍摄工厂里的童工，让镜头替沉默的工人发问。世纪之交的南方棉纺厂大量雇用少年男女工，长时stands在机器旁是常态；海因的影像直接推动了相关立法。这张照片因此属于「证据摄影」：画面是手段，改变是目的。
+
+看这张照片先看人物的年纪与工位——纺机前的站姿、手上的活；再想标题那句反问：摄影在当时不是审美，是证词。

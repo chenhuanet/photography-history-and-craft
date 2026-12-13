@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 跨地域
 china: false
-creator: Oliver H. Willard (American, 1828–1875)
+creator: Oliver H. Willard
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: b03d309a19f382185f0a402bab25b759511ed1f1dbd51d12046472ce22946c1e
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1857 年的照片：题名「着运动装的青年」（Young Man in Athletic Outfit），画面主体是一位穿运动服饰的年轻人。记录署名奥利弗·H. 威拉德（Oliver H. Willard，1828–1875），纽约摄影师，现藏克利夫兰艺术博物馆，编号 2003.304，CC0 开放；源站未附著录。
+  
+  1850 年代的美国，「运动装」本身是新事物：体操、步行与球类运动在维多利亚时代中期被重新发明为中产阶级的健身方式，专用服装随之出现。肖像摄影恰好为这种新身份提供了存档——一套衣服进入照片，等于宣告穿它的人属于哪种生活。威拉德的影室在纽约营业多年，客户覆盖市民阶层。此类照片多为湿版底片经蛋白印相，衣料的织物纹理在侧光下依稀可辨。
+  
+  看这张照片先看衣褶与姿态：服装的剪裁如何被镜头记录，以及摄影师如何用一个姿势定义「运动的人」——姿势本身就是时代观念。
 ---
 
 ![Young Man in Athletic Outfit](https://19century.chenhua.net/photos/1850s/cle-6cd2a886-b03d309a.jpg)
 
-c.1857，跨地域。Oliver H. Willard (American, 1828–1875)；来源：克利夫兰艺术博物馆，馆藏编号 2003.304。这是一张摄影影像。
+一张约 1857 年的照片：题名「着运动装的青年」（Young Man in Athletic Outfit），画面主体是一位穿运动服饰的年轻人。记录署名奥利弗·H. 威拉德（Oliver H. Willard，1828–1875），纽约摄影师，现藏克利夫兰艺术博物馆，编号 2003.304，CC0 开放；源站未附著录。
+
+1850 年代的美国，「运动装」本身是新事物：体操、步行与球类运动在维多利亚时代中期被重新发明为中产阶级的健身方式，专用服装随之出现。肖像摄影恰好为这种新身份提供了存档——一套衣服进入照片，等于宣告穿它的人属于哪种生活。威拉德的影室在纽约营业多年，客户覆盖市民阶层。此类照片多为湿版底片经蛋白印相，衣料的织物纹理在侧光下依稀可辨。
+
+看这张照片先看衣褶与姿态：服装的剪裁如何被镜头记录，以及摄影师如何用一个姿势定义「运动的人」——姿势本身就是时代观念。

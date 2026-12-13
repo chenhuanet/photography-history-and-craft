@@ -78,8 +78,22 @@ image_original_sha256: 956a762e51851e5834adc0bab2c079abd35c856929e096faa4fb99e78
 image_processing: long-edge-1600-q82
 title_original: 'White Angel Breadline, San Francisco, '
 title_note: 按源站描述补全题名
+note: |-
+  一张 1932 年的纪实照片：旧金山「白衣天使」施粥队列（White Angel Breadline），未裁剪版本。摄影出自 Dorothea Lange；源站著录：Lois Jordan，人称「白衣天使」的富有寡妇设立施粥站，三年间喂养超过一百万饥饿男子；此版为未裁剪版（Version not cropped）。影像经现代艺术博物馆等机构收藏流通。经维基共享资源开放，公有领域。
+  
+  画面以施粥队列为主体：队伍、面孔与施粥站环境构成场景；未裁剪版保留了原始画幅的完整信息，与裁剪版（auto-66e78ded）互为版本——两版的构图差异本身就是阅读材料。
+  
+  1932 年旧金山的施粥站是大萧条城市贫困的标志；Dorothea Lange 的这张照片以队列记录救济场景，未裁剪版更完整地保存了画面语境；版本对照是理解摄影编辑的练习。
+  
+  看这张照片先比较裁剪与未裁剪版的差异——画幅如何改变叙事；一张照片的两个版本，是摄影编辑史的微型案例。
 ---
 
 ![White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4](https://20century.chenhua.net/photos/1930s/auto-8af63f17-956a762e.jpg)
 
-1932，北美。Dorothea Lange；来源：维基共享资源，馆藏编号 File:White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 4.jpg。这是一张摄影影像。
+一张 1932 年的纪实照片：旧金山「白衣天使」施粥队列（White Angel Breadline），未裁剪版本。摄影出自 Dorothea Lange；源站著录：Lois Jordan，人称「白衣天使」的富有寡妇设立施粥站，三年间喂养超过一百万饥饿男子；此版为未裁剪版（Version not cropped）。影像经现代艺术博物馆等机构收藏流通。经维基共享资源开放，公有领域。
+
+画面以施粥队列为主体：队伍、面孔与施粥站环境构成场景；未裁剪版保留了原始画幅的完整信息，与裁剪版（auto-66e78ded）互为版本——两版的构图差异本身就是阅读材料。
+
+1932 年旧金山的施粥站是大萧条城市贫困的标志；Dorothea Lange 的这张照片以队列记录救济场景，未裁剪版更完整地保存了画面语境；版本对照是理解摄影编辑的练习。
+
+看这张照片先比较裁剪与未裁剪版的差异——画幅如何改变叙事；一张照片的两个版本，是摄影编辑史的微型案例。

@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2024_X-Rite_ColorChecker_Passport_Photo_2_%281%29.jpg/1920px-2024_X-Rite_ColorChecker_Passport_Photo_2_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b9/2024_X-Rite_ColorChecker_Passport_Photo_2_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2024 年 11 月 8 日傍晚拍摄的色卡照片：2024 款 X-Rite ColorChecker Passport Photo 2，Jacek Halicki 摄，CC BY-SA 4.0 授权；源站题名即「2024 X-Rite ColorChecker Passport Photo 2」。
+  
+  原注的读法是「色彩还原的物理基准」：24 个标准色块加灰阶，校色与白平衡修正的物理基准。ColorChecker 色卡是色彩还原的物理基准：二十四块标准色块覆盖常见肤色与材质，拍一张、在软件里取样，白平衡与色彩曲线就有了锚点。没有基准的「准确」只是感觉，有了基准的偏差才能被量化修正。
+  
+  看这张色卡先找灰阶：从白到黑的中性过渡是基准中的基准——标准色块定肤色，灰阶定中性，两者合起来才是完整的校准参照；Passport 2 的便携折页设计，正是为了让摄影师把它带进每一个现场。
 ---
 
 
 ![ColorChecker Passport 2 色卡](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2024_X-Rite_ColorChecker_Passport_Photo_2_%281%29.jpg/1920px-2024_X-Rite_ColorChecker_Passport_Photo_2_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2024 年 11 月 8 日傍晚拍摄的色卡照片：2024 款 X-Rite ColorChecker Passport Photo 2，Jacek Halicki 摄，CC BY-SA 4.0 授权；源站题名即「2024 X-Rite ColorChecker Passport Photo 2」。
 
-2024，跨地域。Jacek Halicki；来源：维基共享资源，馆藏编号 File:2024 X-Rite ColorChecker Passport Photo 2 (1).jpg。2024 款 X-Rite ColorChecker Passport Photo 2：24 个标准色块加灰阶，校色与白平衡修正的物理基准。
+原注的读法是「色彩还原的物理基准」：24 个标准色块加灰阶，校色与白平衡修正的物理基准。ColorChecker 色卡是色彩还原的物理基准：二十四块标准色块覆盖常见肤色与材质，拍一张、在软件里取样，白平衡与色彩曲线就有了锚点。没有基准的「准确」只是感觉，有了基准的偏差才能被量化修正。
 
-ColorChecker 色卡是色彩还原的物理基准：二十四块标准色块覆盖常见肤色与材质，拍一张、在软件里取样，白平衡与色彩曲线就有了锚点。没有基准的“准确”只是感觉，有了基准的偏差才能被量化修正。
+看这张色卡先找灰阶：从白到黑的中性过渡是基准中的基准——标准色块定肤色，灰阶定中性，两者合起来才是完整的校准参照；Passport 2 的便携折页设计，正是为了让摄影师把它带进每一个现场。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 跨地域
 china: false
-creator: Raja Deen Dayal (Indian, 1844–1905)
+creator: Raja Deen Dayal
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 8a3a55a70c19f2b17898075e94046280635aebc7faa2feae608576b0139e34ac
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1882 至 87 年拍于南亚的照片：「贝沃德上尉的骆驼」（Captain Bailward’s camel），为达亚尔 album 册页中的一幅，以背面（verso, left）编号 2023.121.13.2 存藏。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，以 CC0 开放；源站未附著录，画面内容以题名为据。
+  
+  19 世纪英属印度的军队与公务体系里，骆驼是印度西北部与拉贾斯坦干旱地带的运输主力：驼队驮粮、驮炮、驮邮包，军官出行亦乘驼。贝沃德上尉的这峰骆驼被达亚尔收进册页，与占西的象队、牛车并列——英印后勤的三种主力在同一册中集齐，等于一份图像化的军需清单。编号标「背面左侧」提示它出自册页 verso 的左位，同纸他处或有其他影像，正反并观才能读全。
+  
+  看这张照片先看驼具：鞍鞯、笼头与驮架的形制能判断它属军用还是私乘；再看背景的地貌与植被——骆驼出现的环境，往往就是这帧影像的地理注脚。
 ---
 
 ![Captain Bailward's camel (verso, left)](https://19century.chenhua.net/photos/1880s/cle-fe3cc72e-8a3a55a7.jpg)
 
-c. 1882–87，跨地域。Raja Deen Dayal (Indian, 1844–1905)；来源：克利夫兰艺术博物馆，馆藏编号 2023.121.13.2。这是一张摄影影像。
+一张约 1882 至 87 年拍于南亚的照片：「贝沃德上尉的骆驼」（Captain Bailward’s camel），为达亚尔 album 册页中的一幅，以背面（verso, left）编号 2023.121.13.2 存藏。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，以 CC0 开放；源站未附著录，画面内容以题名为据。
+
+19 世纪英属印度的军队与公务体系里，骆驼是印度西北部与拉贾斯坦干旱地带的运输主力：驼队驮粮、驮炮、驮邮包，军官出行亦乘驼。贝沃德上尉的这峰骆驼被达亚尔收进册页，与占西的象队、牛车并列——英印后勤的三种主力在同一册中集齐，等于一份图像化的军需清单。编号标「背面左侧」提示它出自册页 verso 的左位，同纸他处或有其他影像，正反并观才能读全。
+
+看这张照片先看驼具：鞍鞯、笼头与驮架的形制能判断它属军用还是私乘；再看背景的地貌与植被——骆驼出现的环境，往往就是这帧影像的地理注脚。

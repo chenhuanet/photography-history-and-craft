@@ -74,8 +74,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 436571e8c5594fe4570177bd88252fe782f25d73ceebc773186185f2944779b4
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的黑白纪实照片：美国海军马雷岛造船厂（Mare Island Naval Shipyard）全景，位于加利福尼亚州索拉诺县 Vallejo 市，作者不详，出自美国历史建筑调查／历史工程记录（HAER）档案，公有领域。源站著录写明：画面中央可见前风帆战列舰 USS Independence，该舰 1857 至 1914 年间在马雷岛作为接收舰（receiving ship）使用。
+  
+  马雷岛造船厂是西海岸历史最悠久的海军船厂，1854 年建立；世纪之交正值帆船向蒸汽铁甲舰过渡的末期，独立号（USS Independence）作为接收舰的角色本身就是海军人事制度的活档案——水兵在此登记、报到、等候分配。HAER 档案以测绘式记录美国工程遗产著称。照片经维基共享资源开放，公有领域。
+  
+  看这张照片先找中央的独立号：一艘退役风帆战列舰在海军船厂里停了几十年——它的存在本身就是海军史的一个层位。
 ---
 
 ![Mare Island Naval Shipyard around 1900](https://20century.chenhua.net/photos/1900s/auto-6b2b46a0-436571e8.jpg)
 
-1900，跨地域。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:Mare Island Naval Shipyard around 1900.jpg。这是一张摄影影像。
+一张约 1900 年的黑白纪实照片：美国海军马雷岛造船厂（Mare Island Naval Shipyard）全景，位于加利福尼亚州索拉诺县 Vallejo 市，作者不详，出自美国历史建筑调查／历史工程记录（HAER）档案，公有领域。源站著录写明：画面中央可见前风帆战列舰 USS Independence，该舰 1857 至 1914 年间在马雷岛作为接收舰（receiving ship）使用。
+
+马雷岛造船厂是西海岸历史最悠久的海军船厂，1854 年建立；世纪之交正值帆船向蒸汽铁甲舰过渡的末期，独立号（USS Independence）作为接收舰的角色本身就是海军人事制度的活档案——水兵在此登记、报到、等候分配。HAER 档案以测绘式记录美国工程遗产著称。照片经维基共享资源开放，公有领域。
+
+看这张照片先找中央的独立号：一艘退役风帆战列舰在海军船厂里停了几十年——它的存在本身就是海军史的一个层位。

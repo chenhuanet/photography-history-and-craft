@@ -16,7 +16,7 @@ medium: 蛋白印相
 period: 1860s
 place: 跨地域
 china: false
-creator: André Adolphe-Eugène Disdéri (French, 1819–1889)
+creator: André Adolphe-Eugène Disdéri
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: f24b8aef2a29d538bfe90ecb5477ae912aab3ebef4d5e5ed809a70aee7dcedc4
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1866 年的蛋白印相照片：拿破仑三世的宫廷群像马赛克（拼版）作品。记录署名法国摄影家 André Adolphe-Eugène Disdéri（1819–1889），现藏克利夫兰艺术博物馆（编号 2019.69），以 CC0 开放。
+  
+  Disdéri 是「名片照」的发明者：多镜头相机一次底片拍出八张同一人像，让肖像第一次大规模进入中产家庭；他也以宫廷委托著称。这件作品题为「马赛克」，应是把多帧影像拼排成一个整体画面的做法——单个宫廷人物各成一格，合起来构成一幅群像。蛋白印相是 1850 至 80 年代的主流工艺：影像由蛋清与盐制成，影调细腻而偏暖，是那个年代相册与挂图的标准质地；拼版加印相，正是把「拍得到」变成「看得起」的两种技术叠在一起。
+  
+  看这张照片先数格子里的人数与排列方式，再看每一格的边框——拼版照的「整体」是排版出来的，单格的质感才是摄影本身。
 ---
 
 ![Mosaique: The Imperial Court of Napoleon III](https://19century.chenhua.net/photos/1860s/cle-cdf6856d-f24b8aef.jpg)
 
-c. 1866，跨地域。André Adolphe-Eugène Disdéri (French, 1819–1889)；来源：克利夫兰艺术博物馆，馆藏编号 2019.69。这是一张蛋白印相照片。
+一张约 1866 年的蛋白印相照片：拿破仑三世的宫廷群像马赛克（拼版）作品。记录署名法国摄影家 André Adolphe-Eugène Disdéri（1819–1889），现藏克利夫兰艺术博物馆（编号 2019.69），以 CC0 开放。
+
+Disdéri 是「名片照」的发明者：多镜头相机一次底片拍出八张同一人像，让肖像第一次大规模进入中产家庭；他也以宫廷委托著称。这件作品题为「马赛克」，应是把多帧影像拼排成一个整体画面的做法——单个宫廷人物各成一格，合起来构成一幅群像。蛋白印相是 1850 至 80 年代的主流工艺：影像由蛋清与盐制成，影调细腻而偏暖，是那个年代相册与挂图的标准质地；拼版加印相，正是把「拍得到」变成「看得起」的两种技术叠在一起。
+
+看这张照片先数格子里的人数与排列方式，再看每一格的边框——拼版照的「整体」是排版出来的，单格的质感才是摄影本身。

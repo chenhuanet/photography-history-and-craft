@@ -17,7 +17,7 @@ medium: 纪实照片
 period: 1900s
 place: 北美
 china: false
-creator: Pierce, C.C. (Charles C.), 1861-1946
+creator: Pierce, C.C. , 1861-1946
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -81,8 +81,14 @@ image_original_sha256: dad8adfb73920cd36177036bbfe9851cb62cf397fb398ae327c926df5
 image_processing: long-edge-1600-q82
 title_original: 'Group of Hopi Indian children playing '
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1900 年的纪实照片：亚利桑那州 Oraibi 霍皮族（Hopi）儿童在一大片雨积水洼里玩耍。记录署名 C.C. Pierce（1861–1946），来源维基共享资源，公有领域，编号 CHS-3707。
+  
+  源站著录交代了画面：约十一个霍皮儿童在雨后的水洼里玩水，前景的房屋屋顶上晾着几件衣物。西南原住民社区的儿童影像是这一时期纪实摄影的常见题材：记录者关注的不是仪式而是日常——雨后、水洼、玩耍，这些细节让照片有了生活的温度。看这张照片先注意孩子们的动作与表情，再找屋顶与房屋的细节——霍皮族 adobe 建筑的形制在画面边缘若隐若现。Pierce 的照片在世纪之交记录了美国西南的原住民社区生活，其影像后被大量用于教育与展览。水洼里的玩耍是跨越文化的童年，这类照片让霍皮社区的日常有了百年前的底片。
 ---
 
 ![Group of Hopi Indian children playing in a huge puddle of rainwater, Oraibi, Arizona, ca.1900 (CHS-3707)](https://20century.chenhua.net/photos/1900s/auto-a9c6f6b7-dad8adfb.jpg)
 
-1900，北美。Pierce, C.C. (Charles C.), 1861-1946；来源：维基共享资源，馆藏编号 File:Group of Hopi Indian children playing in a huge puddle of rainwater, Oraibi, Arizona, ca.1900 (CHS-3707).jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：亚利桑那州 Oraibi 霍皮族（Hopi）儿童在一大片雨积水洼里玩耍。记录署名 C.C. Pierce（1861–1946），来源维基共享资源，公有领域，编号 CHS-3707。
+
+源站著录交代了画面：约十一个霍皮儿童在雨后的水洼里玩水，前景的房屋屋顶上晾着几件衣物。西南原住民社区的儿童影像是这一时期纪实摄影的常见题材：记录者关注的不是仪式而是日常——雨后、水洼、玩耍，这些细节让照片有了生活的温度。看这张照片先注意孩子们的动作与表情，再找屋顶与房屋的细节——霍皮族 adobe 建筑的形制在画面边缘若隐若现。Pierce 的照片在世纪之交记录了美国西南的原住民社区生活，其影像后被大量用于教育与展览。水洼里的玩耍是跨越文化的童年，这类照片让霍皮社区的日常有了百年前的底片。

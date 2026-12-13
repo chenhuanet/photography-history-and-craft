@@ -59,12 +59,27 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/1/11/Vertical_lines_%2813921845034%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/11/Vertical_lines_%2813921845034%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2014 年 3 月 1 日拍摄于纽约的几何题材照片，作者为来自纽约的 Bosc d’Anjou，CC BY 2.0 授权；源站著录的题名就叫《垂直线》——这张照片本身就是命题作文。
+  
+  原注把它定位为「建筑几何的第一课」：线条向哪边倾斜，透视就往哪边倒。柱廊的垂直线是建筑照片的命脉——机位一旦上仰或下俯，竖线就会朝画面顶部或底部收敛，移轴或后期矫正，本质都是把垂直线还给眼睛。
+  
+  这类照片的价值不在「拍到了什么建筑」，而在把透视规律可视化：同一栋楼，仰拍与平拍的竖线走向完全不同，看照片就是看几何关系。原注称它是「建筑几何的第一课」——第一课教的不是构图，而是透视的因果：倾斜不是缺陷，是相机姿态的记录。
+  
+  纽约的街景提供了最密集的垂直线素材，随手一拍就是透视练习。
+  
+  看这张照片先找竖线的收敛方向，再对照画面里的水平参照物——先查垂直线，是读这类照片唯一正确的入口。
 ---
 
 
 ![垂直线](https://upload.wikimedia.org/wikipedia/commons/1/11/Vertical_lines_%2813921845034%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2014 年 3 月 1 日拍摄于纽约的几何题材照片，作者为来自纽约的 Bosc d’Anjou，CC BY 2.0 授权；源站著录的题名就叫《垂直线》——这张照片本身就是命题作文。
 
-2014，跨地域。Bosc d'Anjou from New York, NY, USA；来源：维基共享资源，馆藏编号 File:Vertical lines (13921845034).jpg。一幅关于垂直线的照片：线条向哪边倾斜，透视就往哪边倒——建筑几何的第一课。
+原注把它定位为「建筑几何的第一课」：线条向哪边倾斜，透视就往哪边倒。柱廊的垂直线是建筑照片的命脉——机位一旦上仰或下俯，竖线就会朝画面顶部或底部收敛，移轴或后期矫正，本质都是把垂直线还给眼睛。
 
-建筑透视练习：柱廊的垂直线是建筑照片的命脉——线条向哪边倾斜，透视就向哪边歪。移轴或后期矫正，本质都是把垂直线还给眼睛。看建筑照片先查垂直线：柱廊歪向一边，透视就错了——眼睛默认垂直线是垂直的，画面替它歪了就会被察觉。
+这类照片的价值不在「拍到了什么建筑」，而在把透视规律可视化：同一栋楼，仰拍与平拍的竖线走向完全不同，看照片就是看几何关系。原注称它是「建筑几何的第一课」——第一课教的不是构图，而是透视的因果：倾斜不是缺陷，是相机姿态的记录。
+
+纽约的街景提供了最密集的垂直线素材，随手一拍就是透视练习。
+
+看这张照片先找竖线的收敛方向，再对照画面里的水平参照物——先查垂直线，是读这类照片唯一正确的入口。

@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/a/a6/Storyboard_-_Iv%C3%A1n_L%C3%B3pez_Fuente.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a6/Storyboard_-_Iv%C3%A1n_L%C3%B3pez_Fuente.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2021 年 12 月 10 日拍摄的手绘故事板照片，Iván López Fuente 摄，CC BY-SA 4.0 授权；源站题名即「故事板——Iván López Fuente」。
+  
+  原注的读法是「拍摄清单的视觉版」：一格一格把镜头预先画出来——现场按优先级执行。拍摄清单是画面的优先级表：手绘故事板一格一格把镜头预先画出来，现场按优先级执行；清单不是限制创意，是把创意提前排好序——现场 improvisation 的空间留给真正的意外。
+  
+  看这张故事板先排优先级：哪一格必拍、哪一格可弃——一格一格画出来的，就是现场执行的顺序表；清单把创意排好序，意外才有空间；手绘故事板的每一格都是现场执行的脚本，优先级排好之后，摄影师才有余地把注意力留给真正的现场。
 ---
 
 
 ![手绘故事板](https://upload.wikimedia.org/wikipedia/commons/a/a6/Storyboard_-_Iv%C3%A1n_L%C3%B3pez_Fuente.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2021 年 12 月 10 日拍摄的手绘故事板照片，Iván López Fuente 摄，CC BY-SA 4.0 授权；源站题名即「故事板——Iván López Fuente」。
 
-2021，欧洲。Iván López Fuente；来源：维基共享资源，馆藏编号 File:Storyboard - Iván López Fuente.jpg。手绘故事板教学图：一格一格把镜头预先画出来——拍摄清单的视觉版，现场按优先级执行。
+原注的读法是「拍摄清单的视觉版」：一格一格把镜头预先画出来——现场按优先级执行。拍摄清单是画面的优先级表：手绘故事板一格一格把镜头预先画出来，现场按优先级执行；清单不是限制创意，是把创意提前排好序——现场 improvisation 的空间留给真正的意外。
 
-拍摄清单是画面的优先级表：手绘故事板一格一格把镜头预先画出来，现场按优先级执行。清单不是限制创意，是把创意提前排好序——现场 improvisation 的空间留给真正的意外。
+看这张故事板先排优先级：哪一格必拍、哪一格可弃——一格一格画出来的，就是现场执行的顺序表；清单把创意排好序，意外才有空间；手绘故事板的每一格都是现场执行的脚本，优先级排好之后，摄影师才有余地把注意力留给真正的现场。

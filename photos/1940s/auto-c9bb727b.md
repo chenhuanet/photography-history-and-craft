@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1940s
 place: 欧洲
 china: false
-creator: No 5 Army Film & Photographic Unit, Mapham J (Sgt)
+creator: No 5 Army Film & Photographic Unit, Mapham J
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -81,8 +81,18 @@ image_repo: 20century
 image_original_sha256: 307487609dc24c0ed4852f91c01e872fdddf88d22588aab50943ef34c39d2d34
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
+note: |-
+  一张 1944 年 6 月 6 日的诺曼底纪实照片：D 日凌晨约 0840 时，英国第 1 特别陆战旅的突击队逼近剑海滩（Sword area）的「Queen Red」海滩；前方滩头上，第 13/18 皇家骠骑兵团的谢尔曼 DD 坦克与第 79 装甲师的专用装甲车辆正在集结。记录署名马勒姆下士（Sgt Mapham J），隶属英国陆军第五军电影与摄影队，影像属帝国战争博物馆馆藏（编号 B 5102），经维基共享资源开放，公有领域。
+  
+  D 日凌晨，英加部队在剑滩与居诺滩方向登陆；DD（Duplex Drive）谢尔曼坦克是可浮渡的专门型号，由第 79 装甲师操作，用于抢滩时提供直瞄火力。这批照片出自随军摄影队，记录了登陆第一波滩头的装备密度——突击艇还没靠岸，坦克已经聚在滩头——装备先行的登陆就是这样。
+  
+  看这张照片先看滩头集结：DD 坦克与装甲车的排布、突击队的推进方向——登陆第一波的全部家当，都在镜头里。
 ---
 
 ![D-day - British Forces during the Inva](https://20century.chenhua.net/photos/1940s/auto-c9bb727b-30748760.jpg)
 
-1944，欧洲。No 5 Army Film & Photographic Unit, Mapham J (Sgt)；来源：维基共享资源，馆藏编号 File:D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102.jpg。这是一张摄影影像。
+一张 1944 年 6 月 6 日的诺曼底纪实照片：D 日凌晨约 0840 时，英国第 1 特别陆战旅的突击队逼近剑海滩（Sword area）的「Queen Red」海滩；前方滩头上，第 13/18 皇家骠骑兵团的谢尔曼 DD 坦克与第 79 装甲师的专用装甲车辆正在集结。记录署名马勒姆下士（Sgt Mapham J），隶属英国陆军第五军电影与摄影队，影像属帝国战争博物馆馆藏（编号 B 5102），经维基共享资源开放，公有领域。
+
+D 日凌晨，英加部队在剑滩与居诺滩方向登陆；DD（Duplex Drive）谢尔曼坦克是可浮渡的专门型号，由第 79 装甲师操作，用于抢滩时提供直瞄火力。这批照片出自随军摄影队，记录了登陆第一波滩头的装备密度——突击艇还没靠岸，坦克已经聚在滩头——装备先行的登陆就是这样。
+
+看这张照片先看滩头集结：DD 坦克与装甲车的排布、突击队的推进方向——登陆第一波的全部家当，都在镜头里。

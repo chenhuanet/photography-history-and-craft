@@ -75,8 +75,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 6811f97b8000a6653212e5f84b93daca71b454b68b6b55b1ef8c7ec91cda65a4
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1903 年 12 月 17 日的纪实照片：美国北卡罗来纳州基蒂霍克（Kitty Hawk）基德尔山（Kill Devil Hills）的上空，莱特兄弟的飞行者号（Wright Flyer）正在进行人类首次有动力、可操控、持续的飞行——奥维尔·莱特（Orville Wright）担任驾驶员，威尔伯·莱特（Wilbur Wright）在地面跟随奔跑。照片出自约翰·T·丹尼尔斯（Daniels John T.）与基德尔山救生站（Kill Devil Hills Life Saving Station）收藏，编号 HU98267，现由帝国战争博物馆（Imperial War Museums）藏，经维基共享资源开放，公有领域。
+  
+  这次飞行持续约 12 秒、飞行距离约 36 米，是航空史的起点。丹尼尔斯是当地救生站站长，与莱特兄弟互有合作，他拍下的这张照片是少数由在场者记录的首飞影像之一——兄弟俩轮流驾驶，第二飞由威尔伯完成、飞行 59 秒，但第一飞的影像因这张照片而流传最广。
+  
+  帝国战争博物馆的收藏使其成为全球可检索的航空史档案。公有领域意味着可自由引用。
+  
+  看这张照片先找飞行者与地面奔跑者的相对位置，再想那 12 秒：人类离开地面的第一步，被一个救生站站长按在了快门里。
 ---
 
 ![The Wright Brothers; first powered fli](https://20century.chenhua.net/photos/1900s/auto-8c9b657e-6811f97b.jpg)
 
-1903，跨地域。Daniels John T, Kill Devil Hills Life Saving Station；来源：维基共享资源，馆藏编号 File:The Wright Brothers; first powered flight HU98267.jpg。这是一张摄影影像。
+一张 1903 年 12 月 17 日的纪实照片：美国北卡罗来纳州基蒂霍克（Kitty Hawk）基德尔山（Kill Devil Hills）的上空，莱特兄弟的飞行者号（Wright Flyer）正在进行人类首次有动力、可操控、持续的飞行——奥维尔·莱特（Orville Wright）担任驾驶员，威尔伯·莱特（Wilbur Wright）在地面跟随奔跑。照片出自约翰·T·丹尼尔斯（Daniels John T.）与基德尔山救生站（Kill Devil Hills Life Saving Station）收藏，编号 HU98267，现由帝国战争博物馆（Imperial War Museums）藏，经维基共享资源开放，公有领域。
+
+这次飞行持续约 12 秒、飞行距离约 36 米，是航空史的起点。丹尼尔斯是当地救生站站长，与莱特兄弟互有合作，他拍下的这张照片是少数由在场者记录的首飞影像之一——兄弟俩轮流驾驶，第二飞由威尔伯完成、飞行 59 秒，但第一飞的影像因这张照片而流传最广。
+
+帝国战争博物馆的收藏使其成为全球可检索的航空史档案。公有领域意味着可自由引用。
+
+看这张照片先找飞行者与地面奔跑者的相对位置，再想那 12 秒：人类离开地面的第一步，被一个救生站站长按在了快门里。

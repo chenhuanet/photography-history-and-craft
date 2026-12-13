@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sekonic_Speedmaster_L-858D.jpg/1920px-Sekonic_Speedmaster_L-858D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/52/Sekonic_Speedmaster_L-858D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2024 年 8 月 23 日中午拍摄的照片：世光（Sekonic）Speedmaster L-858D 旗舰测光表，记录署名 DYVER，CC BY-SA 4.0 授权；源站题名即「Sekonic Speedmaster L-858D」。
+  
+  原注的读法是「影室布光的读数中枢」：入射反射双模式、点测与闪光比例一表通吃。测光表是曝光的外置眼睛：入射式读照向被摄体的光，反射式读被摄体反射的光；点测允许你对画面某一小块读数——暗场景与逆光下，测光表比机身测光更稳。
+  
+  看这块表先分入射反射：入射罩读照向主体的光，反射窗读主体弹回的光——暗场景用入射，逆光用点测，一表双模式就是它的价值；Speedmaster 系列的旗舰定位，正是把入射、反射、点测与闪光比例收进一块表——影室布光的读数中枢，就是靠这种全能形态撑起来的。
 ---
 
 
 ![世光 Speedmaster L-858D](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sekonic_Speedmaster_L-858D.jpg/1920px-Sekonic_Speedmaster_L-858D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2024 年 8 月 23 日中午拍摄的照片：世光（Sekonic）Speedmaster L-858D 旗舰测光表，记录署名 DYVER，CC BY-SA 4.0 授权；源站题名即「Sekonic Speedmaster L-858D」。
 
-2024，跨地域。DYVER；来源：维基共享资源，馆藏编号 File:Sekonic Speedmaster L-858D.jpg。世光 Speedmaster L-858D 旗舰测光表：入射反射双模式、点测与闪光比例一表通吃，影室布光的读数中枢。
+原注的读法是「影室布光的读数中枢」：入射反射双模式、点测与闪光比例一表通吃。测光表是曝光的外置眼睛：入射式读照向被摄体的光，反射式读被摄体反射的光；点测允许你对画面某一小块读数——暗场景与逆光下，测光表比机身测光更稳。
 
-测光表是曝光的外置眼睛：入射式读照向被摄体的光，反射式读被摄体反射的光。点测允许你对画面某一小块读数——暗场景与逆光下，测光表比机身测光更稳。看测光表先分入射反射：入射罩读照向主体的光，反射窗读主体弹回的光——暗场景用入射，逆光用点测。
+看这块表先分入射反射：入射罩读照向主体的光，反射窗读主体弹回的光——暗场景用入射，逆光用点测，一表双模式就是它的价值；Speedmaster 系列的旗舰定位，正是把入射、反射、点测与闪光比例收进一块表——影室布光的读数中枢，就是靠这种全能形态撑起来的。

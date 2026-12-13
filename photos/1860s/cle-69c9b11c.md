@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 28aeec3ec9f3e41226cbf68a838062df991c64c335322fe6bb673e4d0e3372f1
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1863 至 1870 年间的加尔各答港景照片：海关码头（The Custom House Landing Place），胡格利河（Hoogly）上的船只。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.49，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是殖民港口的日常：码头岸线、仓库建筑与河面帆船构成 19 世纪加尔各答的商业景观。胡格利河是通往内陆的水运动脉，码头即贸易的界面。就年代推断，这张多为蛋白印相。
+  
+  1860 年代的加尔各答是英属印度最重要的港口，照片里的船帆与岸线记录了蒸汽与帆船并存的转型年代；旅行摄影师把港口当作「东方贸易」的视觉证据来拍摄。CC0 许可下，这张照片可自由使用。
+  
+  看这张照片先找河面上的船：船型与桅杆数目透露航线与货类；再看码头建筑的立面——海关与仓库的尺度，就是一座港口城市的权力地图。
 ---
 
 ![Calcutta. The Custom House Landing Place. Shipping in the River Hoogly](https://19century.chenhua.net/photos/1860s/cle-69c9b11c-28aeec3e.jpg)
 
-1863–70，南亚。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.49。这是一张摄影影像。
+一帧摄于 1863 至 1870 年间的加尔各答港景照片：海关码头（The Custom House Landing Place），胡格利河（Hoogly）上的船只。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.49，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是殖民港口的日常：码头岸线、仓库建筑与河面帆船构成 19 世纪加尔各答的商业景观。胡格利河是通往内陆的水运动脉，码头即贸易的界面。就年代推断，这张多为蛋白印相。
+
+1860 年代的加尔各答是英属印度最重要的港口，照片里的船帆与岸线记录了蒸汽与帆船并存的转型年代；旅行摄影师把港口当作「东方贸易」的视觉证据来拍摄。CC0 许可下，这张照片可自由使用。
+
+看这张照片先找河面上的船：船型与桅杆数目透露航线与货类；再看码头建筑的立面——海关与仓库的尺度，就是一座港口城市的权力地图。

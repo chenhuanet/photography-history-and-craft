@@ -61,12 +61,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Portrait_de_Sarah_Bernhardt_%281844-1923%29%2C_PH9023.jpg/1920px-Portrait_de_Sarah_Bernhardt_%281844-1923%29%2C_PH9023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f8/Portrait_de_Sarah_Bernhardt_%281844-1923%29%2C_PH9023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张法国女演员莎拉·伯恩哈特（1844–1923）的锡版肖像，摄于 1865 至 1870 年间：记录署名匿名摄影师，来源维基共享资源，CC0。伯恩哈特当时已是巴黎剧坛的新星，顶级演员的肖像以锡版与名片式肖像（CDV）两种形式大量流通，粉丝与戏迷集卡成风，演员肖像是「明星周边」的最早形态之一；她的肖像在当时的巴黎几乎人手一张，明星效应从印刷品开始。锡版是铁皮上的湿版火棉胶正像，便宜、耐用、可直接观看而无底片，是让肖像走进平民家庭的工艺——同一位演员的锡版像在沙龙与平民口袋里同时流通，这是摄影民主化的侧面。
+  
+  这张肖像先看面部布光与姿态：舞台训练过的演员，眼神与头的角度都带着职业痕迹——那是表演者面对镜头的自我管理；再看影面的银灰金属底——再想想这类肖像当年在多少家庭客厅里被传阅过。
 ---
 
 
 ![Sarah Bernhardt 锡版肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Portrait_de_Sarah_Bernhardt_%281844-1923%29%2C_PH9023.jpg/1920px-Portrait_de_Sarah_Bernhardt_%281844-1923%29%2C_PH9023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张法国女演员莎拉·伯恩哈特（1844–1923）的锡版肖像，摄于 1865 至 1870 年间：记录署名匿名摄影师，来源维基共享资源，CC0。伯恩哈特当时已是巴黎剧坛的新星，顶级演员的肖像以锡版与名片式肖像（CDV）两种形式大量流通，粉丝与戏迷集卡成风，演员肖像是「明星周边」的最早形态之一；她的肖像在当时的巴黎几乎人手一张，明星效应从印刷品开始。锡版是铁皮上的湿版火棉胶正像，便宜、耐用、可直接观看而无底片，是让肖像走进平民家庭的工艺——同一位演员的锡版像在沙龙与平民口袋里同时流通，这是摄影民主化的侧面。
 
-1865，欧洲。Anonyme, photographe；来源：维基共享资源，馆藏编号 File:Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg。法国女演员 Sarah Bernhardt 的锡版肖像，1865 至 1870 年代。当时顶级演员的肖像以锡版与 CDV 大量流通。
-
-锡版（tintype）：铁皮上的湿版火棉胶正像，1850–1900 年代的大众肖像工艺。便宜、耐用、可直接观看（正像无底片），影室摆拍斗殴等虚构场景照是锡版时代的流行 genre——它是“平民的湿版”。
+这张肖像先看面部布光与姿态：舞台训练过的演员，眼神与头的角度都带着职业痕迹——那是表演者面对镜头的自我管理；再看影面的银灰金属底——再想想这类肖像当年在多少家庭客厅里被传阅过。

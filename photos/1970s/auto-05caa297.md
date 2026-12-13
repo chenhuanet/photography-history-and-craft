@@ -16,7 +16,7 @@ medium: 航天影像
 period: 1970s
 place: Low Earth Orbit / Moscow / Central Pacific
 china: false
-creator: NASA Johnson Space Center / N/A
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +77,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 2f2dca510bc9227543a4e7dac587fc12f46f7b16c9188b26f9a8720bfc4a4401
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 1974 年 6 月的航天影像：阿波罗-联盟测试计划（ASTP）的四名乘组人员站在联盟号飞船教练器旁，摄于莫斯科附近的加加林宇航员训练中心（明星城），编号 S74-25259，NASA 作品，公有领域。源站著录列出人物：美国对接舱飞行员唐纳德·斯莱顿与苏联乘组工程师瓦列里·库巴索夫等。
+  
+  ASTP 是美苏首次联合太空任务，1975 年 7 月实现对接；联合训练从 1974 年就在苏联境内进行——宇航员合练、语言磨合、互检设备，冷战里最不像冷战的一段工作日常被相机记了下来。教练器与真飞船外观几乎一致，训练用的就是「真的复制品」。
+  
+  看这帧影像先找四人站的位置关系：两套航天服、两种徽章站在同一架教练器旁——合影本身就是外交。
 ---
 
 ![TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259)](https://20century.chenhua.net/photos/1970s/auto-05caa297-2f2dca51.jpg)
 
-1974-06，太空。NASA Johnson Space Center / N/A；来源：维基共享资源，馆藏编号 File:TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259).jpg。这是一张航天影像。
+一帧 1974 年 6 月的航天影像：阿波罗-联盟测试计划（ASTP）的四名乘组人员站在联盟号飞船教练器旁，摄于莫斯科附近的加加林宇航员训练中心（明星城），编号 S74-25259，NASA 作品，公有领域。源站著录列出人物：美国对接舱飞行员唐纳德·斯莱顿与苏联乘组工程师瓦列里·库巴索夫等。
+
+ASTP 是美苏首次联合太空任务，1975 年 7 月实现对接；联合训练从 1974 年就在苏联境内进行——宇航员合练、语言磨合、互检设备，冷战里最不像冷战的一段工作日常被相机记了下来。教练器与真飞船外观几乎一致，训练用的就是「真的复制品」。
+
+看这帧影像先找四人站的位置关系：两套航天服、两种徽章站在同一架教练器旁——合影本身就是外交。

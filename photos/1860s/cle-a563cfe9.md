@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 202bb7ea1239bfb39210a3252d7c1dd5b02b8877f3c7bbb58960b6f8e057eaf1
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1863 至 1870 年间的山站冬景照片：西姆拉，冬季的 The Mall 林荫道（View on the Mall in Winter）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.9，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是西姆拉 The Mall 的冬季景象：雪地、林木与远处的山构成山站的冬景。西姆拉的冬季有积雪，林荫道在雪中被摄影记录，与夏景形成对照。就年代推断，这张多为蛋白印相。
+  
+  1860 年代的山站照片以夏景为主，冬景稀有——雪的亮度对早期印相是挑战，但也让这类影像更显珍贵。伯恩的系列记录了山站四季的不同面貌。CC0 许可下，这张照片可自由使用。
+  
+  看这张照片先找雪地与树影的反差：冬季照片的灰阶控制全在明暗之间；再看道路两旁的别墅在雪中的轮廓——季节如何改变一个地方的表情。
 ---
 
 ![Shimla. View on the Mall in Winter](https://19century.chenhua.net/photos/1860s/cle-a563cfe9-202bb7ea.jpg)
 
-1863–70，南亚。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.9。这是一张摄影影像。
+一帧摄于 1863 至 1870 年间的山站冬景照片：西姆拉，冬季的 The Mall 林荫道（View on the Mall in Winter）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.9，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是西姆拉 The Mall 的冬季景象：雪地、林木与远处的山构成山站的冬景。西姆拉的冬季有积雪，林荫道在雪中被摄影记录，与夏景形成对照。就年代推断，这张多为蛋白印相。
+
+1860 年代的山站照片以夏景为主，冬景稀有——雪的亮度对早期印相是挑战，但也让这类影像更显珍贵。伯恩的系列记录了山站四季的不同面貌。CC0 许可下，这张照片可自由使用。
+
+看这张照片先找雪地与树影的反差：冬季照片的灰阶控制全在明暗之间；再看道路两旁的别墅在雪中的轮廓——季节如何改变一个地方的表情。

@@ -80,8 +80,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 72d7d87fdfcfd7436b3585f534801e7c08f0b4f4eb16b881a2184507ae226fe6
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1897 至 1900 年的纪实照片：「Cowboys on horseback at a northern California cattle ranch」——北加利福尼亚牧场的骑手们。记录署名 Clendenen，经维基共享资源开放，公有领域。源站著录写明：画面是十一名骑在马上的牛仔（其中两人未骑），身后是牧场建筑，一棵高大的落叶树正对着其中同骑一人的两名男子；馆藏编号 CHS-2019。
+  
+  十九世纪末的加州牧场兼营牛群与羊群，牛仔的日常是放牧、驱赶与查验；集体合影是牧场影像的常见样式——人员与马匹同框，既是记录也是班组照。这类照片多出自地方摄影师或牧场自有照相机，进入地方历史收藏（CHS 编号即地方史志档案）。
+  
+  看这张照片先数人与马：十一名骑手如何分组、树在哪、房在哪——合影的站位里，有牧场组织的秩序；这张照片就是那份秩序的图像名册。 ——合影里没有文字说明，但画面本身已经交代了人数、马匹与场地：这就是牧场班组照的全部信息量。
 ---
 
 ![Cowboys on horseback at a northern Cal](https://19century.chenhua.net/photos/1890s/auto-ff44a48a-72d7d87f.jpg)
 
-1897，北美。Clendenen；来源：维基共享资源，馆藏编号 File:Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-2019).jpg。这是一张摄影影像。
+一张约 1897 至 1900 年的纪实照片：「Cowboys on horseback at a northern California cattle ranch」——北加利福尼亚牧场的骑手们。记录署名 Clendenen，经维基共享资源开放，公有领域。源站著录写明：画面是十一名骑在马上的牛仔（其中两人未骑），身后是牧场建筑，一棵高大的落叶树正对着其中同骑一人的两名男子；馆藏编号 CHS-2019。
+
+十九世纪末的加州牧场兼营牛群与羊群，牛仔的日常是放牧、驱赶与查验；集体合影是牧场影像的常见样式——人员与马匹同框，既是记录也是班组照。这类照片多出自地方摄影师或牧场自有照相机，进入地方历史收藏（CHS 编号即地方史志档案）。
+
+看这张照片先数人与马：十一名骑手如何分组、树在哪、房在哪——合影的站位里，有牧场组织的秩序；这张照片就是那份秩序的图像名册。 ——合影里没有文字说明，但画面本身已经交代了人数、马匹与场地：这就是牧场班组照的全部信息量。

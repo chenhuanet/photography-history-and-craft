@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Bush_Contact_Sheet_P07296.jpg/1920px-Bush_Contact_Sheet_P07296.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/02/Bush_Contact_Sheet_P07296.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1989 年 10 月 19 日白宫新闻处的接触样张照片：属于乔治·H·W·布什总统照片档案（1989 年 1 月 20 日至 1993 年 1 月 20 日），记录来自美国国会图书馆，来源维基共享资源，公有领域。画面呈现整卷缩略排成网格的接触样张——总统行程的一卷底片被接触印相成网格，候选与废弃一目了然；政治纪实的选片现场就是这样：摄影师在几百帧里挑出能发表的十帧，编辑在样张上做最终决定。接触样张练习：整卷缩略排成网格，候选与废弃一目了然——选片的桌面形态；布什总统样张是机构档案的接触印相，编号与排序就是编目纪律。
+  
+  这张样张先练三秒扫视：整版网格一眼扫过，先被抓住的那帧就是候选——选片练的就是这种直觉速度；再看编号——白宫照片的编目方式。白宫照片档案的接触样张按日期与事件编号，选片、归档与发布在同一套编号体系里完成，纪律就是效率。
 ---
 
 
 ![布什总统样张 1989](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Bush_Contact_Sheet_P07296.jpg/1920px-Bush_Contact_Sheet_P07296.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 1989 年 10 月 19 日白宫新闻处的接触样张照片：属于乔治·H·W·布什总统照片档案（1989 年 1 月 20 日至 1993 年 1 月 20 日），记录来自美国国会图书馆，来源维基共享资源，公有领域。画面呈现整卷缩略排成网格的接触样张——总统行程的一卷底片被接触印相成网格，候选与废弃一目了然；政治纪实的选片现场就是这样：摄影师在几百帧里挑出能发表的十帧，编辑在样张上做最终决定。接触样张练习：整卷缩略排成网格，候选与废弃一目了然——选片的桌面形态；布什总统样张是机构档案的接触印相，编号与排序就是编目纪律。
 
-1989，北美。Series: George H. W. Bush Presidential Photographs, 1/20/1989 - 1/20/1993 Collection: Records of the；来源：维基共享资源，馆藏编号 File:Bush Contact Sheet P07296.jpg。1989年白宫新闻处的接触样张：总统行程的一卷缩略——政治纪实的选片现场。
-
-接触样张练习：整卷缩略排成网格，候选与废弃一目了然——选片的桌面形态。布什总统样张是机构档案的接触印相：编号与排序就是编目纪律。看接触样张先练三秒扫视：整版网格一眼扫过，先被抓住的那帧就是候选——选片练的就是这种直觉速度。
+这张样张先练三秒扫视：整版网格一眼扫过，先被抓住的那帧就是候选——选片练的就是这种直觉速度；再看编号——白宫照片的编目方式。白宫照片档案的接触样张按日期与事件编号，选片、归档与发布在同一套编号体系里完成，纪律就是效率。

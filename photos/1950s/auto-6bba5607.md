@@ -16,7 +16,7 @@ medium: 明信片
 period: 1950s
 place: 中南美
 china: false
-creator: Hotel "Gran America", Havana (publisher)
+creator: Hotel "Gran America", Havana
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -70,8 +70,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 6bac8279502c8d93b44fb55fffd7f669b31d1efdc39603c27d31802ff789db0f
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1950 年的哈瓦那明信片：格兰美洲酒店（Hotel Gran America），采用 photomechanical print，背面分隔（divided back），由酒店自署出版。源站著录写明其位置：Industry 街与 Barcelona 街交界处（Industria, esq. Barcelona street）。
+  
+  记录署名 Hotel「Gran America」, Havana（出版方），影像为明信片数字扫描，经维基共享资源开放，公有领域。
+  
+  1950 年的哈瓦那酒店业繁荣，格兰美洲酒店位于工业街与巴塞罗那街交界——哈瓦那的街道命名常以西班牙城市或职业命名，「Industria」街名本身就是城市规划的痕迹，哈瓦那的街名常以职业与方位命名。酒店自印明信片是自售的宣传方式，正面印酒店外观，背面供游客书写，是接待业的门面。酒店自印明信片是自售的宣传方式，正面印酒店外观，背面供游客书写。
+  
+  看这张明信片先看正面图：酒店立面的印刷风格、街角的位置标注——一张酒店明信片，就是 1950 年哈瓦那接待业的门面——街角的方位在图上一目了然。
 ---
 
 ![Havana - Gran America Hotel](https://20century.chenhua.net/photos/1950s/auto-6bba5607-6bac8279.jpg)
 
-1950，中南美。Hotel "Gran America", Havana (publisher)；来源：维基共享资源，馆藏编号 File:Havana - Gran America Hotel.jpg。这是一张明信片。
+一张约 1950 年的哈瓦那明信片：格兰美洲酒店（Hotel Gran America），采用 photomechanical print，背面分隔（divided back），由酒店自署出版。源站著录写明其位置：Industry 街与 Barcelona 街交界处（Industria, esq. Barcelona street）。
+
+记录署名 Hotel「Gran America」, Havana（出版方），影像为明信片数字扫描，经维基共享资源开放，公有领域。
+
+1950 年的哈瓦那酒店业繁荣，格兰美洲酒店位于工业街与巴塞罗那街交界——哈瓦那的街道命名常以西班牙城市或职业命名，「Industria」街名本身就是城市规划的痕迹，哈瓦那的街名常以职业与方位命名。酒店自印明信片是自售的宣传方式，正面印酒店外观，背面供游客书写，是接待业的门面。酒店自印明信片是自售的宣传方式，正面印酒店外观，背面供游客书写。
+
+看这张明信片先看正面图：酒店立面的印刷风格、街角的位置标注——一张酒店明信片，就是 1950 年哈瓦那接待业的门面——街角的方位在图上一目了然。

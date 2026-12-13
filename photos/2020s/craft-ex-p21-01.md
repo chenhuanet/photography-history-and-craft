@@ -59,8 +59,18 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Photograph_of_Storage_Boxes%2C_Used_in_National_Archives_Stack_Area_-_DPLA_-_b2200ed66f97530c2610fe2621cadad4.jpg/1920px-Photograph_of_Storage_Boxes%2C_Used_in_National_Archives_Stack_Area_-_DPLA_-_b2200ed66f97530c2610fe2621cadad4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/26/Photograph_of_Storage_Boxes%2C_Used_in_National_Archives_Stack_Area_-_DPLA_-_b2200ed66f97530c2610fe2621cadad4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2021 年 3 月 13 日晚间发布的档案照片：国家档案馆密集架区的档案盒，记录署名美国总务管理局国家档案馆与记录服务处教育项目办公室，公有领域；源站题名即「国家档案馆密集架区使用的档案盒照片」。
+  
+  原注的读法是「档案级保存的机构样板」：编号、排架与位置表——档案盒的编号体系就是检索体系。密集架（compact shelving）把档案盒按排架紧凑存放，每一个位置都有对应编号，取还都有记录；这套编号与位置表的纪律，正是档案保存「找得到」的物理基础，与文件命名的道理同构。
+  
+  看这排档案盒先找编号与位置表：每一盒的编号对应排架的哪一格——档案的秩序，就写在编号与排架的对应关系里。
 ---
 
 ![国家档案馆的密集架](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Photograph_of_Storage_Boxes%2C_Used_in_National_Archives_Stack_Area_-_DPLA_-_b2200ed66f97530c2610fe2621cadad4.jpg/1920px-Photograph_of_Storage_Boxes%2C_Used_in_National_Archives_Stack_Area_-_DPLA_-_b2200ed66f97530c2610fe2621cadad4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-2021，北美。General Services Administration. National Archives and Records Service. Office of Educational Progra；来源：维基共享资源，馆藏编号 File:Photograph of Storage Boxes, Used in National Archives Stack Area - DPLA - b2200ed66f97530c2610fe2621cadad4.jpg。国家档案馆密集架区的档案盒：编号、排架与位置表——档案级保存的机构样板。
+一张 2021 年 3 月 13 日晚间发布的档案照片：国家档案馆密集架区的档案盒，记录署名美国总务管理局国家档案馆与记录服务处教育项目办公室，公有领域；源站题名即「国家档案馆密集架区使用的档案盒照片」。
+
+原注的读法是「档案级保存的机构样板」：编号、排架与位置表——档案盒的编号体系就是检索体系。密集架（compact shelving）把档案盒按排架紧凑存放，每一个位置都有对应编号，取还都有记录；这套编号与位置表的纪律，正是档案保存「找得到」的物理基础，与文件命名的道理同构。
+
+看这排档案盒先找编号与位置表：每一盒的编号对应排架的哪一格——档案的秩序，就写在编号与排架的对应关系里。

@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/b/b0/Antonio_Gramsci_-_Archive_documents_and_photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b0/Antonio_Gramsci_-_Archive_documents_and_photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张安东尼奥·葛兰西档案文献与照片的混存现场照片，1938 年前：记录署名作者不详，来源维基共享资源，公有领域。画面呈现文献与照片并置的档案状态——葛兰西是意大利共产党创始人，1926 年起被法西斯政权监禁，其手稿与照片在狱中与转移中散失，这批档案的存留本身就是历史的一部分；名人档案中的文献与照片混存，是机构档案的常态。档案保存讲究载体分类与环境控制，照片档案同样怕光、怕潮、怕酸；档案保存的核心是环境与制度：温度湿度受控的库房、避光防尘的盒柜、可检索的编号体系，三者缺一都会让载体慢慢坏掉。照片等银盐载体还怕酸与残留硫，现代档案多用无酸盒与聚酯套。
+  
+  这张照片先找成排的盒与标签——秩序本身就是保存的一部分；再看文献与照片的分区——混存的代价与必要。
 ---
 
 
 ![档案文献与照片](https://upload.wikimedia.org/wikipedia/commons/b/b0/Antonio_Gramsci_-_Archive_documents_and_photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张安东尼奥·葛兰西档案文献与照片的混存现场照片，1938 年前：记录署名作者不详，来源维基共享资源，公有领域。画面呈现文献与照片并置的档案状态——葛兰西是意大利共产党创始人，1926 年起被法西斯政权监禁，其手稿与照片在狱中与转移中散失，这批档案的存留本身就是历史的一部分；名人档案中的文献与照片混存，是机构档案的常态。档案保存讲究载体分类与环境控制，照片档案同样怕光、怕潮、怕酸；档案保存的核心是环境与制度：温度湿度受控的库房、避光防尘的盒柜、可检索的编号体系，三者缺一都会让载体慢慢坏掉。照片等银盐载体还怕酸与残留硫，现代档案多用无酸盒与聚酯套。
 
-1938，欧洲。Unknown author Unknown author . Antonio Gramsci；来源：维基共享资源，馆藏编号 File:Antonio Gramsci - Archive documents and photos.jpg。名人档案中的文献与照片混存现场：档案保存讲究载体分类与环境控制，照片档案同样怕光、怕潮、怕酸。
-
-档案保存的核心是环境与制度：温度湿度受控的库房、避光防尘的盒柜、可检索的编号体系，三者缺一都会让载体慢慢坏掉。照片等银盐载体还怕酸与残留硫，现代档案多用无酸盒与聚酯套。看库房照片先找成排的盒与标签——秩序本身就是保存的一部分。
+这张照片先找成排的盒与标签——秩序本身就是保存的一部分；再看文献与照片的分区——混存的代价与必要。

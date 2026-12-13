@@ -61,12 +61,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/4/49/Market_photographer%2C_1890s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/49/Market_photographer%2C_1890s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1890 年代的市场摄影师工作照：记录署名作者不详，来源维基共享资源，公有领域。画面呈现摄影师在市集环境中操作座机相机的场景——1890 年代的市场摄影是行旅生意的一环：旅人与市民在集市被拍照留念，摄影师带着全套装备在人流里支起摊子，「拍照」本身就是集市的一项服务。座机相机（view camera）是当时的标准形态：木架与皮腔连接镜头与毛玻璃，皮腔伸缩调焦，干版或湿版感光；座机加三脚架的作业方式意味着慢节奏、大画幅、每一张都是工程——构图靠毛玻璃上的影像取舍，曝光靠经验与试拍，一张照片的完成是一小场施工。
+  
+  这张照片先看相机形态：皮腔、镜头与毛玻璃屏的三角结构——座机的全部逻辑都在这条光路上；再看三脚架的架设——野外作业的稳定性全靠它。
 ---
 
 
 ![1890 年代市场摄影师](https://upload.wikimedia.org/wikipedia/commons/4/49/Market_photographer%2C_1890s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 1890 年代的市场摄影师工作照：记录署名作者不详，来源维基共享资源，公有领域。画面呈现摄影师在市集环境中操作座机相机的场景——1890 年代的市场摄影是行旅生意的一环：旅人与市民在集市被拍照留念，摄影师带着全套装备在人流里支起摊子，「拍照」本身就是集市的一项服务。座机相机（view camera）是当时的标准形态：木架与皮腔连接镜头与毛玻璃，皮腔伸缩调焦，干版或湿版感光；座机加三脚架的作业方式意味着慢节奏、大画幅、每一张都是工程——构图靠毛玻璃上的影像取舍，曝光靠经验与试拍，一张照片的完成是一小场施工。
 
-1890，欧洲。Unknown author Unknown author；来源：维基共享资源，馆藏编号 File:Market photographer, 1890s.jpg。1890 年代的市场摄影师工作照：座机相机与三脚架的野外作业方式。
-
-座机相机（view camera）：皮腔、毛玻璃对焦、干版或湿版。1890 年代的市场摄影师工作照是野外作业的形态——座机加三脚架，慢节奏、大画幅、每一张都是工程。
+这张照片先看相机形态：皮腔、镜头与毛玻璃屏的三角结构——座机的全部逻辑都在这条光路上；再看三脚架的架设——野外作业的稳定性全靠它。

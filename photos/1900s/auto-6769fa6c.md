@@ -25,7 +25,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Ingang_van_Hotel_des_Indes_in_
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -77,8 +77,18 @@ image_original_sha256: 0f4e29523bd2d5371d34418441512cc04ab816c3585109717df4794a7
 image_processing: long-edge-1600-q82
 title_original: Ingang van Hotel des Indes in Batavia,
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1900 年的黑白纪实照片：荷属东印度（今印度尼西亚）巴达维亚（Batavia，今雅加达）印度酒店（Hotel des Indes）的入口，编号 RP-F-F01149-FZ，作者不详（源站著录「fotograaf: anoniem」），出自阿姆斯特丹国家图书馆收藏，CC0 开放。源站著录写明：这张照片属于一本旅行相册，收录苏门答腊与爪哇的活动与名胜，以及往返荷属东印度的行程。
+  
+  巴达维亚的印度酒店是世纪之交荷属东印度最重要的欧洲风格酒店之一，接待往来爪哇的商人、官员与旅行者；酒店入口是殖民城市迎宾的第一景。这本旅行相册的收藏脉络提示了它的来源——一位荷兰旅行者的东印度之行记录。照片经维基共享资源开放，CC0 许可。
+  
+  看这张照片先找入口的门廊与招牌：殖民城市的酒店门面，就是它接待谁、如何接待的全部声明。
 ---
 
 ![Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ](https://20century.chenhua.net/photos/1900s/auto-6769fa6c-0f4e2952.jpg)
 
-1900，东南亚。Rijksmuseum；来源：维基共享资源，馆藏编号 File:Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ.jpg。这是一张摄影影像。
+一张约 1900 年的黑白纪实照片：荷属东印度（今印度尼西亚）巴达维亚（Batavia，今雅加达）印度酒店（Hotel des Indes）的入口，编号 RP-F-F01149-FZ，作者不详（源站著录「fotograaf: anoniem」），出自阿姆斯特丹国家图书馆收藏，CC0 开放。源站著录写明：这张照片属于一本旅行相册，收录苏门答腊与爪哇的活动与名胜，以及往返荷属东印度的行程。
+
+巴达维亚的印度酒店是世纪之交荷属东印度最重要的欧洲风格酒店之一，接待往来爪哇的商人、官员与旅行者；酒店入口是殖民城市迎宾的第一景。这本旅行相册的收藏脉络提示了它的来源——一位荷兰旅行者的东印度之行记录。照片经维基共享资源开放，CC0 许可。
+
+看这张照片先找入口的门廊与招牌：殖民城市的酒店门面，就是它接待谁、如何接待的全部声明。

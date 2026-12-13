@@ -18,7 +18,7 @@ medium: 航天影像
 period: 1940s
 place: 跨地域
 china: false
-creator: Department of State. Agency for International Development. 1961-10/1/1979
+creator: U.S. Department of State
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: fc240bc13f0f518db8f117de177bfaa13faa72e0c444521200f9aaf2a1a16724
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1948 年的纪实照片：马歇尔计划妻子基金（Marshall Plan Wives Fund）相关场景。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化，馆藏编号 20002056），经维基共享资源开放，公有领域。
+  
+  1948 年的马歇尔计划不仅面向国家与机器，也面向人：驻欧外交与援助人员的家属福利、社群支持属于计划软性的一面，「妻子基金」这类名目反映了援助体系对随任家属的关注。这批照片出自国务院公共影像档案，记录的是经济援助计划里较少被展示的部分——人道的、社群的维度。
+  
+  看这张照片先找场景的细节：活动或人物的状态、背景的环境——一场经济计划的另一面，是人对人的照顾——援助的不只是物资，还有家属与社群——人道的维度藏在名目里——基金的名字比物资清单更软。
 ---
 
 ![Marshall Plan Wives Fund - DPLA - 1e0c](https://20century.chenhua.net/photos/1940s/auto-b6f673f5-fc240bc1.jpg)
 
-1948，跨地域。Department of State. Agency for International Development. 1961-10/1/1979；来源：维基共享资源，馆藏编号 File:Marshall Plan Wives Fund - DPLA - 1e0c523e634ca471d71eb889fe68d7f0.jpg。这是一张航天影像。
+一张 1948 年的纪实照片：马歇尔计划妻子基金（Marshall Plan Wives Fund）相关场景。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化，馆藏编号 20002056），经维基共享资源开放，公有领域。
+
+1948 年的马歇尔计划不仅面向国家与机器，也面向人：驻欧外交与援助人员的家属福利、社群支持属于计划软性的一面，「妻子基金」这类名目反映了援助体系对随任家属的关注。这批照片出自国务院公共影像档案，记录的是经济援助计划里较少被展示的部分——人道的、社群的维度。
+
+看这张照片先找场景的细节：活动或人物的状态、背景的环境——一场经济计划的另一面，是人对人的照顾——援助的不只是物资，还有家属与社群——人道的维度藏在名目里——基金的名字比物资清单更软。

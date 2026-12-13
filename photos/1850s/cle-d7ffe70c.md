@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1850s
 place: 跨地域
 china: false
-creator: Guillaume-Benjamin-Amand Duchenne (de Boulogne) (French, 1806–1875)
+creator: Guillaume-Benjamin-Amand Duchenne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -67,8 +67,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: d778413f9e0979c90bfac31f6a4a2460fa72480c9bc5e53978ef8ddb5f43afc8
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1856 年拍摄、1862 年印制的照片：题名记录了图版身份——「图 45：唇部与眉部三角肌强烈电收缩：疼痛与痉挛」，画面主体是一次用电刺激面部肌肉的实验记录。记录署名纪尧姆-本雅曼-阿芒·迪尚纳（Guillaume-Benjamin-Amand Duchenne, de Boulogne，1806–1875），法国神经病学家，现藏克利夫兰艺术博物馆，编号 2018.7，CC0 开放。
+  
+  迪尚纳是神经病学史上绕不开的名字：他用电流刺激肌肉绘制面部表情图谱，并以此推动对面部神经疾病的诊断；这些「图版」既是医学档案也是摄影介入科学的最早证据之一。用照片代替手绘插图，等于让实验「可复现」——每一帧都是可以被引用的数据。这类图版多为蛋白印相，影调偏平，为的是细节可读而非美观。
+  
+  看这张图版先找面部肌肉的收缩形态：迪尚纳的镜头不美，但诚实——疼痛与痉挛被凝固成编号 45 的医学事实，照片在这里是听诊器的延伸。
 ---
 
 ![Figure 45: Contraction électrique forte des triangulaires des lèvres e](https://19century.chenhua.net/photos/1850s/cle-d7ffe70c-d778413f.jpg)
 
-c. 1856, printed 1862，跨地域。Guillaume-Benjamin-Amand Duchenne (de Boulogne) (French, 1806–1875)；来源：克利夫兰艺术博物馆，馆藏编号 2018.7。这是一张摄影影像。
+一张约 1856 年拍摄、1862 年印制的照片：题名记录了图版身份——「图 45：唇部与眉部三角肌强烈电收缩：疼痛与痉挛」，画面主体是一次用电刺激面部肌肉的实验记录。记录署名纪尧姆-本雅曼-阿芒·迪尚纳（Guillaume-Benjamin-Amand Duchenne, de Boulogne，1806–1875），法国神经病学家，现藏克利夫兰艺术博物馆，编号 2018.7，CC0 开放。
+
+迪尚纳是神经病学史上绕不开的名字：他用电流刺激肌肉绘制面部表情图谱，并以此推动对面部神经疾病的诊断；这些「图版」既是医学档案也是摄影介入科学的最早证据之一。用照片代替手绘插图，等于让实验「可复现」——每一帧都是可以被引用的数据。这类图版多为蛋白印相，影调偏平，为的是细节可读而非美观。
+
+看这张图版先找面部肌肉的收缩形态：迪尚纳的镜头不美，但诚实——疼痛与痉挛被凝固成编号 45 的医学事实，照片在这里是听诊器的延伸。

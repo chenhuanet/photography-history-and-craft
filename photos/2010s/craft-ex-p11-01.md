@@ -59,12 +59,23 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Wien%2C_Volksgarten%2C_Theseustempel_--_2018_--_3128.jpg/1920px-Wien%2C_Volksgarten%2C_Theseustempel_--_2018_--_3128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/72/Wien%2C_Volksgarten%2C_Theseustempel_--_2018_--_3128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2018 年 6 月 14 日傍晚拍摄的建筑照片：维也纳人民公园的忒修斯神庙，Dietmar Rabich 摄，CC BY-SA 4.0 授权，原片编号即按「维也纳、人民公园、忒修斯神庙、2018」著录。
+  
+  神庙以雅典忒修斯为名，是 19 世纪新古典主义风格的纪念性建筑；照片里的柱廊原注称为「建筑照的考卷」——机位端正，线条才站得住。建筑摄影的基本功就在这里：柱廊的垂直线是命脉，线条向哪边倾斜，透视就向哪边歪；移轴或后期矫正，本质都是把垂直线还给眼睛。
+  
+  傍晚的侧光让柱列的明暗层次分明，正是检查线条的好时机。
+  
+  看这张照片先查垂直线：眼睛默认垂直线是垂直的，画面替它歪了就会被察觉——柱廊若歪向一边，透视就错了。
 ---
 
 
 ![忒修斯神庙](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Wien%2C_Volksgarten%2C_Theseustempel_--_2018_--_3128.jpg/1920px-Wien%2C_Volksgarten%2C_Theseustempel_--_2018_--_3128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2018 年 6 月 14 日傍晚拍摄的建筑照片：维也纳人民公园的忒修斯神庙，Dietmar Rabich 摄，CC BY-SA 4.0 授权，原片编号即按「维也纳、人民公园、忒修斯神庙、2018」著录。
 
-2018，欧洲。Dietmar Rabich；来源：维基共享资源，馆藏编号 File:Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg。维也纳人民公园的忒修斯神庙：柱廊的垂直线是建筑照的考卷——机位端正，线条才站得住。
+神庙以雅典忒修斯为名，是 19 世纪新古典主义风格的纪念性建筑；照片里的柱廊原注称为「建筑照的考卷」——机位端正，线条才站得住。建筑摄影的基本功就在这里：柱廊的垂直线是命脉，线条向哪边倾斜，透视就向哪边歪；移轴或后期矫正，本质都是把垂直线还给眼睛。
 
-建筑透视练习：柱廊的垂直线是建筑照片的命脉——线条向哪边倾斜，透视就向哪边歪。移轴或后期矫正，本质都是把垂直线还给眼睛。看建筑照片先查垂直线：柱廊歪向一边，透视就错了——眼睛默认垂直线是垂直的，画面替它歪了就会被察觉。
+傍晚的侧光让柱列的明暗层次分明，正是检查线条的好时机。
+
+看这张照片先查垂直线：眼睛默认垂直线是垂直的，画面替它歪了就会被察觉——柱廊若歪向一边，透视就错了。

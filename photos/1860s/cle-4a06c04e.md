@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: d82d97a733d3ba03d019bc7f88100cf69ddbde4019baf85b9af73d440b4303a2
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1863–70 年间的照片：《阿格拉：环绕泰姬陵的花园大门》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.39），CC0 开放。源站未附著录描述，画面以题名为准。
+  
+  泰姬陵墓园以大门（darwaza）为入口轴线，对称园林自门内展开；「花园大门」取景即从入口方向拍摄，门洞成为框景装置。1860 年代阿格拉是英属印度旅行摄影的必到之地，博恩与希尔的影集让泰姬陵的图像大量流通——大门与陵体的关系，是「观看仪式」的空间化。
+  
+  看这张照片先找门洞框住的远景：门既是边界也是画框，照片以「进门」的瞬间制造期待——这种构图让 1860 年代的陵墓影像带上了参观动线的临场感。
 ---
 
 ![Agra. The Gateway of the Gardens Surrounding the Taj](https://19century.chenhua.net/photos/1860s/cle-4a06c04e-d82d97a7.jpg)
 
-1863–70，南亚。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.39。这是一张摄影影像。
+一张 1863–70 年间的照片：《阿格拉：环绕泰姬陵的花园大门》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.39），CC0 开放。源站未附著录描述，画面以题名为准。
+
+泰姬陵墓园以大门（darwaza）为入口轴线，对称园林自门内展开；「花园大门」取景即从入口方向拍摄，门洞成为框景装置。1860 年代阿格拉是英属印度旅行摄影的必到之地，博恩与希尔的影集让泰姬陵的图像大量流通——大门与陵体的关系，是「观看仪式」的空间化。
+
+看这张照片先找门洞框住的远景：门既是边界也是画框，照片以「进门」的瞬间制造期待——这种构图让 1860 年代的陵墓影像带上了参观动线的临场感。

@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lens_Cleaning_Kit.jpg/1920px-Lens_Cleaning_Kit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/95/Lens_Cleaning_Kit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2008 年 2 月 29 日由 CMBJ 拍摄的镜头清洁套装照片：记录来源维基共享资源，授权 CC BY-SA 2.5。画面呈现气吹、清洁液、镜头纸与签子——镜头清洁套装的各件工具各司其职：气吹吹走颗粒，清洁液加镜头纸处理指纹油污，棉签清理边缘与缝隙；套装的意义在于「齐全」，缺任何一件都会让人用手或衣角凑合，而那是镀膜的头号杀手。镜头清洁的铁律是先吹后擦：气吹带走颗粒，镜头纸加少量清洁液处理指纹油污；干擦等于用颗粒打磨镀膜——镀膜比玻璃软，一次粗心就是一道细纹。传感器清洁同理，火箭气吹是入门第一件；买清洁套装先看齐全度：气吹、清洁液、镜头纸、棉签四件缺一不可，缺哪件都会逼你用手或衣角凑合——那正是镀膜杀手。
+  
+  这套工具先数齐不齐：四件套是底线；再看气吹的出气口——先吹后擦的第一步。
 ---
 
 
 ![镜头清洁套装](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lens_Cleaning_Kit.jpg/1920px-Lens_Cleaning_Kit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2008 年 2 月 29 日由 CMBJ 拍摄的镜头清洁套装照片：记录来源维基共享资源，授权 CC BY-SA 2.5。画面呈现气吹、清洁液、镜头纸与签子——镜头清洁套装的各件工具各司其职：气吹吹走颗粒，清洁液加镜头纸处理指纹油污，棉签清理边缘与缝隙；套装的意义在于「齐全」，缺任何一件都会让人用手或衣角凑合，而那是镀膜的头号杀手。镜头清洁的铁律是先吹后擦：气吹带走颗粒，镜头纸加少量清洁液处理指纹油污；干擦等于用颗粒打磨镀膜——镀膜比玻璃软，一次粗心就是一道细纹。传感器清洁同理，火箭气吹是入门第一件；买清洁套装先看齐全度：气吹、清洁液、镜头纸、棉签四件缺一不可，缺哪件都会逼你用手或衣角凑合——那正是镀膜杀手。
 
-2008，跨地域。CMBJ；来源：维基共享资源，馆藏编号 File:Lens Cleaning Kit.jpg。镜头清洁套装：气吹、清洁液、镜头纸与签子各司其职，先吹后擦是铁律，干擦等于打磨镀膜。
-
-镜头清洁的铁律是先吹后擦：气吹带走颗粒，镜头纸加少量清洁液处理指纹油污。干擦等于用颗粒打磨镀膜——镀膜比玻璃软，一次粗心就是一道细纹。传感器清洁同理，火箭气吹是入门第一件。买清洁套装先看齐全度：气吹、清洁液、镜头纸、棉签四件缺一不可，缺哪件都会逼你用手或衣角凑合——那正是镀膜杀手。
+这套工具先数齐不齐：四件套是底线；再看气吹的出气口——先吹后擦的第一步。

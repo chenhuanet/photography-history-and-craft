@@ -16,7 +16,7 @@ medium: 蛋白印相
 period: 1870s
 place: 跨地域
 china: false
-creator: John Burke (Irish, 1845–1915)
+creator: John Burke
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: af33dfb9474359744e24ae323e011be7b246e4310073f2ccf78b85561f11c337
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1878–80 年间的蛋白印相照片：「The Bridge of Boats and Fort from Khairabad」——自海拉巴德望浮桥与城堡。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.e，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+  
+  这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：Khairabad 位于印度河沿岸，bridge of boats（浮桥）是河流上可拆可搭的交通工程，与沿岸的城堡共同构成渡河点——浮桥影像的记录逻辑是基础设施：桥的跨法、船位的排列与城堡的护卫关系，都是行军路线上的关键情报。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
+  
+  看这张照片先读浮桥的结构：船与桥面的排列如何跨过水面，再看城堡在桥端的位置——浮桥影像的看点是「临时与永久」的并置：桥是随时的，堡垒是固定的，两者合起来才是渡口的真相。
 ---
 
 ![The Bridge of Boats and Fort from Khairabad](https://19century.chenhua.net/photos/1870s/cle-7ce709fd-af33dfb9.jpg)
 
-1878–80，跨地域。John Burke (Irish, 1845–1915)；来源：克利夫兰艺术博物馆，馆藏编号 2024.6.e。这是一张蛋白印相照片。
+一张 1878–80 年间的蛋白印相照片：「The Bridge of Boats and Fort from Khairabad」——自海拉巴德望浮桥与城堡。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.e，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+
+这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：Khairabad 位于印度河沿岸，bridge of boats（浮桥）是河流上可拆可搭的交通工程，与沿岸的城堡共同构成渡河点——浮桥影像的记录逻辑是基础设施：桥的跨法、船位的排列与城堡的护卫关系，都是行军路线上的关键情报。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
+
+看这张照片先读浮桥的结构：船与桥面的排列如何跨过水面，再看城堡在桥端的位置——浮桥影像的看点是「临时与永久」的并置：桥是随时的，堡垒是固定的，两者合起来才是渡口的真相。

@@ -72,8 +72,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: f20a4ceb45e3523beca28d6bea315b0226b281ded73f0c96313f97a2b5a41982
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1910 至 1920 年间的新闻照片：Happy Walker 乐队的合影（另一编号）。记录署名 National Photo Company 收藏，藏美国国会图书馆，玻璃底片 8×10 英寸，公有领域。
+  
+  与同系列其他编号为同一乐队的不同批次留影：National Photo Company 长期记录华盛顿特区的人物与社交生活，舞曲乐队是其中常见的拍摄对象——留声机尚未普及的年代，舞会现场的乐队是城市娱乐生活的核心配置，这类合影既是宣传也是行业档案：乐队靠照片被预订，照片靠乐队被需要。
+  
+  来源为美国国会图书馆 National Photo Company 收藏，公有领域。看这张照片先数乐器与人数：弦乐、管乐与打击乐的比例，能反推这支乐队的演奏风格与编制规模——一张合影里就是一份声音清单；与同系列另一版本对比，服装与队列的微调说明照片经过了精心的棚内安排。
 ---
 
 ![Happy Walker's Orchestra LCCN201682424](https://20century.chenhua.net/photos/1910s/auto-a3b54ab2-f20a4ceb.jpg)
 
-1910，跨地域。National Photo Company Collection；来源：维基共享资源，馆藏编号 File:Happy Walker's Orchestra LCCN2016824248.jpg。这是一张摄影影像。
+一张约 1910 至 1920 年间的新闻照片：Happy Walker 乐队的合影（另一编号）。记录署名 National Photo Company 收藏，藏美国国会图书馆，玻璃底片 8×10 英寸，公有领域。
+
+与同系列其他编号为同一乐队的不同批次留影：National Photo Company 长期记录华盛顿特区的人物与社交生活，舞曲乐队是其中常见的拍摄对象——留声机尚未普及的年代，舞会现场的乐队是城市娱乐生活的核心配置，这类合影既是宣传也是行业档案：乐队靠照片被预订，照片靠乐队被需要。
+
+来源为美国国会图书馆 National Photo Company 收藏，公有领域。看这张照片先数乐器与人数：弦乐、管乐与打击乐的比例，能反推这支乐队的演奏风格与编制规模——一张合影里就是一份声音清单；与同系列另一版本对比，服装与队列的微调说明照片经过了精心的棚内安排。

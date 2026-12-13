@@ -77,8 +77,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 4e27691a491be7c4c7cc9b2d5c4797dad6c6c9ca6ab81b0ac22b27b0d53dcef2
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1930 年的荷兰纪实照片：马斯特里赫特工艺学校（Ambachtsschool St Maartenslaan）的锻工与焊接教室。源站著录：这是该校位于 Sint Maartenslaan 的实习教室，用于锻铁与焊接技术教学；画面最左侧为教师 L.H. van Bilsen。影像出自马斯特里赫特历史收藏（RHCL Maastricht，GAM 281），摄影署名 Banser。经维基共享资源开放，公有领域。
+  
+  画面是教学场景：锻工与焊接设备、学员与教师构成主体；教师位置由著录明确，照片因此是职业教育史的档案——工艺学校的实习教室，记录了技术教育的物质条件。
+  
+  1930 年的荷兰职业教育正体系化，工艺学校培养工业所需技工；这张照片出自地方历史收藏，与同校其他专业教室照片（钳工、汽车技术）构成系列，是研究地区教育史的常规材料。
+  
+  看这张照片先找锻工设备与焊枪的位置——教学空间里的机器排列，是技术教育史的物证；一张教室照片，记录了一个时代的工匠养成。
 ---
 
 ![Maastricht, Ambachtsschool St Maartens](https://20century.chenhua.net/photos/1930s/auto-13eeaebc-4e27691a.jpg)
 
-1930，跨地域。Banser；来源：维基共享资源，馆藏编号 File:Maastricht, Ambachtsschool St Maartenslaan, smeden & lassen, 1930.jpg。这是一张摄影影像。
+一张 1930 年的荷兰纪实照片：马斯特里赫特工艺学校（Ambachtsschool St Maartenslaan）的锻工与焊接教室。源站著录：这是该校位于 Sint Maartenslaan 的实习教室，用于锻铁与焊接技术教学；画面最左侧为教师 L.H. van Bilsen。影像出自马斯特里赫特历史收藏（RHCL Maastricht，GAM 281），摄影署名 Banser。经维基共享资源开放，公有领域。
+
+画面是教学场景：锻工与焊接设备、学员与教师构成主体；教师位置由著录明确，照片因此是职业教育史的档案——工艺学校的实习教室，记录了技术教育的物质条件。
+
+1930 年的荷兰职业教育正体系化，工艺学校培养工业所需技工；这张照片出自地方历史收藏，与同校其他专业教室照片（钳工、汽车技术）构成系列，是研究地区教育史的常规材料。
+
+看这张照片先找锻工设备与焊枪的位置——教学空间里的机器排列，是技术教育史的物证；一张教室照片，记录了一个时代的工匠养成。

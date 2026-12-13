@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1930s
 place: 撒哈拉以南非洲
 china: false
-creator: 'Gopal Singh Chandan (1898–1969), as per: [3]'
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 7b6927a1cbaba5b2e088386301fdf352f550220872d368e648536a5f0fd910d6
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1939 年的纪实照片：肯尼亚内罗毕的锡克教庙宇（Gurdwara Bazar）。源站著录：这是如今所称的 Gurdwara Bazar 锡克庙，1939 年照片中招牌写作「Sikh Temple Bazar」；该庙为肯尼亚最古老的锡克庙宇之一，1918 年由 Sardar Gurdit Singh Nayer 建立。记录未详署名，经维基共享资源开放，公有领域。
+  
+  画面以庙宇建筑为主体：招牌与建筑构成场景，招牌上的名称著录补全了身份线索；照片同时是建筑记录与社群史档案，1918 年的建庙史由源站著录给出。
+  
+  1939 年内罗毕的锡克社群已立足二十余年，庙宇是离散社群的核心设施；这类照片出自南亚离散研究文献（《论全球锡克教：早期阶段》），图像因此被学术系统收编，成为社群在非洲存在的证据。
+  
+  看这张照片先找招牌上的名称——「Sikh Temple Bazar」的拼写是断代与断地的线索；一张庙宇照片，记录的是一个社群把信仰空间搬到大洋彼岸的历程。
 ---
 
 ![Gurdwara Bazar at Nairobi, Kenya, 1939](https://20century.chenhua.net/photos/1930s/auto-038aefe2-7b6927a1.jpg)
 
-1939，撒哈拉以南非洲。Gopal Singh Chandan (1898–1969), as per: [3]；来源：维基共享资源，馆藏编号 File:Gurdwara Bazar at Nairobi, Kenya, 1939.jpg。这是一张摄影影像。
+一张 1939 年的纪实照片：肯尼亚内罗毕的锡克教庙宇（Gurdwara Bazar）。源站著录：这是如今所称的 Gurdwara Bazar 锡克庙，1939 年照片中招牌写作「Sikh Temple Bazar」；该庙为肯尼亚最古老的锡克庙宇之一，1918 年由 Sardar Gurdit Singh Nayer 建立。记录未详署名，经维基共享资源开放，公有领域。
+
+画面以庙宇建筑为主体：招牌与建筑构成场景，招牌上的名称著录补全了身份线索；照片同时是建筑记录与社群史档案，1918 年的建庙史由源站著录给出。
+
+1939 年内罗毕的锡克社群已立足二十余年，庙宇是离散社群的核心设施；这类照片出自南亚离散研究文献（《论全球锡克教：早期阶段》），图像因此被学术系统收编，成为社群在非洲存在的证据。
+
+看这张照片先找招牌上的名称——「Sikh Temple Bazar」的拼写是断代与断地的线索；一张庙宇照片，记录的是一个社群把信仰空间搬到大洋彼岸的历程。

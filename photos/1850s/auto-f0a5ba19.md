@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_zuid_poort_van_d
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -83,8 +83,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 573ab35787a36cdab1c7908e14027a808800fb68357c329201557529e3f72353
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal」——自泰姬陵平台回望南侧大门。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号 RP-F-F02436），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
+  
+  这个角度少见于普通游客照：多数照片从大门拍向陵墓，而这张是从陵墓拍回大门——站在主建筑上回望来路，中轴线的另一端被收入画面。19 世纪中后期，这类「反向视角」说明摄影师已经开始有意识地探索建筑空间，而不只是记录外观；荷兰国家博物馆的这批印度影像属于英属印度时期档案，作者佚名。
+  
+  看这张照片先找大门与平台的高度关系：从上看下，建筑序列变成平面图——一张照片把「走进去」的体验翻转成「看全景」，这正是摄影对建筑的独特贡献。
 ---
 
 ![Gezicht op de zuid poort van de Taj Ma](https://19century.chenhua.net/photos/1850s/auto-f0a5ba19-573ab357.jpg)
 
-1850，南亚。Rijksmuseum；来源：维基共享资源，馆藏编号 File:Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate to Taj-Mahal-seen from terrace of Taj (titel op object), RP-F-F02436.jpg。这是一张摄影影像。
+一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal」——自泰姬陵平台回望南侧大门。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号 RP-F-F02436），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
+
+这个角度少见于普通游客照：多数照片从大门拍向陵墓，而这张是从陵墓拍回大门——站在主建筑上回望来路，中轴线的另一端被收入画面。19 世纪中后期，这类「反向视角」说明摄影师已经开始有意识地探索建筑空间，而不只是记录外观；荷兰国家博物馆的这批印度影像属于英属印度时期档案，作者佚名。
+
+看这张照片先找大门与平台的高度关系：从上看下，建筑序列变成平面图——一张照片把「走进去」的体验翻转成「看全景」，这正是摄影对建筑的独特贡献。

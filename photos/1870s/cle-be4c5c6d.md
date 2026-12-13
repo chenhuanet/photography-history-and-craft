@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1870s
 place: 跨地域
 china: false
-creator: Bourne & Shepherd (British, active India, 1868–2016)
+creator: Bourne & Shepherd
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 313de02e52bc7b7537459393c32463437d8246a9226728201066aa0f751a23b9
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1870 年的摄影影像，题名《Three of Sri Tung Bahadur Favorite Wives and His Youngest Son》（斯里·冬·巴哈杜尔的三位宠妻与幼子），作者为印度摄影世家鲍恩-谢泼德工作室（Bourne & Shepherd，英国人，1868 年起活跃于印度）；来源为克利夫兰艺术博物馆（馆藏编号 2024.8），CC0 1.0 开放。
+  
+  源站未提供画面著录，可确认的信息来自题名与工作室背景：鲍恩-谢泼德是 19 世纪下半叶印度最著名的摄影机构，在孟买、加尔各答等地设馆，为宫廷、商人、官员与旅客拍摄肖像与风景，客户名单里有王公显贵。这张照片即属于其人物档案：题中的 Sri Tung Bahadur 应为一位有头衔的委托人。
+  
+  1870 年前后的印度，工作室影棚与宫廷肖像并行，家族合影是重要的社交记录形式。
+  
+  看这张照片先看衣料、首饰与坐姿排位——人物关系与身份多半都写在细节里；再想这家工作室的镜头如何同时服务殖民时代与本地社会。
 ---
 
 ![Three of Sri Tung Bahadur's Favorite Wives and His Youngest Son](https://19century.chenhua.net/photos/1870s/cle-be4c5c6d-313de02e.jpg)
 
-c. 1870，跨地域。Bourne & Shepherd (British, active India, 1868–2016)；来源：克利夫兰艺术博物馆，馆藏编号 2024.8。这是一张摄影影像。
+一张约 1870 年的摄影影像，题名《Three of Sri Tung Bahadur Favorite Wives and His Youngest Son》（斯里·冬·巴哈杜尔的三位宠妻与幼子），作者为印度摄影世家鲍恩-谢泼德工作室（Bourne & Shepherd，英国人，1868 年起活跃于印度）；来源为克利夫兰艺术博物馆（馆藏编号 2024.8），CC0 1.0 开放。
+
+源站未提供画面著录，可确认的信息来自题名与工作室背景：鲍恩-谢泼德是 19 世纪下半叶印度最著名的摄影机构，在孟买、加尔各答等地设馆，为宫廷、商人、官员与旅客拍摄肖像与风景，客户名单里有王公显贵。这张照片即属于其人物档案：题中的 Sri Tung Bahadur 应为一位有头衔的委托人。
+
+1870 年前后的印度，工作室影棚与宫廷肖像并行，家族合影是重要的社交记录形式。
+
+看这张照片先看衣料、首饰与坐姿排位——人物关系与身份多半都写在细节里；再想这家工作室的镜头如何同时服务殖民时代与本地社会。

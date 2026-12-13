@@ -77,8 +77,22 @@ image_original_sha256: 074dd200a2c7911ec26052c4230426dc4de52ad2787cc6826243fe86c
 image_processing: long-edge-1600-q82
 title_original: 'La procession - Plaque de verascope - '
 title_note: 去除题名尾随空格
+note: |-
+  一张 1920 年 6 月 13 日的立体照片：法国菲尼斯泰尔省朗代达（Landéda）的天主教宗教游行。影像为 Verascope 立体玻璃版（plaque de verascope），由法国国家图书馆数字化，属其合作 digitisation 项目（文档集 GMBrst001），经维基共享资源开放，公有领域。
+  
+  画面记录游行队伍：宗教仪式的队列、人群与村落空间构成场景；立体玻璃版的形制意味着双影像记录，须以立体镜观看才能还原纵深。
+  
+  Verascope 是十九世纪末起的便携立体相机系统，专产立体照片，供立体镜观看；布列塔尼的宗教游行（indulgence）是当地年度事件，这类照片兼具记录与旅游纪念功能，是地方信仰生活的视觉档案。
+  
+  看这张照片先想立体观看：双影合一后，游行的纵深感会跳出来——那是平面照片给不了的；观看方式本身就是工艺史，立体镜是家庭里的「VR」。
 ---
 
 ![La procession - Plaque de verascope -](https://20century.chenhua.net/photos/1920s/auto-dcb5d0c2-074dd200.jpg)
 
-1920，跨地域。Bibliothèque nationale de France；来源：维基共享资源，馆藏编号 File:La procession - Plaque de verascope - Landéda - 13 juin 1920 - btv1b10108637b (2 of 2).jpg。这是一张摄影影像。
+一张 1920 年 6 月 13 日的立体照片：法国菲尼斯泰尔省朗代达（Landéda）的天主教宗教游行。影像为 Verascope 立体玻璃版（plaque de verascope），由法国国家图书馆数字化，属其合作 digitisation 项目（文档集 GMBrst001），经维基共享资源开放，公有领域。
+
+画面记录游行队伍：宗教仪式的队列、人群与村落空间构成场景；立体玻璃版的形制意味着双影像记录，须以立体镜观看才能还原纵深。
+
+Verascope 是十九世纪末起的便携立体相机系统，专产立体照片，供立体镜观看；布列塔尼的宗教游行（indulgence）是当地年度事件，这类照片兼具记录与旅游纪念功能，是地方信仰生活的视觉档案。
+
+看这张照片先想立体观看：双影合一后，游行的纵深感会跳出来——那是平面照片给不了的；观看方式本身就是工艺史，立体镜是家庭里的「VR」。

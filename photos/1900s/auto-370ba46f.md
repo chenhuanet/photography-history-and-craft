@@ -77,8 +77,18 @@ image_original_sha256: 1094ae4b77ebfbbec224c4c75e52d2797938661c306afff3de94e2ddf
 image_processing: long-edge-1600-q82
 title_original: 'Portrait of Mrs. Gertrude Steindl and '
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1900 年的纪实照片：格特鲁德·施泰德尔夫人（Mrs. Gertrude Steindl，娘家姓布伦南 Brennan）与婴儿的肖像。记录出自澳大利亚昆士兰州立图书馆，摄影者为马里巴勒（Maryborough）的奥莱森与斯特朗照相馆（Olesen and Strong），经维基共享资源开放，无已知版权限制。源站著录描述了画面：母亲身穿刺绣罩衫，头戴布面帽子；婴儿穿着连衣裙、戴着软帽。
+  
+  母子肖像是世纪之交照相馆的标准品类之一：新生命值得被记录，母亲与孩子同框既是家庭叙事，也是商业产品。马里巴勒是昆士兰本地的城镇，Olesen and Strong 这类地方照相馆的档案往往保留大量家族影像——它们是地方史最细密的切片。照片没有留下姓名之外的故事，但服饰细节是可靠的年代锚：刺绣罩衫与布帽的样式，正是 1900 年前后中产家庭女性的日常盛装。
+  
+  看这张照片先读衣料的纹样与帽子的结构——摄影棚的布景如何衬托人物；再看婴儿的姿态：世纪之交为幼童拍照仍需谨慎摆布，画面里的静止就是曝光时间的痕迹。
 ---
 
 ![Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947)](https://20century.chenhua.net/photos/1900s/auto-370ba46f-1094ae4b.jpg)
 
-1900，跨地域。State Library of Queensland, Australia；来源：维基共享资源，馆藏编号 File:Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947).jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：格特鲁德·施泰德尔夫人（Mrs. Gertrude Steindl，娘家姓布伦南 Brennan）与婴儿的肖像。记录出自澳大利亚昆士兰州立图书馆，摄影者为马里巴勒（Maryborough）的奥莱森与斯特朗照相馆（Olesen and Strong），经维基共享资源开放，无已知版权限制。源站著录描述了画面：母亲身穿刺绣罩衫，头戴布面帽子；婴儿穿着连衣裙、戴着软帽。
+
+母子肖像是世纪之交照相馆的标准品类之一：新生命值得被记录，母亲与孩子同框既是家庭叙事，也是商业产品。马里巴勒是昆士兰本地的城镇，Olesen and Strong 这类地方照相馆的档案往往保留大量家族影像——它们是地方史最细密的切片。照片没有留下姓名之外的故事，但服饰细节是可靠的年代锚：刺绣罩衫与布帽的样式，正是 1900 年前后中产家庭女性的日常盛装。
+
+看这张照片先读衣料的纹样与帽子的结构——摄影棚的布景如何衬托人物；再看婴儿的姿态：世纪之交为幼童拍照仍需谨慎摆布，画面里的静止就是曝光时间的痕迹。

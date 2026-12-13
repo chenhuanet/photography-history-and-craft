@@ -74,8 +74,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 41ea40b28851fec05a172860d2568cf11e085b0bfeb92a0d4126e8229c48958b
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1930 年的选美纪实照片：Universal 小姐 1930 获胜者。摄影出自 Joseph M. Maurer；源站著录：照片显示居中戴冠的 Universal 小姐立于台阶上，与九位参赛佳丽同框（Miss Pittsburgh、Miss New York、Miss Detroit、Miss Russia、Miss Roumania、Miss New Jersey、Miss Kentucky、Miss Brooklyn 与 Miss Pennsylvania）；背景为大型世界地图剪影与云朵。影像摄于 1930 年 International Pageant of Pulchritude（国际健美竞赛）。经维基共享资源开放，公有领域。
+  
+  画面以选美皇后与佳丽为主体：戴冠者居中、十人排位、世界地图背景构成场景；著录的完整名单与背景描述复原了这场早期国际选美——1930 年的 International Pageant of Pulchritude 是环球小姐前身系列赛事。
+  
+  1930 年的选美赛事是新兴的娱乐工业，国际参赛说明其早期全球化 ambition；Joseph M. Maurer 的摄影记录了这场赛事；照片因此是娱乐史与性别史的档案——选美作为大众文化的诞生时刻。
+  
+  看这张照片先找戴冠者与名单排位——选美赛事的等级秩序；一张照片里的舞台，是二十世纪大众文化的出生证明，世界地图背景是它的全球化宣言。
 ---
 
 ![Miss Universe 1930 Winners](https://20century.chenhua.net/photos/1930s/auto-f75ad3aa-41ea40b2.jpg)
 
-1930，跨地域。Joseph M. Maurer；来源：维基共享资源，馆藏编号 File:Miss Universe 1930 Winners.jpg。这是一张摄影影像。
+一张 1930 年的选美纪实照片：Universal 小姐 1930 获胜者。摄影出自 Joseph M. Maurer；源站著录：照片显示居中戴冠的 Universal 小姐立于台阶上，与九位参赛佳丽同框（Miss Pittsburgh、Miss New York、Miss Detroit、Miss Russia、Miss Roumania、Miss New Jersey、Miss Kentucky、Miss Brooklyn 与 Miss Pennsylvania）；背景为大型世界地图剪影与云朵。影像摄于 1930 年 International Pageant of Pulchritude（国际健美竞赛）。经维基共享资源开放，公有领域。
+
+画面以选美皇后与佳丽为主体：戴冠者居中、十人排位、世界地图背景构成场景；著录的完整名单与背景描述复原了这场早期国际选美——1930 年的 International Pageant of Pulchritude 是环球小姐前身系列赛事。
+
+1930 年的选美赛事是新兴的娱乐工业，国际参赛说明其早期全球化 ambition；Joseph M. Maurer 的摄影记录了这场赛事；照片因此是娱乐史与性别史的档案——选美作为大众文化的诞生时刻。
+
+看这张照片先找戴冠者与名单排位——选美赛事的等级秩序；一张照片里的舞台，是二十世纪大众文化的出生证明，世界地图背景是它的全球化宣言。

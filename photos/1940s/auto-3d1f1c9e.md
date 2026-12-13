@@ -76,8 +76,18 @@ image_original_sha256: b0a39c9a5bdd1ac831e69c6a957e895b3b196305060e948f22936362b
 image_processing: long-edge-1600-q82
 title_original: 'Poston, Arizona. Adobe factory. Women '
 title_note: 按源站描述补全题名
+note: |-
+  一张 1943 年 1 月 3 日的纪实照片：亚利桑那州波斯顿（Poston）日裔隔离营的土砖厂，女工人们把土砖搬上搅拌台。记录署名弗朗西斯·斯图尔特（Francis Stewart），影像属美国国家档案馆（NARA）藏品，经维基共享资源开放，公有领域。
+  
+  1942 年罗斯福签署第 9066 号行政令，把约十二万日裔美国人强制关进西部隔离营，波斯顿是其中一处；营中居民在铁丝网的围限内自营生计，土砖厂就是隔离营内的小规模工业之一。斯图尔特是 FSA 驻西南部的摄影师，他的照片留下了隔离营日常的一层：被囚禁的人仍在劳动、仍在组织生产——土砖取自营地附近的土场，砖厂与搅拌台都是居民自建的设施。这张照片的重量，全在它的语境里：劳动与囚禁同框。
+  
+  看这张照片先看她们的姿态：搬砖的女工、搅拌台的布局——一座营中砖厂，就是隔离营经济最朴素的剖面。
 ---
 
 ![Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table.](https://20century.chenhua.net/photos/1940s/auto-3d1f1c9e-b0a39c9a.jpg)
 
-1943，北美。Francis Stewart；来源：维基共享资源，馆藏编号 File:Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table. - NARA - 536673.jpg。这是一张摄影影像。
+一张 1943 年 1 月 3 日的纪实照片：亚利桑那州波斯顿（Poston）日裔隔离营的土砖厂，女工人们把土砖搬上搅拌台。记录署名弗朗西斯·斯图尔特（Francis Stewart），影像属美国国家档案馆（NARA）藏品，经维基共享资源开放，公有领域。
+
+1942 年罗斯福签署第 9066 号行政令，把约十二万日裔美国人强制关进西部隔离营，波斯顿是其中一处；营中居民在铁丝网的围限内自营生计，土砖厂就是隔离营内的小规模工业之一。斯图尔特是 FSA 驻西南部的摄影师，他的照片留下了隔离营日常的一层：被囚禁的人仍在劳动、仍在组织生产——土砖取自营地附近的土场，砖厂与搅拌台都是居民自建的设施。这张照片的重量，全在它的语境里：劳动与囚禁同框。
+
+看这张照片先看她们的姿态：搬砖的女工、搅拌台的布局——一座营中砖厂，就是隔离营经济最朴素的剖面。

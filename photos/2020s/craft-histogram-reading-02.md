@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Detailed_view_of_a_camera_flash_trigger_held_in_hand_with_settings_displayed_on_screen.jpg/1920px-Detailed_view_of_a_camera_flash_trigger_held_in_hand_with_settings_displayed_on_screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/02/Detailed_view_of_a_camera_flash_trigger_held_in_hand_with_settings_displayed_on_screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2020 年 5 月 5 日下午拍摄的照片：手持引闪器的设置屏幕，Shixart1985 摄，CC BY 2.0 授权；源站题名即「手持相机闪光引闪器的细部，屏幕上显示设置」。
+  
+  原注的读法是「把感觉换成读数」：参数屏与直方图同理，都是把「感觉」换成「读数」，曝光判断从此有据可依。直方图是曝光的客观读数：左端是阴影、右端是高光，山峰靠右说明曝光充分（在不过曝前提下）；引闪器的参数屏把输出与通道变成可读数字——曝光判断从「看起来对」变成「读数对」。
+  
+  看这块参数屏先找读数：输出档位、通道、组别都在屏上——参数屏与直方图同理，把感觉换成读数，判断才有依据。
 ---
 
 
 ![手持引闪器设置屏](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Detailed_view_of_a_camera_flash_trigger_held_in_hand_with_settings_displayed_on_screen.jpg/1920px-Detailed_view_of_a_camera_flash_trigger_held_in_hand_with_settings_displayed_on_screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2020 年 5 月 5 日下午拍摄的照片：手持引闪器的设置屏幕，Shixart1985 摄，CC BY 2.0 授权；源站题名即「手持相机闪光引闪器的细部，屏幕上显示设置」。
 
-2020，跨地域。Shixart1985；来源：维基共享资源，馆藏编号 File:Detailed view of a camera flash trigger held in hand with settings displayed on screen.jpg。手持引闪器的设置屏幕：参数屏与直方图同理，都是把“感觉”换成“读数”，曝光判断从此有据可依。
+原注的读法是「把感觉换成读数」：参数屏与直方图同理，都是把「感觉」换成「读数」，曝光判断从此有据可依。直方图是曝光的客观读数：左端是阴影、右端是高光，山峰靠右说明曝光充分（在不过曝前提下）；引闪器的参数屏把输出与通道变成可读数字——曝光判断从「看起来对」变成「读数对」。
 
-直方图是曝光的客观读数：左端是阴影、右端是高光，山峰靠右说明曝光充分（在不过曝前提下）。机身屏幕上的直方图比回放图像更可靠——屏幕亮度会骗人，直方图不会。
+看这块参数屏先找读数：输出档位、通道、组别都在屏上——参数屏与直方图同理，把感觉换成读数，判断才有依据。

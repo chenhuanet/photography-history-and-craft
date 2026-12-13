@@ -61,12 +61,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Niagara_Falls_by_Underwood_and_Underwood.jpg/1920px-Niagara_Falls_by_Underwood_and_Underwood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/55/Niagara_Falls_by_Underwood_and_Underwood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1903 年由 Underwood & Underwood 出版的尼亚加拉瀑布立体照片：记录来源维基共享资源，公有领域。画面呈现瀑布与峡谷的立体视图——尼亚加拉是 19 世纪美国最著名的风景圣地，立体照片让无法亲至的观众在自家客厅「看见」瀑布的深度；水雾的纵深、崖壁的层次在立体镜里获得前所未有的临场感，「云游」在 1903 年是字面意义的。Underwood & Underwood 是当时最大的立体照片公司，出版了数万种风景、事件与名胜的立体视图，把美国风景卖向全世界的客厅；立体照片是它的核心产品，公司本身就是一个「图像发行网络」。
+  
+  立体照片从略微不同的角度拍摄两张，经立体镜观看融合成有深度的影像，是 1850–1900 年最流行的居家观图设备——看立体照片先想立体镜：两张略不同的照片经双镜融合成有深度的影像——19 世纪的 3D 不靠眼镜，靠大脑。
 ---
 
 
 ![尼亚加拉瀑布立体照片](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Niagara_Falls_by_Underwood_and_Underwood.jpg/1920px-Niagara_Falls_by_Underwood_and_Underwood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 1903 年由 Underwood & Underwood 出版的尼亚加拉瀑布立体照片：记录来源维基共享资源，公有领域。画面呈现瀑布与峡谷的立体视图——尼亚加拉是 19 世纪美国最著名的风景圣地，立体照片让无法亲至的观众在自家客厅「看见」瀑布的深度；水雾的纵深、崖壁的层次在立体镜里获得前所未有的临场感，「云游」在 1903 年是字面意义的。Underwood & Underwood 是当时最大的立体照片公司，出版了数万种风景、事件与名胜的立体视图，把美国风景卖向全世界的客厅；立体照片是它的核心产品，公司本身就是一个「图像发行网络」。
 
-1903，北美。Underwood & Underwood；来源：维基共享资源，馆藏编号 File:Niagara Falls by Underwood and Underwood.jpg。Underwood & Underwood 1903 年出版的尼亚加拉瀑布立体照片。Underwood 是当时最大的立体照片公司，把美国风景卖向全世界的客厅。
-
-立体照片（stereograph）：从略微不同的角度拍摄的两张照片，经立体镜观看融合成有深度的影像。19 世纪最流行的居家观图设备——玻璃负片立体蛋白照片，是那个年代的“3D 电影”。看立体照片先想立体镜：两张略不同的照片经双镜融合成有深度的影像——19 世纪的 3D 不靠眼镜靠大脑。
+立体照片从略微不同的角度拍摄两张，经立体镜观看融合成有深度的影像，是 1850–1900 年最流行的居家观图设备——看立体照片先想立体镜：两张略不同的照片经双镜融合成有深度的影像——19 世纪的 3D 不靠眼镜，靠大脑。

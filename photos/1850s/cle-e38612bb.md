@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 欧洲
 china: false
-creator: Roger Fenton (British, 1819–1869)
+creator: Roger Fenton
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 061af3bd1687207f3b02b0b5d251daa24601e54b9bd20678eb70dfbe264232c1
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1857 年的照片：题名「北威尔士卢格维河上的矿工桥」（The Miners’ Bridge, on the Llugwy, North Wales），画面主体是威尔士北部卢格维河上的一座桥。记录署名罗杰·芬顿（Roger Fenton，1819–1869），英国摄影师，现藏克利夫兰艺术博物馆，编号 1990.33，CC0 开放。
+  
+  芬顿的名字因克里米亚战争影像（1855 年，公认最早的战地摄影项目）而家喻户晓，但他在战争之前与之余的题材极广：威尔士、苏格兰与英格兰北部的风景、古迹与工业现场均在其镜头下。卢格维河位于卡马登郡山区，「矿工桥」的题名提示当地曾有矿业活动——桥梁影像因此兼有风景与工业考古的双重心境。1857 年的芬顿已是英国摄影界的招牌，其风景照片注重构图的完整与影调的层次。
+  
+  看这张照片先找桥的跨度与水面的关系：芬顿的镜头把「工程」拍进「自然」——桥是人的尺度，峡谷是时间的尺度，一帧里两个尺度对话。
 ---
 
 ![The Miners' Bridge, on the Llugwy, North Wales](https://19century.chenhua.net/photos/1850s/cle-e38612bb-061af3bd.jpg)
 
-1857，欧洲。Roger Fenton (British, 1819–1869)；来源：克利夫兰艺术博物馆，馆藏编号 1990.33。这是一张摄影影像。
+一张 1857 年的照片：题名「北威尔士卢格维河上的矿工桥」（The Miners’ Bridge, on the Llugwy, North Wales），画面主体是威尔士北部卢格维河上的一座桥。记录署名罗杰·芬顿（Roger Fenton，1819–1869），英国摄影师，现藏克利夫兰艺术博物馆，编号 1990.33，CC0 开放。
+
+芬顿的名字因克里米亚战争影像（1855 年，公认最早的战地摄影项目）而家喻户晓，但他在战争之前与之余的题材极广：威尔士、苏格兰与英格兰北部的风景、古迹与工业现场均在其镜头下。卢格维河位于卡马登郡山区，「矿工桥」的题名提示当地曾有矿业活动——桥梁影像因此兼有风景与工业考古的双重心境。1857 年的芬顿已是英国摄影界的招牌，其风景照片注重构图的完整与影调的层次。
+
+看这张照片先找桥的跨度与水面的关系：芬顿的镜头把「工程」拍进「自然」——桥是人的尺度，峡谷是时间的尺度，一帧里两个尺度对话。

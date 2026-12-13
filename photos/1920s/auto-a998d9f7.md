@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1920s
 place: 大洋洲
 china: false
-creator: Item is held by John Oxley Library, State Library of Queensland.
+creator: State Library of Queensland
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -70,8 +70,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 09f288796238e0de90099884fb11a25c33087854d17415cb1060a79e08c77f28
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1920 年代（1920–1930 年间）的昆士兰婚礼合影：一支婚礼队伍在澳大利亚昆士兰州。影像藏于昆士兰州立图书馆 John Oxley Library（编号 StateLibQld 1 80359），记录未详署名，经维基共享资源开放，公有领域。
+  
+  画面是婚礼队伍的标准合影形制：新人居中，亲属与宾客分列两侧，人数与服饰经过安排；图书馆的馆藏编号说明它经过系统编目，属于地方社会史的常规档案细胞。
+  
+  二十年代昆士兰的婚礼摄影多由职业影室掌镜，队伍合影是常见形制：婚礼队伍的规模与结构，本身即是社区人际网络的可视化；公立图书馆的系统收藏使这类照片成为地方史研究的常规材料。
+  
+  看这张照片先数人数与服饰——婚礼队伍的规模、着装与站位，是阶层与社群关系的切片；一张合影里能读出的信息，比新人的誓言更具体。
 ---
 
 ![StateLibQld 1 80359 Queensland wedding](https://20century.chenhua.net/photos/1920s/auto-a998d9f7-09f28879.jpg)
 
-1920，大洋洲。Item is held by John Oxley Library, State Library of Queensland.；来源：维基共享资源，馆藏编号 File:StateLibQld 1 80359 Queensland wedding party, ca. 1920s.jpg。这是一张摄影影像。
+一张约 1920 年代（1920–1930 年间）的昆士兰婚礼合影：一支婚礼队伍在澳大利亚昆士兰州。影像藏于昆士兰州立图书馆 John Oxley Library（编号 StateLibQld 1 80359），记录未详署名，经维基共享资源开放，公有领域。
+
+画面是婚礼队伍的标准合影形制：新人居中，亲属与宾客分列两侧，人数与服饰经过安排；图书馆的馆藏编号说明它经过系统编目，属于地方社会史的常规档案细胞。
+
+二十年代昆士兰的婚礼摄影多由职业影室掌镜，队伍合影是常见形制：婚礼队伍的规模与结构，本身即是社区人际网络的可视化；公立图书馆的系统收藏使这类照片成为地方史研究的常规材料。
+
+看这张照片先数人数与服饰——婚礼队伍的规模、着装与站位，是阶层与社群关系的切片；一张合影里能读出的信息，比新人的誓言更具体。

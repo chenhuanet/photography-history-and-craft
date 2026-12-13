@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 南亚
 china: false
-creator: William Henry Pigou (British, 1818–1858)
+creator: William Henry Pigou
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 4a7d35cf831b13d50eb34e35880d23c27adb16867d3920ef8580b3aaece20b1a
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1857 年的照片，源站题名「Kirwuttee, A Temple, India」——印度的 Kirwuttee 寺庙。记录署名 William Henry Pigou（英国，1818–1858），现藏克利夫兰艺术博物馆（编号 2019.54），CC0 开放。
+  
+  1850 年代英属印度的摄影师多为驻军军官与东印度公司职员，相机是他们的「旅行装备」之一：印度寺庙因建筑复杂、装饰繁密，成为最受欢迎的拍摄对象。Pigou 英年早逝（1858 年卒），这张照片因此可能是其存世作品之一；「Kirwuttee」为源站题名的拼写，具体寺址未详。照片为纪实照片类别，具体印相工艺源站未著录，1850 年代印度多为蛋白印相或火棉胶玻璃干版。
+  
+  看这张照片先看寺庙的塔门与雕刻层次：印度寺庙被 19 世纪的镜头拍成「异教建筑奇观」，这张照片既是记录，也是观看方式的产物——看时不妨多想一层「谁在拍、拍给谁」——一张照片里的观看，从来不只是观看。
 ---
 
 ![Kirwuttee, A Temple, India](https://19century.chenhua.net/photos/1850s/cle-0b3c133d-4a7d35cf.jpg)
 
-c. 1857，南亚。William Henry Pigou (British, 1818–1858)；来源：克利夫兰艺术博物馆，馆藏编号 2019.54。这是一张摄影影像。
+一张约 1857 年的照片，源站题名「Kirwuttee, A Temple, India」——印度的 Kirwuttee 寺庙。记录署名 William Henry Pigou（英国，1818–1858），现藏克利夫兰艺术博物馆（编号 2019.54），CC0 开放。
+
+1850 年代英属印度的摄影师多为驻军军官与东印度公司职员，相机是他们的「旅行装备」之一：印度寺庙因建筑复杂、装饰繁密，成为最受欢迎的拍摄对象。Pigou 英年早逝（1858 年卒），这张照片因此可能是其存世作品之一；「Kirwuttee」为源站题名的拼写，具体寺址未详。照片为纪实照片类别，具体印相工艺源站未著录，1850 年代印度多为蛋白印相或火棉胶玻璃干版。
+
+看这张照片先看寺庙的塔门与雕刻层次：印度寺庙被 19 世纪的镜头拍成「异教建筑奇观」，这张照片既是记录，也是观看方式的产物——看时不妨多想一层「谁在拍、拍给谁」——一张照片里的观看，从来不只是观看。

@@ -17,8 +17,7 @@ medium: 纪实照片
 period: 1860s
 place: Suez, Egypt
 china: false
-creator: Cuvier (18..-18..? ; photographe). Photographe Entreprise Couvreux (Vigneux).
-  Fonction indéterminée
+creator: Cuvier
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +76,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 57e1c66a4223cd793a63762e7fbc8f17aa6729704bc54c3107d7d6de04b3cd73
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 1860 年代苏伊士地峡 album 照片：《苏伊士地峡相册》第 15 幅（共 48 幅）。记录署名库维耶（Cuvier），1860 年代驻埃及摄影师，为法国承包商 A. 库弗雷（Entreprise Couvreux，维涅）拍摄；经维基共享资源开放，公有领域，法国国家图书馆藏（编号 btv1b84514946）。
+  
+  苏伊士运河开凿的十年里，工地影像承担双重职能：对内记录进度与机械调配，对外向出资者与公众展示「进行中的世界工程」。源站法文主题词涵盖设计施工、工地、机械与机车；相册前段编号（15/48）大致对应早期施工场景。
+  
+  看这帧图先找人力与机械的比例：运河早期施工几乎全凭劳动强度，机械密度随工期上升——对比相册前后帧，就能读出一条工程的节奏曲线。
 ---
 
 ![Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à El-Guisr (Egypte) - btv1b84514946 (15 of 48)](https://19century.chenhua.net/photos/1860s/auto-e280aab3-57e1c66a.jpg)
 
-1860s，Suez, Egypt。Cuvier (18..-18..? ; photographe). Photographe Entreprise Couvreux (Vigneux). Fonction indéterminée；来源：维基共享资源，馆藏编号 File:Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à El-Guisr (Egypte) - btv1b84514946 (15 of 48).jpg。
+一帧 1860 年代苏伊士地峡 album 照片：《苏伊士地峡相册》第 15 幅（共 48 幅）。记录署名库维耶（Cuvier），1860 年代驻埃及摄影师，为法国承包商 A. 库弗雷（Entreprise Couvreux，维涅）拍摄；经维基共享资源开放，公有领域，法国国家图书馆藏（编号 btv1b84514946）。
+
+苏伊士运河开凿的十年里，工地影像承担双重职能：对内记录进度与机械调配，对外向出资者与公众展示「进行中的世界工程」。源站法文主题词涵盖设计施工、工地、机械与机车；相册前段编号（15/48）大致对应早期施工场景。
+
+看这帧图先找人力与机械的比例：运河早期施工几乎全凭劳动强度，机械密度随工期上升——对比相册前后帧，就能读出一条工程的节奏曲线。

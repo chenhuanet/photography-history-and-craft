@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 跨地域
 china: false
-creator: Reutlinger Studios (French, active 1850s-1937)
+creator: Reutlinger Studios
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 28070bbdf760ea1e5c1af9834769dbea419db414ab34483c5bde64ba847621d5
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1880 至 1890 年代的照片：一名系蕾丝领、手持玩具步枪的小男孩的无题肖像。记录署名 Reutlinger Studios（法国，活跃于 1850 年代至 1937 年）——19 世纪后半叶巴黎最成功的摄影工作室之一，以艺术化儿童与名人肖像著称；现藏克利夫兰艺术博物馆（编号 2022.421），CC0 开放。
+  
+  Reutlinger 工作室把儿童摄影做成了商品门类：男孩的蕾丝领与玩具步枪是当时中产家庭男孩的标准装扮——成人的微缩版。这类影像在巴黎的相册市场大量流通，儿童像的「可爱」与「庄重」并存，恰是维多利亚时代童年观的写照：孩子被当作小大人来拍。看这张照片先看玩具与服装的并置：玩具步枪的严肃感与孩童的体型反差，就是这类儿童肖像的全部戏剧性——镜头里的童年，是一场小型的成人仪式。镜头里的童年，是一场小型的成人仪式——玩具与蕾丝领的反差即全部戏剧性。
 ---
 
 ![Untitled (young boy with lace collar and toy rifle)](https://19century.chenhua.net/photos/1880s/cle-c4633de1-28070bbd.jpg)
 
-1880s–90s，跨地域。Reutlinger Studios (French, active 1850s-1937)；来源：克利夫兰艺术博物馆，馆藏编号 2022.421。这是一张摄影影像。
+一张约 1880 至 1890 年代的照片：一名系蕾丝领、手持玩具步枪的小男孩的无题肖像。记录署名 Reutlinger Studios（法国，活跃于 1850 年代至 1937 年）——19 世纪后半叶巴黎最成功的摄影工作室之一，以艺术化儿童与名人肖像著称；现藏克利夫兰艺术博物馆（编号 2022.421），CC0 开放。
+
+Reutlinger 工作室把儿童摄影做成了商品门类：男孩的蕾丝领与玩具步枪是当时中产家庭男孩的标准装扮——成人的微缩版。这类影像在巴黎的相册市场大量流通，儿童像的「可爱」与「庄重」并存，恰是维多利亚时代童年观的写照：孩子被当作小大人来拍。看这张照片先看玩具与服装的并置：玩具步枪的严肃感与孩童的体型反差，就是这类儿童肖像的全部戏剧性——镜头里的童年，是一场小型的成人仪式。镜头里的童年，是一场小型的成人仪式——玩具与蕾丝领的反差即全部戏剧性。

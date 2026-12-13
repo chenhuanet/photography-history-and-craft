@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1940s
 place: 跨地域
 china: false
-creator: U.S. Coast Guard USCGHQ by [null Courtesy]
+creator: U.S. Coast Guard
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 9088b975ca091bbe818bd4222cbfb70bed9a3c4d4bffb74f63d9481cdd7cac84
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1944 年的诺曼底纪实照片：步兵登陆艇 LCI-93 在 D 日登陆之后很久，仍搁浅在奥马哈海滩上，已被剥除、废弃。源站著录引 navsource.org 说明其状态；影像由美国海岸警卫队发布（编号 201105-G-G0000-1008），经维基共享资源开放，公有领域。
+  
+  登陆艇是一次性消耗品：抢滩、搁浅、退潮时往往被弃于滩头，LCI-93 就是其中一例——艇体被剥去设备、搁浅成废墟，战后成为海滩上最常见的「纪念碑」。这张照片的拍摄时间点很重要：著录写明「D 日之后很久」，即登陆艇热潮退去、海滩开始清理的阶段，废弃的船壳与滩头残骸一起，标记出战役的时间层——胜利的海滩，最先记住的是消耗——这些船壳也是滩头清理阶段的一部分。
+  
+  看这张照片先找剥蚀的痕迹：船体缺失了什么设备、搁浅的姿态如何——一艘被剥光的登陆艇，就是一堂两栖战的成本课。
 ---
 
 ![Landing Craft Infantry ship (6414576)](https://20century.chenhua.net/photos/1940s/auto-1bd31b96-9088b975.jpg)
 
-1944，跨地域。U.S. Coast Guard USCGHQ by [null Courtesy]；来源：维基共享资源，馆藏编号 File:Landing Craft Infantry ship (6414576).jpg。这是一张摄影影像。
+一张 1944 年的诺曼底纪实照片：步兵登陆艇 LCI-93 在 D 日登陆之后很久，仍搁浅在奥马哈海滩上，已被剥除、废弃。源站著录引 navsource.org 说明其状态；影像由美国海岸警卫队发布（编号 201105-G-G0000-1008），经维基共享资源开放，公有领域。
+
+登陆艇是一次性消耗品：抢滩、搁浅、退潮时往往被弃于滩头，LCI-93 就是其中一例——艇体被剥去设备、搁浅成废墟，战后成为海滩上最常见的「纪念碑」。这张照片的拍摄时间点很重要：著录写明「D 日之后很久」，即登陆艇热潮退去、海滩开始清理的阶段，废弃的船壳与滩头残骸一起，标记出战役的时间层——胜利的海滩，最先记住的是消耗——这些船壳也是滩头清理阶段的一部分。
+
+看这张照片先找剥蚀的痕迹：船体缺失了什么设备、搁浅的姿态如何——一艘被剥光的登陆艇，就是一堂两栖战的成本课。

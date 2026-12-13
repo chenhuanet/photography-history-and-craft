@@ -18,8 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 跨地域
 china: false
-creator: This image is available from the Brown University Library under the digital
-  ID 1303846758468752 .
+creator: Brown University Library
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -82,8 +81,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: c2c343b2562dc305cd5bf69fdf040b4e17364b743fa3dd3dff458c4e08939046
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：「La Rue des nations, Exposition Universelle 1900」——1900 年巴黎世界博览会的「民族街」，画面为西班牙王宫（Pavillon royal de l’Espagne）。记录出自布朗大学图书馆（数字 ID 1303846758468752），经维基共享资源开放，公有领域。源站著录写明：民族街位于塞纳河左岸、埃菲尔铁塔与荣军院广场之间，容纳了博览会的大多数外国馆，部分位于 Trocadéro 花园。
+  
+  1900 年巴黎世博会是世纪之交最大的国际展会：民族街把外国馆排成一条「国际建筑展」——各国以馆体展示国家形象，西班牙王宫是其中一座。这类照片属于世博会档案：建筑、街道与人流，构成一场世界博览的空间史。
+  
+  看这张照片先注意西班牙王宫的立面与街道的透视：各国馆并置的排场——「民族街」的名字，就是它的策展逻辑；一张照片里，一条街的宽度装下了半个世界。
 ---
 
 ![La Rue des nations, Exposition Univers](https://20century.chenhua.net/photos/1900s/auto-18037cff-c2c343b2.jpg)
 
-1900，跨地域。This image is available from the Brown University Library under the digital ID 1303846758468752 .；来源：维基共享资源，馆藏编号 File:La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal de l'Espagne.jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：「La Rue des nations, Exposition Universelle 1900」——1900 年巴黎世界博览会的「民族街」，画面为西班牙王宫（Pavillon royal de l’Espagne）。记录出自布朗大学图书馆（数字 ID 1303846758468752），经维基共享资源开放，公有领域。源站著录写明：民族街位于塞纳河左岸、埃菲尔铁塔与荣军院广场之间，容纳了博览会的大多数外国馆，部分位于 Trocadéro 花园。
+
+1900 年巴黎世博会是世纪之交最大的国际展会：民族街把外国馆排成一条「国际建筑展」——各国以馆体展示国家形象，西班牙王宫是其中一座。这类照片属于世博会档案：建筑、街道与人流，构成一场世界博览的空间史。
+
+看这张照片先注意西班牙王宫的立面与街道的透视：各国馆并置的排场——「民族街」的名字，就是它的策展逻辑；一张照片里，一条街的宽度装下了半个世界。

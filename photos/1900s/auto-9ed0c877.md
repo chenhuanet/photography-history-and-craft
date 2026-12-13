@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 跨地域
 china: false
-creator: Miscellaneous Items in High Demand, PPOC, Library of Congress
+creator: Library of Congress
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -79,8 +79,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1ca488970c005e2e4d1559a479d4d7ffb0d5b708c25118ad8f55e589b0da12ff
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1901 年的玻璃底片照片：美国华盛顿特区西北区 E 街（E Street, N.W.）北侧，自 13 街向东望的街景，转角处有一家理发店与其他商铺，出自美国国会图书馆（Library of Congress）藏，编号 LCCN2016646806，玻璃底片尺寸 13×18 厘米（5×7 格式），经维基共享资源开放，公有领域。源站著录归入「高需求杂项」（Miscellaneous Items in High Demand）收藏。
+  
+  华盛顿特区在世纪之交的城市扩张中，E 街一带是住宅与商业混合的街区；照片记录的转角理发店是街区商业的典型形态——理发店在二十世纪初兼营剃头、修面与简单医疗（放血、拔牙），是社区的多功能场所。玻璃底片的 5×7 格式是专业摄影的标准尺寸，负片的细节保存完好。这张照片与同收藏的华盛顿街景照片共同构成特区城市史的图像档案。
+  
+  国会图书馆的收藏使其可全球检索。公有领域意味着可自由研究。
+  
+  看这张照片先找转角理发店的招牌与门面，再数同街的其他商铺——一条街的商业生态，就藏在店招的密度里。
 ---
 
 ![View of E Street, N.W., North side, lo](https://20century.chenhua.net/photos/1900s/auto-9ed0c877-1ca48897.jpg)
 
-1901，跨地域。Miscellaneous Items in High Demand, PPOC, Library of Congress；来源：维基共享资源，馆藏编号 File:View of E Street, N.W., North side, looking East from 13th Street with barber shop on the corner with other nearby businesses LCCN2016646806.jpg。这是一张摄影影像。
+一张 1901 年的玻璃底片照片：美国华盛顿特区西北区 E 街（E Street, N.W.）北侧，自 13 街向东望的街景，转角处有一家理发店与其他商铺，出自美国国会图书馆（Library of Congress）藏，编号 LCCN2016646806，玻璃底片尺寸 13×18 厘米（5×7 格式），经维基共享资源开放，公有领域。源站著录归入「高需求杂项」（Miscellaneous Items in High Demand）收藏。
+
+华盛顿特区在世纪之交的城市扩张中，E 街一带是住宅与商业混合的街区；照片记录的转角理发店是街区商业的典型形态——理发店在二十世纪初兼营剃头、修面与简单医疗（放血、拔牙），是社区的多功能场所。玻璃底片的 5×7 格式是专业摄影的标准尺寸，负片的细节保存完好。这张照片与同收藏的华盛顿街景照片共同构成特区城市史的图像档案。
+
+国会图书馆的收藏使其可全球检索。公有领域意味着可自由研究。
+
+看这张照片先找转角理发店的招牌与门面，再数同街的其他商铺——一条街的商业生态，就藏在店招的密度里。

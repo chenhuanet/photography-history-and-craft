@@ -18,7 +18,7 @@ medium: 航天影像
 period: 2010s
 place: 太空
 china: false
-creator: NASA/Scott Kelly
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -73,8 +73,18 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 7994905d668eb27bdb89eb7e3c3584cce167a9d533adc7bf0ee58a3222799424
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 2015 年 7 月的航天影像：国际空间站第 44 期长期考察乘组的夜间地球观测——南半球极光，由 NASA 宇航员斯科特·凯利拍摄，源站著录记拍摄日 2015 年 7 月 13 日，记录署名 NASA/Scott Kelly，公有领域。
+  
+  夜间观测是宇航员摄影的「加时赛」：白天的轨道拍地表，夜晚的轨道拍城市灯光、闪电与极光——凯利这帧拍的是南半球极光在夜侧的边缘。空间站上的夜晚比白天短得多，一次轨道只有几十分钟的夜段，拍到什么全凭运气与坚持；运气是条件，坚持是选择，这张照片两个都占了。
+  
+  看这帧影像先找极光与城市光的对比：一种来自太阳，一种来自人类——夜侧的地球，两种光在同一个画面里；太阳的光与人的光，在轨道上第一次平起平坐。太阳的光与人的光在轨道上第一次平起平坐，这帧影像拍了平权。
 ---
 
 ![ISS-44 Night Earth Observation of an A](https://21century.chenhua.net/photos/2010s/auto-6eddacc9-7994905d.jpg)
 
-2015，太空。NASA/Scott Kelly；来源：维基共享资源，馆藏编号 File:ISS-44 Night Earth Observation of an Aurora Australis.jpg。这是一张航天影像。
+一帧 2015 年 7 月的航天影像：国际空间站第 44 期长期考察乘组的夜间地球观测——南半球极光，由 NASA 宇航员斯科特·凯利拍摄，源站著录记拍摄日 2015 年 7 月 13 日，记录署名 NASA/Scott Kelly，公有领域。
+
+夜间观测是宇航员摄影的「加时赛」：白天的轨道拍地表，夜晚的轨道拍城市灯光、闪电与极光——凯利这帧拍的是南半球极光在夜侧的边缘。空间站上的夜晚比白天短得多，一次轨道只有几十分钟的夜段，拍到什么全凭运气与坚持；运气是条件，坚持是选择，这张照片两个都占了。
+
+看这帧影像先找极光与城市光的对比：一种来自太阳，一种来自人类——夜侧的地球，两种光在同一个画面里；太阳的光与人的光，在轨道上第一次平起平坐。太阳的光与人的光在轨道上第一次平起平坐，这帧影像拍了平权。

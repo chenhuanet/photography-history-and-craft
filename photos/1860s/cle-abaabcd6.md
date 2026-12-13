@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 跨地域
 china: false
-creator: Louis-Théophile Marie Rousselet (French, 1845–1929)
+creator: Louis-Théophile Marie Rousselet
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: cc28c243b376a07de06d388fe0f9f5b3a3932947b76eaf81de0656943babc676
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度宗教景观照片：贝拿勒斯的达萨瓦斯·梅达河坛（The Ghat of Dasaswa Medh, Bénarès）。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.34，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是恒河河坛的一级石阶：河坛（ghat）是恒河岸边的阶梯式平台，用于沐浴、祭祀与火化，是印度教圣地城市的标准景观。贝拿勒斯（即瓦拉纳西）是恒河河坛最密集的城市。就年代推断，这张多为蛋白印相。
+  
+  1860 年代，恒河河坛是英国旅行者最感兴趣的「东方信仰」现场：照片既记录宗教生活，也把圣地转化为可流通的影像。CC0 许可下，这张照片可自由使用。
+  
+  看这张照片先找石阶的层叠与水面的交界：河坛如何把信仰组织成空间；再看岸上的人物活动——沐浴、祭祀或等待，河坛照片的灵魂是人与河的仪式关系。
 ---
 
 ![The Ghat of Dasaswa Medh, Bénarès](https://19century.chenhua.net/photos/1860s/cle-abaabcd6-cc28c243.jpg)
 
-1865–68, published 1869–70，跨地域。Louis-Théophile Marie Rousselet (French, 1845–1929)；来源：克利夫兰艺术博物馆，馆藏编号 2022.58.34。这是一张摄影影像。
+一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度宗教景观照片：贝拿勒斯的达萨瓦斯·梅达河坛（The Ghat of Dasaswa Medh, Bénarès）。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.34，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是恒河河坛的一级石阶：河坛（ghat）是恒河岸边的阶梯式平台，用于沐浴、祭祀与火化，是印度教圣地城市的标准景观。贝拿勒斯（即瓦拉纳西）是恒河河坛最密集的城市。就年代推断，这张多为蛋白印相。
+
+1860 年代，恒河河坛是英国旅行者最感兴趣的「东方信仰」现场：照片既记录宗教生活，也把圣地转化为可流通的影像。CC0 许可下，这张照片可自由使用。
+
+看这张照片先找石阶的层叠与水面的交界：河坛如何把信仰组织成空间；再看岸上的人物活动——沐浴、祭祀或等待，河坛照片的灵魂是人与河的仪式关系。

@@ -73,8 +73,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a72a43d6ab9cfd5c1acb805b4a931960f90dcbe709bfc3c37871305482a8a95a
 image_processing: long-edge-1600-q82
+note: |-
+  一幅 1883 年的石版画：《Brooklyn Museum - Birds-Eye View of the Great New York and Brooklyn Bridge and Grand Display of Fire Works on Opening Night》（纽约与布鲁克林大桥鸟瞰图暨开幕之夜烟花盛景），作者佚名，纽约；来源维基共享资源，公有领域。
+  
+  源站未提供画面著录，可确认的信息来自题名与图像类别：这是一幅鸟瞰图（birds-eye view）——19 世纪美国常见的纪念图形式，以高视点绘制城市与事件全景；题名交代了内容：大桥开幕之夜（1883 年 5 月）的桥体全景与烟花表演。石版画是当时的印刷复制方式，此类「开幕纪念图」多由绘图师依照片与现场速写绘制，供家庭与商店悬挂。
+  
+  大桥开幕之夜的庆典是纽约城市史的场面，图像把它定格成可复制的版本。
+  
+  看这幅图先找大桥的鸟瞰全貌与两岸城区，再找夜空中的烟花——鸟瞰图的看点，是把庆典的「全貌」变成一张图。鸟瞰图的看点，是把庆典的全貌变成一张可悬挂的图。
 ---
 
 ![Brooklyn Museum - Bird's-Eye View of the Great New York and Brooklyn Bridge and Grand Display of Fire Works on Opening Night](https://19century.chenhua.net/photos/1880s/auto-dc312b4f-a72a43d6.jpg)
 
-1883，New York。佚名；来源：维基共享资源，馆藏编号 File:Brooklyn Museum - Bird's-Eye View of the Great New York and Brooklyn Bridge and Grand Display of Fire Works on Opening Night.jpg。
+一幅 1883 年的石版画：《Brooklyn Museum - Birds-Eye View of the Great New York and Brooklyn Bridge and Grand Display of Fire Works on Opening Night》（纽约与布鲁克林大桥鸟瞰图暨开幕之夜烟花盛景），作者佚名，纽约；来源维基共享资源，公有领域。
+
+源站未提供画面著录，可确认的信息来自题名与图像类别：这是一幅鸟瞰图（birds-eye view）——19 世纪美国常见的纪念图形式，以高视点绘制城市与事件全景；题名交代了内容：大桥开幕之夜（1883 年 5 月）的桥体全景与烟花表演。石版画是当时的印刷复制方式，此类「开幕纪念图」多由绘图师依照片与现场速写绘制，供家庭与商店悬挂。
+
+大桥开幕之夜的庆典是纽约城市史的场面，图像把它定格成可复制的版本。
+
+看这幅图先找大桥的鸟瞰全貌与两岸城区，再找夜空中的烟花——鸟瞰图的看点，是把庆典的「全貌」变成一张图。鸟瞰图的看点，是把庆典的全貌变成一张可悬挂的图。

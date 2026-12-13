@@ -77,8 +77,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 53c0fc703437c0289dc3eba1ab0e8dd53cf4c10402e24b76e9f61a39ded1e961
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1900 年的彩色照相（photochrom）印刷影像：芝加哥河南支（South Branch of the Chicago River）第 14 街一带向北望去的景象。记录出自底特律出版公司（Detroit Publishing Co.），属彩色印刷品类，藏于美国国会图书馆，经维基共享资源开放，公有领域。源站著录点出了画面要素：爱荷华号（Iowa）、 Rock Island A 与 Rock Island B 两座谷物升降机的塔楼可见；这一河段后来在 1927–29 年的河道 straightening 工程中被填平。
+  
+  coloro chrom（photochrom）是世纪之交最精美的彩色印刷工艺：以石版分色再手工套印，色彩饱和而细腻，底特律出版公司用它可以批量发行「彩色美国」。芝加哥河段的谷物电梯是十九世纪末美国中西部农业的枢纽：谷物在此入湖船，电梯的高度就是商品粮的吞吐量。
+  
+  看这张照片先找电梯群的轮廓与色彩——谷物贸易的天际线；再想河道的命运：1900 年的这一湾河水，二十七年后被填进城市骨架。
 ---
 
 ![South Branch of the Chicago River at 1](https://20century.chenhua.net/photos/1900s/auto-4585ebab-53c0fc70.jpg)
 
-1900，北美。Detroit Publishing Co；来源：维基共享资源，馆藏编号 File:South Branch of the Chicago River at 14th Street 1900 photochrom.jpg。这是一幅彩色印刷。
+一张 1900 年的彩色照相（photochrom）印刷影像：芝加哥河南支（South Branch of the Chicago River）第 14 街一带向北望去的景象。记录出自底特律出版公司（Detroit Publishing Co.），属彩色印刷品类，藏于美国国会图书馆，经维基共享资源开放，公有领域。源站著录点出了画面要素：爱荷华号（Iowa）、 Rock Island A 与 Rock Island B 两座谷物升降机的塔楼可见；这一河段后来在 1927–29 年的河道 straightening 工程中被填平。
+
+coloro chrom（photochrom）是世纪之交最精美的彩色印刷工艺：以石版分色再手工套印，色彩饱和而细腻，底特律出版公司用它可以批量发行「彩色美国」。芝加哥河段的谷物电梯是十九世纪末美国中西部农业的枢纽：谷物在此入湖船，电梯的高度就是商品粮的吞吐量。
+
+看这张照片先找电梯群的轮廓与色彩——谷物贸易的天际线；再想河道的命运：1900 年的这一湾河水，二十七年后被填进城市骨架。

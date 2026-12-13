@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 跨地域
 china: false
-creator: William C. North (American, 1814–1890)
+creator: William C. North
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 3250425aae5b8da587240e38b05ae889d8d8cad1f9a17031df189d8762f6e401
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1857 至 1858 年的肖像照片：题名「约翰·D. 洛克菲勒像」（Portrait of John D. Rockefeller），画中人即未来的标准石油创始人，其时年仅二十七岁上下，尚未登上石油王座。记录署名 William C. North（1814–1890），俄亥俄州摄影师，现藏克利夫兰艺术博物馆，编号 2023.130，CC0 开放。
+  
+  这是一张罕见的时间胶囊：洛克菲勒的石油帝国在 1863 年才开始，1857 年的他仍是克利夫兰的佣金商人与早期投资者——照片先于传奇。俄亥俄的摄影师为本地工商界拍摄肖像蔚然成风，客户名单里后来出了州长、参议员与实业家。此类影像多为 albumen 印相（蛋白印相），影调柔和，适合表现正装的毛呢与马甲面料。
+  
+  看这张肖像先找眼神与衣领：一张后来的巨富像拍于发迹之前，表情里有没有预示——当然不保证有；但衣着的规整与镜头的郑重，已经是那个年代对「体面」的全部定义。
 ---
 
 ![Portrait of John D. Rockefeller](https://19century.chenhua.net/photos/1850s/cle-93a62f9a-3250425a.jpg)
 
-1857–58，跨地域。William C. North (American, 1814–1890)；来源：克利夫兰艺术博物馆，馆藏编号 2023.130。这是一张摄影影像。
+一张 1857 至 1858 年的肖像照片：题名「约翰·D. 洛克菲勒像」（Portrait of John D. Rockefeller），画中人即未来的标准石油创始人，其时年仅二十七岁上下，尚未登上石油王座。记录署名 William C. North（1814–1890），俄亥俄州摄影师，现藏克利夫兰艺术博物馆，编号 2023.130，CC0 开放。
+
+这是一张罕见的时间胶囊：洛克菲勒的石油帝国在 1863 年才开始，1857 年的他仍是克利夫兰的佣金商人与早期投资者——照片先于传奇。俄亥俄的摄影师为本地工商界拍摄肖像蔚然成风，客户名单里后来出了州长、参议员与实业家。此类影像多为 albumen 印相（蛋白印相），影调柔和，适合表现正装的毛呢与马甲面料。
+
+看这张肖像先找眼神与衣领：一张后来的巨富像拍于发迹之前，表情里有没有预示——当然不保证有；但衣着的规整与镜头的郑重，已经是那个年代对「体面」的全部定义。

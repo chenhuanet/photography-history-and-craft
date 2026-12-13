@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1890s
 place: 北美
 china: false
-creator: Robert Stuart Redfield (American, 1849–1923)
+creator: Robert Stuart Redfield
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: fdad51318b82d2003d2e2ee03b29d148d86fe66162644c66dc09a8d0f2ca7c1d
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1890 年 7 月 22 日的照片：「Mount Washington, Massachusetts, July 22, 1890」——华盛顿山。记录署名罗伯特·斯图尔特·雷德菲尔德（Robert Stuart Redfield），藏克利夫兰艺术博物馆，编号 1994.279，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+  
+  新罕布什尔州的华盛顿山是阿巴拉契亚山脉的东部最高峰之一（记录地名「马萨诸塞」与今地望不符，正文按题名收录，具体州份存疑）；十九世纪末，铁路与山地旅馆把登山变成大众休闲，夏季山顶游客云集，山景照片随之成为旅游纪念品。雷德菲尔德的署名显示这张照片出自职业摄影师或旅游摄影商——照片与旅游工业是同步的。
+  
+  看这张照片先注意山脊线与天空的比例：夏季的正午光把山体的纹理压得平实——一张「到此一游」的照片，也是山地旅游史的档案；这张图记录了那个年代人如何「占领」一座山。
 ---
 
 ![Mount Washington, Massachusetts, July 22, 1890](https://19century.chenhua.net/photos/1890s/cle-d1e341b2-fdad5131.jpg)
 
-1890，北美。Robert Stuart Redfield (American, 1849–1923)；来源：克利夫兰艺术博物馆，馆藏编号 1994.279。这是一张摄影影像。
+一张 1890 年 7 月 22 日的照片：「Mount Washington, Massachusetts, July 22, 1890」——华盛顿山。记录署名罗伯特·斯图尔特·雷德菲尔德（Robert Stuart Redfield），藏克利夫兰艺术博物馆，编号 1994.279，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+
+新罕布什尔州的华盛顿山是阿巴拉契亚山脉的东部最高峰之一（记录地名「马萨诸塞」与今地望不符，正文按题名收录，具体州份存疑）；十九世纪末，铁路与山地旅馆把登山变成大众休闲，夏季山顶游客云集，山景照片随之成为旅游纪念品。雷德菲尔德的署名显示这张照片出自职业摄影师或旅游摄影商——照片与旅游工业是同步的。
+
+看这张照片先注意山脊线与天空的比例：夏季的正午光把山体的纹理压得平实——一张「到此一游」的照片，也是山地旅游史的档案；这张图记录了那个年代人如何「占领」一座山。

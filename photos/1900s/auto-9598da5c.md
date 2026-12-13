@@ -17,8 +17,7 @@ medium: 纪实照片
 period: 1900s
 place: 中亚
 china: false
-creator: Cintract, Albert (1872-1954). Photographe Duval, Henri (18..-19.. ; photographe).
-  Photographe de l'oeuvre reproduite. Do
+creator: Cintract, Albert
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -80,8 +79,22 @@ image_original_sha256: 85868bc0b3d1f79c2e387b76b3f6ff3342320e8927891e1578623a52e
 image_processing: long-edge-1600-q82
 title_original: Mosquée d'Anaou près d'Askabad (Turkes
 title_note: 按源站描述补全题名
+note: |-
+  一张拍摄于 1900 至 1920 年之间的纪实照片：中亚阿纳乌（Anau）附近阿斯克巴德（Askabad，今土库曼斯坦 Mary 州一带）的清真寺，作者为 Henri Duval，复制照片由 A. Cintract（1872—1954）为法国地理学会（Société de géographie）制版，藏于法国国家图书馆（Bibliothèque nationale de France），编号 btv1b53028419j，经维基共享资源开放，公有领域。源站主题标注为「俄属突厥斯坦」（Turkestan Russe）。
+  
+  阿纳乌（Anau）是中亚最古老的聚落遗址之一，位于今土库曼斯坦境内；十九世纪末二十世纪初，俄属中亚的考察活动频繁，法国地理学会等机构资助或合作出版了大量中亚影像。这张照片的著录链条完整：Duval 拍摄、Cintract 制版、地理学会出版——一件摄影作品的完整生产流程在十九字的署名里可见。玻璃底片（PhoVerre 系列）是当时的档案载体。
+  
+  法国国家图书馆的收藏使其成为全球可检索的中亚史料。公有领域意味着可自由引用。
+  
+  看这张照片先找清真寺的建筑形制与周边环境，再读署名里的分工——一张照片的诞生，需要一个拍摄者、一个制版师和一个出版机构。
 ---
 
 ![Mosquée d'Anaou près d'Askabad (Turkestan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://20century.chenhua.net/photos/1900s/auto-9598da5c-85868bc0.jpg)
 
-1900，中亚。Cintract, Albert (1872-1954). Photographe Duval, Henri (18..-19.. ; photographe). Photographe de l'oeuvre reproduite. Do；来源：维基共享资源，馆藏编号 File:Mosquée d'Anaou près d'Askabad (Turkestan) - H(enri) Duval ; (photogr. reprod. par A. Cintract pour la) Société de géographie - btv1b53028419j.jpg。这是一张摄影影像。
+一张拍摄于 1900 至 1920 年之间的纪实照片：中亚阿纳乌（Anau）附近阿斯克巴德（Askabad，今土库曼斯坦 Mary 州一带）的清真寺，作者为 Henri Duval，复制照片由 A. Cintract（1872—1954）为法国地理学会（Société de géographie）制版，藏于法国国家图书馆（Bibliothèque nationale de France），编号 btv1b53028419j，经维基共享资源开放，公有领域。源站主题标注为「俄属突厥斯坦」（Turkestan Russe）。
+
+阿纳乌（Anau）是中亚最古老的聚落遗址之一，位于今土库曼斯坦境内；十九世纪末二十世纪初，俄属中亚的考察活动频繁，法国地理学会等机构资助或合作出版了大量中亚影像。这张照片的著录链条完整：Duval 拍摄、Cintract 制版、地理学会出版——一件摄影作品的完整生产流程在十九字的署名里可见。玻璃底片（PhoVerre 系列）是当时的档案载体。
+
+法国国家图书馆的收藏使其成为全球可检索的中亚史料。公有领域意味着可自由引用。
+
+看这张照片先找清真寺的建筑形制与周边环境，再读署名里的分工——一张照片的诞生，需要一个拍摄者、一个制版师和一个出版机构。

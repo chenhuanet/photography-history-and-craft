@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 跨地域
 china: false
-creator: Jean-Baptiste Émile (Eugène) Colliau (French, 1826–1884)
+creator: Jean-Baptiste Émile Colliau
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 03911e16bb9e24fa6a7a97d7e3f64bf75c373981138d1db28579b89820f235b5
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1860 年的摄影影像：法国演员 Pierre Bocage 与友人的合影肖像。记录署名 Jean-Baptiste Émile (Eugène) Colliau（法国，1826–1884），现藏克利夫兰艺术博物馆（编号 1999.21），以 CC0 开放。
+  
+  源站著录极简，画面细节待核；从标题可知这是一帧双人肖像：演员与友人并置入镜，属那个年代常见的纪念性合影。1860 年代正是摄影走向商业化的时期——相机从实验室走进街边影室，拍照从稀罕事变成普通事，演员留影尤其常见：一张肖像既是纪念，也是个人在公众视野里的存在证明。这张照片的价值正在此处：它记录的是一位法国演员的私交时刻，署名摄影家 Colliau 活跃于巴黎摄影圈。
+  
+  看这张照片先看两个人的位置关系与衣着——合影的次序与距离，往往比表情更能说明关系；再看背景是否简单，那是早期肖像的典型布置。
 ---
 
 ![Portrait of the Actor Pierre Bocage and Friend](https://19century.chenhua.net/photos/1860s/cle-c1b2f953-03911e16.jpg)
 
-c. 1860，跨地域。Jean-Baptiste Émile (Eugène) Colliau (French, 1826–1884)；来源：克利夫兰艺术博物馆，馆藏编号 1999.21。这是一张摄影影像。
+一张约 1860 年的摄影影像：法国演员 Pierre Bocage 与友人的合影肖像。记录署名 Jean-Baptiste Émile (Eugène) Colliau（法国，1826–1884），现藏克利夫兰艺术博物馆（编号 1999.21），以 CC0 开放。
+
+源站著录极简，画面细节待核；从标题可知这是一帧双人肖像：演员与友人并置入镜，属那个年代常见的纪念性合影。1860 年代正是摄影走向商业化的时期——相机从实验室走进街边影室，拍照从稀罕事变成普通事，演员留影尤其常见：一张肖像既是纪念，也是个人在公众视野里的存在证明。这张照片的价值正在此处：它记录的是一位法国演员的私交时刻，署名摄影家 Colliau 活跃于巴黎摄影圈。
+
+看这张照片先看两个人的位置关系与衣着——合影的次序与距离，往往比表情更能说明关系；再看背景是否简单，那是早期肖像的典型布置。

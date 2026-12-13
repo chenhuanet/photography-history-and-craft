@@ -59,8 +59,14 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg/1920px-Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/84/Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2004 年 10 月 4 日由 Don Ramey Logan 拍摄的 SpaceShipOne 飞行 17P 中 Brian Binnie 在舱内执行发射前检查单的照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现飞行员在舱内对照检查单——Brian Binnie 是 SpaceShipOne 的试飞员，这张照片拍的是他在飞行前逐项核对清单：清单不是官僚流程，是极端环境下的保命程序；每一项「确认」都是一道保险，太空飞行没有第二次机会。检查单文化的源头在航空业：1935 年波音 B-17 的首飞因飞行员记不住上百个开关而失败，工程师于是造出第一份检查单——从此「人非神」成为工程假设：再熟练的人也会漏，清单替你兜底。
+  
+  这张照片先找检查单：每一行「项」与「确认」——保命程序的文本形态；再看舱内仪表——单人太空飞行的全部信息都在眼前。SpaceShipOne 是人类第一艘私人载人太空船，2004 年的这次飞行让它成为第一艘进入太空的私人飞船——检查单文化因此有了商业航天的注脚。
 ---
 
 ![太空船发射前检查单](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg/1920px-Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-2004，北美。Don Ramey Logan；来源：维基共享资源，馆藏编号 File:Brian Binnie runs his Prelaunch Checklist inside SpaceShipOne flight 17P photo Don Ramey Logan.jpg。SpaceShipOne 飞行17P中，Brian Binnie 在舱内执行发射前检查单：清单不是官僚流程，是极端环境下的保命程序。
+一张 2004 年 10 月 4 日由 Don Ramey Logan 拍摄的 SpaceShipOne 飞行 17P 中 Brian Binnie 在舱内执行发射前检查单的照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现飞行员在舱内对照检查单——Brian Binnie 是 SpaceShipOne 的试飞员，这张照片拍的是他在飞行前逐项核对清单：清单不是官僚流程，是极端环境下的保命程序；每一项「确认」都是一道保险，太空飞行没有第二次机会。检查单文化的源头在航空业：1935 年波音 B-17 的首飞因飞行员记不住上百个开关而失败，工程师于是造出第一份检查单——从此「人非神」成为工程假设：再熟练的人也会漏，清单替你兜底。
+
+这张照片先找检查单：每一行「项」与「确认」——保命程序的文本形态；再看舱内仪表——单人太空飞行的全部信息都在眼前。SpaceShipOne 是人类第一艘私人载人太空船，2004 年的这次飞行让它成为第一艘进入太空的私人飞船——检查单文化因此有了商业航天的注脚。

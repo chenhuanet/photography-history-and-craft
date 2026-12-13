@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 欧洲
 china: false
-creator: Édouard Baldus (French, 1813–1889)
+creator: Édouard Baldus
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 5a5a1b02cb5378d4ca0cd9c1002109e35bca46ff961608e9ef9e0ea0958acb56
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1855 年的照片：题名「卢浮宫，里沃利街立面，巴黎」（Louvre, Façade rue de Rivoli, Paris），画面主体是巴黎卢浮宫的里沃利街立面。记录署名爱德华·鲍尔多斯（Édouard Baldus，1813–1889），现藏克利夫兰艺术博物馆，编号 2021.214，CC0 开放。
+  
+  里沃利街立面是卢浮宫「北部翼」的临街面，19 世纪中叶由建筑师 Lany 与 Visconti 设计完成，长立面、拱廊与连续窗洞构成巴黎最具秩序感的街道之一。鲍尔多斯受第二共和国委托拍摄法国古迹与公共建筑，卢浮宫既是皇宫也是博物馆（1793 年开放），其立面影像承担「民族记忆」的存档功能。这张照片里的巴黎尚无奥斯曼改造，街道尺度更亲近。
+  
+  看这张照片先找立面的重复单元：拱廊、窗洞与屋顶线的连续节奏——鲍尔多斯拍的是「秩序感」，第二帝国的巴黎正需要这种被拍摄的秩序。这张立面记录同时是城市规划史的档案——里沃利街改造前的巴黎街景，在鲍尔多斯之后只存在于照片里。
 ---
 
 ![Louvre, Façade rue de Rivoli, Paris](https://19century.chenhua.net/photos/1850s/cle-fd3e8dd1-5a5a1b02.jpg)
 
-1855，欧洲。Édouard Baldus (French, 1813–1889)；来源：克利夫兰艺术博物馆，馆藏编号 2021.214。这是一张摄影影像。
+一张 1855 年的照片：题名「卢浮宫，里沃利街立面，巴黎」（Louvre, Façade rue de Rivoli, Paris），画面主体是巴黎卢浮宫的里沃利街立面。记录署名爱德华·鲍尔多斯（Édouard Baldus，1813–1889），现藏克利夫兰艺术博物馆，编号 2021.214，CC0 开放。
+
+里沃利街立面是卢浮宫「北部翼」的临街面，19 世纪中叶由建筑师 Lany 与 Visconti 设计完成，长立面、拱廊与连续窗洞构成巴黎最具秩序感的街道之一。鲍尔多斯受第二共和国委托拍摄法国古迹与公共建筑，卢浮宫既是皇宫也是博物馆（1793 年开放），其立面影像承担「民族记忆」的存档功能。这张照片里的巴黎尚无奥斯曼改造，街道尺度更亲近。
+
+看这张照片先找立面的重复单元：拱廊、窗洞与屋顶线的连续节奏——鲍尔多斯拍的是「秩序感」，第二帝国的巴黎正需要这种被拍摄的秩序。这张立面记录同时是城市规划史的档案——里沃利街改造前的巴黎街景，在鲍尔多斯之后只存在于照片里。

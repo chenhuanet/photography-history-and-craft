@@ -59,12 +59,23 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/My_growing_lens_collection._%2840429205344%29.jpg/1920px-My_growing_lens_collection._%2840429205344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/27/My_growing_lens_collection._%2840429205344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2018 年 3 月 28 日深夜拍摄的器材照片：不断增长的镜头收藏，来自美国马里兰州 Rockville 的 John Brighenti 摄，CC BY 2.0 授权；源站题名即「我不断增长的镜头收藏」。
+  
+  原注把它读成镜头选型的逻辑：定焦与变焦各占一角——选镜头的本质是用场景倒推焦距与光圈。每支镜头是一种看世界的方式：长焦压缩空间、广角夸张透视、标准镜头接近肉眼；选型先想清楚要什么空间感，再谈焦段与光圈。
+  
+  收藏本身也是一种选型档案：每一支镜头都对应一种拍过的场景。
+  
+  看这面镜头墙先按焦段分区：广角、标准、长焦各占一片——再看定焦与变焦的比例，收藏者的偏好就写在布局里。
 ---
 
 
 ![镜头收藏](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/My_growing_lens_collection._%2840429205344%29.jpg/1920px-My_growing_lens_collection._%2840429205344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2018 年 3 月 28 日深夜拍摄的器材照片：不断增长的镜头收藏，来自美国马里兰州 Rockville 的 John Brighenti 摄，CC BY 2.0 授权；源站题名即「我不断增长的镜头收藏」。
 
-2018，跨地域。John Brighenti from Rockville, MD, United States；来源：维基共享资源，馆藏编号 File:My growing lens collection. (40429205344).jpg。不断增长的镜头收藏：定焦与变焦各占一角，选镜头的本质是用场景倒推焦距与光圈。
+原注把它读成镜头选型的逻辑：定焦与变焦各占一角——选镜头的本质是用场景倒推焦距与光圈。每支镜头是一种看世界的方式：长焦压缩空间、广角夸张透视、标准镜头接近肉眼；选型先想清楚要什么空间感，再谈焦段与光圈。
 
-镜头收藏的逻辑：每支镜头是一种看世界的方式。长焦压缩空间、广角夸张透视、标准镜头接近肉眼——选型先想清楚要什么空间感，再谈焦段与光圈。
+收藏本身也是一种选型档案：每一支镜头都对应一种拍过的场景。
+
+看这面镜头墙先按焦段分区：广角、标准、长焦各占一片——再看定焦与变焦的比例，收藏者的偏好就写在布局里。

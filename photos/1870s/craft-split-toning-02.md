@@ -60,12 +60,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg/1920px-Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张法国摄影师艾蒂安·卡尔雅 1876 年为维克多·雨果拍摄的肖像照片：记录来源维基共享资源，公有领域。画面中雨果以标志性的长发与须髯入镜——晚年雨果的形象早已凝固成国民记忆，卡尔雅这次拍摄是巴黎文坛的一次标准「造像」。照片呈现银盐照片的棕调气质，说明「单色调」本身就是调色选择而非物理必然：银盐影像可以在定影前后经金、铬、硒等药液处理，把银影转成棕、蓝、黑等色调，影调与耐久性同时改变。分离调色则更进一步：暗部与亮部用不同色调——暗部偏冷、亮部偏暖，或反过来。棕调是银盐照片的经典气质：卡尔雅为雨果拍的肖像与卡弗肖像的棕调修复版，都在说同一件事——色调是情绪，不是装饰。
+  
+  这张肖像先看色调：棕调如何让雨果的白发与背景融成一体；再看边缘——影调的柔和过渡是调色的另一重功劳。
 ---
 
 
 ![雨果肖像（1876）](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg/1920px-Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张法国摄影师艾蒂安·卡尔雅 1876 年为维克多·雨果拍摄的肖像照片：记录来源维基共享资源，公有领域。画面中雨果以标志性的长发与须髯入镜——晚年雨果的形象早已凝固成国民记忆，卡尔雅这次拍摄是巴黎文坛的一次标准「造像」。照片呈现银盐照片的棕调气质，说明「单色调」本身就是调色选择而非物理必然：银盐影像可以在定影前后经金、铬、硒等药液处理，把银影转成棕、蓝、黑等色调，影调与耐久性同时改变。分离调色则更进一步：暗部与亮部用不同色调——暗部偏冷、亮部偏暖，或反过来。棕调是银盐照片的经典气质：卡尔雅为雨果拍的肖像与卡弗肖像的棕调修复版，都在说同一件事——色调是情绪，不是装饰。
 
-1876，欧洲。Étienne Carjat；来源：维基共享资源，馆藏编号 File:Victor Hugo by Étienne Carjat 1876 - full.jpg。卡尔雅 1876 年为雨果拍的肖像：银盐照片的棕调气质，说明“单色调”本身就是调色选择而非物理必然。
-
-分离调色（split-toning）：暗部与亮部用不同色调——暗部偏冷、亮部偏暖，或反过来。棕调是银盐照片的经典气质，卡弗肖像的棕调修复版、卡尔雅为雨果拍的肖像，都在说同一件事：色调是情绪，不是装饰。
+这张肖像先看色调：棕调如何让雨果的白发与背景融成一体；再看边缘——影调的柔和过渡是调色的另一重功劳。

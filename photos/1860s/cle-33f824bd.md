@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 北美
 china: false
-creator: Thomas H. Johnson (American, c. 1821-)
+creator: Thomas H. Johnson
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a696be6cb5feea617d13850a9ba906ac7e577cd1612a549fc4ad945931038e10
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1860 年的照片：《特拉华与哈得孙运河公司 F 号斜面升船机》。记录署名美国摄影师托马斯·H·约翰逊（Thomas H. Johnson，约 1821 年生），藏克利夫兰艺术博物馆（编号 2002.42），CC0 开放。源站未附著录描述，画面以题名为准。
+  
+  斜面升船机（inclined plane）是运河时代的工程装置：煤船在斜坡铁轨上被绞车提升或下放，以翻越分水岭高地；特拉华与哈得孙公司是 19 世纪纽约州的主要运煤商。这类照片把工业设备当作景观拍摄，是「工程纪念摄影」的早期形态——机器值得被拍，因为机器改变了国土。
+  
+  看这张照片先找轨道坡度与船体位置：升船机照片的核心是「高度」与「重量」的对抗，影像里的绞车、铁轨与运河水面共同说明一段地理如何被工程折平。
 ---
 
 ![Inclined Plane F, Delaware and Hudson Canal Co.](https://19century.chenhua.net/photos/1860s/cle-33f824bd-a696be6c.jpg)
 
-c. 1860，北美。Thomas H. Johnson (American, c. 1821-)；来源：克利夫兰艺术博物馆，馆藏编号 2002.42。这是一张摄影影像。
+一张约 1860 年的照片：《特拉华与哈得孙运河公司 F 号斜面升船机》。记录署名美国摄影师托马斯·H·约翰逊（Thomas H. Johnson，约 1821 年生），藏克利夫兰艺术博物馆（编号 2002.42），CC0 开放。源站未附著录描述，画面以题名为准。
+
+斜面升船机（inclined plane）是运河时代的工程装置：煤船在斜坡铁轨上被绞车提升或下放，以翻越分水岭高地；特拉华与哈得孙公司是 19 世纪纽约州的主要运煤商。这类照片把工业设备当作景观拍摄，是「工程纪念摄影」的早期形态——机器值得被拍，因为机器改变了国土。
+
+看这张照片先找轨道坡度与船体位置：升船机照片的核心是「高度」与「重量」的对抗，影像里的绞车、铁轨与运河水面共同说明一段地理如何被工程折平。

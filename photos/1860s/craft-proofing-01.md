@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sheet_no._101_%28proof_sheet_of_trade_cards_for_whiskey%29_LCCN2003654189.jpg/1920px-Sheet_no._101_%28proof_sheet_of_trade_cards_for_whiskey%29_LCCN2003654189.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/db/Sheet_no._101_%28proof_sheet_of_trade_cards_for_whiskey%29_LCCN2003654189.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1864 年威士忌贸易卡片校样版的照片：题为「第 101 号版张」，是一整版商业贸易卡片的校样，源自美国国会图书馆藏（编号 LCCN2003654189），公有领域。贸易卡片是随商品附送或贴在店头的宣传小卡，19 世纪是酒商常用的广告载体；校样版则是正式印刷前打出的验证版——查颜色、查对版、查版式，确认无误才上机量产。校样是正式输出前的验证：印刷校样检查颜色与版式，艺术家自留的样张检查版本质量；试印的逻辑相同——正式印之前，先让颜色落在纸上看一眼。这张纸的价值在「-before」：一张校样把缺陷挡在版上，万张量产之后损失就要乘以万倍。
+  
+  这张校样先数网格：一版排几张卡、之间留多少出血位——19 世纪商业印刷的节约术全在版式里。校样版还有一层用途：寄给远处的客户或代理商确认，印刷时代的「远程审校」靠的就是它。
 ---
 
 
 ![威士忌酒卡片校样版](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sheet_no._101_%28proof_sheet_of_trade_cards_for_whiskey%29_LCCN2003654189.jpg/1920px-Sheet_no._101_%28proof_sheet_of_trade_cards_for_whiskey%29_LCCN2003654189.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 1864 年威士忌贸易卡片校样版的照片：题为「第 101 号版张」，是一整版商业贸易卡片的校样，源自美国国会图书馆藏（编号 LCCN2003654189），公有领域。贸易卡片是随商品附送或贴在店头的宣传小卡，19 世纪是酒商常用的广告载体；校样版则是正式印刷前打出的验证版——查颜色、查对版、查版式，确认无误才上机量产。校样是正式输出前的验证：印刷校样检查颜色与版式，艺术家自留的样张检查版本质量；试印的逻辑相同——正式印之前，先让颜色落在纸上看一眼。这张纸的价值在「-before」：一张校样把缺陷挡在版上，万张量产之后损失就要乘以万倍。
 
-1864，北美。Popular Graphic Arts；来源：维基共享资源，馆藏编号 File:Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg。1864年的威士忌贸易卡片校样版：一版多格的商业校样——印刷前的确认，比客户看样早了一百年。
-
-校样是正式输出前的验证：印刷校样版检查颜色与版式，艺术家的 artist's proof 检查版本质量。试印就是出厂前的软打样——正式印之前，先让颜色落在纸上看一眼。
+这张校样先数网格：一版排几张卡、之间留多少出血位——19 世纪商业印刷的节约术全在版式里。校样版还有一层用途：寄给远处的客户或代理商确认，印刷时代的「远程审校」靠的就是它。

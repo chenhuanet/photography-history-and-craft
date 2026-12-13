@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Louis-Théophile Marie Rousselet (French, 1845–1929)
+creator: Louis-Théophile Marie Rousselet
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 30f68db6e113b734180011324a2dc493a2d37a5ad264637d8ea2f59fa2d85883
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影影像：德里胡马雍（Hoomayoon）皇帝之墓。记录署名法国摄影家 Louis-Théophile Marie Rousselet（1845–1929），现藏克利夫兰艺术博物馆（编号 2022.58.15），以 CC0 开放。
+  
+  源站著录只给出题名，画面细节待核。胡马雍是莫卧儿帝国的第二位皇帝，其陵墓位于德里，是印度陵墓建筑史上从穹顶墓向泰姬陵过渡的关键一站——红砂岩与大理石、穹顶与庭院，构成莫卧儿纪念建筑的早期范本。1860 年代的 Rousselet 把德里古迹批量拍进图集，这类影像既是建筑记录，也是帝国兴亡的凭吊材料——胡马雍的墓在德里，是莫卧儿由盛转衰前最后的 monumental 遗迹之一。
+  
+  看这张照片先找陵墓与庭院的关系：门廊的进深、穹顶的高度，是读莫卧儿陵墓的基本入口；再看碑刻与几何纹样——伊斯兰陵墓的装饰以书法与几何为主，这是它的身份标识。
 ---
 
 ![Mausoleum of the Emperor Hoomayoon, Delhi](https://19century.chenhua.net/photos/1860s/cle-edbac3de-30f68db6.jpg)
 
-1865–68, published 1869–70，南亚。Louis-Théophile Marie Rousselet (French, 1845–1929)；来源：克利夫兰艺术博物馆，馆藏编号 2022.58.15。这是一张摄影影像。
+一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影影像：德里胡马雍（Hoomayoon）皇帝之墓。记录署名法国摄影家 Louis-Théophile Marie Rousselet（1845–1929），现藏克利夫兰艺术博物馆（编号 2022.58.15），以 CC0 开放。
+
+源站著录只给出题名，画面细节待核。胡马雍是莫卧儿帝国的第二位皇帝，其陵墓位于德里，是印度陵墓建筑史上从穹顶墓向泰姬陵过渡的关键一站——红砂岩与大理石、穹顶与庭院，构成莫卧儿纪念建筑的早期范本。1860 年代的 Rousselet 把德里古迹批量拍进图集，这类影像既是建筑记录，也是帝国兴亡的凭吊材料——胡马雍的墓在德里，是莫卧儿由盛转衰前最后的 monumental 遗迹之一。
+
+看这张照片先找陵墓与庭院的关系：门廊的进深、穹顶的高度，是读莫卧儿陵墓的基本入口；再看碑刻与几何纹样——伊斯兰陵墓的装饰以书法与几何为主，这是它的身份标识。

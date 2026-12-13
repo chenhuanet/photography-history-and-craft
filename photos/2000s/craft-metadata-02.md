@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/a/a4/LCD_TFT_Screen_Closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a4/LCD_TFT_Screen_Closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2008 年 12 月 1 日（依据 Exif 数据）由 Edward Xuereb 拍摄的 TFT 屏幕特写照片：记录来源维基共享资源，公有领域。画面呈现 LCD TFT 屏幕的像素特写——像素点阵在近距离下现形；元数据住在文件头里，屏幕是读取它的第一现场：拍摄参数、时间、地点、版权信息都在文件头；没有元数据，照片的时间地点全靠猜，一张照片的「身份」全靠这层看不见的档案。文件重命名、EXIF 清洗都会让元数据丢失——元数据是照片的身份档案，丢了它照片就成了无名氏；社交平台的转发压缩也会洗掉一部分元数据，身份在传播中一层层掉。
+  
+  照片先查文件头：拍摄参数、时间、版权——元数据是照片的身份档案；再看屏幕的像素点阵——显示设备本身就是「读元数据」的窗口：屏幕上每一像素都由文件头里的数据驱动。元数据的完整性也影响照片的归档价值：机构收藏要求每张照片带完整的拍摄信息与版权状态，文件头就是「出生证明」。
 ---
 
 
 ![TFT 屏幕特写](https://upload.wikimedia.org/wikipedia/commons/a/a4/LCD_TFT_Screen_Closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2008 年 12 月 1 日（依据 Exif 数据）由 Edward Xuereb 拍摄的 TFT 屏幕特写照片：记录来源维基共享资源，公有领域。画面呈现 LCD TFT 屏幕的像素特写——像素点阵在近距离下现形；元数据住在文件头里，屏幕是读取它的第一现场：拍摄参数、时间、地点、版权信息都在文件头；没有元数据，照片的时间地点全靠猜，一张照片的「身份」全靠这层看不见的档案。文件重命名、EXIF 清洗都会让元数据丢失——元数据是照片的身份档案，丢了它照片就成了无名氏；社交平台的转发压缩也会洗掉一部分元数据，身份在传播中一层层掉。
 
-2008，跨地域。Edward Xuereb；来源：维基共享资源，馆藏编号 File:LCD TFT Screen Closeup.jpg。TFT 屏幕像素特写：元数据住在文件头里，屏幕是读取它的第一现场——没有元数据，照片的时间地点全靠猜。
-
-元数据住在文件头里：拍摄参数、时间、地点、版权信息。没有元数据，照片的时间地点全靠猜——屏幕是读取它的第一现场，文件重命名、EXIF 清洗都会让它丢失。看照片先查文件头：拍摄参数、时间、版权——元数据是照片的身份档案，丢了它照片就成了无名氏。
+照片先查文件头：拍摄参数、时间、版权——元数据是照片的身份档案；再看屏幕的像素点阵——显示设备本身就是「读元数据」的窗口：屏幕上每一像素都由文件头里的数据驱动。元数据的完整性也影响照片的归档价值：机构收藏要求每张照片带完整的拍摄信息与版权状态，文件头就是「出生证明」。

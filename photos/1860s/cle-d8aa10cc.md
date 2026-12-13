@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -67,8 +67,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: b65b026179eb3d24cbbda83dfe395ee30745afc48454af158ca912c49b1131f0
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1863 至 1870 年间拍摄的南亚纪实照片：从拉合尔（Lahore）城堡宫殿的屋顶俯瞰全城。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.26），以 CC0 开放。
+  
+  Bourne 是 1860 年代印度旅行摄影的代表人物，拉合尔是他行程中的重镇：这座旁遮普古城在英国吞并后正经历改造，城墙、堡垒与新城并存。从城堡宫殿屋顶取景，是那个年代拍摄城市全景的经典视角——高、平、远三个层次一次收进画面。源站著录未详细节，但这类全景照片的价值正在于「总览」：城墙的走向、河的位置、建筑群的密度，都是读一座殖民城市结构的入口。
+  
+  看这张照片先找城市与河流的关系：拉合尔依拉维河而生，河与城墙构成城市的骨架；再看画面里的新旧建筑——英国改造留下的痕迹与旧城的肌理同框。
 ---
 
 ![View of the City of Lahore Taken from the Roof of the Palace in the Fo](https://19century.chenhua.net/photos/1860s/cle-d8aa10cc-b65b0261.jpg)
 
-1863–70，南亚。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.26。这是一张摄影影像。
+一张 1863 至 1870 年间拍摄的南亚纪实照片：从拉合尔（Lahore）城堡宫殿的屋顶俯瞰全城。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.26），以 CC0 开放。
+
+Bourne 是 1860 年代印度旅行摄影的代表人物，拉合尔是他行程中的重镇：这座旁遮普古城在英国吞并后正经历改造，城墙、堡垒与新城并存。从城堡宫殿屋顶取景，是那个年代拍摄城市全景的经典视角——高、平、远三个层次一次收进画面。源站著录未详细节，但这类全景照片的价值正在于「总览」：城墙的走向、河的位置、建筑群的密度，都是读一座殖民城市结构的入口。
+
+看这张照片先找城市与河流的关系：拉合尔依拉维河而生，河与城墙构成城市的骨架；再看画面里的新旧建筑——英国改造留下的痕迹与旧城的肌理同框。

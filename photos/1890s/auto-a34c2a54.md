@@ -81,8 +81,18 @@ image_original_sha256: 19dd56644ff6b77a83acc5bd2ec4f5dac2c4c6e095c4cc328dfba3e6b
 image_processing: long-edge-1600-q82
 title_original: Flickr - …trialsanderrors - Minaret of
 title_note: 按源站描述补全题名
+note: |-
+  一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：大马士革全景，新娘宣礼塔（Minaret of the Bride）在前。记录作者不详（源站未著录），经维基共享资源开放，公有领域；藏美国国会图书馆，reproduction number LC-DIG-ppmsca-02668，call number LOT 13424, no. 029；媒介著录为 photomechanical print（Photochrom, color），即黑白底片分色套印的彩色印刷。
+  
+  新娘宣礼塔是大马士革倭马亚大清真寺（Umayyad Mosque）的三座宣礼塔之一，清真寺原址为基督教圣约翰教堂与罗马朱庇特神庙，17 世纪后又被易名为「新娘」——大马士革的城市层叠史就写在这座塔上。Photochrom 在 1890 年代把近东名城以彩色印刷品行销，大马士革的「绿洲与宣礼塔」是其招牌题材；此帧由国会图书馆收藏，说明它出自出版图集或旅行纪念册。
+  
+  看这幅印刷品先找宣礼塔与清真寺轮廓：倭马亚清真寺的塔群与 courtyard 是画面主体；再看城市铺展——大马士革的屋顶与棕榈构成绿洲平原；最后看套印色彩：Photochrom 的赭墙与蓝天对比，是它的招牌配色，也是「东方风景」的商品化样式。
 ---
 
 ![Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895](https://19century.chenhua.net/photos/1890s/auto-a34c2a54-19dd5664.jpg)
 
-1890，西亚·北非。Not credited；来源：维基共享资源，馆藏编号 File:Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895.jpg。这是一幅印刷品。
+一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：大马士革全景，新娘宣礼塔（Minaret of the Bride）在前。记录作者不详（源站未著录），经维基共享资源开放，公有领域；藏美国国会图书馆，reproduction number LC-DIG-ppmsca-02668，call number LOT 13424, no. 029；媒介著录为 photomechanical print（Photochrom, color），即黑白底片分色套印的彩色印刷。
+
+新娘宣礼塔是大马士革倭马亚大清真寺（Umayyad Mosque）的三座宣礼塔之一，清真寺原址为基督教圣约翰教堂与罗马朱庇特神庙，17 世纪后又被易名为「新娘」——大马士革的城市层叠史就写在这座塔上。Photochrom 在 1890 年代把近东名城以彩色印刷品行销，大马士革的「绿洲与宣礼塔」是其招牌题材；此帧由国会图书馆收藏，说明它出自出版图集或旅行纪念册。
+
+看这幅印刷品先找宣礼塔与清真寺轮廓：倭马亚清真寺的塔群与 courtyard 是画面主体；再看城市铺展——大马士革的屋顶与棕榈构成绿洲平原；最后看套印色彩：Photochrom 的赭墙与蓝天对比，是它的招牌配色，也是「东方风景」的商品化样式。

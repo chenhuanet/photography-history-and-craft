@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Blind_woman_musician_in_1890s_
 page_url_basis: 维基共享资源文件页
 license: CC0 1.0
 license_raw: CC0
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -81,8 +81,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: c058ac726dc85b615029f5a9831167a19919dab0f11b960ab6629835441f4848
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1890 年代的摄影版画照片：「A Blind Street Musician」——一位盲眼的女街头音乐家。记录出自荷兰国家博物馆（Rijksmuseum），藏品编号 RP-F-2001-7-1570-47，源站注明是一张裁切图，经维基共享资源开放，CC0 1.0。源站著录写明原件类型为摄影机械印相（fotomechanische afdruk）的书页，物体上有印刷题字，画面题名以荷兰语与英语双语著录。
+  
+  十九世纪末，街头是盲人音乐家的生计所在：手风琴、手摇琴与歌唱是常见行当，城市街头也确实是他们被看见的地方。这类影像与世纪末的城市纪实摄影潮同步——关注残障者、劳动者与街头谋生者，是那个年代社会目光转向底层的一部分；博物馆把这些影像收进馆藏，等于把街头的一页装进了档案。
+  
+  看这张照片先找她的乐器与手的位置：盲眼音乐家的表演全靠听觉与触觉，乐器就是她与路人之间的全部界面——照片记录的是一个以声音谋生的人，如何被观看。
 ---
 
 ![Blind woman musician in 1890s photogra](https://19century.chenhua.net/photos/1890s/auto-c550ed04-c058ac72.jpg)
 
-1895，跨地域。Rijksmuseum；来源：维基共享资源，馆藏编号 File:Blind woman musician in 1890s photograph - Blinde vrouwelijke straatmuzikant A Blind Street Musician (titel op object), RP-F-2001-7-1570-47 (cropped).jpg。这是一张摄影影像。
+一张约 1890 年代的摄影版画照片：「A Blind Street Musician」——一位盲眼的女街头音乐家。记录出自荷兰国家博物馆（Rijksmuseum），藏品编号 RP-F-2001-7-1570-47，源站注明是一张裁切图，经维基共享资源开放，CC0 1.0。源站著录写明原件类型为摄影机械印相（fotomechanische afdruk）的书页，物体上有印刷题字，画面题名以荷兰语与英语双语著录。
+
+十九世纪末，街头是盲人音乐家的生计所在：手风琴、手摇琴与歌唱是常见行当，城市街头也确实是他们被看见的地方。这类影像与世纪末的城市纪实摄影潮同步——关注残障者、劳动者与街头谋生者，是那个年代社会目光转向底层的一部分；博物馆把这些影像收进馆藏，等于把街头的一页装进了档案。
+
+看这张照片先找她的乐器与手的位置：盲眼音乐家的表演全靠听觉与触觉，乐器就是她与路人之间的全部界面——照片记录的是一个以声音谋生的人，如何被观看。

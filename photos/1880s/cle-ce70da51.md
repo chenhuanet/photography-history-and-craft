@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 南亚
 china: false
-creator: Raja Deen Dayal (Indian, 1844–1905)
+creator: Raja Deen Dayal
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e44a36c07719ab6a3783fa8ab5a4d03fa8bd0f6a024b20ba03dd0fc0a35023dd
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1882 至 1887 年间的多帧拼页相片：布朗上校（Captain Brown）在占西（Jhansi）的马匹，位于相片正面上部，为多帧拼页的一格。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.13.1），CC0 开放。
+  
+  布朗上校与贝沃德上尉（Captain Bailward）的马匹影像同册拼页——一册之内并列两位军官的坐骑——布朗上校与贝沃德上尉的订单同页，规格与军衔成正比，是工作室为驻军顾客成批拍摄马匹的实例；马匹影像在 1880 年代占西的需求量极大——军官家庭几乎都会订购，几乎每个军官家庭都会订购，坐骑的影像是驻地社交的硬通货。看这张照片先比较马匹的毛色与鞍具：同一页上的两匹马各有身份标识——布朗上校与贝沃德上尉的订单同页，规格与军衔成正比，马匹影像的「重复」里藏着顾客的需求清单——坐骑是主人身份的延伸，规格与军衔成正比。
 ---
 
 ![Captain Brown's horses, Jhansi (recto, top)](https://19century.chenhua.net/photos/1880s/cle-ce70da51-e44a36c0.jpg)
 
-c. 1882–87，南亚。Raja Deen Dayal (Indian, 1844–1905)；来源：克利夫兰艺术博物馆，馆藏编号 2023.121.13.1。这是一张摄影影像。
+一张约 1882 至 1887 年间的多帧拼页相片：布朗上校（Captain Brown）在占西（Jhansi）的马匹，位于相片正面上部，为多帧拼页的一格。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.13.1），CC0 开放。
+
+布朗上校与贝沃德上尉（Captain Bailward）的马匹影像同册拼页——一册之内并列两位军官的坐骑——布朗上校与贝沃德上尉的订单同页，规格与军衔成正比，是工作室为驻军顾客成批拍摄马匹的实例；马匹影像在 1880 年代占西的需求量极大——军官家庭几乎都会订购，几乎每个军官家庭都会订购，坐骑的影像是驻地社交的硬通货。看这张照片先比较马匹的毛色与鞍具：同一页上的两匹马各有身份标识——布朗上校与贝沃德上尉的订单同页，规格与军衔成正比，马匹影像的「重复」里藏着顾客的需求清单——坐骑是主人身份的延伸，规格与军衔成正比。

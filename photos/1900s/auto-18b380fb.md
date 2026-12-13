@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1900s
 place: 跨地域
 china: false
-creator: Item is held by John Oxley Library, State Library of Queensland
+creator: State Library of Queensland
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -72,8 +72,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 9e3baedbe8231fbb769f7e88e56778fe3e6ffb4ed42884865c67e9bb7e855d57
 image_processing: long-edge-1600-q82
+note: |-
+  一张拍摄于 1900 至 1910 年间的纪实照片：一个大家庭为拍照摆好姿势——成员多是女孩，不少人身上是格纹（tartan）面料的衣服。记录署名昆士兰州立图书馆，藏于其约翰·奥克斯利图书馆（John Oxley Library），经维基共享资源开放，公有领域。
+  
+  这类家庭合影多出自城镇照相馆：当时的曝光时间仍需要被摄者长时间保持姿势，于是全家排成固定的队形——大人居中、孩子在前，神情庄重。源站著录特别提到格纹服饰：格子呢在世纪之交是日常衣料的常见选择，也常与苏格兰风情的趣味相联。照片没有记下家人的姓名与故事，但一排人齐齐望向镜头的姿态本身，就是那个年代家庭影像的通用语法：拍照是重要的事件，值得盛装出席。
+  
+  看这张照片先数人头与排布，再看衣料的纹样——格纹的重复与画面的秩序互相呼应；最后想无名者的分量：一张没有姓名的全家福，恰恰是时代日常生活最诚实的样本。
 ---
 
 ![StateLibQld 1 200935 Family posing for](https://20century.chenhua.net/photos/1900s/auto-18b380fb-9e3baedb.jpg)
 
-1900，跨地域。Item is held by John Oxley Library, State Library of Queensland；来源：维基共享资源，馆藏编号 File:StateLibQld 1 200935 Family posing for a portrait, 1900-1910.jpg。这是一张摄影影像。
+一张拍摄于 1900 至 1910 年间的纪实照片：一个大家庭为拍照摆好姿势——成员多是女孩，不少人身上是格纹（tartan）面料的衣服。记录署名昆士兰州立图书馆，藏于其约翰·奥克斯利图书馆（John Oxley Library），经维基共享资源开放，公有领域。
+
+这类家庭合影多出自城镇照相馆：当时的曝光时间仍需要被摄者长时间保持姿势，于是全家排成固定的队形——大人居中、孩子在前，神情庄重。源站著录特别提到格纹服饰：格子呢在世纪之交是日常衣料的常见选择，也常与苏格兰风情的趣味相联。照片没有记下家人的姓名与故事，但一排人齐齐望向镜头的姿态本身，就是那个年代家庭影像的通用语法：拍照是重要的事件，值得盛装出席。
+
+看这张照片先数人头与排布，再看衣料的纹样——格纹的重复与画面的秩序互相呼应；最后想无名者的分量：一张没有姓名的全家福，恰恰是时代日常生活最诚实的样本。

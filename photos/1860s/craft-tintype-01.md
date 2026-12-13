@@ -61,12 +61,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Sgt._Samuel_Smith%2C_African_American_soldier_in_Union_uniform_with_wife_and_two_daughters.jpg/1920px-Sgt._Samuel_Smith%2C_African_American_soldier_in_Union_uniform_with_wife_and_two_daughters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/bf/Sgt._Samuel_Smith%2C_African_American_soldier_in_Union_uniform_with_wife_and_two_daughters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1863 至 1865 年间拍摄的联邦军非裔美国士兵塞缪尔·史密斯与妻女的锡版肖像：记录署名不详，来源维基共享资源，公有领域。画面中史密斯身着联邦军制服，与妻子和两个女儿一起入镜——内战时期，锡版照是士兵与家人留影的主要形式：便宜、耐用、便于携带。锡版工艺是在薄铁皮上涂湿版火棉胶、当场曝光显影，得到可直接观看的正像，无需底片；它是 1850–1900 年代的大众肖像工艺，被称为「平民的湿版」。对一名内战中的非裔士兵来说，在战火间隙留下一张与家人的正式合影，本身就是家庭身份与尊严的宣告。
+  
+  这张照片先看构图：一家人的站位与目光方向——锡版照的正面构图是那个年代的标准肖像语法；再看影面特有的金属光泽，那是铁皮基底的身份证。
 ---
 
 
 ![联邦军士兵塞缪尔·史密斯锡版照](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Sgt._Samuel_Smith%2C_African_American_soldier_in_Union_uniform_with_wife_and_two_daughters.jpg/1920px-Sgt._Samuel_Smith%2C_African_American_soldier_in_Union_uniform_with_wife_and_two_daughters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 1863 至 1865 年间拍摄的联邦军非裔美国士兵塞缪尔·史密斯与妻女的锡版肖像：记录署名不详，来源维基共享资源，公有领域。画面中史密斯身着联邦军制服，与妻子和两个女儿一起入镜——内战时期，锡版照是士兵与家人留影的主要形式：便宜、耐用、便于携带。锡版工艺是在薄铁皮上涂湿版火棉胶、当场曝光显影，得到可直接观看的正像，无需底片；它是 1850–1900 年代的大众肖像工艺，被称为「平民的湿版」。对一名内战中的非裔士兵来说，在战火间隙留下一张与家人的正式合影，本身就是家庭身份与尊严的宣告。
 
-1863，北美。unattributed；来源：维基共享资源，馆藏编号 File:Sgt. Samuel Smith, African American soldier in Union uniform with wife and two daughters.jpg。联邦军非裔美国士兵塞缪尔·史密斯的锡版肖像，1863–1865 年间拍摄。内战时期锡版照是士兵与家人留影的主要形式。
-
-锡版（tintype）：铁皮上的湿版火棉胶正像，1850–1900 年代的大众肖像工艺。便宜、耐用、可直接观看（正像无底片），影室摆拍斗殴等虚构场景照是锡版时代的流行 genre——它是“平民的湿版”。
+这张照片先看构图：一家人的站位与目光方向——锡版照的正面构图是那个年代的标准肖像语法；再看影面特有的金属光泽，那是铁皮基底的身份证。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 跨地域
 china: false
-creator: Henri Le Secq (French, 1818–1882)
+creator: Henri Le Secq
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 241d35b62be7731d81890166c9e02ff0a097927cb81505450e2a28dfaf3c54c3
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1852 年的照片，源站题名「Amiens, Northern Façade of the Transept」——亚眠大教堂北立面耳堂。记录署名 Henri Le Secq（法国，1818–1882），他是 1851–52 年受命拍摄法国古迹的「使命摄影师」之一，现藏克利夫兰艺术博物馆（编号 1996.253），CC0 开放。
+  
+  1851 年法国政府委托马尔ville、勒·塞克、 Baldus、 Du Camp 等人用相机系统记录「法国重要的古迹」——这是国家第一次用摄影做文化遗产建档，照片后来成为修复与研究的底本。亚眠大教堂的哥特立面是其中重要一站；勒·塞克的古迹照片以构图严整著称，这张耳堂立面正是「建筑档案摄影」的早期范本。照片为纪实照片类别，具体印相工艺源站未著录。
+  
+  看这张照片先找立面的垂直线条与雕刻群：一张照片把哥特建筑的「高度」转成了构图的张力——1852 年的建筑摄影，已经是后来所有遗产照的祖先——国家雇摄影师拍古迹，这个念头本身比照片更超前。
 ---
 
 ![Amiens, Northern Façade of the Transept](https://19century.chenhua.net/photos/1850s/cle-0b8b768b-241d35b6.jpg)
 
-1852，跨地域。Henri Le Secq (French, 1818–1882)；来源：克利夫兰艺术博物馆，馆藏编号 1996.253。这是一张摄影影像。
+一张 1852 年的照片，源站题名「Amiens, Northern Façade of the Transept」——亚眠大教堂北立面耳堂。记录署名 Henri Le Secq（法国，1818–1882），他是 1851–52 年受命拍摄法国古迹的「使命摄影师」之一，现藏克利夫兰艺术博物馆（编号 1996.253），CC0 开放。
+
+1851 年法国政府委托马尔ville、勒·塞克、 Baldus、 Du Camp 等人用相机系统记录「法国重要的古迹」——这是国家第一次用摄影做文化遗产建档，照片后来成为修复与研究的底本。亚眠大教堂的哥特立面是其中重要一站；勒·塞克的古迹照片以构图严整著称，这张耳堂立面正是「建筑档案摄影」的早期范本。照片为纪实照片类别，具体印相工艺源站未著录。
+
+看这张照片先找立面的垂直线条与雕刻群：一张照片把哥特建筑的「高度」转成了构图的张力——1852 年的建筑摄影，已经是后来所有遗产照的祖先——国家雇摄影师拍古迹，这个念头本身比照片更超前。

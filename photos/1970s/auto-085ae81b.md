@@ -16,7 +16,7 @@ medium: 航天影像
 period: 1970s
 place: 太空
 china: false
-creator: NASA / Harrison H. Schmitt
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 450ad0f33fc064eb6f3a68215bb4d4f935c5bbe6c99f6a5c1eee6c99501bc92f
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 1972 年的航天影像：阿波罗 17 号任务中，指令长尤金·塞尔南在第一次舱外活动（EVA-1）开始时对月球车做简短检查，地点是陶勒斯-利特罗着陆点，源站著录记为 1972 年 12 月。记录署名 NASA，来源维基共享资源，公有领域。
+  
+  月球车（LRV）是阿波罗计划最后的「加购」设备：阿波罗 15 号起带上月球，让宇航员的活动半径从步行几公里扩展到几十公里。照片里的月球车处于「裸装」状态——还没装上地面通信设备等附件，检查发生在装载之前。这是人类最后一次在月球上开车。
+  
+  看这帧影像先找车身上的网眼座椅与金属车轮：没有橡胶，没有空气，轮子必须是金属织网——环境决定材料，材料决定形状。
 ---
 
 ![NASA Apollo 17 Lunar Roving Vehicle](https://20century.chenhua.net/photos/1970s/auto-085ae81b-450ad0f3.jpg)
 
-1972，太空。NASA / Harrison H. Schmitt；来源：维基共享资源，馆藏编号 File:NASA Apollo 17 Lunar Roving Vehicle.jpg。这是一张航天影像。
+一帧 1972 年的航天影像：阿波罗 17 号任务中，指令长尤金·塞尔南在第一次舱外活动（EVA-1）开始时对月球车做简短检查，地点是陶勒斯-利特罗着陆点，源站著录记为 1972 年 12 月。记录署名 NASA，来源维基共享资源，公有领域。
+
+月球车（LRV）是阿波罗计划最后的「加购」设备：阿波罗 15 号起带上月球，让宇航员的活动半径从步行几公里扩展到几十公里。照片里的月球车处于「裸装」状态——还没装上地面通信设备等附件，检查发生在装载之前。这是人类最后一次在月球上开车。
+
+看这帧影像先找车身上的网眼座椅与金属车轮：没有橡胶，没有空气，轮子必须是金属织网——环境决定材料，材料决定形状。

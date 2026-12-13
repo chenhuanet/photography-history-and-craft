@@ -16,7 +16,7 @@ medium: 官方档案
 period: 1940s
 place: 法国 诺曼底
 china: false
-creator: Chief Photographer's Mate (CPHoM) Robert F. Sargent
+creator: Chief
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -71,8 +71,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0b0265f52646a3c97211200e47500cc3dbab0ecfbc9172fddce07ba04387caf9
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1944 年 6 月 6 日的诺曼底官方档案照片：D 日凌晨，美国海岸警卫队操作的 USS Samuel Chase 上放下 LCVP（人员与车辆登陆艇），把陆军第一师第 16 团 A 连的士兵送上奥马哈海滩的 Fox Green 段，士兵们涉水冲向滩头。档案编号 23-0455M，官方标题即「走进死亡之口」（Into the Jaws of Death）。记录署名「Chief」（海岸警卫队首席摄影师），影像经维基共享资源开放，公有领域。
+  
+  奥马哈海滩是 D 日最惨烈的一处：陡峭地形与德军火力让登陆艇在浪涌中付出重大伤亡，许多士兵尚未到滩即倒下。这张照片由美国海岸警卫队随军拍摄，编号与标题都进入官方战史档案——大事件最终只剩一个编号、一群背对镜头的背影，和一句连官方都没忍住写下的比喻。
+  
+  看这张照片先找涉水的人：士兵弯腰没水、登陆艇在浪中的位置——「死亡之口」的题眼，就写在他们的姿态里。
 ---
 
 ![「走进死亡之口」](https://20century.chenhua.net/photos/1940s/commons-1944-dday-0b0265f5.jpg)
 
-1944 年 6 月 6 日，奥马哈海滩。照片在档案里的编号是 23-0455M，标题叫「Into the Jaws of Death」。大事件有时只剩一个编号、一群背对镜头的背影，和一句连官方都没忍住写下的比喻。
+一张 1944 年 6 月 6 日的诺曼底官方档案照片：D 日凌晨，美国海岸警卫队操作的 USS Samuel Chase 上放下 LCVP（人员与车辆登陆艇），把陆军第一师第 16 团 A 连的士兵送上奥马哈海滩的 Fox Green 段，士兵们涉水冲向滩头。档案编号 23-0455M，官方标题即「走进死亡之口」（Into the Jaws of Death）。记录署名「Chief」（海岸警卫队首席摄影师），影像经维基共享资源开放，公有领域。
+
+奥马哈海滩是 D 日最惨烈的一处：陡峭地形与德军火力让登陆艇在浪涌中付出重大伤亡，许多士兵尚未到滩即倒下。这张照片由美国海岸警卫队随军拍摄，编号与标题都进入官方战史档案——大事件最终只剩一个编号、一群背对镜头的背影，和一句连官方都没忍住写下的比喻。
+
+看这张照片先找涉水的人：士兵弯腰没水、登陆艇在浪中的位置——「死亡之口」的题眼，就写在他们的姿态里。

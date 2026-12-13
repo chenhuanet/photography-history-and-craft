@@ -61,12 +61,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/e/e4/WorldsLargestRedwoodTreeServiceStation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e4/WorldsLargestRedwoodTreeServiceStation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2007 年 11 月 19 日由 Binksternet（英文维基百科）拍摄的加州 Ukiah「世界最大红杉树」旁路边服务站照片：记录来源维基共享资源，公有领域。画面呈现路边服务站与红杉树——加州 Ukiah 附近的路边服务站（service station）旁，「世界最大红杉树」的招牌与加油站、便利店同框：民用影像不为艺术，而为记录——路边 Americana 的典型样本；巨树与加油站的并置是美国路边文化的核心意象：自然地标被商业包裹，旅行者在两者之间停车。这类照片没有作者署名、没有参展意图，却是时代日常最诚实的证据。民间摄影（vernacular photography）是非艺术意图的记录：服务站旁的红杉树、明信片里的海滨浴场——它们记录的不是「美」，而是「在场」；民间照片的价值恰恰在于「不刻意」。
+  
+  这张照片先找红杉与加油站的并置——自然巨物与商业设施的并排，就是美国路边文化的切片；再看招牌的字体——路边广告的设计语言。
 ---
 
 
 ![世界最大红杉树旁服务站](https://upload.wikimedia.org/wikipedia/commons/e/e4/WorldsLargestRedwoodTreeServiceStation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2007 年 11 月 19 日由 Binksternet（英文维基百科）拍摄的加州 Ukiah「世界最大红杉树」旁路边服务站照片：记录来源维基共享资源，公有领域。画面呈现路边服务站与红杉树——加州 Ukiah 附近的路边服务站（service station）旁，「世界最大红杉树」的招牌与加油站、便利店同框：民用影像不为艺术，而为记录——路边 Americana 的典型样本；巨树与加油站的并置是美国路边文化的核心意象：自然地标被商业包裹，旅行者在两者之间停车。这类照片没有作者署名、没有参展意图，却是时代日常最诚实的证据。民间摄影（vernacular photography）是非艺术意图的记录：服务站旁的红杉树、明信片里的海滨浴场——它们记录的不是「美」，而是「在场」；民间照片的价值恰恰在于「不刻意」。
 
-2007，北美。Binksternet at English Wikipedia；来源：维基共享资源，馆藏编号 File:WorldsLargestRedwoodTreeServiceStation.jpg。加州 Ukiah「世界最大红杉树」旁的路边服务站，2007 年拍。民用影像不为艺术，而为记录：路边 Americana 的典型样本。
-
-民间摄影（vernacular photography）：非艺术意图的记录——服务站旁的红杉树、明信片里的海滨浴场。这些照片没有作者署名、没有参展意图，却是时代日常最诚实的证据。
+这张照片先找红杉与加油站的并置——自然巨物与商业设施的并排，就是美国路边文化的切片；再看招牌的字体——路边广告的设计语言。

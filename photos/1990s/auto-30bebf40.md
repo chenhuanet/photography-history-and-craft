@@ -16,7 +16,7 @@ medium: 航天影像
 period: 1990s
 place: Low Earth Orbit / Kennedy Space Center
 china: false
-creator: NASA on The Commons
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -72,8 +72,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1b5e51d1a770a247e61f5f400ee920dc1bc302f3640c5853d553e786f677aab3
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 1998 年 12 月 6 日的航天影像：「曙光号」功能货舱（FGB/Zarya）的画面，由接近国际空间站的 STS-88 轨道器拍摄。源站著录写明：STS-88 乘组携带「统一号」舱段，把两个舱段连接到一起——这是建造国际空间站的第一步在轨组装。影像编号 sts088-305-028，记录署名 NASA，无版权限制。
+  
+  曙光号比统一号早两周入轨，由俄罗斯质子号火箭发射；统一号由奋进号带来。两者在轨道上的第一次「合体」，把两条独立发展的航天路线拧成了一个结构——国际空间站从图纸变成物体，就是这一扣。
+  
+  看这帧影像先找舱体表面的俄罗斯标识与对接口：两个舱段的名字不同，对接后的编号才叫「空间站」。
 ---
 
 ![Zarya Module - International Space Station](https://20century.chenhua.net/photos/1990s/auto-30bebf40-1b5e51d1.jpg)
 
-1998-12-06，太空。NASA on The Commons；来源：维基共享资源，馆藏编号 File:Zarya Module - International Space Station.jpg。这是一张航天影像。
+一帧 1998 年 12 月 6 日的航天影像：「曙光号」功能货舱（FGB/Zarya）的画面，由接近国际空间站的 STS-88 轨道器拍摄。源站著录写明：STS-88 乘组携带「统一号」舱段，把两个舱段连接到一起——这是建造国际空间站的第一步在轨组装。影像编号 sts088-305-028，记录署名 NASA，无版权限制。
+
+曙光号比统一号早两周入轨，由俄罗斯质子号火箭发射；统一号由奋进号带来。两者在轨道上的第一次「合体」，把两条独立发展的航天路线拧成了一个结构——国际空间站从图纸变成物体，就是这一扣。
+
+看这帧影像先找舱体表面的俄罗斯标识与对接口：两个舱段的名字不同，对接后的编号才叫「空间站」。

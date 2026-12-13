@@ -16,7 +16,7 @@ medium: 明信片
 period: 1900s
 place: 中南美
 china: false
-creator: Detroit Photographic Company (publisher)
+creator: Detroit Photographic Company
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -69,8 +69,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 9cf1283788236fe229dd42ce3751ce13752cb24ca6947b4d04cf8de6d6f3d0b6
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1900 年的明信片：古巴哈瓦那的政府宫（Palacio de Gobierno），编号 No. 5388，由底特律摄影公司（Detroit Photographic Company）以机械版画工艺印制，未分栏背面，公有领域。源站著录标明为明信片数字扫描件。
+  
+  哈瓦那政府宫位于武器广场旁，是西班牙殖民时期哈瓦那行政权力的中枢；世纪之交的古巴在美西战争（1898）后进入美军占领与共和国筹备期，政府建筑的象征意义被放大——权力更迭的年代，宫殿与广场的影像就是政治地理的图解。底特律摄影公司是当时美国最大的风景明信片出版商之一，以彩色石印与照相铜版印制拉美风景，哈瓦那因其 proximity 与异域性是热门题材。照片经维基共享资源开放，公有领域。
+  
+  看这张明信片先找广场与立面：一座政府宫的姿态，是由它与广场的关系决定的——台阶、柱廊与广场的进深，就是权力的空间语法。
 ---
 
 ![Havana - Palacio de Gobierno](https://20century.chenhua.net/photos/1900s/auto-54fda4e8-9cf12837.jpg)
 
-1900，中南美。Detroit Photographic Company (publisher)；来源：维基共享资源，馆藏编号 File:Havana - Palacio de Gobierno.jpg。这是一张明信片。
+一张 1900 年的明信片：古巴哈瓦那的政府宫（Palacio de Gobierno），编号 No. 5388，由底特律摄影公司（Detroit Photographic Company）以机械版画工艺印制，未分栏背面，公有领域。源站著录标明为明信片数字扫描件。
+
+哈瓦那政府宫位于武器广场旁，是西班牙殖民时期哈瓦那行政权力的中枢；世纪之交的古巴在美西战争（1898）后进入美军占领与共和国筹备期，政府建筑的象征意义被放大——权力更迭的年代，宫殿与广场的影像就是政治地理的图解。底特律摄影公司是当时美国最大的风景明信片出版商之一，以彩色石印与照相铜版印制拉美风景，哈瓦那因其 proximity 与异域性是热门题材。照片经维基共享资源开放，公有领域。
+
+看这张明信片先找广场与立面：一座政府宫的姿态，是由它与广场的关系决定的——台阶、柱廊与广场的进深，就是权力的空间语法。

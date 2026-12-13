@@ -17,7 +17,7 @@ medium: 纪实照片
 period: 1930s
 place: Boulder Canyon, USA
 china: false
-creator: Unknown author Unknown author or not provided
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -74,8 +74,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 242edaa399ec1875681e41962eec1af2b71aaa32c50ef4864f67d50a698a67b8
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1930 年代的施工纪实照片：胡佛水坝（当时称 Boulder Dam）内华达溢洪道溢流坝的分块施工细节（detail of panel construction in overflow weir）。影像出自美国国家档案馆（编号 NARA 293899），属记录水坝建设相册系列的第二卷。记录未详署名，经维基共享资源开放，公有领域。
+  
+  画面以坝体施工细节为主体：分块浇筑的面板、模板与混凝土表面构成场景；特写视角说明照片的工程记录性质——分块施工（panel construction）是混凝土坝的技术细节，照片为此而拍。
+  
+  1930 年代胡佛水坝施工中，溢洪道与坝体采用分块浇筑技术控制水化热裂缝；国家档案馆的相册系列系统记录施工各节点，这张细节照片因此是工程技术的档案——混凝土坝的「皮肤」如何被建造。
+  
+  看这张照片先找分块的面板纹理——施工缝的几何；一张照片里的细节，是混凝土时代巨构的微观史，也是工程师的日记。
 ---
 
 ![Boulder Dam, detail of panel construction in overflow weir of Nevada spillway - NARA - 293899](https://20century.chenhua.net/photos/1930s/auto-e9f07e3b-242edaa3.jpg)
 
-1930s，Boulder Canyon, USA。Unknown author Unknown author or not provided；来源：维基共享资源，馆藏编号 File:Boulder Dam, detail of panel construction in overflow weir of Nevada spillway - NARA - 293899.jpg。
+一张 1930 年代的施工纪实照片：胡佛水坝（当时称 Boulder Dam）内华达溢洪道溢流坝的分块施工细节（detail of panel construction in overflow weir）。影像出自美国国家档案馆（编号 NARA 293899），属记录水坝建设相册系列的第二卷。记录未详署名，经维基共享资源开放，公有领域。
+
+画面以坝体施工细节为主体：分块浇筑的面板、模板与混凝土表面构成场景；特写视角说明照片的工程记录性质——分块施工（panel construction）是混凝土坝的技术细节，照片为此而拍。
+
+1930 年代胡佛水坝施工中，溢洪道与坝体采用分块浇筑技术控制水化热裂缝；国家档案馆的相册系列系统记录施工各节点，这张细节照片因此是工程技术的档案——混凝土坝的「皮肤」如何被建造。
+
+看这张照片先找分块的面板纹理——施工缝的几何；一张照片里的细节，是混凝土时代巨构的微观史，也是工程师的日记。

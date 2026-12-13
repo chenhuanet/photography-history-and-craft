@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/4/41/Storyboard_draft_rs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/41/Storyboard_draft_rs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2009 年 3 月 28 日由 DanaJill Photography 拍摄的手绘分镜草图照片：记录来源维基共享资源，公有领域。画面呈现一张手绘分镜草图——开拍前的画面预演：分镜草图是画面的预演，勘察队是现场的预演；前期准备把「拍什么」提前画出来，每一格对应一个镜头，景别、机位与内容都在纸上排好，纸上试错的成本是零，现场试错的成本是整天的行程。CRATER 团队徒步勘察火山口，为的是行星模拟场的拍摄计划——好照片在按下快门之前就已经决定了一半；分镜不是限制创意，是给创意排序。
+  
+  分镜先排优先级：哪格必拍、哪格可弃——清单不是限制，是把创意提前排好序，现场才有余地给意外；再看每格的构图——分镜的「画」不必精细，但「关系」必须清楚：前景是什么、主体在哪、背景留什么。分镜草图的价值不在「画得好」，在「想清楚」：每一格回答一个问题——观众要看什么、从哪里看、看完得到什么。
 ---
 
 
 ![分镜草图](https://upload.wikimedia.org/wikipedia/commons/4/41/Storyboard_draft_rs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2009 年 3 月 28 日由 DanaJill Photography 拍摄的手绘分镜草图照片：记录来源维基共享资源，公有领域。画面呈现一张手绘分镜草图——开拍前的画面预演：分镜草图是画面的预演，勘察队是现场的预演；前期准备把「拍什么」提前画出来，每一格对应一个镜头，景别、机位与内容都在纸上排好，纸上试错的成本是零，现场试错的成本是整天的行程。CRATER 团队徒步勘察火山口，为的是行星模拟场的拍摄计划——好照片在按下快门之前就已经决定了一半；分镜不是限制创意，是给创意排序。
 
-2009，跨地域。DanaJill Photography；来源：维基共享资源，馆藏编号 File:Storyboard draft rs.jpg。一张手绘分镜草图：开拍前的画面预演——前期准备把拍什么提前画出来。
-
-前期准备把拍什么提前画出来：分镜草图是画面的预演，勘察队是现场的预演。CRATER 团队徒步勘察火山口，为的是行星模拟场的拍摄计划——好照片在按下快门之前就已经决定了一半。看分镜先排优先级：哪格必拍、哪格可弃——清单不是限制，是把创意提前排好序，现场才有余地给意外。
+分镜先排优先级：哪格必拍、哪格可弃——清单不是限制，是把创意提前排好序，现场才有余地给意外；再看每格的构图——分镜的「画」不必精细，但「关系」必须清楚：前景是什么、主体在哪、背景留什么。分镜草图的价值不在「画得好」，在「想清楚」：每一格回答一个问题——观众要看什么、从哪里看、看完得到什么。

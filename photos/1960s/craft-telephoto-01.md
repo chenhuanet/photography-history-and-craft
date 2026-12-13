@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Camera%2C_plate_%28AM_1966.222-6%29.jpg/1920px-Camera%2C_plate_%28AM_1966.222-6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d6/Camera%2C_plate_%28AM_1966.222-6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1966 年 10 月 20 日登记的 Telephoto Cycle 长焦自行车相机照片：澳大利亚博物馆藏（编号 AM 1966.222-6），记录署名 Rochester Optical & Camera Co，来源维基共享资源，授权 CC BY 4.0。画面呈现装在自行车上的长焦相机——把长焦镜头固定在自行车前叉或车把上，骑行者边骑边拍，用于运动与野生动物拍摄；这种「运动相机」的原始形态出现在 1966 年，比 GoPro 早了近半个世纪：机械固定加手动对焦，是运动摄影的史前史。长焦镜头压缩空间、夸张背景：同一距离，长焦把远处拉近、把前后景压扁；135mm、200mm 的人像长焦与体育长焦，核心都是「隔离」——把主体从杂乱背景里拎出来。
+  
+  这张照片先找安装位：相机如何固定在自行车上——机械结构的智慧；再想长焦的压缩感——远处山体像贴在背景上，这是长焦把空间压扁的副作用也是魅力。这件藏品的登记日期是 1966 年，而相机设计更早——博物馆的著录把「入藏」与「制造」分开记录，是机构纪律。
 ---
 
 
 ![1966 年自行车长焦相机](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Camera%2C_plate_%28AM_1966.222-6%29.jpg/1920px-Camera%2C_plate_%28AM_1966.222-6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 1966 年 10 月 20 日登记的 Telephoto Cycle 长焦自行车相机照片：澳大利亚博物馆藏（编号 AM 1966.222-6），记录署名 Rochester Optical & Camera Co，来源维基共享资源，授权 CC BY 4.0。画面呈现装在自行车上的长焦相机——把长焦镜头固定在自行车前叉或车把上，骑行者边骑边拍，用于运动与野生动物拍摄；这种「运动相机」的原始形态出现在 1966 年，比 GoPro 早了近半个世纪：机械固定加手动对焦，是运动摄影的史前史。长焦镜头压缩空间、夸张背景：同一距离，长焦把远处拉近、把前后景压扁；135mm、200mm 的人像长焦与体育长焦，核心都是「隔离」——把主体从杂乱背景里拎出来。
 
-1966，大洋洲。Rochester Optical & Camera Co；来源：维基共享资源，馆藏编号 File:Camera, plate (AM 1966.222-6).jpg。Telephoto Cycle 长焦自行车相机，1966 年，澳大利亚博物馆藏。把长焦镜头装在自行车上，用于运动与野生动物拍摄。
-
-长焦镜头压缩空间、夸张背景：同一距离，长焦把远处拉近、把前后景压扁。135mm、200mm 的人像长焦与体育长焦，核心都是“隔离”——把主体从杂乱背景里拎出来。看长焦样张先找压缩感：远处山体像贴在背景上——长焦把空间压扁，这是它隔离主体的副作用也是魅力。
+这张照片先找安装位：相机如何固定在自行车上——机械结构的智慧；再想长焦的压缩感——远处山体像贴在背景上，这是长焦把空间压扁的副作用也是魅力。这件藏品的登记日期是 1966 年，而相机设计更早——博物馆的著录把「入藏」与「制造」分开记录，是机构纪律。

@@ -59,12 +59,23 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Editatona_Mujeres_en_el_cine_-_8.jpg/1920px-Editatona_Mujeres_en_el_cine_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/34/Editatona_Mujeres_en_el_cine_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2016 年 10 月 15 日夜晚拍摄的影像编辑工作坊照片，ProtoplasmaKid 摄，CC BY-SA 4.0 授权；源站题名含「Editatona Mujeres en el cine」——一场电影领域的影像编辑工作坊。
+  
+  原注把它读成数码调色的协作形态：多人同屏调色，调色从个人暗房手艺变成流水线工序。调色曾是暗房里师傅带徒弟的手艺，数码时代它变成了可以协作的空间：多人同屏调色、参数共享、版本管理。但核心没变——用影调与色彩讲情绪。
+  
+  这张照片记录的是工作坊现场：屏幕、座位、讨论，调色的「暗房」从暗室搬到了明处的桌子。
+  
+  看这张现场照先找协作的证据：多人围着同一块屏幕还是各调各的——参数共享与版本管理，是数码调色与暗房手艺的分界线。
 ---
 
 
 ![影像编辑工作坊](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Editatona_Mujeres_en_el_cine_-_8.jpg/1920px-Editatona_Mujeres_en_el_cine_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2016 年 10 月 15 日夜晚拍摄的影像编辑工作坊照片，ProtoplasmaKid 摄，CC BY-SA 4.0 授权；源站题名含「Editatona Mujeres en el cine」——一场电影领域的影像编辑工作坊。
 
-2016，跨地域。ProtoplasmaKid；来源：维基共享资源，馆藏编号 File:Editatona Mujeres en el cine - 8.jpg。影像编辑工作坊现场：多人同屏调色，数码调色的协作形态——调色从个人暗房手艺变成流水线工序。
+原注把它读成数码调色的协作形态：多人同屏调色，调色从个人暗房手艺变成流水线工序。调色曾是暗房里师傅带徒弟的手艺，数码时代它变成了可以协作的空间：多人同屏调色、参数共享、版本管理。但核心没变——用影调与色彩讲情绪。
 
-调色是从个人暗房手艺到团队协作的转变：多人同屏调色、参数共享、版本管理。数码调色让“暗房”变成了可以协作的空间，但核心没变——用影调与色彩讲情绪。
+这张照片记录的是工作坊现场：屏幕、座位、讨论，调色的「暗房」从暗室搬到了明处的桌子。
+
+看这张现场照先找协作的证据：多人围着同一块屏幕还是各调各的——参数共享与版本管理，是数码调色与暗房手艺的分界线。

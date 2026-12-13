@@ -68,8 +68,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 79350aee1759e58201f9eb0f780153d3aa018461f4165008ffbbc86c7179a147
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1936 年的纪实照片：金门大桥施工场景。摄影出自 Associated Oil Company 的 Chas. M. Hiller；记录地点为旧金山。经维基共享资源开放，公有领域。
+  
+  画面记录大桥施工：桥体钢结构、施工设施与海湾环境构成场景；1936 年大桥接近合龙阶段，桥塔的钢格构与悬索作业是画面主体，照片记录了世界最长悬索桥最后阶段的工程形态。
+  
+  企业摄影体系（Associated Oil Company）保存这批施工照片，说明工程影像在工业公司的档案传统；Hiller 的系列照片以施工阶段为序，是金门大桥建设史的标准视觉记录之一。
+  
+  1936 年大桥钢构接近合龙，桥塔间的缆索作业与桥面准备是画面主体；企业摄影档案的系统性，使这批照片成为金门大桥建设史的标准视觉记录之一，按施工阶段可排出时间线。看这张照片先找钢桁架与悬索作业的位置——大桥合龙前的结构状态；一张照片里的钢骨，是工程史上最著名的曲线。
 ---
 
 ![Golden Gate Bridge under construction 3c00678u](https://20century.chenhua.net/photos/1930s/auto-48d4bc0c-79350aee.jpg)
 
-1936，San Francisco, USA。Associated Oil Company / Chas. M. Hiller；来源：维基共享资源，馆藏编号 File:Golden Gate Bridge under construction 3c00678u.jpg。
+一张 1936 年的纪实照片：金门大桥施工场景。摄影出自 Associated Oil Company 的 Chas. M. Hiller；记录地点为旧金山。经维基共享资源开放，公有领域。
+
+画面记录大桥施工：桥体钢结构、施工设施与海湾环境构成场景；1936 年大桥接近合龙阶段，桥塔的钢格构与悬索作业是画面主体，照片记录了世界最长悬索桥最后阶段的工程形态。
+
+企业摄影体系（Associated Oil Company）保存这批施工照片，说明工程影像在工业公司的档案传统；Hiller 的系列照片以施工阶段为序，是金门大桥建设史的标准视觉记录之一。
+
+1936 年大桥钢构接近合龙，桥塔间的缆索作业与桥面准备是画面主体；企业摄影档案的系统性，使这批照片成为金门大桥建设史的标准视觉记录之一，按施工阶段可排出时间线。看这张照片先找钢桁架与悬索作业的位置——大桥合龙前的结构状态；一张照片里的钢骨，是工程史上最著名的曲线。

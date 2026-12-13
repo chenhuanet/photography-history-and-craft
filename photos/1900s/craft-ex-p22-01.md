@@ -59,8 +59,14 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/b/b1/Design_for_beatitude_window_in_presentation_portfolio_for_Arlington_Street_Church%2C_Boston%2C_Massachusetts_MET_17l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b1/Design_for_beatitude_window_in_presentation_portfolio_for_Arlington_Street_Church%2C_Boston%2C_Massachusetts_MET_17l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张约 1905 年的赠阅组合设计稿照片：为波士顿阿灵顿街教堂（Arlington Street Church）设计的「真福品」彩窗图稿，收录于设计组合册中，出自蒂芙尼工作室（Louis Comfort Tiffany / Frederick Wilson），藏于大都会艺术博物馆（编号 17l），CC0。画面呈现彩窗的设计图样——蒂芙尼工作室在世纪末为教堂设计大量彩窗，「赠阅组合册」是工作室把作品编册送客户与同行的做法：作品集的祖形，今天的设计提案册正是它的后代；一册在手，工作室的风格与产能一目了然。把作品编成册子送人，既是宣传也是存档：每一格图稿都是教堂窗的最终蓝本，从纸面玻璃的拼排到实际安装，中间隔着无数次修改。
+  
+  这张设计稿先看色块排布：图稿如何用色纸拼出最终彩窗的构图；再看签名与注记——设计稿上的每一行字都是制作指令。赠阅组合册的收信人会收到全套图稿的副本，工作室的名字与风格随册子传遍同行与客户圈。
 ---
 
 ![赠阅组合里的设计稿](https://upload.wikimedia.org/wikipedia/commons/b/b1/Design_for_beatitude_window_in_presentation_portfolio_for_Arlington_Street_Church%2C_Boston%2C_Massachusetts_MET_17l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
-1905，北美。Frederick Wilson / Tiffany Studios / Louis Comfort Tiffany；来源：维基共享资源，馆藏编号 File:Design for beatitude window in presentation portfolio for Arlington Street Church, Boston, Massachusetts MET 17l.jpg。约1905年的赠阅组合设计稿：把作品编成册子送人——作品集的祖形。
+一张约 1905 年的赠阅组合设计稿照片：为波士顿阿灵顿街教堂（Arlington Street Church）设计的「真福品」彩窗图稿，收录于设计组合册中，出自蒂芙尼工作室（Louis Comfort Tiffany / Frederick Wilson），藏于大都会艺术博物馆（编号 17l），CC0。画面呈现彩窗的设计图样——蒂芙尼工作室在世纪末为教堂设计大量彩窗，「赠阅组合册」是工作室把作品编册送客户与同行的做法：作品集的祖形，今天的设计提案册正是它的后代；一册在手，工作室的风格与产能一目了然。把作品编成册子送人，既是宣传也是存档：每一格图稿都是教堂窗的最终蓝本，从纸面玻璃的拼排到实际安装，中间隔着无数次修改。
+
+这张设计稿先看色块排布：图稿如何用色纸拼出最终彩窗的构图；再看签名与注记——设计稿上的每一行字都是制作指令。赠阅组合册的收信人会收到全套图稿的副本，工作室的名字与风格随册子传遍同行与客户圈。

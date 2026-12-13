@@ -60,12 +60,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/West_front_of_Bristol_Cathedral_tilted_up_view.jpg/1920px-West_front_of_Bristol_Cathedral_tilted_up_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/37/West_front_of_Bristol_Cathedral_tilted_up_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2011 年 4 月 26 日拍摄的英国建筑照片：布里斯托大教堂西立面，用 upward shift 拍摄——NotFromUtrecht 摄，CC BY-SA 3.0 授权；源站题名即「布里斯托大教堂西立面，上仰视角」。
+  
+  原注的读法是「拍竖立面而垂直线不收敛」：大教堂西立面是高耸的竖立面，普通机位仰拍必然让竖线收敛；用移轴的 upward shift 拍，相机保持水平、镜片上移，垂直线在画面里依然平行。这正是移轴镜头在建筑摄影里的标准用途：shift 控制透视、tilt 控制焦平面——建筑摄影用 upward shift 把垂直线拉直，微距用 tilt 做沙姆定律景深。
+  
+  看这张立面先查竖线：哥特式立面的垂直线是否彼此平行——平行，就是 shift 在工作；收敛，就是普通镜头的必然。
 ---
 
 
 ![布里斯托大教堂西立面 shift](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/West_front_of_Bristol_Cathedral_tilted_up_view.jpg/1920px-West_front_of_Bristol_Cathedral_tilted_up_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2011 年 4 月 26 日拍摄的英国建筑照片：布里斯托大教堂西立面，用 upward shift 拍摄——NotFromUtrecht 摄，CC BY-SA 3.0 授权；源站题名即「布里斯托大教堂西立面，上仰视角」。
 
-2011，欧洲。NotFromUtrecht；来源：维基共享资源，馆藏编号 File:West front of Bristol Cathedral tilted up view.jpg。布里斯托大教堂西立面，用 upward shift 拍摄：拍竖立面而垂直线不收敛。
+原注的读法是「拍竖立面而垂直线不收敛」：大教堂西立面是高耸的竖立面，普通机位仰拍必然让竖线收敛；用移轴的 upward shift 拍，相机保持水平、镜片上移，垂直线在画面里依然平行。这正是移轴镜头在建筑摄影里的标准用途：shift 控制透视、tilt 控制焦平面——建筑摄影用 upward shift 把垂直线拉直，微距用 tilt 做沙姆定律景深。
 
-移轴镜头：shift 控制透视（垂直线不收敛），tilt 控制焦平面（选择性清晰）。建筑摄影用 upward shift 把垂直线拉直，微距用 tilt 做沙姆定律景深——移轴是把相机后背的光学 playground。
+看这张立面先查竖线：哥特式立面的垂直线是否彼此平行——平行，就是 shift 在工作；收敛，就是普通镜头的必然。

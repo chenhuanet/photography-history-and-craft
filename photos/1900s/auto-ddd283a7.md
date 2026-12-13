@@ -74,8 +74,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 633c7d5f6b3aadb409000e241c269f7a7a6f1cd37da258adbe9e03226102bfcb
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：阿姆斯特丹罗金（Rokin）84 至 80 号一带，由 A. T. Rooswinkel 拍摄，方向朝西北看向 Dam 广场；画面左侧为 Enge Kapelsteeg、右侧为 Wijde Kapelsteeg。记录署名 A. T. Rooswinkel，来源维基共享资源，公有领域，藏于阿姆斯特丹市档案馆照片部。
+  
+  罗金是阿姆斯特丹老城的核心街道，从中央车站延伸向 Dam 广场；这张照片记录的正是世纪之交罗金的街景：沿街的商业建筑、狭窄的巷道（Kapelsteeg 意即小教堂巷）与远处的水城轮廓。Rooswinkel 是阿姆斯特丹的本地摄影师，这批街景照片经市档案馆照片部保存至今。看这张照片先找街道的纵深：罗金的宽度与建筑高度之比决定了街景的压迫感；再看巷道入口——老城的空间就藏在这些窄缝里。
+  
+  1900 年前后的阿姆斯特丹正在经历扩张：老城的街道被新建筑与新居民改变；这批照片保存了运河带城市的日常面貌。公有领域开放。
+  
+  看这张照片先找 Rokin 与 Dam 的方向关系：朝西北看的视角就是老城的地理课；再看两侧的巷道名字——Enge 与 Wijde Kapelsteeg 是老城街名里少数保留下来的历史记忆。
 ---
 
 ![A T Rooswinkel, Afb OSIM00001004444](https://20century.chenhua.net/photos/1900s/auto-ddd283a7-633c7d5f.jpg)
 
-1900，跨地域。A. T. Rooswinkel；来源：维基共享资源，馆藏编号 File:A T Rooswinkel, Afb OSIM00001004444.jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：阿姆斯特丹罗金（Rokin）84 至 80 号一带，由 A. T. Rooswinkel 拍摄，方向朝西北看向 Dam 广场；画面左侧为 Enge Kapelsteeg、右侧为 Wijde Kapelsteeg。记录署名 A. T. Rooswinkel，来源维基共享资源，公有领域，藏于阿姆斯特丹市档案馆照片部。
+
+罗金是阿姆斯特丹老城的核心街道，从中央车站延伸向 Dam 广场；这张照片记录的正是世纪之交罗金的街景：沿街的商业建筑、狭窄的巷道（Kapelsteeg 意即小教堂巷）与远处的水城轮廓。Rooswinkel 是阿姆斯特丹的本地摄影师，这批街景照片经市档案馆照片部保存至今。看这张照片先找街道的纵深：罗金的宽度与建筑高度之比决定了街景的压迫感；再看巷道入口——老城的空间就藏在这些窄缝里。
+
+1900 年前后的阿姆斯特丹正在经历扩张：老城的街道被新建筑与新居民改变；这批照片保存了运河带城市的日常面貌。公有领域开放。
+
+看这张照片先找 Rokin 与 Dam 的方向关系：朝西北看的视角就是老城的地理课；再看两侧的巷道名字——Enge 与 Wijde Kapelsteeg 是老城街名里少数保留下来的历史记忆。

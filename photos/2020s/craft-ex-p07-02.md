@@ -60,8 +60,18 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Window_light_portrait_using_a_small_window_that_raises_the_contrast_-_taken_in_the_Streckenw%C3%A4rterhaus_in_the_market_town_of_Feucht.jpg/1920px-Window_light_portrait_using_a_small_window_that_raises_the_contrast_-_taken_in_the_Streckenw%C3%A4rterhaus_in_the_market_town_of_Feucht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/c0/Window_light_portrait_using_a_small_window_that_raises_the_contrast_-_taken_in_the_Streckenw%C3%A4rterhaus_in_the_market_town_of_Feucht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2025 年 5 月 10 日中午拍摄于德国福伊希特小镇的照片：小窗光肖像，Tobias ToMar Maier 摄，CC BY-SA 4.0 授权；源站题名著录了拍摄地点——Streckenwärterhaus 的窗边，并点明「小窗提高了反差」。
+  
+  原注的读法是「窗洞与光质的关系」：窗洞越小光越硬、反差越高——把人物挪远一点、把窗挪大一点，光质就换了。窗光是环境光肖像里最常用的光源：小窗相当于小型柔光罩的反面，光比大、阴影实；大窗或阴天窗光则柔和得多。光质不是固定属性，是窗洞尺寸与距离共同决定的变量。
+  
+  看这张肖像先找光比：亮面与暗面的反差由窗洞大小决定——挪远一点、把窗挪大一点，光质就换了，这就是光线的几何。
 ---
 
 ![小窗光肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Window_light_portrait_using_a_small_window_that_raises_the_contrast_-_taken_in_the_Streckenw%C3%A4rterhaus_in_the_market_town_of_Feucht.jpg/1920px-Window_light_portrait_using_a_small_window_that_raises_the_contrast_-_taken_in_the_Streckenw%C3%A4rterhaus_in_the_market_town_of_Feucht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-2025，跨地域。Tobias ToMar Maier；来源：维基共享资源，馆藏编号 File:Window light portrait using a small window that raises the contrast - taken in the Streckenwärterhaus in the market town of Feucht.jpg。小窗光肖像：窗洞越小光越硬、反差越高——把人物挪远一点、把窗挪大一点，光质就换了。
+一张 2025 年 5 月 10 日中午拍摄于德国福伊希特小镇的照片：小窗光肖像，Tobias ToMar Maier 摄，CC BY-SA 4.0 授权；源站题名著录了拍摄地点——Streckenwärterhaus 的窗边，并点明「小窗提高了反差」。
+
+原注的读法是「窗洞与光质的关系」：窗洞越小光越硬、反差越高——把人物挪远一点、把窗挪大一点，光质就换了。窗光是环境光肖像里最常用的光源：小窗相当于小型柔光罩的反面，光比大、阴影实；大窗或阴天窗光则柔和得多。光质不是固定属性，是窗洞尺寸与距离共同决定的变量。
+
+看这张肖像先找光比：亮面与暗面的反差由窗洞大小决定——挪远一点、把窗挪大一点，光质就换了，这就是光线的几何。

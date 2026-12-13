@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1870s
 place: 中国
 china: true
-creator: Lai Fong (Afong Studio) (Chinese, c. 1839–1890)
+creator: Lai Fong
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 279c25eca9628f43a18d2e0c0c79bb37ba393ad38652806407ab1fa6a9d775b3
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1870 年的摄影影像，题名《Portrait of a Man at Nanking Tombs / Stone Warriors》（明孝陵的石人与石兽），记录署名 Lai Fong（黎芳，阿芳照相馆主人，约 1839–1890），为活跃于广州、香港的华人摄影师；来源为克利夫兰艺术博物馆（馆藏编号 2026.69.a），CC0 1.0 开放。
+  
+  源站未提供画面著录，可确认的信息来自题名与作者：黎芳是 19 世纪华南最著名的华人摄影师之一，曾为外国机构与个人拍摄大量中国风景、人物与器物照片，作品流通中外。「Nanking Tombs」指南京明孝陵一带的神道石刻——石人、石兽列于墓道两侧，是明代陵寝规制的一部分。
+  
+  1870 年代，这类古迹照片多面向中外访客与收藏者，属于中国风景影像的早期大宗题材。
+  
+  看这张照片先找神道石刻的体量与风化的表面，再看构图里有没有人物入镜——早期中国风景照常以人为尺度，也常为外销市场而拍。
 ---
 
 ![Portrait of a Man at Nanking Tombs/Stone Warriors](https://19century.chenhua.net/photos/1870s/cle-c034ba81-279c25ec.jpg)
 
-c. 1870，中国。Lai Fong (Afong Studio) (Chinese, c. 1839–1890)；来源：克利夫兰艺术博物馆，馆藏编号 2026.69.a。这是一张摄影影像。
+一张约 1870 年的摄影影像，题名《Portrait of a Man at Nanking Tombs / Stone Warriors》（明孝陵的石人与石兽），记录署名 Lai Fong（黎芳，阿芳照相馆主人，约 1839–1890），为活跃于广州、香港的华人摄影师；来源为克利夫兰艺术博物馆（馆藏编号 2026.69.a），CC0 1.0 开放。
+
+源站未提供画面著录，可确认的信息来自题名与作者：黎芳是 19 世纪华南最著名的华人摄影师之一，曾为外国机构与个人拍摄大量中国风景、人物与器物照片，作品流通中外。「Nanking Tombs」指南京明孝陵一带的神道石刻——石人、石兽列于墓道两侧，是明代陵寝规制的一部分。
+
+1870 年代，这类古迹照片多面向中外访客与收藏者，属于中国风景影像的早期大宗题材。
+
+看这张照片先找神道石刻的体量与风化的表面，再看构图里有没有人物入镜——早期中国风景照常以人为尺度，也常为外销市场而拍。

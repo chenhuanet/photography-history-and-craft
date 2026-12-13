@@ -77,8 +77,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 41f70ab4b53afa3874ced964d86bd7274c19fd2fac4b0b5072841ab4d5491bbc
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1890 至 1900 年的照片：洛杉矶好莱坞大道（Hollywood Boulevard）上的德隆普雷宅（DeLongpre residence）。记录作者不详（源站未著录），经维基共享资源开放，公有领域；编号 CHS-2742，出自加州历史学会（California Historical Society）藏系。源站著录描述：保罗·德·隆普雷（Paul de Longpré）宅邸与花园边缘的小径旁种满雏菊状花卉（marguerites），机位在卡温登大道（Cahuenga Avenue）口向西望，左侧高墙边长着一排树。
+  
+  保罗·德·隆普雷是法国出身的花卉画家，1890 年代移居洛杉矶，在好莱坞大道与卡温登大道路口建宅园艺——这里离「好莱坞land」的命名尚早，宅邸与花园已是乡间别墅气象。此帧因此是早期好莱坞的「宅前留影」：一条大道、一座花园、一位画家，预示了二十年后电影工业选中这片山谷的逻辑——阳光、土地与远离尘嚣。
+  
+  看这张照片先找花卉的排列：小径两侧的花带是园艺的秩序，也是画家审美的延伸；再看高墙与树的剪影——墙内是私宅，墙外是大道，一帧图里藏着城市扩张的方向。
 ---
 
 ![DeLongpre residence on Hollywood Boule](https://19century.chenhua.net/photos/1890s/auto-3f17e2a8-41f70ab4.jpg)
 
-1890，北美。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:DeLongpre residence on Hollywood Boulevard, ca.1890-1900 (CHS-2742).jpg。这是一张摄影影像。
+一张约 1890 至 1900 年的照片：洛杉矶好莱坞大道（Hollywood Boulevard）上的德隆普雷宅（DeLongpre residence）。记录作者不详（源站未著录），经维基共享资源开放，公有领域；编号 CHS-2742，出自加州历史学会（California Historical Society）藏系。源站著录描述：保罗·德·隆普雷（Paul de Longpré）宅邸与花园边缘的小径旁种满雏菊状花卉（marguerites），机位在卡温登大道（Cahuenga Avenue）口向西望，左侧高墙边长着一排树。
+
+保罗·德·隆普雷是法国出身的花卉画家，1890 年代移居洛杉矶，在好莱坞大道与卡温登大道路口建宅园艺——这里离「好莱坞land」的命名尚早，宅邸与花园已是乡间别墅气象。此帧因此是早期好莱坞的「宅前留影」：一条大道、一座花园、一位画家，预示了二十年后电影工业选中这片山谷的逻辑——阳光、土地与远离尘嚣。
+
+看这张照片先找花卉的排列：小径两侧的花带是园艺的秩序，也是画家审美的延伸；再看高墙与树的剪影——墙内是私宅，墙外是大道，一帧图里藏着城市扩张的方向。

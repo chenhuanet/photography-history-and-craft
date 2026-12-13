@@ -16,7 +16,7 @@ medium: 蛋白印相
 period: 1870s
 place: 跨地域
 china: false
-creator: John Burke (Irish, 1845–1915)
+creator: John Burke
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,26 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e1cce1fa03052fbd23714942b4ea8ca274749c396dfb1babd26b5bdf0d95d7cb
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1878 至 1880 年的蛋白印相照片，题名《View in the Large Garden, Jellalabad》（贾拉拉巴德的大花园景），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.ii），CC0 1.0 开放。
+  
+  源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，这批照片属于他在第二次英阿战争期间随英军拍摄的记录；Jellalabad（贾拉拉巴德）是阿富汗东部重镇，历史上多次成为英军进出阿富汗的集结地，其花园在 19 世纪的旅行记录中屡有提及。这张照片记录的正是战争间隙里一处园林景致。
+  
+  蛋白印相是当时随军记录的主流工艺，战地影像之外，园林与城镇也一并入册。
+  
+  这类照片的价值在于：行军档案里不只有战场，也有被记录的风景。
+  
+  看这张照片先找园林的布局——树列、路径与水法；再看有没有人物入镜，贾拉拉巴德的花园景里，行军与驻防的痕迹可能就在画面边缘。
 ---
 
 ![View in the Large Garden, Jellalabad](https://19century.chenhua.net/photos/1870s/cle-dd69f00c-e1cce1fa.jpg)
 
-1878–80，跨地域。John Burke (Irish, 1845–1915)；来源：克利夫兰艺术博物馆，馆藏编号 2024.6.ii。这是一张蛋白印相照片。
+一张 1878 至 1880 年的蛋白印相照片，题名《View in the Large Garden, Jellalabad》（贾拉拉巴德的大花园景），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.ii），CC0 1.0 开放。
+
+源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，这批照片属于他在第二次英阿战争期间随英军拍摄的记录；Jellalabad（贾拉拉巴德）是阿富汗东部重镇，历史上多次成为英军进出阿富汗的集结地，其花园在 19 世纪的旅行记录中屡有提及。这张照片记录的正是战争间隙里一处园林景致。
+
+蛋白印相是当时随军记录的主流工艺，战地影像之外，园林与城镇也一并入册。
+
+这类照片的价值在于：行军档案里不只有战场，也有被记录的风景。
+
+看这张照片先找园林的布局——树列、路径与水法；再看有没有人物入镜，贾拉拉巴德的花园景里，行军与驻防的痕迹可能就在画面边缘。

@@ -16,7 +16,7 @@ medium: 航天影像
 period: 1970s
 place: 太空
 china: false
-creator: NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -74,8 +74,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 16eaa54446f761a80ee8de604107b66432a1e6b489aa99d4777dc92765fae80a
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 1972 年 12 月的航天影像：「蓝色弹珠」的另一个存档版本，源站著录同时给出多语种标签（含阿拉伯语「الگُلَّة الزرقاء」与英语 The Blue Marble）：1972 年 12 月 7 日阿波罗 17 号乘组在飞往月球途中、距地约 29,400 公里处拍摄的地球，画面涵盖非洲、南极洲与阿拉伯半岛，公有领域。拍摄者按档案说法为谢米特或埃文斯。
+  
+  多语种标签的出现本身就是信息：这张地球照片早已越过英语世界，成为被各种语言引用的公共图像——一帧任务影像如何获得「全球货币」的地位，标签就是证据。
+  
+  看这帧影像先找标签与画面的关系：语言在图外排队，画面在图内统一——地球照片的通用性，正在这里。
 ---
 
 ![The Earth seen from Apollo 17](https://20century.chenhua.net/photos/1970s/auto-ff97f9c4-16eaa544.jpg)
 
-1972，太空。NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans；来源：维基共享资源，馆藏编号 File:The Earth seen from Apollo 17.jpg。这是一张航天影像。
+一帧 1972 年 12 月的航天影像：「蓝色弹珠」的另一个存档版本，源站著录同时给出多语种标签（含阿拉伯语「الگُلَّة الزرقاء」与英语 The Blue Marble）：1972 年 12 月 7 日阿波罗 17 号乘组在飞往月球途中、距地约 29,400 公里处拍摄的地球，画面涵盖非洲、南极洲与阿拉伯半岛，公有领域。拍摄者按档案说法为谢米特或埃文斯。
+
+多语种标签的出现本身就是信息：这张地球照片早已越过英语世界，成为被各种语言引用的公共图像——一帧任务影像如何获得「全球货币」的地位，标签就是证据。
+
+看这帧影像先找标签与画面的关系：语言在图外排队，画面在图内统一——地球照片的通用性，正在这里。

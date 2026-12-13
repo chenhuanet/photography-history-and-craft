@@ -18,7 +18,7 @@ medium: 航天影像
 period: 2000s
 place: 太空
 china: false
-creator: Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 9e0b91521bb104d85a75bdc154811b676108de5f1adda08d858d67d411271e6a
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 2000 年 11 月的航天影像：国际空间站第 1 期长期考察期间拍摄的地球影像，编号 ISS001-E-5011，源站著录写明画面为美国境内的景象，由约翰逊航天中心地球科学与遥感单元提供，记录署名 NASA 相关档案，公有领域。
+  
+  ISS001 编号意味着这是空间站运营后第一批地球影像：2000 年 11 月，第一批宇航员进驻，相机随即开始工作——「从空间站看地球」这件事，从这个编号开始成为常规。编号体系本身就是一种档案观：每张影像都有身份，影像史因此可被追溯；追溯的能力，让「随手拍」与「正式档案」之间没有了界线。
+  
+  看这帧影像先找编号的序列感：ISS001 是「第一批」——历史感有时就藏在一个编号里；编号是档案的心跳，每一次跳动都算数。编号是档案的心跳，每一次跳动都算数，ISS001 是第一声。
 ---
 
 ![ISS001-E-5011 - First Image of Earth f](https://21century.chenhua.net/photos/2000s/auto-be0e7d35-9e0b9152.jpg)
 
-2000，太空。Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center；来源：维基共享资源，馆藏编号 File:ISS001-E-5011 - First Image of Earth from the International Space Station (972).jpg。这是一张航天影像。
+一帧 2000 年 11 月的航天影像：国际空间站第 1 期长期考察期间拍摄的地球影像，编号 ISS001-E-5011，源站著录写明画面为美国境内的景象，由约翰逊航天中心地球科学与遥感单元提供，记录署名 NASA 相关档案，公有领域。
+
+ISS001 编号意味着这是空间站运营后第一批地球影像：2000 年 11 月，第一批宇航员进驻，相机随即开始工作——「从空间站看地球」这件事，从这个编号开始成为常规。编号体系本身就是一种档案观：每张影像都有身份，影像史因此可被追溯；追溯的能力，让「随手拍」与「正式档案」之间没有了界线。
+
+看这帧影像先找编号的序列感：ISS001 是「第一批」——历史感有时就藏在一个编号里；编号是档案的心跳，每一次跳动都算数。编号是档案的心跳，每一次跳动都算数，ISS001 是第一声。

@@ -80,8 +80,18 @@ image_original_sha256: 8af51cf1ff4e94f9f0263fcebd4fa9ed4d40a4b019c02cc29477fffd9
 image_processing: long-edge-1600-q82
 title_original: 'Mrs. Arlene Corbin, time checker in a '
 title_note: 按源站描述补全题名
+note: |-
+  一张 1943 年的美国战时纪实照片：加州里士满船坞的考勤员阿琳·科宾太太（Mrs Arlene Corbin），每天早晨把两岁半的女儿阿琳送进托儿所，然后回家睡觉——她做的是午夜到清晨七点半的夜班。记录署名安·罗森纳（Ann Rosener），属美国农场安全管理局（FSA）战时纪实项目，影像由美国国会图书馆藏（数字编号 fsa.8b09929），经维基共享资源开放，公有领域。
+  
+  1943 年的里士满船坞是二战船舶制造的枢纽，昼夜三班、全天候开工，女工大量顶替男性岗位；夜班母亲的难题随之而来：孩子醒着的时候她要睡，她醒着的时候孩子已经睡了。托儿所因此成为战时劳动力基础设施的一部分——罗森纳的这批照片，记录的正是战争如何重新安排睡眠、 childcare 与母职。
+  
+  看这张照片先看这对母女的时间：早晨送托、母亲回家补眠——一天的作息表被船坞的汽笛改写，这是战时后方最真实的分工。
 ---
 
 ![Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v](https://20century.chenhua.net/photos/1940s/auto-1627fbef-8af51cf1.jpg)
 
-1943，北美。Ann Rosener；来源：维基共享资源，馆藏编号 File:Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v.jpg。这是一张摄影影像。
+一张 1943 年的美国战时纪实照片：加州里士满船坞的考勤员阿琳·科宾太太（Mrs Arlene Corbin），每天早晨把两岁半的女儿阿琳送进托儿所，然后回家睡觉——她做的是午夜到清晨七点半的夜班。记录署名安·罗森纳（Ann Rosener），属美国农场安全管理局（FSA）战时纪实项目，影像由美国国会图书馆藏（数字编号 fsa.8b09929），经维基共享资源开放，公有领域。
+
+1943 年的里士满船坞是二战船舶制造的枢纽，昼夜三班、全天候开工，女工大量顶替男性岗位；夜班母亲的难题随之而来：孩子醒着的时候她要睡，她醒着的时候孩子已经睡了。托儿所因此成为战时劳动力基础设施的一部分——罗森纳的这批照片，记录的正是战争如何重新安排睡眠、 childcare 与母职。
+
+看这张照片先看这对母女的时间：早晨送托、母亲回家补眠——一天的作息表被船坞的汽笛改写，这是战时后方最真实的分工。

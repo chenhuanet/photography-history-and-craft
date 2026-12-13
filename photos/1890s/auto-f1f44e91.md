@@ -75,8 +75,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9ece3f538d56a1df9266b0605e0aee542da5cc8c695c7645e55ddb3f6445d55e
 image_processing: long-edge-1600-q82
+note: |-
+  一幅约 1890 至 1900 年间的 Photochrom 彩色印刷：「Bernese Alps, from Pilatus, Bernese Oberland, Switzerland」——从皮拉图斯山眺望瑞士伯尔尼州阿尔卑斯山。出自 Photochrom 印刷藏集，印号「9281」，底特律出版公司 1905 年外国部目录 J 有著录，藏美国国会图书馆，经维基共享资源开放，公有领域。
+  
+  十九世纪以来，瑞士山地是欧洲旅行者的朝圣目的地，铁路与登山业把阿尔卑斯变成可抵达的风景；Photochrom 工艺则把这种风景转成彩色印刷品，批量进入家庭与相册——山还是那座山，已被转译成套印的色彩。皮拉图斯山俯瞰琉森湖，是瑞士中部最经典的观景点之一，山、湖与远山的层叠是这类风景版画的常取景式。
+  
+  看这张印刷先注意山脊线与云的位置关系：彩色套印里，空气的远近靠蓝色调的深浅交代——这是 Photochrom 的看山方式，也是它区别于摄影灰阶的地方。
 ---
 
 ![Bernese Alps, from Pilatus, Bernese Ob](https://19century.chenhua.net/photos/1890s/auto-f1f44e91-9ece3f53.jpg)
 
-1890，欧洲。Photochrom Print Collection；来源：维基共享资源，馆藏编号 File:Bernese Alps, from Pilatus, Bernese Oberland, Switzerland-LCCN2001701117.jpg。这是一幅彩色印刷。
+一幅约 1890 至 1900 年间的 Photochrom 彩色印刷：「Bernese Alps, from Pilatus, Bernese Oberland, Switzerland」——从皮拉图斯山眺望瑞士伯尔尼州阿尔卑斯山。出自 Photochrom 印刷藏集，印号「9281」，底特律出版公司 1905 年外国部目录 J 有著录，藏美国国会图书馆，经维基共享资源开放，公有领域。
+
+十九世纪以来，瑞士山地是欧洲旅行者的朝圣目的地，铁路与登山业把阿尔卑斯变成可抵达的风景；Photochrom 工艺则把这种风景转成彩色印刷品，批量进入家庭与相册——山还是那座山，已被转译成套印的色彩。皮拉图斯山俯瞰琉森湖，是瑞士中部最经典的观景点之一，山、湖与远山的层叠是这类风景版画的常取景式。
+
+看这张印刷先注意山脊线与云的位置关系：彩色套印里，空气的远近靠蓝色调的深浅交代——这是 Photochrom 的看山方式，也是它区别于摄影灰阶的地方。

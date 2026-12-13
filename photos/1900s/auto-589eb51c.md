@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 跨地域
 china: false
-creator: Société Industrielle de Photographie ou S.I.P., agence de photographe
+creator: Société Industrielle de Photographie
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:84._EXPON_1900._PALAIS_DE_L%27
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -77,8 +77,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1495f47ddc759a0fd9b663cab863d32cf9ee1d62f19954a62cbb12d91f08cc1a
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1900 年的立体照片：巴黎世界博览会上的阿尔及利亚馆，编号 PH24625，记录署名 Société Industrielle de Photographie（S.I.P.），以 CC0 开放。源站著录给出另一题名（拟题）：「1900 年世界博览会。特罗卡德罗的阿尔及利亚馆，第 16 区」，器物类型为立体照片。
+  
+  1900 年巴黎世博会的特罗卡德罗宫与夏乐宫区域是殖民展馆的集中地——法国把阿尔及利亚、突尼斯等殖民地搬进展场，以「殖民博览」向公众展示帝国的富裕与治理成果；这类展馆是帝国意识形态的空间化。世纪之交的立体照片是观图的家庭媒介：立体镜把远方搬进客厅，世博会的异国展馆因此成为最畅销的题材，法国家庭得以「参观」帝国的角落。照片由 S.I.P. 记录，经维基共享资源开放，CC0 许可。
+  
+  看这张立体照片先找殖民展馆的立面语言：穹顶、拱券与瓷砖纹样——一座殖民展馆的设计，就是把帝国的地理画成建筑。
 ---
 
 ![84. EXPON 1900. PALAIS DE L'ALGERIE, P](https://20century.chenhua.net/photos/1900s/auto-589eb51c-1495f47d.jpg)
 
-1900，跨地域。Société Industrielle de Photographie ou S.I.P., agence de photographe；来源：维基共享资源，馆藏编号 File:84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625.jpg。这是一张摄影影像。
+一张 1900 年的立体照片：巴黎世界博览会上的阿尔及利亚馆，编号 PH24625，记录署名 Société Industrielle de Photographie（S.I.P.），以 CC0 开放。源站著录给出另一题名（拟题）：「1900 年世界博览会。特罗卡德罗的阿尔及利亚馆，第 16 区」，器物类型为立体照片。
+
+1900 年巴黎世博会的特罗卡德罗宫与夏乐宫区域是殖民展馆的集中地——法国把阿尔及利亚、突尼斯等殖民地搬进展场，以「殖民博览」向公众展示帝国的富裕与治理成果；这类展馆是帝国意识形态的空间化。世纪之交的立体照片是观图的家庭媒介：立体镜把远方搬进客厅，世博会的异国展馆因此成为最畅销的题材，法国家庭得以「参观」帝国的角落。照片由 S.I.P. 记录，经维基共享资源开放，CC0 许可。
+
+看这张立体照片先找殖民展馆的立面语言：穹顶、拱券与瓷砖纹样——一座殖民展馆的设计，就是把帝国的地理画成建筑。

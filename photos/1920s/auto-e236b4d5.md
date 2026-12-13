@@ -76,8 +76,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0ba430191e41fca0c8be3f6eb42019cc7c1c9a74c1c2fb088bf529e330521f47
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1920 年的影像：塞维利亚的内庭（Patio interior, Sevilla）。影像与 Manuel García y Rodríguez 相关联，现藏西班牙马拉加 Carmen Thyssen 博物馆。记录未详署名，经维基共享资源开放，公有领域。
+  
+  画面是塞维利亚式内庭：天井、拱廊、瓷砖与植物构成封闭的院落世界；照片把这个私密的内部空间公共化，供博物馆与公众阅读——内庭在西班牙建筑里是家族的私域，影像让它成为公共遗产。
+  
+  García y Rodríguez（1883–1967）是西班牙摄影师，以塞维利亚的风土影像著称；内庭是塞维利亚建筑的核心空间，天井、瓷砖与植物构成封闭的院落世界，照片记录的是城市最私密的公共性。
+  
+  看这张影像先看庭院的向心性：所有门窗都朝内开，光从上方落下——南欧院子的秩序感，照片比文字传得更快；内庭的秘密，就是让光成为唯一的访客。
 ---
 
 ![Manuel García y Rodríguez - Interior C](https://20century.chenhua.net/photos/1920s/auto-e236b4d5-0ba43019.jpg)
 
-1920，欧洲。Manuel García y Rodríguez；来源：维基共享资源，馆藏编号 File:Manuel García y Rodríguez - Interior Courtyard, Seville - c 1920 - Museo CarmenThyssen Málaga.jpg。这是一张摄影影像。
+一张约 1920 年的影像：塞维利亚的内庭（Patio interior, Sevilla）。影像与 Manuel García y Rodríguez 相关联，现藏西班牙马拉加 Carmen Thyssen 博物馆。记录未详署名，经维基共享资源开放，公有领域。
+
+画面是塞维利亚式内庭：天井、拱廊、瓷砖与植物构成封闭的院落世界；照片把这个私密的内部空间公共化，供博物馆与公众阅读——内庭在西班牙建筑里是家族的私域，影像让它成为公共遗产。
+
+García y Rodríguez（1883–1967）是西班牙摄影师，以塞维利亚的风土影像著称；内庭是塞维利亚建筑的核心空间，天井、瓷砖与植物构成封闭的院落世界，照片记录的是城市最私密的公共性。
+
+看这张影像先看庭院的向心性：所有门窗都朝内开，光从上方落下——南欧院子的秩序感，照片比文字传得更快；内庭的秘密，就是让光成为唯一的访客。

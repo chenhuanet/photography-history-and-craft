@@ -72,8 +72,18 @@ image_original_sha256: 1ff8d3b3c155dc2867e102d3d92e1edfdca617817d6cd1f6c4e920277
 image_processing: long-edge-1600-q82
 title_original: Hotel Inglaterra, corner ground floor,
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1900 年的黑白纪实照片：古巴哈瓦那英国酒店（Hotel Inglaterra）的临街转角底层，作者不详（源站未著录），公有领域。源站著录仅给出图题「Hotel Inglaterra, corner ground floor, Havana, Cuba」。
+  
+  英国酒店是哈瓦那世纪之交最著名的酒店之一，位于普拉多大道与圣拉斐尔街转角，是当时哈瓦那社交生活的舞台——来自北美与欧洲的旅客多在此下榻，酒店本身也是城里的地址代称，接待过政要与文人名流。这张照片记录的是酒店的底层转角：世纪之交哈瓦那的商业街景，酒店门廊、橱窗与街角是其中最有识别性的地标，也是城市现代生活的展示窗。照片经维基共享资源开放，公有领域。
+  
+  看这张照片先找转角处的门廊与招牌，再找街上的马车与行人：一家酒店的位置与立面，就是它在城市社交地图上的坐标——转角是城市视线最容易停留的地方。
 ---
 
 ![Hotel Inglaterra, corner ground floor, Havana, Cuba](https://20century.chenhua.net/photos/1900s/auto-5cee1766-1ff8d3b3.jpg)
 
-1900，中南美。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:Hotel Inglaterra, corner ground floor, Havana, Cuba.jpg。这是一张摄影影像。
+一张约 1900 年的黑白纪实照片：古巴哈瓦那英国酒店（Hotel Inglaterra）的临街转角底层，作者不详（源站未著录），公有领域。源站著录仅给出图题「Hotel Inglaterra, corner ground floor, Havana, Cuba」。
+
+英国酒店是哈瓦那世纪之交最著名的酒店之一，位于普拉多大道与圣拉斐尔街转角，是当时哈瓦那社交生活的舞台——来自北美与欧洲的旅客多在此下榻，酒店本身也是城里的地址代称，接待过政要与文人名流。这张照片记录的是酒店的底层转角：世纪之交哈瓦那的商业街景，酒店门廊、橱窗与街角是其中最有识别性的地标，也是城市现代生活的展示窗。照片经维基共享资源开放，公有领域。
+
+看这张照片先找转角处的门廊与招牌，再找街上的马车与行人：一家酒店的位置与立面，就是它在城市社交地图上的坐标——转角是城市视线最容易停留的地方。

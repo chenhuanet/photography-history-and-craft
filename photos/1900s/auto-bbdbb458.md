@@ -18,8 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 北美
 china: false
-creator: 'Transferred from en.wikipedia to Commons. (Original text : Digital reproduction
-  or scan of original photo. Under US laws'
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -78,8 +77,14 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 8ebcd45a1e53ededb9b762de9746af7dbca54f6c56dcc88542864b26d928951b
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1906 年的纪实照片：从劳伦斯 captive airship（系留气球）上俯瞰的废墟中的旧金山。记录署名作者不详，经维基共享资源开放，公有领域；图片为原始照片的数字复制或扫描。
+  
+  源站著录交代了视角：从 Lawrence Captive Airship 上拍摄——1906 年地震后，摄影师乘坐系留气球升空拍摄城市损毁全貌。这类航拍影像在 1906 年是新技术的应用：气球升空，废墟尽收眼底。看这张照片先注意画面的俯瞰视角与烟雾分布，再找街道网格的轮廓——只有从空中才能读出火灾过境的完整路径。系留气球航拍在 1906 年是冒险的技术：摄影师乘气球升空，在废墟上方完成拍摄。这类影像与地面街景互为补充——只有俯瞰才能读出火灾过境的完整路径与街区尺度。俯瞰视角在灾难影像里是稀缺的：只有气球、风筝或高楼能提供。这张照片的烟迹与废墟分布因此具有情报价值——城市损毁的完整图景只有从空中才能读出。
 ---
 
 ![San Francisco in ruins from Lawrence C](https://20century.chenhua.net/photos/1900s/auto-bbdbb458-8ebcd45a.jpg)
 
-1906，北美。Transferred from en.wikipedia to Commons. (Original text : Digital reproduction or scan of original photo. Under US laws；来源：维基共享资源，馆藏编号 File:San Francisco in ruins from Lawrence Captive Airship, 1906 edit3.jpg。这是一张摄影影像。
+一张 1906 年的纪实照片：从劳伦斯 captive airship（系留气球）上俯瞰的废墟中的旧金山。记录署名作者不详，经维基共享资源开放，公有领域；图片为原始照片的数字复制或扫描。
+
+源站著录交代了视角：从 Lawrence Captive Airship 上拍摄——1906 年地震后，摄影师乘坐系留气球升空拍摄城市损毁全貌。这类航拍影像在 1906 年是新技术的应用：气球升空，废墟尽收眼底。看这张照片先注意画面的俯瞰视角与烟雾分布，再找街道网格的轮廓——只有从空中才能读出火灾过境的完整路径。系留气球航拍在 1906 年是冒险的技术：摄影师乘气球升空，在废墟上方完成拍摄。这类影像与地面街景互为补充——只有俯瞰才能读出火灾过境的完整路径与街区尺度。俯瞰视角在灾难影像里是稀缺的：只有气球、风筝或高楼能提供。这张照片的烟迹与废墟分布因此具有情报价值——城市损毁的完整图景只有从空中才能读出。

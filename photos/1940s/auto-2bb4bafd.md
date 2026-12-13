@@ -74,8 +74,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1aa298c5261fce179ab23c827b7a4ae0a4faf885bf63687bd83b2d16a02b5af6
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1948 年的柏林空运纪实照片：一架民航注册的 Avro Tudor C5 型运输机 G-AKBZ「Star Falcon」，属英国南美航空公司（BSAA），在温斯多夫机场；背景中还可见鹰航空公司的 Handley Page Halifax 运输机 G-ALEF「Red Eagle」。记录作者不详（源站未著录），影像属帝国战争博物馆馆藏（编号 HU 98417），经维基共享资源开放，公有领域。
+  
+  柏林空运期间，英国政府征用民航运力：这批道格拉斯与阿弗罗的大型客机、货机被改装为「燃料货机」（fuel freighter），专运航空煤油——没有油，空运本身就停摆。照片里都铎客机与 Halifax 同框，正是民航转军用补给体系的一帧缩景：私营航空公司的机队，被战争征成了补给线的一部分，机身还挂着民航的注册号，像是被临时借调的平民。
+  
+  看这张照片先认两架飞机：都铎的椭圆机身与 Halifax 的双发布局——一家航空公司的机队，就这样被战争征成了补给线。
 ---
 
 ![Avro Tudor - The Berlin Airlift 1948 -](https://20century.chenhua.net/photos/1940s/auto-2bb4bafd-1aa298c5.jpg)
 
-1948，欧洲。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:Avro Tudor - The Berlin Airlift 1948 - 1949 HU98417.jpg。这是一张摄影影像。
+一张 1948 年的柏林空运纪实照片：一架民航注册的 Avro Tudor C5 型运输机 G-AKBZ「Star Falcon」，属英国南美航空公司（BSAA），在温斯多夫机场；背景中还可见鹰航空公司的 Handley Page Halifax 运输机 G-ALEF「Red Eagle」。记录作者不详（源站未著录），影像属帝国战争博物馆馆藏（编号 HU 98417），经维基共享资源开放，公有领域。
+
+柏林空运期间，英国政府征用民航运力：这批道格拉斯与阿弗罗的大型客机、货机被改装为「燃料货机」（fuel freighter），专运航空煤油——没有油，空运本身就停摆。照片里都铎客机与 Halifax 同框，正是民航转军用补给体系的一帧缩景：私营航空公司的机队，被战争征成了补给线的一部分，机身还挂着民航的注册号，像是被临时借调的平民。
+
+看这张照片先认两架飞机：都铎的椭圆机身与 Halifax 的双发布局——一家航空公司的机队，就这样被战争征成了补给线。

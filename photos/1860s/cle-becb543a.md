@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 跨地域
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 3dc36e817bfd8109431f6fd3be7c89fec2a4368da08d6e96b055ee85e558cd21
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1863 至 1870 年间的印度建筑照片：《勒克瑙。大伊玛目巴尔（Great Emambara）与清真寺》（Lucknow. The Great Emambara and Mosque）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.36，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是勒克瑙的大伊玛目巴尔（Imambara，什叶派哀悼集会场所）与清真寺的建筑群：穹顶、尖顶与院落构成勒克瑙伊斯兰建筑的代表。就年代推断，这张多为蛋白印相。勒克瑙的 Imambara 与清真寺在 19 世纪是纳瓦布王朝的门面，也是兵变后重建的象征。
+  
+  1860 年代的勒克瑙影像带着政治记忆：城市在 1857 年后被重新塑造，宗教建筑的修缮与拍照都是「恢复正常」的证明。CC0 许可下，这张照片可自由使用。
+  
+  看这张照片先找穹顶与尖顶的轮廓：伊玛目巴尔的屋顶节奏如何与清真寺呼应；再看院落的开阔与人物点缀——宗教建筑的照片，空间的空旷本身就是仪式感。
 ---
 
 ![Lucknow. The Great Emambara and Mosque](https://19century.chenhua.net/photos/1860s/cle-becb543a-3dc36e81.jpg)
 
-1863–70，跨地域。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.36。这是一张摄影影像。
+一帧摄于 1863 至 1870 年间的印度建筑照片：《勒克瑙。大伊玛目巴尔（Great Emambara）与清真寺》（Lucknow. The Great Emambara and Mosque）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.36，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是勒克瑙的大伊玛目巴尔（Imambara，什叶派哀悼集会场所）与清真寺的建筑群：穹顶、尖顶与院落构成勒克瑙伊斯兰建筑的代表。就年代推断，这张多为蛋白印相。勒克瑙的 Imambara 与清真寺在 19 世纪是纳瓦布王朝的门面，也是兵变后重建的象征。
+
+1860 年代的勒克瑙影像带着政治记忆：城市在 1857 年后被重新塑造，宗教建筑的修缮与拍照都是「恢复正常」的证明。CC0 许可下，这张照片可自由使用。
+
+看这张照片先找穹顶与尖顶的轮廓：伊玛目巴尔的屋顶节奏如何与清真寺呼应；再看院落的开阔与人物点缀——宗教建筑的照片，空间的空旷本身就是仪式感。

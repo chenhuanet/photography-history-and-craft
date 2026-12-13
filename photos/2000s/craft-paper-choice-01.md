@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/d/d7/Fotopapier-orwo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d7/Fotopapier-orwo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2006 年 3 月 23 日由 Marcela（推定）拍摄的 ORWO 相纸包装照片：记录来自英文维基百科，来源维基共享资源，授权 CC BY-SA 3.0。画面呈现 ORWO 相纸的包装——东德老厂的相纸产品线：ORWO 是德意志民主共和国（东德）的官方胶片与相纸品牌，照片与电影胶片在冷战时期是东德出口工业的一部分；包装上的品牌、面名与克重，是暗房里「选纸」的第一手资料，纸的身份从包装就开始。相纸的选择从包装上的品牌、面名与克重开始。相纸是输出的最后一环：光面、亚光、绒面、纤维基，各自不同的反差与质感；ORWO 与依尔福的样张册是暗房的选择依据——同一段影像，换一种纸就是换一种气质；选纸就是选「这张照片想被怎么看」。
+  
+  这张照片先读包装上的信息：品牌、面名与克重——选纸的第一手资料；再想 ORWO 的历史——东德工业品的年代感本身就是一种选择理由。
 ---
 
 
 ![ORWO 相纸包装](https://upload.wikimedia.org/wikipedia/commons/d/d7/Fotopapier-orwo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2006 年 3 月 23 日由 Marcela（推定）拍摄的 ORWO 相纸包装照片：记录来自英文维基百科，来源维基共享资源，授权 CC BY-SA 3.0。画面呈现 ORWO 相纸的包装——东德老厂的相纸产品线：ORWO 是德意志民主共和国（东德）的官方胶片与相纸品牌，照片与电影胶片在冷战时期是东德出口工业的一部分；包装上的品牌、面名与克重，是暗房里「选纸」的第一手资料，纸的身份从包装就开始。相纸的选择从包装上的品牌、面名与克重开始。相纸是输出的最后一环：光面、亚光、绒面、纤维基，各自不同的反差与质感；ORWO 与依尔福的样张册是暗房的选择依据——同一段影像，换一种纸就是换一种气质；选纸就是选「这张照片想被怎么看」。
 
-2006，欧洲。No machine-readable author provided. Marcela assumed (based on copyright claims).；来源：维基共享资源，馆藏编号 File:Fotopapier-orwo.jpg。ORWO 相纸包装：东德老厂的相纸产品线——相纸的选择从包装上的品牌、面名与克重开始。
-
-相纸是输出的最后一环：光面、亚光、绒面、纤维基，各自不同的反差与质感。ORWO 与依尔福的样张册是暗房的选择依据——同一段影像，换一种纸就是换一种气质。
+这张照片先读包装上的信息：品牌、面名与克重——选纸的第一手资料；再想 ORWO 的历史——东德工业品的年代感本身就是一种选择理由。

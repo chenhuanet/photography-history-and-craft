@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/b/bb/Acer_Aspire_One_Netbook_first_impressions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/bb/Acer_Aspire_One_Netbook_first_impressions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2009 年 1 月 21 日由 Ryan McFarland 拍摄的 Acer Aspire One 上网本照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现一台 Acer Aspire One 上网本——外拍现场的工作站：轻便、省电、能跑备份软件，现场三件套里最常被忽略的一件；2009 年的上网本是「第二台电脑」的雏形：比笔记本轻、比手机能干活，外拍时用来整理照片、跑备份软件、做现场编辑，「拍完当场备份」从理想变成可能。外拍现场的工作流：上网本与高速存储卡是两个时代的备份节点——CFexpress 的高速让 RAW 连拍不卡顿，但现场备份的纪律不变：拍一张备一张，卡里不留原件；卡是消耗品，备份才是保险。
+  
+  这台上网本先想它的位置：外拍三件套（相机、存储卡、备份设备）里它是最容易被忽略的一环；再看接口——外拍备份的物理通道。2009 年的上网本笨重、屏幕小，但它让「现场备份」从口号变成可行的日常——工具的门槛降一点，纪律就能落地一点。
 ---
 
 
 ![外拍现场的上网本](https://upload.wikimedia.org/wikipedia/commons/b/bb/Acer_Aspire_One_Netbook_first_impressions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2009 年 1 月 21 日由 Ryan McFarland 拍摄的 Acer Aspire One 上网本照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现一台 Acer Aspire One 上网本——外拍现场的工作站：轻便、省电、能跑备份软件，现场三件套里最常被忽略的一件；2009 年的上网本是「第二台电脑」的雏形：比笔记本轻、比手机能干活，外拍时用来整理照片、跑备份软件、做现场编辑，「拍完当场备份」从理想变成可能。外拍现场的工作流：上网本与高速存储卡是两个时代的备份节点——CFexpress 的高速让 RAW 连拍不卡顿，但现场备份的纪律不变：拍一张备一张，卡里不留原件；卡是消耗品，备份才是保险。
 
-2009，跨地域。Ryan McFarland；来源：维基共享资源，馆藏编号 File:Acer Aspire One Netbook first impressions.jpg。一台 Acer Aspire One 上网本：外拍现场的工作站——轻便、省电、能跑备份软件，现场三件套里最常被忽略的一件。
-
-外拍现场的工作流：上网本与高速存储卡是两个时代的备份节点。CFexpress 的高速让 RAW 连拍不卡顿，但现场备份的纪律不变——拍一张备一张，卡里不留原件。
+这台上网本先想它的位置：外拍三件套（相机、存储卡、备份设备）里它是最容易被忽略的一环；再看接口——外拍备份的物理通道。2009 年的上网本笨重、屏幕小，但它让「现场备份」从口号变成可行的日常——工具的门槛降一点，纪律就能落地一点。

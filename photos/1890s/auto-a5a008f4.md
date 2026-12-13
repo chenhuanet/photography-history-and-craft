@@ -78,8 +78,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 686628e454e68a809078d378d5a840a4672fe2f509c18c66624710a0b0d92994
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1890 年的氰otype（blueprint /cyanotype）照片：托马斯·爱迪生肖像。记录出自威廉·肯尼迪·迪克森（William Kennedy Laurie Dickson）之手，原片藏美国国家肖像馆（National Portrait Gallery），编号 NPG 2004.51；该馆已明确将此数字影像以 CC0 释出，现经维基共享资源开放。
+  
+  威廉·迪克森是爱迪生的助手与电影摄影先驱：1891 年前后他在西橙（West Orange）实验室参与活动电影放映机（Kinetoscope）的开发，被视为电影史的关键人物。此帧以氰otype 工艺制作——普鲁士蓝的单色照片，曝光靠紫外线与铁盐反应，多用于复制图样与艺术摄影；为发明家爱迪生拍肖像，等于为「电气时代的普罗米修斯」留影。1890 年正是爱迪生的巅峰期：留声机、电灯与电影实验，肖像里的他正处于「发明大王」叙事的形成期。
+  
+  看这张肖像先看蓝色调的层次：氰otype 的蓝不是油墨，而是曝光深浅——明暗全在单色里；再看人物的姿态与手：爱迪生的手常被镜头强调，那是发明家的身体语言；最后看背景：实验室还是影棚布景，会说明拍摄的场合。
 ---
 
 ![Thomas Edison by William Kennedy Lauri](https://19century.chenhua.net/photos/1890s/auto-a5a008f4-686628e4.jpg)
 
-1890，跨地域。William Kennedy Dickson；来源：维基共享资源，馆藏编号 File:Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the National Portrait Gallery - NPG-NPG 2004 51Edison-000005.jpg。这是一张摄影影像。
+一张 1890 年的氰otype（blueprint /cyanotype）照片：托马斯·爱迪生肖像。记录出自威廉·肯尼迪·迪克森（William Kennedy Laurie Dickson）之手，原片藏美国国家肖像馆（National Portrait Gallery），编号 NPG 2004.51；该馆已明确将此数字影像以 CC0 释出，现经维基共享资源开放。
+
+威廉·迪克森是爱迪生的助手与电影摄影先驱：1891 年前后他在西橙（West Orange）实验室参与活动电影放映机（Kinetoscope）的开发，被视为电影史的关键人物。此帧以氰otype 工艺制作——普鲁士蓝的单色照片，曝光靠紫外线与铁盐反应，多用于复制图样与艺术摄影；为发明家爱迪生拍肖像，等于为「电气时代的普罗米修斯」留影。1890 年正是爱迪生的巅峰期：留声机、电灯与电影实验，肖像里的他正处于「发明大王」叙事的形成期。
+
+看这张肖像先看蓝色调的层次：氰otype 的蓝不是油墨，而是曝光深浅——明暗全在单色里；再看人物的姿态与手：爱迪生的手常被镜头强调，那是发明家的身体语言；最后看背景：实验室还是影棚布景，会说明拍摄的场合。

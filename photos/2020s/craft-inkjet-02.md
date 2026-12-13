@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Canon_imagePROGRAF_TX-5310_LARGE_FORMAT_PRINTER.jpg/1920px-Canon_imagePROGRAF_TX-5310_LARGE_FORMAT_PRINTER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/fc/Canon_imagePROGRAF_TX-5310_LARGE_FORMAT_PRINTER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2023 年 2 月 24 日上午拍摄的照片：佳能 imagePROGRAF TX-5310 大幅面打印机，Dinkun Chen 摄，CC BY-SA 4.0 授权；源站题名即「佳能 imagePROGRAF TX-5310 大幅面打印机」。
+  
+  原注的读法是「输出主力」：图纸与海报的生产主力，多色墨组与卷纸输出是它的工作方式。大幅面喷墨打印机是艺术微喷的主力：颜料墨水耐光年限长，幅面决定输出尺寸；打印前的色彩管理（ICC 加软打样）决定成品与屏幕的一致性——打印不是按打印键，是整条链路的验收。
+  
+  看这台机器先找卷纸与墨组：宽幅卷纸的走纸路径与多色墨组的排列，就是它的工作方式——打印前的色彩管理，决定成品与屏幕是否一致。
 ---
 
 
 ![TX-5310 大幅面打印机](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Canon_imagePROGRAF_TX-5310_LARGE_FORMAT_PRINTER.jpg/1920px-Canon_imagePROGRAF_TX-5310_LARGE_FORMAT_PRINTER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2023 年 2 月 24 日上午拍摄的照片：佳能 imagePROGRAF TX-5310 大幅面打印机，Dinkun Chen 摄，CC BY-SA 4.0 授权；源站题名即「佳能 imagePROGRAF TX-5310 大幅面打印机」。
 
-2023，跨地域。Dinkun Chen；来源：维基共享资源，馆藏编号 File:Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg。佳能 imagePROGRAF TX-5310 大幅面打印机：图纸与海报的生产主力，多色墨组与卷纸输出是它的工作方式。
+原注的读法是「输出主力」：图纸与海报的生产主力，多色墨组与卷纸输出是它的工作方式。大幅面喷墨打印机是艺术微喷的主力：颜料墨水耐光年限长，幅面决定输出尺寸；打印前的色彩管理（ICC 加软打样）决定成品与屏幕的一致性——打印不是按打印键，是整条链路的验收。
 
-大幅面喷墨打印机是艺术微喷的主力：颜料墨水耐光年限长，幅面决定输出尺寸。打印前的色彩管理（ICC + 软打样）决定成品与屏幕的一致性——打印不是按打印键，是整条链路的验收。
+看这台机器先找卷纸与墨组：宽幅卷纸的走纸路径与多色墨组的排列，就是它的工作方式——打印前的色彩管理，决定成品与屏幕是否一致。

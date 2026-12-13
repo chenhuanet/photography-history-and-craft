@@ -16,7 +16,7 @@ medium: 航天影像
 period: 1960s
 place: 太空
 china: false
-creator: NASA Johnson Space Center
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -80,8 +80,18 @@ image_original_sha256: 43a91e922dafbd3b5ecb0414e986f95ad6c4052d4ca1e1fabd22444df
 image_processing: long-edge-1600-q82
 title_original: Mercury capsule mock-up suspended from
 title_note: 按源站描述补全题名
+note: |-
+  一张 1961 年 4 月 26 日的航天档案影像：水星飞船模拟舱在船上悬挂，用于水上离舱训练——照片拍的是执行紧急水上撤离训练的飞船：送 astronauts Grissom 与 Glenn 赴训练场的船。影像编号 S61-03941，记录署名 NASA 约翰逊航天中心，经维基共享资源开放，公有领域。
+  
+  水星飞船的回收方式预定为海上溅落，宇航员必须训练水上离舱：模拟舱悬吊在船边，演练从舱内逃出、登上筏具的流程。格里索姆与格伦分别执行水星-红石 4 号与友谊 7 号任务，训练照片属于计划的标准档案。
+  
+  看这张影像先看悬吊的模拟舱：舱体在水面上的位置、船的连接——一次溅落回收的保险，是从训练里的每一次悬吊开始的；模拟舱与真舱的唯一区别，是里面没有人——训练用的正是这种区别，溅落保险在训练里先走一遍，悬吊即预演。
 ---
 
 ![Mercury capsule mock-up suspended from ship during water egress training (s61-03941)](https://20century.chenhua.net/photos/1960s/auto-6e0ba20e-43a91e92.jpg)
 
-1961，太空。NASA Johnson Space Center；来源：维基共享资源，馆藏编号 File:Mercury capsule mock-up suspended from ship during water egress training (s61-03941).jpg。这是一张航天影像。
+一张 1961 年 4 月 26 日的航天档案影像：水星飞船模拟舱在船上悬挂，用于水上离舱训练——照片拍的是执行紧急水上撤离训练的飞船：送 astronauts Grissom 与 Glenn 赴训练场的船。影像编号 S61-03941，记录署名 NASA 约翰逊航天中心，经维基共享资源开放，公有领域。
+
+水星飞船的回收方式预定为海上溅落，宇航员必须训练水上离舱：模拟舱悬吊在船边，演练从舱内逃出、登上筏具的流程。格里索姆与格伦分别执行水星-红石 4 号与友谊 7 号任务，训练照片属于计划的标准档案。
+
+看这张影像先看悬吊的模拟舱：舱体在水面上的位置、船的连接——一次溅落回收的保险，是从训练里的每一次悬吊开始的；模拟舱与真舱的唯一区别，是里面没有人——训练用的正是这种区别，溅落保险在训练里先走一遍，悬吊即预演。

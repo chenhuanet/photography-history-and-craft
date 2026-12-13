@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 跨地域
 china: false
-creator: Item is held by John Oxley Library, State Library of Queensland.
+creator: State Library of Queensland
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a73b79fc789e10b4d5de0b82c069623f749a9244ab40a1bb822fc8f914d486d1
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：昆士兰州汤斯维尔（Townsville）的邮政与电报局（Post and Telegraph offices）。记录出自昆士兰州立图书馆约翰·奥克斯利图书馆，经维基共享资源开放，公有领域。
+  
+  邮政与电报合一是世纪之交公共通信的标准形态：一栈建筑同时承担信件、包裹与电报业务，是城镇的「信息心脏」。汤斯维尔是昆士兰北部最重要的港口与城镇，铁路、糖业与航运在此交汇；通信设施的规模直接反映一个城镇的行政与商业地位。这类政府建筑照片属于地方影像档案的常规品类：它们记录的不只是建筑，还有「谁在这里管理信息」——邮政局的存在本身就是国家渗透地方的痕迹。
+  
+  看这张照片先读立面的对称与招牌：哪部分是邮局、哪部分是电报报房；再看门前的人与车：一栈建筑门口，就是小镇信息与物流的集散点。
 ---
 
 ![StateLibQld 1 258201 Post and Telegrap](https://20century.chenhua.net/photos/1900s/auto-432aac70-a73b79fc.jpg)
 
-1900，跨地域。Item is held by John Oxley Library, State Library of Queensland.；来源：维基共享资源，馆藏编号 File:StateLibQld 1 258201 Post and Telegraph offices, Townsville, ca. 1900.jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：昆士兰州汤斯维尔（Townsville）的邮政与电报局（Post and Telegraph offices）。记录出自昆士兰州立图书馆约翰·奥克斯利图书馆，经维基共享资源开放，公有领域。
+
+邮政与电报合一是世纪之交公共通信的标准形态：一栈建筑同时承担信件、包裹与电报业务，是城镇的「信息心脏」。汤斯维尔是昆士兰北部最重要的港口与城镇，铁路、糖业与航运在此交汇；通信设施的规模直接反映一个城镇的行政与商业地位。这类政府建筑照片属于地方影像档案的常规品类：它们记录的不只是建筑，还有「谁在这里管理信息」——邮政局的存在本身就是国家渗透地方的痕迹。
+
+看这张照片先读立面的对称与招牌：哪部分是邮局、哪部分是电报报房；再看门前的人与车：一栈建筑门口，就是小镇信息与物流的集散点。

@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 中南美
 china: false
-creator: Underwood & Underwood.
+creator: Underwood & Underwood
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +77,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 54583a0ceaea61d52b9b2be3d32ec31be7f596f982a7a4e4cb38cfab5858207d
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1907 年的立体照片（stereograph）：厄瓜多尔瓜亚基尔（Guayaquil）一家杂货店的内部，从店外望向店内。记录出自安德伍德与安德伍德公司（Underwood & Underwood），藏于美国国会图书馆，编号 LCCN92515804，单张未装裱，经维基共享资源开放，公有领域。
+  
+  Underwood & Underwood 是世纪之交美国最大的立体图与新闻图片出版商之一，其全球采集的影像支撑了美国的「世界知识」市场。立体照片以左右略偏移的双帧拍摄，经立体镜观看可呈现深度——这是当时家庭「环游世界」的主流媒介。这张照片的视角很特别：从店外向内看，杂货店的货架、柜台与进货通道被纳入一个取景框，像把店铺的内部当作橱窗展示。
+  
+  看这张照片先找双帧的边缘与视角差——立体影像的秘密就在这里；再读店内的商品陈列：货架上有什么、柜台多深，一家热带港口城市的杂货店如何组织空间。
 ---
 
 ![View of interior of grocery store, fro](https://20century.chenhua.net/photos/1900s/auto-34c11ee6-54583a0c.jpg)
 
-1907，中南美。Underwood & Underwood.；来源：维基共享资源，馆藏编号 File:View of interior of grocery store, from outside, Guayaquil, Ecuador LCCN92515804.jpg。这是一张摄影影像。
+一张 1907 年的立体照片（stereograph）：厄瓜多尔瓜亚基尔（Guayaquil）一家杂货店的内部，从店外望向店内。记录出自安德伍德与安德伍德公司（Underwood & Underwood），藏于美国国会图书馆，编号 LCCN92515804，单张未装裱，经维基共享资源开放，公有领域。
+
+Underwood & Underwood 是世纪之交美国最大的立体图与新闻图片出版商之一，其全球采集的影像支撑了美国的「世界知识」市场。立体照片以左右略偏移的双帧拍摄，经立体镜观看可呈现深度——这是当时家庭「环游世界」的主流媒介。这张照片的视角很特别：从店外向内看，杂货店的货架、柜台与进货通道被纳入一个取景框，像把店铺的内部当作橱窗展示。
+
+看这张照片先找双帧的边缘与视角差——立体影像的秘密就在这里；再读店内的商品陈列：货架上有什么、柜台多深，一家热带港口城市的杂货店如何组织空间。

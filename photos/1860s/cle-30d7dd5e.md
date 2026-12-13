@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 797f96e5c367c52a64a2bb98877a5e806f21a72b9ac26a27df67984815c6d768
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1863–70 年间的照片：《德里：库特卜高塔与旧德里废城》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.31），CC0 开放。源站未附著录描述，画面以题名为准。
+  
+  库特卜高塔（Qutub Minar）建于 12 世纪初，是德里最高的伊斯兰纪念性建筑；1857 年兵变后英军在旧德里作战，塔区成为军事行动的参照点，之后被纳入考古清理。博恩的高塔影像与卢梭雷影集同属「旧德里档案」：高塔从苏丹国的宣礼塔变为英属印度的纪念物，影像记录了这一身份转换。
+  
+  看这张照片先量塔与残垣的比例：高塔的细长与周围废城的低伏形成对比，「废城」是胜利者的命名——照片的取景框里也埋着叙述立场。
 ---
 
 ![Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi](https://19century.chenhua.net/photos/1860s/cle-30d7dd5e-797f96e5.jpg)
 
-1863–70，南亚。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.31。这是一张摄影影像。
+一张 1863–70 年间的照片：《德里：库特卜高塔与旧德里废城》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.31），CC0 开放。源站未附著录描述，画面以题名为准。
+
+库特卜高塔（Qutub Minar）建于 12 世纪初，是德里最高的伊斯兰纪念性建筑；1857 年兵变后英军在旧德里作战，塔区成为军事行动的参照点，之后被纳入考古清理。博恩的高塔影像与卢梭雷影集同属「旧德里档案」：高塔从苏丹国的宣礼塔变为英属印度的纪念物，影像记录了这一身份转换。
+
+看这张照片先量塔与残垣的比例：高塔的细长与周围废城的低伏形成对比，「废城」是胜利者的命名——照片的取景框里也埋着叙述立场。

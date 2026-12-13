@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1870s
 place: 欧洲
 china: false
-creator: Adolphe Braun (French, 1812–1877)
+creator: Adolphe Braun
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: c4365a8f3d6838ed5743c55733abc2a3ddf76deb67662e8f8d7b0f71b2d8b16c
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1875–77 年的照片：「Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine」——瑞士格林德瓦：上冰川，卢奇纳河之源。记录署名 Adolphe Braun（法国，1812–1877），来源克利夫兰艺术博物馆，馆藏编号 1992.237，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+  
+  格林德瓦位于瑞士伯尔尼高地，自十八世纪起就是阿尔卑斯「朝圣」目的地；上冰川与卢奇纳河之源的取景属于「冰川摄影」的品类——1870 年代正是阿尔卑斯旅游影像兴起的年代，冰川作为「自然的崇高」被镜头采集：冰舌、冰碛与融水的源头，既是风景也是地理证据。Braun 的影像事业横跨艺术复制与风景摄影，这类山岳帧多经版刻行销。当时的照片多为蛋白印相：银褐色调里，冰面的反光与岩壁的粗粝靠影调的强对比呈现。
+  
+  看这张照片先读冰川的形态：冰舌从何处垂下、冰碛石在哪里堆出侧碛——冰川影像的看点是「固体的时间」：每一道裂隙都是年份；再看融水汇流的方向，它交代了源头与去路，也就交代了这张图的水文逻辑。
 ---
 
 ![Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine](https://19century.chenhua.net/photos/1870s/cle-a45dc671-c4365a8f.jpg)
 
-1875–77，欧洲。Adolphe Braun (French, 1812–1877)；来源：克利夫兰艺术博物馆，馆藏编号 1992.237。这是一张摄影影像。
+一张 1875–77 年的照片：「Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine」——瑞士格林德瓦：上冰川，卢奇纳河之源。记录署名 Adolphe Braun（法国，1812–1877），来源克利夫兰艺术博物馆，馆藏编号 1992.237，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+
+格林德瓦位于瑞士伯尔尼高地，自十八世纪起就是阿尔卑斯「朝圣」目的地；上冰川与卢奇纳河之源的取景属于「冰川摄影」的品类——1870 年代正是阿尔卑斯旅游影像兴起的年代，冰川作为「自然的崇高」被镜头采集：冰舌、冰碛与融水的源头，既是风景也是地理证据。Braun 的影像事业横跨艺术复制与风景摄影，这类山岳帧多经版刻行销。当时的照片多为蛋白印相：银褐色调里，冰面的反光与岩壁的粗粝靠影调的强对比呈现。
+
+看这张照片先读冰川的形态：冰舌从何处垂下、冰碛石在哪里堆出侧碛——冰川影像的看点是「固体的时间」：每一道裂隙都是年份；再看融水汇流的方向，它交代了源头与去路，也就交代了这张图的水文逻辑。

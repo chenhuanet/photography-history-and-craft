@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Louis-Théophile Marie Rousselet (French, 1845–1929)
+creator: Louis-Théophile Marie Rousselet
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -65,8 +65,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 78277f9a3aefec1e1d092e48bf4478bf8e49c00c77a07e326b47e686d3479768
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1865–68 年拍摄、1869–70 年出版的照片：《德里的达瓦清真寺尖塔（Lât）与普里特维拉杰庭院》。记录署名卢梭雷（Louis-Théophile Marie Rousselet），藏克利夫兰艺术博物馆（编号 2022.58.17），CC0 开放。源站未附著录描述，画面以题名为准。
+  
+  「Lât」指德里古迹中的单独石柱（如阿育王柱一类的纪念石柱），「普里特维拉杰」（Pirthi Raj）庭院与德里苏丹国—莫卧儿时期的石刻传统相关；1857 年后旧德里废址被逐一记录，石柱与庭院同框，等于把「异教古物」与「伊斯兰时期」叠进一个画面。卢梭雷的影集是这批遗迹进入出版物的通道。
+  
+  看这张照片先找石柱与庭院铺地的材质差异：石柱历经千年风化、庭院石刻相对完整，照片以材质对比讲年代差——读德里废址影像，材质就是年表。
 ---
 
 ![The Lât of Dhava and the Courtyard of Pirthi Raj, Delhi](https://19century.chenhua.net/photos/1860s/cle-4bb851e5-78277f9a.jpg)
 
-1865–68, published 1869–70，南亚。Louis-Théophile Marie Rousselet (French, 1845–1929)；来源：克利夫兰艺术博物馆，馆藏编号 2022.58.17。这是一张摄影影像。
+一张 1865–68 年拍摄、1869–70 年出版的照片：《德里的达瓦清真寺尖塔（Lât）与普里特维拉杰庭院》。记录署名卢梭雷（Louis-Théophile Marie Rousselet），藏克利夫兰艺术博物馆（编号 2022.58.17），CC0 开放。源站未附著录描述，画面以题名为准。
+
+「Lât」指德里古迹中的单独石柱（如阿育王柱一类的纪念石柱），「普里特维拉杰」（Pirthi Raj）庭院与德里苏丹国—莫卧儿时期的石刻传统相关；1857 年后旧德里废址被逐一记录，石柱与庭院同框，等于把「异教古物」与「伊斯兰时期」叠进一个画面。卢梭雷的影集是这批遗迹进入出版物的通道。
+
+看这张照片先找石柱与庭院铺地的材质差异：石柱历经千年风化、庭院石刻相对完整，照片以材质对比讲年代差——读德里废址影像，材质就是年表。

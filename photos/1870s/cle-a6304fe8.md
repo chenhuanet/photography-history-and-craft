@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1870s
 place: 北美
 china: false
-creator: William H. Bell (American, 1830–1910)
+creator: William H. Bell
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 093677999c7167acefe587f3ba5c8584fee84ca6bd0252fd01c5c24ba8f7e160
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1872 年的照片：「Canon of Kanab Wash, Looking South, Colorado River」——卡纳布谷的峡谷，南望科罗拉多河。记录署名 William H. Bell（美国，1830–1910），来源克利夫兰艺术博物馆，馆藏编号 2021.204，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+  
+  William H. Bell 与 John K. Hill 在 1871–72 年为联合太平洋铁路勘测队拍摄大峡谷一带影像，这批照片是最早系统记录该地区的影像之一，服务于铁路沿线的地理勘察与宣传；卡纳布谷（Kanab Wash 一带）属大峡谷地区的支流谷地，峡谷影像的记录逻辑是地貌档案：崖层的走向、河道的切割深度与谷地的开口方向，都被当作可核对的测绘素材。当时的照片多为蛋白印相：银褐色调里，峡谷的纵深全靠崖壁影调的层层递减。Burke 式的地貌帧与 Bell 的地质帧同属「为勘察而拍」的传统。
+  
+  看这张照片先找河：科罗拉多河的细线在峡谷里如何被崖壁夹住——这类影像的看点是「切割的深度」：河道与崖顶的高差就是地形的叙事；再看崖层的水平分界，那是拍摄角度交代地质的方式。
 ---
 
 ![Canon of Kanab Wash, Looking South, Colorado River](https://19century.chenhua.net/photos/1870s/cle-a6304fe8-09367799.jpg)
 
-1872，北美。William H. Bell (American, 1830–1910)；来源：克利夫兰艺术博物馆，馆藏编号 2021.204。这是一张摄影影像。
+一张 1872 年的照片：「Canon of Kanab Wash, Looking South, Colorado River」——卡纳布谷的峡谷，南望科罗拉多河。记录署名 William H. Bell（美国，1830–1910），来源克利夫兰艺术博物馆，馆藏编号 2021.204，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+
+William H. Bell 与 John K. Hill 在 1871–72 年为联合太平洋铁路勘测队拍摄大峡谷一带影像，这批照片是最早系统记录该地区的影像之一，服务于铁路沿线的地理勘察与宣传；卡纳布谷（Kanab Wash 一带）属大峡谷地区的支流谷地，峡谷影像的记录逻辑是地貌档案：崖层的走向、河道的切割深度与谷地的开口方向，都被当作可核对的测绘素材。当时的照片多为蛋白印相：银褐色调里，峡谷的纵深全靠崖壁影调的层层递减。Burke 式的地貌帧与 Bell 的地质帧同属「为勘察而拍」的传统。
+
+看这张照片先找河：科罗拉多河的细线在峡谷里如何被崖壁夹住——这类影像的看点是「切割的深度」：河道与崖顶的高差就是地形的叙事；再看崖层的水平分界，那是拍摄角度交代地质的方式。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1870s
 place: 跨地域
 china: false
-creator: Etienne Carjat (French, 1828–1906)
+creator: Etienne Carjat
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 757e2039ef5d8fd0a5f422ab6c5994f93c76aa60c3e44a7968d26bb9f2e560d7
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1879 年的纪实照片：「Untitled (Portrait of a Woman)」——一幅未题名的女性肖像。记录署名 Etienne Carjat（法国，1828–1906），来源克利夫兰艺术博物馆，馆藏编号 2017.8.2，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+  
+  Carjat 是巴黎著名的肖像摄影师与漫画家，工作室长期经营名人肖像，客户包括诗人、演员与政要，他的肖像被制成版画在杂志上大量流通，是十九世纪巴黎「媒体图像」的先驱之一。1870 年代末的法国照片多为蛋白印相或蛋白纸基印相：工作室布光、素色背景、胸部以上的半身构图是标准形制——照片的价值不在记录长相，而在经营一种「被观看的姿态」。
+  
+  看这张照片先看光与背景：面部哪一侧受光、背景如何把人物「切」出来——Carjat 一脉的肖像传统，是把一张脸当舞台来打光；再留意人物的手或饰物，那往往是摄影师留给性格的线索。
 ---
 
 ![Untitled (Portrait of a Woman)](https://19century.chenhua.net/photos/1870s/cle-12b15de1-757e2039.jpg)
 
-1879，跨地域。Etienne Carjat (French, 1828–1906)；来源：克利夫兰艺术博物馆，馆藏编号 2017.8.2。这是一张摄影影像。
+一张 1879 年的纪实照片：「Untitled (Portrait of a Woman)」——一幅未题名的女性肖像。记录署名 Etienne Carjat（法国，1828–1906），来源克利夫兰艺术博物馆，馆藏编号 2017.8.2，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+
+Carjat 是巴黎著名的肖像摄影师与漫画家，工作室长期经营名人肖像，客户包括诗人、演员与政要，他的肖像被制成版画在杂志上大量流通，是十九世纪巴黎「媒体图像」的先驱之一。1870 年代末的法国照片多为蛋白印相或蛋白纸基印相：工作室布光、素色背景、胸部以上的半身构图是标准形制——照片的价值不在记录长相，而在经营一种「被观看的姿态」。
+
+看这张照片先看光与背景：面部哪一侧受光、背景如何把人物「切」出来——Carjat 一脉的肖像传统，是把一张脸当舞台来打光；再留意人物的手或饰物，那往往是摄影师留给性格的线索。

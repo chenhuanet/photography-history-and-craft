@@ -17,8 +17,7 @@ medium: 纪实照片
 period: 1880s
 place: Paris, France
 china: false
-creator: Feau, Théophile (Orléans, 08–12–1839 — 2–9–1919 - Passy (ancienne commune),
-  21–12–1895), photographe
+creator: Feau, Théophile , 21–12–1895)
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -96,8 +95,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 301f0106c629dc73d3be4281a2afd1e0c5713b5dab45fe2d3c9c9724c2f54326
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1888 年 9 月 14 日拍摄的摄影影像：巴黎第七区埃菲尔铁塔施工现场，记录者泰奥菲尔·费奥（Théophile Féau，1839–1895）；来源维基共享资源，CC0 开放。
+  
+  源站著录交代了载体与题记： album 摄影集（Album）内的蛋白印相（tirage sur papier albuminé），照片上有手写题记「14 septembre 1888」；费奥是巴黎摄影师，1888 年为铁塔留下了带日期的系列记录，这张即其中之一。1888 年 9 月，铁塔上部结构与塔顶平台施工正紧，1889 年 3 月底将随万国博览会落成。
+  
+  album 印相是 19 世纪档案照片的标准工艺，影调细腻、便于成册。
+  
+  看这张照片先看塔身高度与顶部施工的状态，再找工地上的细节——日期题记说明它是按时间序列归档的记录。日期题记说明它是按时间序列归档的记录，属于费奥系列的一部分。蛋白 album 印相的影调细腻，适合成册保存。日期与载体信息共同构成这张照片的档案身份。
 ---
 
 ![Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12](https://19century.chenhua.net/photos/1880s/auto-ddd38311-301f0106.jpg)
 
-1888-09-14，Paris, France。Feau, Théophile (Orléans, 08–12–1839 — 2–9–1919 - Passy (ancienne commune), 21–12–1895), photographe；来源：维基共享资源，馆藏编号 File:Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12.jpg。
+一张 1888 年 9 月 14 日拍摄的摄影影像：巴黎第七区埃菲尔铁塔施工现场，记录者泰奥菲尔·费奥（Théophile Féau，1839–1895）；来源维基共享资源，CC0 开放。
+
+源站著录交代了载体与题记： album 摄影集（Album）内的蛋白印相（tirage sur papier albuminé），照片上有手写题记「14 septembre 1888」；费奥是巴黎摄影师，1888 年为铁塔留下了带日期的系列记录，这张即其中之一。1888 年 9 月，铁塔上部结构与塔顶平台施工正紧，1889 年 3 月底将随万国博览会落成。
+
+album 印相是 19 世纪档案照片的标准工艺，影调细腻、便于成册。
+
+看这张照片先看塔身高度与顶部施工的状态，再找工地上的细节——日期题记说明它是按时间序列归档的记录。日期题记说明它是按时间序列归档的记录，属于费奥系列的一部分。蛋白 album 印相的影调细腻，适合成册保存。日期与载体信息共同构成这张照片的档案身份。

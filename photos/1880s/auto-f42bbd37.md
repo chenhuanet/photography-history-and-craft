@@ -69,8 +69,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 2bf8cdd6ae136a7b7fc6786893554bea076f1111524dabd8f244053fa60d6282
 image_processing: long-edge-1600-q82
+note: |-
+  一幅 1883 年的木刻插图：《The Deadly Stampede on the Brooklyn Bridge》（布鲁克林大桥上的致命踩踏），刊于《Frank Leslie Illustrated Newspaper》，纽约；来源维基共享资源，公有领域。
+  
+  源站著录交代了来源：这是《Frank Leslie Illustrated Newspaper》对 1883 年大桥踩踏事件的描绘。1883 年 5 月大桥通车后，5 月 29 日桥面发生人群拥挤踩踏事件，造成十余人死亡——这是大桥通车史上沉重的插曲，新闻画刊以木刻插图记录事件，图像经制版后随报流通。
+  
+  19 世纪末，新闻插图是大众了解事件的主要方式，木刻复制让画稿能大量印行。
+  
+  看这幅插图先找桥面人群的姿态与构图中心——踩踏事件的核心是人群的拥挤与失控，画家的笔触多半聚焦于此；再想新闻图像的立场：事件报道的画既是记录，也是叙事，构图决定读者如何「在场」。构图决定读者如何「在场」，这是新闻插图的叙事力量。
 ---
 
 ![The Deadly Stampede on the Brooklyn Bridge](https://19century.chenhua.net/photos/1880s/auto-f42bbd37-2bf8cdd6.png)
 
-1883，New York。Frank Leslie；来源：维基共享资源，馆藏编号 File:The Deadly Stampede on the Brooklyn Bridge.png。
+一幅 1883 年的木刻插图：《The Deadly Stampede on the Brooklyn Bridge》（布鲁克林大桥上的致命踩踏），刊于《Frank Leslie Illustrated Newspaper》，纽约；来源维基共享资源，公有领域。
+
+源站著录交代了来源：这是《Frank Leslie Illustrated Newspaper》对 1883 年大桥踩踏事件的描绘。1883 年 5 月大桥通车后，5 月 29 日桥面发生人群拥挤踩踏事件，造成十余人死亡——这是大桥通车史上沉重的插曲，新闻画刊以木刻插图记录事件，图像经制版后随报流通。
+
+19 世纪末，新闻插图是大众了解事件的主要方式，木刻复制让画稿能大量印行。
+
+看这幅插图先找桥面人群的姿态与构图中心——踩踏事件的核心是人群的拥挤与失控，画家的笔触多半聚焦于此；再想新闻图像的立场：事件报道的画既是记录，也是叙事，构图决定读者如何「在场」。构图决定读者如何「在场」，这是新闻插图的叙事力量。

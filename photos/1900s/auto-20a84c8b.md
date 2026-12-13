@@ -74,8 +74,18 @@ image_original_sha256: ad2f73f9c018253b771c410b88212c41735a72dc5da0baa4727a44155
 image_processing: long-edge-1600-q82
 title_original: Bazar of Tiflis - A 'lavash' bakery (d
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1900 年的纪实照片：第比利斯（Tiflis，今格鲁吉亚第比利斯）集市上的一家「拉瓦什」（lavash，一种贴炉壁烤制的面饼）烤饼铺。记录出自约瑟夫·德·贝（Joseph Berthelot, Baron de Baye，1853–1931）——法国军官与探险家，影像刊于其著作《第比利斯：一次使团的回忆》（Tiflis : Souvenirs d’une mission），收入《地理评论》（Revue de Géographie）1900 年 8 至 10 月号，藏于俄罗斯国立图书馆，经维基共享资源开放，公有领域。
+  
+  de Baye 的第比利斯是沙俄高加索督抚区的枢纽，他的影像带着使团与地理考察的双重视角：集市、街道、手工艺人都是「被观察的帝国边地」。lavash 是高加索与西亚日常的主食，烤炉与饼是当地饮食的视觉符号；这张照片把一种日常食物当作「地方志」的条目记录下来。
+  
+  看这张照片先看烤炉的形制与饼的贴法——lavash 要贴在炉壁上烤熟；再看铺面的简朴与人流：一家集市烤饼铺，就是城市食物链的最底层，也是最稳定的一环。
 ---
 
 ![Bazar of Tiflis - A 'lavash' bakery (de Baye)](https://20century.chenhua.net/photos/1900s/auto-20a84c8b-ad2f73f9.jpg)
 
-1900，西亚·北非。Joseph de Baye；来源：维基共享资源，馆藏编号 File:Bazar of Tiflis - A 'lavash' bakery (de Baye).JPG。这是一张摄影影像。
+一张约 1900 年的纪实照片：第比利斯（Tiflis，今格鲁吉亚第比利斯）集市上的一家「拉瓦什」（lavash，一种贴炉壁烤制的面饼）烤饼铺。记录出自约瑟夫·德·贝（Joseph Berthelot, Baron de Baye，1853–1931）——法国军官与探险家，影像刊于其著作《第比利斯：一次使团的回忆》（Tiflis : Souvenirs d’une mission），收入《地理评论》（Revue de Géographie）1900 年 8 至 10 月号，藏于俄罗斯国立图书馆，经维基共享资源开放，公有领域。
+
+de Baye 的第比利斯是沙俄高加索督抚区的枢纽，他的影像带着使团与地理考察的双重视角：集市、街道、手工艺人都是「被观察的帝国边地」。lavash 是高加索与西亚日常的主食，烤炉与饼是当地饮食的视觉符号；这张照片把一种日常食物当作「地方志」的条目记录下来。
+
+看这张照片先看烤炉的形制与饼的贴法——lavash 要贴在炉壁上烤熟；再看铺面的简朴与人流：一家集市烤饼铺，就是城市食物链的最底层，也是最稳定的一环。

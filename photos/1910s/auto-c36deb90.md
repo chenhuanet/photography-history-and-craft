@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1910s
 place: 极地
 china: false
-creator: Henry Bowers (1883 - 1912)
+creator: Henry Bowers
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -76,8 +76,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0da605bf977a75bb4f4502751194d3bd3827398e00052e06bddfb12aa99981e6
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1912 年的纪实照片：新西兰『新发现号』（Terra Nova）探险队在南极点——Robert F. Scott、Lawrence Oates、Henry R. Bowers、Edward A. Wilson 与 Edgar Evans 五人。记录署名 Henry Bowers（1883–1912），藏美国国会图书馆（数字号 cph.3a18826），公有领域。
+  
+  Scott 探险队 1912 年 1 月抵达南极点，发现阿蒙森已于一个月前到达；返程中全员因补给耗尽与极端天气遇难。这批由队员 Bowers 拍摄、经国会图书馆收藏的影像，记录了五人小组在极点的最后时光——拍摄者本人也在数月后离世，影像因此成为绝响：拍照片的人没能活着把照片带回去。
+  
+  来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意五人在雪原上的站位与装备：拖橇、雪橇犬与毛皮服装构成极地探险的标准形象——照片拍下的不是风景，而是人类向极点最后的一次集体抵达；五个人站成一排的姿态，是这次探险最著名的画面之一。
 ---
 
 ![Terra Nova expedition at the South Pol](https://20century.chenhua.net/photos/1910s/auto-c36deb90-0da605bf.jpg)
 
-1912，极地。Henry Bowers (1883 - 1912)；来源：维基共享资源，馆藏编号 File:Terra Nova expedition at the South Pole - LOC 3a18826u.jpg。这是一张摄影影像。
+一张约 1912 年的纪实照片：新西兰『新发现号』（Terra Nova）探险队在南极点——Robert F. Scott、Lawrence Oates、Henry R. Bowers、Edward A. Wilson 与 Edgar Evans 五人。记录署名 Henry Bowers（1883–1912），藏美国国会图书馆（数字号 cph.3a18826），公有领域。
+
+Scott 探险队 1912 年 1 月抵达南极点，发现阿蒙森已于一个月前到达；返程中全员因补给耗尽与极端天气遇难。这批由队员 Bowers 拍摄、经国会图书馆收藏的影像，记录了五人小组在极点的最后时光——拍摄者本人也在数月后离世，影像因此成为绝响：拍照片的人没能活着把照片带回去。
+
+来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意五人在雪原上的站位与装备：拖橇、雪橇犬与毛皮服装构成极地探险的标准形象——照片拍下的不是风景，而是人类向极点最后的一次集体抵达；五个人站成一排的姿态，是这次探险最著名的画面之一。

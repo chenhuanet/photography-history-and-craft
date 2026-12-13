@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Amber_frame_with_florentine_mosaic_Taste_%28modern_reconstruction%29_01.JPG/1920px-Amber_frame_with_florentine_mosaic_Taste_%28modern_reconstruction%29_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5e/Amber_frame_with_florentine_mosaic_Taste_%28modern_reconstruction%29_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2012 年 6 月 20 日拍摄的画框照片：大尺寸的琥珀嵌花画框，Shakko 摄，CC BY-SA 4.0 授权；源站题名著录为佛罗伦萨马赛克「Taste」的现代复原件。
+  
+  原注的读法是「框与作品的关系」：佛罗伦萨马赛克工艺的现代复原件——框可以是作品的一部分，也可以只是背景。佛罗伦萨马赛克（commesso fiorentino）是用彩色石片拼出图案的古老工艺，以宝石般的石片镶嵌见长；这只琥珀色的大框以石片嵌花装饰，本身就是工艺的展示。装裱的通例是卡纸窗口压住画边、留呼吸空间，框样墙对应不同作品气质——而这一框，框即是作品。
+  
+  看这只框先分清两层：石片嵌花的图案是一层，框与画的关系是另一层——先认工艺，再想框该不该抢戏。
 ---
 
 
 ![琥珀嵌花画框](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Amber_frame_with_florentine_mosaic_Taste_%28modern_reconstruction%29_01.JPG/1920px-Amber_frame_with_florentine_mosaic_Taste_%28modern_reconstruction%29_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2012 年 6 月 20 日拍摄的画框照片：大尺寸的琥珀嵌花画框，Shakko 摄，CC BY-SA 4.0 授权；源站题名著录为佛罗伦萨马赛克「Taste」的现代复原件。
 
-2012，欧洲。Shakko；来源：维基共享资源，馆藏编号 File:Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG。大尺寸的琥珀嵌花画框：佛罗伦萨马赛克工艺的现代复原件——框可以是作品的一部分，也可以只是背景。
+原注的读法是「框与作品的关系」：佛罗伦萨马赛克工艺的现代复原件——框可以是作品的一部分，也可以只是背景。佛罗伦萨马赛克（commesso fiorentino）是用彩色石片拼出图案的古老工艺，以宝石般的石片镶嵌见长；这只琥珀色的大框以石片嵌花装饰，本身就是工艺的展示。装裱的通例是卡纸窗口压住画边、留呼吸空间，框样墙对应不同作品气质——而这一框，框即是作品。
 
-画框是作品的最后一层包装：卡纸窗口压住画边，纸面与作品之间留呼吸的空间。框样墙是装裱工坊的陈列逻辑——不同材质与颜色的框条对应不同作品气质，装裱不是附属品，是作品与观众之间的第一层对话。
+看这只框先分清两层：石片嵌花的图案是一层，框与画的关系是另一层——先认工艺，再想框该不该抢戏。

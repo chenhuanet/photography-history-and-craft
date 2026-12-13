@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e7497079a6f12f4826a0de0c19edde5a5b4a43a4ae7489222e7fc517061fa777
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shimla）欧洲居民住宅区东望。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.3），以 CC0 开放。
+  
+  源站著录只给出题名，画面细节待核。西姆拉的欧洲居民区是殖民山地社会的核心：房屋依坡而建，道路与花园构成公共空间，住宅照片记录的是一种被移植到山地的英国生活——气候、坡度与材料，都在考验这种移植。Bourne 的这批西姆拉影像里，住宅与街道照片占很大比重——它们不拍事件，拍的是「定居」：英国官员如何在喜马拉雅山腰建起一座城，把异乡变成家。
+  
+  看这张照片先找房屋与坡度的关系：地基如何借势、台阶与围墙如何组织高差；再看植被——欧洲住宅区的树与花，是「异乡」被种进山里的证据。
 ---
 
 ![Shimla. Houses of European Residents, Looking East](https://19century.chenhua.net/photos/1860s/cle-f7f314bc-e7497079.jpg)
 
-1863–70，南亚。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.3。这是一张摄影影像。
+一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shimla）欧洲居民住宅区东望。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.3），以 CC0 开放。
+
+源站著录只给出题名，画面细节待核。西姆拉的欧洲居民区是殖民山地社会的核心：房屋依坡而建，道路与花园构成公共空间，住宅照片记录的是一种被移植到山地的英国生活——气候、坡度与材料，都在考验这种移植。Bourne 的这批西姆拉影像里，住宅与街道照片占很大比重——它们不拍事件，拍的是「定居」：英国官员如何在喜马拉雅山腰建起一座城，把异乡变成家。
+
+看这张照片先找房屋与坡度的关系：地基如何借势、台阶与围墙如何组织高差；再看植被——欧洲住宅区的树与花，是「异乡」被种进山里的证据。

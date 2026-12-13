@@ -16,7 +16,7 @@ medium: 盐纸
 period: 1850s
 place: 跨地域
 china: false
-creator: Maxime Du Camp (French, 1822–1894)
+creator: Maxime Du Camp
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 4a65dd0bc06af3bdb3c003de524788ce3dabd63a799f13f618b86d847d6a4ab4
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1850 年的盐纸照片：题名「菲莱的伊西斯大神殿（自北侧全景），努比亚」（Grand Temple d’Isis, à Philoe, vue générale prise du nord, Nubie），画面主体是埃及菲莱岛的伊西斯神庙。记录署名马克西姆·迪康（Maxime Du Camp，1822–1894），法国作家，现藏克利夫兰艺术博物馆，编号 2022.18，CC0 开放。
+  
+  迪康是摄影史上绕不开的名字：1850 年他与画家弗拉芒尼沿尼罗河拍摄埃及与努比亚，编成《埃及、努比亚与巴勒斯坦》——公认最早的摄影图集之一，比本批多数藏品都早。菲莱的伊西斯神庙供奉生殖与爱情女神伊西斯，托勒密与罗马时代不断扩建，19 世纪中叶仍半掩于沙与尼罗河水之中。迪康的镜头既是文学家的镜头：照片为文字配图，图志因此成为「浪漫主义考古学」的标本。
+  
+  看这张照片先找神庙立面的柱列与尼罗河的相对位置：菲莱神庙在 1850 年代仍近水，水位与沙丘的消长是研究其保存状态的第一手证据——照片在这里是「环境监测」。
 ---
 
 ![Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie](https://19century.chenhua.net/photos/1850s/cle-ede88dcd-4a65dd0b.jpg)
 
-1850，跨地域。Maxime Du Camp (French, 1822–1894)；来源：克利夫兰艺术博物馆，馆藏编号 2022.18。这是一张盐纸照片。
+一张 1850 年的盐纸照片：题名「菲莱的伊西斯大神殿（自北侧全景），努比亚」（Grand Temple d’Isis, à Philoe, vue générale prise du nord, Nubie），画面主体是埃及菲莱岛的伊西斯神庙。记录署名马克西姆·迪康（Maxime Du Camp，1822–1894），法国作家，现藏克利夫兰艺术博物馆，编号 2022.18，CC0 开放。
+
+迪康是摄影史上绕不开的名字：1850 年他与画家弗拉芒尼沿尼罗河拍摄埃及与努比亚，编成《埃及、努比亚与巴勒斯坦》——公认最早的摄影图集之一，比本批多数藏品都早。菲莱的伊西斯神庙供奉生殖与爱情女神伊西斯，托勒密与罗马时代不断扩建，19 世纪中叶仍半掩于沙与尼罗河水之中。迪康的镜头既是文学家的镜头：照片为文字配图，图志因此成为「浪漫主义考古学」的标本。
+
+看这张照片先找神庙立面的柱列与尼罗河的相对位置：菲莱神庙在 1850 年代仍近水，水位与沙丘的消长是研究其保存状态的第一手证据——照片在这里是「环境监测」。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1870s
 place: 中南美
 china: false
-creator: Alfred "Abel" Saint-Ange Briquet (1833-1926)
+creator: Alfred "Abel" Saint-Ange Briquet
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -73,8 +73,18 @@ image_original_sha256: 3c4d831e6feb1d081135e00c558b952ccc13e88939fb0975135a3a1fb
 image_processing: long-edge-1600-q82
 title_original: 'Tizoc Stone on Display in Mexico City '
 title_note: 按源站描述补全题名
+note: |-
+  一张 1877 至 1900 年间制作的立体照片卡：墨西哥城展出的提索克巨石（Tizoc Stone）。记录署名法国摄影家 Alfred Saint-Ange Briquet（1833–1926），经维基共享资源开放，公有领域。
+  
+  源站著录写明：这是阿兹特克雕塑在墨西哥城旧博物馆展出的立体照片卡，由 Briquet 拍摄。立体照片卡是 19 世纪最流行的居家观图形式：双影像经立体镜观看，大脑合成深度——那张年代，「3D」不靠眼镜，靠光学与大脑。提索克巨石是阿兹特克最重要的雕塑之一，被陈列于博物馆即成为「民族遗产」的见证；这类立体卡把远方的文物搬进客厅，是那个年代「纸上博物馆」的一部分，也是家庭娱乐的工业产品。
+  
+  看这张照片先找雕塑的轮廓：巨石的体量与雕刻纹样；再看立体卡的双影像结构——左右两帧略有偏移，正是深度感的来源。
 ---
 
 ![Tizoc Stone on Display in Mexico City Stereo Card](https://19century.chenhua.net/photos/1870s/auto-0f6b0b86-3c4d831e.jpg)
 
-1877，中南美。Alfred "Abel" Saint-Ange Briquet (1833-1926)；来源：维基共享资源，馆藏编号 File:Tizoc Stone on Display in Mexico City Stereo Card.jpg。这是一张摄影影像。
+一张 1877 至 1900 年间制作的立体照片卡：墨西哥城展出的提索克巨石（Tizoc Stone）。记录署名法国摄影家 Alfred Saint-Ange Briquet（1833–1926），经维基共享资源开放，公有领域。
+
+源站著录写明：这是阿兹特克雕塑在墨西哥城旧博物馆展出的立体照片卡，由 Briquet 拍摄。立体照片卡是 19 世纪最流行的居家观图形式：双影像经立体镜观看，大脑合成深度——那张年代，「3D」不靠眼镜，靠光学与大脑。提索克巨石是阿兹特克最重要的雕塑之一，被陈列于博物馆即成为「民族遗产」的见证；这类立体卡把远方的文物搬进客厅，是那个年代「纸上博物馆」的一部分，也是家庭娱乐的工业产品。
+
+看这张照片先找雕塑的轮廓：巨石的体量与雕刻纹样；再看立体卡的双影像结构——左右两帧略有偏移，正是深度感的来源。

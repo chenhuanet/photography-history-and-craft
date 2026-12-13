@@ -16,7 +16,7 @@ medium: 蛋白印相
 period: 1850s
 place: 西亚·北非
 china: false
-creator: Francis Frith (British, 1822–1898)
+creator: Francis Frith
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a7fa52ab3178244503f3bccfb50514cfc7645246b44ede0c6ce88241270d2f38
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1857 年的蛋白印相照片，源站题名「Fallen Statue at the Ramesseum, Thebes」——底比斯拉美斯anium 的倒伏雕像。记录署名 Francis Frith（英国，1822–1898），他是维多利亚时代最著名的旅行摄影出版商，现藏克利夫兰艺术博物馆（编号 1992.236），CC0 开放。
+  
+  拉美斯anium（Ramesseum）是底比斯西岸拉美西斯二世的葬祭庙，庙前那尊倒伏的巨像（「 Memnon 崩裂之头」）在 19 世纪是浪漫主义时代的名景——雪莱曾为之写诗。Frith 的埃及摄影以商业出版为目的，照片印成 album 与明信片 sold 到全欧洲；这张倒伏雕像正是「废墟浪漫」的影像版。蛋白印相是当时商业印相的主流。
+  
+  看这张照片先找倒伏巨像的体量与人物的比例：一尊神像躺在沙里，被拍成「风景」——1857 年的照片里，古埃及既是考古对象，也是欧洲想象的一部分；Frith 的商业成功正建立在这种双重观看上，而这张倒伏雕像，是「废墟浪漫」最标准的影像样本。
 ---
 
 ![Fallen Statue at the Ramesseum, Thebes](https://19century.chenhua.net/photos/1850s/cle-3aefe8fa-a7fa52ab.jpg)
 
-1857，西亚·北非。Francis Frith (British, 1822–1898)；来源：克利夫兰艺术博物馆，馆藏编号 1992.236。这是一张蛋白印相照片。
+一张 1857 年的蛋白印相照片，源站题名「Fallen Statue at the Ramesseum, Thebes」——底比斯拉美斯anium 的倒伏雕像。记录署名 Francis Frith（英国，1822–1898），他是维多利亚时代最著名的旅行摄影出版商，现藏克利夫兰艺术博物馆（编号 1992.236），CC0 开放。
+
+拉美斯anium（Ramesseum）是底比斯西岸拉美西斯二世的葬祭庙，庙前那尊倒伏的巨像（「 Memnon 崩裂之头」）在 19 世纪是浪漫主义时代的名景——雪莱曾为之写诗。Frith 的埃及摄影以商业出版为目的，照片印成 album 与明信片 sold 到全欧洲；这张倒伏雕像正是「废墟浪漫」的影像版。蛋白印相是当时商业印相的主流。
+
+看这张照片先找倒伏巨像的体量与人物的比例：一尊神像躺在沙里，被拍成「风景」——1857 年的照片里，古埃及既是考古对象，也是欧洲想象的一部分；Frith 的商业成功正建立在这种双重观看上，而这张倒伏雕像，是「废墟浪漫」最标准的影像样本。

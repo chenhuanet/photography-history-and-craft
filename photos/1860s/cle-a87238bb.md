@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -65,8 +65,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 17b82fdfca47a969f0207296f3fb1d44e46d030b08381581dc17c2f9307c92f2
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1863 至 1870 年间的印度建筑照片：阿格拉附近的法特普尔西克里堡垒（Fort of Futheypoor Sikre near Agra），阿克巴皇帝的居所。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.43，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是阿克巴城堡的整体景观：红砂岩城墙、门楼与宫殿群依地形展开。法特普尔西克里是阿克巴于 16 世纪兴建的都城，1860 年代已废弃，却因建筑的宏伟成为旅行摄影的必访之地。就年代推断，这张多为蛋白印相。
+  
+  1860 年代的西克里遗址被英国观察者视为「莫卧儿帝国的石头史书」：照片既是建筑记录，也是帝国兴衰的隐喻。伯恩的影集让它进入欧洲大众视野。CC0 许可下，这张照片可自由使用。
+  
+  看这张照片先找城墙的走向与地形的关系：堡垒如何借山势布防；再看建筑群的密度与空旷的广场——一座废弃都城的尺度感，在照片里一览无余。
 ---
 
 ![Fort of Futheypoor Sikre near Agra. The Residence of the Emperor Akbar](https://19century.chenhua.net/photos/1860s/cle-a87238bb-17b82fdf.jpg)
 
-1863–70，南亚。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.43。这是一张摄影影像。
+一帧摄于 1863 至 1870 年间的印度建筑照片：阿格拉附近的法特普尔西克里堡垒（Fort of Futheypoor Sikre near Agra），阿克巴皇帝的居所。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.43，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是阿克巴城堡的整体景观：红砂岩城墙、门楼与宫殿群依地形展开。法特普尔西克里是阿克巴于 16 世纪兴建的都城，1860 年代已废弃，却因建筑的宏伟成为旅行摄影的必访之地。就年代推断，这张多为蛋白印相。
+
+1860 年代的西克里遗址被英国观察者视为「莫卧儿帝国的石头史书」：照片既是建筑记录，也是帝国兴衰的隐喻。伯恩的影集让它进入欧洲大众视野。CC0 许可下，这张照片可自由使用。
+
+看这张照片先找城墙的走向与地形的关系：堡垒如何借山势布防；再看建筑群的密度与空旷的广场——一座废弃都城的尺度感，在照片里一览无余。

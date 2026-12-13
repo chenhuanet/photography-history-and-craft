@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1960s
 place: 太空
 china: false
-creator: NASA Johnson Space Center / N/A
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -80,8 +80,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 7eeb7274d7449c58060365d15e9e4f0cc4369fe7258af607a40c8d8d27fe081d
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1961 年 7 月 21 日的航天档案影像：水星-红石 4 号（MR-4）任务末段的回收——海军陆战队直升机被灌满水的座舱重量拉到几乎贴近水面，最终不得不放弃回收；画面后方可见回收舰。影像编号 S61-02820，记录署名 NASA 约翰逊航天中心，经维基共享资源开放，公有领域。
+  
+  MR-4 编号与 7 月 21 日的日期说明，这帧画面记录的是水星-红石 4 号任务的回收作业——座舱进水下沉，直升机吊收失败，最终只能放弃。回收失败的影像同样是档案：太空计划的历史，由成功与失败共同构成。
+  
+  看这张影像先看直升机与座舱：座舱入水的深度、直升机被拉低的位置——一次失败的回收，就拍在沉没前的最后几秒；座舱进水后越来越重，直升机几乎贴到水面，最终只能放弃回收——档案里也收着失败的帧，回收失败同样是任务史。
 ---
 
 ![Attempted Recovery - Mercury Spacecraf](https://20century.chenhua.net/photos/1960s/auto-727fe2eb-7eeb7274.jpg)
 
-1961，太空。NASA Johnson Space Center / N/A；来源：维基共享资源，馆藏编号 File:Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission (S61-02820).jpg。这是一张摄影影像。
+一张 1961 年 7 月 21 日的航天档案影像：水星-红石 4 号（MR-4）任务末段的回收——海军陆战队直升机被灌满水的座舱重量拉到几乎贴近水面，最终不得不放弃回收；画面后方可见回收舰。影像编号 S61-02820，记录署名 NASA 约翰逊航天中心，经维基共享资源开放，公有领域。
+
+MR-4 编号与 7 月 21 日的日期说明，这帧画面记录的是水星-红石 4 号任务的回收作业——座舱进水下沉，直升机吊收失败，最终只能放弃。回收失败的影像同样是档案：太空计划的历史，由成功与失败共同构成。
+
+看这张影像先看直升机与座舱：座舱入水的深度、直升机被拉低的位置——一次失败的回收，就拍在沉没前的最后几秒；座舱进水后越来越重，直升机几乎贴到水面，最终只能放弃回收——档案里也收着失败的帧，回收失败同样是任务史。

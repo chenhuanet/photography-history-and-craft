@@ -16,7 +16,7 @@ medium: 印刷品
 period: 1900s
 place: 中南美
 china: false
-creator: Miscellaneous Items in High Demand, PPOC, Library of Congress
+creator: Library of Congress
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -74,8 +74,14 @@ image_original_sha256: e986c648380637ae50530887caf585a4a951c9688cb236a3495238ba8
 image_processing: long-edge-1600-q82
 title_original: Children gathering firewood in street,
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1900 年的印刷品：彩色立体照片卡（halftone color stereograph）上的画面——巴拿马城街头捡柴的孩子。记录出自美国国会图书馆，编号 LCCN2002697849，公有领域。
+  
+  源站著录交代了形制：一张 photomechanical print on stereo card，即立体照片卡上的机械印刷品。立体照片（stereograph）是世纪之交美国最流行的居家观图媒介：左右两张照片经立体镜观看，合成有深度的影像。巴拿马城在 1900 年代正是运河区建设的核心地带。看这张卡先注意印刷的网点与色彩——彩色立体印刷是当时的商业技术；再想画面里孩子的劳作，那是运河建设年代巴拿马城市的日常一角。彩色立体照片卡是世纪之交美国中产家庭的客厅娱乐：一对照片、一台立体镜、一册图卡，就可以「亲临」巴拿马。运河区建设年代的影像因此带着一种乐观的建设叙事。彩色立体照片卡的观看需要一台立体镜：左右两张略偏角度的照片经透镜融合，画面浮出深度。这种居家 3D 体验在世纪之交的美国家庭极为流行，运河区建设影像因此拥有了最广泛的受众。
 ---
 
 ![Children gathering firewood in street, Panama (City) LCCN2002697849](https://20century.chenhua.net/photos/1900s/auto-b6a06caa-e986c648.jpg)
 
-1900，中南美。Miscellaneous Items in High Demand, PPOC, Library of Congress；来源：维基共享资源，馆藏编号 File:Children gathering firewood in street, Panama (City) LCCN2002697849.jpg。这是一幅印刷品。
+一张约 1900 年的印刷品：彩色立体照片卡（halftone color stereograph）上的画面——巴拿马城街头捡柴的孩子。记录出自美国国会图书馆，编号 LCCN2002697849，公有领域。
+
+源站著录交代了形制：一张 photomechanical print on stereo card，即立体照片卡上的机械印刷品。立体照片（stereograph）是世纪之交美国最流行的居家观图媒介：左右两张照片经立体镜观看，合成有深度的影像。巴拿马城在 1900 年代正是运河区建设的核心地带。看这张卡先注意印刷的网点与色彩——彩色立体印刷是当时的商业技术；再想画面里孩子的劳作，那是运河建设年代巴拿马城市的日常一角。彩色立体照片卡是世纪之交美国中产家庭的客厅娱乐：一对照片、一台立体镜、一册图卡，就可以「亲临」巴拿马。运河区建设年代的影像因此带着一种乐观的建设叙事。彩色立体照片卡的观看需要一台立体镜：左右两张略偏角度的照片经透镜融合，画面浮出深度。这种居家 3D 体验在世纪之交的美国家庭极为流行，运河区建设影像因此拥有了最广泛的受众。

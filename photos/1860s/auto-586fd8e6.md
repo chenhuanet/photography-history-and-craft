@@ -80,8 +80,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a54ca8b5fe20470170b418ff5bb8689159f42a737486ae650e13123e6073df3f
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 1867 年出版的非洲南岸海图影像：从桌湾（今开普敦）到厄加勒斯角的海图，即好望角一带海域。记录署名英国水道测量局（United Kingdom Hydrographic Office），经维基共享资源开放，公有领域。
+  
+  画面主体是一幅印刷海图而非实景：源站著录说明它覆盖桌湾至厄加勒斯角，包括开普敦与好望角，由 1853 年德伊曼、1860 年斯凯德与 1869 年阿克迪肯等人的测量资料汇编而成——一张图叠着三代测量员的水深记号。1867 年正值帆船航运依赖好望角航线的年代，英国水道测量局以海图形式把测量的南岸公诸于世。
+  
+  看这张图先找开普敦与厄加勒斯角两个端点，再沿海岸读等深线与锚地符号：海图是纸上的航行地图，每一处标注都来自某位测量员的实测。
 ---
 
 ![Admiralty Chart No 2082 Africa south c](https://19century.chenhua.net/photos/1860s/auto-586fd8e6-a54ca8b5.jpg)
 
-1867，撒哈拉以南非洲。United Kingdom Hydrographic Office；来源：维基共享资源，馆藏编号 File:Admiralty Chart No 2082 Africa south coast Table Bay to Cape Agulhas, Published 1867.jpg。这是一张摄影影像。
+一帧 1867 年出版的非洲南岸海图影像：从桌湾（今开普敦）到厄加勒斯角的海图，即好望角一带海域。记录署名英国水道测量局（United Kingdom Hydrographic Office），经维基共享资源开放，公有领域。
+
+画面主体是一幅印刷海图而非实景：源站著录说明它覆盖桌湾至厄加勒斯角，包括开普敦与好望角，由 1853 年德伊曼、1860 年斯凯德与 1869 年阿克迪肯等人的测量资料汇编而成——一张图叠着三代测量员的水深记号。1867 年正值帆船航运依赖好望角航线的年代，英国水道测量局以海图形式把测量的南岸公诸于世。
+
+看这张图先找开普敦与厄加勒斯角两个端点，再沿海岸读等深线与锚地符号：海图是纸上的航行地图，每一处标注都来自某位测量员的实测。

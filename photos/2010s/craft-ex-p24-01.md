@@ -59,12 +59,23 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Working_on_a_planning_session_with_stationery_items%2C_notebook%2C_and_colorful_pencils_on_a_wooden_desk.jpg/1920px-Working_on_a_planning_session_with_stationery_items%2C_notebook%2C_and_colorful_pencils_on_a_wooden_desk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/51/Working_on_a_planning_session_with_stationery_items%2C_notebook%2C_and_colorful_pencils_on_a_wooden_desk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2019 年 9 月 13 日拍摄的桌面照片：木桌上摊着文具、笔记本与彩色铅笔，Shixart1985 摄，CC BY 2.0 授权；源站题名即「在木桌上进行计划会，配有文具、笔记本与彩色铅笔」。
+  
+  原注读作「拍摄计划的前身」：一场计划会的桌面——拍什么、怎么拍、按什么顺序，开拍前写在纸上。笔记本、便签与彩笔是这个场景的全部道具，也是所有创意工作的最小配置：拍摄计划写在这一页纸上，也能交给别人执行。
+  
+  手绘故事板则是拍摄清单的视觉版——把文字计划升级成分格画面，现场执行时误差更小。
+  
+  看这张桌面先找「计划的三要素」：要拍什么（主题）、怎么拍（方式）、按什么顺序（优先级）——桌上的笔记本与彩笔，就是这三样东西的物理形态。
 ---
 
 
 ![计划会桌面](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Working_on_a_planning_session_with_stationery_items%2C_notebook%2C_and_colorful_pencils_on_a_wooden_desk.jpg/1920px-Working_on_a_planning_session_with_stationery_items%2C_notebook%2C_and_colorful_pencils_on_a_wooden_desk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2019 年 9 月 13 日拍摄的桌面照片：木桌上摊着文具、笔记本与彩色铅笔，Shixart1985 摄，CC BY 2.0 授权；源站题名即「在木桌上进行计划会，配有文具、笔记本与彩色铅笔」。
 
-2019，跨地域。Shixart1985；来源：维基共享资源，馆藏编号 File:Working on a planning session with stationery items, notebook, and colorful pencils on a wooden desk.jpg。一场计划会的桌面：笔记本、便签与彩笔——拍摄计划写在这一页纸上，也能交给别人执行。
+原注读作「拍摄计划的前身」：一场计划会的桌面——拍什么、怎么拍、按什么顺序，开拍前写在纸上。笔记本、便签与彩笔是这个场景的全部道具，也是所有创意工作的最小配置：拍摄计划写在这一页纸上，也能交给别人执行。
 
-拍摄计划练习：计划会桌面是拍摄计划的前身——拍什么、怎么拍、按什么顺序，开拍前写在纸上。手绘故事板是拍摄清单的视觉版。
+手绘故事板则是拍摄清单的视觉版——把文字计划升级成分格画面，现场执行时误差更小。
+
+看这张桌面先找「计划的三要素」：要拍什么（主题）、怎么拍（方式）、按什么顺序（优先级）——桌上的笔记本与彩笔，就是这三样东西的物理形态。

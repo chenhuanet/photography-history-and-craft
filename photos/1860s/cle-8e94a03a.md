@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 跨地域
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 0c9c81709a9b1be01707a4eb5524be15241db941b567a28e577c9350ea23ada6
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1863 至 1870 年间的喜马拉雅照片：《上喜马拉雅。新道近 Rogi 的景观》（The Upper Himmalayahs. View on the New Road Near Rogi）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.20，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是山道近 Rogi 一处路段的景观：道路、山坡与远山构成旅行影像的典型构图。Rogi 是喜马拉雅山道上的地名，出现在伯恩影集的说明文字里。就年代推断，这张多为蛋白印相。
+  
+  1860 年代喜马拉雅山道的开辟让旅行摄影成为可能：摄影师沿商道与驿路深入山区，照片记录了道路工程的尺度与山地的险峻。CC0 意味着这张照片可自由下载与再利用。
+  
+  看这张照片先找道路的痕迹：路面在哪里转弯、护坡在哪里加固；再看山坡的植被与岩石——山道照片的背景，永远是人与山互相改造的证据。
 ---
 
 ![The Upper Himmalayahs. View on the New Road Near Rogi](https://19century.chenhua.net/photos/1860s/cle-8e94a03a-0c9c8170.jpg)
 
-1863–70，跨地域。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.20。这是一张摄影影像。
+一帧摄于 1863 至 1870 年间的喜马拉雅照片：《上喜马拉雅。新道近 Rogi 的景观》（The Upper Himmalayahs. View on the New Road Near Rogi）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.20，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是山道近 Rogi 一处路段的景观：道路、山坡与远山构成旅行影像的典型构图。Rogi 是喜马拉雅山道上的地名，出现在伯恩影集的说明文字里。就年代推断，这张多为蛋白印相。
+
+1860 年代喜马拉雅山道的开辟让旅行摄影成为可能：摄影师沿商道与驿路深入山区，照片记录了道路工程的尺度与山地的险峻。CC0 意味着这张照片可自由下载与再利用。
+
+看这张照片先找道路的痕迹：路面在哪里转弯、护坡在哪里加固；再看山坡的植被与岩石——山道照片的背景，永远是人与山互相改造的证据。

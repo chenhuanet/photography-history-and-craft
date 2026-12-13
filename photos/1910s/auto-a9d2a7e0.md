@@ -81,8 +81,18 @@ image_original_sha256: 863bd18e36c0955759972f2fd61bdd906ab636fd5f03010f2fa13c9b7
 image_processing: long-edge-1600-q82
 title_original: The meteorologist with an ice-mask (Au
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1913 年的照片：戴着冰面具（ice-mask）的气象观测员，奥 australasian 南极探险队（1911–1914）。记录署名摄影师 Frank Hurley，藏澳大利亚国家图书馆（John George Hunter 南极收藏），刊于 Mawson《The Home of the Blizzard》第 104 页，无已知版权限制；源站著录：气象观测员为 C. T. Madigan。
+  
+  Mawson 领导的探险队在阿德利地建立了气象与地磁观测网，气象员在极寒中定时记录数据；这种只露双眼的金属冰面具，是极地作业的标志性装备——保护面部免于冻伤，同时不妨碍视线。Hurley 作为随队摄影师，其南极影像后来成为极地摄影的经典；照片随 Mawson 的著作出版，进入大众阅读。
+  
+  来源为澳大利亚国家图书馆收藏，无已知版权限制。看这张照片先注意面具与眼睛的关系：金属框内的双眼是画面唯一清晰的部位——这张肖像的全部力量就在于此：极地的严酷被压缩进一副面具的尺寸里；注意面具边缘的霜，那是户外环境的直接证据。
 ---
 
 ![The meteorologist with an ice-mask (Australasian Antarctic Expedition, 1911-1914) (6173948894)](https://20century.chenhua.net/photos/1910s/auto-a9d2a7e0-863bd18e.jpg)
 
-1913，极地。National Library of Australia from Canberra, Australia；来源：维基共享资源，馆藏编号 File:The meteorologist with an ice-mask (Australasian Antarctic Expedition, 1911-1914) (6173948894).jpg。这是一张摄影影像。
+一张约 1913 年的照片：戴着冰面具（ice-mask）的气象观测员，奥 australasian 南极探险队（1911–1914）。记录署名摄影师 Frank Hurley，藏澳大利亚国家图书馆（John George Hunter 南极收藏），刊于 Mawson《The Home of the Blizzard》第 104 页，无已知版权限制；源站著录：气象观测员为 C. T. Madigan。
+
+Mawson 领导的探险队在阿德利地建立了气象与地磁观测网，气象员在极寒中定时记录数据；这种只露双眼的金属冰面具，是极地作业的标志性装备——保护面部免于冻伤，同时不妨碍视线。Hurley 作为随队摄影师，其南极影像后来成为极地摄影的经典；照片随 Mawson 的著作出版，进入大众阅读。
+
+来源为澳大利亚国家图书馆收藏，无已知版权限制。看这张照片先注意面具与眼睛的关系：金属框内的双眼是画面唯一清晰的部位——这张肖像的全部力量就在于此：极地的严酷被压缩进一副面具的尺寸里；注意面具边缘的霜，那是户外环境的直接证据。

@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1920s
 place: 北美
 china: false
-creator: Exhibitors Herald staff photographer
+creator: Exhibitors Herald
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -74,8 +74,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: dd68e1384150d0335de4814bd40a04d5479ab46e85bb1ac2145b1f7819407c82
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1920 年 6 月的美国纪实照片：底特律管弦乐厅（Orchestra Hall）放映 D.W.格里菲斯影片《党同伐异》（Intolerance，1916）中「巴比伦的陷落」段落的场景。影像出自《Exhibitors Herald》1920 年 6 月 26 日第 73 页，记录放映时加映的序幕「Madja 与舞女」。经维基共享资源开放，公有领域。
+  
+  画面是影院内景：观众席面向银幕，「巴比伦的陷落」段落正在放映；行业刊物的配图说明照片服务于发行报道，图像与文字共同构成放映市场的记录。
+  
+  《党同伐异》以四段跨时代故事著称，「巴比伦的陷落」段落规模浩大，是美国电影史上最昂贵的布景之一；二十年代其重映与长档放映是影院常态，《Exhibitors Herald》正是面向放映端的行业刊物，这张照片因此是电影发行史的档案。
+  
+  看这张照片先看观众席与银幕的关系——一部 1916 年的巨片，在 1920 年的影院里如何被当作新片消费；序幕的加映，是那个年代放映的常规操作。
 ---
 
 ![Intolerance (1916) - Orchestra Hall, D](https://20century.chenhua.net/photos/1920s/auto-badd9fc2-dd68e138.jpg)
 
-1920，北美。Exhibitors Herald staff photographer；来源：维基共享资源，馆藏编号 File:Intolerance (1916) - Orchestra Hall, Detroit 2 - Jun 1920 EH.jpg。这是一张摄影影像。
+一张 1920 年 6 月的美国纪实照片：底特律管弦乐厅（Orchestra Hall）放映 D.W.格里菲斯影片《党同伐异》（Intolerance，1916）中「巴比伦的陷落」段落的场景。影像出自《Exhibitors Herald》1920 年 6 月 26 日第 73 页，记录放映时加映的序幕「Madja 与舞女」。经维基共享资源开放，公有领域。
+
+画面是影院内景：观众席面向银幕，「巴比伦的陷落」段落正在放映；行业刊物的配图说明照片服务于发行报道，图像与文字共同构成放映市场的记录。
+
+《党同伐异》以四段跨时代故事著称，「巴比伦的陷落」段落规模浩大，是美国电影史上最昂贵的布景之一；二十年代其重映与长档放映是影院常态，《Exhibitors Herald》正是面向放映端的行业刊物，这张照片因此是电影发行史的档案。
+
+看这张照片先看观众席与银幕的关系——一部 1916 年的巨片，在 1920 年的影院里如何被当作新片消费；序幕的加映，是那个年代放映的常规操作。

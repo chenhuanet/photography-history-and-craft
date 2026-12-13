@@ -59,12 +59,23 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Aquilegia_vulgaris_-_2018-07-25_composite_of_23_images_via_focus_stacking.jpg/1920px-Aquilegia_vulgaris_-_2018-07-25_composite_of_23_images_via_focus_stacking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/ab/Aquilegia_vulgaris_-_2018-07-25_composite_of_23_images_via_focus_stacking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2018 年 7 月 25 日合成的耧斗菜照片：23 帧焦点堆栈（focus stacking）合成，Franz van Duns 摄，CC BY-SA 4.0 授权；源站题名注明「23 张图片经焦点堆栈合成」。
+  
+  原注的定位是微距景深的唯一解法：从花苞到枯荚全程清晰——微距摄影里单张最大光圈也换不来的全景深，靠的是逐层清晰、后期合成。植物从花苞到枯荚横跨很大纵深，单张拍摄无论收多小光圈，总有一段脱焦；堆栈拍 23 张不同焦点的照片，每一层都对上焦再合并，才能得到全程清晰。
+  
+  这是微距摄影的标准后期工艺，也是「多帧合成」最日常的用途。
+  
+  看这张样张先找全景深：从花苞到枯荚每一层都清晰——单张做不到，堆栈做得到，这就是多帧合成的意义。
 ---
 
 
 ![耧斗菜 23 帧焦点堆栈](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Aquilegia_vulgaris_-_2018-07-25_composite_of_23_images_via_focus_stacking.jpg/1920px-Aquilegia_vulgaris_-_2018-07-25_composite_of_23_images_via_focus_stacking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2018 年 7 月 25 日合成的耧斗菜照片：23 帧焦点堆栈（focus stacking）合成，Franz van Duns 摄，CC BY-SA 4.0 授权；源站题名注明「23 张图片经焦点堆栈合成」。
 
-2018，欧洲。Franz van Duns；来源：维基共享资源，馆藏编号 File:Aquilegia vulgaris - 2018-07-25 composite of 23 images via focus stacking.jpg。23 帧焦点堆栈合成的耧斗菜：从花苞到枯荚全程清晰，微距的景深薄如纸，堆栈是唯一解法。
+原注的定位是微距景深的唯一解法：从花苞到枯荚全程清晰——微距摄影里单张最大光圈也换不来的全景深，靠的是逐层清晰、后期合成。植物从花苞到枯荚横跨很大纵深，单张拍摄无论收多小光圈，总有一段脱焦；堆栈拍 23 张不同焦点的照片，每一层都对上焦再合并，才能得到全程清晰。
 
-焦点堆栈：多张不同焦点的照片合成全景深。微距摄影里单张最大光圈也换不来的全景深，靠的是逐层清晰后期合成——复眼、刚毛到足尖，每一层都对上焦再合并。看堆栈样张先找全景深：从复眼到足尖每一层都清晰——单张做不到，堆栈做得到，这就是多帧合成的意义。
+这是微距摄影的标准后期工艺，也是「多帧合成」最日常的用途。
+
+看这张样张先找全景深：从花苞到枯荚每一层都清晰——单张做不到，堆栈做得到，这就是多帧合成的意义。

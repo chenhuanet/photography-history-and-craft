@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 跨地域
 china: false
-creator: Louis-Théophile Marie Rousselet (French, 1845–1929)
+creator: Louis-Théophile Marie Rousselet
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: d676448f5d144cdd78f452d25f8bfd998ffdc999a0d9cac1d53cb5627faa1b52
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度景观照片：《干涸的湖与岛上陵墓，Togluckabad》（The Driedup Lake and Island of the Tomb, Togluckabad）。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.25，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是一处干涸的湖与湖心岛上的陵墓：湖床、岛与 tomb 建筑构成德里南郊 Togluckabad 的历史景观——图格鲁克王朝旧都的遗迹。就年代推断，这张多为蛋白印相。题名里的「干涸」提示水体萎缩，这本身即是环境史的记录。
+  
+  1860 年代，德里旧城遗址被当作「帝国的废墟」来拍摄：水与建筑的盛衰并存，照片兼具考古与浪漫的双重趣味。CC0 许可下，这张照片可自由使用。
+  
+  看这张照片先找湖床的干涸痕迹：龟裂或盐渍的地面如何记录水位；再看岛上陵墓的体量——水退之后，建筑成为陆地上的孤岛，构图的力量正来自这种对比。
 ---
 
 ![The Driedup Lake and Island of the Tomb, Togluckabad](https://19century.chenhua.net/photos/1860s/cle-ba5793b0-d676448f.jpg)
 
-1865–68, published 1869–70，跨地域。Louis-Théophile Marie Rousselet (French, 1845–1929)；来源：克利夫兰艺术博物馆，馆藏编号 2022.58.25。这是一张摄影影像。
+一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度景观照片：《干涸的湖与岛上陵墓，Togluckabad》（The Driedup Lake and Island of the Tomb, Togluckabad）。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.25，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是一处干涸的湖与湖心岛上的陵墓：湖床、岛与 tomb 建筑构成德里南郊 Togluckabad 的历史景观——图格鲁克王朝旧都的遗迹。就年代推断，这张多为蛋白印相。题名里的「干涸」提示水体萎缩，这本身即是环境史的记录。
+
+1860 年代，德里旧城遗址被当作「帝国的废墟」来拍摄：水与建筑的盛衰并存，照片兼具考古与浪漫的双重趣味。CC0 许可下，这张照片可自由使用。
+
+看这张照片先找湖床的干涸痕迹：龟裂或盐渍的地面如何记录水位；再看岛上陵墓的体量——水退之后，建筑成为陆地上的孤岛，构图的力量正来自这种对比。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1840s
 place: 跨地域
 china: false
-creator: David Octavius Hill (British, 1802–1870)
+creator: David Octavius Hill
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: aae63cc8f4b7ca5c3990b1d99e3236a180028e889a45688e9627a0f6bc76b22e
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1846 年的照片：源站题名「St. Andrews Castle, from the Southeast」——自东南方向眺望的圣安德鲁斯城堡。记录署名 David Octavius Hill（英国，1802–1870），现藏克利夫兰艺术博物馆（编号 1997.145），CC0 开放。
+  
+  圣安德鲁斯城堡位于苏格兰东海岸，中世纪曾是大主教宫殿，宗教改革后渐成废墟；1840 年代正是它作为「浪漫废墟」被画家与摄影师寻访的年代——浪漫主义把残垣断壁变成了审美的对象，相机跟进，把这种眼光固定成影像。Hill 与巴盖特常年在爱丁堡周边取景，这张城堡影像与他们的风景系列同属一路：摄影术诞生第七年，废墟已成为独立的拍摄题材，与 portrait 平分秋色。
+  
+  看这张照片先找残塔与海岸线的关系：墙体断口的轮廓在天空里勾出形状——废墟被拍成「风景」而不是「事故现场」，这种眼光本身就是 19 世纪的产物——废墟不是被摧毁的对象，而是被观看的对象，这是照片为它做的第一次「正名」。
 ---
 
 ![St. Andrews Castle, from the Southeast](https://19century.chenhua.net/photos/1840s/cle-a5fa7c85-aae63cc8.jpg)
 
-1846，跨地域。David Octavius Hill (British, 1802–1870)；来源：克利夫兰艺术博物馆，馆藏编号 1997.145。这是一张摄影影像。
+一张 1846 年的照片：源站题名「St. Andrews Castle, from the Southeast」——自东南方向眺望的圣安德鲁斯城堡。记录署名 David Octavius Hill（英国，1802–1870），现藏克利夫兰艺术博物馆（编号 1997.145），CC0 开放。
+
+圣安德鲁斯城堡位于苏格兰东海岸，中世纪曾是大主教宫殿，宗教改革后渐成废墟；1840 年代正是它作为「浪漫废墟」被画家与摄影师寻访的年代——浪漫主义把残垣断壁变成了审美的对象，相机跟进，把这种眼光固定成影像。Hill 与巴盖特常年在爱丁堡周边取景，这张城堡影像与他们的风景系列同属一路：摄影术诞生第七年，废墟已成为独立的拍摄题材，与 portrait 平分秋色。
+
+看这张照片先找残塔与海岸线的关系：墙体断口的轮廓在天空里勾出形状——废墟被拍成「风景」而不是「事故现场」，这种眼光本身就是 19 世纪的产物——废墟不是被摧毁的对象，而是被观看的对象，这是照片为它做的第一次「正名」。

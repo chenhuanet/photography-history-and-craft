@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_achterzijde_van_
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -80,8 +80,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: b3636f3cf49588e39924bf1d2e1b115a6294a4e9edf20098ccf77d036965ff08
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Gezicht op de achterzijde van de Taj Mahal in Agra」——泰姬陵的背面景观。作者不详，荷兰国家博物馆藏（编号 RP-F-F02434），经维基共享资源开放，CC0。源站著录注明载体为蛋白印相（albuminedruk），纸与卡纸装裱。
+  
+  19 世纪中后期，泰姬陵是欧洲游客与摄影师到印度的必看目标：从莫卧儿王朝的巅峰到衰亡，这座白色陵墓承载着对「东方」的想象，照片成为旅行纪念的主要形式。荷兰国家博物馆藏有大量 19 世纪南亚影像档案，这批照片即其中一组，多摄于英属印度时期，作者佚名——它们既是照片，也是殖民时代「观看印度」的一部分。
+  
+  看这张照片先找陵墓背面与正面视角的区别：对称的立面、穹顶与尖塔的角度——泰姬陵被拍了上百年，每张都是一次重新定位；背面照少见，正因为游客多从正面与水中倒影取景。
 ---
 
 ![Gezicht op de achterzijde van de Taj M](https://19century.chenhua.net/photos/1850s/auto-60cd6a39-b3636f3c.jpg)
 
-1850，南亚。Rijksmuseum；来源：维基共享资源，馆藏编号 File:Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view (titel op object), RP-F-F02434.jpg。这是一张摄影影像。
+一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Gezicht op de achterzijde van de Taj Mahal in Agra」——泰姬陵的背面景观。作者不详，荷兰国家博物馆藏（编号 RP-F-F02434），经维基共享资源开放，CC0。源站著录注明载体为蛋白印相（albuminedruk），纸与卡纸装裱。
+
+19 世纪中后期，泰姬陵是欧洲游客与摄影师到印度的必看目标：从莫卧儿王朝的巅峰到衰亡，这座白色陵墓承载着对「东方」的想象，照片成为旅行纪念的主要形式。荷兰国家博物馆藏有大量 19 世纪南亚影像档案，这批照片即其中一组，多摄于英属印度时期，作者佚名——它们既是照片，也是殖民时代「观看印度」的一部分。
+
+看这张照片先找陵墓背面与正面视角的区别：对称的立面、穹顶与尖塔的角度——泰姬陵被拍了上百年，每张都是一次重新定位；背面照少见，正因为游客多从正面与水中倒影取景。

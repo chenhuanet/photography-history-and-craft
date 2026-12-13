@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 跨地域
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: c640c51ed397760245121088e7c3fc0e9529c2946fccb302b00edd2e43c84c50
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1863 至 1870 年间的印度建筑照片：法特普尔西克里（Futheypoor Sikre）堡垒的卫队门（Guard Gate of the Fort）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.44，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是阿克巴城堡的入口之一：厚重的门楼、拱门与防御墙体构成莫卧儿军事建筑的门面。法特普尔西克里是阿克巴在位中期兴建的都城，1860 年代已只剩遗址，却仍是旅行摄影的必访之地。就年代推断，这张多为蛋白印相。
+  
+  1860 年代的西克里遗址是「莫卧儿帝国余晖」的象征：英国观察者通过照片解释帝国的兴衰，伯恩的影集让废墟成为可读的历史文本。CC0 许可下，这张照片可自由使用。
+  
+  看这张照片先找门洞的进深：入口的黑暗与外部光线如何对比；再看墙面的斑驳与修补痕迹——遗址照片的价值，正在于记录那一刻的时间层。
 ---
 
 ![Futheypoor Sikre Guard Gate of the Fort](https://19century.chenhua.net/photos/1860s/cle-7d5c00da-c640c51e.jpg)
 
-1863–70，跨地域。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.44。这是一张摄影影像。
+一帧摄于 1863 至 1870 年间的印度建筑照片：法特普尔西克里（Futheypoor Sikre）堡垒的卫队门（Guard Gate of the Fort）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.44，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是阿克巴城堡的入口之一：厚重的门楼、拱门与防御墙体构成莫卧儿军事建筑的门面。法特普尔西克里是阿克巴在位中期兴建的都城，1860 年代已只剩遗址，却仍是旅行摄影的必访之地。就年代推断，这张多为蛋白印相。
+
+1860 年代的西克里遗址是「莫卧儿帝国余晖」的象征：英国观察者通过照片解释帝国的兴衰，伯恩的影集让废墟成为可读的历史文本。CC0 许可下，这张照片可自由使用。
+
+看这张照片先找门洞的进深：入口的黑暗与外部光线如何对比；再看墙面的斑驳与修补痕迹——遗址照片的价值，正在于记录那一刻的时间层。

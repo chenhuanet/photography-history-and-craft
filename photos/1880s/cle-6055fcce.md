@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 跨地域
 china: false
-creator: Scowen & Co. (British, active Ceylon, 1876–1895)
+creator: Scowen & Co
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 47dc71e25926e1a0833daa885c15e6d1fc269acf247ac8bd00e0be110bc5a912
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1880 年代的照片「Ceylonese Woman」：锡兰（Ceylon，今斯里兰卡）女性的人物影像。记录署名 Scowen & Co.（英资工作室，活跃于锡兰，1876–1895），现藏克利夫兰艺术博物馆（编号 2018.220），CC0 开放。
+  
+  1876 年英国完全控制锡兰后，科伦坡的摄影工作室面向当地居民与欧侨两类顾客营业；「锡兰人」题材的单人像多服务于西方观众对热带殖民地的想象——被摄者的服饰、姿态常被安排为「典型」，同一工作室另有一帧「Sinhalese Man」属同系列。这类按族群分类的人物影像，是殖民时代影像生产的常规做法，也是民族志图像化的起点。看这张照片先看服饰与背景：工作室布景与真实环境的选择，决定了这张影像在多大程度上是「被安排的民族志」——观看方式本身就是权力。观看方式本身就是权力——被安排的典型，是殖民影像的基本语法。
 ---
 
 ![Ceylonese Woman](https://19century.chenhua.net/photos/1880s/cle-6055fcce-47dc71e2.jpg)
 
-c. 1880s，跨地域。Scowen & Co. (British, active Ceylon, 1876–1895)；来源：克利夫兰艺术博物馆，馆藏编号 2018.220。这是一张摄影影像。
+一张约 1880 年代的照片「Ceylonese Woman」：锡兰（Ceylon，今斯里兰卡）女性的人物影像。记录署名 Scowen & Co.（英资工作室，活跃于锡兰，1876–1895），现藏克利夫兰艺术博物馆（编号 2018.220），CC0 开放。
+
+1876 年英国完全控制锡兰后，科伦坡的摄影工作室面向当地居民与欧侨两类顾客营业；「锡兰人」题材的单人像多服务于西方观众对热带殖民地的想象——被摄者的服饰、姿态常被安排为「典型」，同一工作室另有一帧「Sinhalese Man」属同系列。这类按族群分类的人物影像，是殖民时代影像生产的常规做法，也是民族志图像化的起点。看这张照片先看服饰与背景：工作室布景与真实环境的选择，决定了这张影像在多大程度上是「被安排的民族志」——观看方式本身就是权力。观看方式本身就是权力——被安排的典型，是殖民影像的基本语法。

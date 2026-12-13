@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 南亚
 china: false
-creator: Raja Deen Dayal (Indian, 1844–1905)
+creator: Raja Deen Dayal
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e1115b050af95aa42a6de170789d8ed986be93b11ca63365ccfea5a686b50c32
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1882 至 1887 年间的纪实照片「Judging at the Horseshow at Jhansi」：占西马展（Horseshow）上的评审场景。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.11），CC0 开放。
+  
+  19 世纪的英属印度驻军定期举办马展，评马是军官社交季的重要项目；Deen Dayal 记录了这类场合的多个瞬间——评审、坐骑、骑手——把它们编成一套可出售的驻地影像，马展照片在当时的相册市场属于最受欢迎的品类之一，因为它同时有动物、制服与社交场面。看这张照片先找「评判」的动作：评审者俯身查看马匹的姿态、牵马者与围观者的位置关系，一场马展的秩序就在这些身体动作里展开；谁的马被查看、谁在旁记录，都是这场社交仪式的流程。一场马展的秩序全在身体动作里——评马是社交，也是那个年代驻地的仪式。谁的马被查看、谁在旁记录，都是这场社交仪式的流程。
 ---
 
 ![Judging at the Horseshow at Jhansi](https://19century.chenhua.net/photos/1880s/cle-418cac02-e1115b05.jpg)
 
-c. 1882–87，南亚。Raja Deen Dayal (Indian, 1844–1905)；来源：克利夫兰艺术博物馆，馆藏编号 2023.121.11。这是一张摄影影像。
+一张约 1882 至 1887 年间的纪实照片「Judging at the Horseshow at Jhansi」：占西马展（Horseshow）上的评审场景。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.11），CC0 开放。
+
+19 世纪的英属印度驻军定期举办马展，评马是军官社交季的重要项目；Deen Dayal 记录了这类场合的多个瞬间——评审、坐骑、骑手——把它们编成一套可出售的驻地影像，马展照片在当时的相册市场属于最受欢迎的品类之一，因为它同时有动物、制服与社交场面。看这张照片先找「评判」的动作：评审者俯身查看马匹的姿态、牵马者与围观者的位置关系，一场马展的秩序就在这些身体动作里展开；谁的马被查看、谁在旁记录，都是这场社交仪式的流程。一场马展的秩序全在身体动作里——评马是社交，也是那个年代驻地的仪式。谁的马被查看、谁在旁记录，都是这场社交仪式的流程。

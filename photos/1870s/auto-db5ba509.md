@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Schepen_en_roeiboten_in_de_hav
 page_url_basis: 维基共享资源文件页
 license: CC0 1.0
 license_raw: CC0
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -81,8 +81,18 @@ image_repo: 19century
 image_original_sha256: 33a966383183f19d0f6f576375509b2c2b6f6f299c77941f8fd2ce258ad7ae5e
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
+note: |-
+  一张 1870 年的东南亚纪实照片：新加坡港（Singapore Harbour）的船只与舢板。记录出自荷兰国家博物馆（编号 RP-F-F01197-AE），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert 新加坡，照片背面有负片编号「6」，以 CC0 开放。
+  
+  源站著录写明：照片正面有 G.R. Lambert 新加坡压印与负片编号，属一册 50 帧的东南亚旅行相册；画面为新加坡港的船与舢板。1870 年代的新加坡是海峡殖民地核心港：蒸汽船与本地舢板同港，货物、旅客与补给在此交汇，港口照片因此是读贸易史的入口。这类照片既是记录，也是商品——旅行相册里的港口图，是那个年代「环游世界」的常见一站；照片因此既是地理记录，也是旅行文化的样本。
+  
+  看这张照片先找船的种类：西式帆船、蒸汽船与舢板的并存；再看码头与水面——港口照片的价值，正在于保存多种交通方式同框的瞬间。
 ---
 
 ![Schepen en roeiboten in de haven van S](https://19century.chenhua.net/photos/1870s/auto-db5ba509-33a96638.jpg)
 
-1870，东南亚。Rijksmuseum；来源：维基共享资源，馆藏编号 File:Schepen en roeiboten in de haven van Singapore Harbour, S.pore (titel op object), RP-F-F01197-AE.jpg。这是一张摄影影像。
+一张 1870 年的东南亚纪实照片：新加坡港（Singapore Harbour）的船只与舢板。记录出自荷兰国家博物馆（编号 RP-F-F01197-AE），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert 新加坡，照片背面有负片编号「6」，以 CC0 开放。
+
+源站著录写明：照片正面有 G.R. Lambert 新加坡压印与负片编号，属一册 50 帧的东南亚旅行相册；画面为新加坡港的船与舢板。1870 年代的新加坡是海峡殖民地核心港：蒸汽船与本地舢板同港，货物、旅客与补给在此交汇，港口照片因此是读贸易史的入口。这类照片既是记录，也是商品——旅行相册里的港口图，是那个年代「环游世界」的常见一站；照片因此既是地理记录，也是旅行文化的样本。
+
+看这张照片先找船的种类：西式帆船、蒸汽船与舢板的并存；再看码头与水面——港口照片的价值，正在于保存多种交通方式同框的瞬间。

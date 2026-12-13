@@ -16,7 +16,7 @@ medium: 航天影像
 period: 1960s
 place: 太空
 china: false
-creator: NASA Johnson Space Center
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -80,8 +80,18 @@ image_original_sha256: 7d136c02c12859b81597e96c36bc598d8681cc31fecfb8b432e798763
 image_processing: long-edge-1600-q82
 title_original: 'Astronaut Edwin Aldrin walks on lunar '
 title_note: 按源站描述补全题名
+note: |-
+  一张 1969 年 7 月 20 日的航天影像：宇航员埃德温·奥尔德林（Edwin E. Aldrin Jr.）在月球表面、登月舱支架附近行走——阿波罗 11 号舱外活动（EVA）期间，指令长尼尔·A·阿姆斯特朗用 70 毫米月球表面相机拍下这张照片。影像编号 AS11-40-5902，记录署名 NASA 约翰逊航天中心，经维基共享资源开放，公有领域。
+  
+  阿波罗 11 号的月面行走约两小时，奥尔德林与阿姆斯特朗采集样品、部署仪器、拍照；登月舱「鹰」的支架是月面照片的常设坐标，这张 AS11-40-5902 是其中最著名的一帧。这张照片是登月舱旁最经典的影像之一：舱外服的白色、月壤的灰白与支架的金属。
+  
+  看这张影像先看人与登月舱：奥尔德林的位置、舱腿的比例——第一次登月的现场坐标，就立在这张画面里；70 毫米相机的细节让舱外服的褶皱都清晰，登月影像的质感来自胶片。
 ---
 
 ![Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-5902)](https://20century.chenhua.net/photos/1960s/auto-88aae275-7d136c02.jpg)
 
-1969，太空。NASA Johnson Space Center；来源：维基共享资源，馆藏编号 File:Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-5902).jpg。这是一张航天影像。
+一张 1969 年 7 月 20 日的航天影像：宇航员埃德温·奥尔德林（Edwin E. Aldrin Jr.）在月球表面、登月舱支架附近行走——阿波罗 11 号舱外活动（EVA）期间，指令长尼尔·A·阿姆斯特朗用 70 毫米月球表面相机拍下这张照片。影像编号 AS11-40-5902，记录署名 NASA 约翰逊航天中心，经维基共享资源开放，公有领域。
+
+阿波罗 11 号的月面行走约两小时，奥尔德林与阿姆斯特朗采集样品、部署仪器、拍照；登月舱「鹰」的支架是月面照片的常设坐标，这张 AS11-40-5902 是其中最著名的一帧。这张照片是登月舱旁最经典的影像之一：舱外服的白色、月壤的灰白与支架的金属。
+
+看这张影像先看人与登月舱：奥尔德林的位置、舱腿的比例——第一次登月的现场坐标，就立在这张画面里；70 毫米相机的细节让舱外服的褶皱都清晰，登月影像的质感来自胶片。

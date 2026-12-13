@@ -72,8 +72,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 23896a3aa74af46aa0750458184ebd250e8d42a396cc4aa9c3b71ab3125ce20e
 image_processing: long-edge-1600-q82
+note: |-
+  一幅彩色石印（Photochrom）印刷品：《Lavanderas, Mexico City》（墨西哥城的洗衣妇），记录署名威廉·亨利·杰克逊（William Henry Jackson），出自美国国会图书馆版画与摄影部，数字编号 cph.3g07193；来源维基共享资源，公有领域。
+  
+  源站著录交代了媒介与年代：照片约摄于 1900 年，经 Photochrom 工艺彩色印刷——Photochrom 是 1880 至 1900 年代流行的彩色制版工艺，把黑白照片分色制版后套印出彩色图像；杰克逊是美国西部风景摄影师与出版图版的摄影者，其作品流通全国。画面记录的是墨西哥城洗衣妇（lavanderas）在河边或公共洗衣场所劳作的场景，属于 19 世纪末墨西哥城市生活影像的一类。
+  
+  1900 年前后的墨西哥城影像多面向外国观者，劳动场景是常见题材。
+  
+  看这幅图先看人物的姿态与器皿，再看 Photochrom 的色层——彩色印刷让纪实照片第一次「有了颜色」。Photochrom 的分色制版工艺，让纪实照片第一次「有了颜色」。
 ---
 
 ![Lavanderas, Mexico City, ca. 1900](https://19century.chenhua.net/photos/1880s/auto-f7762b5f-23896a3a.jpg)
 
-1884，中南美。William Henry Jackson；来源：维基共享资源，馆藏编号 File:Lavanderas, Mexico City, ca. 1900.jpg。这是一幅彩色印刷。
+一幅彩色石印（Photochrom）印刷品：《Lavanderas, Mexico City》（墨西哥城的洗衣妇），记录署名威廉·亨利·杰克逊（William Henry Jackson），出自美国国会图书馆版画与摄影部，数字编号 cph.3g07193；来源维基共享资源，公有领域。
+
+源站著录交代了媒介与年代：照片约摄于 1900 年，经 Photochrom 工艺彩色印刷——Photochrom 是 1880 至 1900 年代流行的彩色制版工艺，把黑白照片分色制版后套印出彩色图像；杰克逊是美国西部风景摄影师与出版图版的摄影者，其作品流通全国。画面记录的是墨西哥城洗衣妇（lavanderas）在河边或公共洗衣场所劳作的场景，属于 19 世纪末墨西哥城市生活影像的一类。
+
+1900 年前后的墨西哥城影像多面向外国观者，劳动场景是常见题材。
+
+看这幅图先看人物的姿态与器皿，再看 Photochrom 的色层——彩色印刷让纪实照片第一次「有了颜色」。Photochrom 的分色制版工艺，让纪实照片第一次「有了颜色」。

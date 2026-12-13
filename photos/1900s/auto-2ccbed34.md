@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1900s
 place: 撒哈拉以南非洲
 china: false
-creator: Paul Couadou (1863-1929)
+creator: Paul Couadou
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -70,8 +70,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 995d2a99e8bf789e83952a9c0ed4ee98ac4d6849625f2e0c4abc5ad7271edc44
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：马达加斯加东部的安坦莫罗（Antaimoro）人群像。记录出自保罗·库阿杜（Paul Couadou，1863–1929）——法国殖民时期的摄影者，影像藏于私人收藏（Collection particulière），经维基共享资源开放，公有领域。
+  
+  安坦莫罗是马达加斯加东部的一个族群，以书写传统（在纤维纸上书写的「soratra」手稿）与航海文化闻名。世纪之交的马达加斯刚被法国完全殖民（1896 年成为法国殖民地），法国摄影师的镜头带着殖民时代的标准题材：族群、服饰、劳作与仪式。库阿杜的这类影像属于「东方志怪」式的民族志记录——它保存了马达加斯加社会的样貌，也嵌在殖民观看的框架里。
+  
+  看这张照片先读服饰与姿态：安坦莫罗人的衣着、发型与随身之物各自承载什么意义；再想镜头的位置：殖民者与被摄者之间，合影的秩序本身就是一种权力表述。
 ---
 
 ![Madagascar-Groupe d'Antaimoro](https://20century.chenhua.net/photos/1900s/auto-2ccbed34-995d2a99.jpg)
 
-1900，撒哈拉以南非洲。Paul Couadou (1863-1929)；来源：维基共享资源，馆藏编号 File:Madagascar-Groupe d'Antaimoro.jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：马达加斯加东部的安坦莫罗（Antaimoro）人群像。记录出自保罗·库阿杜（Paul Couadou，1863–1929）——法国殖民时期的摄影者，影像藏于私人收藏（Collection particulière），经维基共享资源开放，公有领域。
+
+安坦莫罗是马达加斯加东部的一个族群，以书写传统（在纤维纸上书写的「soratra」手稿）与航海文化闻名。世纪之交的马达加斯刚被法国完全殖民（1896 年成为法国殖民地），法国摄影师的镜头带着殖民时代的标准题材：族群、服饰、劳作与仪式。库阿杜的这类影像属于「东方志怪」式的民族志记录——它保存了马达加斯加社会的样貌，也嵌在殖民观看的框架里。
+
+看这张照片先读服饰与姿态：安坦莫罗人的衣着、发型与随身之物各自承载什么意义；再想镜头的位置：殖民者与被摄者之间，合影的秩序本身就是一种权力表述。

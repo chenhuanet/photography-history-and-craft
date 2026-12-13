@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1870s
 place: 中国
 china: true
-creator: A Chan (Ya Zhen?) (Chinese, active 1870s–1880s)
+creator: A Chan
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,26 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: c7a83287b36b764e0452e89961e2eb317412f27115f3b28fce7594f5fedd3b52
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1870 年的摄影影像，题名《Heavenly Peace Street in Guanzhou》，记录署名 A Chan（华籍摄影师，活跃于 1870 至 1880 年代，著录或作 Ya Zhen 一说）；来源为克利夫兰艺术博物馆（馆藏编号 2026.74），CC0 1.0 开放。
+  
+  源站未提供画面著录，可确认的信息来自题名与作者：题名中的 Guanzhou 为地名的英译写法，Heavenly Peace Street 为街名的英译——具体对应哪座城、哪条街，源站未著录，此处不作实指。19 世纪中后期，广州等华南通商口岸与香港的华人照相馆已相当成熟，本地摄影师既拍街景与风俗，也为中外两类买家供图，街道与行业题材是当时的常见品类。
+  
+  1870 年代的口岸城市里，这类照片往往兼有记录与销售两种用途，是华南影像业兴起阶段的直接产物。
+  
+  该馆同批入藏多张 1870 年代的中国照片，可互为参照。
+  
+  看这张照片先找街面上的招牌、幌子与行人衣着，再留意建筑样式——华人摄影师镜头下的同城街景，是当时城市生活最直接的图像证据。
 ---
 
 ![Heavenly Peace Street in Guanzhou](https://19century.chenhua.net/photos/1870s/cle-bcc1c305-c7a83287.jpg)
 
-c. 1870，中国。A Chan (Ya Zhen?) (Chinese, active 1870s–1880s)；来源：克利夫兰艺术博物馆，馆藏编号 2026.74。这是一张摄影影像。
+一张约 1870 年的摄影影像，题名《Heavenly Peace Street in Guanzhou》，记录署名 A Chan（华籍摄影师，活跃于 1870 至 1880 年代，著录或作 Ya Zhen 一说）；来源为克利夫兰艺术博物馆（馆藏编号 2026.74），CC0 1.0 开放。
+
+源站未提供画面著录，可确认的信息来自题名与作者：题名中的 Guanzhou 为地名的英译写法，Heavenly Peace Street 为街名的英译——具体对应哪座城、哪条街，源站未著录，此处不作实指。19 世纪中后期，广州等华南通商口岸与香港的华人照相馆已相当成熟，本地摄影师既拍街景与风俗，也为中外两类买家供图，街道与行业题材是当时的常见品类。
+
+1870 年代的口岸城市里，这类照片往往兼有记录与销售两种用途，是华南影像业兴起阶段的直接产物。
+
+该馆同批入藏多张 1870 年代的中国照片，可互为参照。
+
+看这张照片先找街面上的招牌、幌子与行人衣着，再留意建筑样式——华人摄影师镜头下的同城街景，是当时城市生活最直接的图像证据。

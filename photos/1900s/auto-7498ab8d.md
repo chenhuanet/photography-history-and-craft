@@ -18,8 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 欧洲
 china: false
-creator: 'Cohen, Jean-Louis and Monique Eleb. Casablanca: Colonial Myths and Architectural
-  Ventures. ISBN 1-58093-087-5 . (Monacel'
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -76,8 +75,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 52797b198e1a411418f68788c7e3d0cca49471a389cdbab90dcc5642d93e0251
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：摩洛哥卡萨布兰卡（Casablanca）的葡萄牙式监狱遗迹，作者不详，图像经维基共享资源开放，公有领域。源站著录注明其出处为 Cohen 与 Eleb 合著的《卡萨布兰卡：殖民神话与建筑事业》（Casablanca: Colonial Myths and Architectural Ventures）。
+  
+  卡萨布兰卡在十九世纪末只是大西洋岸的一个小港口，1755 年里斯本地震后，葡萄牙人曾在此占据并留下据点，「葡萄牙监狱」即指这段早期殖民痕迹的遗存。约 1900 年时这些遗迹已属残状，照片记录的是一座城市在成为法属保护地大都会之前，海岸上更早期的层累。
+  
+  这类影像的价值在建筑史与殖民史研究：城市的面貌不是凭空出现的，这张照片恰好拍在层累的中间环节。公有领域意味着可自由引用。
+  
+  看这张照片先看残存墙体的砌法与残损程度，再想「殖民神话」这个书名——遗迹既是被记录的对象，也是城市叙事的一部分。
 ---
 
 ![Remains of the Portuguese prison c. 19](https://20century.chenhua.net/photos/1900s/auto-7498ab8d-52797b19.jpg)
 
-1900，欧洲。Cohen, Jean-Louis and Monique Eleb. Casablanca: Colonial Myths and Architectural Ventures. ISBN 1-58093-087-5 . (Monacel；来源：维基共享资源，馆藏编号 File:Remains of the Portuguese prison c. 1900.jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：摩洛哥卡萨布兰卡（Casablanca）的葡萄牙式监狱遗迹，作者不详，图像经维基共享资源开放，公有领域。源站著录注明其出处为 Cohen 与 Eleb 合著的《卡萨布兰卡：殖民神话与建筑事业》（Casablanca: Colonial Myths and Architectural Ventures）。
+
+卡萨布兰卡在十九世纪末只是大西洋岸的一个小港口，1755 年里斯本地震后，葡萄牙人曾在此占据并留下据点，「葡萄牙监狱」即指这段早期殖民痕迹的遗存。约 1900 年时这些遗迹已属残状，照片记录的是一座城市在成为法属保护地大都会之前，海岸上更早期的层累。
+
+这类影像的价值在建筑史与殖民史研究：城市的面貌不是凭空出现的，这张照片恰好拍在层累的中间环节。公有领域意味着可自由引用。
+
+看这张照片先看残存墙体的砌法与残损程度，再想「殖民神话」这个书名——遗迹既是被记录的对象，也是城市叙事的一部分。

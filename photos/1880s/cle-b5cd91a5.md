@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 跨地域
 china: false
-creator: Peter Henry Emerson (British, 1856–1936)
+creator: Peter Henry Emerson
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9fd8d999a1e3ac3462a34d2dc887298e4b92fb3a0b63d372a881c6e2eaaccc88
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1886 年的照片「Rowing Home the Schoof-Stuff」：把收割的草料划船运回的场景。记录署名 Peter Henry Emerson（1856–1936），英裔美国摄影家、「自然主义摄影」运动的倡导者；现藏克利夫兰艺术博物馆（编号 1983.206），CC0 开放。
+  
+  1880 年代中期的 Emerson 在英国诺里奇一带的沼泽地拍摄农民劳作——运草、撑船、收割——以摄影实践他的「自然主义」主张：照片应如画家的素描一样忠实于所见，劳动的日常值得被镜头郑重记录；草料是沼泽地带的收割产物，划船运输是当地的日常，也是即将消失的旧生产方式。草料是沼泽地带的收割产物，划船运输是当地的日常，也是即将消失的旧生产方式。看这张照片先看水平线与人物劳作的位置：Emerson 的劳作影像把日常动作拍成构图，劳动在镜头下第一次有了「如画」的尊严——劳动者成了画面的主角。
 ---
 
 ![Rowing Home the Schoof-Stuff](https://19century.chenhua.net/photos/1880s/cle-b5cd91a5-9fd8d999.jpg)
 
-1886，跨地域。Peter Henry Emerson (British, 1856–1936)；来源：克利夫兰艺术博物馆，馆藏编号 1983.206。这是一张摄影影像。
+一张 1886 年的照片「Rowing Home the Schoof-Stuff」：把收割的草料划船运回的场景。记录署名 Peter Henry Emerson（1856–1936），英裔美国摄影家、「自然主义摄影」运动的倡导者；现藏克利夫兰艺术博物馆（编号 1983.206），CC0 开放。
+
+1880 年代中期的 Emerson 在英国诺里奇一带的沼泽地拍摄农民劳作——运草、撑船、收割——以摄影实践他的「自然主义」主张：照片应如画家的素描一样忠实于所见，劳动的日常值得被镜头郑重记录；草料是沼泽地带的收割产物，划船运输是当地的日常，也是即将消失的旧生产方式。草料是沼泽地带的收割产物，划船运输是当地的日常，也是即将消失的旧生产方式。看这张照片先看水平线与人物劳作的位置：Emerson 的劳作影像把日常动作拍成构图，劳动在镜头下第一次有了「如画」的尊严——劳动者成了画面的主角。

@@ -18,7 +18,7 @@ medium: 航天影像
 period: 1940s
 place: 北美
 china: false
-creator: Department of State. Agency for International Development. 1961-10/1/1979
+creator: U.S. Department of State
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -78,8 +78,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a574e39f07a7e246600a4bd7e60d68d5c32dffba993e4b3a9b3b50c771496d37
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1948 年的纪实照片：美国农民访问马歇尔计划国家，美国与欧洲的农业交流场景。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
+  
+  马歇尔计划不仅输出物资，也输出经验：美国组织欧洲农业者访美、美国农民赴欧交流，把美国的农业机械化管理与欧洲的复苏需求对接。这类访问活动是经济外交的一部分——农民既是生产者，也是外交信使。这批照片出自国务院公共影像档案，记录的是援助计划里「人与人的交流」层面。
+  
+  看这张照片先看交流场景：美国农民与欧洲同行在田间或农场会面——一场经济计划，也需要面对面的示范——机器可以运，经验要人带，面对面的示范胜过千言。
 ---
 
 ![U. S. Farmers in Europe) - (American F](https://20century.chenhua.net/photos/1940s/auto-91c1dd15-a574e39f.jpg)
 
-1948，北美。Department of State. Agency for International Development. 1961-10/1/1979；来源：维基共享资源，馆藏编号 File:U. S. Farmers in Europe) - (American Farmers Visit Marshall Plan Countries - DPLA - f0fa78457e1dd580df0a08be0addd5cd.jpg。这是一张航天影像。
+一张 1948 年的纪实照片：美国农民访问马歇尔计划国家，美国与欧洲的农业交流场景。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
+
+马歇尔计划不仅输出物资，也输出经验：美国组织欧洲农业者访美、美国农民赴欧交流，把美国的农业机械化管理与欧洲的复苏需求对接。这类访问活动是经济外交的一部分——农民既是生产者，也是外交信使。这批照片出自国务院公共影像档案，记录的是援助计划里「人与人的交流」层面。
+
+看这张照片先看交流场景：美国农民与欧洲同行在田间或农场会面——一场经济计划，也需要面对面的示范——机器可以运，经验要人带，面对面的示范胜过千言。

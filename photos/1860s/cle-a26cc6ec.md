@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 29345e531e79bfe0130c91a9f01baf81955c9c5de65e6afaf590b078eeed7716
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1863 至 1870 年间的山景照片：西姆拉，从 Jakko 山望西（From Mount Jakko, Looking West）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.1，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是从西姆拉东侧的 Jakko 山向西望去的山峦景观：山脊的走向与远处的谷地构成构图。Jakko 山是西姆拉的近郊高点，登高望西正是山站旅行的经典项目。就年代推断，这张多为蛋白印相。
+  
+  1860 年代西姆拉周边的高地既是军事与行政要点，也是避暑者的散步场所；伯恩的登高取景让山站与荒野在同一张照片里并存。CC0 许可下，这张照片可自由使用。
+  
+  看这张照片先找山脊的走向：哪一道是 Jakko、哪一道在更远处；再看西侧地平线——望西的画面里，远方往往连着平原的边界，那是山站看世界的方向。
 ---
 
 ![Shimla. From Mount Jakko, Looking West](https://19century.chenhua.net/photos/1860s/cle-a26cc6ec-29345e53.jpg)
 
-1863–70，南亚。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.1。这是一张摄影影像。
+一帧摄于 1863 至 1870 年间的山景照片：西姆拉，从 Jakko 山望西（From Mount Jakko, Looking West）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.1，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是从西姆拉东侧的 Jakko 山向西望去的山峦景观：山脊的走向与远处的谷地构成构图。Jakko 山是西姆拉的近郊高点，登高望西正是山站旅行的经典项目。就年代推断，这张多为蛋白印相。
+
+1860 年代西姆拉周边的高地既是军事与行政要点，也是避暑者的散步场所；伯恩的登高取景让山站与荒野在同一张照片里并存。CC0 许可下，这张照片可自由使用。
+
+看这张照片先找山脊的走向：哪一道是 Jakko、哪一道在更远处；再看西侧地平线——望西的画面里，远方往往连着平原的边界，那是山站看世界的方向。

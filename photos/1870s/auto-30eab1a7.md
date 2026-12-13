@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Menam-rivier_in_Bangkok_met_ge
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -83,8 +83,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 8d9629af1841ad96e7b9232f2c7c50a96c0518cb3a0c1db09812f18c7f52972e
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1870 年的东南亚纪实照片：从皇家船坞（Royal Dock Yard）眺望曼谷的湄南河（Menam River），画面中有沿岸建筑与船只。记录出自荷兰国家博物馆（编号 RP-F-F01197-X），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert 新加坡，以 CC0 开放。
+  
+  源站著录写明：照片正面有 G.R. Lambert 新加坡压印，属一册 50 帧的东南亚旅行相册；画面为湄南河景，视角自皇家船坞出发，河岸有建筑与船只。1870 年代的曼谷是湄南河三角洲的商业中心，河道是城市的动脉：船、码头与沿河仓库构成水都的日常。这类照片多由旅行摄影师拍摄并收入相册，是海峡殖民地与暹罗贸易往来的图像见证。
+  
+  看这张照片先找河岸的层次：船、码头与建筑的排列；再看船坞位置——照片的视角即权力视角，从船坞望出去，看到的是贸易与军事的复合空间。
 ---
 
 ![Menam-rivier in Bangkok met gebouwen e](https://19century.chenhua.net/photos/1870s/auto-30eab1a7-8d9629af.jpg)
 
-1870，东南亚。Rijksmuseum；来源：维基共享资源，馆藏编号 File:Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard Menam River from the Royal Dock Yard, B(..)ok (titel op object), RP-F-F01197-X.jpg。这是一张摄影影像。
+一张 1870 年的东南亚纪实照片：从皇家船坞（Royal Dock Yard）眺望曼谷的湄南河（Menam River），画面中有沿岸建筑与船只。记录出自荷兰国家博物馆（编号 RP-F-F01197-X），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert 新加坡，以 CC0 开放。
+
+源站著录写明：照片正面有 G.R. Lambert 新加坡压印，属一册 50 帧的东南亚旅行相册；画面为湄南河景，视角自皇家船坞出发，河岸有建筑与船只。1870 年代的曼谷是湄南河三角洲的商业中心，河道是城市的动脉：船、码头与沿河仓库构成水都的日常。这类照片多由旅行摄影师拍摄并收入相册，是海峡殖民地与暹罗贸易往来的图像见证。
+
+看这张照片先找河岸的层次：船、码头与建筑的排列；再看船坞位置——照片的视角即权力视角，从船坞望出去，看到的是贸易与军事的复合空间。

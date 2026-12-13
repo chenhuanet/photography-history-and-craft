@@ -71,8 +71,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 206c5864ac936977e8d0763c429c15596b6a503d2d9de9737af66bc0531d11cb
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 至 1927 年的明信片：澳大利亚新南威尔士州利思戈（Lithgow）的砖厂（Brickworks），编号 SLNSW 796562，记录署名 Broadhurst, William Henry（1855–1927，悉尼 Broadhurst 明信片出版公司），现藏新南威尔士州立图书馆，公有领域。源站著录给出该馆的 item、album 与 collection 三个检索链接。
+  
+  利思戈是新南威尔士中西部的工业城镇，因煤与黏土资源在 19 世纪后期兴起：铁路、砖厂与陶瓷厂是它的工业底色，砖窑为悉尼与蓝山的建筑业供砖。砖厂影像属于世纪之交澳大利亚「工业景观」照片的常见类型——窑炉、砖堆、独轮车与铁路侧线构成画面的主角，是「工业小镇」形象的自我展示。Broadhurst 明信片公司以本地风景与乡镇街景见长。照片经维基共享资源开放，公有领域。
+  
+  看这张明信片先找砖窑与砖堆的布局：一座砖厂的空间，就是它的产量与运输路线的平面图。
 ---
 
 ![SLNSW 796562 Brickworks Lithgow](https://20century.chenhua.net/photos/1900s/auto-62c4a4ce-206c5864.jpg)
 
-1900，跨地域。Broadhurst, William Henry, 1855-1927；来源：维基共享资源，馆藏编号 File:SLNSW 796562 Brickworks Lithgow.jpg。这是一张明信片。
+一张约 1900 至 1927 年的明信片：澳大利亚新南威尔士州利思戈（Lithgow）的砖厂（Brickworks），编号 SLNSW 796562，记录署名 Broadhurst, William Henry（1855–1927，悉尼 Broadhurst 明信片出版公司），现藏新南威尔士州立图书馆，公有领域。源站著录给出该馆的 item、album 与 collection 三个检索链接。
+
+利思戈是新南威尔士中西部的工业城镇，因煤与黏土资源在 19 世纪后期兴起：铁路、砖厂与陶瓷厂是它的工业底色，砖窑为悉尼与蓝山的建筑业供砖。砖厂影像属于世纪之交澳大利亚「工业景观」照片的常见类型——窑炉、砖堆、独轮车与铁路侧线构成画面的主角，是「工业小镇」形象的自我展示。Broadhurst 明信片公司以本地风景与乡镇街景见长。照片经维基共享资源开放，公有领域。
+
+看这张明信片先找砖窑与砖堆的布局：一座砖厂的空间，就是它的产量与运输路线的平面图。

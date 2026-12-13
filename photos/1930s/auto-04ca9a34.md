@@ -72,8 +72,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 015912730789fbfa2a60aac155445e8176b6a1584a759a4a9010893e2b3bdf0f
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1930 年代东京银座的纪实照片：身着「モガ」（moga，modan gāru，摩登女郎）装束的女性。摄影出自 Kineo Kuwabara（桑原金男），影像收入《The Guardian》2019 年「Lost Metropolis: 1930s Tokyo Street Life」图集。记录经维基共享资源开放，公有领域。
+  
+  画面以摩登女郎为主体：西式时装、发式与妆容构成场景；银座是当时东京的西洋化消费中心，moga 风格是这座城市现代性的可见标志，照片因此是都市史的图像标本。
+  
+  约 1930 年代的东京，银座是「现代性」的橱窗：咖啡、百货与摩登女郎构成都市想象的核心；moga（modan gāru）是当时对都市职业女性的称呼，其装束是日式与西式混搭的产物。桑原金男的街景摄影记录了这一时期东京的都市生活。
+  
+  看这张照片先看 moga 的装束细节——帽子、大衣与发型如何把西方时尚本地化；一张街拍里的时尚，是城市开放的证据，也是性别史的材料。
 ---
 
 ![Moga women in Ginza, Tokyo, circa 1930](https://20century.chenhua.net/photos/1930s/auto-04ca9a34-01591273.jpg)
 
-1930，东亚。Kineo Kuwabara；来源：维基共享资源，馆藏编号 File:Moga women in Ginza, Tokyo, circa 1930s.jpg。这是一张摄影影像。
+一张约 1930 年代东京银座的纪实照片：身着「モガ」（moga，modan gāru，摩登女郎）装束的女性。摄影出自 Kineo Kuwabara（桑原金男），影像收入《The Guardian》2019 年「Lost Metropolis: 1930s Tokyo Street Life」图集。记录经维基共享资源开放，公有领域。
+
+画面以摩登女郎为主体：西式时装、发式与妆容构成场景；银座是当时东京的西洋化消费中心，moga 风格是这座城市现代性的可见标志，照片因此是都市史的图像标本。
+
+约 1930 年代的东京，银座是「现代性」的橱窗：咖啡、百货与摩登女郎构成都市想象的核心；moga（modan gāru）是当时对都市职业女性的称呼，其装束是日式与西式混搭的产物。桑原金男的街景摄影记录了这一时期东京的都市生活。
+
+看这张照片先看 moga 的装束细节——帽子、大衣与发型如何把西方时尚本地化；一张街拍里的时尚，是城市开放的证据，也是性别史的材料。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Louis-Théophile Marie Rousselet (French, 1845–1929)
+creator: Louis-Théophile Marie Rousselet
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 06693677ab2f1c066a95d228789bc60269d989e22ebc0d7c54a9a652d0304f1f
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影影像：德里普里特维·拉杰（Pirthi Raj）的柱廊。记录署名法国摄影家 Louis-Théophile Marie Rousselet（1845–1929），现藏克利夫兰艺术博物馆（编号 2022.58.18），以 CC0 开放。
+  
+  源站著录只给出题名，画面细节待核。德里是莫卧儿帝国的旧都，普里特维·拉杰的柱廊属于德里的伊斯兰建筑遗存——柱廊是这类建筑最常见的元素：一排柱子撑起拱券，既是结构也是立面节奏。1860 年代的摄影师把德里的古迹当作「东方帝国遗迹」来拍，这类影像多收入旅行图集，供欧洲读者想象一座曾经的首都；照片里的柱廊，是帝国留下的少数「还能看见」的部分。
+  
+  看这张照片先数柱子：柱距、柱头形制与拱的叠涩方式，是读一座建筑年代与风格的基本功；再看光影——柱廊的纵深靠明暗拉开，这是照片比图纸更能保存的部分。
 ---
 
 ![Colonnades of Pirthi Raj, Delhi](https://19century.chenhua.net/photos/1860s/cle-de35a345-06693677.jpg)
 
-1865–68, published 1869–70，南亚。Louis-Théophile Marie Rousselet (French, 1845–1929)；来源：克利夫兰艺术博物馆，馆藏编号 2022.58.18。这是一张摄影影像。
+一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影影像：德里普里特维·拉杰（Pirthi Raj）的柱廊。记录署名法国摄影家 Louis-Théophile Marie Rousselet（1845–1929），现藏克利夫兰艺术博物馆（编号 2022.58.18），以 CC0 开放。
+
+源站著录只给出题名，画面细节待核。德里是莫卧儿帝国的旧都，普里特维·拉杰的柱廊属于德里的伊斯兰建筑遗存——柱廊是这类建筑最常见的元素：一排柱子撑起拱券，既是结构也是立面节奏。1860 年代的摄影师把德里的古迹当作「东方帝国遗迹」来拍，这类影像多收入旅行图集，供欧洲读者想象一座曾经的首都；照片里的柱廊，是帝国留下的少数「还能看见」的部分。
+
+看这张照片先数柱子：柱距、柱头形制与拱的叠涩方式，是读一座建筑年代与风格的基本功；再看光影——柱廊的纵深靠明暗拉开，这是照片比图纸更能保存的部分。

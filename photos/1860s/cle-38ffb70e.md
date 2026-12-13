@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 北美
 china: false
-creator: Carleton E. Watkins (American, 1829–1916)
+creator: Carleton E. Watkins
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 0c2d6e79fab189e4338af900fbab67f543d8d7fbd617b270c1aed4855d84f793
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1865–66 年的照片：《约塞米蒂：新娘面纱瀑布》（Bridal Veil）。记录署名美国摄影师卡尔顿·E·沃特金斯（Carleton E. Watkins，1829–1916），藏克利夫兰艺术博物馆（编号 1992.12），CC0 开放。源站未附著录描述，画面以题名为准。
+  
+  沃特金斯是约塞米蒂摄影的先驱：1861 年他即携大幅湿版玻璃底片进入谷地，此后十余年反复拍摄，其作品促成 1864 年约塞米蒂谷移交联邦保护；新娘面纱瀑布（Bridal Veil Fall）是埃尔卡皮坦山侧的细瀑，与「下约塞米蒂瀑布」同框取景是经典机位。1865–66 年属他的创作盛期。
+  
+  看这张照片先找水线与岩壁的对比：细瀑如纱、巨岩如壁，沃特金斯的画面把「柔」与「硬」并置——他的瀑布照片既是风景，也是 1860 年代美国山水观的自我画像。
 ---
 
 ![Bridal Veil, Yosemite](https://19century.chenhua.net/photos/1860s/cle-38ffb70e-0c2d6e79.jpg)
 
-1865–66，北美。Carleton E. Watkins (American, 1829–1916)；来源：克利夫兰艺术博物馆，馆藏编号 1992.12。这是一张摄影影像。
+一张 1865–66 年的照片：《约塞米蒂：新娘面纱瀑布》（Bridal Veil）。记录署名美国摄影师卡尔顿·E·沃特金斯（Carleton E. Watkins，1829–1916），藏克利夫兰艺术博物馆（编号 1992.12），CC0 开放。源站未附著录描述，画面以题名为准。
+
+沃特金斯是约塞米蒂摄影的先驱：1861 年他即携大幅湿版玻璃底片进入谷地，此后十余年反复拍摄，其作品促成 1864 年约塞米蒂谷移交联邦保护；新娘面纱瀑布（Bridal Veil Fall）是埃尔卡皮坦山侧的细瀑，与「下约塞米蒂瀑布」同框取景是经典机位。1865–66 年属他的创作盛期。
+
+看这张照片先找水线与岩壁的对比：细瀑如纱、巨岩如壁，沃特金斯的画面把「柔」与「硬」并置——他的瀑布照片既是风景，也是 1860 年代美国山水观的自我画像。

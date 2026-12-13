@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/9/9d/Brooklyn_Museum_2000.38.5_Storage_Box_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/9d/Brooklyn_Museum_2000.38.5_Storage_Box_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张布鲁克林博物馆藏品收纳盒的彩色照片：盒具断代为 19 世纪（记录作约 1850 年），盒上写着馆藏编号 2000.38.5，照片署名作者不详，来源维基共享资源，授权 CC BY 3.0。收纳盒是藏品的「住所」：博物馆藏品大多入库而非陈列，编号写在盒外，就是物件在馆藏体系里的身份——调阅、借展、清点都靠编号而非记忆，盒与号一一对应，错不得也乱不得。档案保存是三件事：环境、容器、编号——恒温恒湿的库房解决环境，无酸盒与聚酯套解决容器，可检索的编号体系解决秩序，三者缺一都会让载体慢慢坏掉。这种编号纪律值得私人收藏直接照抄：给每张照片编号、登记，收藏才真正成为收藏——没有编号的收藏只是堆放。
+  
+  这张照片先找盒上的编号：一串数字就是整个馆藏体系的入口，也是一件物品从「东西」变成「藏品」的标志。
 ---
 
 
 ![博物馆的收藏盒](https://upload.wikimedia.org/wikipedia/commons/9/9d/Brooklyn_Museum_2000.38.5_Storage_Box_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张布鲁克林博物馆藏品收纳盒的彩色照片：盒具断代为 19 世纪（记录作约 1850 年），盒上写着馆藏编号 2000.38.5，照片署名作者不详，来源维基共享资源，授权 CC BY 3.0。收纳盒是藏品的「住所」：博物馆藏品大多入库而非陈列，编号写在盒外，就是物件在馆藏体系里的身份——调阅、借展、清点都靠编号而非记忆，盒与号一一对应，错不得也乱不得。档案保存是三件事：环境、容器、编号——恒温恒湿的库房解决环境，无酸盒与聚酯套解决容器，可检索的编号体系解决秩序，三者缺一都会让载体慢慢坏掉。这种编号纪律值得私人收藏直接照抄：给每张照片编号、登记，收藏才真正成为收藏——没有编号的收藏只是堆放。
 
-1850，北美。Unknown author Unknown author；来源：维基共享资源，馆藏编号 File:Brooklyn Museum 2000.38.5 Storage Box (2).jpg。布鲁克林博物馆的藏品收纳盒：馆藏编号写在盒上——机构保存的编号纪律值得私人照抄。
-
-档案保存练习：布鲁克林博物馆的藏品收纳盒，馆藏编号写在盒上——机构保存的编号纪律值得私人照抄。档案保存是三件事：环境、容器、编号。
+这张照片先找盒上的编号：一串数字就是整个馆藏体系的入口，也是一件物品从「东西」变成「藏品」的标志。

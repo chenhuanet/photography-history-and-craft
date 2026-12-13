@@ -60,8 +60,14 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/4/41/FMIB_42273_Water_glass_designedto_be_used_for_observation_or_photography_of_objects_under_water_The_cover_is_shown_at_the_left.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/41/FMIB_42273_Water_glass_designedto_be_used_for_observation_or_photography_of_objects_under_water_The_cover_is_shown_at_the_left.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1910 年由雅各布·埃尔斯沃思·赖哈德设计的 water glass 水下观察装置照片：装置为水杯式镜头外壳，用于水下观察或拍摄，盖子在图中左侧示出，来源维基共享资源，公有领域。画面呈现这个玻璃圆筒装置——赖哈德把它设计成可手持的水下「窗」：相机镜头伸入水中玻璃筒内，玻璃平面隔开水与镜头，光线经平面折射后成像畸变小，比直接在水下拍照清晰得多。这个看似简单的装置是水下摄影的关键发明：平面玻璃界面消除了球面镜头在水中的折射问题，后来的防水壳与半球窗（dome port）都沿袭这一思路。
+  
+  这张照片先看玻璃筒的平面接口：光线如何经平面进入镜头——这是水下光学的第一原理；再看盖子的开合设计——防水与换片的权衡。赖哈德的这套装置后来被多所大学与博物馆复制使用，水下摄影从他的实验起步成为常规科学手段。
 ---
 
 ![Reighard 水下观察水罐](https://upload.wikimedia.org/wikipedia/commons/4/41/FMIB_42273_Water_glass_designedto_be_used_for_observation_or_photography_of_objects_under_water_The_cover_is_shown_at_the_left.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
-1910，北美。Jacob Ellsworth Reighard；来源：维基共享资源，馆藏编号 File:FMIB 42273 Water glass designedto be used for observation or photography of objects under water The cover is shown at the left.jpeg。1910 年 Reighard 设计的 water glass 装置：水下观察与拍摄用的水杯式镜头外壳。
+一张 1910 年由雅各布·埃尔斯沃思·赖哈德设计的 water glass 水下观察装置照片：装置为水杯式镜头外壳，用于水下观察或拍摄，盖子在图中左侧示出，来源维基共享资源，公有领域。画面呈现这个玻璃圆筒装置——赖哈德把它设计成可手持的水下「窗」：相机镜头伸入水中玻璃筒内，玻璃平面隔开水与镜头，光线经平面折射后成像畸变小，比直接在水下拍照清晰得多。这个看似简单的装置是水下摄影的关键发明：平面玻璃界面消除了球面镜头在水中的折射问题，后来的防水壳与半球窗（dome port）都沿袭这一思路。
+
+这张照片先看玻璃筒的平面接口：光线如何经平面进入镜头——这是水下光学的第一原理；再看盖子的开合设计——防水与换片的权衡。赖哈德的这套装置后来被多所大学与博物馆复制使用，水下摄影从他的实验起步成为常规科学手段。

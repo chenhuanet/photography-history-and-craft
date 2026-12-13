@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 跨地域
 china: false
-creator: Item is held by John Oxley Library, State Library of Queensland.
+creator: State Library of Queensland
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -74,8 +74,14 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 206616f18bc094b735ea359b7c751da03ed934e814fdac238cf26d19835a5a89
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：昆士兰州温顿地区医院（Winton District Hospital）。记录出自澳大利亚昆士兰州立图书馆 John Oxley 图书馆，经维基共享资源开放，公有领域，编号 StateLibQld 1 97292。
+  
+  源站著录交代了沿革：温顿医院最初建于 1880 年，旧建筑逐步被现在的楼体取代，东侧的隔离病房现已不存。偏远地区医院是殖民时期公共医疗的末梢：内陆小镇的医疗设施往往由社区与地方政府共同维持。看这张照片先找建筑形制与周边环境——医院的孤立与自足；再想「隔离病房」的去向，那是医疗史与建筑史的双重线索。温顿是昆士兰内陆的牧业小镇，地区医院始建于 1880 年代，是内陆公共医疗网络的节点。这类医院影像记录了偏远社区如何自建医疗设施，也记录了建筑本身的增建史。地区医院的增建史是内陆公共医疗的缩影：从最初的小屋到分区病房，每一次扩建都对应着人口与需求的增长。这张照片里的旧楼与新楼并存，正好记录了这种生长。
 ---
 
 ![StateLibQld 1 97292 Winton District Ho](https://20century.chenhua.net/photos/1900s/auto-b54fe954-206616f1.jpg)
 
-1900，跨地域。Item is held by John Oxley Library, State Library of Queensland.；来源：维基共享资源，馆藏编号 File:StateLibQld 1 97292 Winton District Hospital, ca. 1900.jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：昆士兰州温顿地区医院（Winton District Hospital）。记录出自澳大利亚昆士兰州立图书馆 John Oxley 图书馆，经维基共享资源开放，公有领域，编号 StateLibQld 1 97292。
+
+源站著录交代了沿革：温顿医院最初建于 1880 年，旧建筑逐步被现在的楼体取代，东侧的隔离病房现已不存。偏远地区医院是殖民时期公共医疗的末梢：内陆小镇的医疗设施往往由社区与地方政府共同维持。看这张照片先找建筑形制与周边环境——医院的孤立与自足；再想「隔离病房」的去向，那是医疗史与建筑史的双重线索。温顿是昆士兰内陆的牧业小镇，地区医院始建于 1880 年代，是内陆公共医疗网络的节点。这类医院影像记录了偏远社区如何自建医疗设施，也记录了建筑本身的增建史。地区医院的增建史是内陆公共医疗的缩影：从最初的小屋到分区病房，每一次扩建都对应着人口与需求的增长。这张照片里的旧楼与新楼并存，正好记录了这种生长。

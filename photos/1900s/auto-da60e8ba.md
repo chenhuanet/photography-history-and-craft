@@ -16,7 +16,7 @@ medium: 印刷品
 period: 1900s
 place: 中南美
 china: false
-creator: Miscellaneous Items in High Demand, PPOC, Library of Congress
+creator: Library of Congress
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -72,8 +72,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 28c117c0266ca69df73a252231d26063ca44def43ecfb4847c63e760ce765c62
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的彩色立体照片印刷品：巴拿马科隆（Colon）的街头小贩。记录署名美国国会图书馆，来源维基共享资源，公有领域；源站著录注明这是一张立体卡上的机械制版印刷品，采用半色调彩色立体照相工艺。
+  
+  半色调彩色立体照是世纪之交彩色影像商业化的早期形态：先以立体摄影拍摄，再经机械制版与套色印刷，把彩色影像复制到成千上万张卡片上。立体卡配合立体镜观看，是当时家庭「环游世界」的主流方式。科隆是巴拿马运河区的关键港口城市，运河工程（1904 年开工）正让这座城市成为热带地区最大的国际都会之一；街头小贩是港口城市日常生活的标准画面。看这张印刷品先找色彩：半色调工艺的颜色由网点组成，近看是细密的色点。
+  
+  这张卡片公有领域开放，是记录运河时代科隆街头生活的彩色影像。
+  
+  看这张印刷品先找小贩的货摊与人物：街头经济的最小单元；再看色彩层次——半色调的色点让彩色立体照有了绘画般的质感。
 ---
 
 ![Street vendor, Colon, Panama LCCN20026](https://20century.chenhua.net/photos/1900s/auto-da60e8ba-28c117c0.jpg)
 
-1900，中南美。Miscellaneous Items in High Demand, PPOC, Library of Congress；来源：维基共享资源，馆藏编号 File:Street vendor, Colon, Panama LCCN2002697902.jpg。这是一幅印刷品。
+一张约 1900 年的彩色立体照片印刷品：巴拿马科隆（Colon）的街头小贩。记录署名美国国会图书馆，来源维基共享资源，公有领域；源站著录注明这是一张立体卡上的机械制版印刷品，采用半色调彩色立体照相工艺。
+
+半色调彩色立体照是世纪之交彩色影像商业化的早期形态：先以立体摄影拍摄，再经机械制版与套色印刷，把彩色影像复制到成千上万张卡片上。立体卡配合立体镜观看，是当时家庭「环游世界」的主流方式。科隆是巴拿马运河区的关键港口城市，运河工程（1904 年开工）正让这座城市成为热带地区最大的国际都会之一；街头小贩是港口城市日常生活的标准画面。看这张印刷品先找色彩：半色调工艺的颜色由网点组成，近看是细密的色点。
+
+这张卡片公有领域开放，是记录运河时代科隆街头生活的彩色影像。
+
+看这张印刷品先找小贩的货摊与人物：街头经济的最小单元；再看色彩层次——半色调的色点让彩色立体照有了绘画般的质感。

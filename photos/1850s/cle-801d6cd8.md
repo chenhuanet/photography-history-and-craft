@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 跨地域
 china: false
-creator: Col. Thomas Biggs (British, 1822–1905)
+creator: Col. Thomas Biggs
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 8faf5f5ed46779bcaffb8c2479aadb9c6f78eb3dc19dc2bff4088f07a2d67f35
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1857 年的照片：题名「本顺克里的水塘与寺庙」（Tank and Temples at Bunshunkuree），画面主体是印度德干地区的水塘与印度教寺庙群。记录署名 Thomas Biggs 上校（Col. Thomas Biggs，1822–1905），英国军官兼摄影师，现藏克利夫兰艺术博物馆，编号 1992.221，CC0 开放。
+  
+  Biggs 是 19 世纪印度摄影的先驱之一：他在孟博来（Madras）管辖区服役期间持续拍摄，留下南亚早期最系统的影像记录之一，题材涵盖寺庙、水利与市井。「水塘」（tank）是德干高原的命脉——雨季储水、旱季灌溉，人工蓄水池与寺庙常常构成同一套景观秩序：精神生活围绕水源展开。军官摄影师的镜头自带档案性格：先记录地理，再记录信仰。
+  
+  看这张照片先分层：水面、庙宇轮廓、远景天际线——水塘的倒影与岸上的石雕如何在同一帧里互相印证，是这类影像最好的看点。Biggs 的相机也是身份的一部分：上校的行装里带着暗房，行军与拍摄同行。
 ---
 
 ![Tank and Temples at Bunshunkuree](https://19century.chenhua.net/photos/1850s/cle-801d6cd8-8faf5f5e.jpg)
 
-c. 1857，跨地域。Col. Thomas Biggs (British, 1822–1905)；来源：克利夫兰艺术博物馆，馆藏编号 1992.221。这是一张摄影影像。
+一张约 1857 年的照片：题名「本顺克里的水塘与寺庙」（Tank and Temples at Bunshunkuree），画面主体是印度德干地区的水塘与印度教寺庙群。记录署名 Thomas Biggs 上校（Col. Thomas Biggs，1822–1905），英国军官兼摄影师，现藏克利夫兰艺术博物馆，编号 1992.221，CC0 开放。
+
+Biggs 是 19 世纪印度摄影的先驱之一：他在孟博来（Madras）管辖区服役期间持续拍摄，留下南亚早期最系统的影像记录之一，题材涵盖寺庙、水利与市井。「水塘」（tank）是德干高原的命脉——雨季储水、旱季灌溉，人工蓄水池与寺庙常常构成同一套景观秩序：精神生活围绕水源展开。军官摄影师的镜头自带档案性格：先记录地理，再记录信仰。
+
+看这张照片先分层：水面、庙宇轮廓、远景天际线——水塘的倒影与岸上的石雕如何在同一帧里互相印证，是这类影像最好的看点。Biggs 的相机也是身份的一部分：上校的行装里带着暗房，行军与拍摄同行。

@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1910s
 place: 极地
 china: false
-creator: Bowers, H. R. (Henry Robertson), 1883-1912
+creator: Bowers, H. R. , 1883-1912
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +77,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a1b55fe23194bd10619c4af682b285f6e6a059faf5b3bfa37e689d638af2fb60
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1911 至 1912 年的照片：Scott 船长的南极点队伍，自左至右为 Oates、Bowers、Scott、Wilson 医生与 Evans。记录关联 H. R. Bowers（1883–1912）与 Herbert Ponting 的南极影像出版，刊于 Ponting《The Great White South》第 280 页，经维基共享资源开放，公有领域。
+  
+  Scott 探险队 1912 年 1 月抵达南极点，发现阿蒙森旗帜后返程，全员在补给耗尽中遇难；这批由 Bowers、Ponting 等人拍摄的影像随著作出版，成为公众认识这次探险的主要视觉来源。照片中五人并立的姿态，是探险影像中最著名的集体构图之一：它被反复刊行，成为那次未竟之旅的官方形象。
+  
+  来源为维基共享资源，公有领域。看这张照片先注意五人的站位与风雪中的衣着：毛皮与护目镜的包裹方式说明了极地的严酷，而旗帜与标语的缺席让画面显得克制——这是一张关于『人』而非『风景』的照片；注意每个人的面部，五张脸之后是五种不同的死亡方式。
 ---
 
 ![Captain Robert F. Scott's party "at th](https://20century.chenhua.net/photos/1910s/auto-9db41e2d-a1b55fe2.jpg)
 
-1911，极地。Bowers, H. R. (Henry Robertson), 1883-1912；来源：维基共享资源，馆藏编号 File:Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46).jpg。这是一张摄影影像。
+一张约 1911 至 1912 年的照片：Scott 船长的南极点队伍，自左至右为 Oates、Bowers、Scott、Wilson 医生与 Evans。记录关联 H. R. Bowers（1883–1912）与 Herbert Ponting 的南极影像出版，刊于 Ponting《The Great White South》第 280 页，经维基共享资源开放，公有领域。
+
+Scott 探险队 1912 年 1 月抵达南极点，发现阿蒙森旗帜后返程，全员在补给耗尽中遇难；这批由 Bowers、Ponting 等人拍摄的影像随著作出版，成为公众认识这次探险的主要视觉来源。照片中五人并立的姿态，是探险影像中最著名的集体构图之一：它被反复刊行，成为那次未竟之旅的官方形象。
+
+来源为维基共享资源，公有领域。看这张照片先注意五人的站位与风雪中的衣着：毛皮与护目镜的包裹方式说明了极地的严酷，而旗帜与标语的缺席让画面显得克制——这是一张关于『人』而非『风景』的照片；注意每个人的面部，五张脸之后是五种不同的死亡方式。

@@ -73,8 +73,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 8832a082b4383c6b92ab912fd90aabcf104087c1262938437d4b993b60cef4e5
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：从布鲁克林方向望去的威廉斯堡大桥（Williamsburg Bridge），出自底特律出版公司摄影收藏（Detroit Publishing Company Photograph Collection），美国国会图书馆藏，数字编号 det.4a09796，经维基共享资源开放，公有领域。源站著录说明：这是东河上的新桥（New East River bridge）。
+  
+  威廉斯堡大桥于 1903 年通车，是连接曼哈顿下城与布鲁克林威廉斯堡区的悬索桥，通车时为世界最大的悬索桥之一。照片拍摄于约 1900 年，即建桥期间或通车前后——「新桥」的著录说明大桥刚落成即成为影像题材：工程成就与城市交通的变革是世纪之交最受欢迎的摄影主题。底特律出版公司以出版全球风景与城市画片著称，其纽约桥梁系列是纽约城市史的图像档案。
+  
+  这类照片经国会图书馆数字化后可全球检索。公有领域意味着可自由复制。
+  
+  看这张照片先找大桥的塔架与索股结构，再想「新桥」这个词——一座桥的落成，改变的是两岸人每天的通勤路线。
 ---
 
 ![Williamsburg Bridge from Brooklyn](https://20century.chenhua.net/photos/1900s/auto-9b9eb99d-8832a082.png)
 
-1900，北美。Detroit Publishing Company Photograph Collection；来源：维基共享资源，馆藏编号 File:Williamsburg Bridge from Brooklyn.png。这是一张摄影影像。
+一张约 1900 年的纪实照片：从布鲁克林方向望去的威廉斯堡大桥（Williamsburg Bridge），出自底特律出版公司摄影收藏（Detroit Publishing Company Photograph Collection），美国国会图书馆藏，数字编号 det.4a09796，经维基共享资源开放，公有领域。源站著录说明：这是东河上的新桥（New East River bridge）。
+
+威廉斯堡大桥于 1903 年通车，是连接曼哈顿下城与布鲁克林威廉斯堡区的悬索桥，通车时为世界最大的悬索桥之一。照片拍摄于约 1900 年，即建桥期间或通车前后——「新桥」的著录说明大桥刚落成即成为影像题材：工程成就与城市交通的变革是世纪之交最受欢迎的摄影主题。底特律出版公司以出版全球风景与城市画片著称，其纽约桥梁系列是纽约城市史的图像档案。
+
+这类照片经国会图书馆数字化后可全球检索。公有领域意味着可自由复制。
+
+看这张照片先找大桥的塔架与索股结构，再想「新桥」这个词——一座桥的落成，改变的是两岸人每天的通勤路线。

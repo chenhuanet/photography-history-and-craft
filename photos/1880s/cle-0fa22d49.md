@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 南亚
 china: false
-creator: Raja Deen Dayal (Indian, 1844–1905)
+creator: Raja Deen Dayal
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: aa77bab66f7c164be817e3a67d9035a7f02f4b1e77d4b11fec0a5474c46fbc0b
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1882 至 1887 年间的多帧拼页相片：内穆奇（Neemuch）的卡彭代尔上校（Col. Carpendale）及其家人，此帧位于正面底部。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.3.2），CC0 开放。
+  
+  内穆奇位于今中央邦，19 世纪是英属印度驻军点之一；军官携家眷驻防，摄影师应顾客之请拍摄全家合影，是当时通驻地的常态业务。这类家庭影像多以画室背景布完成，人物正襟危坐，但亲属间的站位与肢体距离仍泄露出真实关系——摄影术进入驻地家庭生活的证据，正在这类「不像合影的合影」里。看这张照片先找人物之间的视线与站位：谁被安排在中心、孩子的位置在哪里，家庭影像的价值恰在这些不经意的编排里，它们比任何族谱说明都更直观。家庭影像的珍贵恰在其松弛处：站位与视线里藏着文字族谱不会写的亲疏。
 ---
 
 ![Col. Carpendale and family, Neemuch (recto, bottom)](https://19century.chenhua.net/photos/1880s/cle-0fa22d49-aa77bab6.jpg)
 
-c. 1882–87，南亚。Raja Deen Dayal (Indian, 1844–1905)；来源：克利夫兰艺术博物馆，馆藏编号 2023.121.3.2。这是一张摄影影像。
+一张约 1882 至 1887 年间的多帧拼页相片：内穆奇（Neemuch）的卡彭代尔上校（Col. Carpendale）及其家人，此帧位于正面底部。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.3.2），CC0 开放。
+
+内穆奇位于今中央邦，19 世纪是英属印度驻军点之一；军官携家眷驻防，摄影师应顾客之请拍摄全家合影，是当时通驻地的常态业务。这类家庭影像多以画室背景布完成，人物正襟危坐，但亲属间的站位与肢体距离仍泄露出真实关系——摄影术进入驻地家庭生活的证据，正在这类「不像合影的合影」里。看这张照片先找人物之间的视线与站位：谁被安排在中心、孩子的位置在哪里，家庭影像的价值恰在这些不经意的编排里，它们比任何族谱说明都更直观。家庭影像的珍贵恰在其松弛处：站位与视线里藏着文字族谱不会写的亲疏。

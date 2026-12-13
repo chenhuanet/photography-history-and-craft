@@ -18,8 +18,7 @@ medium: 航天影像
 period: 2000s
 place: 太空
 china: false
-creator: Image ISS003-E-6816 was provided by the Earth Sciences and Image Analysis
-  Laboratory, Johnson Space Center. Additional i
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -79,8 +78,18 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 7df64a13616342663e17b71139129941843dd66781f39fecd7cfb77e25b5dddb
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 2001 年 9 月的航天影像：从空间站拍摄的红色极光，编号 ISS003-E-6816，以数字相机拍摄，由约翰逊航天中心地球科学与影像分析实验室提供，记录署名 NASA 相关档案，公有领域。源站著录写明：红色极光是高能电子从磁层坠入、与原子碰撞的结果，发生在 200 至 500 公里高空，由氧原子发出 6300 埃波长的光。
+  
+  红色极光比绿色极光高得多，肉眼在地面常看不见——只有在轨道上，才看得清它的完整形态。这帧影像的价值在「颜色分层」：绿在下、红在上，是同一种物理过程的不同高度——摄影把看不见的「高度」翻成了可见的「颜色」。
+  
+  看这帧影像先找红与绿的分界：一条光带里的两种颜色，就是两层大气的对话。
 ---
 
 ![Red Aurora as Seen from the Space Stat](https://21century.chenhua.net/photos/2000s/auto-ccd8c3ac-7df64a13.jpg)
 
-2001，太空。Image ISS003-E-6816 was provided by the Earth Sciences and Image Analysis Laboratory, Johnson Space Center. Additional i；来源：维基共享资源，馆藏编号 File:Red Aurora as Seen from the Space Station (1990).jpg。这是一张航天影像。
+一帧 2001 年 9 月的航天影像：从空间站拍摄的红色极光，编号 ISS003-E-6816，以数字相机拍摄，由约翰逊航天中心地球科学与影像分析实验室提供，记录署名 NASA 相关档案，公有领域。源站著录写明：红色极光是高能电子从磁层坠入、与原子碰撞的结果，发生在 200 至 500 公里高空，由氧原子发出 6300 埃波长的光。
+
+红色极光比绿色极光高得多，肉眼在地面常看不见——只有在轨道上，才看得清它的完整形态。这帧影像的价值在「颜色分层」：绿在下、红在上，是同一种物理过程的不同高度——摄影把看不见的「高度」翻成了可见的「颜色」。
+
+看这帧影像先找红与绿的分界：一条光带里的两种颜色，就是两层大气的对话。

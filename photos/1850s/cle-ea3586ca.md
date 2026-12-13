@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 跨地域
 china: false
-creator: Jean-Jacques Heilmann (French, 1822–1859)
+creator: Jean-Jacques Heilmann
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: b1f27d225fd27fdaea0db25dc3468a797aa1b41443e9581508373afda492f1c3
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1855 年的照片：题名「比利牛斯山温泉峡谷」（Gorge at Eaux Chaudes, Pyrenees），画面主体是法国比利牛斯山的峡谷景观。记录署名 Jean-Jacques Heilmann（1822–1859），法国摄影师，现藏克利夫兰艺术博物馆，编号 1995.27，CC0 开放。
+  
+  温泉镇（Eaux-Chaudes）一带的峡谷在 19 世纪中叶是疗养旅行路线的一部分，山路与桥梁随游客增多而修建。比利牛斯山在摄影术诞生初期即被纳入「风景」货架：山与峡谷代表「崇高」，是浪漫主义视觉传统的延续。 Heilmann 的生命短暂（年仅三十七岁），作品多与 1850 年代法国南部的旅行考察相关。湿版时代户外曝光以秒计，峡谷水面的处理尤其考验技术；Heilmann 存世作品不多，这张山景因此更显稀缺。
+  
+  看这张照片先找峡谷的纵深与光线方向：岩壁的明暗交界在哪里——山地摄影的看点永远是光如何切开空间；这张峡谷记录也提醒我们，比利牛斯的疗养路线在 1850 年代已被镜头系统走过一遍。
 ---
 
 ![Gorge at Eaux Chaudes, Pyrenees](https://19century.chenhua.net/photos/1850s/cle-ea3586ca-b1f27d22.jpg)
 
-c. 1855，跨地域。Jean-Jacques Heilmann (French, 1822–1859)；来源：克利夫兰艺术博物馆，馆藏编号 1995.27。这是一张摄影影像。
+一张约 1855 年的照片：题名「比利牛斯山温泉峡谷」（Gorge at Eaux Chaudes, Pyrenees），画面主体是法国比利牛斯山的峡谷景观。记录署名 Jean-Jacques Heilmann（1822–1859），法国摄影师，现藏克利夫兰艺术博物馆，编号 1995.27，CC0 开放。
+
+温泉镇（Eaux-Chaudes）一带的峡谷在 19 世纪中叶是疗养旅行路线的一部分，山路与桥梁随游客增多而修建。比利牛斯山在摄影术诞生初期即被纳入「风景」货架：山与峡谷代表「崇高」，是浪漫主义视觉传统的延续。 Heilmann 的生命短暂（年仅三十七岁），作品多与 1850 年代法国南部的旅行考察相关。湿版时代户外曝光以秒计，峡谷水面的处理尤其考验技术；Heilmann 存世作品不多，这张山景因此更显稀缺。
+
+看这张照片先找峡谷的纵深与光线方向：岩壁的明暗交界在哪里——山地摄影的看点永远是光如何切开空间；这张峡谷记录也提醒我们，比利牛斯的疗养路线在 1850 年代已被镜头系统走过一遍。

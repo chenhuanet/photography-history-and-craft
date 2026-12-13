@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Diapositief_glaspositief_tover
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -80,8 +80,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 8a8460982ca7678b049337e4a3e5c1660e821ae1ee6cf7742cf855a584810f60
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1890 至 1930 年间的玻璃幻灯正片（diapositief / glaspositief / toverlantaarnplaat）：荷兰题材「穿靴子的猫」（De gelaarsde kat）第 4 版第 3 号，系列编号 010.975。记录署名莱泽冈公司（Ed. Liesegang OHG，德国杜塞尔多夫感光材料厂），原片高 8.5 厘米、宽 10 厘米，出自博物馆藏品，经维基共享资源开放，CC0。
+  
+  魔法幻灯（magic lantern）是摄影术早期最重要的家庭娱乐：一盏幻灯机把玻璃正片投上白墙，故事、风景与笑话在黑暗中放大——19 世纪末，幻灯与摄影几乎同时成熟，「看照片」的公共仪式正是从幻灯开始的。莱泽冈公司是当时幻灯片的量产品牌，成套编号、成套贩卖；「穿靴子的猫」取自佩罗童话，说明这套幻灯片面向的是儿童与家庭观众。
+  
+  看这张幻灯先想象它的用法：装片、调焦、投上白墙——一个家庭的客厅就是电影院。再看画面边缘的卡纸框与编号：成套发行的证据，也是它作为商品的身份证。
 ---
 
 ![Diapositief glaspositief toverlantaarn](https://19century.chenhua.net/photos/1890s/auto-11c9f4b2-8a846098.jpg)
 
-1890，跨地域。Ed. Liesegang OHG；来源：维基共享资源，馆藏编号 File:Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde kat (4e verz.) – nr. 3, asset w1XfnRDcbR4lpZXdKBqY9AGZ.jpg。这是一张摄影影像。
+一张约 1890 至 1930 年间的玻璃幻灯正片（diapositief / glaspositief / toverlantaarnplaat）：荷兰题材「穿靴子的猫」（De gelaarsde kat）第 4 版第 3 号，系列编号 010.975。记录署名莱泽冈公司（Ed. Liesegang OHG，德国杜塞尔多夫感光材料厂），原片高 8.5 厘米、宽 10 厘米，出自博物馆藏品，经维基共享资源开放，CC0。
+
+魔法幻灯（magic lantern）是摄影术早期最重要的家庭娱乐：一盏幻灯机把玻璃正片投上白墙，故事、风景与笑话在黑暗中放大——19 世纪末，幻灯与摄影几乎同时成熟，「看照片」的公共仪式正是从幻灯开始的。莱泽冈公司是当时幻灯片的量产品牌，成套编号、成套贩卖；「穿靴子的猫」取自佩罗童话，说明这套幻灯片面向的是儿童与家庭观众。
+
+看这张幻灯先想象它的用法：装片、调焦、投上白墙——一个家庭的客厅就是电影院。再看画面边缘的卡纸框与编号：成套发行的证据，也是它作为商品的身份证。

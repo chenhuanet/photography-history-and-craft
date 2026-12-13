@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1900s
 place: 大洋洲
 china: false
-creator: Kerry & Co.
+creator: Kerry & Co
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -76,8 +76,14 @@ image_original_sha256: 3546c44f96ecb70b9f3c97f73057499c919330f087355daf33df75f4e
 image_processing: long-edge-1600-q82
 title_original: 'SLNSW 75764 Warriors in Ambush series '
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1900 至 1927 年间的纪实照片：澳大利亚原住民的 Bora（波拉）仪式现场，出自名为「 Warriors in Ambush 」的系列第 49 幅。记录署名 Kerry & Co.，来源为澳大利亚国家图书馆与 State Library NSW 的联合馆藏，经维基共享资源开放，公有领域，编号 SLNSW 75764。
+  
+  Bora 仪式是新南威尔士原住民社会的成年礼与聚会仪式，涉及 circumcision、舞蹈与歌谣，人类学影像在 19 世纪末 20 世纪初大量记录这类场合。这类照片的两重性值得注意：一方面它是珍贵的仪式记录，另一方面拍摄语境往往带有展览或民族志调查的色彩。看这张照片先分辨画面中的人物是仪式参与者还是旁观者，再注意服饰与身体装饰的细节——那是解读仪式内容的主要线索。这类仪式照片在 1900 年前后多由探险者、摄影师或民族志学者拍摄，流出渠道包括展览、图录与商业明信片。今天回看这类影像，重要的是把它们当作原住民文化生命力的记录，而不是他者猎奇的标本。
 ---
 
 ![SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremony](https://20century.chenhua.net/photos/1900s/auto-a2a25d21-3546c44f.jpg)
 
-1900，大洋洲。Kerry & Co.；来源：维基共享资源，馆藏编号 File:SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremony.jpg。这是一张摄影影像。
+一张约 1900 至 1927 年间的纪实照片：澳大利亚原住民的 Bora（波拉）仪式现场，出自名为「 Warriors in Ambush 」的系列第 49 幅。记录署名 Kerry & Co.，来源为澳大利亚国家图书馆与 State Library NSW 的联合馆藏，经维基共享资源开放，公有领域，编号 SLNSW 75764。
+
+Bora 仪式是新南威尔士原住民社会的成年礼与聚会仪式，涉及 circumcision、舞蹈与歌谣，人类学影像在 19 世纪末 20 世纪初大量记录这类场合。这类照片的两重性值得注意：一方面它是珍贵的仪式记录，另一方面拍摄语境往往带有展览或民族志调查的色彩。看这张照片先分辨画面中的人物是仪式参与者还是旁观者，再注意服饰与身体装饰的细节——那是解读仪式内容的主要线索。这类仪式照片在 1900 年前后多由探险者、摄影师或民族志学者拍摄，流出渠道包括展览、图录与商业明信片。今天回看这类影像，重要的是把它们当作原住民文化生命力的记录，而不是他者猎奇的标本。

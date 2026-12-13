@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Charles_Proteus_Steinmetz_by_a
 page_url_basis: 维基共享资源文件页
 license: CC0 1.0
 license_raw: CC0
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -78,8 +78,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: bdb4e8d503d5a7e7a63c027477a10ebac8ebb0910cb88055c03db1a4378ba589
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1920 年的银盐肖像照片：电气工程师 Charles Proteus Steinmetz，作者不详。影像藏于美国国家肖像画廊（编号 NPG-NPG 95 88），该馆以 CC0 释出此数字影像，经维基共享资源开放。
+  
+  画面是标准的学者式肖像：人物正面或微侧、着正装、姿态沉静；银盐照片的影调平实，背景不抢戏，注意力全部落在被摄者脸上——这是科技名人肖像的通用版式。
+  
+  Steinmetz 是通用电气公司的传奇工程师，以交流电理论计算闻名，其形象频繁出现于当时的报刊与专利文献；这张画廊藏肖像即科技名人影像档案的一部分，肖像的功能是确立公共形象，而非记录私人瞬间。
+  
+  看这张照片先看人物的姿态与面部——眼镜、西装与沉静的表情，是「科学家」这一公共形象的定型样本；照片不解释成就，但它定义了成就应有的样子。
 ---
 
 ![Charles Proteus Steinmetz by an uniden](https://20century.chenhua.net/photos/1920s/auto-afcb74e4-bdb4e8d5.jpg)
 
-1920，跨地域。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from the National Portrait Gallery - NPG-NPG 95 88Steinmetz-000001.jpg。这是一张摄影影像。
+一张约 1920 年的银盐肖像照片：电气工程师 Charles Proteus Steinmetz，作者不详。影像藏于美国国家肖像画廊（编号 NPG-NPG 95 88），该馆以 CC0 释出此数字影像，经维基共享资源开放。
+
+画面是标准的学者式肖像：人物正面或微侧、着正装、姿态沉静；银盐照片的影调平实，背景不抢戏，注意力全部落在被摄者脸上——这是科技名人肖像的通用版式。
+
+Steinmetz 是通用电气公司的传奇工程师，以交流电理论计算闻名，其形象频繁出现于当时的报刊与专利文献；这张画廊藏肖像即科技名人影像档案的一部分，肖像的功能是确立公共形象，而非记录私人瞬间。
+
+看这张照片先看人物的姿态与面部——眼镜、西装与沉静的表情，是「科学家」这一公共形象的定型样本；照片不解释成就，但它定义了成就应有的样子。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 欧洲
 china: false
-creator: André Giroux (French, 1801–1879)
+creator: André Giroux
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 37dfb4120defd92191e3f8a29038ef601c23a69ba38b5ba6516a89bfd0b03a99
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1853 年的照片：无题，馆藏题名「枫丹白露场景」（Untitled, Scene of Fontainebleau），画面主体是巴黎东南枫丹白露森林一带的风景。记录署名 André Giroux（1801–1879），法国摄影师，现藏克利夫兰艺术博物馆，编号 1996.9，CC0 开放；源站未附著录。
+  
+  枫丹白露是法国王室森林与宫殿所在地，19 世纪中叶已是艺术家与巴黎市民的后花园：巴比松画派就在森林边缘作画，摄影与绘画共享同一片「现代风景」。吉鲁的摄影生涯横跨摄影术最初二十年——从达盖尔到湿版，他是法国最早一批职业摄影师之一。无题说明这张照片在当年可能是样片或未流通的习作，存档价值反而在「场景」本身：一片被反复观看的土地，第一次被机械复制。
+  
+  看这张照片先找树与光：枫丹白露的看点是光穿过林木的方式——如果摄影师想拍「如画」的森林，他的构图一定借了绘画的力。
 ---
 
 ![Untitled (Scene of Fontainebleau)](https://19century.chenhua.net/photos/1850s/cle-c9473bec-37dfb412.jpg)
 
-c. 1853，欧洲。André Giroux (French, 1801–1879)；来源：克利夫兰艺术博物馆，馆藏编号 1996.9。这是一张摄影影像。
+一张约 1853 年的照片：无题，馆藏题名「枫丹白露场景」（Untitled, Scene of Fontainebleau），画面主体是巴黎东南枫丹白露森林一带的风景。记录署名 André Giroux（1801–1879），法国摄影师，现藏克利夫兰艺术博物馆，编号 1996.9，CC0 开放；源站未附著录。
+
+枫丹白露是法国王室森林与宫殿所在地，19 世纪中叶已是艺术家与巴黎市民的后花园：巴比松画派就在森林边缘作画，摄影与绘画共享同一片「现代风景」。吉鲁的摄影生涯横跨摄影术最初二十年——从达盖尔到湿版，他是法国最早一批职业摄影师之一。无题说明这张照片在当年可能是样片或未流通的习作，存档价值反而在「场景」本身：一片被反复观看的土地，第一次被机械复制。
+
+看这张照片先找树与光：枫丹白露的看点是光穿过林木的方式——如果摄影师想拍「如画」的森林，他的构图一定借了绘画的力。

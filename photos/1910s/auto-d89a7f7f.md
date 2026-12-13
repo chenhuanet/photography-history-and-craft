@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1910s
 place: 跨地域
 china: false
-creator: Agence Rol. Agence photographique (commanditaire)
+creator: Agence Rol. Agence photographique
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +77,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 32b83819046ddc95d71550c99ed653f5ef8d6ab9cbe58dfd2831c1d50609b99f
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1910 年 1 月 1 日的体育新闻照片：英格兰足球队在法国 Colombes 的训练或比赛场景。记录署名 Agence Rol 新闻摄影社，藏法国国家图书馆（编号 Rol, 7918），公有领域；源站著录：球员属英国球队，地点在 Colombes 的 Stade Yves du Manoir。
+  
+  世纪之交，英国球队开始跨境访问赛，法国俱乐部与国家队也逐步组织化；这支英格兰队伍在 Colombes 的留影，是足球国际化早期的图像证据——比赛跨越英吉利海峡，也从民间游戏变成了有组织的国际交流，新年度的第一场合影为球队留下了年度记忆。
+  
+  来源为法国国家图书馆 Rol 影像档案，公有领域。看这张照片先注意球衣与队列：队员的排列方式说明这是一张集体合影而非比赛瞬间——合影的功能是记录『队伍』，照片里的队形就是团队的视觉定义；注意场地条件与服装的季节感，那是冬季训练的场景。
 ---
 
 ![Equipe anglaise (football) association](https://20century.chenhua.net/photos/1910s/auto-d89a7f7f-32b83819.jpg)
 
-1910，跨地域。Agence Rol. Agence photographique (commanditaire)；来源：维基共享资源，馆藏编号 File:Equipe anglaise (football) association (A. F.A), 1er janvier 1910 (à Colombes) - btv1b6913243h.jpg。这是一张摄影影像。
+一张 1910 年 1 月 1 日的体育新闻照片：英格兰足球队在法国 Colombes 的训练或比赛场景。记录署名 Agence Rol 新闻摄影社，藏法国国家图书馆（编号 Rol, 7918），公有领域；源站著录：球员属英国球队，地点在 Colombes 的 Stade Yves du Manoir。
+
+世纪之交，英国球队开始跨境访问赛，法国俱乐部与国家队也逐步组织化；这支英格兰队伍在 Colombes 的留影，是足球国际化早期的图像证据——比赛跨越英吉利海峡，也从民间游戏变成了有组织的国际交流，新年度的第一场合影为球队留下了年度记忆。
+
+来源为法国国家图书馆 Rol 影像档案，公有领域。看这张照片先注意球衣与队列：队员的排列方式说明这是一张集体合影而非比赛瞬间——合影的功能是记录『队伍』，照片里的队形就是团队的视觉定义；注意场地条件与服装的季节感，那是冬季训练的场景。

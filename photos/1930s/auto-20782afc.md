@@ -74,8 +74,22 @@ image_original_sha256: eaa256860785afa264ffebfa76c22dc3d5fc991d875d0e9e625cdeb7c
 image_processing: long-edge-1600-q82
 title_original: 'Steam locomotive with passenger train '
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1930 年的新西兰纪实照片：马塔马塔（Matamata）的蒸汽机车与旅客列车。摄影出自 Albert Percy Godber（1875–1949）——新西兰早期重要的摄影记录者；影像为国家图书馆藏的影片拷贝负片（原件为 Godber 相册 Vol 100 第 59 页，编号 PA1-o-194），编号 ATLIB 338820。经维基共享资源开放，公有领域。
+  
+  画面以蒸汽机车与列车为主体：机车、车厢与站点环境构成场景；Godber 的相册体系使这张照片有明确的出处——他不是职业摄影师，却是新西兰影像史的关键记录者，其相册是早期新西兰社会的图像库。
+  
+  约 1930 年的新西兰，蒸汽机车是铁路交通的主力，马塔马塔位于怀卡托地区，是农业城镇；Godber 的拍摄覆盖全国，这张照片因此是交通史与地方史的双重档案。
+  
+  看这张照片先找机车的型号与车厢编组——蒸汽时代的铁路景观；一张照片里的机车，是一个世纪前新西兰的速度。
 ---
 
 ![Steam locomotive with passenger train at Matamata ATLIB 338820](https://20century.chenhua.net/photos/1930s/auto-20782afc-eaa25686.png)
 
-1930，跨地域。Godber, Albert Percy, 1875-1949；来源：维基共享资源，馆藏编号 File:Steam locomotive with passenger train at Matamata ATLIB 338820.png。这是一张摄影影像。
+一张约 1930 年的新西兰纪实照片：马塔马塔（Matamata）的蒸汽机车与旅客列车。摄影出自 Albert Percy Godber（1875–1949）——新西兰早期重要的摄影记录者；影像为国家图书馆藏的影片拷贝负片（原件为 Godber 相册 Vol 100 第 59 页，编号 PA1-o-194），编号 ATLIB 338820。经维基共享资源开放，公有领域。
+
+画面以蒸汽机车与列车为主体：机车、车厢与站点环境构成场景；Godber 的相册体系使这张照片有明确的出处——他不是职业摄影师，却是新西兰影像史的关键记录者，其相册是早期新西兰社会的图像库。
+
+约 1930 年的新西兰，蒸汽机车是铁路交通的主力，马塔马塔位于怀卡托地区，是农业城镇；Godber 的拍摄覆盖全国，这张照片因此是交通史与地方史的双重档案。
+
+看这张照片先找机车的型号与车厢编组——蒸汽时代的铁路景观；一张照片里的机车，是一个世纪前新西兰的速度。

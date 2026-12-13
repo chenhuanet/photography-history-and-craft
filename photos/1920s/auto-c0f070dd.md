@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1920s
 place: 跨地域
 china: false
-creator: Agence de presse Meurisse. Agence photographique (commanditaire)
+creator: Agence de presse Meurisse
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +77,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 71a357c38120ca4308ae2e609ae9cddb8e021428613fb7030418de13c4f9dad2
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1920 年 12 月 10 日的法国新闻照片：Damblanc 先生的「直升机降落伞自动实验装置」首次试验。影像由法国 Mcurisse 通讯社（Agence Meurisse）拍摄，属法国国家图书馆新闻照片档案（编号 Meurisse 85652，属 Pho20Meu 文档集），经维基共享资源开放，公有领域。
+  
+  画面记录试验现场：装置主体与试验场地构成场景；标题本身即技术史——「自动实验装置」与「首次试验」两个短语，把一张照片的档案价值写全了。
+  
+  二十年代「直升机」一词尚新，自动旋翼降落装置是航空冒险家们的热门试验方向，通讯社以照片记录首试，失败的发明也留在新闻档案里——首试照片的意义，在于它为后续所有试验立了坐标。
+  
+  看这张照片先找装置主体与试验场地：早期航空史的质地，正由这些成败不明却记录完整的瞬间构成；一张照片里的装置，可能从未离开地面，却永远离开了那个年代。
 ---
 
 ![Premiers essais avec l'auto laboratoir](https://20century.chenhua.net/photos/1920s/auto-c0f070dd-71a357c3.jpg)
 
-1920，跨地域。Agence de presse Meurisse. Agence photographique (commanditaire)；来源：维基共享资源，馆藏编号 File:Premiers essais avec l'auto laboratoire de l'hélicoptère parachute de Mr Damblanc - btv1b90378803.jpg。这是一张摄影影像。
+一张 1920 年 12 月 10 日的法国新闻照片：Damblanc 先生的「直升机降落伞自动实验装置」首次试验。影像由法国 Mcurisse 通讯社（Agence Meurisse）拍摄，属法国国家图书馆新闻照片档案（编号 Meurisse 85652，属 Pho20Meu 文档集），经维基共享资源开放，公有领域。
+
+画面记录试验现场：装置主体与试验场地构成场景；标题本身即技术史——「自动实验装置」与「首次试验」两个短语，把一张照片的档案价值写全了。
+
+二十年代「直升机」一词尚新，自动旋翼降落装置是航空冒险家们的热门试验方向，通讯社以照片记录首试，失败的发明也留在新闻档案里——首试照片的意义，在于它为后续所有试验立了坐标。
+
+看这张照片先找装置主体与试验场地：早期航空史的质地，正由这些成败不明却记录完整的瞬间构成；一张照片里的装置，可能从未离开地面，却永远离开了那个年代。

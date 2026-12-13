@@ -73,8 +73,18 @@ image_original_sha256: 752292c8db55b9c726bd978bda0cad3b560d518babb33002642ef668d
 image_processing: long-edge-1600-q82
 title_original: Wellman airship - props of airship 191
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1910 年的新闻照片：Wellman 飞艇的相关影像。记录署名 George Grantham Bain Collection（贝因新闻社收藏），藏美国国会图书馆（编号 LCCN2002722165），公有领域；源站著录题名本身即带问号（props of airship 1910?），内容存不确定性。
+  
+  Walter Wellman 是 20 世纪初美国著名的气球探险家与极地点探险策划者，曾计划乘气球与飞艇飞越北极；其冒险事业屡经媒体渲染，成为『飞行热』的代表人物。这张照片的具体场景因著录存疑难以确证，但它属于贝因社为美国报纸供应的『飞行新闻』图像流，记录了那个年代公众对航空冒险的持续关注。
+  
+  来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先保持著录给出的不确定标记：题名带问号说明连国会图书馆也无法确证内容——这提醒我们，早期新闻照片的语境流失是普遍问题，图像需要文献来锚定；在问号面前，猜测应当止步。
 ---
 
 ![Wellman airship - props of airship 1910? LCCN2002722165](https://20century.chenhua.net/photos/1910s/auto-ac40d9e1-752292c8.jpg)
 
-1910，跨地域。George Grantham Bain Collection；来源：维基共享资源，馆藏编号 File:Wellman airship - props of airship 1910? LCCN2002722165.jpg。这是一张摄影影像。
+一张约 1910 年的新闻照片：Wellman 飞艇的相关影像。记录署名 George Grantham Bain Collection（贝因新闻社收藏），藏美国国会图书馆（编号 LCCN2002722165），公有领域；源站著录题名本身即带问号（props of airship 1910?），内容存不确定性。
+
+Walter Wellman 是 20 世纪初美国著名的气球探险家与极地点探险策划者，曾计划乘气球与飞艇飞越北极；其冒险事业屡经媒体渲染，成为『飞行热』的代表人物。这张照片的具体场景因著录存疑难以确证，但它属于贝因社为美国报纸供应的『飞行新闻』图像流，记录了那个年代公众对航空冒险的持续关注。
+
+来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先保持著录给出的不确定标记：题名带问号说明连国会图书馆也无法确证内容——这提醒我们，早期新闻照片的语境流失是普遍问题，图像需要文献来锚定；在问号面前，猜测应当止步。

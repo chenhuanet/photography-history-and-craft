@@ -25,7 +25,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Camp_of_Confederate_Prisoners_
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -74,8 +74,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: ddcd796c3fb61ee618019b249e247c62a953285735639bd82f7b241dc1c06e12
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1863 年的全景照片：《贝尔普莱恩的邦联战俘营》（1863 年 5 月 12 日）。记录署名奥 Sullivan／布雷迪，经大都会艺术博物馆捐赠入维基共享资源，CC0。源站著录标明其为全景（panorama）摄影。
+  
+  贝尔普莱恩是弗吉尼亚波托马克河畔的后勤港口，1863 年春联邦军在此转运部队与物资，战俘营设于附近——战俘影像因此与补给线摄影缠在一起。全景摄影以多帧拼接展开宽幅视野，是内战时期记录营地、战场等大场面的常用手法；本帧即以此为战俘营立照。
+  
+  看这张照片先找帐篷队列与人员分布：全景的意义在于把「营地」当作一个系统来拍——住所、队列、看守位置都在一帧之内，战俘制度由此获得空间形态。
 ---
 
 ![Camp of Confederate Prisoners at Belle](https://19century.chenhua.net/photos/1860s/auto-9373ce7f-ddcd796c.jpg)
 
-1863，北美。Timothy H. O'Sullivan / Mathew Benjamin Brady；来源：维基共享资源，馆藏编号 File:Camp of Confederate Prisoners at Belle Plain, May 12, 1863 MET DP70599.jpg。这是一张摄影影像。
+一张 1863 年的全景照片：《贝尔普莱恩的邦联战俘营》（1863 年 5 月 12 日）。记录署名奥 Sullivan／布雷迪，经大都会艺术博物馆捐赠入维基共享资源，CC0。源站著录标明其为全景（panorama）摄影。
+
+贝尔普莱恩是弗吉尼亚波托马克河畔的后勤港口，1863 年春联邦军在此转运部队与物资，战俘营设于附近——战俘影像因此与补给线摄影缠在一起。全景摄影以多帧拼接展开宽幅视野，是内战时期记录营地、战场等大场面的常用手法；本帧即以此为战俘营立照。
+
+看这张照片先找帐篷队列与人员分布：全景的意义在于把「营地」当作一个系统来拍——住所、队列、看守位置都在一帧之内，战俘制度由此获得空间形态。

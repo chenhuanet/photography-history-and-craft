@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Werkende_olifanten_in_een_timm
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -80,8 +80,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: be9837a81f652faea3d32e55e617c45d45d415ec67ec88cfe7ae3f5b4dd0b6b2
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1870 年的东南亚纪实照片：仰光（Rangoon）木材厂中作业的工象。记录出自荷兰国家博物馆（编号 RP-F-00-6672-3），照片正面有手写题记「Elephants working in Timber-yards - Rangoon.」，以 CC0 开放。
+  
+  源站著录写明：画面为仰光木材厂中的工作大象，手写题记说明内容；照片属荷兰国家博物馆的相册收藏。1870 年代的仰光是英属缅甸的主要港口，柚木贸易是当地支柱工业——大象在木材场承担搬运与拖拽的重活，是那个年代东南亚林业的典型景观：大象在木材场承担搬运与拖拽的重活，直到内燃机拖拉机出现才退出。这类照片的价值在「劳动史」：工业化的早期阶段，动物与机器分工协作，照片保存了这一页——也保存了劳动条件的视觉证据。
+  
+  看这张照片先找大象与木材的关系：象鼻如何操作木料、象与人的配合；再看木材场的规模——堆叠的木料与场地，是读柚木贸易的入口。
 ---
 
 ![Werkende olifanten in een timmerwerkpl](https://19century.chenhua.net/photos/1870s/auto-88deff0f-be9837a8.jpg)
 
-1870，东南亚。Rijksmuseum；来源：维基共享资源，馆藏编号 File:Werkende olifanten in een timmerwerkplaats, Rangoon, unie van Myanmar (vroeger Birma), RP-F-00-6672-3.jpg。这是一张摄影影像。
+一张 1870 年的东南亚纪实照片：仰光（Rangoon）木材厂中作业的工象。记录出自荷兰国家博物馆（编号 RP-F-00-6672-3），照片正面有手写题记「Elephants working in Timber-yards - Rangoon.」，以 CC0 开放。
+
+源站著录写明：画面为仰光木材厂中的工作大象，手写题记说明内容；照片属荷兰国家博物馆的相册收藏。1870 年代的仰光是英属缅甸的主要港口，柚木贸易是当地支柱工业——大象在木材场承担搬运与拖拽的重活，是那个年代东南亚林业的典型景观：大象在木材场承担搬运与拖拽的重活，直到内燃机拖拉机出现才退出。这类照片的价值在「劳动史」：工业化的早期阶段，动物与机器分工协作，照片保存了这一页——也保存了劳动条件的视觉证据。
+
+看这张照片先找大象与木材的关系：象鼻如何操作木料、象与人的配合；再看木材场的规模——堆叠的木料与场地，是读柚木贸易的入口。

@@ -78,8 +78,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 9baec91901f4c7a2fbbf039060acf0d02521557bcacd2fd9bf123d0571c5ceab
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：俄亥俄州沃特维尔（Waterville）的迈阿密—伊利运河（Miami and Erie Canal）。记录署名查尔斯·F·门辛（Charles F. Mensing，1880–1950），藏于数字公共图书馆联盟（DPLA），经维基共享资源开放，公有领域。
+  
+  源站著录给出了一段运输史的背景：十九世纪末从沃特维尔把谷物与货物经运河运往辛辛那提，要四个白天加五个夜晚；运河船由骡队与赶骡人牵引。这张照片记录的正是这种运输方式：骡子在岸上走，船在水里跟，船夫在船头或岸上控制方向。迈阿密—伊利运河是俄亥俄早期的生命线，二十世纪初被铁路与公路取代，运河照片因此成为「前工业运输」的视觉档案。
+  
+  看这张照片先找骡队与船的连线：挽具、绳索、距离——一种慢速物流如何运转；再想河面的宽度与船的尺寸：运河时代的「 freight 」就是这几米宽的水道。
 ---
 
 ![Miami and Erie Canal, Waterville, Ohio](https://20century.chenhua.net/photos/1900s/auto-32aa239e-9baec919.jpg)
 
-1900，北美。Mensing, Charles F., 1880-1950；来源：维基共享资源，馆藏编号 File:Miami and Erie Canal, Waterville, Ohio (approximately 1900) - DPLA - e770049c940868734abaec86f6a8635b.jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：俄亥俄州沃特维尔（Waterville）的迈阿密—伊利运河（Miami and Erie Canal）。记录署名查尔斯·F·门辛（Charles F. Mensing，1880–1950），藏于数字公共图书馆联盟（DPLA），经维基共享资源开放，公有领域。
+
+源站著录给出了一段运输史的背景：十九世纪末从沃特维尔把谷物与货物经运河运往辛辛那提，要四个白天加五个夜晚；运河船由骡队与赶骡人牵引。这张照片记录的正是这种运输方式：骡子在岸上走，船在水里跟，船夫在船头或岸上控制方向。迈阿密—伊利运河是俄亥俄早期的生命线，二十世纪初被铁路与公路取代，运河照片因此成为「前工业运输」的视觉档案。
+
+看这张照片先找骡队与船的连线：挽具、绳索、距离——一种慢速物流如何运转；再想河面的宽度与船的尺寸：运河时代的「 freight 」就是这几米宽的水道。

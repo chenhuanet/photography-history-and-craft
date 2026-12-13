@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1890s
 place: 北美
 china: false
-creator: Pierce, C.C. (Charles C.), 1861-1946
+creator: Pierce, C.C. , 1861-1946
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -79,8 +79,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 86e2260419c7393413d2332daa2c44cfeed2f113f6ebe0420777057c866165ae
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1890 年的纪实照片：「Exterior view of the first custom house in California, an adobe structure in Monterey」——加利福尼亚州蒙特雷的第一座海关大楼，一座土坯建筑的外观。记录署名 C.C. Pierce（1861–1946），经维基共享资源开放，公有领域。
+  
+  源站著录写得很具体：一座两层楼建筑，带环形有盖阳台，居于画面中央；邻近的房屋沿着铁轨的走向延伸到远处左侧。海关是港口城市的机构起点——进出口货物在此登记征税，蒙特雷作为北加利福尼亚早期重要的港口，这座土坯楼正是那个年代港务的见证。十九世纪的加州照片多为蛋白印相，影像呈银褐色调，适合地方档案收藏。C.C. Pierce 一生留在南加州记录风土，这类早期建筑影像多属地方历史存照。
+  
+  看这张照片先找那圈环绕的阳台，再看铁轨如何把视线带向远方——建筑与交通的并置，正是一个港口小镇的骨架。
 ---
 
 ![Exterior view of the first custom hous](https://19century.chenhua.net/photos/1890s/auto-c0bd35cb-86e22604.jpg)
 
-1890，北美。Pierce, C.C. (Charles C.), 1861-1946；来源：维基共享资源，馆藏编号 File:Exterior view of the first custom house in California, an adobe structure in Monterey, ca.1890 (CHS-322).jpg。这是一张摄影影像。
+一张约 1890 年的纪实照片：「Exterior view of the first custom house in California, an adobe structure in Monterey」——加利福尼亚州蒙特雷的第一座海关大楼，一座土坯建筑的外观。记录署名 C.C. Pierce（1861–1946），经维基共享资源开放，公有领域。
+
+源站著录写得很具体：一座两层楼建筑，带环形有盖阳台，居于画面中央；邻近的房屋沿着铁轨的走向延伸到远处左侧。海关是港口城市的机构起点——进出口货物在此登记征税，蒙特雷作为北加利福尼亚早期重要的港口，这座土坯楼正是那个年代港务的见证。十九世纪的加州照片多为蛋白印相，影像呈银褐色调，适合地方档案收藏。C.C. Pierce 一生留在南加州记录风土，这类早期建筑影像多属地方历史存照。
+
+看这张照片先找那圈环绕的阳台，再看铁轨如何把视线带向远方——建筑与交通的并置，正是一个港口小镇的骨架。

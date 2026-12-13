@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Chinese_schepen_(tongkans)_in_
 page_url_basis: 维基共享资源文件页
 license: CC0 1.0
 license_raw: CC0
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -77,8 +77,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 59e5826548a6e2c47cfc7642703ab35a0b62513c6f7542b1dbec0b918ecae1ae
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1908 年的纪实照片：新加坡港的中国帆船（tongkan，舢板/中式帆船）。记录署名荷兰国立博物馆（Rijksmuseum），来源维基共享资源，CC0 1.0 开放；源站著录注明这是一张相册页照片（foto albumblad），出自一本记录苏门答腊与爪哇风物以及往返荷属东印度航行见闻的旅行相册，拍摄者为匿名摄影师。
+  
+  中式帆船是东南亚海域的传统船型：桁帆船帆、尖底船身，在港口与岛屿间承运货物与乘客。1908 年的新加坡是海峡殖民地的核心港口，华人商船往来频繁；这本旅行相册以照片记录苏门答腊与爪哇的商业与景观，新加坡港的中国帆船正是其中一环。看这张照片先找船帆与船体：中式帆的形制与西式纵帆不同；再看港口的密度——多艘帆船与码头设施同框。
+  
+  相册页照片意味着这张照片原属一本手工贴制的旅行册，经博物馆数字化流传；CC0 开放。
+  
+  看这张照片先数船：帆船的密度就是港口的繁忙度；再看船与码头的关系——中国帆船如何停靠与装卸。
 ---
 
 ![Chinese schepen (tongkans) in haven va](https://20century.chenhua.net/photos/1900s/auto-dc0453e8-59e58265.jpg)
 
-1908，东南亚。Rijksmuseum；来源：维基共享资源，馆藏编号 File:Chinese schepen (tongkans) in haven van Singapore, RP-F-F01149-FY.jpg。这是一张摄影影像。
+一张 1908 年的纪实照片：新加坡港的中国帆船（tongkan，舢板/中式帆船）。记录署名荷兰国立博物馆（Rijksmuseum），来源维基共享资源，CC0 1.0 开放；源站著录注明这是一张相册页照片（foto albumblad），出自一本记录苏门答腊与爪哇风物以及往返荷属东印度航行见闻的旅行相册，拍摄者为匿名摄影师。
+
+中式帆船是东南亚海域的传统船型：桁帆船帆、尖底船身，在港口与岛屿间承运货物与乘客。1908 年的新加坡是海峡殖民地的核心港口，华人商船往来频繁；这本旅行相册以照片记录苏门答腊与爪哇的商业与景观，新加坡港的中国帆船正是其中一环。看这张照片先找船帆与船体：中式帆的形制与西式纵帆不同；再看港口的密度——多艘帆船与码头设施同框。
+
+相册页照片意味着这张照片原属一本手工贴制的旅行册，经博物馆数字化流传；CC0 开放。
+
+看这张照片先数船：帆船的密度就是港口的繁忙度；再看船与码头的关系——中国帆船如何停靠与装卸。

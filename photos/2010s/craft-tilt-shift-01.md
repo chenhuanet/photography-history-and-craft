@@ -60,12 +60,19 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Hong_Kong_Peak_Tilt_Shift_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Hong_Kong_Peak_Tilt_Shift_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2012 年 12 月 26 日拍摄于香港的风景照片：维多利亚峰景，移轴镜头未做 shift——Christian Schröder 摄，CC BY-SA 3.0 授权；源站题名即「香港的移轴镜头」。
+  
+  原注的读法是「未 shift 的对照基线」：垂直线会向顶部收敛——这是透视的自然规律，机位仰拍时竖线必然向画面中心聚拢。移轴镜头的价值正在于此：shift 控制透视（垂直线不收敛），tilt 控制焦平面（选择性清晰）；建筑摄影用 upward shift 把垂直线拉直，微距用 tilt 做沙姆定律景深——移轴是把相机后背变成光学的 playground。这张照片记录的正是「未矫正」的状态——它不是失败之作，而是与下一条矫正版配对的基线：没有它，就看不出 shift 做了什么。
+  
+  看这张照片先找竖线的收敛：峰顶的垂直线向哪边歪——记住这个「歪」的样子，下一条记录就是它的矫正版。
 ---
 
 
 ![移轴镜头未 shift（维多利亚峰）](https://upload.wikimedia.org/wikipedia/commons/6/6d/Hong_Kong_Peak_Tilt_Shift_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2012 年 12 月 26 日拍摄于香港的风景照片：维多利亚峰景，移轴镜头未做 shift——Christian Schröder 摄，CC BY-SA 3.0 授权；源站题名即「香港的移轴镜头」。
 
-2012，东亚。ChristianSchd Christian Schröder；来源：维基共享资源，馆藏编号 File:Hong Kong Peak Tilt Shift Lens.jpg。香港维多利亚峰景，移轴镜头未做 shift：垂直线会向顶部收敛。
+原注的读法是「未 shift 的对照基线」：垂直线会向顶部收敛——这是透视的自然规律，机位仰拍时竖线必然向画面中心聚拢。移轴镜头的价值正在于此：shift 控制透视（垂直线不收敛），tilt 控制焦平面（选择性清晰）；建筑摄影用 upward shift 把垂直线拉直，微距用 tilt 做沙姆定律景深——移轴是把相机后背变成光学的 playground。这张照片记录的正是「未矫正」的状态——它不是失败之作，而是与下一条矫正版配对的基线：没有它，就看不出 shift 做了什么。
 
-移轴镜头：shift 控制透视（垂直线不收敛），tilt 控制焦平面（选择性清晰）。建筑摄影用 upward shift 把垂直线拉直，微距用 tilt 做沙姆定律景深——移轴是把相机后背的光学 playground。
+看这张照片先找竖线的收敛：峰顶的垂直线向哪边歪——记住这个「歪」的样子，下一条记录就是它的矫正版。

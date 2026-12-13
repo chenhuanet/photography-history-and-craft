@@ -69,8 +69,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 38fbbb249ca8e55ea59cf6d2c3f0258529d15cc2f402003f51f0330d78ec61df
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1935 年的美国纪实照片：Fort Point、施工中的金门大桥与 Crissy Field。摄影出自美国国家公园管理局（US National Park Service）。经维基共享资源开放，公有领域。
+  
+  画面以三个地点同框为主体：Fort Point 堡垒、桥体施工与 Crissy Field 场地构成场景；这个视角把军事历史（堡垒）、当代工程（大桥）与机场用地（Crissy Field）并置，是旧金山港的多层景观记录。
+  
+  1935 年大桥施工进行中；Crissy Field 当时是一战时期的水上机场，后来成为国家娱乐区；国家公园管理局的摄影记录体系覆盖公园 lands，这张照片因此是景观史与工程史的交叉档案。
+  
+  1935 年大桥施工进行中，Crissy Field 当时是一战时期的水上机场；国家公园管理局的摄影记录体系覆盖公园用地，这张照片因此是景观史与工程史的交叉档案，三地点同框是其特征。看这张照片先找三个地点的空间关系——堡垒、桥与机场的同框；一张照片里的旧金山港，是三层时间的叠加。
 ---
 
 ![Fort Point, the Golden Gate bridge construction, and Crissy Field](https://20century.chenhua.net/photos/1930s/auto-b6b6526d-38fbbb24.jpg)
 
-1935，San Francisco, USA。US National Park Service；来源：维基共享资源，馆藏编号 File:Fort Point, the Golden Gate bridge construction, and Crissy Field.jpg。
+一张 1935 年的美国纪实照片：Fort Point、施工中的金门大桥与 Crissy Field。摄影出自美国国家公园管理局（US National Park Service）。经维基共享资源开放，公有领域。
+
+画面以三个地点同框为主体：Fort Point 堡垒、桥体施工与 Crissy Field 场地构成场景；这个视角把军事历史（堡垒）、当代工程（大桥）与机场用地（Crissy Field）并置，是旧金山港的多层景观记录。
+
+1935 年大桥施工进行中；Crissy Field 当时是一战时期的水上机场，后来成为国家娱乐区；国家公园管理局的摄影记录体系覆盖公园 lands，这张照片因此是景观史与工程史的交叉档案。
+
+1935 年大桥施工进行中，Crissy Field 当时是一战时期的水上机场；国家公园管理局的摄影记录体系覆盖公园用地，这张照片因此是景观史与工程史的交叉档案，三地点同框是其特征。看这张照片先找三个地点的空间关系——堡垒、桥与机场的同框；一张照片里的旧金山港，是三层时间的叠加。

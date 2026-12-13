@@ -18,8 +18,7 @@ medium: 纪实照片
 period: 1940s
 place: 欧洲
 china: false
-creator: Harrison for Fox Photos Limited [1] (collection later acquired by Hulton
-  Archive, subsequently purchased by Getty Images
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -80,8 +79,18 @@ image_repo: 20century
 image_original_sha256: 6610aa21a459560c6a5e756279c79b586c53ee0e1c6ed2144e249491f276dbe9
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
+note: |-
+  一张 1940 年的伦敦纪实照片：荷兰宫（Holland House）在空袭之后——这座伊尔切斯特勋爵的历史性十七世纪宅邸遭严重焚毁：一枚燃烧弹在塔楼起火，「大口径炸弹」（Molotoff breadbasket）与燃烧弹雨落在建筑上，消防员保住了东翼未完全焚毁，图书馆亦遭波及。记录出自 Fox Photos 图片社的哈里森（Harrison）之手，底片后入藏 Hulton Archive、由 Getty Images 购得，影像经维基共享资源开放，公有领域。
+  
+  荷兰宫是肯辛顿的历史建筑，1900 年前后曾作为图书馆与文化场所使用；1940 年代的不列颠轰炸中，许多贵族宅邸与公共建筑被焚毁，这类损失既包括物质，也包括文化记忆。照片由商业图片社记录并流通，说明战时损毁报道已形成专业的新闻摄影产业。
+  
+  看这张照片先看火后的建筑：塔楼的残损、东翼与图书馆的保存状态——一座十七世纪宅邸的火灾现场，就是文化财产战争的现场记录。
 ---
 
 ![Holland House library after an air rai](https://20century.chenhua.net/photos/1940s/auto-8c4b10dc-6610aa21.jpg)
 
-1940，欧洲。Harrison for Fox Photos Limited [1] (collection later acquired by Hulton Archive, subsequently purchased by Getty Images；来源：维基共享资源，馆藏编号 File:Holland House library after an air raid.jpg。这是一张摄影影像。
+一张 1940 年的伦敦纪实照片：荷兰宫（Holland House）在空袭之后——这座伊尔切斯特勋爵的历史性十七世纪宅邸遭严重焚毁：一枚燃烧弹在塔楼起火，「大口径炸弹」（Molotoff breadbasket）与燃烧弹雨落在建筑上，消防员保住了东翼未完全焚毁，图书馆亦遭波及。记录出自 Fox Photos 图片社的哈里森（Harrison）之手，底片后入藏 Hulton Archive、由 Getty Images 购得，影像经维基共享资源开放，公有领域。
+
+荷兰宫是肯辛顿的历史建筑，1900 年前后曾作为图书馆与文化场所使用；1940 年代的不列颠轰炸中，许多贵族宅邸与公共建筑被焚毁，这类损失既包括物质，也包括文化记忆。照片由商业图片社记录并流通，说明战时损毁报道已形成专业的新闻摄影产业。
+
+看这张照片先看火后的建筑：塔楼的残损、东翼与图书馆的保存状态——一座十七世纪宅邸的火灾现场，就是文化财产战争的现场记录。

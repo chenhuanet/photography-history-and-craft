@@ -76,8 +76,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: bd20c35247ffa3d67a4c838f0229db13bd398c3cd8fb77fc7f374c4fc62600f8
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1920 年的银盐照片：澳大利亚艺术家 Norman Lindsay 与妻子 Rose 在悉尼 Springwood 的合影。摄影出自 Harold Cazneaux——澳大利亚现代主义摄影的先驱；现藏新南威尔士州立图书馆（编号 P1/996），经维基共享资源开放，公有领域。
+  
+  画面是夫妇合影：两位被摄者并置，Springwood 的居所环境构成背景；Cazneaux 的摄影以柔焦与光影著称，人物与环境的过渡柔和，照片因此带着地方派的温度。
+  
+  Cazneaux 以柔焦与光影的地方派（Australian impressionism）摄影著称，倡导澳大利亚自己的摄影语言；Lindsay 夫妇是悉尼文化圈名流，其居所 Springwood 是文人聚集地，这张合影因此兼有人物档案与文化地理价值——一张照片里的澳洲文艺圈。
+  
+  看这张照片先看光线如何落在人物与植被上——澳洲阳光下的摄影，连阴影都带着湿度；合影的姿态，是文化夫妻的公共形象管理。
 ---
 
 ![Norman Lindsay and Rose Lindsay ca. 19](https://20century.chenhua.net/photos/1920s/auto-e34fc809-bd20c352.jpg)
 
-1920，跨地域。Harold Cazneaux；来源：维基共享资源，馆藏编号 File:Norman Lindsay and Rose Lindsay ca. 1920 photographer Harold Cazneaux A4219096r.jpg。这是一张摄影影像。
+一张约 1920 年的银盐照片：澳大利亚艺术家 Norman Lindsay 与妻子 Rose 在悉尼 Springwood 的合影。摄影出自 Harold Cazneaux——澳大利亚现代主义摄影的先驱；现藏新南威尔士州立图书馆（编号 P1/996），经维基共享资源开放，公有领域。
+
+画面是夫妇合影：两位被摄者并置，Springwood 的居所环境构成背景；Cazneaux 的摄影以柔焦与光影著称，人物与环境的过渡柔和，照片因此带着地方派的温度。
+
+Cazneaux 以柔焦与光影的地方派（Australian impressionism）摄影著称，倡导澳大利亚自己的摄影语言；Lindsay 夫妇是悉尼文化圈名流，其居所 Springwood 是文人聚集地，这张合影因此兼有人物档案与文化地理价值——一张照片里的澳洲文艺圈。
+
+看这张照片先看光线如何落在人物与植被上——澳洲阳光下的摄影，连阴影都带着湿度；合影的姿态，是文化夫妻的公共形象管理。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1940s
 place: 欧洲
 china: false
-creator: Midgley (Sgt), No 5 Army Film & Photographic Unit
+creator: Midgley , No 5 Army Film & Photographic Unit
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -73,8 +73,18 @@ image_repo: 20century
 image_original_sha256: 8cab3cfb1d6ee2fb4cb8668e1fbfb5f8359ba00667d1928d7e7a996061f9508c
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
+note: |-
+  一张 1944 年的诺曼底纪实照片：1944 年 6 月 7 日，一辆谢尔曼坦克从登陆艇驶出，登上法国的黄金海滩。记录署名米奇利下士（Sgt Midgley），隶属英国陆军第五军电影与摄影队，影像出自帝国战争博物馆馆藏，经维基共享资源开放，公有领域。
+  
+  诺曼底登陆是二战西线最重大的转折点：6 月 6 日盟军在法国北部五处海滩发起大规模两栖登陆，次日增援与装备持续上陆。源站著录写明，这辆谢尔曼来自登陆艇、在黄金海滩换乘登陆。这类战地影像多为随军摄影队在现场抢拍的新闻底片：坦克破水而出、舱门放下的瞬间，是战地摄影最经典的画面之一，影像同时承担战地记录与对内宣传的双重职能。
+  
+  看这张照片先看坦克与登陆艇的关系：车辆从艇内驶出的姿态、海滩的坡度与远景里的船只，都在说明两栖登陆的技术细节——一场战役，首先是一支船队的工程。
 ---
 
 ![The Invasion of Normandy 1944 B5258](https://20century.chenhua.net/photos/1940s/auto-028ad92f-8cab3cfb.jpg)
 
-1944，欧洲。Midgley (Sgt), No 5 Army Film & Photographic Unit；来源：维基共享资源，馆藏编号 File:The Invasion of Normandy 1944 B5258.jpg。这是一张摄影影像。
+一张 1944 年的诺曼底纪实照片：1944 年 6 月 7 日，一辆谢尔曼坦克从登陆艇驶出，登上法国的黄金海滩。记录署名米奇利下士（Sgt Midgley），隶属英国陆军第五军电影与摄影队，影像出自帝国战争博物馆馆藏，经维基共享资源开放，公有领域。
+
+诺曼底登陆是二战西线最重大的转折点：6 月 6 日盟军在法国北部五处海滩发起大规模两栖登陆，次日增援与装备持续上陆。源站著录写明，这辆谢尔曼来自登陆艇、在黄金海滩换乘登陆。这类战地影像多为随军摄影队在现场抢拍的新闻底片：坦克破水而出、舱门放下的瞬间，是战地摄影最经典的画面之一，影像同时承担战地记录与对内宣传的双重职能。
+
+看这张照片先看坦克与登陆艇的关系：车辆从艇内驶出的姿态、海滩的坡度与远景里的船只，都在说明两栖登陆的技术细节——一场战役，首先是一支船队的工程。

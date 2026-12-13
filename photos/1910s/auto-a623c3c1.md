@@ -73,8 +73,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 152a7d488ea91f054142f2305d21e000f94734f02f3a3b9ead89aa56f1e0b81c
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1910 年的纪实照片：瑞典哥德堡 Annedal 儿童医院阳台上的四名病房儿童与两名护士。记录署名 Oscar Bernader Bengtsson，藏哥德堡医学历史博物馆，经维基共享资源开放，公有领域。
+  
+  Annedal 是哥德堡历史悠久的儿科医疗机构；将病床搬到阳台，是世纪之交欧洲医院常见的做法——户外空气疗法（fresh air treatment）被认为是治疗呼吸道疾病与营养不良的手段。这张照片正是这种医疗观念的现场记录：病与阳光、户外被画在同一帧里，医学史的观念变迁在照片里触手可及。
+  
+  来源为维基共享资源，公有领域。看这张照片先注意病床在阳台上的排列与护士的位置：床不在病房而在户外，这个细节本身就是医学史的物证——它说明 1910 年的治疗观念里，『空气』是一味药；再看儿童的状态，阳光下的病床是那个年代最进步的医疗景观。
 ---
 
 ![On the balcony childrens' hospital Ann](https://20century.chenhua.net/photos/1910s/auto-a623c3c1-152a7d48.jpg)
 
-1910，欧洲。Oscar Bernader Bengtsson；来源：维基共享资源，馆藏编号 File:On the balcony childrens' hospital Annedal, Gothenburg, Sweden.jpg。这是一张摄影影像。
+一张约 1910 年的纪实照片：瑞典哥德堡 Annedal 儿童医院阳台上的四名病房儿童与两名护士。记录署名 Oscar Bernader Bengtsson，藏哥德堡医学历史博物馆，经维基共享资源开放，公有领域。
+
+Annedal 是哥德堡历史悠久的儿科医疗机构；将病床搬到阳台，是世纪之交欧洲医院常见的做法——户外空气疗法（fresh air treatment）被认为是治疗呼吸道疾病与营养不良的手段。这张照片正是这种医疗观念的现场记录：病与阳光、户外被画在同一帧里，医学史的观念变迁在照片里触手可及。
+
+来源为维基共享资源，公有领域。看这张照片先注意病床在阳台上的排列与护士的位置：床不在病房而在户外，这个细节本身就是医学史的物证——它说明 1910 年的治疗观念里，『空气』是一味药；再看儿童的状态，阳光下的病床是那个年代最进步的医疗景观。

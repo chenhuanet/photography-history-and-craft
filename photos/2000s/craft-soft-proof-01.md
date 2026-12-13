@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/7/7e/Color_proof_of_Alley_beer_advertisement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7e/Color_proof_of_Alley_beer_advertisement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张约 1880 年的 Alley 啤酒广告彩色打样照片：记录由 Boston Public Library (BPL) 上传，来源维基共享资源，授权 CC BY-SA 2.0。画面呈现 Alley 啤酒广告的彩色打样——印刷前的色彩确认：打样的逻辑从石版印刷时代就存在，屏幕只是新载体；打样师在正式量产前用样张核对颜色、对版与细节，错误在样张上暴露，成本只有一张纸，这笔「学费」永远比量产后的返工便宜。软打样是屏幕上的模拟输出：用打印机的 ICC 特性文件在屏幕上预览成品效果，正式打印前先在屏幕上「打」一遍，省纸省墨省等待；但屏幕永远不等于纸，最终验证还得靠试印——1880 年的石版打样与今天的软打样，逻辑完全一致：先让颜色落在纸上，再决定量产。
+  
+  这张打样先看颜色：广告色的饱和度与套准——打样的价值就在「先错后印」；再看版式——文字与图形的关系在打样上定型。
 ---
 
 
 ![啤酒广告彩色打样](https://upload.wikimedia.org/wikipedia/commons/7/7e/Color_proof_of_Alley_beer_advertisement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张约 1880 年的 Alley 啤酒广告彩色打样照片：记录由 Boston Public Library (BPL) 上传，来源维基共享资源，授权 CC BY-SA 2.0。画面呈现 Alley 啤酒广告的彩色打样——印刷前的色彩确认：打样的逻辑从石版印刷时代就存在，屏幕只是新载体；打样师在正式量产前用样张核对颜色、对版与细节，错误在样张上暴露，成本只有一张纸，这笔「学费」永远比量产后的返工便宜。软打样是屏幕上的模拟输出：用打印机的 ICC 特性文件在屏幕上预览成品效果，正式打印前先在屏幕上「打」一遍，省纸省墨省等待；但屏幕永远不等于纸，最终验证还得靠试印——1880 年的石版打样与今天的软打样，逻辑完全一致：先让颜色落在纸上，再决定量产。
 
-2007，北美。Boston Public Library (BPL)；来源：维基共享资源，馆藏编号 File:Color proof of Alley beer advertisement.jpg。约1880年的 Alley 啤酒广告彩色打样：印刷前的色彩确认——打样的逻辑从石版印刷时代就存在，屏幕只是新载体。
-
-软打样是屏幕上的模拟输出：用打印机的 ICC 特性文件在屏幕上预览成品效果。正式打印前先在屏幕上“打”一遍，省纸省墨省等待——但屏幕永远不等于纸，最终验证还得靠试印。
+这张打样先看颜色：广告色的饱和度与套准——打样的价值就在「先错后印」；再看版式——文字与图形的关系在打样上定型。

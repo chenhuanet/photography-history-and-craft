@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Still_life_with_strawberries_in_a_crystal_bowl.jpg/1920px-Still_life_with_strawberries_in_a_crystal_bowl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/1f/Still_life_with_strawberries_in_a_crystal_bowl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2021 年 6 月 15 日傍晚拍摄的静物照片：玻璃碗盛草莓的静物，W.carter 摄，CC BY-SA 4.0 授权；源站题名即「水晶碗里的草莓静物」。
+  
+  原注的读法是「水晶碗最考验布光」：单灯侧上、反光板补暗——水晶碗的透明与反光，是静物布光练习里最难的考题。单灯侧上、反光板补暗是静物最小布光；水晶碗的透明与反光、桌面杂物的主次关系，都是布光要回答的问题。一件主件、若干陪衬、一处留白——草莓是主件，碗是透明的配角，光要同时交代两者的质感。
+  
+  看这张静物先找碗的高光与透光：单灯侧上的光如何在透明碗上留下高光、又如何穿透碗壁——水晶碗的布光，全在这些细节里。
 ---
 
 
 ![玻璃碗里的草莓](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Still_life_with_strawberries_in_a_crystal_bowl.jpg/1920px-Still_life_with_strawberries_in_a_crystal_bowl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2021 年 6 月 15 日傍晚拍摄的静物照片：玻璃碗盛草莓的静物，W.carter 摄，CC BY-SA 4.0 授权；源站题名即「水晶碗里的草莓静物」。
 
-2021，跨地域。W.carter；来源：维基共享资源，馆藏编号 File:Still life with strawberries in a crystal bowl.jpg。玻璃碗盛草莓的静物：单灯侧上、反光板补暗——水晶碗的透明与反光最考验布光。
+原注的读法是「水晶碗最考验布光」：单灯侧上、反光板补暗——水晶碗的透明与反光，是静物布光练习里最难的考题。单灯侧上、反光板补暗是静物最小布光；水晶碗的透明与反光、桌面杂物的主次关系，都是布光要回答的问题。一件主件、若干陪衬、一处留白——草莓是主件，碗是透明的配角，光要同时交代两者的质感。
 
-静物布光练习：单灯侧上、反光板补暗是静物最小布光；水晶碗的透明与反光、桌面杂物的主次关系，都是布光要回答的问题。一件主件、若干陪衬、一处留白。看静物布光先分主次：一件主件最亮、陪衬次之、留白透气——三档亮度排好，画面才有秩序。
+看这张静物先找碗的高光与透光：单灯侧上的光如何在透明碗上留下高光、又如何穿透碗壁——水晶碗的布光，全在这些细节里。

@@ -77,8 +77,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 3310ed14f8e6cf8b9ecd1bc4c0b843159b61e90f0b2ebfdbfc079625559f2caf
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：俄亥俄州托莱多（Toledo）的托莱多与俄亥俄中央铁路（Toledo And Ohio Central Railroad）码头——铁路工人们在 Brown-Hoist 机械上、下摆姿势合影。记录出自数字公共图书馆联盟（DPLA）目录档案，经维基共享资源开放，公有领域。
+  
+  源站著录交代了地点与设施：码头位于莫米河（Maumee River）东岸，正对斯旺溪（Swan Creek）河口；Brown-Hoist Machine 是一种起重装卸机械，用来把货物从船搬上铁路货车。世纪之交的托莱多是五大湖铁路与水运的枢纽：湖上货船与陆上火车在此换手，码头的装卸工是城市劳工史的重要群体。这张合影照片的价值在「工人作为主角」：不是风景，而是劳动现场的人群。
+  
+  看这张照片先找机械的结构：吊臂、链条、轨道如何布局；再看工人的站位与姿势——一张合影背后的班组与工种，是铁路经济最基层的名单。
 ---
 
 ![Toledo And Ohio Central Railroad Docks](https://20century.chenhua.net/photos/1900s/auto-2fbc7a37-3310ed14.jpg)
 
-1900，北美。File URL IIIF manifest Catalog record；来源：维基共享资源，馆藏编号 File:Toledo And Ohio Central Railroad Docks, Toledo, Ohio (approximately 1900) - DPLA - 04bc4e3bbe28286d34bfb2832842ce2d.jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：俄亥俄州托莱多（Toledo）的托莱多与俄亥俄中央铁路（Toledo And Ohio Central Railroad）码头——铁路工人们在 Brown-Hoist 机械上、下摆姿势合影。记录出自数字公共图书馆联盟（DPLA）目录档案，经维基共享资源开放，公有领域。
+
+源站著录交代了地点与设施：码头位于莫米河（Maumee River）东岸，正对斯旺溪（Swan Creek）河口；Brown-Hoist Machine 是一种起重装卸机械，用来把货物从船搬上铁路货车。世纪之交的托莱多是五大湖铁路与水运的枢纽：湖上货船与陆上火车在此换手，码头的装卸工是城市劳工史的重要群体。这张合影照片的价值在「工人作为主角」：不是风景，而是劳动现场的人群。
+
+看这张照片先找机械的结构：吊臂、链条、轨道如何布局；再看工人的站位与姿势——一张合影背后的班组与工种，是铁路经济最基层的名单。

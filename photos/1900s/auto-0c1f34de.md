@@ -78,8 +78,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: dd8ebb016322a840583be5dabdc9c5abe4ad20b1de5a5f18f53bb25a0ae566c3
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1909 至 1920 年间的照片：「Botafogo Bay, Rio de Janeiro」——里约热内卢 BOTAFogo 湾。记录出自美国国会图书馆国家照片公司（National Photo Company）藏，编号 20412u，玻璃干版底片（5×7 英寸或更小），经维基共享资源开放，公有领域；记录作者不详，年代依馆藏著录。
+  
+  BOTAFogo 湾是里约热内卢海湾的组成部分，世纪之交的里约正在为首都现代化改造；国家照片公司是华盛顿的老牌摄影机构，其库存覆盖拉美各国的风景与城市影像——这类照片多受美国官方或商业委托拍摄，是「门罗主义」时代美国视线中南美的图像档案。
+  
+  看这张照片先注意海湾的水岸与山丘的关系：里约的城市依山海而建，BOTAFogo 湾的画面里，水面、坡地与建筑各就各位——一座城市的地理，就是它的照片构图。 里约的城市依山海而建，BOTAFogo 湾的画面里，水面、坡地与建筑各就各位——一座城市的地理，就是它的照片构图；海湾因此成为里约的名片。
 ---
 
 ![Botafogo Bay ca1910s Rio de Janeiro ph](https://20century.chenhua.net/photos/1900s/auto-0c1f34de-dd8ebb01.jpg)
 
-1909，中南美。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u.jpg。这是一张摄影影像。
+一张约 1909 至 1920 年间的照片：「Botafogo Bay, Rio de Janeiro」——里约热内卢 BOTAFogo 湾。记录出自美国国会图书馆国家照片公司（National Photo Company）藏，编号 20412u，玻璃干版底片（5×7 英寸或更小），经维基共享资源开放，公有领域；记录作者不详，年代依馆藏著录。
+
+BOTAFogo 湾是里约热内卢海湾的组成部分，世纪之交的里约正在为首都现代化改造；国家照片公司是华盛顿的老牌摄影机构，其库存覆盖拉美各国的风景与城市影像——这类照片多受美国官方或商业委托拍摄，是「门罗主义」时代美国视线中南美的图像档案。
+
+看这张照片先注意海湾的水岸与山丘的关系：里约的城市依山海而建，BOTAFogo 湾的画面里，水面、坡地与建筑各就各位——一座城市的地理，就是它的照片构图。 里约的城市依山海而建，BOTAFogo 湾的画面里，水面、坡地与建筑各就各位——一座城市的地理，就是它的照片构图；海湾因此成为里约的名片。

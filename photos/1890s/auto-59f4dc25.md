@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1890s
 place: 欧洲
 china: false
-creator: w:Francis Frith (1822-1898)
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -69,8 +69,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e3b7a6c10091b214b7084695f300532f51e34491b0c525640136b8f1e5561bcc
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1890 年的照片：伦敦国王街（King William Street）。记录出自弗兰西斯·弗里思（Francis Frith，1822–1898）藏品，经 Pamlin Pictures 授权，现藏维基共享资源，公有领域；编号 File:King William Street 1890.jpg。
+  
+  弗里思是维多利亚时代英国最重要的风景摄影家之一：从利物浦到埃及与圣地，他以「旅行摄影+出版」模式把英国与地中海的风景拍成照片卖给人——1850 年代起即建立规模化影室与经销网，其藏品在 20 世纪仍被大量授权，是「摄影商品化」的早期样板。国王街是伦敦金融城的街道，19 世纪末正值金融城扩张：银行、保险公司与蒸汽时代的办公楼沿街生长，马车与行人混行。此帧因此是伦敦金融城的世纪末切片。
+  
+  看这张照片先找街道的透视与建筑立面：维多利亚时代的银行与商行为石造古典立面；再看马车与行人的密度——金融城的速度感全在人流里；最后找招牌与店招，那是商业伦敦的文字景观。
 ---
 
 ![King William Street 1890](https://19century.chenhua.net/photos/1890s/auto-59f4dc25-e3b7a6c1.jpg)
 
-1890，欧洲。w:Francis Frith (1822-1898)；来源：维基共享资源，馆藏编号 File:King William Street 1890.jpg。这是一张摄影影像。
+一张 1890 年的照片：伦敦国王街（King William Street）。记录出自弗兰西斯·弗里思（Francis Frith，1822–1898）藏品，经 Pamlin Pictures 授权，现藏维基共享资源，公有领域；编号 File:King William Street 1890.jpg。
+
+弗里思是维多利亚时代英国最重要的风景摄影家之一：从利物浦到埃及与圣地，他以「旅行摄影+出版」模式把英国与地中海的风景拍成照片卖给人——1850 年代起即建立规模化影室与经销网，其藏品在 20 世纪仍被大量授权，是「摄影商品化」的早期样板。国王街是伦敦金融城的街道，19 世纪末正值金融城扩张：银行、保险公司与蒸汽时代的办公楼沿街生长，马车与行人混行。此帧因此是伦敦金融城的世纪末切片。
+
+看这张照片先找街道的透视与建筑立面：维多利亚时代的银行与商行为石造古典立面；再看马车与行人的密度——金融城的速度感全在人流里；最后找招牌与店招，那是商业伦敦的文字景观。

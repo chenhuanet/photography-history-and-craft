@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Gossen_Sixtar-7593.jpg/1920px-Gossen_Sixtar-7593.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/11/Gossen_Sixtar-7593.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2020 年 1 月 23 日拍摄的测光表照片：高森（Gossen）Sixtar 测光表，Raimond Spekking 摄，CC BY-SA 4.0 授权；源站编号含「Sixtar-7593」。
+  
+  原注的读法是「全能形态」：1960 年代经典型号，表身带入射光罩与反射式测光窗。点测光允许你对画面某一小块读数：1% 或 5% 的点测区域，让你对逆光下的人脸、舞台上的主角精确曝光；入射光罩与反射式测光窗并存的设计，是测光表的全能形态——一块表同时读「落下来的光」与「弹回来的光」。
+  
+  看点测先想读哪块：1% 点测对人脸、5% 点测对场景——点测的精度来自你把光圈得多小，入射罩与反射窗并存就是它的全能之处：白色球罩读入射、窗读反射，一块表覆盖两种读法——Sixtar 作为 1960 年代的经典型号，正是这种全能形态的代表。
 ---
 
 
 ![Gossen Sixtar 入射式测光表](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Gossen_Sixtar-7593.jpg/1920px-Gossen_Sixtar-7593.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2020 年 1 月 23 日拍摄的测光表照片：高森（Gossen）Sixtar 测光表，Raimond Spekking 摄，CC BY-SA 4.0 授权；源站编号含「Sixtar-7593」。
 
-2020，跨地域。Raimond Spekking；来源：维基共享资源，馆藏编号 File:Gossen Sixtar-7593.jpg。高森 Sixtar 测光表，1960 年代经典型号，表身带入射光罩与反射式测光窗。
+原注的读法是「全能形态」：1960 年代经典型号，表身带入射光罩与反射式测光窗。点测光允许你对画面某一小块读数：1% 或 5% 的点测区域，让你对逆光下的人脸、舞台上的主角精确曝光；入射光罩与反射式测光窗并存的设计，是测光表的全能形态——一块表同时读「落下来的光」与「弹回来的光」。
 
-点测光允许你对画面某一小块读数：1% 或 5% 的点测区域，让你对逆光下的人脸、舞台上的主角精确曝光。入射光罩与反射式测光窗并存的设计，是测光表的全能形态。看点测先想读哪块：1% 点测对人脸、5% 点测对场景——点测的精度来自你把光圈得多小。
+看点测先想读哪块：1% 点测对人脸、5% 点测对场景——点测的精度来自你把光圈得多小，入射罩与反射窗并存就是它的全能之处：白色球罩读入射、窗读反射，一块表覆盖两种读法——Sixtar 作为 1960 年代的经典型号，正是这种全能形态的代表。

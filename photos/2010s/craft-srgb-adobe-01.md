@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nuancier_Pantone_2_%28Cut_out%29.jpg/1920px-Nuancier_Pantone_2_%28Cut_out%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/dd/Nuancier_Pantone_2_%28Cut_out%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2015 年拍摄的潘通色卡裁切样本照片，原始上传者不详（Céréales Killer），衍生作品由 MagentaGreen 处理，CC BY-SA 3.0 授权；源站题名即「潘通色卡 2（裁切）」。
+  
+  原注把它读成「色域比较的实体教具」：同一片色彩，在不同空间里坐标不同、去向不同。潘通色卡是专色系统的物理载体——sRGB 与 Adobe RGB 是设备色彩空间，潘通是油墨色彩空间，三者之间的翻译靠 ICC 与人工校色，没有自动的完美转换。裁切样本让色卡从「整册」变成「可比较的片段」，正是做色域对照时的常用形态。
+  
+  看这张样本先找色块与编号的对应关系：专色的坐标写在纸上，换到屏幕空间就换了坐标——色彩空间的差异，从这张裁切样上看得见。
 ---
 
 
 ![潘通色卡裁切样本](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nuancier_Pantone_2_%28Cut_out%29.jpg/1920px-Nuancier_Pantone_2_%28Cut_out%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2015 年拍摄的潘通色卡裁切样本照片，原始上传者不详（Céréales Killer），衍生作品由 MagentaGreen 处理，CC BY-SA 3.0 授权；源站题名即「潘通色卡 2（裁切）」。
 
-2015，跨地域。Unknown Unknown origial uploader: Céréales Killer derivative work: MagentaGreen；来源：维基共享资源，馆藏编号 File:Nuancier Pantone 2 (Cut out).jpg。潘通色卡裁切样本：色域比较的实体教具——同一片色彩，在不同空间里坐标不同、去向不同。
+原注把它读成「色域比较的实体教具」：同一片色彩，在不同空间里坐标不同、去向不同。潘通色卡是专色系统的物理载体——sRGB 与 Adobe RGB 是设备色彩空间，潘通是油墨色彩空间，三者之间的翻译靠 ICC 与人工校色，没有自动的完美转换。裁切样本让色卡从「整册」变成「可比较的片段」，正是做色域对照时的常用形态。
 
-潘通色卡裁切样本：专色系统的物理载体。sRGB 与 Adobe RGB 是设备色彩空间，潘通是油墨色彩空间——三者之间的翻译靠 ICC 与人工校色，没有automatic 的完美转换。
+看这张样本先找色块与编号的对应关系：专色的坐标写在纸上，换到屏幕空间就换了坐标——色彩空间的差异，从这张裁切样上看得见。

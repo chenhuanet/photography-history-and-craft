@@ -77,8 +77,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1eeada89864b9cf28510a409ddd7d8810b8f946e610642a52170accf6278827d
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1920 年的湖滨纪实照片：泳装、戏水、码头、躺椅、湖岸与水面，夏季题材。影像出自匈牙利 Fortepong 开放图片库（编号 18212），源站以标签记录要素——bathing suit、bathing、river、pier、deck chair、shore、lake、water surface、summer，记录未署名作者，经维基共享资源开放，公有领域。
+  
+  标签即画面：泳装与戏水者是主体，码头、躺椅、湖岸与水面构成环境；照片与同库另一张海滩照片（4652）同属夏季日常档案，互为印证。
+  
+  二十年代的湖滨度假以泳装、码头与躺椅为标配，照片多为业余或影室记录，不为发表而生；Fortepong 的价值正在这类无名的休闲影像——它们不著名，却让「过去怎么过夏天」有图可查，是社会史的常规材料。
+  
+  看这张照片先找码头与躺椅的位置——水的用法决定了岸的形状，也决定了度假的节奏；无名者的夏天，比名人的旅行更接近时代。
 ---
 
 ![Bathing suit, bathing, river, pier, de](https://20century.chenhua.net/photos/1920s/auto-d5c40d3a-1eeada89.jpg)
 
-1920，跨地域。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer Fortepan 18212.jpg。这是一张摄影影像。
+一张 1920 年的湖滨纪实照片：泳装、戏水、码头、躺椅、湖岸与水面，夏季题材。影像出自匈牙利 Fortepong 开放图片库（编号 18212），源站以标签记录要素——bathing suit、bathing、river、pier、deck chair、shore、lake、water surface、summer，记录未署名作者，经维基共享资源开放，公有领域。
+
+标签即画面：泳装与戏水者是主体，码头、躺椅、湖岸与水面构成环境；照片与同库另一张海滩照片（4652）同属夏季日常档案，互为印证。
+
+二十年代的湖滨度假以泳装、码头与躺椅为标配，照片多为业余或影室记录，不为发表而生；Fortepong 的价值正在这类无名的休闲影像——它们不著名，却让「过去怎么过夏天」有图可查，是社会史的常规材料。
+
+看这张照片先找码头与躺椅的位置——水的用法决定了岸的形状，也决定了度假的节奏；无名者的夏天，比名人的旅行更接近时代。

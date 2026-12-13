@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Diapositive_impuret%C3%A9es.jpg/1920px-Diapositive_impuret%C3%A9es.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7a/Diapositive_impuret%C3%A9es.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2024 年 1 月 22 日下午拍摄的照片：带尘垢与划痕的幻灯片，PixelBrûlé 摄，CC BY-SA 4.0 授权；源站题名即「不洁的幻灯片」。
+  
+  原注的读法是「扫描是数字化的关口」：扫描是把胶片信息数字化的关口，尘点划痕在放大后无所遁形，清洁与修复由此开始。扫描前先分清幅面与类型（135/120/即时成像），决定扫描精度与流程——幅面越大、颗粒越细，扫描分辨率要求越高。带尘垢的幻灯片正是「先清洁再扫描」的现场教材。
+  
+  看这张幻灯片先找尘点与划痕的位置：放大后它们无处遁形——清洁与修复从扫描这一步开始，这是胶片数字化的第一道工序；幻灯片（diapositive）本身就是正像介质，扫描时更要注意尘垢在正像上的显眼程度。
 ---
 
 
 ![待扫描的幻灯片](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Diapositive_impuret%C3%A9es.jpg/1920px-Diapositive_impuret%C3%A9es.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2024 年 1 月 22 日下午拍摄的照片：带尘垢与划痕的幻灯片，PixelBrûlé 摄，CC BY-SA 4.0 授权；源站题名即「不洁的幻灯片」。
 
-2024，欧洲。PixelBrûlé；来源：维基共享资源，馆藏编号 File:Diapositive impuretées.jpg。带尘垢与划痕的幻灯片：扫描是把胶片信息数字化的关口，尘点划痕在放大后无所遁形，清洁与修复由此开始。
+原注的读法是「扫描是数字化的关口」：扫描是把胶片信息数字化的关口，尘点划痕在放大后无所遁形，清洁与修复由此开始。扫描前先分清幅面与类型（135/120/即时成像），决定扫描精度与流程——幅面越大、颗粒越细，扫描分辨率要求越高。带尘垢的幻灯片正是「先清洁再扫描」的现场教材。
 
-扫描是胶片数字化的关口：尘点划痕在放大后无所遁形，清洁与修复由此开始。扫描前先分清幅面与类型（135/120/即时成像），决定扫描精度与流程——幅面越大、颗粒越细，扫描分辨率要求越高。
+看这张幻灯片先找尘点与划痕的位置：放大后它们无处遁形——清洁与修复从扫描这一步开始，这是胶片数字化的第一道工序；幻灯片（diapositive）本身就是正像介质，扫描时更要注意尘垢在正像上的显眼程度。

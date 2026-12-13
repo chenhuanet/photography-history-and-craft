@@ -73,8 +73,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 3057308cc240d6396e7be8cc8dce6710581944de748b891c33381922976c566f
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1875 年的肖像照片：法国档案学家与地理学家 Avezac de Castera Macaya（Marie-Armand，1798–1875）。记录署名 Charles Reutlinger 工作室，经维基共享资源开放，公有领域。
+  
+  源站著录写明：这是 Avezac de Castera Macaya 的肖像，由 Reutlinger 工作室拍摄，属法国国家图书馆的影像库。Reutlinger 是 19 世纪巴黎最成功的摄影世家之一：工作室以高质量肖像闻名，客户包括学者、政治家与艺术家，肖像因此是那个年代知识界的「标准像」。1875 年正值这位档案学家去世之年，这张照片可能是其晚年留影——照片因此具有纪念意义；肖像照片在 1870 年代已是知识界的标准配置，学者的脸通过工作室的布光与姿态进入公共档案，成为民族记忆的一部分。
+  
+  看这张照片先看姿态与布光：Reutlinger 的肖像是那个年代的「标准像」语法；再看背景——学者肖像常见的书架或幕布，是身份布置的一部分。
 ---
 
 ![Avezac de Castera Macaya, Marie-Armand](https://19century.chenhua.net/photos/1870s/auto-2fd0a80e-3057308c.jpg)
 
-1875，跨地域。Charles Reutlinger；来源：维基共享资源，馆藏编号 File:Avezac de Castera Macaya, Marie-Armand-Pascal d', par Ch.Reutlinger, BNF Gallica.jpg。这是一张摄影影像。
+一张 1875 年的肖像照片：法国档案学家与地理学家 Avezac de Castera Macaya（Marie-Armand，1798–1875）。记录署名 Charles Reutlinger 工作室，经维基共享资源开放，公有领域。
+
+源站著录写明：这是 Avezac de Castera Macaya 的肖像，由 Reutlinger 工作室拍摄，属法国国家图书馆的影像库。Reutlinger 是 19 世纪巴黎最成功的摄影世家之一：工作室以高质量肖像闻名，客户包括学者、政治家与艺术家，肖像因此是那个年代知识界的「标准像」。1875 年正值这位档案学家去世之年，这张照片可能是其晚年留影——照片因此具有纪念意义；肖像照片在 1870 年代已是知识界的标准配置，学者的脸通过工作室的布光与姿态进入公共档案，成为民族记忆的一部分。
+
+看这张照片先看姿态与布光：Reutlinger 的肖像是那个年代的「标准像」语法；再看背景——学者肖像常见的书架或幕布，是身份布置的一部分。

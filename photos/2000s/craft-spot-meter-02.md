@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/b/b5/My_Weston_Master_V_%283912298288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b5/My_Weston_Master_V_%283912298288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2009 年 9 月 12 日由 George Rex from London 拍摄的 Sangamo Weston Master V 测光表照片：记录来源维基共享资源，授权 CC BY-SA 2.0。画面呈现 Weston Master V 测光表——硒光电池供电，无需电池即可工作，是胶片时代的经典工具；硒光电池把光能直接转为电流，不依赖电池，缺点是对弱光响应有限，但「永远不会没电」是它的卖点，测光表在关键时刻掉链子是摄影者最深的恐惧。点测光允许你对画面某一小块读数：1% 或 5% 的点测区域，让你对逆光下的人脸、舞台上的主角精确曝光；入射光罩与反射式测光窗并存的设计，是测光表的全能形态——一块表管两种读法，胶片时代的全能工具。
+  
+  点测先想读哪块：1% 点测对人脸、5% 点测对场景——点测的精度来自你把光圈得多小；再看硒光电池窗——无电池供电的时代特征。Weston Master V 的刻度盘上印着 ASA 与 DIN 双标准，胶片时代的感光度换算全靠它——工具的「全能」是时代的产物。
 ---
 
 
 ![Weston Master V 测光表](https://upload.wikimedia.org/wikipedia/commons/b/b5/My_Weston_Master_V_%283912298288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2009 年 9 月 12 日由 George Rex from London 拍摄的 Sangamo Weston Master V 测光表照片：记录来源维基共享资源，授权 CC BY-SA 2.0。画面呈现 Weston Master V 测光表——硒光电池供电，无需电池即可工作，是胶片时代的经典工具；硒光电池把光能直接转为电流，不依赖电池，缺点是对弱光响应有限，但「永远不会没电」是它的卖点，测光表在关键时刻掉链子是摄影者最深的恐惧。点测光允许你对画面某一小块读数：1% 或 5% 的点测区域，让你对逆光下的人脸、舞台上的主角精确曝光；入射光罩与反射式测光窗并存的设计，是测光表的全能形态——一块表管两种读法，胶片时代的全能工具。
 
-2009，北美。George Rex from London, England；来源：维基共享资源，馆藏编号 File:My Weston Master V (3912298288).jpg。Sangamo Weston Master V 测光表，硒光电池供电，无需电池即可工作，是胶片时代的经典工具。
-
-点测光允许你对画面某一小块读数：1% 或 5% 的点测区域，让你对逆光下的人脸、舞台上的主角精确曝光。入射光罩与反射式测光窗并存的设计，是测光表的全能形态。看点测先想读哪块：1% 点测对人脸、5% 点测对场景——点测的精度来自你把光圈得多小。
+点测先想读哪块：1% 点测对人脸、5% 点测对场景——点测的精度来自你把光圈得多小；再看硒光电池窗——无电池供电的时代特征。Weston Master V 的刻度盘上印着 ASA 与 DIN 双标准，胶片时代的感光度换算全靠它——工具的「全能」是时代的产物。

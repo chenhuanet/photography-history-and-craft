@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 跨地域
 china: false
-creator: Julien Vallou de Villeneuve (French, 1795–1866)
+creator: Julien Vallou de Villeneuve
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 759de45503709c8172ea431d4df8a5816f39ae02ebea47a8719d0eeadb30f59a
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1850 年代中期的照片，源站题名「Mr. Leroux in the Role of Alceste in Le Misanthrope」——勒鲁先生在莫里哀《厌世者》中饰演阿尔塞斯特的剧照。记录署名 Julien Vallou de Villeneuve（法国，1795–1866），他是巴黎早期摄影与石印出身，1850 年代已从事摄影，现藏克利夫兰艺术博物馆（编号 1997.42），CC0 开放。
+  
+  戏剧剧照是 1850 年代摄影的新题材：舞台人物被灯光固定，摄影为戏剧留下「演出档案」——莫里哀经典剧目的角色照，兼具文献与纪念价值。Vallou de Villeneuve 早年以石印版画知名，后转向摄影，这张剧照正处他从版画思维转向影像思维的时期。照片为纪实照片类别，具体印相工艺源站未著录。
+  
+  看这张照片先看戏装与姿态：演员在台上扮成角色，照片把角色再扮成「影像」——两层扮演叠加，一张剧照因此是戏剧史的切片——莫里哀的台词活在剧场里，阿尔塞斯特的姿态活在照片里。
 ---
 
 ![Mr. Leroux in the Role of Alceste in Le Misanthrope](https://19century.chenhua.net/photos/1850s/cle-0b506c6f-759de455.jpg)
 
-mid-1850s，跨地域。Julien Vallou de Villeneuve (French, 1795–1866)；来源：克利夫兰艺术博物馆，馆藏编号 1997.42。这是一张摄影影像。
+一张 1850 年代中期的照片，源站题名「Mr. Leroux in the Role of Alceste in Le Misanthrope」——勒鲁先生在莫里哀《厌世者》中饰演阿尔塞斯特的剧照。记录署名 Julien Vallou de Villeneuve（法国，1795–1866），他是巴黎早期摄影与石印出身，1850 年代已从事摄影，现藏克利夫兰艺术博物馆（编号 1997.42），CC0 开放。
+
+戏剧剧照是 1850 年代摄影的新题材：舞台人物被灯光固定，摄影为戏剧留下「演出档案」——莫里哀经典剧目的角色照，兼具文献与纪念价值。Vallou de Villeneuve 早年以石印版画知名，后转向摄影，这张剧照正处他从版画思维转向影像思维的时期。照片为纪实照片类别，具体印相工艺源站未著录。
+
+看这张照片先看戏装与姿态：演员在台上扮成角色，照片把角色再扮成「影像」——两层扮演叠加，一张剧照因此是戏剧史的切片——莫里哀的台词活在剧场里，阿尔塞斯特的姿态活在照片里。

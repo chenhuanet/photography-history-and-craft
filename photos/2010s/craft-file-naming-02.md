@@ -59,12 +59,23 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Overhead_desktop_workspace_%28Unsplash%29.jpg/1920px-Overhead_desktop_workspace_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8a/Overhead_desktop_workspace_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2017 年 5 月 30 日发布的俯拍桌面工作区照片，Jeff Sheldon（ugmonk）摄，CC0 授权，经维基共享资源以 Unsplash 来源上传。
+  
+  原注的读法是「文件管理体系的物理隐喻」：俯拍的桌面工作区——电脑、手机与笔记各就各位，秩序先于效率。俯拍视角把桌面变成一张平面图：每件物品的边界与位置都一目了然，这正是整理术的核心画面。文件管理同理——固定位置、固定格式、可检索，找得到才谈得上管理。
+  
+  日期前缀加主题关键词是最小可行方案，混乱的命名等于没有命名。
+  
+  看这张俯拍图先找「分区」：电脑区、书写区、杂物区各在哪个位置——物理桌面的分区逻辑，就是数字文件库的目录逻辑。
 ---
 
 
 ![俯拍工作区](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Overhead_desktop_workspace_%28Unsplash%29.jpg/1920px-Overhead_desktop_workspace_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2017 年 5 月 30 日发布的俯拍桌面工作区照片，Jeff Sheldon（ugmonk）摄，CC0 授权，经维基共享资源以 Unsplash 来源上传。
 
-2017，跨地域。Jeff Sheldon ugmonk；来源：维基共享资源，馆藏编号 File:Overhead desktop workspace (Unsplash).jpg。俯拍的桌面工作区：电脑、手机与笔记各就各位，文件管理体系的物理隐喻——秩序先于效率。
+原注的读法是「文件管理体系的物理隐喻」：俯拍的桌面工作区——电脑、手机与笔记各就各位，秩序先于效率。俯拍视角把桌面变成一张平面图：每件物品的边界与位置都一目了然，这正是整理术的核心画面。文件管理同理——固定位置、固定格式、可检索，找得到才谈得上管理。
 
-文件命名如同桌面整理：固定位置、固定格式、可检索。日期前缀加主题关键词是最小可行方案——找得到才谈得上管理，命名混乱的文件库等于没有文件库。看文件库先查命名规则：日期前缀是否统一、关键词是否在文件名里——找不到的文件等于不存在，命名是管理的第一课。
+日期前缀加主题关键词是最小可行方案，混乱的命名等于没有命名。
+
+看这张俯拍图先找「分区」：电脑区、书写区、杂物区各在哪个位置——物理桌面的分区逻辑，就是数字文件库的目录逻辑。

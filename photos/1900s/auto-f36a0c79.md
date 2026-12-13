@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 中国
 china: true
-creator: From an album of 104 photographs compiled by Sir G Richardson, 1897-1901
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -76,8 +76,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 566a0c3d5130b06c283f8336cc75e7199535e40f971a87d00a5b547f683ab352
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1900 年的纪实照片：北京天坛的印度军队。记录作者不详，来源维基共享资源，公有领域；源站著录注明：出自 G. Richardson 爵士 1897 至 1901 年间汇编的一册 104 张照片相册；第三次中国战争（义和团运动）期间，孟加拉枪骑兵团（16th Bengal Lancers）作为联军一部前往北京，解围被围困的各国公使馆，该团率先抵达美国公使馆，并以赠礼表达敬意。
+  
+  1900 年的北京正值义和团运动与八国联军之役：天坛作为皇家祭天建筑群，被联军用作营地与驻 địa；这张照片记录的印度士兵在天坛的场景，是这场战争的影像见证之一。看这张照片先找天坛的建筑：祈年殿或圜丘的轮廓在照片中的位置；再看士兵的队列与装备——殖民军队的形态。
+  
+  Richardson 爵士的相册是记录这场战争的第一手影像；这张照片经维基共享资源流传，公有领域开放。
+  
+  看这张照片先找天坛的标志性建筑：蓝色琉璃瓦与白色栏杆的画面辨识度高；再看士兵与建筑的比例——皇家祭坛与外国军队同框的历史时刻。
 ---
 
 ![Indian troops at Temple of Heaven Peki](https://20century.chenhua.net/photos/1900s/auto-f36a0c79-566a0c3d.jpg)
 
-1900，中国。From an album of 104 photographs compiled by Sir G Richardson, 1897-1901；来源：维基共享资源，馆藏编号 File:Indian troops at Temple of Heaven Peking 1900.jpg。这是一张摄影影像。
+一张 1900 年的纪实照片：北京天坛的印度军队。记录作者不详，来源维基共享资源，公有领域；源站著录注明：出自 G. Richardson 爵士 1897 至 1901 年间汇编的一册 104 张照片相册；第三次中国战争（义和团运动）期间，孟加拉枪骑兵团（16th Bengal Lancers）作为联军一部前往北京，解围被围困的各国公使馆，该团率先抵达美国公使馆，并以赠礼表达敬意。
+
+1900 年的北京正值义和团运动与八国联军之役：天坛作为皇家祭天建筑群，被联军用作营地与驻 địa；这张照片记录的印度士兵在天坛的场景，是这场战争的影像见证之一。看这张照片先找天坛的建筑：祈年殿或圜丘的轮廓在照片中的位置；再看士兵的队列与装备——殖民军队的形态。
+
+Richardson 爵士的相册是记录这场战争的第一手影像；这张照片经维基共享资源流传，公有领域开放。
+
+看这张照片先找天坛的标志性建筑：蓝色琉璃瓦与白色栏杆的画面辨识度高；再看士兵与建筑的比例——皇家祭坛与外国军队同框的历史时刻。

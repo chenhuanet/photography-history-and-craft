@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/0/05/Ida_Wyman_in_the_ACME_Darkroom_%281943_ACME_press_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/05/Ida_Wyman_in_the_ACME_Darkroom_%281943_ACME_press_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1943 年 6 月 25 日由 ACME 新闻图片社拍摄的艾达·怀曼在暗房工作的照片：记录来源维基共享资源，公有领域。画面呈现怀曼在暗房里操作——她后来成为《时尚》（Vogue）的传奇摄影师，早年从世界博览会买来第一台相机，从助理做到摄影团队的一员；暗房是那个年代照片的出生地：每一张报纸与杂志照片都经显影、停显、定影、水洗的流程，温度与时间决定影调。暗房是摄影的另一半：显影、停显、定影、水洗，每一步的温度与时间决定影调；从报纸照片到个人暗房，暗房既是技术也是仪式——照片在药水里慢慢浮现的过程，是数字时代稀缺的「等待」。
+  
+  这张照片先看暗房的设备：放大机、显影盘与安全灯——暗房的标准配置；再看怀曼的手与药水盘——照片在她手里慢慢浮现的瞬间。
 ---
 
 
 ![艾达·怀曼在暗房](https://upload.wikimedia.org/wikipedia/commons/0/05/Ida_Wyman_in_the_ACME_Darkroom_%281943_ACME_press_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 1943 年 6 月 25 日由 ACME 新闻图片社拍摄的艾达·怀曼在暗房工作的照片：记录来源维基共享资源，公有领域。画面呈现怀曼在暗房里操作——她后来成为《时尚》（Vogue）的传奇摄影师，早年从世界博览会买来第一台相机，从助理做到摄影团队的一员；暗房是那个年代照片的出生地：每一张报纸与杂志照片都经显影、停显、定影、水洗的流程，温度与时间决定影调。暗房是摄影的另一半：显影、停显、定影、水洗，每一步的温度与时间决定影调；从报纸照片到个人暗房，暗房既是技术也是仪式——照片在药水里慢慢浮现的过程，是数字时代稀缺的「等待」。
 
-1943，北美。ACME Newspictures；来源：维基共享资源，馆藏编号 File:Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg。1943年，艾达·怀曼在ACME新闻图片社暗房工作：她从世界博览会买来第一台相机，后来成为摄影团队成员——暗房是那个年代照片的出生地。
-
-暗房是摄影的另一半：显影、停显、定影、水洗，每一步的温度与时间决定影调。从报纸照片到个人暗房，暗房既是技术也是仪式——照片在药水里慢慢浮现的过程，是数字时代稀缺的“等待”。
+这张照片先看暗房的设备：放大机、显影盘与安全灯——暗房的标准配置；再看怀曼的手与药水盘——照片在她手里慢慢浮现的瞬间。

@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/5/5f/Sekonic_L-358_Flash_Master.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5f/Sekonic_L-358_Flash_Master.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2008 年 11 月 16 日由 Charles Lanteigne 拍摄的世光（Sekonic）L-358 Flash Master 闪光测光表照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现 L-358 测光表——引闪闪光的瞬间读数，闪光曝光不靠估计靠测量；闪光测光表读的是闪光的累积光量，配合 GN 值换算距离与光圈，把「凭感觉闪」变成「按表闪」。测光表是曝光的外置眼睛：入射式读照向被摄体的光，反射式读被摄体反射的光；点测允许你对画面某一小块读数——暗场景与逆光下，测光表比机身测光更稳。L-358 是闪光测光的经典：闪光灯输出量（GN）与距离、光圈的换算在它上面一目了然，闪光曝光的数学问题被一台小表解决。
+  
+  测光表先分入射反射：入射罩读照向主体的光，反射窗读主体弹回的光——暗场景用入射，逆光用点测；再看闪光同步接口——闪光曝光的触发方式。 表是最可靠的证人。
 ---
 
 
 ![世光 L-358 Flash Master](https://upload.wikimedia.org/wikipedia/commons/5/5f/Sekonic_L-358_Flash_Master.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2008 年 11 月 16 日由 Charles Lanteigne 拍摄的世光（Sekonic）L-358 Flash Master 闪光测光表照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现 L-358 测光表——引闪闪光的瞬间读数，闪光曝光不靠估计靠测量；闪光测光表读的是闪光的累积光量，配合 GN 值换算距离与光圈，把「凭感觉闪」变成「按表闪」。测光表是曝光的外置眼睛：入射式读照向被摄体的光，反射式读被摄体反射的光；点测允许你对画面某一小块读数——暗场景与逆光下，测光表比机身测光更稳。L-358 是闪光测光的经典：闪光灯输出量（GN）与距离、光圈的换算在它上面一目了然，闪光曝光的数学问题被一台小表解决。
 
-2008，跨地域。Charles Lanteigne；来源：维基共享资源，馆藏编号 File:Sekonic L-358 Flash Master.jpg。世光 L-358 闪光测光表：引闪闪光的瞬间读数，闪光曝光不靠估计靠测量。
-
-测光表是曝光的外置眼睛：入射式读照向被摄体的光，反射式读被摄体反射的光。点测允许你对画面某一小块读数——暗场景与逆光下，测光表比机身测光更稳。看测光表先分入射反射：入射罩读照向主体的光，反射窗读主体弹回的光——暗场景用入射，逆光用点测。
+测光表先分入射反射：入射罩读照向主体的光，反射窗读主体弹回的光——暗场景用入射，逆光用点测；再看闪光同步接口——闪光曝光的触发方式。 表是最可靠的证人。

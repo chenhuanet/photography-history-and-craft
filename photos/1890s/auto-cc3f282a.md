@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Diapositief_glaspositief_tover
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -80,8 +80,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a338b7bc19c218575d36748435298d37f0e1fd575902a308488c1c340b07b0ba
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1890 至 1930 年间的玻璃干版幻灯正片：「De gelaarsde kat」系列第 3 号。源站著录写明尺寸为全幅高 8.5 厘米、宽 10 厘米，原件类型是幻灯正片（diapositief），藏荷兰 MAS 博物馆藏品的数字资产，作者不详，经维基共享资源开放，CC0。
+  
+  「De gelaarsde kat」是《穿靴子的猫》——流传很广的童话篇名。幻灯正片是电气照明普及之前家庭与社团娱乐的核心载体：摄影师或幻灯片制作者把题材拍上玻璃干版，配上片框，用 Magic lantern（幻灯机）投在白墙上放映，故事就着光讲故事。把童话做成成套幻灯系列（著录标为第四版第 3 号），说明这类图像是流水线产品，面向市集与家庭的娱乐市场——在电影出现之前，幻灯就是「会动的画」。
+  
+  看这张正片先注意玻璃的质感与边缘的片框痕迹：手指捏得住的那一小块玻璃，装着一整个童话——在屏幕时代之前，故事的「画面」是这样的物质。
 ---
 
 ![Diapositief glaspositief toverlantaarn](https://19century.chenhua.net/photos/1890s/auto-cc3f282a-a338b7bc.jpg)
 
-1890，跨地域。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde kat (4e verz.) – nr. 3, asset aNrhPJgQKhVmLXmTJ8EDx6Wu.jpg。这是一张摄影影像。
+一张约 1890 至 1930 年间的玻璃干版幻灯正片：「De gelaarsde kat」系列第 3 号。源站著录写明尺寸为全幅高 8.5 厘米、宽 10 厘米，原件类型是幻灯正片（diapositief），藏荷兰 MAS 博物馆藏品的数字资产，作者不详，经维基共享资源开放，CC0。
+
+「De gelaarsde kat」是《穿靴子的猫》——流传很广的童话篇名。幻灯正片是电气照明普及之前家庭与社团娱乐的核心载体：摄影师或幻灯片制作者把题材拍上玻璃干版，配上片框，用 Magic lantern（幻灯机）投在白墙上放映，故事就着光讲故事。把童话做成成套幻灯系列（著录标为第四版第 3 号），说明这类图像是流水线产品，面向市集与家庭的娱乐市场——在电影出现之前，幻灯就是「会动的画」。
+
+看这张正片先注意玻璃的质感与边缘的片框痕迹：手指捏得住的那一小块玻璃，装着一整个童话——在屏幕时代之前，故事的「画面」是这样的物质。

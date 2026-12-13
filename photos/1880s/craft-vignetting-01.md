@@ -61,12 +61,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/San_Carlos_Apache_woman_%28F24259_DPLW%29.jpg/1920px-San_Carlos_Apache_woman_%28F24259_DPLW%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/90/San_Carlos_Apache_woman_%28F24259_DPLW%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张圣卡洛斯（San Carlos）Apache 女性的工作室肖像，约 1883 至 1888 年间拍摄：记录署名 A. Frank Randall，来源维基共享资源，公有领域，原图说明明确标注为晕影（vignette）肖像。画面中女性身着传统与殖民时期混合的服饰，面对镜头——这类工作室肖像是 19 世纪末美国西部对原住民的「记录」，既有民族志意图也有肖像生意；被摄者坐在临时搭起的工作室里，照片既是档案也是商品。晕影是画面边缘的自然变暗：19 世纪肖像的柔边晕影既是当时镜头与工艺的特性，也是审美选择——把视线引向中心，柔边让面孔成为唯一清晰的存在；圣卡洛斯 Apache 女性与林肯的 CDV 肖像都受此风尚影响，边缘的柔退晕让所有阶层的人共享同一种「肖像尊严」。
+  
+  这张照片先看边缘：面孔到边缘的柔退晕如何把背景让位给主体；再看眼神——工作室肖像里最难得的是被摄者与镜头的对视。
 ---
 
 
 ![圣卡洛斯 Apache 女性柔边肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/San_Carlos_Apache_woman_%28F24259_DPLW%29.jpg/1920px-San_Carlos_Apache_woman_%28F24259_DPLW%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张圣卡洛斯（San Carlos）Apache 女性的工作室肖像，约 1883 至 1888 年间拍摄：记录署名 A. Frank Randall，来源维基共享资源，公有领域，原图说明明确标注为晕影（vignette）肖像。画面中女性身着传统与殖民时期混合的服饰，面对镜头——这类工作室肖像是 19 世纪末美国西部对原住民的「记录」，既有民族志意图也有肖像生意；被摄者坐在临时搭起的工作室里，照片既是档案也是商品。晕影是画面边缘的自然变暗：19 世纪肖像的柔边晕影既是当时镜头与工艺的特性，也是审美选择——把视线引向中心，柔边让面孔成为唯一清晰的存在；圣卡洛斯 Apache 女性与林肯的 CDV 肖像都受此风尚影响，边缘的柔退晕让所有阶层的人共享同一种「肖像尊严」。
 
-1883，北美。Randall, A. Frank. (but see [1] )；来源：维基共享资源，馆藏编号 File:San Carlos Apache woman (F24259 DPLW).jpg。圣卡洛斯 Apache 女性的工作室肖像，1883–1890 年代间。原图说明明确标注 vignette 肖像：边缘柔和退晕是当时的审美惯例。
-
-晕影（vignetting）：画面边缘自然变暗。19 世纪肖像的柔边晕影是镜头与工艺的特性，也是审美选择——把视线引向中心。圣卡洛斯 Apache 女性、林肯的 CDV 肖像，柔边让面孔成为唯一清晰的存在。
+这张照片先看边缘：面孔到边缘的柔退晕如何把背景让位给主体；再看眼神——工作室肖像里最难得的是被摄者与镜头的对视。

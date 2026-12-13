@@ -78,8 +78,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 8f26563d5dbb61261541aa5a250e8ba13d499f9dddadce58610a596f322787dc
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1898 年 7 月的纪实照片：「Opening ceremony of the Salisbury Bridge, Makupa Causeway, Kenya」——肯尼亚马库帕堤道上的索尔兹伯里桥通车典礼。记录不详，经维基共享资源开放，公有领域。源站著录写明：照片中可见锡克人；另有来源称照片摄于 1890 年，但桥梁记录为 1898 年 7 月通车，正文依通车年代处理。
+  
+  马库帕堤道连接今蒙巴萨与蒙巴萨岛，是英属东非铁路体系的配套工程；十九世纪末，英国印度军队的锡克士兵被调往东非参与修路与建设，这张典礼照片因此留下了锡克人在东非的早期影像之一。典礼影像属于殖民工程的纪念摄影：桥是工程，照片是宣言——通车仪式被拍下来，就是给工程一个可以流传的开场。
+  
+  看这张照片先找典礼的人群与桥体：仪式的位置、桥的走向与堤道的延伸——一座桥的通车礼，就是一场微型的地缘政治演出。
 ---
 
 ![Opening ceremony of the Salisbury Brid](https://19century.chenhua.net/photos/1890s/auto-f1e50e0a-8f26563d.jpg)
 
-1898，撒哈拉以南非洲。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:Opening ceremony of the Salisbury Bridge, Makupa Causeway, Kenya, July 1898.jpg。这是一张摄影影像。
+一张 1898 年 7 月的纪实照片：「Opening ceremony of the Salisbury Bridge, Makupa Causeway, Kenya」——肯尼亚马库帕堤道上的索尔兹伯里桥通车典礼。记录不详，经维基共享资源开放，公有领域。源站著录写明：照片中可见锡克人；另有来源称照片摄于 1890 年，但桥梁记录为 1898 年 7 月通车，正文依通车年代处理。
+
+马库帕堤道连接今蒙巴萨与蒙巴萨岛，是英属东非铁路体系的配套工程；十九世纪末，英国印度军队的锡克士兵被调往东非参与修路与建设，这张典礼照片因此留下了锡克人在东非的早期影像之一。典礼影像属于殖民工程的纪念摄影：桥是工程，照片是宣言——通车仪式被拍下来，就是给工程一个可以流传的开场。
+
+看这张照片先找典礼的人群与桥体：仪式的位置、桥的走向与堤道的延伸——一座桥的通车礼，就是一场微型的地缘政治演出。

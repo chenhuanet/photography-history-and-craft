@@ -70,8 +70,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 7deb398569b3d0babd0766f8d8a017126ebe9445149aeabcedb9fa935dff51e6
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1930 年 11 月 10 日的新闻照片：Maria Rasputin 接受采访。影像由法国 Mcurisse 通讯社（Agence de presse Meurisse）拍摄；源站著录：格里高利·拉斯普京之女 Maria Rasputin（1898–1977）接受西班牙杂志《Estampa》记者采访。影像出自法国国家图书馆系统流通。经维基共享资源开放，公有领域。
+  
+  画面以采访场景为主体：Maria Rasputin 与记者的对话状态构成场景；她的身份（沙皇俄国妖僧拉斯普京之女）使这张照片兼具新闻与历史人物档案价值——流亡者的媒体形象管理。
+  
+  1930 年的 Maria Rasputin 流亡欧洲，以写作与公开露面维持生计；西班牙杂志《Estampa》的采访说明她仍是话题人物；这张照片因此是流亡史与媒体史的交叉档案——旧世界的残余如何在新世界被消费。
+  
+  看这张照片先找采访的场景设置——记者与被访者的位置；一张照片里的采访，是历史人物流亡期的形象工程。
 ---
 
 ![Maria Rasputin 1930](https://20century.chenhua.net/photos/1930s/auto-b0dfe8e2-7deb3985.jpg)
 
-1930，跨地域。Agence de presse Meurisse；来源：维基共享资源，馆藏编号 File:Maria Rasputin 1930.jpg。这是一张摄影影像。
+一张 1930 年 11 月 10 日的新闻照片：Maria Rasputin 接受采访。影像由法国 Mcurisse 通讯社（Agence de presse Meurisse）拍摄；源站著录：格里高利·拉斯普京之女 Maria Rasputin（1898–1977）接受西班牙杂志《Estampa》记者采访。影像出自法国国家图书馆系统流通。经维基共享资源开放，公有领域。
+
+画面以采访场景为主体：Maria Rasputin 与记者的对话状态构成场景；她的身份（沙皇俄国妖僧拉斯普京之女）使这张照片兼具新闻与历史人物档案价值——流亡者的媒体形象管理。
+
+1930 年的 Maria Rasputin 流亡欧洲，以写作与公开露面维持生计；西班牙杂志《Estampa》的采访说明她仍是话题人物；这张照片因此是流亡史与媒体史的交叉档案——旧世界的残余如何在新世界被消费。
+
+看这张照片先找采访的场景设置——记者与被访者的位置；一张照片里的采访，是历史人物流亡期的形象工程。

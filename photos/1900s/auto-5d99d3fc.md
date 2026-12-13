@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 北美
 china: false
-creator: Miscellaneous Items in High Demand, PPOC, Library of Congress
+creator: Library of Congress
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -79,8 +79,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 47183835039012f0158452305c9fd7bb66763712ac58778dbd25d4373bc8eb0d
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1901 年的玻璃底片照片：从特拉华大道（Delaware Avenue）东望 E 街西南（S.W.）北侧，街角一家杂货店，编号 LCCN2016647106，美国国会图书馆藏，玻璃底片 13×18 厘米（5×7 英寸格式），公有领域。源站著录给出馆藏链接与题名。
+  
+  源站著录没有点明城市，但 E 街西南与特拉华大道相交的街区格局指向华盛顿特区——西南区在世纪之交是非裔社区与商业混合的地带；街角杂货店是 neighborhood 的日常经济单位，也是街区社交的节点。玻璃底片是那个年代商业与档案摄影的标准载体，5×7 英寸底片多用于城市记录、保险勘察与房地产档案。照片经维基共享资源开放，公有领域。
+  
+  看这张照片先找街角店的门面与人行道上的货箱：世纪之交美国城市的街角经济，就写在一间杂货店的招牌上——街角是街区的最小经济单元，也是它的社交中心。
 ---
 
 ![View of E Street, S.W., North side, lo](https://20century.chenhua.net/photos/1900s/auto-5d99d3fc-47183835.jpg)
 
-1901，北美。Miscellaneous Items in High Demand, PPOC, Library of Congress；来源：维基共享资源，馆藏编号 File:View of E Street, S.W., North side, looking East from Delaware Avenue, showing a grocery store on the corner LCCN2016647106.jpg。这是一张摄影影像。
+一张 1901 年的玻璃底片照片：从特拉华大道（Delaware Avenue）东望 E 街西南（S.W.）北侧，街角一家杂货店，编号 LCCN2016647106，美国国会图书馆藏，玻璃底片 13×18 厘米（5×7 英寸格式），公有领域。源站著录给出馆藏链接与题名。
+
+源站著录没有点明城市，但 E 街西南与特拉华大道相交的街区格局指向华盛顿特区——西南区在世纪之交是非裔社区与商业混合的地带；街角杂货店是 neighborhood 的日常经济单位，也是街区社交的节点。玻璃底片是那个年代商业与档案摄影的标准载体，5×7 英寸底片多用于城市记录、保险勘察与房地产档案。照片经维基共享资源开放，公有领域。
+
+看这张照片先找街角店的门面与人行道上的货箱：世纪之交美国城市的街角经济，就写在一间杂货店的招牌上——街角是街区的最小经济单元，也是它的社交中心。

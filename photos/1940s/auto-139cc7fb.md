@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1940s
 place: 欧洲
 china: false
-creator: Ministry of Information Photo Division Photographer
+creator: Ministry of Information Photo Division
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 4bcce31c98a59a742e5ad3c07e1605483bd5eefc5770cc7164067c43ff6e1b6e
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1943 年的英国战时纪实照片：皇家兵工厂的食堂里，女战时工人们围桌午餐、吸烟、听音乐；座位已经坐满，有些人只能站在房间四周。记录出自情报部摄影处（Ministry of Information Photo Division），影像属帝国战争博物馆馆藏（编号 D 15544），经维基共享资源开放，公有领域。
+  
+  战时英国把「福利设施」当成军工生产的一环：兵工厂不仅管吃饭，还管消遣——食堂里的音乐与休息，被官方视为维持士气的正经事。这张照片正是情报部宣传摄影的典型题材：女工们不在生产线上，而是在午餐时间里，被拍摄成「后方生活正常运转」的证据。生产与休息同框，是战时影像最常见的语法；这类照片后来也常被报刊用作「后方安定」的插图。
+  
+  看这张照片先找声音的来源：音乐从哪里来、围站的人望向哪里——一顿午饭里的秩序，就是战时生产线的另一面。
 ---
 
 ![Welfare Facilities at a Royal Ordnance](https://20century.chenhua.net/photos/1940s/auto-139cc7fb-4bcce31c.jpg)
 
-1943，欧洲。Ministry of Information Photo Division Photographer；来源：维基共享资源，馆藏编号 File:Welfare Facilities at a Royal Ordnance Factory, Britain, 1943 D15544.jpg。这是一张摄影影像。
+一张 1943 年的英国战时纪实照片：皇家兵工厂的食堂里，女战时工人们围桌午餐、吸烟、听音乐；座位已经坐满，有些人只能站在房间四周。记录出自情报部摄影处（Ministry of Information Photo Division），影像属帝国战争博物馆馆藏（编号 D 15544），经维基共享资源开放，公有领域。
+
+战时英国把「福利设施」当成军工生产的一环：兵工厂不仅管吃饭，还管消遣——食堂里的音乐与休息，被官方视为维持士气的正经事。这张照片正是情报部宣传摄影的典型题材：女工们不在生产线上，而是在午餐时间里，被拍摄成「后方生活正常运转」的证据。生产与休息同框，是战时影像最常见的语法；这类照片后来也常被报刊用作「后方安定」的插图。
+
+看这张照片先找声音的来源：音乐从哪里来、围站的人望向哪里——一顿午饭里的秩序，就是战时生产线的另一面。

@@ -77,8 +77,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: f656a671c3e9a3d37de0cf45c338dd4ae1a283f6130570b225aebe80cc39c6a6
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：两张并列的政治人物肖像——威廉·詹宁斯·布莱恩（William Jennings Bryan）、查尔斯·A·汤恩（Charles A. Towne）与阿德莱·史蒂文森一世（Adlai Stevenson I）。记录署名路易斯·雷·博斯特维克（Louis Ray Bostwick），刊于《奥马哈 Illustrated Bee》画报，藏于 newspapers.com 数字档案，经维基共享资源开放，公有领域。
+  
+  源站著录给出了确切的时间锚：1900 年 7 月 15 日。这三位都活跃于 1900 年的美国政治舞台——布莱恩与史蒂文森是 1896 年总统大选人民党–民主党 ticket 的搭档，1900 年又以白银议题重新结盟；汤恩则以「黄金党」候选人身份加入。报纸摄影记录候选人与政治集会，是世纪之交民主政治的视觉日常：肖像从画框走进铅印版面，选民第一次能在早餐桌上读到政敌的脸。
+  
+  看这张照片先认三张脸的位置与表情差异——政治人物的形象管理已经是一门手艺；再想报纸作为媒介：摄影＋铅印，让政治从演讲坛走向大众版面。
 ---
 
 ![Two photographs of William Jennings Br](https://20century.chenhua.net/photos/1900s/auto-1f012e2f-f656a671.jpg)
 
-1900，跨地域。Louis Ray Bostwick；来源：维基共享资源，馆藏编号 File:Two photographs of William Jennings Bryan, Charles A. Towne and Adlai Stevenson I.jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：两张并列的政治人物肖像——威廉·詹宁斯·布莱恩（William Jennings Bryan）、查尔斯·A·汤恩（Charles A. Towne）与阿德莱·史蒂文森一世（Adlai Stevenson I）。记录署名路易斯·雷·博斯特维克（Louis Ray Bostwick），刊于《奥马哈 Illustrated Bee》画报，藏于 newspapers.com 数字档案，经维基共享资源开放，公有领域。
+
+源站著录给出了确切的时间锚：1900 年 7 月 15 日。这三位都活跃于 1900 年的美国政治舞台——布莱恩与史蒂文森是 1896 年总统大选人民党–民主党 ticket 的搭档，1900 年又以白银议题重新结盟；汤恩则以「黄金党」候选人身份加入。报纸摄影记录候选人与政治集会，是世纪之交民主政治的视觉日常：肖像从画框走进铅印版面，选民第一次能在早餐桌上读到政敌的脸。
+
+看这张照片先认三张脸的位置与表情差异——政治人物的形象管理已经是一门手艺；再想报纸作为媒介：摄影＋铅印，让政治从演讲坛走向大众版面。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 4dc7d9914b00862ef67bb37a8b058e591d0c9f9a26fa0a20f87985f65eb73854
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1863 至 1870 年间的山站照片：西姆拉，Rabq 别墅附近的 The Mall 林荫道。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.6，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是西姆拉 The Mall 主干道的一个路段：道路两侧散布别墅与林木，远处是山峦。The Mall 是英属印度夏都的公共舞台，别墅沿道路展开，构成山站社会的空间图。就年代推断，这张多为蛋白印相。
+  
+  1860 年代西姆拉从军营小镇发展为避暑城市，林荫道旁的别墅记录着殖民社会的扩张；伯恩的系列照片让山站的日常与风景同时留档。CC0 意味着这张照片可自由下载与再利用。
+  
+  看这张照片先找道路两旁的建筑：别墅的样式与间距揭示山站社会的密度；再看远山的轮廓——人工道路与自然山景的并置，是山站照片的固定主题。
 ---
 
 ![Shimla. The Mall near Rabq Lodge](https://19century.chenhua.net/photos/1860s/cle-a15f2b75-4dc7d991.jpg)
 
-1863–70，南亚。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.6。这是一张摄影影像。
+一帧摄于 1863 至 1870 年间的山站照片：西姆拉，Rabq 别墅附近的 The Mall 林荫道。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.6，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是西姆拉 The Mall 主干道的一个路段：道路两侧散布别墅与林木，远处是山峦。The Mall 是英属印度夏都的公共舞台，别墅沿道路展开，构成山站社会的空间图。就年代推断，这张多为蛋白印相。
+
+1860 年代西姆拉从军营小镇发展为避暑城市，林荫道旁的别墅记录着殖民社会的扩张；伯恩的系列照片让山站的日常与风景同时留档。CC0 意味着这张照片可自由下载与再利用。
+
+看这张照片先找道路两旁的建筑：别墅的样式与间距揭示山站社会的密度；再看远山的轮廓——人工道路与自然山景的并置，是山站照片的固定主题。

@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1960s
 place: 太空
 china: false
-creator: U.S. Senate. Committee on Aeronautical and Space Sciences. (7/24/1958 - 2/11/1977)
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -79,8 +79,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 2009790553d923c973c5f4f658fac81f7b9add22b8ea1f87d961cbfe941f5248
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1961 年的纪实照片：黑猩猩汉姆（Ham）在安全溅落后，从「水星」飞船座椅上伸手去拿一块苹果——这是它 1961 年 1 月 31 日乘水星飞船、由红石火箭从卡纳维拉尔角发射、飞行 430 英里之后的第一份食物，递苹果的是 USS Donner 回收舰上的机组人员。记录出自美国参议院航空航天科学委员会档案（DPLA 编号 2cf63f2c），经维基共享资源开放，公有领域。
+  
+  水星计划早期，美国尚未掌握轨道飞行，先把黑猩猩送入亚轨道验证生命保障系统：汉姆与自由 7 号的艾伦·谢泼德几乎同期飞行，是美国载人航天的前哨；飞行中汉姆完成了任务操作，证明灵长类动物可在失重下工作。回收海上，机组递出苹果的画面让任务有了胜利的温度。
+  
+  看这张照片先看猩猩与苹果：汉姆伸手的位置、座椅与舱内的状态——一块苹果，就是载人航天第一程的庆功；递出苹果的手属于回收舰的机组。
 ---
 
 ![Photograph of Ham the Chimpanzee Reach](https://20century.chenhua.net/photos/1960s/auto-1d4846df-20097905.jpg)
 
-1961，太空。U.S. Senate. Committee on Aeronautical and Space Sciences. (7/24/1958 - 2/11/1977)；来源：维基共享资源，馆藏编号 File:Photograph of Ham the Chimpanzee Reaching for an Apple after Landing Safely inside a Mercury Capsule - DPLA - 2cf63f2c1265b620e70073f454aaac24.jpg。这是一张摄影影像。
+一张 1961 年的纪实照片：黑猩猩汉姆（Ham）在安全溅落后，从「水星」飞船座椅上伸手去拿一块苹果——这是它 1961 年 1 月 31 日乘水星飞船、由红石火箭从卡纳维拉尔角发射、飞行 430 英里之后的第一份食物，递苹果的是 USS Donner 回收舰上的机组人员。记录出自美国参议院航空航天科学委员会档案（DPLA 编号 2cf63f2c），经维基共享资源开放，公有领域。
+
+水星计划早期，美国尚未掌握轨道飞行，先把黑猩猩送入亚轨道验证生命保障系统：汉姆与自由 7 号的艾伦·谢泼德几乎同期飞行，是美国载人航天的前哨；飞行中汉姆完成了任务操作，证明灵长类动物可在失重下工作。回收海上，机组递出苹果的画面让任务有了胜利的温度。
+
+看这张照片先看猩猩与苹果：汉姆伸手的位置、座椅与舱内的状态——一块苹果，就是载人航天第一程的庆功；递出苹果的手属于回收舰的机组。

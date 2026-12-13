@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 跨地域
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 43fe652148e5fc6d28a7ce4b8ea152477ab63c6821b84b4667142a676f97525b
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1863 至 1870 年间的印度城市照片：《勒克瑙。皇帝门（Kaiser Pass）与东南向景观》（Lucknow. The Kaiser Pass and Southeast View）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.35，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是勒克瑙的皇帝门及其东南向的城市景观：门楼、道路与远处的建筑构成 19 世纪勒克瑙的城市入口。勒克瑙在 1857 年兵变中遭重创，战后重建时期的影像带有修复与记忆的双重痕迹。就年代推断，这张多为蛋白印相。
+  
+  1860 年代的勒克瑙影像多围绕宫殿、清真寺与城门展开：城市既是莫卧儿旧都，也是兵变的现场——照片是殖民时代「重建叙事」的一部分。CC0 许可下，这张照片可自由使用。
+  
+  看这张照片先找门楼的体量与道路的走向：入口如何组织城市的方向感；再看门后的建筑轮廓——皇帝门之后的勒克瑙，在照片里是宫殿与花园的城市。
 ---
 
 ![Lucknow. The Kaiser Pass and Southeast View](https://19century.chenhua.net/photos/1860s/cle-b1e29d75-43fe6521.jpg)
 
-1863–70，跨地域。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.35。这是一张摄影影像。
+一帧摄于 1863 至 1870 年间的印度城市照片：《勒克瑙。皇帝门（Kaiser Pass）与东南向景观》（Lucknow. The Kaiser Pass and Southeast View）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.35，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是勒克瑙的皇帝门及其东南向的城市景观：门楼、道路与远处的建筑构成 19 世纪勒克瑙的城市入口。勒克瑙在 1857 年兵变中遭重创，战后重建时期的影像带有修复与记忆的双重痕迹。就年代推断，这张多为蛋白印相。
+
+1860 年代的勒克瑙影像多围绕宫殿、清真寺与城门展开：城市既是莫卧儿旧都，也是兵变的现场——照片是殖民时代「重建叙事」的一部分。CC0 许可下，这张照片可自由使用。
+
+看这张照片先找门楼的体量与道路的走向：入口如何组织城市的方向感；再看门后的建筑轮廓——皇帝门之后的勒克瑙，在照片里是宫殿与花园的城市。

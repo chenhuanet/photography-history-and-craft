@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1910s
 place: 西亚·北非
 china: false
-creator: Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932
+creator: Walter Spencer-Stanhope Tyrwhitt 1859-1932
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 3ab12b1e5b729a0ef87c8e8a1c7020dc0f6d44c3f8938ad4c2e798c7e35a2f59
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行图籍中的一帧。记录署名 W. S. S. Tyrwhitt（插图作者），文字作者 D. S. Margoliouth，1912 年纽约 Dodd, Mead 出版社刊行，经维基共享资源开放，公有领域。
+  
+  与同书名下的其他插图一样，这一帧出自图籍的图像序列——作者以考据文字配合旅行观察，插图则把城市景观转化为大众可读的图像。图籍中的每一帧都不是孤立的风景，而是被编排进『开罗—耶路撒冷—大马士革』的旅行叙事：图像的顺序就是旅行的路线。
+  
+  来源为 Internet Archive 图书扫描影像，公有领域。看这张照片先注意插图的构图与制版：网点灰阶是铜版印刷的特征，图像细节被压缩——提醒我们图书插图是再生产的影像，观看时要考虑印刷工艺的中介；插图的裁切方式往往暗示了出版方的编辑意图。
 ---
 
 ![Cairo, Jerusalem, and Damascus- (1912)](https://20century.chenhua.net/photos/1910s/auto-fc8d9c3d-3ab12b1e.jpg)
 
-1912，西亚·北非。Walter Spencer-Stanhope Tyrwhitt (W.S.S Tyrwhitt R.B.A.) 1859-1932；来源：维基共享资源，馆藏编号 File:Cairo, Jerusalem, and Damascus- (1912) (14596431419).jpg。这是一张摄影影像。
+一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行图籍中的一帧。记录署名 W. S. S. Tyrwhitt（插图作者），文字作者 D. S. Margoliouth，1912 年纽约 Dodd, Mead 出版社刊行，经维基共享资源开放，公有领域。
+
+与同书名下的其他插图一样，这一帧出自图籍的图像序列——作者以考据文字配合旅行观察，插图则把城市景观转化为大众可读的图像。图籍中的每一帧都不是孤立的风景，而是被编排进『开罗—耶路撒冷—大马士革』的旅行叙事：图像的顺序就是旅行的路线。
+
+来源为 Internet Archive 图书扫描影像，公有领域。看这张照片先注意插图的构图与制版：网点灰阶是铜版印刷的特征，图像细节被压缩——提醒我们图书插图是再生产的影像，观看时要考虑印刷工艺的中介；插图的裁切方式往往暗示了出版方的编辑意图。

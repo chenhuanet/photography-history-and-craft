@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/USB-Hard-Drive.jpg/1920px-USB-Hard-Drive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f1/USB-Hard-Drive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2010 年 10 月 29 日由 Evan-Amos 拍摄的外接 USB 机械硬盘照片：记录来自英文维基百科，来源维基共享资源，公有领域。画面呈现一只外接 USB 机械硬盘——3-2-1 备份原则里的本地副本：容量大价钱低，但要防摔防潮，不能当永久保险；机械硬盘的便宜大碗让它成为本地副本的主力，但它怕摔、怕潮、怕长期不通电——机械结构的老化与震动都是风险，「放在抽屉里」不等于「安全」。3-2-1 备份原则：三份副本、两种介质、一份异地；机械硬盘便宜大碗但怕摔怕潮，NAS 多盘互备可远程访问，云端解决异地；任何单一介质都不是保险——副本的意义在于让任何一场事故都只损失一份。
+  
+  这只硬盘先想它的位置：本地副本的第一层，不是保险箱；再看接口——USB 是它的速度与依赖。机械硬盘的「怕摔」不是夸张：读写中的磁头与盘片距离只有纳米级，一次跌落就是物理划伤——副本要放在「安全区」。
 ---
 
 
 ![外接机械硬盘](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/USB-Hard-Drive.jpg/1920px-USB-Hard-Drive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2010 年 10 月 29 日由 Evan-Amos 拍摄的外接 USB 机械硬盘照片：记录来自英文维基百科，来源维基共享资源，公有领域。画面呈现一只外接 USB 机械硬盘——3-2-1 备份原则里的本地副本：容量大价钱低，但要防摔防潮，不能当永久保险；机械硬盘的便宜大碗让它成为本地副本的主力，但它怕摔、怕潮、怕长期不通电——机械结构的老化与震动都是风险，「放在抽屉里」不等于「安全」。3-2-1 备份原则：三份副本、两种介质、一份异地；机械硬盘便宜大碗但怕摔怕潮，NAS 多盘互备可远程访问，云端解决异地；任何单一介质都不是保险——副本的意义在于让任何一场事故都只损失一份。
 
-2010，跨地域。Evan-Amos；来源：维基共享资源，馆藏编号 File:USB-Hard-Drive.jpg。外接 USB 机械硬盘：3-2-1 备份原则里的本地副本，容量大价钱低，但要防摔防潮，不能当永久保险。
-
-3-2-1 备份原则：三份副本、两种介质、一份异地。机械硬盘便宜大碗但怕摔怕潮，NAS 多盘互备可远程访问， clouds 解决异地。任何单一介质都不是保险——副本的意义在于让任何一场事故都只损失一份。
+这只硬盘先想它的位置：本地副本的第一层，不是保险箱；再看接口——USB 是它的速度与依赖。机械硬盘的「怕摔」不是夸张：读写中的磁头与盘片距离只有纳米级，一次跌落就是物理划伤——副本要放在「安全区」。

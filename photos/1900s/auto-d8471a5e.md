@@ -16,8 +16,7 @@ medium: 纪实照片
 period: 1900s
 place: 大洋洲
 china: false
-creator: Melbourne and Metropolitan Board of Works (republished by East Melbourne
-  Historical Society)
+creator: Melbourne and Metropolitan Board of Works
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -73,8 +72,23 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0b6f877635dfd416abab120ad79a30f8e40f7603ebbe6c364f98079c95f68a14
 image_processing: long-edge-1600-q82
+image_suppressed: true
+note: |-
+  一帧约 1900 年的照片：墨尔本与都市工程局（Melbourne and Metropolitan Board of Works）1900 年出版的东墨尔本（East Melbourne）详图，覆盖 Jolimont Street、Swan Street、Jolimont Road 与 Scotch College 板球场一带，后由东墨尔本历史学会重刊。记录署名墨尔本与都市工程局，来源维基共享资源，公有领域。
+  
+  严格地说这是一幅地图而非摄影：它以制图的方式记录街区的街道、地块与机构分布。世纪之交的东墨尔本正在从郊区转变为城市街区，工程局的详图正是城市扩张的测绘证据——街道划线、地块编号、公共设施定位。看这幅图先找 Scotch College 板球场：运动场是殖民时期城市的重要公共空间；再看街道网：Jolimont 一带的路网格局至今仍在。
+  
+  1900 年的墨尔本经历过世纪末的繁荣与 1890 年代大萧条，城市建设的节奏起伏；这张详图保存了当时东墨尔本的空间秩序。经历史学会重刊后以数字形式流传，公有领域开放。
+  
+  看这幅图先找板球场与周边街道：运动场是 1900 年社区生活的锚点；再看地块划分的密度——那是城市从乡村向街区过渡的证据。
 ---
 
 ![East Melbourne 1900](https://20century.chenhua.net/photos/1900s/auto-d8471a5e-0b6f8776.jpg)
 
-1900，大洋洲。Melbourne and Metropolitan Board of Works (republished by East Melbourne Historical Society)；来源：维基共享资源，馆藏编号 File:East Melbourne 1900.jpg。这是一张摄影影像。
+一帧约 1900 年的照片：墨尔本与都市工程局（Melbourne and Metropolitan Board of Works）1900 年出版的东墨尔本（East Melbourne）详图，覆盖 Jolimont Street、Swan Street、Jolimont Road 与 Scotch College 板球场一带，后由东墨尔本历史学会重刊。记录署名墨尔本与都市工程局，来源维基共享资源，公有领域。
+
+严格地说这是一幅地图而非摄影：它以制图的方式记录街区的街道、地块与机构分布。世纪之交的东墨尔本正在从郊区转变为城市街区，工程局的详图正是城市扩张的测绘证据——街道划线、地块编号、公共设施定位。看这幅图先找 Scotch College 板球场：运动场是殖民时期城市的重要公共空间；再看街道网：Jolimont 一带的路网格局至今仍在。
+
+1900 年的墨尔本经历过世纪末的繁荣与 1890 年代大萧条，城市建设的节奏起伏；这张详图保存了当时东墨尔本的空间秩序。经历史学会重刊后以数字形式流传，公有领域开放。
+
+看这幅图先找板球场与周边街道：运动场是 1900 年社区生活的锚点；再看地块划分的密度——那是城市从乡村向街区过渡的证据。

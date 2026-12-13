@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 跨地域
 china: false
-creator: Raja Deen Dayal (Indian, 1844–1905)
+creator: Raja Deen Dayal
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 7b1bbb5a511fb00279a6d5e41c34de78a01b8a8f3d291148cb5334269b2bbf9d
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1882 至 1887 年间的纪实照片「The Viceregal Council」：副总督议事会的场景，议事者与会场同框。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.21），CC0 开放。
+  
+  「副总督」（Viceregal）指英属印度总督（Viceroy）的幕府——总督衙门里的议事场合；总督定期召集成员议事，Deen Dayal 的工作室承接这类官方场合的记录，与 1887 年他拍摄的达夫林伯爵夫妇随行影像属同一脉络——摄影师能进入权力核心，本身说明其工作室在殖民官方体系中的位置。议事会照的价值在于空间政治：谁坐在哪、谁站着，位次即权力，人物表情反而是次要的——座次表先于会议记录。看这张照片先找房间的中心与桌案的布局——会议影像的全部信息都在座次里，那是一张用椅子摆出的权力地图；散会之后，椅子回到原处，位次却留在照片里。
 ---
 
 ![The Viceregal Council](https://19century.chenhua.net/photos/1880s/cle-30f13fe4-7b1bbb5a.jpg)
 
-c. 1882–87，跨地域。Raja Deen Dayal (Indian, 1844–1905)；来源：克利夫兰艺术博物馆，馆藏编号 2023.121.21。这是一张摄影影像。
+一张约 1882 至 1887 年间的纪实照片「The Viceregal Council」：副总督议事会的场景，议事者与会场同框。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.21），CC0 开放。
+
+「副总督」（Viceregal）指英属印度总督（Viceroy）的幕府——总督衙门里的议事场合；总督定期召集成员议事，Deen Dayal 的工作室承接这类官方场合的记录，与 1887 年他拍摄的达夫林伯爵夫妇随行影像属同一脉络——摄影师能进入权力核心，本身说明其工作室在殖民官方体系中的位置。议事会照的价值在于空间政治：谁坐在哪、谁站着，位次即权力，人物表情反而是次要的——座次表先于会议记录。看这张照片先找房间的中心与桌案的布局——会议影像的全部信息都在座次里，那是一张用椅子摆出的权力地图；散会之后，椅子回到原处，位次却留在照片里。

@@ -72,8 +72,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a07d195bc425802fe91f9442a0ca0119d4433da10986f041835cfc61ccd11475
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1898 年的纪实照片：「Actresses travelling on the Klondike Gold Rush」——正在克朗代克淘金之路上旅行的女演员们。记录署名 F. La Roche，约 1898 年刊行，经维基共享资源开放，公有领域。源站著录写明画面题名另有「Actresses en route to the Klondike」，刊于 1898 年出版的《En Route to the Klondike》一书、出版方为芝加哥的 Conkey Company，照片即取自该书插图。
+  
+  1896 年克朗代克发现黄金后，数以万计的淘金者涌入西北通道；这条路风雪交加、补给昂贵，是十九世纪末最艰辛的迁徙路线之一。演员是当时最有辨识度的职业之一，女演员组团北上，既是追逐淘金潮的时代插曲，也天然适合被出版商拍摄刊行——照片随书成批流通，才留得下来。
+  
+  看这张照片先找行装：行李、衣物与随身包裹如何交代这趟路程的量级，再看人物的姿态与方向——一张照片里，一条著名的路正在被走过去。
 ---
 
 ![Actresses travelling on the Klondike G](https://19century.chenhua.net/photos/1890s/auto-b9b41b6b-a07d195b.jpg)
 
-1898，跨地域。F. La Roche；来源：维基共享资源，馆藏编号 File:Actresses travelling on the Klondike Gold Rush.jpg。这是一张摄影影像。
+一张 1898 年的纪实照片：「Actresses travelling on the Klondike Gold Rush」——正在克朗代克淘金之路上旅行的女演员们。记录署名 F. La Roche，约 1898 年刊行，经维基共享资源开放，公有领域。源站著录写明画面题名另有「Actresses en route to the Klondike」，刊于 1898 年出版的《En Route to the Klondike》一书、出版方为芝加哥的 Conkey Company，照片即取自该书插图。
+
+1896 年克朗代克发现黄金后，数以万计的淘金者涌入西北通道；这条路风雪交加、补给昂贵，是十九世纪末最艰辛的迁徙路线之一。演员是当时最有辨识度的职业之一，女演员组团北上，既是追逐淘金潮的时代插曲，也天然适合被出版商拍摄刊行——照片随书成批流通，才留得下来。
+
+看这张照片先找行装：行李、衣物与随身包裹如何交代这趟路程的量级，再看人物的姿态与方向——一张照片里，一条著名的路正在被走过去。

@@ -17,8 +17,7 @@ medium: 纪实照片
 period: 1900s
 place: 中亚
 china: false
-creator: Cintract, Albert (1872-1954). Photographe Duval, Henri (18..-19.. ; photographe).
-  Photographe de l'oeuvre reproduite. Do
+creator: Cintract, Albert
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -80,8 +79,18 @@ image_original_sha256: c17c41641c8fd702a231c89cf7adc6b795d220c8369cb6cd731bd99a9
 image_processing: long-edge-1600-q82
 title_original: Maison de la Jeune fille à Merw (Turkê
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1900 至 1920 年的黑白纪实照片：俄属土耳其斯坦（Turkêstan）梅尔夫（Merv，今土库曼斯坦境内）的一座「少女之屋」（Maison de la Jeune fille），记录署名 Henri Duval（摄影）与 Albert Cintract（1872–1954，制版摄影），为法国地理学会（Société de géographie）制作，法国国家图书馆藏，公有领域。源站著录标明主题：俄属土耳其斯坦梅尔夫（考古遗址），文献集合 PhoVerre2。
+  
+  梅尔夫是中亚最古老的绿洲城市之一，穆尔加布河下游的古代马尔吉亚纳考古区的核心；世纪之交，俄军已征服土库曼斯坦，俄属土耳其斯坦的考古与记录由学会与考察队推动。法国地理学会的这批影像属于学术出版与地理记录的双重产物。照片经维基共享资源开放，公有领域。
+  
+  看这张照片先找建筑的形制：中亚绿洲城市的民居与公共建筑，是沙漠文明与游牧传统交汇的产物——「少女之屋」的题名本身就是一种异域命名。
 ---
 
 ![Maison de la Jeune fille à Merw (Turkêstan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://20century.chenhua.net/photos/1900s/auto-6c5ad3f5-c17c4164.jpg)
 
-1900，中亚。Cintract, Albert (1872-1954). Photographe Duval, Henri (18..-19.. ; photographe). Photographe de l'oeuvre reproduite. Do；来源：维基共享资源，馆藏编号 File:Maison de la Jeune fille à Merw (Turkêstan) - H(enri) Duval ; (photogr. reprod. par A. Cintract pour la) Société de géographie - btv1b530284255.jpg。这是一张摄影影像。
+一张约 1900 至 1920 年的黑白纪实照片：俄属土耳其斯坦（Turkêstan）梅尔夫（Merv，今土库曼斯坦境内）的一座「少女之屋」（Maison de la Jeune fille），记录署名 Henri Duval（摄影）与 Albert Cintract（1872–1954，制版摄影），为法国地理学会（Société de géographie）制作，法国国家图书馆藏，公有领域。源站著录标明主题：俄属土耳其斯坦梅尔夫（考古遗址），文献集合 PhoVerre2。
+
+梅尔夫是中亚最古老的绿洲城市之一，穆尔加布河下游的古代马尔吉亚纳考古区的核心；世纪之交，俄军已征服土库曼斯坦，俄属土耳其斯坦的考古与记录由学会与考察队推动。法国地理学会的这批影像属于学术出版与地理记录的双重产物。照片经维基共享资源开放，公有领域。
+
+看这张照片先找建筑的形制：中亚绿洲城市的民居与公共建筑，是沙漠文明与游牧传统交汇的产物——「少女之屋」的题名本身就是一种异域命名。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1870s
 place: 中国
 china: true
-creator: Lai Fong (Afong Studio) (Chinese, c. 1839–1890)
+creator: Lai Fong
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 2b50cb1b8992b3c3f7fb0a77c727c0d0a4aba7b0a565d6436aeb812bdd662ac7
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1870 年的纪实照片：「Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses」——一名男子立于明孝陵的石人石马之间。记录署名 Lai Fong（阿芳工作室，中国，约 1839–1890），来源克利夫兰艺术博物馆，馆藏编号 2026.69，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+  
+  Lai Fong 即广州「阿芳」（Afong）——十三行附近最早的华人摄影师之一，其工作室以风景、肖像与市井影像供外销相册而知名。这张照片把人物安置在南京明孝陵的神道石刻之间：翁仲（石人）与石马列队而立，是明代帝陵规制的遗存，也是十九世纪西方游客相册里「中国古迹」的经典类型。当时的照片多为蛋白印相：银褐色调里，石刻的风化面与衣料的暗调形成对照。
+  
+  看这张照片先数石刻：人物身前身后的石人与石马如何排列，再看人物与石刻的尺度关系——这类影像的看点，是人被放进历史的队列里，而不是站在历史前面。
 ---
 
 ![Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses](https://19century.chenhua.net/photos/1870s/cle-19f34e5e-2b50cb1b.jpg)
 
-c. 1870，中国。Lai Fong (Afong Studio) (Chinese, c. 1839–1890)；来源：克利夫兰艺术博物馆，馆藏编号 2026.69。这是一张摄影影像。
+一张约 1870 年的纪实照片：「Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses」——一名男子立于明孝陵的石人石马之间。记录署名 Lai Fong（阿芳工作室，中国，约 1839–1890），来源克利夫兰艺术博物馆，馆藏编号 2026.69，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+
+Lai Fong 即广州「阿芳」（Afong）——十三行附近最早的华人摄影师之一，其工作室以风景、肖像与市井影像供外销相册而知名。这张照片把人物安置在南京明孝陵的神道石刻之间：翁仲（石人）与石马列队而立，是明代帝陵规制的遗存，也是十九世纪西方游客相册里「中国古迹」的经典类型。当时的照片多为蛋白印相：银褐色调里，石刻的风化面与衣料的暗调形成对照。
+
+看这张照片先数石刻：人物身前身后的石人与石马如何排列，再看人物与石刻的尺度关系——这类影像的看点，是人被放进历史的队列里，而不是站在历史前面。

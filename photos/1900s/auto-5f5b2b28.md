@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 东南亚
 china: false
-creator: Uncredited photographer.
+creator: Uncredited
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +77,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 891fdcded8e92e68b862f278b77fdc12f1c6d3969b2979a811bf0d1b97b8b28b
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的黑白纪实照片：法属东京（Tonkin，今越南北部）的社会影像，作者不详，公有领域。源站著录给出系列信息：出自法国出版的一本关于北圻 1900 年的影像集，收录哈巴内（河内）的法国酒吧、哈巴内第一家酿酒厂、一位官员的肖像等「独特的影像」；该出版在法国刊行已逾一世纪。
+  
+  世纪之交的河内是法属印度支那的城市样本：总督府、商行、教堂与本地市井在同一张城市地图上；法式街区与中式、越式街区并存，构成殖民城市的双层结构。这类影像集是殖民时代「记录即治理」的产物——城市被分类、编号、展示。照片经维基共享资源开放，公有领域。
+  
+  看这张照片先找街道的铺面材料：砖石与竹木的分界，就是一座殖民城市的文化分界线。
 ---
 
 ![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://20century.chenhua.net/photos/1900s/auto-5f5b2b28-891fdcde.jpg)
 
-1900，东南亚。Uncredited photographer.；来源：维基共享资源，馆藏编号 File:Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 09.jpg。这是一张摄影影像。
+一张约 1900 年的黑白纪实照片：法属东京（Tonkin，今越南北部）的社会影像，作者不详，公有领域。源站著录给出系列信息：出自法国出版的一本关于北圻 1900 年的影像集，收录哈巴内（河内）的法国酒吧、哈巴内第一家酿酒厂、一位官员的肖像等「独特的影像」；该出版在法国刊行已逾一世纪。
+
+世纪之交的河内是法属印度支那的城市样本：总督府、商行、教堂与本地市井在同一张城市地图上；法式街区与中式、越式街区并存，构成殖民城市的双层结构。这类影像集是殖民时代「记录即治理」的产物——城市被分类、编号、展示。照片经维基共享资源开放，公有领域。
+
+看这张照片先找街道的铺面材料：砖石与竹木的分界，就是一座殖民城市的文化分界线。

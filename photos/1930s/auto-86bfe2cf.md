@@ -75,8 +75,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a8a0bfb916439db7505f5988229ffdfec107feb4e1bcaafbbb243baf30f447bb
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1930 年的荷兰纪实照片：马斯特里赫特工艺学校（Ambachtsschool St Maartenslaan）的钳工房（bankwerkerij）。源站著录：这是该校位于 Sint Maartenslaan 的金属加工系教室，配有车床；画面为教学场景。影像出自马斯特里赫特历史收藏（RHCL Maastricht，GAM 279），摄影署名 Banser。经维基共享资源开放，公有领域。
+  
+  画面以钳工教室为主体：车床设备、工作台与学员构成场景；与同校锻工焊接教室照片（auto-13eeaebc）同属系列，这张记录的是金属加工的钳工专业——工艺学校的各专业教室照片构成完整的职业教育档案。
+  
+  1930 年的荷兰工艺学校培养工业技工，马斯特里赫特的 Ambachtsschool 是地区职业教育机构；系列教室照片出自地方历史收藏，是研究地区教育史与工业史的常规材料。
+  
+  看这张照片先找车床的排列与工作台布局——教学空间的功能分区；一张照片里的钳工房，是工业教育的物质基础。
 ---
 
 ![Maastricht, Ambachtsschool St Maartens](https://20century.chenhua.net/photos/1930s/auto-86bfe2cf-a8a0bfb9.jpg)
 
-1930，跨地域。Banser；来源：维基共享资源，馆藏编号 File:Maastricht, Ambachtsschool St Maartenslaan, bankwerkerij, 1930.jpg。这是一张摄影影像。
+一张 1930 年的荷兰纪实照片：马斯特里赫特工艺学校（Ambachtsschool St Maartenslaan）的钳工房（bankwerkerij）。源站著录：这是该校位于 Sint Maartenslaan 的金属加工系教室，配有车床；画面为教学场景。影像出自马斯特里赫特历史收藏（RHCL Maastricht，GAM 279），摄影署名 Banser。经维基共享资源开放，公有领域。
+
+画面以钳工教室为主体：车床设备、工作台与学员构成场景；与同校锻工焊接教室照片（auto-13eeaebc）同属系列，这张记录的是金属加工的钳工专业——工艺学校的各专业教室照片构成完整的职业教育档案。
+
+1930 年的荷兰工艺学校培养工业技工，马斯特里赫特的 Ambachtsschool 是地区职业教育机构；系列教室照片出自地方历史收藏，是研究地区教育史与工业史的常规材料。
+
+看这张照片先找车床的排列与工作台布局——教学空间的功能分区；一张照片里的钳工房，是工业教育的物质基础。

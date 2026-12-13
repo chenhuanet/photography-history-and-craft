@@ -81,8 +81,22 @@ image_original_sha256: 05c70ab37aa6aeddee82cf514733bc2ac814c03f9c7ff639b4cc8f50d
 image_processing: long-edge-1600-q82
 title_original: 'Miami and Erie Canal Lock photographs '
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1880 年的摄影影像：迈阿密-伊利运河船闸（Miami and Erie Canal Lock），出自数字公共图书馆联盟（DPLA）馆藏系列第 2 页，北美；来源维基共享资源，公有领域。
+  
+  源站著录交代了背景：运河为克服自然地形的高差而建船闸——闸室两端设闸门，船进入后关闭尾闸、注水抬升，船浮至高处再开前闸通过。迈阿密-伊利运河是俄亥俄州的历史运河，连接五大湖与俄亥俄河谷，19 世纪中叶是重要的商运通道；这批照片属于运河档案的图像记录。
+  
+  1880 年代，运河运输正被铁路挤压，船闸影像因此带有「基础设施黄金期」的记录性质。
+  
+  看这张照片先找闸室的闸门与水位结构，再看两岸地形——船闸的工作原理，在照片里是看得见的阶梯。船闸影像记录的是基础设施黄金期的日常，也是运河时代的存档。
 ---
 
 ![Miami and Erie Canal Lock photographs - DPLA - 02d6f9c193ca64978e408b5e50a34a5d (page 2)](https://19century.chenhua.net/photos/1880s/auto-cbf75041-05c70ab3.jpg)
 
-1880，北美。File URL IIIF manifest Catalog record；来源：维基共享资源，馆藏编号 File:Miami and Erie Canal Lock photographs - DPLA - 02d6f9c193ca64978e408b5e50a34a5d (page 2).jpg。这是一张摄影影像。
+一张约 1880 年的摄影影像：迈阿密-伊利运河船闸（Miami and Erie Canal Lock），出自数字公共图书馆联盟（DPLA）馆藏系列第 2 页，北美；来源维基共享资源，公有领域。
+
+源站著录交代了背景：运河为克服自然地形的高差而建船闸——闸室两端设闸门，船进入后关闭尾闸、注水抬升，船浮至高处再开前闸通过。迈阿密-伊利运河是俄亥俄州的历史运河，连接五大湖与俄亥俄河谷，19 世纪中叶是重要的商运通道；这批照片属于运河档案的图像记录。
+
+1880 年代，运河运输正被铁路挤压，船闸影像因此带有「基础设施黄金期」的记录性质。
+
+看这张照片先找闸室的闸门与水位结构，再看两岸地形——船闸的工作原理，在照片里是看得见的阶梯。船闸影像记录的是基础设施黄金期的日常，也是运河时代的存档。

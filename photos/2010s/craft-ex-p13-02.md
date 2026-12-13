@@ -59,12 +59,23 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/0/0f/Scales_of_a_moth_-_Macro_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0f/Scales_of_a_moth_-_Macro_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2013 年 12 月 8 日拍摄的蛾翅鳞片微距照片，Maximilian Schönherr 摄，CC BY-SA 3.0 授权；源站题名即「蛾的鳞片——微距摄影」。
+  
+  原注的比喻很准：一片鳞是一排细瓦。蛾翅表面覆盖着成排的微小鳞片，像屋顶的瓦一样层层叠覆——肉眼只见颜色，微距之下才见结构：每一片鳞都是一根根平行排列的细丝。这类照片的价值在于把肉眼忽略的秩序放大成主角，与复眼小格同属「微距细节练习」的教材。
+  
+  昆虫翅面是微距摄影的经典题材：鳞片既反光又遮光，焦平面上稍一偏移，整片鳞的排列就会糊掉——锐度的考题不在拍得到，而在拍得清。
+  
+  看这张照片先找鳞片的排列方向与重叠次序，再找焦平面落在哪一排——能数清每一片瓦的边缘，才算通过了微距的锐度考题。
 ---
 
 
 ![蛾鳞微距](https://upload.wikimedia.org/wikipedia/commons/0/0f/Scales_of_a_moth_-_Macro_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2013 年 12 月 8 日拍摄的蛾翅鳞片微距照片，Maximilian Schönherr 摄，CC BY-SA 3.0 授权；源站题名即「蛾的鳞片——微距摄影」。
 
-2013，跨地域。Maximilian Schönherr；来源：维基共享资源，馆藏编号 File:Scales of a moth - Macro photography.jpg。蛾翅鳞片的微距：一片鳞是一排细瓦——微距把肉眼忽略的秩序放大成主角。
+原注的比喻很准：一片鳞是一排细瓦。蛾翅表面覆盖着成排的微小鳞片，像屋顶的瓦一样层层叠覆——肉眼只见颜色，微距之下才见结构：每一片鳞都是一根根平行排列的细丝。这类照片的价值在于把肉眼忽略的秩序放大成主角，与复眼小格同属「微距细节练习」的教材。
 
-微距细节练习：黄蜂复眼的小格里藏着整个成像系统，蛾翅鳞片是一排细瓦——微距把肉眼忽略的秩序放大给你看。倒接环加变焦是高倍放大的入门方案。看微距先找焦平面上的结构：复眼的小格、鳞片的细瓦——微距的锐度考题不是拍得到，是拍得清结构。
+昆虫翅面是微距摄影的经典题材：鳞片既反光又遮光，焦平面上稍一偏移，整片鳞的排列就会糊掉——锐度的考题不在拍得到，而在拍得清。
+
+看这张照片先找鳞片的排列方向与重叠次序，再找焦平面落在哪一排——能数清每一片瓦的边缘，才算通过了微距的锐度考题。

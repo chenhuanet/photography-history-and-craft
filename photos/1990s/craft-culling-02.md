@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Contact_Sheet_Autumn_1993_-_Milan.jpg/1920px-Contact_Sheet_Autumn_1993_-_Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f0/Contact_Sheet_Autumn_1993_-_Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1993 年秋季米兰的接触印相照片：记录由 Infrogmation 上传，来源维基共享资源，授权 CC BY-SA 4.0。画面呈现黑白小样的网格——1993 年中欧旅行时用廉价东欧胶片拍下的米兰街景，胶片颗粒粗、反差怪，但照样能选出好照片；黑白小样里挑出能放大的帧，烂胶片照样能出好照片——选片的眼光比胶片的品质更重要，器材的缺陷挡不住会选片的人。选片是摄影工作流里最被低估的环节：从几百帧里挑出能放大的十帧，靠的是接触印相的网格比较与果断放弃；烂胶片也值得印一版小样——废片里的构图教训比好片里的经验更直接；旅行的意义在「拍过」，选片的意义在「留下」。
+  
+  这张样张先练网格扫视：整版一眼扫过，先被抓住的那帧就是候选；再看颗粒——廉价胶片的粗糙感如何变成另一种质感。
 ---
 
 
 ![米兰秋天接触印相](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Contact_Sheet_Autumn_1993_-_Milan.jpg/1920px-Contact_Sheet_Autumn_1993_-_Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 1993 年秋季米兰的接触印相照片：记录由 Infrogmation 上传，来源维基共享资源，授权 CC BY-SA 4.0。画面呈现黑白小样的网格——1993 年中欧旅行时用廉价东欧胶片拍下的米兰街景，胶片颗粒粗、反差怪，但照样能选出好照片；黑白小样里挑出能放大的帧，烂胶片照样能出好照片——选片的眼光比胶片的品质更重要，器材的缺陷挡不住会选片的人。选片是摄影工作流里最被低估的环节：从几百帧里挑出能放大的十帧，靠的是接触印相的网格比较与果断放弃；烂胶片也值得印一版小样——废片里的构图教训比好片里的经验更直接；旅行的意义在「拍过」，选片的意义在「留下」。
 
-1993，欧洲。Infrogmation；来源：维基共享资源，馆藏编号 File:Contact Sheet Autumn 1993 - Milan.jpg。1993年中欧旅行用廉价东欧胶片拍的米兰接触印相：黑白小样里挑出能放大的帧——烂胶片照样能选出好照片。
-
-选片是摄影工作流里最被低估的环节：从几百帧里挑出能放大的十帧，靠的是接触印相的网格比较与果断放弃。烂胶片也值得印一版小样——废片里的构图教训比好片里的经验更直接。
+这张样张先练网格扫视：整版一眼扫过，先被抓住的那帧就是候选；再看颗粒——廉价胶片的粗糙感如何变成另一种质感。

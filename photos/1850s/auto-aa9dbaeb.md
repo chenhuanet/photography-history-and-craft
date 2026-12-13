@@ -25,7 +25,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Toegangspoort_tot_de_Taj_Mahal
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -78,8 +78,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e1d361a9ed999ea0c063d822b918898fe3becef4f8137fa9920ce57ec5c7edbc
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Toegangspoort tot de Taj Mahal in Agra」——泰姬陵的入口大门。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号 RP-F-F02435），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
+  
+  入口大门（darwaza）是泰姬陵建筑群的中轴起点：穿过它，陵墓才在视野尽头展开——这个「先门后墓」的序列是莫卧儿陵墓设计的经典手法。19 世纪中后期，这张门被欧洲游客反复拍摄，是泰姬陵影像里最常见的角度之一；荷兰国家博物馆的这批照片属于英属印度时期档案，作者佚名。
+  
+  看这张照片先找大门与远处穹顶的对位：门框是「画框」，穹顶是「画心」——一张照片把建筑序列压缩成单帧，看时不妨把这条中轴线在心里走一遍；入口大门在 19 世纪的图像里反复出现，因为它就是泰姬陵的「封面」。
 ---
 
 ![Toegangspoort tot de Taj Mahal in Agra](https://19century.chenhua.net/photos/1850s/auto-aa9dbaeb-e1d361a9.jpg)
 
-1850，南亚。Rijksmuseum；来源：维基共享资源，馆藏编号 File:Toegangspoort tot de Taj Mahal in Agra Agra-exterior of Entrancegate to Taj-Mahal (titel op object), RP-F-F02435.jpg。这是一张摄影影像。
+一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Toegangspoort tot de Taj Mahal in Agra」——泰姬陵的入口大门。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号 RP-F-F02435），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
+
+入口大门（darwaza）是泰姬陵建筑群的中轴起点：穿过它，陵墓才在视野尽头展开——这个「先门后墓」的序列是莫卧儿陵墓设计的经典手法。19 世纪中后期，这张门被欧洲游客反复拍摄，是泰姬陵影像里最常见的角度之一；荷兰国家博物馆的这批照片属于英属印度时期档案，作者佚名。
+
+看这张照片先找大门与远处穹顶的对位：门框是「画框」，穹顶是「画心」——一张照片把建筑序列压缩成单帧，看时不妨把这条中轴线在心里走一遍；入口大门在 19 世纪的图像里反复出现，因为它就是泰姬陵的「封面」。

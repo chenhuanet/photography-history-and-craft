@@ -16,7 +16,7 @@ medium: 航天影像
 period: 2010s
 place: 太空
 china: false
-creator: NASA, ESA, and the Hubble Heritage Team (STScI/AURA)
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: e41ddb45e0fb19f8e1d73fb59dfe7da3e3036c0586339eb22043e623dc6eee22
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 2014 年的影像：哈勃空间望远镜以宽视野相机 3 号紫外可见光通道（WFC3-UVIS）重访「创生之柱」，源站著录写明与 1995 年的原始拍摄相比，这次可见光影像更锐、视野更宽，由多帧曝光合成，柱体高约 5 光年，暗色指状结构是柱间气流，记录署名 NASA、ESA 与哈勃遗产团队（STScI/AURA），公有领域。
+  
+  1995 年的「创生之柱」是哈勃最著名的图像之一；2014 年的重访隔了 19 年，相机换了、分辨率翻了倍。鹰状星云里的这三根柱是恒星形成的现场——柱顶的气柱正在被年轻恒星的辐射侵蚀，最终会散。两次拍摄之间，宇宙没有变，变的只是看它的能力。
+  
+  看这帧影像先找柱顶的「丝状物」：那些细丝是被恒星风吹散的气体——创生与毁灭，在同一张照片里。
 ---
 
 ![Pillars of creation 2014 HST WFC3-UVIS](https://21century.chenhua.net/photos/2010s/auto-e51085cd-e41ddb45.jpg)
 
-2014，太空。NASA, ESA, and the Hubble Heritage Team (STScI/AURA)；来源：维基共享资源，馆藏编号 File:Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg。这是一张航天影像。
+一帧 2014 年的影像：哈勃空间望远镜以宽视野相机 3 号紫外可见光通道（WFC3-UVIS）重访「创生之柱」，源站著录写明与 1995 年的原始拍摄相比，这次可见光影像更锐、视野更宽，由多帧曝光合成，柱体高约 5 光年，暗色指状结构是柱间气流，记录署名 NASA、ESA 与哈勃遗产团队（STScI/AURA），公有领域。
+
+1995 年的「创生之柱」是哈勃最著名的图像之一；2014 年的重访隔了 19 年，相机换了、分辨率翻了倍。鹰状星云里的这三根柱是恒星形成的现场——柱顶的气柱正在被年轻恒星的辐射侵蚀，最终会散。两次拍摄之间，宇宙没有变，变的只是看它的能力。
+
+看这帧影像先找柱顶的「丝状物」：那些细丝是被恒星风吹散的气体——创生与毁灭，在同一张照片里。

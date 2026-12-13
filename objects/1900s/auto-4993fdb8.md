@@ -16,7 +16,7 @@ medium: 器物
 period: 1900s
 place: 南亚
 china: false
-creator: British Government.
+creator: British Government
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -69,8 +69,14 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: d06a63b2ea164c87469079ad881366c875f486edd2edd561cff7ca2c4a5ec7c0
 image_processing: long-edge-1600-q82
+note: |-
+  一组约 1900 年的锡兰电报票（telegraph stamps）原件扫描：票面是英国殖民当局发行的电报资费凭证，记录署名英国政府，经维基共享资源开放，公有领域；源站只著录了一句「Ceylon telegraph stamp halfs」。
+  
+  电报票与邮票同源而不同途：19 世纪电报网络铺开，很多殖民地的电报业务归邮政部门代管，资费凭证便沿用邮票形制发行——票面印面值，供贴在电报纸上作已付证明，本质是「付过费的凭证」。锡兰（今斯里兰卡）1900 年仍是英国直辖殖民地，电报与海底电缆相连，这类票就是电信史的纸面痕迹。看这组票先看票面形制：尺寸、面值与齿孔与普通邮票几乎无异——分辨它们，靠的是发行方与用途，而不是外形。
 ---
 
 ![Ceylon telegraph stamp halfs](https://20century.chenhua.net/objects/1900s/auto-4993fdb8-d06a63b2.jpg)
 
-1900，南亚。British Government.；来源：维基共享资源，馆藏编号 File:Ceylon telegraph stamp halfs.jpg。这是一件器物。
+一组约 1900 年的锡兰电报票（telegraph stamps）原件扫描：票面是英国殖民当局发行的电报资费凭证，记录署名英国政府，经维基共享资源开放，公有领域；源站只著录了一句「Ceylon telegraph stamp halfs」。
+
+电报票与邮票同源而不同途：19 世纪电报网络铺开，很多殖民地的电报业务归邮政部门代管，资费凭证便沿用邮票形制发行——票面印面值，供贴在电报纸上作已付证明，本质是「付过费的凭证」。锡兰（今斯里兰卡）1900 年仍是英国直辖殖民地，电报与海底电缆相连，这类票就是电信史的纸面痕迹。看这组票先看票面形制：尺寸、面值与齿孔与普通邮票几乎无异——分辨它们，靠的是发行方与用途，而不是外形。

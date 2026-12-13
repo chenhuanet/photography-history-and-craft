@@ -17,7 +17,7 @@ medium: 纪实照片
 period: 1920s
 place: 欧洲
 china: false
-creator: Agence Rol. Agence photographique (commanditaire)
+creator: Agence Rol. Agence photographique
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -76,8 +76,22 @@ image_original_sha256: fa645af19fff65ef077360c65c20525ba4640e74a4d3c7c776371aca4
 image_processing: long-edge-1600-q82
 title_original: 'Mosquée de Paris, le café, au fond le '
 title_note: 按源站描述补全题名
+note: |-
+  一张 1927 年 4 月的新闻照片：巴黎大清真寺内的咖啡馆场景，画面深处可见炉灶（fourneau）。影像由法国 Rol 通讯社（Agence Rol）拍摄，属法国国家图书馆新闻照片档案（编号 Rol 118080，属 Pho20Rol 文档集），经维基共享资源开放，公有领域。
+  
+  画面以纵深见长：前景咖啡座、背景炉灶，两个功能区域在同一镜头里登记；这组三张的 Rol 通讯社照片（咖啡馆、炉灶、市集）共同完成对巴黎大清真寺商业空间的影像普查。
+  
+  二十年代的巴黎媒体以东方风情题材配图，清真寺内的商业空间被镜头当作奇观记录；照片的「客观」记录与「奇观」消费在此重叠，一张照片服务两种目光。
+  
+  看这张照片先看前景咖啡座与背景炉灶构成的层次——新闻摄影记「空间」的方式，就是让读者看见一个地方如何被使用；炉灶在背景里，是这张照片最诚实的细节。
 ---
 
 ![Mosquée de Paris, le café, au fond le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://20century.chenhua.net/photos/1920s/auto-b2bea56f-fa645af1.jpg)
 
-1927，欧洲。Agence Rol. Agence photographique (commanditaire)；来源：维基共享资源，馆藏编号 File:Mosquée de Paris, le café, au fond le fourneau - btv1b53177293w.jpg。这是一张摄影影像。
+一张 1927 年 4 月的新闻照片：巴黎大清真寺内的咖啡馆场景，画面深处可见炉灶（fourneau）。影像由法国 Rol 通讯社（Agence Rol）拍摄，属法国国家图书馆新闻照片档案（编号 Rol 118080，属 Pho20Rol 文档集），经维基共享资源开放，公有领域。
+
+画面以纵深见长：前景咖啡座、背景炉灶，两个功能区域在同一镜头里登记；这组三张的 Rol 通讯社照片（咖啡馆、炉灶、市集）共同完成对巴黎大清真寺商业空间的影像普查。
+
+二十年代的巴黎媒体以东方风情题材配图，清真寺内的商业空间被镜头当作奇观记录；照片的「客观」记录与「奇观」消费在此重叠，一张照片服务两种目光。
+
+看这张照片先看前景咖啡座与背景炉灶构成的层次——新闻摄影记「空间」的方式，就是让读者看见一个地方如何被使用；炉灶在背景里，是这张照片最诚实的细节。

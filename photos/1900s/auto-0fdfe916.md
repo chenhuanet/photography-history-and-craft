@@ -80,8 +80,18 @@ image_original_sha256: 44f8c770afac196bad14d1026dc6d40b7106d2e4a32612e8778993e29
 image_processing: long-edge-1600-q82
 title_original: 'Photograph of the Robert Peary Sledge '
 title_note: 按源站描述补全题名
+note: |-
+  一张 1909 年 4 月 7 日的纪实照片：「Robert Peary Sledge Party Posing with Flags at the North Pole」——罗伯特·皮里探险队雪橇小队在北极举旗合影。记录出自美国国家档案馆，编号 542472，经维基共享资源开放，公有领域。源站著录写明原题注：Ooqueh 持海军同盟旗、Ootah 持 D.K.E. 兄弟会旗、马修·亨森持极地旗、Egingwah 持 D.A.R. 和平旗、Seeglo 持红十字旗。
+  
+  皮里远征是北极点之争的核心事件；照片的原始题注列出了五面旗帜与持旗人——包括亨森在内的五位队员在冰面上举旗合影，是探险摄影的经典构图。需要说明：皮里是否真正抵达北极点至今存在争议，这张照片是争议的一部分证据，而非结论；图像的价值在于记录「那一刻发生了什么」。
+  
+  看这张照片先注意五面旗的位置与持旗人：冰面、旗、人与雪橇装备——一张合影里，一场远征的最高调时刻被定格；照片是证词，但不是裁决。
 ---
 
 ![Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole](https://20century.chenhua.net/photos/1900s/auto-0fdfe916-44f8c770.jpg)
 
-1909，极地。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole - NARA - 542472.jpg。这是一张摄影影像。
+一张 1909 年 4 月 7 日的纪实照片：「Robert Peary Sledge Party Posing with Flags at the North Pole」——罗伯特·皮里探险队雪橇小队在北极举旗合影。记录出自美国国家档案馆，编号 542472，经维基共享资源开放，公有领域。源站著录写明原题注：Ooqueh 持海军同盟旗、Ootah 持 D.K.E. 兄弟会旗、马修·亨森持极地旗、Egingwah 持 D.A.R. 和平旗、Seeglo 持红十字旗。
+
+皮里远征是北极点之争的核心事件；照片的原始题注列出了五面旗帜与持旗人——包括亨森在内的五位队员在冰面上举旗合影，是探险摄影的经典构图。需要说明：皮里是否真正抵达北极点至今存在争议，这张照片是争议的一部分证据，而非结论；图像的价值在于记录「那一刻发生了什么」。
+
+看这张照片先注意五面旗的位置与持旗人：冰面、旗、人与雪橇装备——一张合影里，一场远征的最高调时刻被定格；照片是证词，但不是裁决。

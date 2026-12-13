@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1930s
 place: 跨地域
 china: false
-creator: Item is held by John Oxley Library, State Library of Queensland.
+creator: State Library of Queensland
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 16c52a6b6f725b3cec8d549debbfff97273bbc73aeb321ef58bd013354bf032e
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1930 年的凯恩斯纪实照片：凯恩斯市民乐队（Cairns Citizens Band）在凯恩斯及地区巡游节（Cairns and District Street March）的游行队伍中。影像藏于昆士兰州立图书馆 John Oxley Library（编号 StateLibQld 2 123767）。记录未详署名，经维基共享资源开放，公有领域。
+  
+  画面以市民乐队为主体：乐手、乐器与游行队列构成场景；与同编号系列的铁路乐队照片（auto-1a349be8）同属巡游节记录，市民乐队与铁路乐队两支乐队同框，是社区乐队文化的完整记录。
+  
+  1930 年凯恩斯的巡游节是地方年度事件，乐队是核心元素；市民乐队代表民间组织，与机构乐队（铁路）并列，说明社区文化的多元构成；州立图书馆的收藏使这批照片成为地方社会史的常规档案。
+  
+  看这张照片先找乐器与队列的位置——两支乐队的编制差异；一张照片里的游行，是小镇文化的年度检阅。
 ---
 
 ![StateLibQld 2 123767 Cairns Citizens B](https://20century.chenhua.net/photos/1930s/auto-9e1e3fd6-16c52a6b.jpg)
 
-1930，跨地域。Item is held by John Oxley Library, State Library of Queensland.；来源：维基共享资源，馆藏编号 File:StateLibQld 2 123767 Cairns Citizens Band in the Cairns and District Street March, 1930.jpg。这是一张摄影影像。
+一张 1930 年的凯恩斯纪实照片：凯恩斯市民乐队（Cairns Citizens Band）在凯恩斯及地区巡游节（Cairns and District Street March）的游行队伍中。影像藏于昆士兰州立图书馆 John Oxley Library（编号 StateLibQld 2 123767）。记录未详署名，经维基共享资源开放，公有领域。
+
+画面以市民乐队为主体：乐手、乐器与游行队列构成场景；与同编号系列的铁路乐队照片（auto-1a349be8）同属巡游节记录，市民乐队与铁路乐队两支乐队同框，是社区乐队文化的完整记录。
+
+1930 年凯恩斯的巡游节是地方年度事件，乐队是核心元素；市民乐队代表民间组织，与机构乐队（铁路）并列，说明社区文化的多元构成；州立图书馆的收藏使这批照片成为地方社会史的常规档案。
+
+看这张照片先找乐器与队列的位置——两支乐队的编制差异；一张照片里的游行，是小镇文化的年度检阅。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1900s
 place: 跨地域
 china: false
-creator: Rochester Optical Co.
+creator: Rochester Optical Co
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -71,8 +71,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 8e9e82b3ca964a3793bf3b67f6daa52f209ccd075653da327356be1094e9d211
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的照片：罗切斯特光学公司（Rochester Optical Co）制造的木制相机三脚架，木质主体配金属支架与毛毡覆面的平台，出自密苏里历史博物馆（Missouri History Museum）收藏，经维基共享资源开放，公有领域。罗切斯特光学公司是纽约州罗切斯特市的老牌光学仪器商，与世纪之交美国摄影器材工业的兴起直接相关。
+  
+  三脚架是早期摄影的标配：湿版与干版时代曝光时间长，手持拍摄几乎不可行，相机必须稳固架设在三脚架上；毛毡覆面的平台用于承托机身与调整角度。这件器物本身即是摄影史的实物证据——镜头之前的时代，摄影是一门需要支架、暗房与耐心配合的手艺。
+  
+  密苏里历史博物馆以收藏地方工业与生活史器物著称，这件三脚架作为摄影器材的实例入藏。公有领域意味着图像可自由引用。
+  
+  看这张照片先看木腿与金属件的结合方式，再想一件器物背后的整个工艺链条：罗切斯特的光学工业，正是从这类基础器材起步的。
 ---
 
 ![Camera Tripod by Rochester Optical Co](https://20century.chenhua.net/photos/1900s/auto-7e56d6fd-8e9e82b3.jpg)
 
-1900，跨地域。Rochester Optical Co.；来源：维基共享资源，馆藏编号 File:Camera Tripod by Rochester Optical Co.jpg。这是一张摄影影像。
+一张约 1900 年的照片：罗切斯特光学公司（Rochester Optical Co）制造的木制相机三脚架，木质主体配金属支架与毛毡覆面的平台，出自密苏里历史博物馆（Missouri History Museum）收藏，经维基共享资源开放，公有领域。罗切斯特光学公司是纽约州罗切斯特市的老牌光学仪器商，与世纪之交美国摄影器材工业的兴起直接相关。
+
+三脚架是早期摄影的标配：湿版与干版时代曝光时间长，手持拍摄几乎不可行，相机必须稳固架设在三脚架上；毛毡覆面的平台用于承托机身与调整角度。这件器物本身即是摄影史的实物证据——镜头之前的时代，摄影是一门需要支架、暗房与耐心配合的手艺。
+
+密苏里历史博物馆以收藏地方工业与生活史器物著称，这件三脚架作为摄影器材的实例入藏。公有领域意味着图像可自由引用。
+
+看这张照片先看木腿与金属件的结合方式，再想一件器物背后的整个工艺链条：罗切斯特的光学工业，正是从这类基础器材起步的。

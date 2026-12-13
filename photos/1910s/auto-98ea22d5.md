@@ -76,8 +76,18 @@ image_original_sha256: 7a27f4554e73e8c458296b406b682b3a55c5da2d5d48fbf44947c87e2
 image_processing: long-edge-1600-q82
 title_original: '"Follow The Gleam", (Welsh Miner In Pe'
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1910 年的纪实照片：宾夕法尼亚煤矿深处、距地面一英里处的威尔士矿工，题名『Follow The Gleam』（追随微光）。记录署名刘易斯·海因，藏芝加哥艺术学院（编号 23331），经维基共享资源开放，公有领域。
+  
+  海因为国家童工委员会与社会改革事业拍摄的矿区系列中，这张『Follow The Gleam』是最著名的作品之一：矿工在矿道深处沿着矿灯微光前行，题名即画面动作的诗意概括。照片的曝光与构图都服务于一个目的——让人看见矿下劳动的真实环境：黑暗、狭窄与微光中的人。
+  
+  来源为维基共享资源，公有领域。看这张照片先找光源的方向：唯一的亮来自矿工头灯，四周是纯黑——这种以黑暗包围微光的构图，是海因矿区摄影的标志性手法，也是劳工影像史上被引用最多的画面之一；注意矿工弯腰的姿态，空间的压迫感全靠它传达。
 ---
 
 !["Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From Daylight) by Lewis Hine](https://20century.chenhua.net/photos/1910s/auto-98ea22d5-7a27f455.jpg)
 
-1910，北美。Lewis Hine；来源：维基共享资源，馆藏编号 File:"Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From Daylight) by Lewis Hine.jpg。这是一张摄影影像。
+一张约 1910 年的纪实照片：宾夕法尼亚煤矿深处、距地面一英里处的威尔士矿工，题名『Follow The Gleam』（追随微光）。记录署名刘易斯·海因，藏芝加哥艺术学院（编号 23331），经维基共享资源开放，公有领域。
+
+海因为国家童工委员会与社会改革事业拍摄的矿区系列中，这张『Follow The Gleam』是最著名的作品之一：矿工在矿道深处沿着矿灯微光前行，题名即画面动作的诗意概括。照片的曝光与构图都服务于一个目的——让人看见矿下劳动的真实环境：黑暗、狭窄与微光中的人。
+
+来源为维基共享资源，公有领域。看这张照片先找光源的方向：唯一的亮来自矿工头灯，四周是纯黑——这种以黑暗包围微光的构图，是海因矿区摄影的标志性手法，也是劳工影像史上被引用最多的画面之一；注意矿工弯腰的姿态，空间的压迫感全靠它传达。

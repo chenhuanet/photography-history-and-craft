@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 跨地域
 china: false
-creator: Peter Henry Emerson (British, 1856–1936)
+creator: Peter Henry Emerson
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: d15523f1f813e2d91db25e74c924bc0efb47cf2c2666dac495ef07d9a206b06b
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1886 年的照片「Poling the Marsh Hay」：用长杆运沼泽干草的劳作场景。记录署名 Peter Henry Emerson（1856–1936）；现藏克利夫兰艺术博物馆（编号 1997.245），CC0 开放。
+  
+  沼泽地带的干草收割与运输是诺里奇一带延续千年的劳作方式，Emerson 在 1880 年代把它拍成了摄影的主题——撑杆运草、划船、收割，这些「正在消失的日常工作」在他的镜头里获得了绘画般的尊严——劳作首次被郑重拍摄，姿势即叙事；他是「自然主义摄影」理论的代表人物，主张摄影应如实呈现自然与劳作，劳动者不是背景而是主角——姿势就是叙事，撑杆与划船都有节奏。看这张照片先找撑杆与水面的角度——劳动影像的动感全在身体的姿势里，姿势就是叙事，撑杆、划船、收割都有节奏，Emerson 让农民成了画面的英雄：姿势就是叙事，劳动即尊严，撑杆、划船、收割的日程全在这副身体上。
 ---
 
 ![Poling the Marsh Hay](https://19century.chenhua.net/photos/1880s/cle-d745b7a4-d15523f1.jpg)
 
-1886，跨地域。Peter Henry Emerson (British, 1856–1936)；来源：克利夫兰艺术博物馆，馆藏编号 1997.245。这是一张摄影影像。
+一张 1886 年的照片「Poling the Marsh Hay」：用长杆运沼泽干草的劳作场景。记录署名 Peter Henry Emerson（1856–1936）；现藏克利夫兰艺术博物馆（编号 1997.245），CC0 开放。
+
+沼泽地带的干草收割与运输是诺里奇一带延续千年的劳作方式，Emerson 在 1880 年代把它拍成了摄影的主题——撑杆运草、划船、收割，这些「正在消失的日常工作」在他的镜头里获得了绘画般的尊严——劳作首次被郑重拍摄，姿势即叙事；他是「自然主义摄影」理论的代表人物，主张摄影应如实呈现自然与劳作，劳动者不是背景而是主角——姿势就是叙事，撑杆与划船都有节奏。看这张照片先找撑杆与水面的角度——劳动影像的动感全在身体的姿势里，姿势就是叙事，撑杆、划船、收割都有节奏，Emerson 让农民成了画面的英雄：姿势就是叙事，劳动即尊严，撑杆、划船、收割的日程全在这副身体上。

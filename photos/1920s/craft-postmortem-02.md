@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Notes_et_plans_pour_Rel%C3%A2che_%28manuscrit_autographe%29_-_btv1b108791600_%2810_of_13%29.jpg/1920px-Notes_et_plans_pour_Rel%C3%A2che_%28manuscrit_autographe%29_-_btv1b108791600_%2810_of_13%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/90/Notes_et_plans_pour_Rel%C3%A2che_%28manuscrit_autographe%29_-_btv1b108791600_%2810_of_13%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1924 年埃里克·萨蒂为戏剧《Relâche》写的手稿笔记与计划照片：记录署名萨蒂（Erik Satie，1866–1925），藏于法国国家图书馆数字馆藏（btv1b108791600 第 10 页，共 13 页），来源维基共享资源，公有领域。画面呈现手稿页：笔迹涂改、批注与计划并置——《Relâche》是萨蒂与让·科克托合作的达达戏剧，手稿里有排练安排、舞台方案与修改指令；作曲家的排练笔记说明，复盘的记录方式古已有之：想法在纸上被推翻、重写、再推翻，手稿就是思考的现场直播。复盘是进步的阶梯：素描本上的涂改与批注、手稿里的规划与推翻，都是「当时怎么想的」的记录——画家的笔记与作曲家的手稿证明，创作不是一次成型，是反复修改的结果。
+  
+  这页手稿先找涂改：哪一处被划掉又重写——修改处就是思考的节点；再看页边的批注——计划与即兴并存。
 ---
 
 
 ![萨蒂的手稿笔记](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Notes_et_plans_pour_Rel%C3%A2che_%28manuscrit_autographe%29_-_btv1b108791600_%2810_of_13%29.jpg/1920px-Notes_et_plans_pour_Rel%C3%A2che_%28manuscrit_autographe%29_-_btv1b108791600_%2810_of_13%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 1924 年埃里克·萨蒂为戏剧《Relâche》写的手稿笔记与计划照片：记录署名萨蒂（Erik Satie，1866–1925），藏于法国国家图书馆数字馆藏（btv1b108791600 第 10 页，共 13 页），来源维基共享资源，公有领域。画面呈现手稿页：笔迹涂改、批注与计划并置——《Relâche》是萨蒂与让·科克托合作的达达戏剧，手稿里有排练安排、舞台方案与修改指令；作曲家的排练笔记说明，复盘的记录方式古已有之：想法在纸上被推翻、重写、再推翻，手稿就是思考的现场直播。复盘是进步的阶梯：素描本上的涂改与批注、手稿里的规划与推翻，都是「当时怎么想的」的记录——画家的笔记与作曲家的手稿证明，创作不是一次成型，是反复修改的结果。
 
-1924，欧洲。Satie, Erik (1866-1925). Compositeur；来源：维基共享资源，馆藏编号 File:Notes et plans pour Relâche (manuscrit autographe) - btv1b108791600 (10 of 13).jpg。1924年萨蒂为戏剧《Relâche》写的手稿笔记与计划：作曲家的排练笔记——复盘的记录方式古已有之。
-
-复盘是进步的阶梯：素描本上的涂改与批注、手稿里的规划与推翻，都是“当时怎么想的”的记录。画家的笔记与作曲家的手稿证明——创作不是一次成型，是反复修改的结果。
+这页手稿先找涂改：哪一处被划掉又重写——修改处就是思考的节点；再看页边的批注——计划与即兴并存。

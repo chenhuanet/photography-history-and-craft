@@ -72,8 +72,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 01cf9835c133e06ff08448051be7be97b581c1761ae41469d2765d175d8004b5
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1891 年的照片：法国圣布里亚克（Saint-Briac）的坚振礼游行（Procession à Saint-Briac / Confirmand’s Procession）。记录署名埃米尔·贝尔纳（Émile Bernard），经 Google Arts & Culture 数字化（编号 cQEswkefpRCJww），现经维基共享资源开放，公有领域；源站著录仅标年份与法文题名。
+  
+  埃米尔·贝尔纳是法国画家、Cloisonnism（景泰蓝派）先驱，高更的挚友与塞尚的书信对象——但此帧的记录类别是摄影影像，很可能是一张以绘画构图或题材为题的历史照片：布列塔尼的天主教 procession——圣布里亚克位于圣马洛湾畔在 19 世纪末被摄影记录，坚振礼游行是法国乡村最重要的宗教社区事件之一：白衣、蜡烛、旗帜与人群构成仪式的完整场面。贝尔纳之名出现在此，或为收藏来源、或为图像与其绘画的关联（他以布列塔尼风景与宗教题材著称）。
+  
+  看这张照片先找游行的队列：神职人员、旗帜与信众的次序是仪式的语法；再看服饰——白色坚振衣与乡村日常服装的对比；最后找建筑背景：圣布里亚克的教堂与石墙是布列塔尼的标准布景。
 ---
 
 ![Émile Bernard - Confirmand's Processio](https://19century.chenhua.net/photos/1890s/auto-9dceed6b-01cf9835.jpg)
 
-1891，跨地域。Émile Bernard；来源：维基共享资源，馆藏编号 File:Émile Bernard - Confirmand's Procession (1891) Google Art Project.jpg。这是一张摄影影像。
+一张 1891 年的照片：法国圣布里亚克（Saint-Briac）的坚振礼游行（Procession à Saint-Briac / Confirmand’s Procession）。记录署名埃米尔·贝尔纳（Émile Bernard），经 Google Arts & Culture 数字化（编号 cQEswkefpRCJww），现经维基共享资源开放，公有领域；源站著录仅标年份与法文题名。
+
+埃米尔·贝尔纳是法国画家、Cloisonnism（景泰蓝派）先驱，高更的挚友与塞尚的书信对象——但此帧的记录类别是摄影影像，很可能是一张以绘画构图或题材为题的历史照片：布列塔尼的天主教 procession——圣布里亚克位于圣马洛湾畔在 19 世纪末被摄影记录，坚振礼游行是法国乡村最重要的宗教社区事件之一：白衣、蜡烛、旗帜与人群构成仪式的完整场面。贝尔纳之名出现在此，或为收藏来源、或为图像与其绘画的关联（他以布列塔尼风景与宗教题材著称）。
+
+看这张照片先找游行的队列：神职人员、旗帜与信众的次序是仪式的语法；再看服饰——白色坚振衣与乡村日常服装的对比；最后找建筑背景：圣布里亚克的教堂与石墙是布列塔尼的标准布景。

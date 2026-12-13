@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 跨地域
 china: false
-creator: Louis-Théophile Marie Rousselet (French, 1845–1929)
+creator: Louis-Théophile Marie Rousselet
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: b10ec329675ade59549f4322652c9faa6abd67d3915f8280b0f24744471130ef
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影影像： sikandra（Secundra） gardens 中的一景。记录署名法国摄影家 Louis-Théophile Marie Rousselet（1845–1929），现藏克利夫兰艺术博物馆（编号 2022.58.11），以 CC0 开放。
+  
+  源站著录只给出题名，画面细节待核。sikandra 即阿格拉附近的阿克巴陵所在地，园林（garden）是莫卧儿陵墓建筑群的传统配置：台地、水道、树木与陵墓共同构成纪念空间，也构成一种「园中见永恒」的设计。Rousselet 这批影像把园林与陵墓、水池一起拍进图集，构成对 sikandra 的完整记录：园林、水池与陵墓，在图集里是同一个地方的三个侧面；对 1860 年代的欧洲读者，园林照片是「东方园林想象」的直接来源：园林里的阴影与树影，是照片最擅长保存的东西。
+  
+  看这张照片先找园林的布局：树木的行距、水道的走向、陵墓在画面中的位置——园林照片的价值，在于保存了建筑与自然的设计关系。
 ---
 
 ![A View in the Gardens, Secundra](https://19century.chenhua.net/photos/1860s/cle-fbde6add-b10ec329.jpg)
 
-1865–68, published 1869–70，跨地域。Louis-Théophile Marie Rousselet (French, 1845–1929)；来源：克利夫兰艺术博物馆，馆藏编号 2022.58.11。这是一张摄影影像。
+一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影影像： sikandra（Secundra） gardens 中的一景。记录署名法国摄影家 Louis-Théophile Marie Rousselet（1845–1929），现藏克利夫兰艺术博物馆（编号 2022.58.11），以 CC0 开放。
+
+源站著录只给出题名，画面细节待核。sikandra 即阿格拉附近的阿克巴陵所在地，园林（garden）是莫卧儿陵墓建筑群的传统配置：台地、水道、树木与陵墓共同构成纪念空间，也构成一种「园中见永恒」的设计。Rousselet 这批影像把园林与陵墓、水池一起拍进图集，构成对 sikandra 的完整记录：园林、水池与陵墓，在图集里是同一个地方的三个侧面；对 1860 年代的欧洲读者，园林照片是「东方园林想象」的直接来源：园林里的阴影与树影，是照片最擅长保存的东西。
+
+看这张照片先找园林的布局：树木的行距、水道的走向、陵墓在画面中的位置——园林照片的价值，在于保存了建筑与自然的设计关系。

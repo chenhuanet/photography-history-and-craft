@@ -74,8 +74,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e32cb1906cc07f1b85f64148213ac7359c4f122d3c4bf9f8d0e6a8788785a4f0
 image_processing: long-edge-1600-q82
+note: |-
+  一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：从瑞士施坦瑟峰（Stanserhorn）眺望伯尔尼高地的阿尔卑斯山景。记录出自 Photochrom 印刷品集，编号 16989，属美国国会图书馆藏；底片与印相由底特律出版公司（Detroit Publishing Co.）于 1905 年编目，现经维基共享资源开放，公有领域。
+  
+  Photochrom 是 1890 年代最轰动的彩色印刷工艺：以黑白底片分色制版，套印出接近水彩的风景图，成本远低于手绘彩色石印，一张能卖到几美分。瑞士是 Photochrom 最大的题材库——伯尔尼高地的雪峰、湖泊与牧舍被成批制成明信片与旅行纪念册，供「大旅行」的游客寄回家。此帧的编号与底特律目录说明它经由美国出版系统再版，即一件瑞士风景的「美国商品化」证据。
+  
+  看这幅印刷品先找色彩的分层：Photochrom 的色由套印网点构成，近看有细密的纹理；再看雪线的高度——1900 年前后的冰川形态与今天不同，山脊的裸露岩石与冰川覆盖都是气候记录。
 ---
 
 ![Bernese Alps, from Stanserhorn, Bernes](https://19century.chenhua.net/photos/1890s/auto-06fb6b4c-e32cb190.jpg)
 
-1890，欧洲。Photochrom Print Collection；来源：维基共享资源，馆藏编号 File:Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland-LCCN2001701118.jpg。这是一幅彩色印刷。
+一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：从瑞士施坦瑟峰（Stanserhorn）眺望伯尔尼高地的阿尔卑斯山景。记录出自 Photochrom 印刷品集，编号 16989，属美国国会图书馆藏；底片与印相由底特律出版公司（Detroit Publishing Co.）于 1905 年编目，现经维基共享资源开放，公有领域。
+
+Photochrom 是 1890 年代最轰动的彩色印刷工艺：以黑白底片分色制版，套印出接近水彩的风景图，成本远低于手绘彩色石印，一张能卖到几美分。瑞士是 Photochrom 最大的题材库——伯尔尼高地的雪峰、湖泊与牧舍被成批制成明信片与旅行纪念册，供「大旅行」的游客寄回家。此帧的编号与底特律目录说明它经由美国出版系统再版，即一件瑞士风景的「美国商品化」证据。
+
+看这幅印刷品先找色彩的分层：Photochrom 的色由套印网点构成，近看有细密的纹理；再看雪线的高度——1900 年前后的冰川形态与今天不同，山脊的裸露岩石与冰川覆盖都是气候记录。

@@ -16,7 +16,7 @@ medium: 蛋白印相
 period: 1870s
 place: 跨地域
 china: false
-creator: Auguste Giraudon (French)
+creator: Auguste Giraudon
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 1cc7b3706c5cb623eda628e79a1cecba4d0dc89e54d12d30912b7e4f4e1da4b3
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1870 年的蛋白印相照片：「Female Peasant Carrying a Basket and Hay」——背负篮筐与干草的农妇。记录署名 Auguste Giraudon（法国），来源克利夫兰艺术博物馆，馆藏编号 1999.27，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+  
+  Giraudon 是巴黎的摄影与版刻世家：Auguste Giraudon 及其同业以承接卢浮宫等机构的艺术品复制、风景与民俗影像著称，照片常被制成版画发行。这类农事题材的影像属于十九世纪后半的民俗类型片：农妇、篮筐、干草被当作「田园」的视觉符号采集，画面里的劳动既是真实的生计，也被镜头转译成供城市人赏玩的乡土图像。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通，画面呈温润的银褐色调。
+  
+  看这张照片先读负重：人物的姿态如何交代重量，再看篮筐与干草的质感——类型片的看点，正在于日常劳作被拍成「典型」的那一刻。
 ---
 
 ![Female Peasant Carrying a Basket and Hay](https://19century.chenhua.net/photos/1870s/cle-125bbf04-1cc7b370.jpg)
 
-c. 1870，跨地域。Auguste Giraudon (French)；来源：克利夫兰艺术博物馆，馆藏编号 1999.27。这是一张蛋白印相照片。
+一张约 1870 年的蛋白印相照片：「Female Peasant Carrying a Basket and Hay」——背负篮筐与干草的农妇。记录署名 Auguste Giraudon（法国），来源克利夫兰艺术博物馆，馆藏编号 1999.27，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+
+Giraudon 是巴黎的摄影与版刻世家：Auguste Giraudon 及其同业以承接卢浮宫等机构的艺术品复制、风景与民俗影像著称，照片常被制成版画发行。这类农事题材的影像属于十九世纪后半的民俗类型片：农妇、篮筐、干草被当作「田园」的视觉符号采集，画面里的劳动既是真实的生计，也被镜头转译成供城市人赏玩的乡土图像。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通，画面呈温润的银褐色调。
+
+看这张照片先读负重：人物的姿态如何交代重量，再看篮筐与干草的质感——类型片的看点，正在于日常劳作被拍成「典型」的那一刻。

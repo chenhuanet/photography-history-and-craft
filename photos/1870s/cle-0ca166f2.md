@@ -16,7 +16,7 @@ medium: 蛋白印相
 period: 1870s
 place: 跨地域
 china: false
-creator: John Burke (Irish, 1845–1915)
+creator: John Burke
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: ef0f2aaacede172920322cb00931494245c4ed09f1f4315171c9870f754a96ca
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1878–80 年间的蛋白印相照片：「Landi Kotal Pass, Looking Towards Dakka」——从兰迪卡塔爾山口眺望达克的方向。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.w，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+  
+  这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：兰迪卡塔爾是开伯尔山口旁的要地，从山地哨口望向平原，是军队测绘影像的典型视角——山口的隘路、远山的走向都被当作军事地理来读。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通，画面呈温润的银褐色调。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
+  
+  看这张照片先找山口的隘路在哪：视线沿山脊之间的缺口走，再看远景的地平线如何交代方向——这批行军照的价值，正在于把地形变成可核对的图像档案。
 ---
 
 ![Landi Kotal Pass, Looking Towards Dakka](https://19century.chenhua.net/photos/1870s/cle-0ca166f2-ef0f2aaa.jpg)
 
-1878–80，跨地域。John Burke (Irish, 1845–1915)；来源：克利夫兰艺术博物馆，馆藏编号 2024.6.w。这是一张蛋白印相照片。
+一张 1878–80 年间的蛋白印相照片：「Landi Kotal Pass, Looking Towards Dakka」——从兰迪卡塔爾山口眺望达克的方向。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.w，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+
+这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：兰迪卡塔爾是开伯尔山口旁的要地，从山地哨口望向平原，是军队测绘影像的典型视角——山口的隘路、远山的走向都被当作军事地理来读。蛋白印相是当时照片复制的主流工艺：以蛋清与盐调感光纸分版接触印相，适合成批流通，画面呈温润的银褐色调。Burke 的署名说明这批照片多与随军摄影团队相关，具体拍摄者身份以馆藏著录为准。
+
+看这张照片先找山口的隘路在哪：视线沿山脊之间的缺口走，再看远景的地平线如何交代方向——这批行军照的价值，正在于把地形变成可核对的图像档案。

@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Taj_Mahal_in_Agr
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -80,8 +80,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 64cb587e9a0890cc642d25f43fce1d2de284329c12663cc24e2ea8dcbb332738
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna」——自亚穆纳河方向眺望的泰姬陵。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号 RP-F-F02431），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
+  
+  从河面看泰姬陵是经典角度之一：白色大理石在河的对岸展开，倒影与天际线构成「水做的框架」。19 世纪中后期，这张照片是游客与旅行摄影师的常见取景点；荷兰国家博物馆的这批印度影像属于英属印度时期档案，作者佚名——每张都是一次「到此一游」的正式记录。
+  
+  看这张照片先找水面与建筑的边界：河面把泰姬陵切开又缝合，倒影让陵墓显得比实际更宽——一张好照片的角度选择，往往比拍摄技术更决定它后来的命运；从河里看泰姬陵，是它成为「世界景观」的第一步。
 ---
 
 ![Gezicht op de Taj Mahal in Agra, gezie](https://19century.chenhua.net/photos/1850s/auto-bc962c78-64cb587e.jpg)
 
-1850，南亚。Rijksmuseum；来源：维基共享资源，馆藏编号 File:Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna (titel op object), RP-F-F02431.jpg。这是一张摄影影像。
+一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名「Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna」——自亚穆纳河方向眺望的泰姬陵。作者不详，拍摄地点未著录，荷兰国家博物馆藏（编号 RP-F-F02431），经维基共享资源开放，CC0；载体为蛋白印相，纸与卡纸装裱。
+
+从河面看泰姬陵是经典角度之一：白色大理石在河的对岸展开，倒影与天际线构成「水做的框架」。19 世纪中后期，这张照片是游客与旅行摄影师的常见取景点；荷兰国家博物馆的这批印度影像属于英属印度时期档案，作者佚名——每张都是一次「到此一游」的正式记录。
+
+看这张照片先找水面与建筑的边界：河面把泰姬陵切开又缝合，倒影让陵墓显得比实际更宽——一张好照片的角度选择，往往比拍摄技术更决定它后来的命运；从河里看泰姬陵，是它成为「世界景观」的第一步。

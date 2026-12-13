@@ -75,8 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 76991c4824601ca8a841677c20108235f2e1c997d7b068ba8577205efc442489
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：冯·兰克图书馆（von Ranke Library）的内部景象。记录出自锡拉丘兹大学照片馆藏（Syracuse University Photograph Collection），经维基共享资源开放，公有领域。
+  
+  源站著录补上了这座图书馆的来历：它曾在语言楼（Hall of Languages）的地下室里度过约一年，1889 年 3 至 4 月迁入专门建造的新馆舍，即今天的托利人文馆（Tolley Humanities Building）一带。也就是说，1900 年前后的冯·兰克图书馆正处在新馆的早期阶段：书架、阅览空间与藏书初具规模，照片记录的正是这个新落成的知识空间。大学图书馆的室内影像在世纪之交并不多见——它们既是机构的自我记录，也暗含对藏书与阅览秩序的展示意图。
+  
+  看这张照片先找书架与阅览座位的布局，再留意空间的高度与采光：一座十九世纪末新建的大学图书馆如何把「藏书」变成「可阅读的空间」，画面里有答案。
 ---
 
 ![Von Ranke Library Interiors circa 1900](https://20century.chenhua.net/photos/1900s/auto-18bef42e-76991c48.png)
 
-1900，跨地域。Syracuse University；来源：维基共享资源，馆藏编号 File:Von Ranke Library Interiors circa 1900.png。这是一张摄影影像。
+一张约 1900 年的纪实照片：冯·兰克图书馆（von Ranke Library）的内部景象。记录出自锡拉丘兹大学照片馆藏（Syracuse University Photograph Collection），经维基共享资源开放，公有领域。
+
+源站著录补上了这座图书馆的来历：它曾在语言楼（Hall of Languages）的地下室里度过约一年，1889 年 3 至 4 月迁入专门建造的新馆舍，即今天的托利人文馆（Tolley Humanities Building）一带。也就是说，1900 年前后的冯·兰克图书馆正处在新馆的早期阶段：书架、阅览空间与藏书初具规模，照片记录的正是这个新落成的知识空间。大学图书馆的室内影像在世纪之交并不多见——它们既是机构的自我记录，也暗含对藏书与阅览秩序的展示意图。
+
+看这张照片先找书架与阅览座位的布局，再留意空间的高度与采光：一座十九世纪末新建的大学图书馆如何把「藏书」变成「可阅读的空间」，画面里有答案。

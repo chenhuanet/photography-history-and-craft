@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1900s
 place: 中国
 china: true
-creator: 'Publisher: M. Sternberg'
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +77,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 66142d1d3916c6c63645e35e95ce10224fd2715dd14c105b81c5f2d395d3c075
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：香港的贸易与机构建筑群——太古洋行（Butterfield 与 Swire 洋行办公室）、对华出口进口银行（Chinese Export and Import Bank）、香港电报局（Hongkong Telegraph Office）、港督俱乐部（Hongkong Club）与皇后大道大厦（Queens Building）。记录未著录拍摄者，出版者为 M. Sternberg，藏于纽约公共图书馆艺术、版画与照片部（Miriam and Ira D. Wallach Division），经维基共享资源开放，公有领域。
+  
+  源站著录的题名本身就是一份殖民商业地图：太古是英资最大的洋行之一，电报局连接伦敦与上海的电缆从这里登陆，皇后大厦是中环的地标。世纪之交的维多利亚城是远东贸易的枢纽：洋行、银行、俱乐部与通讯社同在一城，殖民城市的功能分区被影像当作「城市景观」记录。纽约公共图书馆的这张影像属于西方「远东知识」的收藏脉络。
+  
+  看这张照片先找各栋建筑的立面与招牌——不同机构的门面如何区分等级；再想街道的密度：一条街上聚集的，是大英帝国在远东的商业神经中枢。
 ---
 
 ![Hongkong- Butterfield & Swire's Office](https://20century.chenhua.net/photos/1900s/auto-3e413cb0-66142d1d.jpg)
 
-1900，中国。Publisher: M. Sternberg；来源：维基共享资源，馆藏编号 File:Hongkong- Butterfield & Swire's Office, Chinese Export and Import Bank, Hongkong Telegraph Office, Hongkong Club, Queen's Building.jpeg。这是一张摄影影像。
+一张约 1900 年的纪实照片：香港的贸易与机构建筑群——太古洋行（Butterfield 与 Swire 洋行办公室）、对华出口进口银行（Chinese Export and Import Bank）、香港电报局（Hongkong Telegraph Office）、港督俱乐部（Hongkong Club）与皇后大道大厦（Queens Building）。记录未著录拍摄者，出版者为 M. Sternberg，藏于纽约公共图书馆艺术、版画与照片部（Miriam and Ira D. Wallach Division），经维基共享资源开放，公有领域。
+
+源站著录的题名本身就是一份殖民商业地图：太古是英资最大的洋行之一，电报局连接伦敦与上海的电缆从这里登陆，皇后大厦是中环的地标。世纪之交的维多利亚城是远东贸易的枢纽：洋行、银行、俱乐部与通讯社同在一城，殖民城市的功能分区被影像当作「城市景观」记录。纽约公共图书馆的这张影像属于西方「远东知识」的收藏脉络。
+
+看这张照片先找各栋建筑的立面与招牌——不同机构的门面如何区分等级；再想街道的密度：一条街上聚集的，是大英帝国在远东的商业神经中枢。

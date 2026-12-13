@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nuancier_Pantone_2.jpg/1920px-Nuancier_Pantone_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/21/Nuancier_Pantone_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2005 年 7 月 25 日拍摄的潘通色卡样本册（nuancier）照片：记录署名作者不详，来源维基共享资源，授权 CC BY-SA 3.0。样本册把颜色摊平成一套编号系统：每一种专色都有固定编号与配方，印刷厂按编号调墨，而不是凭感觉——潘通的色卡是专色系统的字母表，翻开就是颜色目录。这是现代色彩还原的基础设施：屏幕说 RGB，印刷说 CMYK，潘通这类专色则绕开混合、直接指定「这个红就是哪个红」。色域是颜色能覆盖的空间范围：屏幕的 sRGB、印刷的 CMYK、专色的潘通，各自的色域不同；每一种专色都是一个坐标，色域就是这些坐标能覆盖的空间——超出色域的颜色，设备只能放弃或近似。
+  
+  色卡先翻目标色号：专色的价值就是把差不多变成就是这个色——编号是色卡的字母表；再对照印刷品——色卡与成品的差异就是色域差异的现场。
 ---
 
 
 ![潘通色卡样本册](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nuancier_Pantone_2.jpg/1920px-Nuancier_Pantone_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2005 年 7 月 25 日拍摄的潘通色卡样本册（nuancier）照片：记录署名作者不详，来源维基共享资源，授权 CC BY-SA 3.0。样本册把颜色摊平成一套编号系统：每一种专色都有固定编号与配方，印刷厂按编号调墨，而不是凭感觉——潘通的色卡是专色系统的字母表，翻开就是颜色目录。这是现代色彩还原的基础设施：屏幕说 RGB，印刷说 CMYK，潘通这类专色则绕开混合、直接指定「这个红就是哪个红」。色域是颜色能覆盖的空间范围：屏幕的 sRGB、印刷的 CMYK、专色的潘通，各自的色域不同；每一种专色都是一个坐标，色域就是这些坐标能覆盖的空间——超出色域的颜色，设备只能放弃或近似。
 
-2005，跨地域。；来源：维基共享资源，馆藏编号 File:Nuancier Pantone 2.jpg。潘通色卡样本册：每一种专色都是一个坐标，色域就是这些坐标能覆盖的空间范围。
-
-色域是颜色能覆盖的空间范围：屏幕的 sRGB、印刷的 CMYK、专色的潘通，各自的色域不同。每一种专色都是一个坐标，色域就是这些坐标能覆盖的空间——超出色域的颜色，设备只能放弃或近似。看色卡先翻目标色号：专色的价值就是把差不多变成就是这个色——编号是色卡的字母表。
+色卡先翻目标色号：专色的价值就是把差不多变成就是这个色——编号是色卡的字母表；再对照印刷品——色卡与成品的差异就是色域差异的现场。

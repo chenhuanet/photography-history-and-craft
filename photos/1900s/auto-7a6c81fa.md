@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1900s
 place: 欧洲
 china: false
-creator: Königlich Preußische Meßbildanstalt.
+creator: Königlich Preußische Meßbildanstalt
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -73,8 +73,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: aa0a1f4647868f98b8d78d8595a61d8baff827a60ade4fe9fd15b472f58a0fbe
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1909 年的纪实照片：柏林兽医学校（Tierarzneischule）解剖剧场（Anatomisches Theater）的内景，出自普鲁士皇家测量图片所（Königlich Preußische Meßbildanstalt），经维基共享资源开放，公有领域。源站著录说明：这座建筑建于 1789 至 1790 年，属早期古典主义风格，建筑师为卡尔·戈特哈德·朗汉斯（Carl Gotthard Langhans）；照片收录于《 circa 1900 年的柏林》（Berlin um 1900）图录。
+  
+  解剖剧场是十八世纪末医学教育的典型空间：多层环形看台围绕中央解剖台，学生在高处俯瞰演示。柏林兽医学校的这座剧场是德语区保存下来的早期解剖剧场之一，1909 年的照片记录的是它作为教学场所的最后时期——世纪之交的医学教育正在向新的实验室空间转移。
+  
+  测量图片所的照片带有档案测绘性质，构图严谨、细节清晰，是研究建筑与教学空间的可靠图像。公有领域意味着可自由引用。
+  
+  看这张照片先找环形看台的层数与中央解剖区的位置，再想一座十八世纪建筑如何支撑起十九世纪末的兽医教育。
 ---
 
 ![Berlin, Tierarzneischule, Anatomisches](https://20century.chenhua.net/photos/1900s/auto-7a6c81fa-aa0a1f46.jpg)
 
-1909，欧洲。Königlich Preußische Meßbildanstalt.；来源：维基共享资源，馆藏编号 File:Berlin, Tierarzneischule, Anatomisches Theater, Innenraum, 1909.jpg。这是一张摄影影像。
+一张 1909 年的纪实照片：柏林兽医学校（Tierarzneischule）解剖剧场（Anatomisches Theater）的内景，出自普鲁士皇家测量图片所（Königlich Preußische Meßbildanstalt），经维基共享资源开放，公有领域。源站著录说明：这座建筑建于 1789 至 1790 年，属早期古典主义风格，建筑师为卡尔·戈特哈德·朗汉斯（Carl Gotthard Langhans）；照片收录于《 circa 1900 年的柏林》（Berlin um 1900）图录。
+
+解剖剧场是十八世纪末医学教育的典型空间：多层环形看台围绕中央解剖台，学生在高处俯瞰演示。柏林兽医学校的这座剧场是德语区保存下来的早期解剖剧场之一，1909 年的照片记录的是它作为教学场所的最后时期——世纪之交的医学教育正在向新的实验室空间转移。
+
+测量图片所的照片带有档案测绘性质，构图严谨、细节清晰，是研究建筑与教学空间的可靠图像。公有领域意味着可自由引用。
+
+看这张照片先找环形看台的层数与中央解剖区的位置，再想一座十八世纪建筑如何支撑起十九世纪末的兽医教育。

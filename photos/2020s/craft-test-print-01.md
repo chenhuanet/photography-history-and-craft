@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Photographic_printing_BW_645.jpg/1920px-Photographic_printing_BW_645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0c/Photographic_printing_BW_645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2025 年 10 月 2 日拍摄的照片：中画幅黑白试印——用美能达 645 中画幅相机拍摄、依尔福 HP5 冲洗，ArildV 摄，CC BY-SA 4.0 授权；源站题名即「黑白摄影印相 645」。
+  
+  原注的读法是「暗房的例行公事」：一格一格的试印确定曝光与显影时间，正式放大前先在试纸上验证。试印是暗房的例行公事：中画幅黑白试印的网格，是暗房纪律的体现——不试印就放大，等于赌博；试条是暗房的保险单，一格一格试出的曝光与显影时间，是放大前的全部依据。
+  
+  看试条先数格数：一格一格试出曝光与显影时间——不试印就放大等于赌博，试条是暗房的保险单，网格就是它的证据。
 ---
 
 
 ![中画幅黑白试印](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Photographic_printing_BW_645.jpg/1920px-Photographic_printing_BW_645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2025 年 10 月 2 日拍摄的照片：中画幅黑白试印——用美能达 645 中画幅相机拍摄、依尔福 HP5 冲洗，ArildV 摄，CC BY-SA 4.0 授权；源站题名即「黑白摄影印相 645」。
 
-2025，跨地域。ArildV；来源：维基共享资源，馆藏编号 File:Photographic printing BW 645.jpg。用美能达645中画幅相机拍摄、依尔福HP5冲洗的黑白试印：一格一格的试印是暗房的例行公事。
+原注的读法是「暗房的例行公事」：一格一格的试印确定曝光与显影时间，正式放大前先在试纸上验证。试印是暗房的例行公事：中画幅黑白试印的网格，是暗房纪律的体现——不试印就放大，等于赌博；试条是暗房的保险单，一格一格试出的曝光与显影时间，是放大前的全部依据。
 
-试印是暗房的例行公事：一格一格的试印确定曝光与显影时间，正式放大前先在试纸上验证。中画幅黑白试印的网格，是暗房纪律的体现——不试印就放大，等于赌博。看试条先数格数：一格一格试出曝光与显影时间——不试印就放大等于赌博，试条是暗房的保险单。
+看试条先数格数：一格一格试出曝光与显影时间——不试印就放大等于赌博，试条是暗房的保险单，网格就是它的证据。

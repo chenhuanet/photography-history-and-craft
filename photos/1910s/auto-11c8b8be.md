@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1910s
 place: 中南美
 china: false
-creator: Miscellaneous Items in High Demand, PPOC, Library of Congress
+creator: Library of Congress
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +77,10 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0b659e25c1d8a6cf40db129103bd608999d26f737fc240276485704e8a92ea53
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1913 年拍摄的纪实照片：巴拿马运河建设中的船闸工程，从地面朝闸门方向看的视角。来源为美国国会图书馆，编号 LCCN2006684538，经维基共享资源开放，公有领域。1913 年巴拿马运河接近完工，加通船闸是运河工程的核心部分——船闸通过水位升降让船只翻越地峡，是整条运河技术难度的集中体现。这类工程照片多为银盐印相，属于国会图书馆「高需求零星收藏」的一部分，记录了运河建设的关键阶段；当时从勘察、开挖到船闸浇筑历时十余年，数十万工人在热带丛林与山地中施工，照片是这个浩大工程留在纸面上的少数证据。看这张照片先找闸门与混凝土结构的尺度——船闸的巨型尺寸就是这项工程的规模；再看施工机械与人员的位置关系，那是建设现场的日常，也是这项世纪工程被记录的方式。
 ---
 
 ![Panama Canal construction, 1913- const](https://20century.chenhua.net/photos/1910s/auto-11c8b8be-0b659e25.jpg)
 
-1913，中南美。Miscellaneous Items in High Demand, PPOC, Library of Congress；来源：维基共享资源，馆藏编号 File:Panama Canal construction, 1913- construction of lock; ground view toward gates LCCN2006684538.jpg。这是一张摄影影像。
+一张 1913 年拍摄的纪实照片：巴拿马运河建设中的船闸工程，从地面朝闸门方向看的视角。来源为美国国会图书馆，编号 LCCN2006684538，经维基共享资源开放，公有领域。1913 年巴拿马运河接近完工，加通船闸是运河工程的核心部分——船闸通过水位升降让船只翻越地峡，是整条运河技术难度的集中体现。这类工程照片多为银盐印相，属于国会图书馆「高需求零星收藏」的一部分，记录了运河建设的关键阶段；当时从勘察、开挖到船闸浇筑历时十余年，数十万工人在热带丛林与山地中施工，照片是这个浩大工程留在纸面上的少数证据。看这张照片先找闸门与混凝土结构的尺度——船闸的巨型尺寸就是这项工程的规模；再看施工机械与人员的位置关系，那是建设现场的日常，也是这项世纪工程被记录的方式。

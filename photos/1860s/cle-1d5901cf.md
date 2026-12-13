@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: b70c9c89ff899a06e934af9a2e8bfd07819d34e2ca0673943f389883acfb6194
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1863–70 年间的照片：《德里：阿拉乌丁宫门，旧德里》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.34），CC0 开放。源站未附著录描述，画面以题名为准。
+  
+  德里旧城在 1857 年兵变与英军收复后经历重塑，宫殿与清真寺遗迹成为「征服的纪念物」被系统拍摄；阿拉乌丁宫（Alai Darwaza 一带的宫殿群）属德里苏丹国晚期建筑。博恩的德里系列与卢梭雷影集互为镜像：一位英国印度摄影先行者，一位法国旅行影集作者，共同生产了旧德里的第一批影像档案。
+  
+  看这张照片先读门洞的进深与雕刻带：宫门是权力空间的阈限，照片以正中构图把观者置于门槛前——观看位置本身就是权力关系的演练。
 ---
 
 ![Delhi. Gateway of Allahood Deen's Palace, Old Delhi](https://19century.chenhua.net/photos/1860s/cle-1d5901cf-b70c9c89.jpg)
 
-1863–70，南亚。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.34。这是一张摄影影像。
+一张 1863–70 年间的照片：《德里：阿拉乌丁宫门，旧德里》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.34），CC0 开放。源站未附著录描述，画面以题名为准。
+
+德里旧城在 1857 年兵变与英军收复后经历重塑，宫殿与清真寺遗迹成为「征服的纪念物」被系统拍摄；阿拉乌丁宫（Alai Darwaza 一带的宫殿群）属德里苏丹国晚期建筑。博恩的德里系列与卢梭雷影集互为镜像：一位英国印度摄影先行者，一位法国旅行影集作者，共同生产了旧德里的第一批影像档案。
+
+看这张照片先读门洞的进深与雕刻带：宫门是权力空间的阈限，照片以正中构图把观者置于门槛前——观看位置本身就是权力关系的演练。

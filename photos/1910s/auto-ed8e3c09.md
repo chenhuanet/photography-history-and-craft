@@ -72,8 +72,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: e9afeb1095df9cf1087afb551e7df2208a84aea018e415effbf15843bce5c585
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1918 至 1920 年间的新闻照片：一处游乐场（Playground）。记录署名 National Photo Company 收藏，藏美国国会图书馆，玻璃底片 4×5 英寸，公有领域。
+  
+  National Photo Company 长期记录华盛顿特区及周边的人物、活动与城市设施；这张游乐场照片属于其城市生活题材序列——世纪之交，公共游乐场作为城市改革与社会政策的产物在各国兴起，照片记录了这种新型公共空间的使用场景：城市开始为儿童与市民专门分配空间，游乐场是城市文明的设施证据。
+  
+  来源为美国国会图书馆 National Photo Company 收藏，公有领域。看这张照片先注意游乐设施与人群的关系：器械的简单与场地的开阔说明这是早期公共游乐空间——照片的价值不在猎奇，而在记录城市如何为儿童与市民分配空间；注意场地的边界与周边建筑，那是城市空间的切片，也是公共政策落地的现场。
 ---
 
 ![Playground LCCN2016819579](https://20century.chenhua.net/photos/1910s/auto-ed8e3c09-e9afeb10.jpg)
 
-1918，跨地域。National Photo Company Collection；来源：维基共享资源，馆藏编号 File:Playground LCCN2016819579.jpg。这是一张摄影影像。
+一张约 1918 至 1920 年间的新闻照片：一处游乐场（Playground）。记录署名 National Photo Company 收藏，藏美国国会图书馆，玻璃底片 4×5 英寸，公有领域。
+
+National Photo Company 长期记录华盛顿特区及周边的人物、活动与城市设施；这张游乐场照片属于其城市生活题材序列——世纪之交，公共游乐场作为城市改革与社会政策的产物在各国兴起，照片记录了这种新型公共空间的使用场景：城市开始为儿童与市民专门分配空间，游乐场是城市文明的设施证据。
+
+来源为美国国会图书馆 National Photo Company 收藏，公有领域。看这张照片先注意游乐设施与人群的关系：器械的简单与场地的开阔说明这是早期公共游乐空间——照片的价值不在猎奇，而在记录城市如何为儿童与市民分配空间；注意场地的边界与周边建筑，那是城市空间的切片，也是公共政策落地的现场。

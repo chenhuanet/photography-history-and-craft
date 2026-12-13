@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: John Edward Saché (German, 1824–1900)
+creator: John Edward Saché
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 565b21e640e14b20b64b2af62aaaeff54d71967a9d768070373b0e046a5787ec
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1869 年的印度风景照片：《有树与三人的风景，印度》（Landscape with Tree and Three Men, India）。记录署名约翰·爱德华·萨谢（John Edward Saché，1824–1900，德裔摄影师）——19 世纪中叶在印度活动，以孟买与印度中部的人物、风景影像著称。现藏克利夫兰艺术博物馆，馆藏编号 2018.495，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是一棵大树下或树旁的三个人物：人与树并置，风景里出现人的尺度。萨谢的印度影像多为旅行途中的记录，人物常作为环境的点缀。就年代推断，这张多为蛋白印相。
+  
+  1860 年代末的印度摄影，风景与人物往往难分彼此：树是遮荫与地标的双重存在，三个人物的出现让风景有了生活的尺度。CC0 意味着这张照片可自由下载与再利用。
+  
+  看这张照片先找树的体量与人的比例：一棵树如何成为画面的锚；再看人物的姿态与朝向——他们是在劳作、歇息还是路过，姿态里藏着 1869 年印度的日常。
 ---
 
 ![Landscape with Tree and Three Men, India](https://19century.chenhua.net/photos/1860s/cle-73b1a8f6-565b21e6.jpg)
 
-1869，南亚。John Edward Saché (German, 1824–1900)；来源：克利夫兰艺术博物馆，馆藏编号 2018.495。这是一张摄影影像。
+一帧摄于 1869 年的印度风景照片：《有树与三人的风景，印度》（Landscape with Tree and Three Men, India）。记录署名约翰·爱德华·萨谢（John Edward Saché，1824–1900，德裔摄影师）——19 世纪中叶在印度活动，以孟买与印度中部的人物、风景影像著称。现藏克利夫兰艺术博物馆，馆藏编号 2018.495，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是一棵大树下或树旁的三个人物：人与树并置，风景里出现人的尺度。萨谢的印度影像多为旅行途中的记录，人物常作为环境的点缀。就年代推断，这张多为蛋白印相。
+
+1860 年代末的印度摄影，风景与人物往往难分彼此：树是遮荫与地标的双重存在，三个人物的出现让风景有了生活的尺度。CC0 意味着这张照片可自由下载与再利用。
+
+看这张照片先找树的体量与人的比例：一棵树如何成为画面的锚；再看人物的姿态与朝向——他们是在劳作、歇息还是路过，姿态里藏着 1869 年印度的日常。

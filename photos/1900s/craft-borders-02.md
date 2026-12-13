@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/6/6e/Postcard%2C_photographic_print_%28BM_Am%2CB59.60%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6e/Postcard%2C_photographic_print_%28BM_Am%2CB59.60%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张约 1900 年的照片明信片：斯夸米什（Squaxin）领袖的肖像，印制边距围着画面，记录署名作者不详，来源维基共享资源，公有领域。画面中领袖以传统服饰与佩饰入镜，正面构图——这类肖像是 19 世纪末美国对原住民的「记录」出版浪潮的一部分：肖像被印在明信片上流通，图像成为大众消费品。明信片的印制边距是最早的大众化设计语言：画面被边距围住，正反面各有一个功能分区——图与信各占一半；边距不是浪费，是给书写与装订留的位置，也是「这是一张明信片」的身份标记。
+  
+  这张明信片先看边距与画面的比例：图像被压缩到中央，边距让出书写区——形式就是功能；再看领袖的服饰细节——明信片时代的民族志图像如何被批量生产与消费。明信片时代的领袖肖像大量流通，图像的意义早已超出记录本身——它参与塑造了公众对「原住民」的集体想象。
 ---
 
 
 ![原住民领袖肖像明信片](https://upload.wikimedia.org/wikipedia/commons/6/6e/Postcard%2C_photographic_print_%28BM_Am%2CB59.60%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张约 1900 年的照片明信片：斯夸米什（Squaxin）领袖的肖像，印制边距围着画面，记录署名作者不详，来源维基共享资源，公有领域。画面中领袖以传统服饰与佩饰入镜，正面构图——这类肖像是 19 世纪末美国对原住民的「记录」出版浪潮的一部分：肖像被印在明信片上流通，图像成为大众消费品。明信片的印制边距是最早的大众化设计语言：画面被边距围住，正反面各有一个功能分区——图与信各占一半；边距不是浪费，是给书写与装订留的位置，也是「这是一张明信片」的身份标记。
 
-1900，北美。；来源：维基共享资源，馆藏编号 File:Postcard, photographic print (BM Am,B59.60).jpg。约1900年的照片明信片：斯夸米什领袖的肖像，印制边距围着画面——明信片是最早的大众化带边照片。
-
-明信片的印制边距是最早的大众化设计语言：画面被边距围住，正反面各有一个功能分区——图与信各占一半。边距不是浪费，是给书写与装订留的位置，也是“这是一张明信片”的身份标记。
+这张明信片先看边距与画面的比例：图像被压缩到中央，边距让出书写区——形式就是功能；再看领袖的服饰细节——明信片时代的民族志图像如何被批量生产与消费。明信片时代的领袖肖像大量流通，图像的意义早已超出记录本身——它参与塑造了公众对「原住民」的集体想象。

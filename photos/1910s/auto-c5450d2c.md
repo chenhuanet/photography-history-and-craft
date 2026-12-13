@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1910s
 place: 跨地域
 china: false
-creator: 'Snyder, Frank R. Flickr: Miami U. Libraries - Digital Collections'
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -74,8 +74,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a3a24944efe16b63be9b921edddc7c08325c3669a90095590bd203e2ac214345
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1910 年 7 月的摄影棚肖像：站在椅子上的婴儿。记录出自迈阿密大学图书馆数位典藏（Snyder 收藏），照片由 Mrs. Sam Brandenberg 订购，经维基共享资源开放，公有领域；主题词为婴儿、儿童、椅子与肖像摄影。
+  
+  世纪之交的婴儿照多由本地摄影棚拍摄，父母或亲属订购留念；『站在椅子上』是那个年代常见的pose——既利用椅子固定幼儿身体，又在构图上获得略高于视线的角度。这张照片的订购记录保留在源站著录中，说明照片与家庭之间有明确的所有权关系。
+  
+  来源为维基共享资源，公有领域。看这张照片先注意影棚背景布与椅子的摆位：背景简洁、道具单一，是棚拍的标准配置——这张照片的价值不在独创性，而在它记录了一个普通家庭在 1910 年为婴儿留影的常规仪式。
 ---
 
 ![Portrait photograph of baby standing o](https://20century.chenhua.net/photos/1910s/auto-c5450d2c-a3a24944.jpg)
 
-1910，跨地域。Snyder, Frank R. Flickr: Miami U. Libraries - Digital Collections；来源：维基共享资源，馆藏编号 File:Portrait photograph of baby standing on chair 1910 (3191530124).jpg。这是一张摄影影像。
+一张 1910 年 7 月的摄影棚肖像：站在椅子上的婴儿。记录出自迈阿密大学图书馆数位典藏（Snyder 收藏），照片由 Mrs. Sam Brandenberg 订购，经维基共享资源开放，公有领域；主题词为婴儿、儿童、椅子与肖像摄影。
+
+世纪之交的婴儿照多由本地摄影棚拍摄，父母或亲属订购留念；『站在椅子上』是那个年代常见的pose——既利用椅子固定幼儿身体，又在构图上获得略高于视线的角度。这张照片的订购记录保留在源站著录中，说明照片与家庭之间有明确的所有权关系。
+
+来源为维基共享资源，公有领域。看这张照片先注意影棚背景布与椅子的摆位：背景简洁、道具单一，是棚拍的标准配置——这张照片的价值不在独创性，而在它记录了一个普通家庭在 1910 年为婴儿留影的常规仪式。

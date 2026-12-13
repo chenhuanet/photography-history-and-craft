@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Panorama_van_de_haven_van_Zanz
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -80,8 +80,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a27e8fd7f94f91ccf248d0cf91f58335f93116e943d80e0e75fd7983fecf4148
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1900 年的全景照片：桑给巴尔港口全景，四张连幅相纸拼成一幅完整的港湾景观。记录署名荷兰国立博物馆（Rijksmuseum），来源维基共享资源，CC0 开放；照片背面有印花「Coutinho Bros. Photographers Zanzibar」，说明这组港口景观出自当地同名照相馆。
+  
+  全景摄影是世纪之交港口的标准呈现方式：把码头、桅杆、店铺与船只连成一幅横向展开的长卷，观者像站在岸边缓缓转头。四张连幅相纸正是当时全景照的常见装帧——单张不足全景，拼合后才有港口全貌。看这张照片先找背面的照相馆戳记：一家本地商社的名字，说明这幅港口景观是本地商业摄影的产物，而非旅行者的随手记录。
+  
+  1900 年的桑给巴尔是东非印度洋贸易的重要港口，香料与进出口货物在此集散，港口景观因此成为照相馆的固定商品。这张由国立博物馆收藏、经维基共享资源以 CC0 开放，可自由下载与再利用。
+  
+  看这张照片先数画面里的船桅——桅杆的密度就是港口的繁忙程度；再看拼缝：四张照片如何对齐成一幅连续的海港。
 ---
 
 ![Panorama van de haven van Zanzibar Pan](https://20century.chenhua.net/photos/1900s/auto-cf2b60e0-a27e8fd7.jpg)
 
-1900，撒哈拉以南非洲。Rijksmuseum；来源：维基共享资源，馆藏编号 File:Panorama van de haven van Zanzibar Panorama of Zanzibar (titel op object) Zanzibar (titel op object), RP-F-F00999-DD.jpg。这是一张摄影影像。
+一张 1900 年的全景照片：桑给巴尔港口全景，四张连幅相纸拼成一幅完整的港湾景观。记录署名荷兰国立博物馆（Rijksmuseum），来源维基共享资源，CC0 开放；照片背面有印花「Coutinho Bros. Photographers Zanzibar」，说明这组港口景观出自当地同名照相馆。
+
+全景摄影是世纪之交港口的标准呈现方式：把码头、桅杆、店铺与船只连成一幅横向展开的长卷，观者像站在岸边缓缓转头。四张连幅相纸正是当时全景照的常见装帧——单张不足全景，拼合后才有港口全貌。看这张照片先找背面的照相馆戳记：一家本地商社的名字，说明这幅港口景观是本地商业摄影的产物，而非旅行者的随手记录。
+
+1900 年的桑给巴尔是东非印度洋贸易的重要港口，香料与进出口货物在此集散，港口景观因此成为照相馆的固定商品。这张由国立博物馆收藏、经维基共享资源以 CC0 开放，可自由下载与再利用。
+
+看这张照片先数画面里的船桅——桅杆的密度就是港口的繁忙程度；再看拼缝：四张照片如何对齐成一幅连续的海港。

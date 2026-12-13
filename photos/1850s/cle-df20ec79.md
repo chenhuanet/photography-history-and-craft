@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 欧洲
 china: false
-creator: Alfred Rosling (British, 1802-c. 1880s)
+creator: Alfred Rosling
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 67f678f73ef23f4feddd223e4df9878e5150df3ed9ce7deaab8531898ed84063
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1855 年的照片：题名「斯旺西港，威尔士」（Harbour, Swansea, Wales），画面主体是威尔士斯旺西的港口。记录署名 Alfred Rosling（1802–约 1880 年代），英国摄影师，现藏克利夫兰艺术博物馆，编号 1996.353，CC0 开放。
+  
+  斯旺西在 19 世纪中叶是英国铜与煤输出港，工业港口城市正快速扩张：码头、仓库、帆船与远处的工厂构成「新兴城镇」的典型图景。1850 年代的英国，地方影像多由本地或巡回摄影师制作，客户包括商人、船主与市政机构——照片是「进步」的证明，也是保险与商业档案。湿版工艺此时已在英国普及，港口影像的动态水面与静止船只对曝光技术是不小的考验。
+  
+  Rosling 的存世作品不多，这张港口记录因此更显难得。看这张照片先找水面上的桅杆与岸上的建筑：港口的纵深如何被镜头组织——斯旺西的「工业感」在 1855 年还含蓄，但镜头已经在为它作证。
 ---
 
 ![Harbour, Swansea, Wales](https://19century.chenhua.net/photos/1850s/cle-df20ec79-67f678f7.jpg)
 
-1855，欧洲。Alfred Rosling (British, 1802-c. 1880s)；来源：克利夫兰艺术博物馆，馆藏编号 1996.353。这是一张摄影影像。
+一张 1855 年的照片：题名「斯旺西港，威尔士」（Harbour, Swansea, Wales），画面主体是威尔士斯旺西的港口。记录署名 Alfred Rosling（1802–约 1880 年代），英国摄影师，现藏克利夫兰艺术博物馆，编号 1996.353，CC0 开放。
+
+斯旺西在 19 世纪中叶是英国铜与煤输出港，工业港口城市正快速扩张：码头、仓库、帆船与远处的工厂构成「新兴城镇」的典型图景。1850 年代的英国，地方影像多由本地或巡回摄影师制作，客户包括商人、船主与市政机构——照片是「进步」的证明，也是保险与商业档案。湿版工艺此时已在英国普及，港口影像的动态水面与静止船只对曝光技术是不小的考验。
+
+Rosling 的存世作品不多，这张港口记录因此更显难得。看这张照片先找水面上的桅杆与岸上的建筑：港口的纵深如何被镜头组织——斯旺西的「工业感」在 1855 年还含蓄，但镜头已经在为它作证。

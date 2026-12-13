@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 南亚
 china: false
-creator: Raja Deen Dayal (Indian, 1844–1905)
+creator: Raja Deen Dayal
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: ddc3a212d123bbc505a8c77cd8b68ae8d50aca093109be302acfa0b0166fe5da
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1882 至 87 年拍于南亚的照片：纳穆奇（Neemuch）的福尔瓦瑟医生（Dr. Falwasser）之墓，为达亚尔 album 册页中的一幅，编号尾缀 4.2 提示它从整册中裁出。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，以 CC0 开放；源站未附著录，画面内容以题名为据。
+  
+  纳穆奇位于今中央印度邦（Madhya Pradesh）西部，19 世纪是英属印度中央印度厅的驻防与商贸小镇，欧洲侨民——官员、商人、传教士与医生——在此聚居。以姓氏推断，福尔瓦瑟医生很可能是侨民社群中的欧籍医者；墓碑影像是殖民地「墓葬摄影」的常见品类：墓碑既是私人纪念，也是社群档案。达亚尔把墓葬与教堂内景收进同一册页，等于为这座小镇立了一份影像地志。
+  
+  看这张照片先读碑面：铭文行款、装饰纹样与风化程度，是判断年代与工艺的关键；再看墓周植被与围墙——侨民墓地的选址往往透露社群的布局。
 ---
 
 ![Grave of Dr. Falwasser, Neemuch (recto, left)](https://19century.chenhua.net/photos/1880s/cle-e5adc921-ddc3a212.jpg)
 
-c. 1882–87，南亚。Raja Deen Dayal (Indian, 1844–1905)；来源：克利夫兰艺术博物馆，馆藏编号 2023.121.4.2。这是一张摄影影像。
+一张约 1882 至 87 年拍于南亚的照片：纳穆奇（Neemuch）的福尔瓦瑟医生（Dr. Falwasser）之墓，为达亚尔 album 册页中的一幅，编号尾缀 4.2 提示它从整册中裁出。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，以 CC0 开放；源站未附著录，画面内容以题名为据。
+
+纳穆奇位于今中央印度邦（Madhya Pradesh）西部，19 世纪是英属印度中央印度厅的驻防与商贸小镇，欧洲侨民——官员、商人、传教士与医生——在此聚居。以姓氏推断，福尔瓦瑟医生很可能是侨民社群中的欧籍医者；墓碑影像是殖民地「墓葬摄影」的常见品类：墓碑既是私人纪念，也是社群档案。达亚尔把墓葬与教堂内景收进同一册页，等于为这座小镇立了一份影像地志。
+
+看这张照片先读碑面：铭文行款、装饰纹样与风化程度，是判断年代与工艺的关键；再看墓周植被与围墙——侨民墓地的选址往往透露社群的布局。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9ac5f581d4b809a0a2e1b485dad669f3ff59d1e342fb37deac75744cf6f9e974
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1863–70 年间的照片：《希姆拉：透过树木望见的教堂，自贾科山取景》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.11），CC0 开放。源站未附著录描述，画面以题名为准。
+  
+  希姆拉是英属印度在喜马拉雅的夏都，1860 年代起渐成气候；博恩在此留下大量山景与建筑影像。贾科山（Jakko）在希姆拉西侧，是俯瞰城镇的常用观景点；「透过树木取景」是 19 世纪风景摄影的常见构图法——以近景枝叶框住远景建筑，制造纵深感。
+  
+  看这张照片先找前景树影与远景教堂的叠合：树是取景框也是屏障，这种「偷看式」构图让风景照片带上画意——博恩这批喜马山景正是摄影画意化的早期样本。
 ---
 
 ![Shimla. The Church Through the Trees, from Jakko](https://19century.chenhua.net/photos/1860s/cle-0d92f1c7-9ac5f581.jpg)
 
-1863–70，南亚。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.11。这是一张摄影影像。
+一张 1863–70 年间的照片：《希姆拉：透过树木望见的教堂，自贾科山取景》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.11），CC0 开放。源站未附著录描述，画面以题名为准。
+
+希姆拉是英属印度在喜马拉雅的夏都，1860 年代起渐成气候；博恩在此留下大量山景与建筑影像。贾科山（Jakko）在希姆拉西侧，是俯瞰城镇的常用观景点；「透过树木取景」是 19 世纪风景摄影的常见构图法——以近景枝叶框住远景建筑，制造纵深感。
+
+看这张照片先找前景树影与远景教堂的叠合：树是取景框也是屏障，这种「偷看式」构图让风景照片带上画意——博恩这批喜马山景正是摄影画意化的早期样本。

@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/a/ad/Photography_Studio_with_Lights%2C_Barn_Doors_%2816805857923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/ad/Photography_Studio_with_Lights%2C_Barn_Doors_%2816805857923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2008 年 12 月 10 日由 Tony Webster from Minneapolis 拍摄的带束光筒的影室灯组照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现装束光筒（barn doors）的影室灯：灯头前加装四片束光板，收出硬光斑——影室布光从控制光的边界开始：束光筒让光只打在需要的区域，不洒向背景与镜头，光的「形状」就是布光的语言。灯架、引闪、柔光箱、反光罩各就各位，每件附件都是一个「限制器」：限制光的方向、范围与软硬。器材的完好与归位是布光效率的前提——灯架不锁紧、引闪不配对，再好的光位也摆不出来；布光的失败大多不是创意问题，是器材纪律问题。
+  
+  影室设备先查完好的归位：灯架锁紧、引闪配对、附件齐全——布光效率藏在器材纪律里；再看束光板的角度——光斑的边界就是控光的边界。束光板的开合角度可以无级调整：光斑从窄条到全开，一盏灯的控光范围就能覆盖多种布光需求。
 ---
 
 
 ![带束光筒的影室灯](https://upload.wikimedia.org/wikipedia/commons/a/ad/Photography_Studio_with_Lights%2C_Barn_Doors_%2816805857923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2008 年 12 月 10 日由 Tony Webster from Minneapolis 拍摄的带束光筒的影室灯组照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现装束光筒（barn doors）的影室灯：灯头前加装四片束光板，收出硬光斑——影室布光从控制光的边界开始：束光筒让光只打在需要的区域，不洒向背景与镜头，光的「形状」就是布光的语言。灯架、引闪、柔光箱、反光罩各就各位，每件附件都是一个「限制器」：限制光的方向、范围与软硬。器材的完好与归位是布光效率的前提——灯架不锁紧、引闪不配对，再好的光位也摆不出来；布光的失败大多不是创意问题，是器材纪律问题。
 
-2008，跨地域。Tony Webster from Minneapolis, Minnesota, United States；来源：维基共享资源，馆藏编号 File:Photography Studio with Lights, Barn Doors (16805857923).jpg。装束光筒的影室灯组：束光筒收出硬光斑，影室布光从控制光的边界开始。
-
-影室灯光设备：灯架、引闪、柔光箱、反光罩各就各位。器材的完好与归位是布光效率的前提——灯架不锁紧、引闪不配对，再好的光位也摆不出来。看影室设备先查完好的归位：灯架锁紧、引闪配对、附件齐全——布光效率藏在器材纪律里。
+影室设备先查完好的归位：灯架锁紧、引闪配对、附件齐全——布光效率藏在器材纪律里；再看束光板的角度——光斑的边界就是控光的边界。束光板的开合角度可以无级调整：光斑从窄条到全开，一盏灯的控光范围就能覆盖多种布光需求。

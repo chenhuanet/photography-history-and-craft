@@ -16,7 +16,7 @@ medium: 蛋白印相
 period: 1870s
 place: 跨地域
 china: false
-creator: John Burke (Irish, 1845–1915)
+creator: John Burke
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: ed78d77eaadaf6ed468f77b846bd514f2b11f5cccfef001448d45b3a1cdfe642
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1878 至 1880 年的蛋白印相照片，题名《Pass Near Ali Musjid, Showing Tortang》（阿里Masjid附近的山口，显示托尔唐），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.r），CC0 1.0 开放。
+  
+  源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，第二次英阿战争（1878–1880）期间随英军拍摄；阿里马斯吉德（Ali Musjid）是开伯尔山口南段著名的堡垒与山口，托尔唐（Tortang）为山口内侧的村镇——这张照片记录的正是英军进出阿富汗要道上的地形与聚落。蛋白印相是当时随军记录的主流工艺。
+  
+  这类影像常与军事报告配合使用，是边境地理的图像档案。
+  
+  看这张照片先找山口的走向与道路痕迹，再看托尔唐村舍的位置——山口题材的价值，在于把「扼守」二字看得见的呈现出来。山口与村镇的相对位置，是这类照片最直接的地理信息。
 ---
 
 ![Pass Near Ali Musjid, Showing Tortang](https://19century.chenhua.net/photos/1870s/cle-ba41ec3b-ed78d77e.jpg)
 
-1878–80，跨地域。John Burke (Irish, 1845–1915)；来源：克利夫兰艺术博物馆，馆藏编号 2024.6.r。这是一张蛋白印相照片。
+一张 1878 至 1880 年的蛋白印相照片，题名《Pass Near Ali Musjid, Showing Tortang》（阿里Masjid附近的山口，显示托尔唐），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.r），CC0 1.0 开放。
+
+源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，第二次英阿战争（1878–1880）期间随英军拍摄；阿里马斯吉德（Ali Musjid）是开伯尔山口南段著名的堡垒与山口，托尔唐（Tortang）为山口内侧的村镇——这张照片记录的正是英军进出阿富汗要道上的地形与聚落。蛋白印相是当时随军记录的主流工艺。
+
+这类影像常与军事报告配合使用，是边境地理的图像档案。
+
+看这张照片先找山口的走向与道路痕迹，再看托尔唐村舍的位置——山口题材的价值，在于把「扼守」二字看得见的呈现出来。山口与村镇的相对位置，是这类照片最直接的地理信息。

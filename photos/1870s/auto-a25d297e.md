@@ -72,8 +72,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 1ce02d3228a0d70ef89013ca26f1d6a2c10e088bec614e9cbab4d5dfcad1ba8d
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1873 年的肖像照片：法国东方学家与阿拉伯语翻译家 William Mac Guckin de Slane（1801–1878）。记录署名 Charles Reutlinger 工作室，现藏法国国家图书馆（Gallica），经维基共享资源开放，公有领域。
+  
+  源站著录写明：Mac Guckin de Slane 是法国东方学家与阿拉伯语翻译家，爱尔兰裔，照片由 Reutlinger 工作室拍摄，属法国国家图书馆影像库。1870 年代的巴黎是东方学的重镇：阿拉伯语手稿、翻译与收藏构成学术生态，东方学家是共和国知识界的重要角色，学者的肖像因此进入公共档案——Reutlinger 的布光与姿态，让这张照片成为「学者标准像」的典型样本。
+  
+  看这张照片先看面部与姿态：1873 年的 de Slane 已年逾七旬，照片记录的是学者的晚年；再看服装与背景——东方学家肖像常见的书斋元素，是身份布置的一部分；Reutlinger 的肖像，因此也是学术史与出版史的注脚。
 ---
 
 ![Mac Guckin de Slane, William. Ch.Reutl](https://19century.chenhua.net/photos/1870s/auto-a25d297e-1ce02d32.jpg)
 
-1873，跨地域。Charles Reutlinger；来源：维基共享资源，馆藏编号 File:Mac Guckin de Slane, William. Ch.Reutlinger. BNF Gallica.jpg。这是一张摄影影像。
+一张 1873 年的肖像照片：法国东方学家与阿拉伯语翻译家 William Mac Guckin de Slane（1801–1878）。记录署名 Charles Reutlinger 工作室，现藏法国国家图书馆（Gallica），经维基共享资源开放，公有领域。
+
+源站著录写明：Mac Guckin de Slane 是法国东方学家与阿拉伯语翻译家，爱尔兰裔，照片由 Reutlinger 工作室拍摄，属法国国家图书馆影像库。1870 年代的巴黎是东方学的重镇：阿拉伯语手稿、翻译与收藏构成学术生态，东方学家是共和国知识界的重要角色，学者的肖像因此进入公共档案——Reutlinger 的布光与姿态，让这张照片成为「学者标准像」的典型样本。
+
+看这张照片先看面部与姿态：1873 年的 de Slane 已年逾七旬，照片记录的是学者的晚年；再看服装与背景——东方学家肖像常见的书斋元素，是身份布置的一部分；Reutlinger 的肖像，因此也是学术史与出版史的注脚。

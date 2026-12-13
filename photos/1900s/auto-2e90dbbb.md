@@ -73,8 +73,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: af2597834a376be4a2938d45862df98a17d7e09f7709a35dd275e463a31b7759
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：桑给巴尔（Zanzibar）的英国驻节大臣官邸（British Residency）。记录出自弗兰克与弗朗西斯·卡彭特馆藏（Frank and Frances Carpenter Collection），影像原由 P. De Lord Brothers 摄制，藏于美国国会图书馆，编号 LCCN89708471，经维基共享资源开放，公有领域。
+  
+  桑给巴尔是印度洋斯瓦希里海岸的丁香之岛，十九世纪末由英国控制：1890 年成为英国保护国。驻节大臣官邸是帝国在远方行政机构的门面——白墙、拱廊、棕榈树，欧式的居住体块立在热带海岸上。卡彭特夫妇是世纪之交环球旅行的摄影收藏家，其档案覆盖亚非拉大量 port city 影像。这类建筑照片的价值在「帝国的空间」：一座官邸就是条约、贸易与影响力在地理上的落点。
+  
+  看这张照片先读建筑的形制：立面、廊柱、屋顶与围墙如何组合；再看它与海岸、植被的关系——一座欧洲官邸在印度洋气候里如何自处。
 ---
 
 ![British Residency, Zanzibar LCCN897084](https://20century.chenhua.net/photos/1900s/auto-2e90dbbb-af259783.jpg)
 
-1900，撒哈拉以南非洲。Frank and Frances Carpenter Collection；来源：维基共享资源，馆藏编号 File:British Residency, Zanzibar LCCN89708471.jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：桑给巴尔（Zanzibar）的英国驻节大臣官邸（British Residency）。记录出自弗兰克与弗朗西斯·卡彭特馆藏（Frank and Frances Carpenter Collection），影像原由 P. De Lord Brothers 摄制，藏于美国国会图书馆，编号 LCCN89708471，经维基共享资源开放，公有领域。
+
+桑给巴尔是印度洋斯瓦希里海岸的丁香之岛，十九世纪末由英国控制：1890 年成为英国保护国。驻节大臣官邸是帝国在远方行政机构的门面——白墙、拱廊、棕榈树，欧式的居住体块立在热带海岸上。卡彭特夫妇是世纪之交环球旅行的摄影收藏家，其档案覆盖亚非拉大量 port city 影像。这类建筑照片的价值在「帝国的空间」：一座官邸就是条约、贸易与影响力在地理上的落点。
+
+看这张照片先读建筑的形制：立面、廊柱、屋顶与围墙如何组合；再看它与海岸、植被的关系——一座欧洲官邸在印度洋气候里如何自处。

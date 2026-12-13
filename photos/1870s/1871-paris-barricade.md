@@ -16,8 +16,7 @@ medium: 纪实照片
 period: 1870s
 place: 法国 巴黎
 china: false
-creator: Attribué à Braquehais, Auguste Bruno (Dieppe, 18–01–1823 - La Celle-Saint-Cloud,
-  1875), photographe
+creator: Braquehais, Auguste Bruno
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -26,7 +25,7 @@ page_url: https://commons.wikimedia.org/wiki/File:La_Commune_1871._Barricade_rue
 page_url_basis: 维基共享资源文件页
 license: CC0 1.0
 license_raw: CC0
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -80,8 +79,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 11e748b4b8f9250f426d395da53a06acea1f1f17b541f3cd5c6b8e7170b5b33a
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1871 年的纪实照片：巴黎公社期间的卡斯蒂廖内街（rue de Castiglione）街垒，第一区。记录署名Auguste Bruno Braquehais（迪耶普 1823–拉塞勒圣克卢 1875），或归于其名下，现藏巴黎市历史图书馆（编号 PH20145），以 CC0 开放。
+  
+  源站著录写明：1871 年，街垒位于第一区的卡斯蒂廖内街，另附两个别名——「公社：卡斯蒂廖内街街垒」与「圣科朗坦街街垒」。街垒是用铺路石与家具垒起的临时工事，巴黎公社时期街头最常见的事件痕迹。1871 年 3 月至 5 月，巴黎公社在七十余座街垒上与政府对峙，Braquehais 是最早拍摄街垒的摄影家之一——照片里多是石料、木料与街景，没有冲锋，只有筑垒的日常。起义最长的那段时间，其实是等待。
+  
+  看这张照片先找街垒的材料：铺路石、门板、家具的混合堆叠，是读一座城市防御方式的入口；街名留下来了，垒石头的人没有。
 ---
 
 ![卡斯蒂廖内街的街垒](https://19century.chenhua.net/photos/1870s/1871-paris-barricade-11e748b4.jpg)
 
-1871 年巴黎公社，卡斯蒂廖内街，一条用铺路石垒起来的街垒。照片里没有冲锋，只有堆好的石头和站着的几个人——起义在日常里最长的那段时间，其实是等待。街名留下来了，垒石头的人没有。
+一张 1871 年的纪实照片：巴黎公社期间的卡斯蒂廖内街（rue de Castiglione）街垒，第一区。记录署名Auguste Bruno Braquehais（迪耶普 1823–拉塞勒圣克卢 1875），或归于其名下，现藏巴黎市历史图书馆（编号 PH20145），以 CC0 开放。
+
+源站著录写明：1871 年，街垒位于第一区的卡斯蒂廖内街，另附两个别名——「公社：卡斯蒂廖内街街垒」与「圣科朗坦街街垒」。街垒是用铺路石与家具垒起的临时工事，巴黎公社时期街头最常见的事件痕迹。1871 年 3 月至 5 月，巴黎公社在七十余座街垒上与政府对峙，Braquehais 是最早拍摄街垒的摄影家之一——照片里多是石料、木料与街景，没有冲锋，只有筑垒的日常。起义最长的那段时间，其实是等待。
+
+看这张照片先找街垒的材料：铺路石、门板、家具的混合堆叠，是读一座城市防御方式的入口；街名留下来了，垒石头的人没有。

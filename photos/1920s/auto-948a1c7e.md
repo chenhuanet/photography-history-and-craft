@@ -79,8 +79,22 @@ image_original_sha256: ff2d8aa789060aba0ec07538466bf9d8a6e090c7602dd9b30e728da08
 image_processing: long-edge-1600-q82
 title_original: Waldo David Frank by Alfred Stieglitz,
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1920 年的银盐肖像照片：作家 Waldo David Frank 的半身像。摄影出自 Alfred Stieglitz——摄影分离派创始人、把摄影推入现代艺术核心的关键人物；画面经裁剪，藏于美国国家肖像画廊（编号 NPG-S-NPG 95 393），该馆以 CC0 释出此数字影像，经维基共享资源开放。
+  
+  画面是一幅典型的现代主义肖像：人物半身、面部受光明确、背景简洁；银盐照片的影调层次细腻，裁剪版把注意力完全压在被摄者脸上，画幅之外的环境被彻底放弃。
+  
+  Stieglitz 的肖像以光线与心理刻画著称，被摄者多为作家、艺术家等知识分子圈；这张裁剪版属画廊数字化的产物，完整画幅另见同批记录（auto-d8931f93），两个版本提供了现成的版本学对照。
+  
+  看这张照片先看面部的光如何分配——那是现代主义肖像的招牌：不靠服饰与布景堆砌身份，靠光与角度塑造人。裁剪与全幅的差别，本身就是阅读照片的一堂课。
 ---
 
 ![Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery - NPG-S-NPG 95 393 (cropped)](https://20century.chenhua.net/photos/1920s/auto-948a1c7e-ff2d8aa7.jpg)
 
-1920，跨地域。Alfred Stieglitz；来源：维基共享资源，馆藏编号 File:Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery - NPG-S-NPG 95 393 (cropped).jpg。这是一张摄影影像。
+一张约 1920 年的银盐肖像照片：作家 Waldo David Frank 的半身像。摄影出自 Alfred Stieglitz——摄影分离派创始人、把摄影推入现代艺术核心的关键人物；画面经裁剪，藏于美国国家肖像画廊（编号 NPG-S-NPG 95 393），该馆以 CC0 释出此数字影像，经维基共享资源开放。
+
+画面是一幅典型的现代主义肖像：人物半身、面部受光明确、背景简洁；银盐照片的影调层次细腻，裁剪版把注意力完全压在被摄者脸上，画幅之外的环境被彻底放弃。
+
+Stieglitz 的肖像以光线与心理刻画著称，被摄者多为作家、艺术家等知识分子圈；这张裁剪版属画廊数字化的产物，完整画幅另见同批记录（auto-d8931f93），两个版本提供了现成的版本学对照。
+
+看这张照片先看面部的光如何分配——那是现代主义肖像的招牌：不靠服饰与布景堆砌身份，靠光与角度塑造人。裁剪与全幅的差别，本身就是阅读照片的一堂课。

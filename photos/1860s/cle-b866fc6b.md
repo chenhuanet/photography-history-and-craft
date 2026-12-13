@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 跨地域
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: b98ca43f05c7e311f3db7d5647f274b2c77eed2359fa8239cdf8e3b1305772aa
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1863 至 1870 年间的喜马拉雅 湖泊照片：《Hyree 湖。湖的南端》（Hyree Lake. South End of the Lake）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.15，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是高山湖泊的南端：湖面、岸线与周围山峦构成喜马拉雅 高原的水体景观。Hyree 湖为 19 世纪转写地名，位于伯恩喜马拉雅行程的高海拔路段；就年代推断，这张多为蛋白印相。高山湖泊在 1860 年代是「未命名地理」的代表——照片是最早的精确记录。
+  
+  1860 年代的喜马拉雅摄影把水体当作风景的镜子：湖面倒映雪山，是旅行影像最受欢迎的构图。CC0 许可下，这张照片可自由使用。
+  
+  看这张照片先找湖面与山脊的交界：倒影在哪里、岸线如何弯曲；再看湖的开阔感——高山湖泊的照片，天空与水的比例往往决定它的表情。
 ---
 
 ![Hyree Lake. South End of the Lake](https://19century.chenhua.net/photos/1860s/cle-b866fc6b-b98ca43f.jpg)
 
-1863–70，跨地域。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.15。这是一张摄影影像。
+一帧摄于 1863 至 1870 年间的喜马拉雅 湖泊照片：《Hyree 湖。湖的南端》（Hyree Lake. South End of the Lake）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.15，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是高山湖泊的南端：湖面、岸线与周围山峦构成喜马拉雅 高原的水体景观。Hyree 湖为 19 世纪转写地名，位于伯恩喜马拉雅行程的高海拔路段；就年代推断，这张多为蛋白印相。高山湖泊在 1860 年代是「未命名地理」的代表——照片是最早的精确记录。
+
+1860 年代的喜马拉雅摄影把水体当作风景的镜子：湖面倒映雪山，是旅行影像最受欢迎的构图。CC0 许可下，这张照片可自由使用。
+
+看这张照片先找湖面与山脊的交界：倒影在哪里、岸线如何弯曲；再看湖的开阔感——高山湖泊的照片，天空与水的比例往往决定它的表情。

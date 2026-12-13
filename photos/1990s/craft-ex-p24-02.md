@@ -59,8 +59,14 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_%28page_12%29.jpg/1920px-Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_%28page_12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7f/Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_%28page_12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1996 年 9 月哥伦布市弗兰克林顿社区委员会档案笔记本（第 12 页）的照片：记录署名 Adam, Kristi L 与弗兰克林顿社区委员会（Franklinton Area Commission），经数字公共图书馆（DPLA）收入维基共享资源，公有领域。画面呈现手写的时间表与名单——笔记本里是社区活动的计划：谁负责、何时开会、要办什么事；纸质计划的时代样本就是这种手写档案：它不完美，涂改与补页都在，但「当时怎么定的」全在里面，档案的诚实恰恰在于不修饰。手写档案的价值在于真实：没有排版的修饰，没有数字的可检索，每一页都是决策现场的切片——社区治理的记忆就存在这种笔记本里，多年后翻回去，连涂改都是历史。
+  
+  这页笔记先找时间表与名单——计划的骨架；再看涂改与补页——手写档案的「现场感」。纸质档案的数字化是近年社区记忆保存的潮流：扫描归档让手写笔记本进入检索系统，原件继续按无酸标准存放。
 ---
 
 ![社区档案笔记本](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_%28page_12%29.jpg/1920px-Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_%28page_12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-1996，北美。Adam, Kristi L; Franklinton Area Commission (Columbus, Ohio)；来源：维基共享资源，馆藏编号 File:Franklinton Area Commission Profile Notebook - DPLA - edf7210d01a840ed3aacd4c32611f98f (page 12).jpg。1970年代弗兰克林顿社区委员会的档案笔记本：手写的时间表与名单——纸质计划的时代样本。
+一张 1996 年 9 月哥伦布市弗兰克林顿社区委员会档案笔记本（第 12 页）的照片：记录署名 Adam, Kristi L 与弗兰克林顿社区委员会（Franklinton Area Commission），经数字公共图书馆（DPLA）收入维基共享资源，公有领域。画面呈现手写的时间表与名单——笔记本里是社区活动的计划：谁负责、何时开会、要办什么事；纸质计划的时代样本就是这种手写档案：它不完美，涂改与补页都在，但「当时怎么定的」全在里面，档案的诚实恰恰在于不修饰。手写档案的价值在于真实：没有排版的修饰，没有数字的可检索，每一页都是决策现场的切片——社区治理的记忆就存在这种笔记本里，多年后翻回去，连涂改都是历史。
+
+这页笔记先找时间表与名单——计划的骨架；再看涂改与补页——手写档案的「现场感」。纸质档案的数字化是近年社区记忆保存的潮流：扫描归档让手写笔记本进入检索系统，原件继续按无酸标准存放。

@@ -18,8 +18,7 @@ medium: 纸品实物
 period: 1950s
 place: 太空
 china: false
-creator: '"Posta Romana" (Рис. Ион Думитрана (Ion Dumitrana) (1923—1976) и Димитре
-  Штюбей (Dimitrie Știubei) (1901—1986)).'
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -83,8 +82,14 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: d2e83e9284fa40215443fa7eae45359219b1a9b69ea512e27fd27bd3fc8e3266
 image_processing: long-edge-1600-q82
+note: |-
+  一组 1957 年罗马尼亚邮票的三联扫描：编号 MI 1677 与 1679，主题是苏联发射人造卫星——画面含史普尼克一号与地球、卫星绕地运行的图样。源站著录设计者为罗马尼亚邮政的两位设计师 Ion Dumitrana 与 Dimitrie Știubei；扫描由藏家 Matsievsky 以 1200dpi 完成，经维基共享资源开放，公有领域。
+  
+  1957 年 10 月 4 日史普尼克一号入轨，是人类首次进入太空的标志性事件；东欧多国随即发行纪念邮票，罗马尼亚的这组即其一。邮票是国家发行的微型宣传品，选题与发行节奏直接对应重大事件——人造卫星升空后不久，纪念票就进入了罗马尼亚的邮政系统。看这组票先数画面元素：卫星、地球、轨道，同一主题被拆成连续图样——方寸之间的「太空竞赛」，是那个年代最直观的视觉动员。
 ---
 
 ![Romania 1957 MI 1677, 1679 stamp tript](https://20century.chenhua.net/objects/1950s/auto-5b6c13e5-d2e83e92.jpg)
 
-1957，太空。"Posta Romana" (Рис. Ион Думитрана (Ion Dumitrana) (1923—1976) и Димитре Штюбей (Dimitrie Știubei) (1901—1986)).；来源：维基共享资源，馆藏编号 File:Romania 1957 MI 1677, 1679 stamp triptych (Launching of Artificial Satellite by Russia. Sputnik 1 and Earth. Label. Sputniks 1 and 2 circling globe) 1200dpi.jpg。这是一件纸品实物。
+一组 1957 年罗马尼亚邮票的三联扫描：编号 MI 1677 与 1679，主题是苏联发射人造卫星——画面含史普尼克一号与地球、卫星绕地运行的图样。源站著录设计者为罗马尼亚邮政的两位设计师 Ion Dumitrana 与 Dimitrie Știubei；扫描由藏家 Matsievsky 以 1200dpi 完成，经维基共享资源开放，公有领域。
+
+1957 年 10 月 4 日史普尼克一号入轨，是人类首次进入太空的标志性事件；东欧多国随即发行纪念邮票，罗马尼亚的这组即其一。邮票是国家发行的微型宣传品，选题与发行节奏直接对应重大事件——人造卫星升空后不久，纪念票就进入了罗马尼亚的邮政系统。看这组票先数画面元素：卫星、地球、轨道，同一主题被拆成连续图样——方寸之间的「太空竞赛」，是那个年代最直观的视觉动员。

@@ -60,12 +60,19 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/c/c0/Beautiful_early_1860s_wet_plate_collodion_portrait_of_lady_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/c0/Beautiful_early_1860s_wet_plate_collodion_portrait_of_lady_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2010 年 9 月 10 日夜间上传的照片：现代对 1860 年代早期湿版火棉胶工艺的复刻——glass plate 肖像，记录署名 whatsthatpicture，CC BY 2.0 授权；源站题名即「1860 年代早期湿版火棉胶女士肖像 2」。
+  
+  原注的读法是「质感的致敬」：湿版火棉胶（wet plate collodion）是 1850 至 1900 年代的主流工艺，从浇版、曝光到显影全程要在版干涸前完成（约十分钟），所以叫「湿版」。玻璃干版是湿版的改进版，但影调与表面特征仍带湿版的痕迹——现代复刻复刻的正是那个年代独有的影调与表面，是对早期摄影质感的致敬。
+  
+  看这张肖像先找表面特征：银影的层次、版面的细微痕迹——现代复刻的辨识度，全在这些「湿版痕迹」里。
 ---
 
 
 ![现代复刻湿版玻璃干版](https://upload.wikimedia.org/wikipedia/commons/c/c0/Beautiful_early_1860s_wet_plate_collodion_portrait_of_lady_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2010 年 9 月 10 日夜间上传的照片：现代对 1860 年代早期湿版火棉胶工艺的复刻——glass plate 肖像，记录署名 whatsthatpicture，CC BY 2.0 授权；源站题名即「1860 年代早期湿版火棉胶女士肖像 2」。
 
-2010，欧洲。whatsthatpicture；来源：维基共享资源，馆藏编号 File:Beautiful early 1860s wet plate collodion portrait of lady 2.jpg。现代对 1860 年代早期湿版火棉胶工艺的复刻：玻璃干版肖像，展示湿版的影调与表面特征。
+原注的读法是「质感的致敬」：湿版火棉胶（wet plate collodion）是 1850 至 1900 年代的主流工艺，从浇版、曝光到显影全程要在版干涸前完成（约十分钟），所以叫「湿版」。玻璃干版是湿版的改进版，但影调与表面特征仍带湿版的痕迹——现代复刻复刻的正是那个年代独有的影调与表面，是对早期摄影质感的致敬。
 
-湿版火棉胶（wet plate collodion）：1850–1900 年代的主流工艺。从浇版、曝光到显影全程在版干涸前完成（约十分钟），所以叫“湿版”。玻璃干版是湿版的改进版，但影调与表面特征仍带湿版的痕迹——现代复刻是对那个年代质感的致敬。
+看这张肖像先找表面特征：银影的层次、版面的细微痕迹——现代复刻的辨识度，全在这些「湿版痕迹」里。

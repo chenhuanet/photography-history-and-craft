@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 东南亚
 china: false
-creator: London Stereoscopic and Photographic Company (active, 1854–1922)
+creator: London Stereoscopic and Photographic Company
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: ed6b07b3d0fd174d5e869dd8202f1e387a10f21cc7ab8f727a22e89b1e468ab1
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1887 年的照片「Hong Lim Green, Singapore」：新加坡（Singapore）的直落亚逸（Hong Lim）绿地景观。记录署名 London Stereoscopic and Photographic Company（伦敦立体摄影公司，活跃 1854–1922），现藏克利夫兰艺术博物馆（编号 2022.340），CC0 开放。
+  
+  19 世纪后期的新加坡是海峡殖民地的贸易枢纽，伦敦立体摄影公司是当时世界上最大的立体照片出版商，以幻灯片形式在全球分发风景照，把「帝国的角落」视觉化并批量卖给英国家庭——这张绿地影像正是这一出版工程的产物。看这张照片先找绿地与周边建筑的边界：殖民城市的规划感在绿地影像里最明显——公园是谁的公园，城市空间的归属写在布局里；绿地是帝国的客厅，而客厅的布置从来不是自然形成的。绿地是帝国的客厅，而客厅的布置从来不是自然形成的——规划感即归属。把帝国的角落视觉化，是立体照片出版工程的核心生意。
 ---
 
 ![Hong Lim Green, Singapore](https://19century.chenhua.net/photos/1880s/cle-c8ac3fda-ed6b07b3.jpg)
 
-c. 1887，东南亚。London Stereoscopic and Photographic Company (active, 1854–1922)；来源：克利夫兰艺术博物馆，馆藏编号 2022.340。这是一张摄影影像。
+一张约 1887 年的照片「Hong Lim Green, Singapore」：新加坡（Singapore）的直落亚逸（Hong Lim）绿地景观。记录署名 London Stereoscopic and Photographic Company（伦敦立体摄影公司，活跃 1854–1922），现藏克利夫兰艺术博物馆（编号 2022.340），CC0 开放。
+
+19 世纪后期的新加坡是海峡殖民地的贸易枢纽，伦敦立体摄影公司是当时世界上最大的立体照片出版商，以幻灯片形式在全球分发风景照，把「帝国的角落」视觉化并批量卖给英国家庭——这张绿地影像正是这一出版工程的产物。看这张照片先找绿地与周边建筑的边界：殖民城市的规划感在绿地影像里最明显——公园是谁的公园，城市空间的归属写在布局里；绿地是帝国的客厅，而客厅的布置从来不是自然形成的。绿地是帝国的客厅，而客厅的布置从来不是自然形成的——规划感即归属。把帝国的角落视觉化，是立体照片出版工程的核心生意。

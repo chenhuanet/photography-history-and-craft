@@ -74,8 +74,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 35d1e0d67b4709b4a0c37f461d07889e668eb5ee9490cc348acd723e032390e1
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：德属巴格达铁路（German Baghdad Railway）的铁路建设营地，出自马特森收藏（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号 matpc.04666，玻璃底片，经维基共享资源开放，公有领域。源站著录年代标为 1900 年代之间。
+  
+  巴格达铁路是德意志帝国在近东推动的战略铁路计划，意图 connecting 柏林与波斯湾，自 1899 年起分段勘探测绘，是世纪之交近东地缘政治的焦点工程。马特森夫妇的摄影收藏记录了铁路沿线的营地、勘测与施工场景，这类照片既是工程档案，也是帝国主义竞争的图像证据。建设营地的画面通常包括帐篷、材料堆与劳工聚居区，呈现一条铁路如何在前线「生长」出来。
+  
+  玻璃底片是当时专业摄影的标准载体。公有领域意味着可自由研究引用。
+  
+  看这张照片先找营地帐篷与材料堆，再想地图上的那条线——一条铁路在纸上是计划，在照片里是成千上万人的劳动现场。
 ---
 
 ![German Baghdad Railway, 190 . Railroad](https://20century.chenhua.net/photos/1900s/auto-820be21c-35d1e0d6.jpg)
 
-1900，西亚·北非。Matson Collection；来源：维基共享资源，馆藏编号 File:German Baghdad Railway, 190 . Railroad construction camp LOC matpc.04666.jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：德属巴格达铁路（German Baghdad Railway）的铁路建设营地，出自马特森收藏（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号 matpc.04666，玻璃底片，经维基共享资源开放，公有领域。源站著录年代标为 1900 年代之间。
+
+巴格达铁路是德意志帝国在近东推动的战略铁路计划，意图 connecting 柏林与波斯湾，自 1899 年起分段勘探测绘，是世纪之交近东地缘政治的焦点工程。马特森夫妇的摄影收藏记录了铁路沿线的营地、勘测与施工场景，这类照片既是工程档案，也是帝国主义竞争的图像证据。建设营地的画面通常包括帐篷、材料堆与劳工聚居区，呈现一条铁路如何在前线「生长」出来。
+
+玻璃底片是当时专业摄影的标准载体。公有领域意味着可自由研究引用。
+
+看这张照片先找营地帐篷与材料堆，再想地图上的那条线——一条铁路在纸上是计划，在照片里是成千上万人的劳动现场。

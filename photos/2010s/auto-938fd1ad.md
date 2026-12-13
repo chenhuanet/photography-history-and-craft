@@ -76,8 +76,18 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 8c0b2c7aa48d1e7a3a228ceba2553f6a0aebca3c1f936fa0cf0abd4b396d7dd6
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 2016 年的影像：好奇号火星车在「纳米布沙丘」（Namib Dune）的自拍，源站著录写明背景右侧是夏普山（Mount Sharp）的显著坡面；MAHLI 源图像经色彩处理以接近人眼所见，天空在 Photoshop 中延伸，记录署名 NASA/JPL-加州理工/马尔文空间科学系统，公有领域。
+  
+  自拍是火星车的常规操作：机械臂末端的 MAHLI 相机分帧拍摄、拼接成一张「自己」的照片——用途包括状态检查与位置记录。这帧影像的「天空延伸」是后期处理：多帧拼接时画面边缘不完整， Photoshop 把天空补全——科学影像与图像处理的边界，在这里被公开标注。
+  
+  看这帧影像先找自拍里的机械臂：一台机器人给自己拍照——这张照片的「作者」是一台相机与一条手臂。
 ---
 
 ![Curiosity rover selfie at Namib Dune S](https://21century.chenhua.net/photos/2010s/auto-938fd1ad-8c0b2c7a.jpg)
 
-2016，太空。semeion.photo；来源：维基共享资源，馆藏编号 File:Curiosity rover selfie at Namib Dune Sol 1128 (53678107023).jpg。这是一张航天影像。
+一帧 2016 年的影像：好奇号火星车在「纳米布沙丘」（Namib Dune）的自拍，源站著录写明背景右侧是夏普山（Mount Sharp）的显著坡面；MAHLI 源图像经色彩处理以接近人眼所见，天空在 Photoshop 中延伸，记录署名 NASA/JPL-加州理工/马尔文空间科学系统，公有领域。
+
+自拍是火星车的常规操作：机械臂末端的 MAHLI 相机分帧拍摄、拼接成一张「自己」的照片——用途包括状态检查与位置记录。这帧影像的「天空延伸」是后期处理：多帧拼接时画面边缘不完整， Photoshop 把天空补全——科学影像与图像处理的边界，在这里被公开标注。
+
+看这帧影像先找自拍里的机械臂：一台机器人给自己拍照——这张照片的「作者」是一台相机与一条手臂。

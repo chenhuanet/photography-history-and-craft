@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1940s
 place: 欧洲
 china: false
-creator: Midgley (Sgt), No 5 Army Film & Photographic Unit
+creator: Midgley , No 5 Army Film & Photographic Unit
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_repo: 20century
 image_original_sha256: c46095ba488ccc29b446db13cc25194d0d4141819428e2cab4ded0576b9cd0a3
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
+note: |-
+  一张 1944 年的诺曼底纪实照片：与原始底片同题的修版版本——1944 年 6 月 7 日，一辆谢尔曼坦克从登陆艇驶出，登上黄金海滩。记录署名米奇利下士（Sgt Midgley），隶属英国陆军第五军电影与摄影队，影像属帝国战争博物馆馆藏（编号 B 5258），经维基共享资源开放，公有领域。
+  
+  同一底片的「原版」与「修版」并存，本身就是战地影像生产流程的证据：原始底片经冲洗、审校后，常由馆方或编辑做修版处理——修版的目的可能是去除污渍、调整影调，也可能是删去不适合公开的内容。对照原版与修版，就能看到一张战地照片如何被加工成公共图像，档案因此有了双重面孔——原版与修版，各是一个时代的产物。
+  
+  看这张照片先对比两版差异：影调、细节与构图有无改动——修版前后的对照，就是摄影作为「制作」的证据。
 ---
 
 ![The Invasion of Normandy 1944 B5258 re](https://20century.chenhua.net/photos/1940s/auto-8df6958a-c46095ba.jpg)
 
-1944，欧洲。Midgley (Sgt), No 5 Army Film & Photographic Unit；来源：维基共享资源，馆藏编号 File:The Invasion of Normandy 1944 B5258 retouched.jpg。这是一张摄影影像。
+一张 1944 年的诺曼底纪实照片：与原始底片同题的修版版本——1944 年 6 月 7 日，一辆谢尔曼坦克从登陆艇驶出，登上黄金海滩。记录署名米奇利下士（Sgt Midgley），隶属英国陆军第五军电影与摄影队，影像属帝国战争博物馆馆藏（编号 B 5258），经维基共享资源开放，公有领域。
+
+同一底片的「原版」与「修版」并存，本身就是战地影像生产流程的证据：原始底片经冲洗、审校后，常由馆方或编辑做修版处理——修版的目的可能是去除污渍、调整影调，也可能是删去不适合公开的内容。对照原版与修版，就能看到一张战地照片如何被加工成公共图像，档案因此有了双重面孔——原版与修版，各是一个时代的产物。
+
+看这张照片先对比两版差异：影调、细节与构图有无改动——修版前后的对照，就是摄影作为「制作」的证据。

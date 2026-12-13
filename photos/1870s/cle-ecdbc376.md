@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1870s
 place: 跨地域
 china: false
-creator: Tung Hing (Chinese, active 1860s–1870s)
+creator: Tung Hing
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,26 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 674fec0a7f815093953e94cc7cd55a91fe55b126a63960696d394661072d1850
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1870 年的摄影影像，题名《Cliff Faces in the Wuyi Mountains》（武夷山崖壁），记录署名 Tung Hing（华籍摄影师，活跃于 1860 至 1870 年代）；来源为克利夫兰艺术博物馆（馆藏编号 2026.64），CC0 1.0 开放。
+  
+  源站未提供画面著录，可确认的信息来自题名与作者：武夷山位于福建与江西交界，以丹霞崖壁与九曲溪著称，是中国南方的名山；19 世纪中后期，厦门开埠后，本地摄影者开始拍摄山地风景供中外买家。Tung Hing 是活跃于该时期的华人摄影师名，这批照片记录的是武夷山的崖壁景观。
+  
+  1870 年代的中国山地影像，多与通商口岸的外销网络相连，属于「中国风景」进入全球流通的早期阶段。
+  
+  这张照片因此兼具地理记录与外销商品的性质。
+  
+  看这张照片先找崖壁的层理与植被的分布，再看水与山的关系——武夷山题材的看点，是丹霞绝壁与溪谷的对照。
 ---
 
 ![Cliff Faces in the Wuyi Mountains](https://19century.chenhua.net/photos/1870s/cle-ecdbc376-674fec0a.jpg)
 
-c. 1870，跨地域。Tung Hing (Chinese, active 1860s–1870s)；来源：克利夫兰艺术博物馆，馆藏编号 2026.64。这是一张摄影影像。
+一张约 1870 年的摄影影像，题名《Cliff Faces in the Wuyi Mountains》（武夷山崖壁），记录署名 Tung Hing（华籍摄影师，活跃于 1860 至 1870 年代）；来源为克利夫兰艺术博物馆（馆藏编号 2026.64），CC0 1.0 开放。
+
+源站未提供画面著录，可确认的信息来自题名与作者：武夷山位于福建与江西交界，以丹霞崖壁与九曲溪著称，是中国南方的名山；19 世纪中后期，厦门开埠后，本地摄影者开始拍摄山地风景供中外买家。Tung Hing 是活跃于该时期的华人摄影师名，这批照片记录的是武夷山的崖壁景观。
+
+1870 年代的中国山地影像，多与通商口岸的外销网络相连，属于「中国风景」进入全球流通的早期阶段。
+
+这张照片因此兼具地理记录与外销商品的性质。
+
+看这张照片先找崖壁的层理与植被的分布，再看水与山的关系——武夷山题材的看点，是丹霞绝壁与溪谷的对照。

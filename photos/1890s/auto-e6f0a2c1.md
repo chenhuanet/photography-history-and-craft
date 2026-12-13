@@ -72,8 +72,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 3ca178132ca64087790375ad63be43470c34ed6d617744394187de794f20993c
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的照片：「Taj Mahal, Agra, India」——印度阿格拉的泰姬陵。记录署名底特律出版公司（Detroit Publishing Co.），承苏黎世 Photoglob 授权印制，经维基共享资源开放，公有领域；源站著录并给出国会图书馆的数字编号 cph.3g03582。
+  
+  泰姬陵是莫卧儿皇帝沙贾汗为纪念亡姬所建的陵墓，白色大理石陵寝与四座宣礼塔构成对称的经典构图，十九世纪以来一直是英属印度最受拍摄的建筑之一。底特律出版公司与 Photoglob 的合作是世纪末美国最大的彩色照片出版计划：以 Photoglob 的光刻彩色工艺把世界名胜做成明信片与画片批量发行，这张泰姬陵就是该计划的产物——世界遗产的「早期全球形象」，很大程度上是这类出版品塑造的。
+  
+  看这张照片先找取景角度：正立面对称的构图是泰姬陵照片的规约姿势，再注意水面、步道与陵墓的比例——明信片时代的名胜，是被「摆好」的。
 ---
 
 ![Taj Mahal, Agra, India, ca. 1900](https://19century.chenhua.net/photos/1890s/auto-e6f0a2c1-3ca17813.jpg)
 
-1890，南亚。Detroit Publishing Co., under license from Photoglob Zürich；来源：维基共享资源，馆藏编号 File:Taj Mahal, Agra, India, ca. 1900.jpg。这是一张摄影影像。
+一张约 1900 年的照片：「Taj Mahal, Agra, India」——印度阿格拉的泰姬陵。记录署名底特律出版公司（Detroit Publishing Co.），承苏黎世 Photoglob 授权印制，经维基共享资源开放，公有领域；源站著录并给出国会图书馆的数字编号 cph.3g03582。
+
+泰姬陵是莫卧儿皇帝沙贾汗为纪念亡姬所建的陵墓，白色大理石陵寝与四座宣礼塔构成对称的经典构图，十九世纪以来一直是英属印度最受拍摄的建筑之一。底特律出版公司与 Photoglob 的合作是世纪末美国最大的彩色照片出版计划：以 Photoglob 的光刻彩色工艺把世界名胜做成明信片与画片批量发行，这张泰姬陵就是该计划的产物——世界遗产的「早期全球形象」，很大程度上是这类出版品塑造的。
+
+看这张照片先找取景角度：正立面对称的构图是泰姬陵照片的规约姿势，再注意水面、步道与陵墓的比例——明信片时代的名胜，是被「摆好」的。

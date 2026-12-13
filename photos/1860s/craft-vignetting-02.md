@@ -61,12 +61,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/a/ae/Abraham_Lincoln_O-90_by_Berger%2C_1864.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/ae/Abraham_Lincoln_O-90_by_Berger%2C_1864.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1864 年 2 月 9 日由华盛顿的安东尼·伯杰工作室拍摄的林肯名片式肖像（carte-de-visite）：记录来源维基共享资源，公有领域。CDV 是 1860 年代最流行的肖像形制——约六乘十厘米的小卡片，图像占满正面，便宜到可以大量交换与收藏；林肯的肖像在内战期间被大量制作，是最早的政治形象传播事件之一：前线的士兵与后方的市民交换同一张脸，肖像成了政治共同体的黏合剂。这一时期的 CDV 普遍用柔边晕影处理边缘：晕影是画面边缘的自然变暗，既是当时镜头与工艺的特性，也是审美选择——把视线引向中心，让面孔成为画面里唯一清晰的存在；领袖的脸在柔边里被「供奉」。
+  
+  这张肖像先看边缘：面孔到边缘的柔过渡如何消解背景——晕影不是缺陷，是那个年代的肖像语法；再看林肯的神情——1864 年的镜头定格的是一位疲惫而沉稳的战时领袖。
 ---
 
 
 ![Lincoln CDV 肖像（1864）](https://upload.wikimedia.org/wikipedia/commons/a/ae/Abraham_Lincoln_O-90_by_Berger%2C_1864.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 1864 年 2 月 9 日由华盛顿的安东尼·伯杰工作室拍摄的林肯名片式肖像（carte-de-visite）：记录来源维基共享资源，公有领域。CDV 是 1860 年代最流行的肖像形制——约六乘十厘米的小卡片，图像占满正面，便宜到可以大量交换与收藏；林肯的肖像在内战期间被大量制作，是最早的政治形象传播事件之一：前线的士兵与后方的市民交换同一张脸，肖像成了政治共同体的黏合剂。这一时期的 CDV 普遍用柔边晕影处理边缘：晕影是画面边缘的自然变暗，既是当时镜头与工艺的特性，也是审美选择——把视线引向中心，让面孔成为画面里唯一清晰的存在；领袖的脸在柔边里被「供奉」。
 
-1864，北美。Anthony Berger in Washington, D.C.；来源：维基共享资源，馆藏编号 File:Abraham Lincoln O-90 by Berger, 1864.jpg。Berger 工作室 1864 年 2 月的 Lincoln 名片式肖像（carte-de-visite）。这一时期的 CDV 普遍用柔边晕影处理边缘。
-
-晕影（vignetting）：画面边缘自然变暗。19 世纪肖像的柔边晕影是镜头与工艺的特性，也是审美选择——把视线引向中心。圣卡洛斯 Apache 女性、林肯的 CDV 肖像，柔边让面孔成为唯一清晰的存在。
+这张肖像先看边缘：面孔到边缘的柔过渡如何消解背景——晕影不是缺陷，是那个年代的肖像语法；再看林肯的神情——1864 年的镜头定格的是一位疲惫而沉稳的战时领袖。

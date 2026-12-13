@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Odd_Paraphernalia_%28262284947%29.jpeg/1920px-Odd_Paraphernalia_%28262284947%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/74/Odd_Paraphernalia_%28262284947%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2018 年 6 月 14 日夜间拍摄的器材杂项照片，Alex Stargazer 摄，CC BY-SA 3.0 授权；源站题名即「Odd Paraphernalia」——一些奇怪的器材收藏。
+  
+  原注的读法是「广角的力量与代价」：相机器材杂项收藏，其中包含广角镜头——广角镜头在相同距离收入更多场景，边缘畸变也更大。超广角变焦（11-22mm）在 APS-C 上等效约 22-44mm；广角的力量是包容，代价是边缘的拉伸与透视的夸张。收藏里的每一件器材，都对应一种看世界的视角；广角在其中承担的是「把场景整个收进来」的角色，代价则写在边缘的畸变里。
+  
+  看这堆杂项先找广角镜头：它的焦距与口径——广角的力量是包容，代价是边缘拉伸，收藏它的人显然两种都认。
 ---
 
 
 ![广角镜头器材杂项](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Odd_Paraphernalia_%28262284947%29.jpeg/1920px-Odd_Paraphernalia_%28262284947%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2018 年 6 月 14 日夜间拍摄的器材杂项照片，Alex Stargazer 摄，CC BY-SA 3.0 授权；源站题名即「Odd Paraphernalia」——一些奇怪的器材收藏。
 
-2018，跨地域。Alex Stargazer；来源：维基共享资源，馆藏编号 File:Odd Paraphernalia (262284947).jpeg。相机器材杂项收藏，其中包含广角镜头。广角镜头在相同距离收入更多场景，边缘畸变也更大。
+原注的读法是「广角的力量与代价」：相机器材杂项收藏，其中包含广角镜头——广角镜头在相同距离收入更多场景，边缘畸变也更大。超广角变焦（11-22mm）在 APS-C 上等效约 22-44mm；广角的力量是包容，代价是边缘的拉伸与透视的夸张。收藏里的每一件器材，都对应一种看世界的视角；广角在其中承担的是「把场景整个收进来」的角色，代价则写在边缘的畸变里。
 
-广角镜头在相同距离收入更多场景，边缘畸变也更大。超广角变焦（11-22mm）在 APS-C 上等效约 22-44mm——广角的力量是包容，代价是边缘的拉伸与透视的夸张。
+看这堆杂项先找广角镜头：它的焦距与口径——广角的力量是包容，代价是边缘拉伸，收藏它的人显然两种都认。

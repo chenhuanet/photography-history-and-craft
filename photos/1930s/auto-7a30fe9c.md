@@ -17,7 +17,7 @@ medium: 纪实照片
 period: 1930s
 place: Boulder Canyon, USA
 china: false
-creator: Unknown author Unknown author or not provided
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -73,8 +73,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 65026804e83c8762ab9eb1240efa3edd6b5f9189b95c1d723c3598e9e8c23884
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1930 年代的施工纪实照片：双层巴士，用于把 Six Companies, Inc. 的工人从 Boulder City 运往坝区工地，容量 150 人。影像出自美国国家档案馆（编号 NARA 293924），属记录水坝建设相册系列。记录未详署名，经维基共享资源开放，公有领域。
+  
+  画面以双层巴士为主体：车辆、可能的工人与工地道路构成场景；照片的工程后勤性质明确——它是施工记录，记录的是大工程的「血管」：如何把一万多工人每天运到工地。
+  
+  1930 年代胡佛水坝施工高峰雇佣逾万工人，Six Companies（六公司联合体）是承建商；Boulder City 是专为工程建设的城镇；这张巴士照片因此是工程社会史的档案——大工程的日常，藏在通勤里。
+  
+  看这张照片先找巴士的容量标识与路线——一张照片里的班车，是万人工程的后勤史；大萧条时期最大工程的运转，靠的就是这类不起眼的记录。
 ---
 
 ![Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity 150 men - NARA - 293924](https://20century.chenhua.net/photos/1930s/auto-7a30fe9c-65026804.jpg)
 
-1930s，Boulder Canyon, USA。Unknown author Unknown author or not provided；来源：维基共享资源，馆藏编号 File:Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity 150 men - NARA - 293924.jpg。
+一张 1930 年代的施工纪实照片：双层巴士，用于把 Six Companies, Inc. 的工人从 Boulder City 运往坝区工地，容量 150 人。影像出自美国国家档案馆（编号 NARA 293924），属记录水坝建设相册系列。记录未详署名，经维基共享资源开放，公有领域。
+
+画面以双层巴士为主体：车辆、可能的工人与工地道路构成场景；照片的工程后勤性质明确——它是施工记录，记录的是大工程的「血管」：如何把一万多工人每天运到工地。
+
+1930 年代胡佛水坝施工高峰雇佣逾万工人，Six Companies（六公司联合体）是承建商；Boulder City 是专为工程建设的城镇；这张巴士照片因此是工程社会史的档案——大工程的日常，藏在通勤里。
+
+看这张照片先找巴士的容量标识与路线——一张照片里的班车，是万人工程的后勤史；大萧条时期最大工程的运转，靠的就是这类不起眼的记录。

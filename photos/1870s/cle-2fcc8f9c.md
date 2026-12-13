@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1870s
 place: 北美
 china: false
-creator: William H. Bell (American, 1830–1910)
+creator: William H. Bell
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 281a6d8d1a03f50e67bf09b27a33d8737972f8a0c161ecb9d9212e24beef172f
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1872 年的纪实照片：「Looking South into the Grand Canyon, Colorado River, Sheavwitz」——南望大峡谷，科罗拉多河，Sheavwitz。记录署名 William H. Bell（美国，1830–1910），来源克利夫兰艺术博物馆，馆藏编号 2002.48，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+  
+  William H. Bell 与 John K. Hill 是 1871–72 年为联合太平洋铁路勘测队拍摄大峡谷一带影像的摄影家——这批照片是最早系统记录大峡谷的影像之一，服务于铁路沿线的地理勘察与宣传。Sheavwitz（今 Supai 一带）是大峡谷南缘的聚落，照片从南望的角度交代峡谷与科罗拉多河的关系：崖层的走向、河道的深蓝细线，都是地质影像的基本要素。当时的照片多为蛋白印相：银褐色调里，峡谷的纵深全靠崖壁影调的层层递减。
+  
+  看这张照片先找河：科罗拉多河在峡谷深处如何成为一条细线——从崖顶看下去，河流被压缩成刻度；再看崖壁的层理，每一层都是被拍摄下来的地质年代。
 ---
 
 ![Looking South into the Grand Canyon, Colorado River, Sheavwitz](https://19century.chenhua.net/photos/1870s/cle-2fcc8f9c-281a6d8d.jpg)
 
-1872，北美。William H. Bell (American, 1830–1910)；来源：克利夫兰艺术博物馆，馆藏编号 2002.48。这是一张摄影影像。
+一张 1872 年的纪实照片：「Looking South into the Grand Canyon, Colorado River, Sheavwitz」——南望大峡谷，科罗拉多河，Sheavwitz。记录署名 William H. Bell（美国，1830–1910），来源克利夫兰艺术博物馆，馆藏编号 2002.48，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+
+William H. Bell 与 John K. Hill 是 1871–72 年为联合太平洋铁路勘测队拍摄大峡谷一带影像的摄影家——这批照片是最早系统记录大峡谷的影像之一，服务于铁路沿线的地理勘察与宣传。Sheavwitz（今 Supai 一带）是大峡谷南缘的聚落，照片从南望的角度交代峡谷与科罗拉多河的关系：崖层的走向、河道的深蓝细线，都是地质影像的基本要素。当时的照片多为蛋白印相：银褐色调里，峡谷的纵深全靠崖壁影调的层层递减。
+
+看这张照片先找河：科罗拉多河在峡谷深处如何成为一条细线——从崖顶看下去，河流被压缩成刻度；再看崖壁的层理，每一层都是被拍摄下来的地质年代。

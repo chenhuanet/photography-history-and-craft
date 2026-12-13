@@ -18,7 +18,7 @@ medium: 航天影像
 period: 1960s
 place: 太空
 china: false
-creator: NASA Johnson Space Center
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -76,8 +76,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: f1daf1d5b2ca4532ca300af012256aca59c77a6c529b770bd62d639df0998a00
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 1961 年 9 月的航天影像：水星太空舱的水上离舱训练，源站著录把它归在「水星-宇宙神 4 号」（MA-4）任务末端的水上回收环节，编号 s61-03256，由约翰逊航天中心编目，NASA 作品，公有领域。
+  
+  水星计划的宇航员大多从海军飞行员中挑选，水上溅落与离舱求生因此是必修课：舱体漂浮在水面，宇航员要解开束缚、推出舱口、完成弃船动作——太空时代的「海上求生」没有电影里那么浪漫，全部靠反复排练变成肌肉记忆。照片里还可见舱顶伸出的天线，用于联络回收船只与救援力量。
+  
+  看这帧影像先找那根天线，再想它连着什么：一条从太空舱连到海面的通讯链——早期航天里，摄影与回收永远是一对搭档。
 ---
 
 ![MERCURY CAPSULE - WATER EGRESS TRAININ](https://20century.chenhua.net/photos/1960s/auto-f50ae1d5-f1daf1d5.jpg)
 
-1961，太空。NASA Johnson Space Center；来源：维基共享资源，馆藏编号 File:MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256).jpg。这是一张航天影像。
+一帧 1961 年 9 月的航天影像：水星太空舱的水上离舱训练，源站著录把它归在「水星-宇宙神 4 号」（MA-4）任务末端的水上回收环节，编号 s61-03256，由约翰逊航天中心编目，NASA 作品，公有领域。
+
+水星计划的宇航员大多从海军飞行员中挑选，水上溅落与离舱求生因此是必修课：舱体漂浮在水面，宇航员要解开束缚、推出舱口、完成弃船动作——太空时代的「海上求生」没有电影里那么浪漫，全部靠反复排练变成肌肉记忆。照片里还可见舱顶伸出的天线，用于联络回收船只与救援力量。
+
+看这帧影像先找那根天线，再想它连着什么：一条从太空舱连到海面的通讯链——早期航天里，摄影与回收永远是一对搭档。

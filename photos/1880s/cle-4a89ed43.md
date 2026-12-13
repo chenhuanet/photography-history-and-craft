@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 南亚
 china: false
-creator: Raja Deen Dayal (Indian, 1844–1905)
+creator: Raja Deen Dayal
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 13c4a8b391d1a06de57de5b62cd6d97dd8e34dfc5f54b39f6a57cd5997ba764d
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1887 年的肖像照片「Miss Lyall, Shimla」：在西姆拉（Shimla）拍摄的莱尔小姐（Miss Lyall）肖像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2016.266.5），CC0 开放。
+  
+  1887 年正值达夫林伯爵（Lord Dufferin）任副总督期间的西姆拉社交季，Deen Dayal 那一年为大量官员与侨民拍摄肖像，同年另有一帧莱尔夫人（Mrs. Lyall）与莱尔小姐的合影——母女或亲属的双帧记录，说明顾客按家庭为单位成批拍摄。西姆拉凉爽的气候让侨民得以在此长住，摄影棚随季节营业。看这张照片先看布光与姿态：1880 年代的女性肖像多以侧坐或半身构图完成，头饰与衣领的细节往往比面部更先被看清——那是身份与季节的双重注脚。头饰与衣领的细节先于面部被看清——那是身份与季节的双重注脚。那是身份与季节的双重注脚，也是驻地影像的常态。
 ---
 
 ![Miss Lyall, Shimla](https://19century.chenhua.net/photos/1880s/cle-4a89ed43-13c4a8b3.jpg)
 
-1887，南亚。Raja Deen Dayal (Indian, 1844–1905)；来源：克利夫兰艺术博物馆，馆藏编号 2016.266.5。这是一张摄影影像。
+一张 1887 年的肖像照片「Miss Lyall, Shimla」：在西姆拉（Shimla）拍摄的莱尔小姐（Miss Lyall）肖像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2016.266.5），CC0 开放。
+
+1887 年正值达夫林伯爵（Lord Dufferin）任副总督期间的西姆拉社交季，Deen Dayal 那一年为大量官员与侨民拍摄肖像，同年另有一帧莱尔夫人（Mrs. Lyall）与莱尔小姐的合影——母女或亲属的双帧记录，说明顾客按家庭为单位成批拍摄。西姆拉凉爽的气候让侨民得以在此长住，摄影棚随季节营业。看这张照片先看布光与姿态：1880 年代的女性肖像多以侧坐或半身构图完成，头饰与衣领的细节往往比面部更先被看清——那是身份与季节的双重注脚。头饰与衣领的细节先于面部被看清——那是身份与季节的双重注脚。那是身份与季节的双重注脚，也是驻地影像的常态。

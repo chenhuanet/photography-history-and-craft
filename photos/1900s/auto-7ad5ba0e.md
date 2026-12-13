@@ -79,8 +79,22 @@ image_original_sha256: e1d484034223d5ef9213e5f0bd3baf3339b63acbaa26234b18f60cb94
 image_processing: long-edge-1600-q82
 title_original: Various types, etc. Bokhara (i.e., Buk
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1900 年的纪实照片：中亚布哈拉（Bokhara）的布哈拉犹太人在住棚节（Sukkot）期间的场景，出自马特森收藏（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号 matpc.05651，底片为玻璃负片，经维基共享资源开放。
+  
+  住棚节是犹太历中最重要节日之一，信徒搭建临时棚屋（sukkah）居住七日以纪念出埃及时的旷野居所。布哈拉犹太人是中亚波斯语犹太社区的一支，世代居于布哈拉、撒马尔罕一带，这张照片记录的正是这一社区在自身传统节期中的场景——源站著录以「Various types, etc.」归类，属于对人物与风土的记录。
+  
+  马特森夫妇是二十世纪初在近东与中亚活动的摄影家，其收藏大量进入国会图书馆。玻璃负片是当时专业摄影的标准载体。公有领域意味着可自由利用。
+  
+  看这张照片先找节期的服饰与临时棚屋的痕迹，再想布哈拉这个名字——丝路上的犹太社区，把节日过在了绿洲城市里。
 ---
 
 ![Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukkot). LOC matpc.05651](https://20century.chenhua.net/photos/1900s/auto-7ad5ba0e-e1d48403.jpg)
 
-1900，中亚。Matson Collection；来源：维基共享资源，馆藏编号 File:Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukkot). LOC matpc.05651.jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：中亚布哈拉（Bokhara）的布哈拉犹太人在住棚节（Sukkot）期间的场景，出自马特森收藏（G. Eric and Edith Matson Photograph Collection），美国国会图书馆藏，编号 matpc.05651，底片为玻璃负片，经维基共享资源开放。
+
+住棚节是犹太历中最重要节日之一，信徒搭建临时棚屋（sukkah）居住七日以纪念出埃及时的旷野居所。布哈拉犹太人是中亚波斯语犹太社区的一支，世代居于布哈拉、撒马尔罕一带，这张照片记录的正是这一社区在自身传统节期中的场景——源站著录以「Various types, etc.」归类，属于对人物与风土的记录。
+
+马特森夫妇是二十世纪初在近东与中亚活动的摄影家，其收藏大量进入国会图书馆。玻璃负片是当时专业摄影的标准载体。公有领域意味着可自由利用。
+
+看这张照片先找节期的服饰与临时棚屋的痕迹，再想布哈拉这个名字——丝路上的犹太社区，把节日过在了绿洲城市里。

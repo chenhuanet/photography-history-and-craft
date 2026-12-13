@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 跨地域
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: b37498031a58bac0fae66742b1f79eec00605da839b3fc8de6b64e6f244b067d
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1863 至 1870 年间的喜马拉雅 风景照片：《上喜马拉雅。自 Sangla 望 Buspa 谷》（The Upper Himmalayahs. View in the Buspa Valley from Sangla）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.22，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是自 Sangla 村望出去的 Buspa 谷景观：河谷、村落与山脊构成喜马拉雅 山地的纵深。Sangla 与 Buspa 谷均位于今喜马偕尔邦的金巴利地区，是伯恩喜马拉雅行程里的高山谷地；就年代推断，这张多为蛋白印相。
+  
+  1860 年代的高山谷地在地图上是空白，照片是最早的「抵达证明」：伯恩团队把村庄与谷地变成可流通的影像，让欧洲读者第一次看见喜马拉雅内部的居住世界。CC0 许可下，这张照片可自由使用。
+  
+  看这张照片先找谷地的开口与村落的分布：房屋在哪里聚集、田地在哪里展开；再看山脊的层叠——高山谷地照片的纵深，是一层一层山脊叠出来的。
 ---
 
 ![The Upper Himmalayahs. View in the Buspa Valley from Sangla](https://19century.chenhua.net/photos/1860s/cle-c0bee58c-b3749803.jpg)
 
-1863–70，跨地域。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.22。这是一张摄影影像。
+一帧摄于 1863 至 1870 年间的喜马拉雅 风景照片：《上喜马拉雅。自 Sangla 望 Buspa 谷》（The Upper Himmalayahs. View in the Buspa Valley from Sangla）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.22，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是自 Sangla 村望出去的 Buspa 谷景观：河谷、村落与山脊构成喜马拉雅 山地的纵深。Sangla 与 Buspa 谷均位于今喜马偕尔邦的金巴利地区，是伯恩喜马拉雅行程里的高山谷地；就年代推断，这张多为蛋白印相。
+
+1860 年代的高山谷地在地图上是空白，照片是最早的「抵达证明」：伯恩团队把村庄与谷地变成可流通的影像，让欧洲读者第一次看见喜马拉雅内部的居住世界。CC0 许可下，这张照片可自由使用。
+
+看这张照片先找谷地的开口与村落的分布：房屋在哪里聚集、田地在哪里展开；再看山脊的层叠——高山谷地照片的纵深，是一层一层山脊叠出来的。

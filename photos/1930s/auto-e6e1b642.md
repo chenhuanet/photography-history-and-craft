@@ -76,8 +76,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: f48d613371abe9b2d2eba31a372500fe0660dbe7bf2c3b151adbc186d1f47d0e
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1930 年的荷兰纪实照片：马斯特里赫特工艺学校（Ambachtsschool St Maartenslaan）的汽车技术教室。源站著录：这是该校位于 Sint Maartenslaan 的汽车技术系实习教室；画面左侧为校长 H.R. Bus 及其继任者 I.P.H.S. Nijst。影像出自马斯特里赫特历史收藏（RHCL Maastricht，GAM 284），摄影署名 Banser。经维基共享资源开放，公有领域。
+  
+  画面以汽车技术教室为主体：汽车设备、工作台与人物构成场景；校长与继任者的位置由著录明确，照片因此兼具教学记录与机构档案性质。
+  
+  1930 年的汽车技术教育正兴起，工艺学校开设汽车专业反映产业需求；马斯特里赫特的 Ambachtsschool 系列教室照片（锻工、钳工、汽车技术）构成完整的职业教育档案，是研究地区教育史的常规材料。
+  
+  看这张照片先找汽车设备与人物位置——教学空间的配置；一张照片里的教室，是汽车时代的职业教育起点，校长在场说明机构对记录的重视。
 ---
 
 ![Maastricht, Ambachtsschool St Maartens](https://20century.chenhua.net/photos/1930s/auto-e6e1b642-f48d6133.jpg)
 
-1930，跨地域。Banser；来源：维基共享资源，馆藏编号 File:Maastricht, Ambachtsschool St Maartenslaan, autotechniek, 1930.jpg。这是一张摄影影像。
+一张 1930 年的荷兰纪实照片：马斯特里赫特工艺学校（Ambachtsschool St Maartenslaan）的汽车技术教室。源站著录：这是该校位于 Sint Maartenslaan 的汽车技术系实习教室；画面左侧为校长 H.R. Bus 及其继任者 I.P.H.S. Nijst。影像出自马斯特里赫特历史收藏（RHCL Maastricht，GAM 284），摄影署名 Banser。经维基共享资源开放，公有领域。
+
+画面以汽车技术教室为主体：汽车设备、工作台与人物构成场景；校长与继任者的位置由著录明确，照片因此兼具教学记录与机构档案性质。
+
+1930 年的汽车技术教育正兴起，工艺学校开设汽车专业反映产业需求；马斯特里赫特的 Ambachtsschool 系列教室照片（锻工、钳工、汽车技术）构成完整的职业教育档案，是研究地区教育史的常规材料。
+
+看这张照片先找汽车设备与人物位置——教学空间的配置；一张照片里的教室，是汽车时代的职业教育起点，校长在场说明机构对记录的重视。

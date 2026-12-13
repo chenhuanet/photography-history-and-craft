@@ -16,7 +16,7 @@ medium: 航天影像
 period: 2000s
 place: 跨地域
 china: false
-creator: NASA; edited by jjron (tilt corrected)
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -74,8 +74,18 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 9c9e333748c128bcfb7bf776d0db889808d15d79dd8e27c9a24eb53359c08344
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 2007 年的航天影像：「发现号」航天飞机与 STS-120 七人乘组升空，前往国际空间站交会，源站著录写明发射于肯尼迪航天中心 39A 发射台，东部夏令时间 11 时 38 分 19 秒，记录署名 NASA；此版本经维基共享资源用户 jjron 修正倾斜，公有领域。
+  
+  STS-120 运送的是「 harmony」节点舱与乘组，任务本身是空间站补给的常规一环——但发射影像从来不因常规而减淡：尾焰、烟、离台，每次都是同一套视觉语言。这帧影像的「修正倾斜」版本说明：连发射照片也会被社区整理——机构拍原始，志愿者修观感，两套劳动并存。
+  
+  看这帧影像先找发射台的烟 cloud 与机身的角度：修正倾斜后，画面稳了——但稳的是构图，不是推力。
 ---
 
 ![STS120LaunchHiRes-edit1](https://21century.chenhua.net/photos/2000s/auto-b578d8b9-9c9e3337.jpg)
 
-2007，跨地域。NASA; edited by jjron (tilt corrected)；来源：维基共享资源，馆藏编号 File:STS120LaunchHiRes-edit1.jpg。这是一张航天影像。
+一帧 2007 年的航天影像：「发现号」航天飞机与 STS-120 七人乘组升空，前往国际空间站交会，源站著录写明发射于肯尼迪航天中心 39A 发射台，东部夏令时间 11 时 38 分 19 秒，记录署名 NASA；此版本经维基共享资源用户 jjron 修正倾斜，公有领域。
+
+STS-120 运送的是「 harmony」节点舱与乘组，任务本身是空间站补给的常规一环——但发射影像从来不因常规而减淡：尾焰、烟、离台，每次都是同一套视觉语言。这帧影像的「修正倾斜」版本说明：连发射照片也会被社区整理——机构拍原始，志愿者修观感，两套劳动并存。
+
+看这帧影像先找发射台的烟 cloud 与机身的角度：修正倾斜后，画面稳了——但稳的是构图，不是推力。

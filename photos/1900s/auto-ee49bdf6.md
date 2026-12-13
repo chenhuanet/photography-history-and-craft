@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1900s
 place: 中南美
 china: false
-creator: José María Cao (1862-1918)
+creator: José María Cao
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -70,8 +70,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a21df3a7d141648a8740fa1e7a90f357144f5f632d1aa5f58b717267b5cc7515
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1900 年的影像记录：题为「Bandera argentina」（阿根廷国旗）的照片，记录署名 José María Cao，来源维基共享资源，公有领域；源站著录注明：La Bandera Argentina 是发表在 Caras y Caretas 杂志上的一首短诗。
+  
+  Caras y Caretas 是阿根廷世纪之交最重要的通俗杂志之一，由何桑·冈萨雷斯（José González）等人创办，内容涵盖政治讽刺、文学与笑话；这张照片与杂志上那首题为《阿根廷国旗》的短诗相关，记录署名 Cao（José María Cao，1862–1918）可能是插图作者或照片的拍摄者。看这张记录先注意图像与文字的关系：一首诗与一张照片的并置，说明这张照片可能源自杂志的插图页。源站著录信息有限，正文按标题与署名展开，不虚构画面细节。
+  
+  1900 年的阿根廷正经历现代化与移民浪潮；Caras y Caretas 的插图与照片是城市公共文化的日常一部分。这张照片公有领域开放。
+  
+  看这张照片先找图像与诗的关系：画面是国旗、人群还是别的场景；再想杂志语境——一首国旗诗配一张照片，是爱国主题的图文合成品。
 ---
 
 ![Bandera argentina cao 1900](https://20century.chenhua.net/photos/1900s/auto-ee49bdf6-a21df3a7.jpg)
 
-1900，中南美。José María Cao (1862-1918)；来源：维基共享资源，馆藏编号 File:Bandera argentina cao 1900.jpg。这是一张摄影影像。
+一张 1900 年的影像记录：题为「Bandera argentina」（阿根廷国旗）的照片，记录署名 José María Cao，来源维基共享资源，公有领域；源站著录注明：La Bandera Argentina 是发表在 Caras y Caretas 杂志上的一首短诗。
+
+Caras y Caretas 是阿根廷世纪之交最重要的通俗杂志之一，由何桑·冈萨雷斯（José González）等人创办，内容涵盖政治讽刺、文学与笑话；这张照片与杂志上那首题为《阿根廷国旗》的短诗相关，记录署名 Cao（José María Cao，1862–1918）可能是插图作者或照片的拍摄者。看这张记录先注意图像与文字的关系：一首诗与一张照片的并置，说明这张照片可能源自杂志的插图页。源站著录信息有限，正文按标题与署名展开，不虚构画面细节。
+
+1900 年的阿根廷正经历现代化与移民浪潮；Caras y Caretas 的插图与照片是城市公共文化的日常一部分。这张照片公有领域开放。
+
+看这张照片先找图像与诗的关系：画面是国旗、人群还是别的场景；再想杂志语境——一首国旗诗配一张照片，是爱国主题的图文合成品。

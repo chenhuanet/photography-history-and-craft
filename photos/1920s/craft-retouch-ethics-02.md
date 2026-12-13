@@ -60,12 +60,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/1/16/Zelda_Fitzgerald_%281923_Portrait%29_Retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/16/Zelda_Fitzgerald_%281923_Portrait%29_Retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1923 年 5 月塞尔达·菲茨杰拉德肖像的修复版照片：由阿尔弗雷德·钱尼·约翰斯顿摄，记录来源维基共享资源，公有领域。画面呈现塞尔达的肖像：老照片修复版——修复者去除霉斑、折痕与化学变色，让图像恢复可读；塞尔达是「爵士时代」的标志性人物，她的肖像被修复与传播，本身就是图像生命的一部分。老照片修复是还原还是重写，边界由用途与告知决定：去除霉斑是还原，重塑面部是重写——同一项技术，意图不同就走向伦理的两端；关键不是技术上能不能，而是观众知不知道。修版与改画从古典时代就难分彼此：C2RMF 的修复版蒙娜丽莎、菲茨杰拉德肖像的修复版，都在问同一个问题——修复与篡改的边界在哪；伦理讨论古已有之，技术只是让边界更模糊。
+  
+  这张修复版先对照原图：修复者动了什么、留了什么——告知修复范围，是修复伦理的第一条。
 ---
 
 
 ![菲茨杰拉德肖像（修复版）](https://upload.wikimedia.org/wikipedia/commons/1/16/Zelda_Fitzgerald_%281923_Portrait%29_Retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 1923 年 5 月塞尔达·菲茨杰拉德肖像的修复版照片：由阿尔弗雷德·钱尼·约翰斯顿摄，记录来源维基共享资源，公有领域。画面呈现塞尔达的肖像：老照片修复版——修复者去除霉斑、折痕与化学变色，让图像恢复可读；塞尔达是「爵士时代」的标志性人物，她的肖像被修复与传播，本身就是图像生命的一部分。老照片修复是还原还是重写，边界由用途与告知决定：去除霉斑是还原，重塑面部是重写——同一项技术，意图不同就走向伦理的两端；关键不是技术上能不能，而是观众知不知道。修版与改画从古典时代就难分彼此：C2RMF 的修复版蒙娜丽莎、菲茨杰拉德肖像的修复版，都在问同一个问题——修复与篡改的边界在哪；伦理讨论古已有之，技术只是让边界更模糊。
 
-1923，北美。Alfred Cheney Johnston；来源：维基共享资源，馆藏编号 File:Zelda Fitzgerald (1923 Portrait) Retouched.jpg。1923 年塞尔达·菲茨杰拉德肖像的修复版：老照片修复是还原还是重写，边界由用途与告知决定。
-
-修版与改画从古典时代就难分彼此：C2RMF 的修复版蒙娜丽莎、菲茨杰拉德肖像的修复版，都在问同一个问题——修复与篡改的边界在哪。伦理讨论古已有之，技术只是让边界更模糊。
+这张修复版先对照原图：修复者动了什么、留了什么——告知修复范围，是修复伦理的第一条。

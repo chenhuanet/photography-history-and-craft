@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1940s
 place: 欧洲
 china: false
-creator: RAF official photographer
+creator: RAF
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -76,8 +76,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 367c6642368a13dcf40c04d2a9dbb6168a123d956326548fd620ed2aa30918f2
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1948 年的柏林空运纪实照片：英国皇家空军第 201 中队的 Short Sunderland GR Mark 5 水上飞机，泊在德国的哈弗尔河（Havel）上；源站著录写明，哈弗尔河与万湖（Wannsee）自 1948 年 7 月起被皇家空军海岸Command 的桑德兰水上飞机使用，直到 12 月中旬冬季冰封威胁使用才中止；照片里可见机组人员在机顶放松休息，背景是河面与树影。
+  
+  柏林空运期间，英国皇家空军以桑德兰水上飞机执行运输与巡逻任务，水上飞机无需跑道，河湖即可起降——哈弗尔河因此成为空运的辅助舞台。照片里机组在机顶闲坐的画面，与空运的紧张节奏形成反差：补给线上的日常，就是等待与坚持。
+  
+  看这张照片先找环境与飞机：桑德兰的船形机身泊在河上、机顶的人——一条河，也是柏林空运的第二跑道——没有跑道的水上飞机，靠河面起降。
 ---
 
 ![Sunderland 201 Sqn on Havel during Ber](https://20century.chenhua.net/photos/1940s/auto-74b9ddf4-367c6642.jpg)
 
-1948，欧洲。RAF official photographer；来源：维基共享资源，馆藏编号 File:Sunderland 201 Sqn on Havel during Berlin Airlift 1948.jpg。这是一张摄影影像。
+一张 1948 年的柏林空运纪实照片：英国皇家空军第 201 中队的 Short Sunderland GR Mark 5 水上飞机，泊在德国的哈弗尔河（Havel）上；源站著录写明，哈弗尔河与万湖（Wannsee）自 1948 年 7 月起被皇家空军海岸Command 的桑德兰水上飞机使用，直到 12 月中旬冬季冰封威胁使用才中止；照片里可见机组人员在机顶放松休息，背景是河面与树影。
+
+柏林空运期间，英国皇家空军以桑德兰水上飞机执行运输与巡逻任务，水上飞机无需跑道，河湖即可起降——哈弗尔河因此成为空运的辅助舞台。照片里机组在机顶闲坐的画面，与空运的紧张节奏形成反差：补给线上的日常，就是等待与坚持。
+
+看这张照片先找环境与飞机：桑德兰的船形机身泊在河上、机顶的人——一条河，也是柏林空运的第二跑道——没有跑道的水上飞机，靠河面起降。

@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 北美
 china: false
-creator: Title Insurance and Trust and C.C. Pierce Photography Collection 1860-1960
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +77,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 7a46ff6732e9a0674486e845b02edb2fd9d41646d155244e02ab75af8098e3a9
 image_processing: long-edge-1600-q82
+note: |-
+  一帧约 1900 年的纪实照片：一页表格的影像——加利福尼亚早期牧场及其注册的牲畜品牌符号。记录出自 Title Insurance and Trust 与 C.C. Pierce 摄影合集（1860–1960），来源维基共享资源，公有领域。
+  
+  源站著录列出了表中的部分条目：Juan Avila 的 El Niguel 牧场（1833 年）、Maria Ygnacio Verdugo 的 Los Verdugos（1836 年）、John Roland 的 La Puente（1852 年）、José Sepúlveda 的 San Joaquin（1839 年）等——牧场名、业主与注册年份按行排列，每一行对应一个品牌符号（brand facsimile）。品牌是牧场时代的身份识别：牲畜混群后，烙印归属即产权。
+  
+  19 世纪中后期，加州牧场主以品牌符号登记牲畜，这套表格到 20 世纪初仍在被记录与整理；对产权保险机构而言，品牌档案就是产权档案的一部分。这帧照片的价值在于把一套文字档案转成了图像。
+  
+  看这张照片先找品牌符号那一列：每个牧场的标记各不相同——那是写在纸上的牲畜产权；再看年份列：1833、1836、1852——牧场时代的年代刻度。
 ---
 
 ![Brands of the California ranches, ca.1](https://20century.chenhua.net/photos/1900s/auto-cff9bb90-7a46ff67.jpg)
 
-1900，北美。Title Insurance and Trust and C.C. Pierce Photography Collection 1860-1960；来源：维基共享资源，馆藏编号 File:Brands of the California ranches, ca.1840-1900.jpg。这是一张摄影影像。
+一帧约 1900 年的纪实照片：一页表格的影像——加利福尼亚早期牧场及其注册的牲畜品牌符号。记录出自 Title Insurance and Trust 与 C.C. Pierce 摄影合集（1860–1960），来源维基共享资源，公有领域。
+
+源站著录列出了表中的部分条目：Juan Avila 的 El Niguel 牧场（1833 年）、Maria Ygnacio Verdugo 的 Los Verdugos（1836 年）、John Roland 的 La Puente（1852 年）、José Sepúlveda 的 San Joaquin（1839 年）等——牧场名、业主与注册年份按行排列，每一行对应一个品牌符号（brand facsimile）。品牌是牧场时代的身份识别：牲畜混群后，烙印归属即产权。
+
+19 世纪中后期，加州牧场主以品牌符号登记牲畜，这套表格到 20 世纪初仍在被记录与整理；对产权保险机构而言，品牌档案就是产权档案的一部分。这帧照片的价值在于把一套文字档案转成了图像。
+
+看这张照片先找品牌符号那一列：每个牧场的标记各不相同——那是写在纸上的牲畜产权；再看年份列：1833、1836、1852——牧场时代的年代刻度。

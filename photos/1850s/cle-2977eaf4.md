@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 跨地域
 china: false
-creator: Roger Fenton (British, 1819–1869)
+creator: Roger Fenton
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 919c54353c16c8561df6dc6723183f7c5f835a922a9a5b7f022614ef5f5d192a
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1855 年的照片，源站题名「Lord Burghersh, Earl of Westmorland」——威斯特摩兰伯爵伯什勋爵的肖像。记录署名 Roger Fenton（英国，1819–1869），他是克里米亚战争官方摄影师、英国摄影界的先驱，现藏克利夫兰艺术博物馆（编号 2021.205），CC0 开放。
+  
+  Fenton 在 1855 年赴克里米亚拍摄战争纪实，是摄影史上最著名的战地报道之一；但他在英国本土也拍大量贵族与文人肖像，这张勋爵肖像正属其「沙龙期」作品。1850 年代英国肖像摄影多为湿版与蛋白印相，贵族肖像的仪式感极强：正装、侧坐、深色背景。照片为纪实照片类别，具体印相工艺源站未著录。
+  
+  看这张照片先找服饰与姿态的等级符号：一位伯爵的肖像在 1855 年要「摆」出身份——照片里的勋爵不是个人，而是一个头衔的载体；Fenton 后来拍战争，正是把镜头从沙龙转向战场的过程。
 ---
 
 ![Lord Burghersh, Earl of Westmorland](https://19century.chenhua.net/photos/1850s/cle-2977eaf4-919c5435.jpg)
 
-1855，跨地域。Roger Fenton (British, 1819–1869)；来源：克利夫兰艺术博物馆，馆藏编号 2021.205。这是一张摄影影像。
+一张 1855 年的照片，源站题名「Lord Burghersh, Earl of Westmorland」——威斯特摩兰伯爵伯什勋爵的肖像。记录署名 Roger Fenton（英国，1819–1869），他是克里米亚战争官方摄影师、英国摄影界的先驱，现藏克利夫兰艺术博物馆（编号 2021.205），CC0 开放。
+
+Fenton 在 1855 年赴克里米亚拍摄战争纪实，是摄影史上最著名的战地报道之一；但他在英国本土也拍大量贵族与文人肖像，这张勋爵肖像正属其「沙龙期」作品。1850 年代英国肖像摄影多为湿版与蛋白印相，贵族肖像的仪式感极强：正装、侧坐、深色背景。照片为纪实照片类别，具体印相工艺源站未著录。
+
+看这张照片先找服饰与姿态的等级符号：一位伯爵的肖像在 1855 年要「摆」出身份——照片里的勋爵不是个人，而是一个头衔的载体；Fenton 后来拍战争，正是把镜头从沙龙转向战场的过程。

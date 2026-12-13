@@ -77,8 +77,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0f58b273526bd2007369d6d1ec37b454596fda23a9f5d2f6077cd0416327a846
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的黑白纪实照片：加拿大安大略州 Wroxeter 的旧桥（Old Bridge）与燕麦粉厂（Oat Meal Mill），作者不详，出自地方 Facebook 页面「All Things Howick - Wroxeter, Gorrie, Fordwich & More」的转引，公有领域。源站著录写明：旧桥为钢／铁结构，在 1929 年洪水中被毁。
+  
+  Wroxeter 是加拿大安大略省休伦郡的小镇，旧桥与面粉厂是小镇的核心地标：铁桥跨越河面，燕麦粉厂沿河而建——世纪之交的安大略乡村，磨坊与桥是聚落的骨架，磨坊靠河运与铁路供给小麦，桥则把两岸的农场连成市场。1929 年洪水毁桥的记录说明这座桥的寿命止于一场洪水，这张照片因此成为小镇基础设施史与洪水记忆的一帧证物。照片经维基共享资源开放，公有领域。
+  
+  看这张照片先找桥与磨坊的位置关系：一座乡村磨坊的生命线，就是河上的那座桥——水路与陆路在这里交汇。
 ---
 
 ![Photograph of the Old Bridge & Oat Mea](https://20century.chenhua.net/photos/1900s/auto-6b2fdf14-0f58b273.jpg)
 
-1900，北美。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:Photograph of the Old Bridge & Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's.jpg。这是一张摄影影像。
+一张约 1900 年的黑白纪实照片：加拿大安大略州 Wroxeter 的旧桥（Old Bridge）与燕麦粉厂（Oat Meal Mill），作者不详，出自地方 Facebook 页面「All Things Howick - Wroxeter, Gorrie, Fordwich & More」的转引，公有领域。源站著录写明：旧桥为钢／铁结构，在 1929 年洪水中被毁。
+
+Wroxeter 是加拿大安大略省休伦郡的小镇，旧桥与面粉厂是小镇的核心地标：铁桥跨越河面，燕麦粉厂沿河而建——世纪之交的安大略乡村，磨坊与桥是聚落的骨架，磨坊靠河运与铁路供给小麦，桥则把两岸的农场连成市场。1929 年洪水毁桥的记录说明这座桥的寿命止于一场洪水，这张照片因此成为小镇基础设施史与洪水记忆的一帧证物。照片经维基共享资源开放，公有领域。
+
+看这张照片先找桥与磨坊的位置关系：一座乡村磨坊的生命线，就是河上的那座桥——水路与陆路在这里交汇。

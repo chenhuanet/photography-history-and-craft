@@ -18,8 +18,7 @@ medium: 航天影像
 period: 2020s
 place: 太空
 china: false
-creator: NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Michael McClare,
-  Advocates in Manpower Management, Inc./
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -79,8 +78,18 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 9c796849e90c1e3956c9814fed80d1bac3edc009848af9cbb039a2855e669220
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 2022 年 6 月的影像：科学家在空间望远镜科学研究所首次看到韦布首批影像的现场记录（B-roll），源站著录写明日期 2022 年 6 月 4 日，上传日期 7 月 19 日，记录署名 NASA 科学可视化工作室等团队，公有领域。
+  
+  「第一次看到」的现场记录是科学传播的隐藏环节：正式发布会之前，科学家先私下看到影像——他们的表情、反应与议论，是「科学共同体」的第一手情绪。B-roll（备用镜头）的存在说明这些画面本不为发布设计，却被存档为「历史素材」：科学的震撼，先发生在屏幕前的小房间里。
+  
+  看这帧影像先找「第一眼」的表情：图像还没被解说污染之前，反应最诚实。
 ---
 
 ![The James Webb Space Telescope First I](https://21century.chenhua.net/photos/2020s/auto-3c4adb33-9c796849.png)
 
-2022，太空。NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Michael McClare, Advocates in Manpower Management, Inc./；来源：维基共享资源，馆藏编号 File:The James Webb Space Telescope First Image Review Meetings B-Roll (SVS14182 - Webb First Images Review 6 4 2022 SS).png。这是一张航天影像。
+一帧 2022 年 6 月的影像：科学家在空间望远镜科学研究所首次看到韦布首批影像的现场记录（B-roll），源站著录写明日期 2022 年 6 月 4 日，上传日期 7 月 19 日，记录署名 NASA 科学可视化工作室等团队，公有领域。
+
+「第一次看到」的现场记录是科学传播的隐藏环节：正式发布会之前，科学家先私下看到影像——他们的表情、反应与议论，是「科学共同体」的第一手情绪。B-roll（备用镜头）的存在说明这些画面本不为发布设计，却被存档为「历史素材」：科学的震撼，先发生在屏幕前的小房间里。
+
+看这帧影像先找「第一眼」的表情：图像还没被解说污染之前，反应最诚实。

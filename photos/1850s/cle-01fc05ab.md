@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 跨地域
 china: false
-creator: Frank Chauvassaignes (French)
+creator: Frank Chauvassaignes
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 4fa69c0387fc039566693a45b981d4b2de0457ce7062c8e2686408db6278d831
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1856 年的照片，源站题名「Landscape with Seated Figure on Stream Bank」——溪流岸边坐着一个人的风景。记录署名 Frank Chauvassaignes（法国），现藏克利夫兰艺术博物馆（编号 1999.51），CC0 开放。
+  
+  1850 年代的风景照里，「风景中的人」是常见配方：风景是主，人物是尺度与点缀——坐在溪边的人让画面有了参照，也让「自然」显得可以亲近。法国摄影师在 1850 年代正处在从银版转向火棉胶湿版与蛋白印相的阶段，风景题材是画意摄影的试验场：构图、光线、季节，都在练习。照片为纪实照片类别，具体印相工艺源站未著录。
+  
+  看这张照片先看坐姿与水流的关系：人是被安排进风景的，而不是风景的中心——这种「人小景大」的布局，正是 19 世纪风景摄影向绘画学习的地方——溪流与坐影相映，风景照从此有了「人在自然中」的叙事。看这种照片，看的其实是摄影师的眼光；没有标题的约束，照片才最接近「为看而拍」的本意——一张风景里的闲坐者，让「自然」有了可以对照的比例尺。
 ---
 
 ![Landscape with Seated Figure on Stream Bank](https://19century.chenhua.net/photos/1850s/cle-01fc05ab-4fa69c03.jpg)
 
-c. 1856，跨地域。Frank Chauvassaignes (French)；来源：克利夫兰艺术博物馆，馆藏编号 1999.51。这是一张摄影影像。
+一张约 1856 年的照片，源站题名「Landscape with Seated Figure on Stream Bank」——溪流岸边坐着一个人的风景。记录署名 Frank Chauvassaignes（法国），现藏克利夫兰艺术博物馆（编号 1999.51），CC0 开放。
+
+1850 年代的风景照里，「风景中的人」是常见配方：风景是主，人物是尺度与点缀——坐在溪边的人让画面有了参照，也让「自然」显得可以亲近。法国摄影师在 1850 年代正处在从银版转向火棉胶湿版与蛋白印相的阶段，风景题材是画意摄影的试验场：构图、光线、季节，都在练习。照片为纪实照片类别，具体印相工艺源站未著录。
+
+看这张照片先看坐姿与水流的关系：人是被安排进风景的，而不是风景的中心——这种「人小景大」的布局，正是 19 世纪风景摄影向绘画学习的地方——溪流与坐影相映，风景照从此有了「人在自然中」的叙事。看这种照片，看的其实是摄影师的眼光；没有标题的约束，照片才最接近「为看而拍」的本意——一张风景里的闲坐者，让「自然」有了可以对照的比例尺。

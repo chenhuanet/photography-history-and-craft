@@ -18,7 +18,7 @@ medium: 航天影像
 period: 1980s
 place: 太空
 china: false
-creator: NASA Armstrong Flight Research Center / NASA
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -80,8 +80,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 7c77168babc222af9e83272001da83632ee1cf43525abf3726ec9b920b4a6270
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 1981 年的航天影像：「哥伦比亚号」完成任务首次轨道飞行后降落在爱德华兹空军基地罗杰斯干湖床，编号 ECN-14697，源站著录记日期为 1981 年 4 月 14 日，记录署名 NASA Armstrong 飞行研究中心，公有领域。源站著录写明：技术人员随后把航天飞机拖回德莱登飞行研究中心做飞行后处理与下次任务准备。
+  
+  STS-1 的着陆不在跑道而在干湖床：航天飞机早期测试以降落在 desert 湖床为准，无动力滑翔的着陆品质由拖车与地面团队逐项检查。这帧影像拍的是「第一次」落地的姿态——机腹着地、起落架展开，人类第一架航天飞机完成了它的第一次返回。
+  
+  看这帧影像先看湖床的荒凉与机身的完整：第一次降落，地面比天上还空。
 ---
 
 ![The Space Shuttle Columbia on Rogers D](https://20century.chenhua.net/photos/1980s/auto-1aa9ce00-7c77168b.jpg)
 
-1981，太空。NASA Armstrong Flight Research Center / NASA；来源：维基共享资源，馆藏编号 File:The Space Shuttle Columbia on Rogers Dry lakebed at Edwards AFB after landing to complete its first orbital mission on April 14, 1981 (ECN-14697).jpg。这是一张航天影像。
+一帧 1981 年的航天影像：「哥伦比亚号」完成任务首次轨道飞行后降落在爱德华兹空军基地罗杰斯干湖床，编号 ECN-14697，源站著录记日期为 1981 年 4 月 14 日，记录署名 NASA Armstrong 飞行研究中心，公有领域。源站著录写明：技术人员随后把航天飞机拖回德莱登飞行研究中心做飞行后处理与下次任务准备。
+
+STS-1 的着陆不在跑道而在干湖床：航天飞机早期测试以降落在 desert 湖床为准，无动力滑翔的着陆品质由拖车与地面团队逐项检查。这帧影像拍的是「第一次」落地的姿态——机腹着地、起落架展开，人类第一架航天飞机完成了它的第一次返回。
+
+看这帧影像先看湖床的荒凉与机身的完整：第一次降落，地面比天上还空。

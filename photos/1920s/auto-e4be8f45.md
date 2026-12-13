@@ -77,8 +77,22 @@ image_original_sha256: cd8efd912ed3c452023ff054e2511c6fba05b735b15adec95095d2181
 image_processing: long-edge-1600-q82
 title_original: Children on stairway portrait, Toledo,
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1920 年的合影照片：美国俄亥俄州托莱多的儿童在楼梯上的群像，源站以「Children on stairway portrait」著录，关键词含「服装」「楼梯」「群像」，并注明时段为 1900–1920 年代。影像经数字公共图书馆（DPLA）目录流通，记录未详署名，经维基共享资源开放，公有领域。
+  
+  画面以楼梯为构图骨架：孩子们在高度差上各就各位，服装与姿态整齐；楼梯是群像摄影的常用道具，因为高度差让每个孩子都有脸，排列因此自然成立。
+  
+  世纪二十十年代美国中小城市的儿童合影多由影室或学校拍摄，楼梯是常用的构图道具；DPLA 把各地数字馆藏汇聚检索，这类照片正是地方影像的常规细胞——没有事件，只有日常的组织术。
+  
+  看这张照片先数孩子与台阶——群像的秩序，藏在谁高谁低的位置安排里；服装的整齐与姿态的统一，是那个年代儿童摄影的标准语言。
 ---
 
 ![Children on stairway portrait, Toledo, Ohio (approximately 1920) - DPLA - 046d2889890dcec74d5e811ba59ee305](https://20century.chenhua.net/photos/1920s/auto-e4be8f45-cd8efd91.jpg)
 
-1920，北美。File URL IIIF manifest Catalog record；来源：维基共享资源，馆藏编号 File:Children on stairway portrait, Toledo, Ohio (approximately 1920) - DPLA - 046d2889890dcec74d5e811ba59ee305.jpg。这是一张摄影影像。
+一张约 1920 年的合影照片：美国俄亥俄州托莱多的儿童在楼梯上的群像，源站以「Children on stairway portrait」著录，关键词含「服装」「楼梯」「群像」，并注明时段为 1900–1920 年代。影像经数字公共图书馆（DPLA）目录流通，记录未详署名，经维基共享资源开放，公有领域。
+
+画面以楼梯为构图骨架：孩子们在高度差上各就各位，服装与姿态整齐；楼梯是群像摄影的常用道具，因为高度差让每个孩子都有脸，排列因此自然成立。
+
+世纪二十十年代美国中小城市的儿童合影多由影室或学校拍摄，楼梯是常用的构图道具；DPLA 把各地数字馆藏汇聚检索，这类照片正是地方影像的常规细胞——没有事件，只有日常的组织术。
+
+看这张照片先数孩子与台阶——群像的秩序，藏在谁高谁低的位置安排里；服装的整齐与姿态的统一，是那个年代儿童摄影的标准语言。

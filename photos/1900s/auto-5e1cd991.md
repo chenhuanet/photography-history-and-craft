@@ -77,8 +77,18 @@ image_original_sha256: d41d8434f735693e0f8aee68bd91bdfd6bb666f1ce87cf2c52d7e4739
 image_processing: long-edge-1600-q82
 title_original: 'Northampton General Hospital, Grafton '
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1900 至 1910 年的黑白纪实照片：北安普敦综合医院（Northampton General Hospital）的 Grafton 病房男外科病房，出自美国国家医学图书馆医学史影像集（IHM），收藏者 Michael Zwerdling，出版地英国，出版者不详，来源声明为「无已知复制限制」。
+  
+  世纪之交的英国综合医院病房记录，属于医学社会史的一手材料：病房按性别与科室分区（这张即「男外科」），病床、护理站与窗户构成病房的标准配置；护士与病患的形象出现在画面中，病房的秩序即医疗秩序的可视化。IHM 收藏把这类照片归入「医院建筑、护士、病房」类目，是医学史研究的常用档案——病房摄影在 19 世纪末随医院建筑改革而流行，记录的是「科学医学」的空间证据。照片经维基共享资源开放。
+  
+  看这张照片先找病床的间距与窗户：世纪之交病房的排列不是审美，是通风与照明的卫生观念——那年代的医学写在空间里。
 ---
 
 ![Northampton General Hospital, Grafton Ward, Men's Surgical](https://20century.chenhua.net/photos/1900s/auto-5e1cd991-d41d8434.jpg)
 
-1905，跨地域。National Library of Medicine；来源：维基共享资源，馆藏编号 File:Northampton General Hospital, Grafton Ward, Men's Surgical.jpg。这是一张摄影影像。
+一张约 1900 至 1910 年的黑白纪实照片：北安普敦综合医院（Northampton General Hospital）的 Grafton 病房男外科病房，出自美国国家医学图书馆医学史影像集（IHM），收藏者 Michael Zwerdling，出版地英国，出版者不详，来源声明为「无已知复制限制」。
+
+世纪之交的英国综合医院病房记录，属于医学社会史的一手材料：病房按性别与科室分区（这张即「男外科」），病床、护理站与窗户构成病房的标准配置；护士与病患的形象出现在画面中，病房的秩序即医疗秩序的可视化。IHM 收藏把这类照片归入「医院建筑、护士、病房」类目，是医学史研究的常用档案——病房摄影在 19 世纪末随医院建筑改革而流行，记录的是「科学医学」的空间证据。照片经维基共享资源开放。
+
+看这张照片先找病床的间距与窗户：世纪之交病房的排列不是审美，是通风与照明的卫生观念——那年代的医学写在空间里。

@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1970s
 place: 太空
 china: false
-creator: NASA/JPL
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 75fbeff7de702a0aa0e5e7e7a4c5d1f51c37aa7cccf2bd841e33d586785b81e1
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1977 年的纪实照片：旅行者号金唱片的层压粘合工序，源站著录把日期记为 1977 年 8 月 31 日，出处为喷气推进实验室（JPL）的金唱片制作档案，NASA 作品，公有领域。
+  
+  金唱片是随旅行者号飞离太阳系的「人类名片」：一张镀金铜质唱片，收录问候语、音乐与各地球文化的图像，附载保护封套与播放说明。层压粘合是把唱片与保护结构压合在一起的关键工序——名片要跨越万年尺度，工艺上先要经得起发射与深空的考验。这类工厂档案照片记录的是「信物」如何被制造出来。
+  
+  看这张照片先看工序里的双手与设备：人类最远的信物，起点是一间车间里的一次粘合。
 ---
 
 ![Voyager-golden-record-lamination-bondi](https://20century.chenhua.net/photos/1970s/auto-6cf249e6-75fbeff7.jpg)
 
-1977，太空。NASA/JPL；来源：维基共享资源，馆藏编号 File:Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o.jpg。这是一张摄影影像。
+一张 1977 年的纪实照片：旅行者号金唱片的层压粘合工序，源站著录把日期记为 1977 年 8 月 31 日，出处为喷气推进实验室（JPL）的金唱片制作档案，NASA 作品，公有领域。
+
+金唱片是随旅行者号飞离太阳系的「人类名片」：一张镀金铜质唱片，收录问候语、音乐与各地球文化的图像，附载保护封套与播放说明。层压粘合是把唱片与保护结构压合在一起的关键工序——名片要跨越万年尺度，工艺上先要经得起发射与深空的考验。这类工厂档案照片记录的是「信物」如何被制造出来。
+
+看这张照片先看工序里的双手与设备：人类最远的信物，起点是一间车间里的一次粘合。

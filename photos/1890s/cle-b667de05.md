@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1890s
 place: 跨地域
 china: false
-creator: Photoglob Co. (Zurich, active c. 1890–1910)
+creator: Photoglob Co
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -65,8 +65,18 @@ image_repo: 19century
 image_original_sha256: 051b16067a5c3270c8664638bf1be963f60e103e93bbfe88b4c70f6c6aa7f29b
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
+note: |-
+  一张约 1890 年的照片：「Darjeeling. Kinchinjunga and the Snows from Beechwood Park」——大吉岭，从山毛榉园望干城章嘉雪山。记录出自苏黎世 Photoglob 公司，藏克利夫兰艺术博物馆，编号 2018.217，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+  
+  大吉岭是英属印度时期的山地度假区，英国官员与商旅夏季由此上山避暑；从大吉岭山脊望去的干城章嘉峰（Kinchinjunga，世界第三高峰）是喜马拉雅最经典的远景之一。Photoglob 把这类山景做成光刻彩色画片，进入欧美家庭的「世界名胜」收藏——山景照片的生产，与殖民时代的度假文化同步：山是被「消费」的风景，也是被记录的档案。
+  
+  看这张照片先注意雪线的位置与山脊的层次：Photoglob 的工艺里，空气的远近靠色调的深浅交代——远景的雪山因此有了温度；这张图的价值，是让喜马拉雅在客厅里可见。
 ---
 
 ![Darjeeling. Kinchinjunga and the Snows from Beechwood Park](https://19century.chenhua.net/photos/1890s/cle-b667de05-051b1606.jpg)
 
-1890，跨地域。Photoglob Co. (Zurich, active c. 1890–1910)；来源：克利夫兰艺术博物馆，馆藏编号 2018.217。这是一张摄影影像。
+一张约 1890 年的照片：「Darjeeling. Kinchinjunga and the Snows from Beechwood Park」——大吉岭，从山毛榉园望干城章嘉雪山。记录出自苏黎世 Photoglob 公司，藏克利夫兰艺术博物馆，编号 2018.217，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+
+大吉岭是英属印度时期的山地度假区，英国官员与商旅夏季由此上山避暑；从大吉岭山脊望去的干城章嘉峰（Kinchinjunga，世界第三高峰）是喜马拉雅最经典的远景之一。Photoglob 把这类山景做成光刻彩色画片，进入欧美家庭的「世界名胜」收藏——山景照片的生产，与殖民时代的度假文化同步：山是被「消费」的风景，也是被记录的档案。
+
+看这张照片先注意雪线的位置与山脊的层次：Photoglob 的工艺里，空气的远近靠色调的深浅交代——远景的雪山因此有了温度；这张图的价值，是让喜马拉雅在客厅里可见。

@@ -82,8 +82,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: ec3890aebf67ff5ffbd5f5061449ca749db3c06e514d4c08f53610f18bf3a9cb
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1917 至 1918 年的纪实照片：美国红十字会在意大利的救护车司机群体，摄于米兰主教座堂前。记录未署作者，摄影方为 Kadel & Herbert 图片社，藏美国国家档案馆（编号 NARA 20806854），公有领域；源站著录：司机们出发前往前线合影。
+  
+  一战期间，美国红十字会组织大批志愿者与车辆赴意支援伤员转运；这批照片记录了司机群体在米兰主教座堂前的集体时刻——与救护车队列照片不同，这张是人物群像，记录的是『人』而非『机器』：数百名美国司机在意大利战线上的志愿网络，由一张合影开始被记住。
+  
+  来源为美国国家档案馆藏品，公有领域。看这张照片先注意群像的排布与表情：正式合影的队形说明这是出发前的仪式性留影——照片里的每个人都知道自己即将去哪里，这种自觉让合影有了史诗感；注意车辆与座堂的相对位置，那是城市与战场的分界。
 ---
 
 ![American Red Cross - Groups - American](https://20century.chenhua.net/photos/1910s/auto-ea7d2fe8-ec3890ae.jpg)
 
-1917，北美。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:American Red Cross - Groups - American Red Cross Drivers in Italy. American had hundreds of Red Cross ambulance drivers in Italy helping the Italian Red Cross in handling her wounded. Early in 1918. This photogra(...) - NARA - 20806854.jpg。这是一张摄影影像。
+一张约 1917 至 1918 年的纪实照片：美国红十字会在意大利的救护车司机群体，摄于米兰主教座堂前。记录未署作者，摄影方为 Kadel & Herbert 图片社，藏美国国家档案馆（编号 NARA 20806854），公有领域；源站著录：司机们出发前往前线合影。
+
+一战期间，美国红十字会组织大批志愿者与车辆赴意支援伤员转运；这批照片记录了司机群体在米兰主教座堂前的集体时刻——与救护车队列照片不同，这张是人物群像，记录的是『人』而非『机器』：数百名美国司机在意大利战线上的志愿网络，由一张合影开始被记住。
+
+来源为美国国家档案馆藏品，公有领域。看这张照片先注意群像的排布与表情：正式合影的队形说明这是出发前的仪式性留影——照片里的每个人都知道自己即将去哪里，这种自觉让合影有了史诗感；注意车辆与座堂的相对位置，那是城市与战场的分界。

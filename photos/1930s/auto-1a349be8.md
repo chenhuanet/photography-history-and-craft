@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1930s
 place: 跨地域
 china: false
-creator: Item is held by John Oxley Library, State Library of Queensland.
+creator: State Library of Queensland
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -76,8 +76,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 6234118cb26c5a140e89096dfbb9322b525f022f6ef6ceea455563e9d16c0ff1
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1930 年的凯恩斯纪实照片：凯恩斯铁路乐队（Cairns Railway Band）在凯恩斯及地区巡游节（Cairns and District Street March）的游行队伍中。影像藏于昆士兰州立图书馆 John Oxley Library（编号 StateLibQld 2 123771）。记录未详署名，经维基共享资源开放，公有领域。
+  
+  画面以乐队为主体：乐手、乐器与游行队列构成场景；铁路乐队是澳大利亚地方城镇的常见组织，乐队参与巡游是社区生活的固定节目。
+  
+  1930 年凯恩斯是昆士兰北部的区域中心，铁路乐队代表机构（铁路部门）参与市政庆典，体现公共机构与社区文化的结合；巡游节照片是地方社会史的常规档案，这类影像记录了小镇生活的节奏。
+  
+  看这张照片先找乐器与队列的位置——乐队的编制与游行序列，是社区组织力的可视化；一张照片里的乐队，是小镇的公共生活样板。
 ---
 
 ![StateLibQld 2 123771 Cairns Railway Ba](https://20century.chenhua.net/photos/1930s/auto-1a349be8-6234118c.jpg)
 
-1930，跨地域。Item is held by John Oxley Library, State Library of Queensland.；来源：维基共享资源，馆藏编号 File:StateLibQld 2 123771 Cairns Railway Band in a procession in Cairns and District Street March, 1930.jpg。这是一张摄影影像。
+一张 1930 年的凯恩斯纪实照片：凯恩斯铁路乐队（Cairns Railway Band）在凯恩斯及地区巡游节（Cairns and District Street March）的游行队伍中。影像藏于昆士兰州立图书馆 John Oxley Library（编号 StateLibQld 2 123771）。记录未详署名，经维基共享资源开放，公有领域。
+
+画面以乐队为主体：乐手、乐器与游行队列构成场景；铁路乐队是澳大利亚地方城镇的常见组织，乐队参与巡游是社区生活的固定节目。
+
+1930 年凯恩斯是昆士兰北部的区域中心，铁路乐队代表机构（铁路部门）参与市政庆典，体现公共机构与社区文化的结合；巡游节照片是地方社会史的常规档案，这类影像记录了小镇生活的节奏。
+
+看这张照片先找乐器与队列的位置——乐队的编制与游行序列，是社区组织力的可视化；一张照片里的乐队，是小镇的公共生活样板。

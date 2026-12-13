@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1900s
 place: 北美
 china: false
-creator: African American Photographs Assembled for 1900 Paris Exposition
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +77,14 @@ image_original_sha256: 5d885449e19dfd9fd0afa200b7d049c412af270f1c2117847bc3fff96
 image_processing: long-edge-1600-q82
 title_original: Fisk University, Nashville, Tenn., 190
 title_note: 按源站描述补全题名
+note: |-
+  一张 1900 年的纪实照片：田纳西州纳什维尔 Fisk 大学的图书馆内部。记录出自美国国会图书馆「为 1900 年巴黎博览会汇编的非裔美国人照片」，编号 LCCN2001705788，公有领域。
+  
+  源站著录交代了用途：这批照片「据报道作为 1900 年巴黎博览会美国 Negro exhibit 的一部分展出」——Fisk 大学是战后重建时期最重要的非裔美国人高等教育机构之一，图书馆影像是向国际观众展示非裔美国人教育成就的展品。看这张照片先找书架、阅览桌与读者的排布——图书馆空间是机构形象的浓缩；再想这批照片的展览语境，那是 1900 年跨文化展示政治的一部分。Fisk 大学由北方教会机构于内战结束后创建，其图书馆与印刷所在重建时期是非裔美国人教育成就的象征。这批照片被选入巴黎博览会展览，本身就是一份关于展示与被展示的历史文件。
 ---
 
 ![Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788](https://20century.chenhua.net/photos/1900s/auto-ad1dd333-5d885449.jpg)
 
-1900，北美。African American Photographs Assembled for 1900 Paris Exposition；来源：维基共享资源，馆藏编号 File:Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788.jpg。这是一张摄影影像。
+一张 1900 年的纪实照片：田纳西州纳什维尔 Fisk 大学的图书馆内部。记录出自美国国会图书馆「为 1900 年巴黎博览会汇编的非裔美国人照片」，编号 LCCN2001705788，公有领域。
+
+源站著录交代了用途：这批照片「据报道作为 1900 年巴黎博览会美国 Negro exhibit 的一部分展出」——Fisk 大学是战后重建时期最重要的非裔美国人高等教育机构之一，图书馆影像是向国际观众展示非裔美国人教育成就的展品。看这张照片先找书架、阅览桌与读者的排布——图书馆空间是机构形象的浓缩；再想这批照片的展览语境，那是 1900 年跨文化展示政治的一部分。Fisk 大学由北方教会机构于内战结束后创建，其图书馆与印刷所在重建时期是非裔美国人教育成就的象征。这批照片被选入巴黎博览会展览，本身就是一份关于展示与被展示的历史文件。

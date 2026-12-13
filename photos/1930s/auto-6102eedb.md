@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1930s
 place: Boulder Canyon, USA
 china: false
-creator: Unknown author Unknown author or not provided
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -72,8 +72,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 95e7b121074be26448f226a5f71a7aee80b3b31f5c23ea384799677769c25c6f
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1930 年代的施工纪实照片：胡佛水坝工地上的印第安劳工。影像出自美国国家档案馆（编号 NARA 298637）；源站说明：相关记录文档了 George LaVatta 作为组织现场代理（Organizational Field Agent）在 1930 年代的活动，包括各机构施工记录、印第安事务局重组文件以及印第安学校照片与报告。记录未详署名，经维基共享资源开放，公有领域。
+  
+  画面以劳工为主体：施工环境中的印第安工人构成场景；档案说明文字把照片归入行政记录体系——这些照片拍摄于水坝施工期，同时关联印第安事务局的档案。
+  
+  1930 年代胡佛水坝施工吸纳多元劳工，包括原住民工人；国家档案馆的这批照片因 LaVatta 档案而留存，记录了工程劳动力构成的一面——水坝照片通常聚焦机械，这张聚焦人。
+  
+  看这张照片先找劳工的工种与位置——施工中的族群构成；一张照片里的工人，是大型工程社会史的底层证据。
 ---
 
 ![Indian laborer at Boulder Dam during construction - NARA - 298637](https://20century.chenhua.net/photos/1930s/auto-6102eedb-95e7b121.jpg)
 
-1930s，Boulder Canyon, USA。Unknown author Unknown author or not provided；来源：维基共享资源，馆藏编号 File:Indian laborer at Boulder Dam during construction - NARA - 298637.jpg。
+一张 1930 年代的施工纪实照片：胡佛水坝工地上的印第安劳工。影像出自美国国家档案馆（编号 NARA 298637）；源站说明：相关记录文档了 George LaVatta 作为组织现场代理（Organizational Field Agent）在 1930 年代的活动，包括各机构施工记录、印第安事务局重组文件以及印第安学校照片与报告。记录未详署名，经维基共享资源开放，公有领域。
+
+画面以劳工为主体：施工环境中的印第安工人构成场景；档案说明文字把照片归入行政记录体系——这些照片拍摄于水坝施工期，同时关联印第安事务局的档案。
+
+1930 年代胡佛水坝施工吸纳多元劳工，包括原住民工人；国家档案馆的这批照片因 LaVatta 档案而留存，记录了工程劳动力构成的一面——水坝照片通常聚焦机械，这张聚焦人。
+
+看这张照片先找劳工的工种与位置——施工中的族群构成；一张照片里的工人，是大型工程社会史的底层证据。

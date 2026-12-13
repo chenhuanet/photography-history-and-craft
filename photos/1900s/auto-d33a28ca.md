@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 跨地域
 china: false
-creator: Société Industrielle de Photographie ou S.I.P., agence de photographe
+creator: Société Industrielle de Photographie
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Exposition_universelle_de_1900
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -78,8 +78,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: d4cb9b41008399906a72083c1baabcae013bf43e96b5cc85c589ec1c730f47e5
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1900 年的立体照片：巴黎万国博览会期间的园艺节场景。记录署名工业摄影社（Société Industrielle de Photographie，简称 S.I.P.），来源维基共享资源，CC0 开放；源站著录注明这是立体视图（vue stéréoscopique），银盐（gélatino-bromure）工艺印相，图上手写编号为「99. EXPON 1900」。
+  
+  立体照片是世纪之交最流行的观图形式：同一场景从略微不同的角度拍成两张并置的底片，经立体镜观看时在大脑中融合成有深度的影像。S.I.P. 是巴黎的老牌摄影机构，批量生产博览会、风景与场景的立体照片；这张编号 99 的园艺节场景，正是博览会影像商品的一部分。1900 年巴黎万国博览会吸引数千万参观者，园艺节是其中展示园林与花卉的环节。看这张照片先找两张影像的并置关系——立体照片的「深度」藏在双影里。
+  
+  CC0 开放意味着这张照片可自由下载、再利用与出版。
+  
+  看这张照片先对准双影：左右两幅略有差异的画面就是立体感的来源；再找手写编号 99——它把这张照片归回当年成组的博览会系列。
 ---
 
 ![Exposition universelle de 1900. La fêt](https://20century.chenhua.net/photos/1900s/auto-d33a28ca-d4cb9b41.jpg)
 
-1900，跨地域。Société Industrielle de Photographie ou S.I.P., agence de photographe；来源：维基共享资源，馆藏编号 File:Exposition universelle de 1900. La fête de l'horticulture, PH24639.jpg。这是一张摄影影像。
+一张 1900 年的立体照片：巴黎万国博览会期间的园艺节场景。记录署名工业摄影社（Société Industrielle de Photographie，简称 S.I.P.），来源维基共享资源，CC0 开放；源站著录注明这是立体视图（vue stéréoscopique），银盐（gélatino-bromure）工艺印相，图上手写编号为「99. EXPON 1900」。
+
+立体照片是世纪之交最流行的观图形式：同一场景从略微不同的角度拍成两张并置的底片，经立体镜观看时在大脑中融合成有深度的影像。S.I.P. 是巴黎的老牌摄影机构，批量生产博览会、风景与场景的立体照片；这张编号 99 的园艺节场景，正是博览会影像商品的一部分。1900 年巴黎万国博览会吸引数千万参观者，园艺节是其中展示园林与花卉的环节。看这张照片先找两张影像的并置关系——立体照片的「深度」藏在双影里。
+
+CC0 开放意味着这张照片可自由下载、再利用与出版。
+
+看这张照片先对准双影：左右两幅略有差异的画面就是立体感的来源；再找手写编号 99——它把这张照片归回当年成组的博览会系列。

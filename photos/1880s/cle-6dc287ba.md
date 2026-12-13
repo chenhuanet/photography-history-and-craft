@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 南亚
 china: false
-creator: Raja Deen Dayal (Indian, 1844–1905)
+creator: Raja Deen Dayal
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: d182afae215d0c8e8550f84abe3132607e7cd4c7db76f1958310860e09e7bf8a
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1887 年的纪实照片「Lord Dufferin and the Supreme Council of Government of India」：达夫林伯爵（Lord Dufferin）与印度政府最高评议会（Supreme Council of Government of India）的合影。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2016.266.3），CC0 开放。
+  
+  达夫林伯爵 1884 至 1888 年任印度副总督，这张合影记录的正是他任内与评议会成员的官方场合，与同年西姆拉随行影像构成同一政治脉络的档案。Deen Dayal 承接这类高层官方记录，说明其工作室已进入殖民权力的影像核心——能拍总督与评议会，本身就是一种资格认证。看这张照片先找位次：合影里的座位与站序是殖民地权力结构的直译——谁挨着副总督，谁就靠近决策中心；位次表比任何公文都更直观。位次表比任何公文都更直观——权力结构在合影里一目了然。能拍总督与评议会，本身就是摄影师工作室的资格认证。
 ---
 
 ![Lord Dufferin and the Supreme Council of Government of India](https://19century.chenhua.net/photos/1880s/cle-6dc287ba-d182afae.jpg)
 
-1887，南亚。Raja Deen Dayal (Indian, 1844–1905)；来源：克利夫兰艺术博物馆，馆藏编号 2016.266.3。这是一张摄影影像。
+一张 1887 年的纪实照片「Lord Dufferin and the Supreme Council of Government of India」：达夫林伯爵（Lord Dufferin）与印度政府最高评议会（Supreme Council of Government of India）的合影。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2016.266.3），CC0 开放。
+
+达夫林伯爵 1884 至 1888 年任印度副总督，这张合影记录的正是他任内与评议会成员的官方场合，与同年西姆拉随行影像构成同一政治脉络的档案。Deen Dayal 承接这类高层官方记录，说明其工作室已进入殖民权力的影像核心——能拍总督与评议会，本身就是一种资格认证。看这张照片先找位次：合影里的座位与站序是殖民地权力结构的直译——谁挨着副总督，谁就靠近决策中心；位次表比任何公文都更直观。位次表比任何公文都更直观——权力结构在合影里一目了然。能拍总督与评议会，本身就是摄影师工作室的资格认证。

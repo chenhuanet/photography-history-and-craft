@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1910s
 place: 欧洲
 china: false
-creator: American official photographer
+creator: American
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -76,8 +76,10 @@ image_processing: long-edge-1600-q82
 title_original: 'Armistice Day Celebrations, Paris, 11 '
 title_note: 按源站描述补全题名
 topic_note: 人工按题名/画面复核校正
+note: |-
+  一张 1918 年 11 月 11 日拍摄的纪实照片：巴黎文森城门附近，庆祝停战协定签署的场景，画面中有一名美国水兵、一名美国红十字会护士与两名英国士兵。作者为美国官方摄影者，来源为帝国战争博物馆收藏，经维基共享资源开放，公有领域。1918 年 11 月 11 日上午十一时，第一次世界大战的停战协定在法国贡比涅森林签署，各协约国城市随即爆发庆祝。这张照片记录的是巴黎近郊的庆祝时刻，属于当时新闻摄影的快速记录——摄影师带着干版相机赶到街头，把庆祝的瞬间拍下来。这类照片多为银盐印相，画面动感强、构图即兴。看这张照片先找四个人物的位置与互动关系——水兵、护士与士兵的站姿暗示着庆祝的自发状态；再看背景中的城门与街道，那是巴黎城市空间的日常场景被临时改造成庆祝现场。
 ---
 
 ![Armistice Day Celebrations, Paris, 11 November 1918 Q65857](https://20century.chenhua.net/photos/1910s/auto-19a586ae-63f4f83b.jpg)
 
-1918，欧洲。American official photographer；来源：维基共享资源，馆藏编号 File:Armistice Day Celebrations, Paris, 11 November 1918 Q65857.jpg。这是一张摄影影像。
+一张 1918 年 11 月 11 日拍摄的纪实照片：巴黎文森城门附近，庆祝停战协定签署的场景，画面中有一名美国水兵、一名美国红十字会护士与两名英国士兵。作者为美国官方摄影者，来源为帝国战争博物馆收藏，经维基共享资源开放，公有领域。1918 年 11 月 11 日上午十一时，第一次世界大战的停战协定在法国贡比涅森林签署，各协约国城市随即爆发庆祝。这张照片记录的是巴黎近郊的庆祝时刻，属于当时新闻摄影的快速记录——摄影师带着干版相机赶到街头，把庆祝的瞬间拍下来。这类照片多为银盐印相，画面动感强、构图即兴。看这张照片先找四个人物的位置与互动关系——水兵、护士与士兵的站姿暗示着庆祝的自发状态；再看背景中的城门与街道，那是巴黎城市空间的日常场景被临时改造成庆祝现场。

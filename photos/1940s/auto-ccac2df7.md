@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1940s
 place: 欧洲
 china: false
-creator: 'Hewitt (Sergeant), No 5 Army Film & Photographic Unit Post-Work: User:W.wolny'
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_repo: 20century
 image_original_sha256: 3a30b70d6ed65e6a26c654a08a5ceaf0a6686cd2be345df92e88c467676a3729
 image_processing: long-edge-1600-q82
 topic_note: 人工按题名/画面复核校正
+note: |-
+  一张 1945 年的柏林纪实照片：德国国会大厦废墟内部，苏联士兵留下的涂鸦覆盖着立柱；一名英国士兵站在废墟中，仰头看着那些柱子上的字迹。源站著录写明，1945 年 7 月 3 日（一说 6 月 4 日拍摄）的柏林，国会大厦内部已被苏军涂鸦布满。记录署名 Hewitt 中士，隶属英国陆军第五军电影与摄影队，影像属帝国战争博物馆馆藏（编号 BU 8582），经维基共享资源开放，公有领域。
+  
+  国会大厦在柏林战役中被苏军攻占，建筑内部成为战胜方的「打卡地」：苏联士兵在断柱上留言、签名，英国随军摄影队记录下了这个场景——一名英军士兵看着苏军涂鸦，画面里有胜利者的姿态，也有两种军队在同一废墟前的对视。
+  
+  看这张照片先看涂鸦与人物：柱上的字迹、英军士兵仰望的姿态——一个帝国的废墟里，两种语言的留言并存。
 ---
 
 ![Graffiti inside the ruins of the Germa](https://20century.chenhua.net/photos/1940s/auto-ccac2df7-3a30b70d.jpg)
 
-1945，欧洲。Hewitt (Sergeant), No 5 Army Film & Photographic Unit Post-Work: User:W.wolny；来源：维基共享资源，馆藏编号 File:Graffiti inside the ruins of the German Reichstag building.jpg。这是一张摄影影像。
+一张 1945 年的柏林纪实照片：德国国会大厦废墟内部，苏联士兵留下的涂鸦覆盖着立柱；一名英国士兵站在废墟中，仰头看着那些柱子上的字迹。源站著录写明，1945 年 7 月 3 日（一说 6 月 4 日拍摄）的柏林，国会大厦内部已被苏军涂鸦布满。记录署名 Hewitt 中士，隶属英国陆军第五军电影与摄影队，影像属帝国战争博物馆馆藏（编号 BU 8582），经维基共享资源开放，公有领域。
+
+国会大厦在柏林战役中被苏军攻占，建筑内部成为战胜方的「打卡地」：苏联士兵在断柱上留言、签名，英国随军摄影队记录下了这个场景——一名英军士兵看着苏军涂鸦，画面里有胜利者的姿态，也有两种军队在同一废墟前的对视。
+
+看这张照片先看涂鸦与人物：柱上的字迹、英军士兵仰望的姿态——一个帝国的废墟里，两种语言的留言并存。

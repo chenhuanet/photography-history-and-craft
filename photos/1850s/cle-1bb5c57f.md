@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 跨地域
 china: false
-creator: Charles Marville (French, 1813–1879)
+creator: Charles Marville
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 8e6cc5cf7da97dcd4c4bc9cb33051fe889c1d54874ef442dbc310d71fd30a3e0
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1858 年的照片，源站题名「View of the Small Grotto toward the Deer Pond, Bois de Boulogne」——布洛涅森林小岩洞朝向鹿池的景观。记录署名 Charles Marville（法国，1813–1879），现藏克利夫兰艺术博物馆（编号 1989.27），CC0 开放。
+  
+  布洛涅森林在巴黎西郊，1850 年代正被拿破仑三世与奥斯曼男爵改造为公共园林：人工岩洞、池塘、小径，是皇帝「让巴黎人拥有自然」的计划的一部分。Marville 的相机记录了这次改造的早期形态——「小岩洞」与「鹿池」是园林工程师的造景，照片则是城市史学家后来的档案。照片为纪实照片类别，具体印相工艺源站未著录。
+  
+  看这张照片先找岩洞与水面的人工痕迹：一座公园被拍成「风景」，而它本身是设计与施工的结果——Marville 拍的是自然的「人造版本」，这种题材在 1858 年还很新——公园是皇帝送给巴黎的礼物，照片是这份礼物的收据。看这张照片先找岩洞与水面的人工痕迹：一座公园被拍成「风景」，而它本身是设计与施工的结果——Marville 拍的是自然的「人造版本」，这种题材在 1858 年还很新——公园是皇帝送给巴黎的礼物，照片是这份礼物的收据。
 ---
 
 ![View of the Small Grotto toward the Deer Pond, Bois de Boulogne](https://19century.chenhua.net/photos/1850s/cle-1bb5c57f-8e6cc5cf.jpg)
 
-1858，跨地域。Charles Marville (French, 1813–1879)；来源：克利夫兰艺术博物馆，馆藏编号 1989.27。这是一张摄影影像。
+一张 1858 年的照片，源站题名「View of the Small Grotto toward the Deer Pond, Bois de Boulogne」——布洛涅森林小岩洞朝向鹿池的景观。记录署名 Charles Marville（法国，1813–1879），现藏克利夫兰艺术博物馆（编号 1989.27），CC0 开放。
+
+布洛涅森林在巴黎西郊，1850 年代正被拿破仑三世与奥斯曼男爵改造为公共园林：人工岩洞、池塘、小径，是皇帝「让巴黎人拥有自然」的计划的一部分。Marville 的相机记录了这次改造的早期形态——「小岩洞」与「鹿池」是园林工程师的造景，照片则是城市史学家后来的档案。照片为纪实照片类别，具体印相工艺源站未著录。
+
+看这张照片先找岩洞与水面的人工痕迹：一座公园被拍成「风景」，而它本身是设计与施工的结果——Marville 拍的是自然的「人造版本」，这种题材在 1858 年还很新——公园是皇帝送给巴黎的礼物，照片是这份礼物的收据。看这张照片先找岩洞与水面的人工痕迹：一座公园被拍成「风景」，而它本身是设计与施工的结果——Marville 拍的是自然的「人造版本」，这种题材在 1858 年还很新——公园是皇帝送给巴黎的礼物，照片是这份礼物的收据。

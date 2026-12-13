@@ -16,7 +16,7 @@ medium: 蛋白印相
 period: 1870s
 place: 南亚
 china: false
-creator: John Burke (Irish, 1845–1915)
+creator: John Burke
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: f92f1b7c8aa37a60c9ab7537551e94b6cc3f3631d0b0786cf7c0e4b85eefcf68
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1878–80 年间的蛋白印相照片：「The Kabul River, Jellalabad, Scene of the Disaster」——喀布尔河，杰洛拉巴德，灾难现场。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.ll，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+  
+  这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：杰洛拉巴德位于喀布尔河沿岸，「灾难现场」所指，是 1842 年第一次英阿战争中英军败退、经开伯尔山口撤离时在这一带遭遇的覆灭——题名把这个地点标记为军事记忆的伤疤，摄影者重访故地，拍下的是一条河如何成为「事件」的容器。这是测绘影像里少见的情感题旨：地形与历史的叠印。蛋白印相是当时照片复制的主流工艺，画面呈温润的银褐色调。
+  
+  看这张照片先看河：喀布尔河在画面里的宽度与流向——灾难叙事的看点是「景物不动、故事已散」：河岸的平静与题名的沉重形成的落差，就是这类影像最动人的部分。
 ---
 
 ![The Kabul River, Jellalabad, Scene of the Disaster](https://19century.chenhua.net/photos/1870s/cle-6edf9355-f92f1b7c.jpg)
 
-1878–80，南亚。John Burke (Irish, 1845–1915)；来源：克利夫兰艺术博物馆，馆藏编号 2024.6.ll。这是一张蛋白印相照片。
+一张 1878–80 年间的蛋白印相照片：「The Kabul River, Jellalabad, Scene of the Disaster」——喀布尔河，杰洛拉巴德，灾难现场。记录署名 John Burke（爱尔兰，1845–1915），来源克利夫兰艺术博物馆，馆藏编号 2024.6.ll，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+
+这批照片多为 1878–80 年间英属印度军队在西北 frontier 的行军记录：杰洛拉巴德位于喀布尔河沿岸，「灾难现场」所指，是 1842 年第一次英阿战争中英军败退、经开伯尔山口撤离时在这一带遭遇的覆灭——题名把这个地点标记为军事记忆的伤疤，摄影者重访故地，拍下的是一条河如何成为「事件」的容器。这是测绘影像里少见的情感题旨：地形与历史的叠印。蛋白印相是当时照片复制的主流工艺，画面呈温润的银褐色调。
+
+看这张照片先看河：喀布尔河在画面里的宽度与流向——灾难叙事的看点是「景物不动、故事已散」：河岸的平静与题名的沉重形成的落差，就是这类影像最动人的部分。

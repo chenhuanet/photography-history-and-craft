@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 跨地域
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -67,8 +67,22 @@ image_original_sha256: 26bbdd092948ba2df8b634b2d50aea3a33ad55014d7975195f369ab06
 image_processing: long-edge-1600-q82
 title_original: 'Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim '
 title_note: 去除题名尾随空格
+note: |-
+  一帧摄于 1866 年的印度建筑照片：《法特普尔西克里——谢赫·塞利姆陵墓中的两块大理石屏风》（Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.79，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是陵墓内部的两块大理石屏风：镂空石屏（jali）的纹样与透光构成印度建筑的精致工艺。谢赫·塞利姆陵位于法特普尔西克里，以大理石与屏风著称。就年代推断，这张多为蛋白印相。屏风特写让照片从建筑记录进入工艺研究的领域。
+  
+  1860 年代的西克里遗址群是莫卧儿工艺博物馆：石屏、穹顶与书法装饰被摄影师逐一记录，照片成为建筑细部的档案。CC0 许可下，这张照片可自由使用。
+  
+  看这张照片先找屏风的镂空纹样：几何与花卉的交织如何在光下显形；再看大理石的表面——特写照片的价值，在于让石材的纹理与雕工的深度可见。
 ---
 
 ![Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim](https://19century.chenhua.net/photos/1860s/cle-c0fafc86-26bbdd09.jpg)
 
-1866，跨地域。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.79。这是一张摄影影像。
+一帧摄于 1866 年的印度建筑照片：《法特普尔西克里——谢赫·塞利姆陵墓中的两块大理石屏风》（Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.79，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是陵墓内部的两块大理石屏风：镂空石屏（jali）的纹样与透光构成印度建筑的精致工艺。谢赫·塞利姆陵位于法特普尔西克里，以大理石与屏风著称。就年代推断，这张多为蛋白印相。屏风特写让照片从建筑记录进入工艺研究的领域。
+
+1860 年代的西克里遗址群是莫卧儿工艺博物馆：石屏、穹顶与书法装饰被摄影师逐一记录，照片成为建筑细部的档案。CC0 许可下，这张照片可自由使用。
+
+看这张照片先找屏风的镂空纹样：几何与花卉的交织如何在光下显形；再看大理石的表面——特写照片的价值，在于让石材的纹理与雕工的深度可见。

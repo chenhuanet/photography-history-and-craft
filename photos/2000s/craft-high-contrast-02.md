@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/War_Eagle_Bridge_in_silhouette.jpg/1920px-War_Eagle_Bridge_in_silhouette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a6/War_Eagle_Bridge_in_silhouette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2007 年 4 月 21 日由 Alejandro Forero Cuervo from Zurich 拍摄的 War Eagle 桥剪影照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现晨雾中的桥梁剪影——强逆光把人物与建筑压成纯黑轮廓，测光对亮部还是暗部，决定剪影还是细节：对亮部测光则暗部全黑（剪影），对暗部测光则亮部过曝（细节）；高反差场景的曝光决策从这里开始，没有「全要」的选项，只有「要什么」的取舍。剪影是极端的影调简化：去掉细节，只留形状；晨雾中的桥梁剪影同理——雾是天然柔光罩，黑白把层次让给轮廓；形状是剪影的全部语言。
+  
+  这张照片先找轮廓：桥的轮廓线是否完整——剪影全靠形状说话；再看雾的层次——晨雾的灰阶让剪影不至于死黑；最后想测光决策——同样的场景，测光点不同就是两种结果。剪影摄影的成败在轮廓的「可读性」：形状太复杂就成一团黑，太简单又失去信息——好剪影是形状的平衡。
 ---
 
 
 ![War Eagle 桥剪影](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/War_Eagle_Bridge_in_silhouette.jpg/1920px-War_Eagle_Bridge_in_silhouette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2007 年 4 月 21 日由 Alejandro Forero Cuervo from Zurich 拍摄的 War Eagle 桥剪影照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现晨雾中的桥梁剪影——强逆光把人物与建筑压成纯黑轮廓，测光对亮部还是暗部，决定剪影还是细节：对亮部测光则暗部全黑（剪影），对暗部测光则亮部过曝（细节）；高反差场景的曝光决策从这里开始，没有「全要」的选项，只有「要什么」的取舍。剪影是极端的影调简化：去掉细节，只留形状；晨雾中的桥梁剪影同理——雾是天然柔光罩，黑白把层次让给轮廓；形状是剪影的全部语言。
 
-2007，北美。Alejandro Forero Cuervo from Zurich, Switzerland；来源：维基共享资源，馆藏编号 File:War Eagle Bridge in silhouette.jpg。晨雾中的桥梁剪影：测光对亮部还是暗部，决定剪影还是细节，高反差场景的曝光决策从这里开始。
-
-强逆光把人物与建筑压成纯黑轮廓，剪影是极端的影调简化：去掉细节，只留形状。晨雾中的桥梁剪影同理——雾是天然柔光罩，黑白把层次让给轮廓。
+这张照片先找轮廓：桥的轮廓线是否完整——剪影全靠形状说话；再看雾的层次——晨雾的灰阶让剪影不至于死黑；最后想测光决策——同样的场景，测光点不同就是两种结果。剪影摄影的成败在轮廓的「可读性」：形状太复杂就成一团黑，太简单又失去信息——好剪影是形状的平衡。

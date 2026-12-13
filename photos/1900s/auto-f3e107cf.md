@@ -71,8 +71,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: ddcd2832b75647b763a57ae646cdc9a491f0f3d21e53efc7691b0b1fa4f077c1
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：斐济人饮酒（Fiji natives drinking）。记录署名 Bain News Service（贝因新闻社），来源维基共享资源，公有领域；源站著录注明这是一张玻璃底片，尺寸不超过 5×7 英寸，编号 LCCN2014703184。
+  
+  Bain News Service 是世纪之交向报刊供应新闻照片的公司，这张玻璃底片属于其发行的世界新闻影像；标题「Fiji natives drinking」呈现了殖民语境下的命名方式——把斐济人的饮酒场景作为一个猎奇题材记录发行。看这张照片先找画面里的人物与器物：容器、姿势与场景；再想出版视角：这类照片的标题往往带有殖民时代的偏见，观看时需要意识到命名背后的位置。
+  
+  1900 年前后的斐济已是英国保护地，甘蔗种植与贸易正在改变岛屿社会；这批经 Bain 流通的世界新闻照片记录了colonial 时期的太平洋岛民生活。这张照片公有领域开放。
+  
+  看这张照片先找器物与姿势：饮酒场景的具体细节；再看标题与画面的关系——一个殖民者视角的命名如何框定画面。
 ---
 
 ![Fiji natives drinking LCCN2014703184](https://20century.chenhua.net/photos/1900s/auto-f3e107cf-ddcd2832.jpg)
 
-1900，大洋洲。Bain News Service, publisher；来源：维基共享资源，馆藏编号 File:Fiji natives drinking LCCN2014703184.jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：斐济人饮酒（Fiji natives drinking）。记录署名 Bain News Service（贝因新闻社），来源维基共享资源，公有领域；源站著录注明这是一张玻璃底片，尺寸不超过 5×7 英寸，编号 LCCN2014703184。
+
+Bain News Service 是世纪之交向报刊供应新闻照片的公司，这张玻璃底片属于其发行的世界新闻影像；标题「Fiji natives drinking」呈现了殖民语境下的命名方式——把斐济人的饮酒场景作为一个猎奇题材记录发行。看这张照片先找画面里的人物与器物：容器、姿势与场景；再想出版视角：这类照片的标题往往带有殖民时代的偏见，观看时需要意识到命名背后的位置。
+
+1900 年前后的斐济已是英国保护地，甘蔗种植与贸易正在改变岛屿社会；这批经 Bain 流通的世界新闻照片记录了colonial 时期的太平洋岛民生活。这张照片公有领域开放。
+
+看这张照片先找器物与姿势：饮酒场景的具体细节；再看标题与画面的关系——一个殖民者视角的命名如何框定画面。

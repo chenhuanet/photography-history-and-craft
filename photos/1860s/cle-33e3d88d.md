@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 欧洲
 china: false
-creator: Arthur A. Taylor (French, active 1850–d. 1873)
+creator: Arthur A. Taylor
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: f23586891ca6287ccdda90d55249bbbb054424a2340a518ab872de3da5ff52a0
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1865–69 年的照片：《阿里吉的巨石墓（Dolmen），卡德尔·德尔普埃奇》。记录署名法国摄影师阿蒂尔·A·泰勒（Arthur A. Taylor，活跃于 1850 年至卒于 1873 年），藏克利夫兰艺术博物馆（编号 1995.237），CC0 开放。源站未附著录描述，画面以题名为准。
+  
+  杜尔门（dolmen）是史前巨石文化的遗存：立石承顶石构成原始石室，欧洲乡间广为分布；19 世纪中叶考古学与浪漫主义共同催热了「史前考古摄影」，法国摄影师开始把 dolmen、menhir 当作「民族的石史」系统拍摄。泰勒这批法国乡间影像属此门类。
+  
+  看这张照片先读石块的接缝与苔痕：巨石墓的照片一半是考古记录，一半是风景——石头如何被时间风化，正是 1860 年代「深时」意识的图像表达。
 ---
 
 ![Dolmen, Cap del Puetch, Ariège, France](https://19century.chenhua.net/photos/1860s/cle-33e3d88d-f2358689.jpg)
 
-c. 1865–69，欧洲。Arthur A. Taylor (French, active 1850–d. 1873)；来源：克利夫兰艺术博物馆，馆藏编号 1995.237。这是一张摄影影像。
+一张约 1865–69 年的照片：《阿里吉的巨石墓（Dolmen），卡德尔·德尔普埃奇》。记录署名法国摄影师阿蒂尔·A·泰勒（Arthur A. Taylor，活跃于 1850 年至卒于 1873 年），藏克利夫兰艺术博物馆（编号 1995.237），CC0 开放。源站未附著录描述，画面以题名为准。
+
+杜尔门（dolmen）是史前巨石文化的遗存：立石承顶石构成原始石室，欧洲乡间广为分布；19 世纪中叶考古学与浪漫主义共同催热了「史前考古摄影」，法国摄影师开始把 dolmen、menhir 当作「民族的石史」系统拍摄。泰勒这批法国乡间影像属此门类。
+
+看这张照片先读石块的接缝与苔痕：巨石墓的照片一半是考古记录，一半是风景——石头如何被时间风化，正是 1860 年代「深时」意识的图像表达。

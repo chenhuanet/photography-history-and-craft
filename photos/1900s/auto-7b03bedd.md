@@ -77,8 +77,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0582068490ca2b80596566b220e427be5c89ebc76600b2e9e35ccd5cd77d8c9c
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1900 年的玻璃底片照片：澳大利亚悉尼国王街（King Street）的有轨电车，出自 Powerhouse Museum 泰瑞尔摄影收藏（Tyrrell Photographic Collection），源站著录注明格式为玻璃底片负片（Glass plate negative），无已知发表限制，公有领域。
+  
+  1900 年前后正是悉尼有轨电车取代马车的时期：电力驱动的有轨电车沿国王街等主干道运行，架空线与轨道是街景的新成员。玻璃底片是当时专业与业余摄影的主流载体——涂感光乳剂的玻璃板经曝光显影得到负片，再印相为照片；玻璃板易碎但表面平整、解析力高，适合街景这类大场面。
+  
+  Powerhouse Museum（-powerhouse 科技博物馆）的收藏以交通与工业影像见长，这批泰瑞尔收藏是研究悉尼城市史的重要图像库。公有领域意味着可自由复制与再利用。
+  
+  看这张照片先找电车与架空线的关系，再对比街道宽度与两侧建筑——电动交通改变街道，街道也塑造了电动交通。
 ---
 
 ![Electric trams, King Street, Sydney, 1](https://20century.chenhua.net/photos/1900s/auto-7b03bedd-05820684.jpg)
 
-1900，大洋洲。Powerhouse Museum from Sydney, Australia；来源：维基共享资源，馆藏编号 File:Electric trams, King Street, Sydney, 1900.jpg。这是一张摄影影像。
+一张 1900 年的玻璃底片照片：澳大利亚悉尼国王街（King Street）的有轨电车，出自 Powerhouse Museum 泰瑞尔摄影收藏（Tyrrell Photographic Collection），源站著录注明格式为玻璃底片负片（Glass plate negative），无已知发表限制，公有领域。
+
+1900 年前后正是悉尼有轨电车取代马车的时期：电力驱动的有轨电车沿国王街等主干道运行，架空线与轨道是街景的新成员。玻璃底片是当时专业与业余摄影的主流载体——涂感光乳剂的玻璃板经曝光显影得到负片，再印相为照片；玻璃板易碎但表面平整、解析力高，适合街景这类大场面。
+
+Powerhouse Museum（-powerhouse 科技博物馆）的收藏以交通与工业影像见长，这批泰瑞尔收藏是研究悉尼城市史的重要图像库。公有领域意味着可自由复制与再利用。
+
+看这张照片先找电车与架空线的关系，再对比街道宽度与两侧建筑——电动交通改变街道，街道也塑造了电动交通。

@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Giottos_Rocket_Blower_Sensor_Cleaning_Tool_%2845541985575%29.jpg/1920px-Giottos_Rocket_Blower_Sensor_Cleaning_Tool_%2845541985575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/ce/Giottos_Rocket_Blower_Sensor_Cleaning_Tool_%2845541985575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2018 年 12 月 16 日由 Tony Webster from Minneapolis 拍摄的 Giottos 火箭气吹照片：记录来源维基共享资源，授权 CC BY-SA 2.0。画面呈现 Giottos 火箭气吹——传感器清洁的第一工具：非接触吹尘不动镀膜，比任何湿式清洁都先试；火箭气吹的火箭形储气腔能把空气挤干后喷出，比传统气吹风力更稳，是吹传感器与镜头颗粒的主力，「先吹」永远是对器材最温和的第一步。镜头清洁的铁律是先吹后擦：气吹带走颗粒，镜头纸加少量清洁液处理指纹油污；干擦等于用颗粒打磨镀膜——镀膜比玻璃软，一次粗心就是一道细纹；传感器清洁同理，火箭气吹是入门第一件。买清洁套装先看齐全度：气吹、清洁液、镜头纸、棉签四件缺一不可，缺哪件都会逼你用手或衣角凑合——那正是镀膜杀手。
+  
+  这只气吹先想清洁顺序：先吹后擦，任何湿式清洁都在吹尘之后；再看火箭腔的储气设计——风力的稳定性就是清洁的安全性。
 ---
 
 
 ![Giottos 火箭气吹](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Giottos_Rocket_Blower_Sensor_Cleaning_Tool_%2845541985575%29.jpg/1920px-Giottos_Rocket_Blower_Sensor_Cleaning_Tool_%2845541985575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2018 年 12 月 16 日由 Tony Webster from Minneapolis 拍摄的 Giottos 火箭气吹照片：记录来源维基共享资源，授权 CC BY-SA 2.0。画面呈现 Giottos 火箭气吹——传感器清洁的第一工具：非接触吹尘不动镀膜，比任何湿式清洁都先试；火箭气吹的火箭形储气腔能把空气挤干后喷出，比传统气吹风力更稳，是吹传感器与镜头颗粒的主力，「先吹」永远是对器材最温和的第一步。镜头清洁的铁律是先吹后擦：气吹带走颗粒，镜头纸加少量清洁液处理指纹油污；干擦等于用颗粒打磨镀膜——镀膜比玻璃软，一次粗心就是一道细纹；传感器清洁同理，火箭气吹是入门第一件。买清洁套装先看齐全度：气吹、清洁液、镜头纸、棉签四件缺一不可，缺哪件都会逼你用手或衣角凑合——那正是镀膜杀手。
 
-2018，跨地域。Tony Webster from Minneapolis, Minnesota, United States；来源：维基共享资源，馆藏编号 File:Giottos Rocket Blower Sensor Cleaning Tool (45541985575).jpg。Giottos 火箭气吹：传感器清洁的第一工具，非接触吹尘不动镀膜，比任何湿式清洁都先试。
-
-镜头清洁的铁律是先吹后擦：气吹带走颗粒，镜头纸加少量清洁液处理指纹油污。干擦等于用颗粒打磨镀膜——镀膜比玻璃软，一次粗心就是一道细纹。传感器清洁同理，火箭气吹是入门第一件。买清洁套装先看齐全度：气吹、清洁液、镜头纸、棉签四件缺一不可，缺哪件都会逼你用手或衣角凑合——那正是镀膜杀手。
+这只气吹先想清洁顺序：先吹后擦，任何湿式清洁都在吹尘之后；再看火箭腔的储气设计——风力的稳定性就是清洁的安全性。

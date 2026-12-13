@@ -16,7 +16,7 @@ medium: 蛋白印相
 period: 1870s
 place: 跨地域
 china: false
-creator: John Burke (Irish, 1845–1915)
+creator: John Burke
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,26 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 84c0aa78a4ac9b0318d812efa54c9ef85ffcae21117a124a4130b6c60437d320
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1878 至 1880 年的蛋白印相照片，题名《Fort Battye and Plains of Futtiabad》（巴蒂堡与富提阿巴德平原），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.oo），CC0 1.0 开放。
+  
+  源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，1878 至 1880 年间随英军在西北边境（今巴基斯坦一带）拍摄，这批照片记录了沿途的堡垒、营地、山口与城镇。Fort Battye 即以英军军官命名的边境堡垒，Futtiabad 为周边平原或城镇名。
+  
+  蛋白印相是当时随军记录的主流工艺，这类照片常被装订成册，供军方与出版界使用。
+  
+  其价值在于把军事地理转成图像档案。
+  
+  看这张照片先找堡垒的轮廓与平原的地势关系，再注意画面中有没有营地、道路或人群——随军摄影的记录里，行军痕迹常与风景并存。边境堡垒与平原的并置，正是军事地理记录的标准构图。
 ---
 
 ![Fort Battye and Plains of Futtiabad](https://19century.chenhua.net/photos/1870s/cle-cb652e9a-84c0aa78.jpg)
 
-1878–80，跨地域。John Burke (Irish, 1845–1915)；来源：克利夫兰艺术博物馆，馆藏编号 2024.6.oo。这是一张蛋白印相照片。
+一张 1878 至 1880 年的蛋白印相照片，题名《Fort Battye and Plains of Futtiabad》（巴蒂堡与富提阿巴德平原），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.oo），CC0 1.0 开放。
+
+源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，1878 至 1880 年间随英军在西北边境（今巴基斯坦一带）拍摄，这批照片记录了沿途的堡垒、营地、山口与城镇。Fort Battye 即以英军军官命名的边境堡垒，Futtiabad 为周边平原或城镇名。
+
+蛋白印相是当时随军记录的主流工艺，这类照片常被装订成册，供军方与出版界使用。
+
+其价值在于把军事地理转成图像档案。
+
+看这张照片先找堡垒的轮廓与平原的地势关系，再注意画面中有没有营地、道路或人群——随军摄影的记录里，行军痕迹常与风景并存。边境堡垒与平原的并置，正是军事地理记录的标准构图。

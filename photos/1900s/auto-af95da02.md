@@ -76,8 +76,14 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: e0e51f5b8db90a5c3f88758ea4e35e93b6bba43f59b4645acfe25287f69485d4
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1900 年的纪实照片：托莱多与门罗铁路（Toledo and Monroe Railway）的筑路机车，摄于密歇根州门罗市南端轨道上。记录署名 Wilbur E. Hague，来源为 DPLA 数字馆藏，经维基共享资源开放，公有领域。
+  
+  源站著录交代了主题：这台机车正停在门罗市南端的轨道上，关键词包括机车、铁路设计与施工、铁轨。Toledo and Monroe Railway 是一条短途支线铁路，筑路影像记录的是铁路向地方渗透的瞬间。看这张照片先找机车与轨道的关系，再注意周围的施工痕迹——铁路建设的现场感往往比成品更能说明问题。Toledo and Monroe Railway 是密歇根州的一条短支线，20 世纪初建成，如今早已不存。筑路阶段的机车影像因此成了这条线路存在过的少数证据之一。筑路机车是铁路建设最艰苦阶段的见证：铺轨、取土、架桥，机车的每一次推进都对应着地图上新增的一小段线。这张照片的轨道刚铺设不久，现场感正来自这种未完成的状态。
 ---
 
 ![Toledo and Monroe Railway Construction](https://20century.chenhua.net/photos/1900s/auto-af95da02-e0e51f5b.jpg)
 
-1900，北美。Hague, Wilbur E；来源：维基共享资源，馆藏编号 File:Toledo and Monroe Railway Construction Locomotive, Monroe, Michigan, 1900 - DPLA - b9a80915e80ce5ff28a4bc112d848c3a.jpg。这是一张摄影影像。
+一张 1900 年的纪实照片：托莱多与门罗铁路（Toledo and Monroe Railway）的筑路机车，摄于密歇根州门罗市南端轨道上。记录署名 Wilbur E. Hague，来源为 DPLA 数字馆藏，经维基共享资源开放，公有领域。
+
+源站著录交代了主题：这台机车正停在门罗市南端的轨道上，关键词包括机车、铁路设计与施工、铁轨。Toledo and Monroe Railway 是一条短途支线铁路，筑路影像记录的是铁路向地方渗透的瞬间。看这张照片先找机车与轨道的关系，再注意周围的施工痕迹——铁路建设的现场感往往比成品更能说明问题。Toledo and Monroe Railway 是密歇根州的一条短支线，20 世纪初建成，如今早已不存。筑路阶段的机车影像因此成了这条线路存在过的少数证据之一。筑路机车是铁路建设最艰苦阶段的见证：铺轨、取土、架桥，机车的每一次推进都对应着地图上新增的一小段线。这张照片的轨道刚铺设不久，现场感正来自这种未完成的状态。

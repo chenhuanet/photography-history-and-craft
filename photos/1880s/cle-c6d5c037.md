@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 跨地域
 china: false
-creator: Peter Henry Emerson (British, 1856–1936)
+creator: Peter Henry Emerson
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: a5cc168bdcb284d483cb69b20c7abba130a156fe0305efdd61463f919f30e377
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1886 年的照片「Cantley: Wherries Waiting for the Turn of the Tide」：坎特利（Cantley）的驳船（wherries）等待潮水转向的场景。记录署名 Peter Henry Emerson（1856–1936）；现藏克利夫兰艺术博物馆（编号 1986.190），CC0 开放。
+  
+  坎特利（Cantley）位于英格兰诺里奇沼泽地带，运河与草场交织，驳船往来其间，驳船是当地农产品运输的载体；1880 年代 Emerson 在这一带持续拍摄农民与船工的日常——划船、运草、等待，把「等待潮汐」这种无人事件拍成了画面的主题——自然主义摄影的核心正是从日常里取题，等待、静止与无所事事都有被拍摄的权利，不必一定要有戏剧性——日常即题材。看这张照片先找水面与船的位置关系——驳船的等待是画面的主角：等待是画面的动作，潮水未到前的静止，被 Emerson 拍出了时间的形状；画面里最响的不是声音，而是耐心——Emerson 把等待拍成了主题，静止从此有了形状。
 ---
 
 ![Cantley: Wherries Waiting for the Turn of the Tide](https://19century.chenhua.net/photos/1880s/cle-c6d5c037-a5cc168b.jpg)
 
-1886，跨地域。Peter Henry Emerson (British, 1856–1936)；来源：克利夫兰艺术博物馆，馆藏编号 1986.190。这是一张摄影影像。
+一张 1886 年的照片「Cantley: Wherries Waiting for the Turn of the Tide」：坎特利（Cantley）的驳船（wherries）等待潮水转向的场景。记录署名 Peter Henry Emerson（1856–1936）；现藏克利夫兰艺术博物馆（编号 1986.190），CC0 开放。
+
+坎特利（Cantley）位于英格兰诺里奇沼泽地带，运河与草场交织，驳船往来其间，驳船是当地农产品运输的载体；1880 年代 Emerson 在这一带持续拍摄农民与船工的日常——划船、运草、等待，把「等待潮汐」这种无人事件拍成了画面的主题——自然主义摄影的核心正是从日常里取题，等待、静止与无所事事都有被拍摄的权利，不必一定要有戏剧性——日常即题材。看这张照片先找水面与船的位置关系——驳船的等待是画面的主角：等待是画面的动作，潮水未到前的静止，被 Emerson 拍出了时间的形状；画面里最响的不是声音，而是耐心——Emerson 把等待拍成了主题，静止从此有了形状。

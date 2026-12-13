@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1900s
 place: 撒哈拉以南非洲
 china: false
-creator: Paul Couadou (1863-1929)
+creator: Paul Couadou
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -70,8 +70,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 1fa86b0258136521933bd99ed3487fab75302cd7e8f0a0840ca04118c2aef9cc
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：马达加斯加东海岸的 tanala 女性类型（Types de femmes tanala），作者 Paul Couadou（1863—1929），出自私人收藏，图像经维基共享资源开放，公有领域。源站法文著录标明拍摄地为马达加斯加东岸（Côté Est），主题为「tanala 女性类型」。
+  
+  tanala 是马达加斯加中东部地区的居民群体，这张照片属于世纪之交欧洲殖民语境下盛行的「类型摄影」（types de gens）：以服饰、姿态与「典型」人物记录殖民地的族群风貌，多服务于民族志展览、出版插图与殖民行政参考。这类影像的观看需要双重意识：它记录了真实的人物与服饰，但分类与命名（「类型」）出自外来者的框架。Couadou 作为在马达加斯加活动的摄影者，其作品是当地影像档案的一部分。
+  
+  私人收藏的数字化使其进入共享资源平台。公有领域意味着可自由利用。
+  
+  看这张照片先看服饰与姿态的细节，再想「类型」这个词的份量——照片记录的是人，分类是时代给他们的标签。
 ---
 
 ![Madagascar-Types de femmes tanala](https://20century.chenhua.net/photos/1900s/auto-8d0a9bc0-1fa86b02.jpg)
 
-1900，撒哈拉以南非洲。Paul Couadou (1863-1929)；来源：维基共享资源，馆藏编号 File:Madagascar-Types de femmes tanala.jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：马达加斯加东海岸的 tanala 女性类型（Types de femmes tanala），作者 Paul Couadou（1863—1929），出自私人收藏，图像经维基共享资源开放，公有领域。源站法文著录标明拍摄地为马达加斯加东岸（Côté Est），主题为「tanala 女性类型」。
+
+tanala 是马达加斯加中东部地区的居民群体，这张照片属于世纪之交欧洲殖民语境下盛行的「类型摄影」（types de gens）：以服饰、姿态与「典型」人物记录殖民地的族群风貌，多服务于民族志展览、出版插图与殖民行政参考。这类影像的观看需要双重意识：它记录了真实的人物与服饰，但分类与命名（「类型」）出自外来者的框架。Couadou 作为在马达加斯加活动的摄影者，其作品是当地影像档案的一部分。
+
+私人收藏的数字化使其进入共享资源平台。公有领域意味着可自由利用。
+
+看这张照片先看服饰与姿态的细节，再想「类型」这个词的份量——照片记录的是人，分类是时代给他们的标签。

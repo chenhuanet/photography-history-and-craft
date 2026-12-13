@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e541e68113d3196fbe44b8978bc5b9187f535bd8563e1e9a8d1bf00cf252ddda
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shimla）马哈苏（Mahasso）的休·罗斯（Hugh Rose）爵士别墅。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.8），以 CC0 开放。
+  
+  Bourne 的西姆拉影像里，住宅照片占很大比重：避暑地的别墅是殖民社会的舞台，拍摄住宅等于记录一个阶层的起居方式。马哈苏是西姆拉附近的地名，休·罗斯是英国官员——照片拍的是他的别墅，也是英国山地社会的生活样本：房屋、花园、窗外的山。源站著录未详细节，但这类照片的价值正在「日常性」：它记录的不是大事件，而是日常如何被摆进山地，被镜头确认。
+  
+  看这张照片先看建筑与山势的关系：别墅如何借坡就势、门窗朝哪个方向；再看花园与道路——住宅照片里的环境，往往比住宅本身更能说明时代。
 ---
 
 ![Shimla. Sir Hugh Rose's Bungalow at Mahasso](https://19century.chenhua.net/photos/1860s/cle-e5939dd7-e541e681.jpg)
 
-1863–70，南亚。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.8。这是一张摄影影像。
+一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shimla）马哈苏（Mahasso）的休·罗斯（Hugh Rose）爵士别墅。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.8），以 CC0 开放。
+
+Bourne 的西姆拉影像里，住宅照片占很大比重：避暑地的别墅是殖民社会的舞台，拍摄住宅等于记录一个阶层的起居方式。马哈苏是西姆拉附近的地名，休·罗斯是英国官员——照片拍的是他的别墅，也是英国山地社会的生活样本：房屋、花园、窗外的山。源站著录未详细节，但这类照片的价值正在「日常性」：它记录的不是大事件，而是日常如何被摆进山地，被镜头确认。
+
+看这张照片先看建筑与山势的关系：别墅如何借坡就势、门窗朝哪个方向；再看花园与道路——住宅照片里的环境，往往比住宅本身更能说明时代。

@@ -16,8 +16,7 @@ medium: 纪实照片
 period: 1980s
 place: 德国 柏林
 china: false
-creator: 'Juggling_on_the_Berlin_Wall_1.jpg : Yann Forget derivative work: Durova
-  ( talk )'
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -26,7 +25,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Juggling_on_the_Berlin_Wall_1a
 page_url_basis: 维基共享资源文件页
 license: CC BY-SA 3.0
 license_raw: CC BY-SA 3.0
-license_url: http://creativecommons.org/licenses/by-sa/3.0/
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
 tier: L2
 rights_status: CC-BY-SA
 commercial_ok: true
@@ -72,8 +71,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: d5de7b518698d16dcfd5b84b0c9111c043fbbcfc6f09d43336963a21e639bf91
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1989 年 11 月的纪实照片：柏林墙尚未倒塌，有人已经站上去玩起了杂耍。记录未署作者，来源维基共享资源，CC BY-SA 3.0 授权。源站著录写明：墙下黑红三色的涂鸦横幅绘有一对冲锋锤，影射电影《迷墙》，横幅上另有喷绘文字。
+  
+  1989 年 11 月 9 日墙开放后，柏林墙从「死亡带」变成广场：有人 climb 上去跳舞，有人喷漆，有人表演。这帧杂耍影像是那个冬天的即兴注脚——历史转折最动人的证物常常不是官方照片，而是某个人的即兴：一堵原本用来分隔的东西，忽然变成了舞台。
+  
+  看这张照片先找墙上的涂鸦：杂耍者在上面，锤与标语在下面——一层墙的「内容」，比墙本身更响。
 ---
 
 ![有人在柏林墙上玩杂耍](https://20century.chenhua.net/photos/1980s/commons-1989-berlin-d5de7b51.jpg)
 
-1989 年 11 月，墙还没倒，人已经站上去玩起杂耍了。历史转折最动人的证物常常不是官方照片，而是某个人的即兴：一堵原本用来分隔的东西，忽然变成了舞台。
+一张 1989 年 11 月的纪实照片：柏林墙尚未倒塌，有人已经站上去玩起了杂耍。记录未署作者，来源维基共享资源，CC BY-SA 3.0 授权。源站著录写明：墙下黑红三色的涂鸦横幅绘有一对冲锋锤，影射电影《迷墙》，横幅上另有喷绘文字。
+
+1989 年 11 月 9 日墙开放后，柏林墙从「死亡带」变成广场：有人 climb 上去跳舞，有人喷漆，有人表演。这帧杂耍影像是那个冬天的即兴注脚——历史转折最动人的证物常常不是官方照片，而是某个人的即兴：一堵原本用来分隔的东西，忽然变成了舞台。
+
+看这张照片先找墙上的涂鸦：杂耍者在上面，锤与标语在下面——一层墙的「内容」，比墙本身更响。

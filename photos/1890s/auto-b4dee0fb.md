@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1890s
 place: 西亚·北非
 china: false
-creator: 'Library of Congress Catalog: http://lccn.loc.gov/2002725014'
+creator: Library of Congress
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -38,7 +38,7 @@ classification: heuristic（按检索词与题名推断，可校正）
 license_snapshot:
   fetched_at: '2026-11-09T10:23:19'
   raw_license: Public domain
-  credit: 'Library of Congress Catalog: http://lccn.loc.gov/2002725014'
+  credit: 'Library of Congress'
   description: 'The Damascus Gate, Jerusalem, Holy Land | Library of Congress Catalog:
     http://lccn.loc.gov/2002725014 | between 1890 and 1900 date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1890-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9'
   date_original: '1890'
@@ -71,8 +71,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 50230fc8846dfb34b3b49851d140847918fbc8105adb4d15613daca207d6e386
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1890 至 1900 年的照片：耶路撒冷的大马士革门（Damascus Gate）。记录出自美国国会图书馆（Library of Congress），编号 LCCN2002725014，经维基共享资源开放，公有领域；源站著录仅此一句，无更多描述。
+  
+  大马士革门是老城城墙北面的主要城门，传统上认为通往大马士革方向（一说得名于门旁的水库 pool）；它是朝圣者、商队与游客进入耶路撒冷旧城的门户之一，门外即新城区的街道与市集。19 世纪末的耶路撒冷，老城城墙内外都在变化：欧洲各国的新街区在墙外生长，城门是新旧城市的缝合点。此帧经国会图书馆收藏，很可能出自旅行摄影或调查影像——圣地风景是当时欧美出版市场最稳定的题材。
+  
+  看这张照片先找门洞与门楣：大马士革门是双层防御结构，塔楼与拱券的形制是判断年代的入口；再看门前的车马与行人——城门是城市的呼吸口，人流的方向就是经济的方向；最后看城墙上的旗帜或标识，那是奥斯曼统治的可见痕迹。
 ---
 
 ![The Damascus Gate, Jerusalem, Holy Lan](https://19century.chenhua.net/photos/1890s/auto-b4dee0fb-50230fc8.jpg)
 
-1890，西亚·北非。Library of Congress Catalog: http://lccn.loc.gov/2002725014；来源：维基共享资源，馆藏编号 File:The Damascus Gate, Jerusalem, Holy Land-LCCN2002725014.jpg。这是一张摄影影像。
+一张约 1890 至 1900 年的照片：耶路撒冷的大马士革门（Damascus Gate）。记录出自美国国会图书馆（Library of Congress），编号 LCCN2002725014，经维基共享资源开放，公有领域；源站著录仅此一句，无更多描述。
+
+大马士革门是老城城墙北面的主要城门，传统上认为通往大马士革方向（一说得名于门旁的水库 pool）；它是朝圣者、商队与游客进入耶路撒冷旧城的门户之一，门外即新城区的街道与市集。19 世纪末的耶路撒冷，老城城墙内外都在变化：欧洲各国的新街区在墙外生长，城门是新旧城市的缝合点。此帧经国会图书馆收藏，很可能出自旅行摄影或调查影像——圣地风景是当时欧美出版市场最稳定的题材。
+
+看这张照片先找门洞与门楣：大马士革门是双层防御结构，塔楼与拱券的形制是判断年代的入口；再看门前的车马与行人——城门是城市的呼吸口，人流的方向就是经济的方向；最后看城墙上的旗帜或标识，那是奥斯曼统治的可见痕迹。

@@ -16,7 +16,7 @@ medium: 盐纸
 period: 1850s
 place: 欧洲
 china: false
-creator: Charles Marville (French, 1813–1879)
+creator: Charles Marville
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 6b291865498f34f7685d444d2e1af934842f213c8ad0efe9935e66ddd5882e88
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1850 年的盐纸照片：题名「卢森堡宫喷泉（玛丽·德·美第奇凉洞）」（Fontaine du Jardin du Luxembourg, grotte de Marie de Médécis），画面主体是巴黎卢森堡公园内的喷泉景观。记录署名 Charles Marville（1813–1879），法国摄影师，以巴黎老城的系统记录闻名，现藏克利夫兰艺术博物馆，编号 2021.65，CC0 开放。
+  
+  卢森堡宫与公园由玛丽·德·美第奇于 17 世纪初兴建，宫内的凉洞（grotte）是人工岩洞式园林小品，以贝壳与石块装饰。马维尔的镜头后来对准了拆墙之前的 Paris：1850 年代末他受委托拍摄奥斯曼改造前的老城街巷，这张喷泉照片因此可能属于「巴黎记忆」档案的早期层。盐纸工艺影调柔和、纸基偏厚，适合室内与园林场景。此时巴黎正为塞纳河畔的林荫大道与公园系统做最后的整形。
+  
+  看这张照片先找岩石堆叠与水的关系：人工「自然」是 19 世纪园林的语法——凉洞里的每个假石头都认真地讲着真故事。
 ---
 
 ![Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis)](https://19century.chenhua.net/photos/1850s/cle-d0fa0997-6b291865.jpg)
 
-c. 1850，欧洲。Charles Marville (French, 1813–1879)；来源：克利夫兰艺术博物馆，馆藏编号 2021.65。这是一张盐纸照片。
+一张约 1850 年的盐纸照片：题名「卢森堡宫喷泉（玛丽·德·美第奇凉洞）」（Fontaine du Jardin du Luxembourg, grotte de Marie de Médécis），画面主体是巴黎卢森堡公园内的喷泉景观。记录署名 Charles Marville（1813–1879），法国摄影师，以巴黎老城的系统记录闻名，现藏克利夫兰艺术博物馆，编号 2021.65，CC0 开放。
+
+卢森堡宫与公园由玛丽·德·美第奇于 17 世纪初兴建，宫内的凉洞（grotte）是人工岩洞式园林小品，以贝壳与石块装饰。马维尔的镜头后来对准了拆墙之前的 Paris：1850 年代末他受委托拍摄奥斯曼改造前的老城街巷，这张喷泉照片因此可能属于「巴黎记忆」档案的早期层。盐纸工艺影调柔和、纸基偏厚，适合室内与园林场景。此时巴黎正为塞纳河畔的林荫大道与公园系统做最后的整形。
+
+看这张照片先找岩石堆叠与水的关系：人工「自然」是 19 世纪园林的语法——凉洞里的每个假石头都认真地讲着真故事。

@@ -16,8 +16,7 @@ medium: 纪实照片
 period: 1900s
 place: 欧洲
 china: false
-creator: This image is available from the National Library of Wales You can view this
-  image in its original context on the NLW Ca
+creator: National Library of Wales
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -76,8 +75,18 @@ image_original_sha256: ed054c492da858e16f21afa01c7daabde84c0c00a7443b5e142722c89
 image_processing: long-edge-1600-q82
 title_original: 'Seamen''s Hospital, Mens Ward, Cardiff '
 title_note: 去除题名尾随空格
+note: |-
+  一张 1905 年的黑白纪实照片：卡迪夫海员医院的男病房，出自马丁·里德利收藏（Martin Ridley Collection）——记录南威尔士城镇与乡村约 1900 至 1910 年的影像，英国国家图书馆藏，公有领域。源站著录给出系列背景，并提示可在英国国家图书馆目录中查看原图语境。
+  
+  卡迪夫在世纪之交是世界最大的 coal export 港之一，海员医院正是为这座港口城市的水手与病患服务的设施；病房影像是机构记录的常见类型——病床、窗户与护理陈设，构成世纪之交医疗机构的标准图景。马丁· Ridley 收藏以南威尔士的工业城镇肖像著称，这张照片是其中关于港口城市公共服务的一页。照片经维基共享资源开放，公有领域。
+  
+  看这张照片先找病床的排列与窗的位置：世纪之交病房的采光与通风设计，是那个年代医学观念写在空间里的句子。
 ---
 
 ![Seamen's Hospital, Mens Ward, Cardiff](https://20century.chenhua.net/photos/1900s/auto-5a0de0be-ed054c49.jpg)
 
-1905，欧洲。This image is available from the National Library of Wales You can view this image in its original context on the NLW Ca；来源：维基共享资源，馆藏编号 File:Seamen's Hospital, Mens Ward, Cardiff (4641651).jpg。这是一张摄影影像。
+一张 1905 年的黑白纪实照片：卡迪夫海员医院的男病房，出自马丁·里德利收藏（Martin Ridley Collection）——记录南威尔士城镇与乡村约 1900 至 1910 年的影像，英国国家图书馆藏，公有领域。源站著录给出系列背景，并提示可在英国国家图书馆目录中查看原图语境。
+
+卡迪夫在世纪之交是世界最大的 coal export 港之一，海员医院正是为这座港口城市的水手与病患服务的设施；病房影像是机构记录的常见类型——病床、窗户与护理陈设，构成世纪之交医疗机构的标准图景。马丁· Ridley 收藏以南威尔士的工业城镇肖像著称，这张照片是其中关于港口城市公共服务的一页。照片经维基共享资源开放，公有领域。
+
+看这张照片先找病床的排列与窗的位置：世纪之交病房的采光与通风设计，是那个年代医学观念写在空间里的句子。

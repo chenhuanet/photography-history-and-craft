@@ -16,7 +16,7 @@ medium: 航天影像
 period: 1940s
 place: 跨地域
 china: false
-creator: Department of State. Agency for International Development. 1961-10/1/1979
+creator: U.S. Department of State
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -73,8 +73,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 53d1db4d4f7c3bce8cab6c928196453aacabb2a1b18589cd6745f4e78de9442d
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1948 年的纪实照片：马歇尔计划帮助敦刻尔克（Dunkirk）复兴。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
+  
+  敦刻尔克在二战中遭严重轰炸，港口与工业设施损毁；1948 年，马歇尔计划的援助开始流向法国的港口重建与工业恢复，敦刻尔克是受援城市之一。这批照片出自国务院公共影像档案，用途是展示援助的具体成果——一座战争中被毁坏的港口城市，如何在援助下重新运转。
+  
+  看这张照片先看重建的迹象：港口的设施、作业的场面——一座城市的复兴，从码头开始——港口的重启，是敦刻尔克重新接入世界的第一步——码头转，城市才转——援助的第一批机器卸在码头上，复兴就从这里装卸。
 ---
 
 ![Dunkirk) - (Marshall Plan Helps Revive](https://20century.chenhua.net/photos/1940s/auto-91185cfe-53d1db4d.jpg)
 
-1948，跨地域。Department of State. Agency for International Development. 1961-10/1/1979；来源：维基共享资源，馆藏编号 File:Dunkirk) - (Marshall Plan Helps Revive Dunkirk - DPLA - 66f540a4611d1efff48404254e6eab47.jpg。这是一张航天影像。
+一张 1948 年的纪实照片：马歇尔计划帮助敦刻尔克（Dunkirk）复兴。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
+
+敦刻尔克在二战中遭严重轰炸，港口与工业设施损毁；1948 年，马歇尔计划的援助开始流向法国的港口重建与工业恢复，敦刻尔克是受援城市之一。这批照片出自国务院公共影像档案，用途是展示援助的具体成果——一座战争中被毁坏的港口城市，如何在援助下重新运转。
+
+看这张照片先看重建的迹象：港口的设施、作业的场面——一座城市的复兴，从码头开始——港口的重启，是敦刻尔克重新接入世界的第一步——码头转，城市才转——援助的第一批机器卸在码头上，复兴就从这里装卸。

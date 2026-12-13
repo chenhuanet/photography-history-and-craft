@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1870s
 place: 跨地域
 china: false
-creator: John Thomson (Scottish, 1837–1921)
+creator: John Thomson
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 387a0cf0b6ab03cccbb1401c6a277052d01861a1ac0e186f3e05b4e387042f47
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1877 年的纪实照片：「Covent Garden Flower Women」—— Covent Garden 卖花的妇女。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号 2019.49，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+  
+  Covent Garden 是伦敦的花果与蔬菜市场，卖花女与搬运劳工、挑夫同属 Thomson 1877 年前后伦敦街头系列的主角——她们在清晨的市场里摆摊叫卖，是维多利亚城市底层经济里可见的一环；照片把她们从街景中分离出来单独成题，等于给了劳动者一个「被正视」的位置。这批照片既是社会记录，也参与了当时城市贫困的公共讨论。当时的照片多为蛋白印相：银褐色调、街头的颗粒感，是这类纪实影像的质感来源。
+  
+  看这张照片先读花与人的配置：花篮、摊位与人物姿态如何构成画面——纪实影像的看点是劳动的日常节奏；再看背景的市场建筑，它交代了场景的公共性：这不是田园，是城市。
 ---
 
 ![Covent Garden Flower Women](https://19century.chenhua.net/photos/1870s/cle-3fe0e4d1-387a0cf0.jpg)
 
-1877，跨地域。John Thomson (Scottish, 1837–1921)；来源：克利夫兰艺术博物馆，馆藏编号 2019.49。这是一张摄影影像。
+一张 1877 年的纪实照片：「Covent Garden Flower Women」—— Covent Garden 卖花的妇女。记录署名 John Thomson（苏格兰，1837–1921），来源克利夫兰艺术博物馆，馆藏编号 2019.49，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+
+Covent Garden 是伦敦的花果与蔬菜市场，卖花女与搬运劳工、挑夫同属 Thomson 1877 年前后伦敦街头系列的主角——她们在清晨的市场里摆摊叫卖，是维多利亚城市底层经济里可见的一环；照片把她们从街景中分离出来单独成题，等于给了劳动者一个「被正视」的位置。这批照片既是社会记录，也参与了当时城市贫困的公共讨论。当时的照片多为蛋白印相：银褐色调、街头的颗粒感，是这类纪实影像的质感来源。
+
+看这张照片先读花与人的配置：花篮、摊位与人物姿态如何构成画面——纪实影像的看点是劳动的日常节奏；再看背景的市场建筑，它交代了场景的公共性：这不是田园，是城市。

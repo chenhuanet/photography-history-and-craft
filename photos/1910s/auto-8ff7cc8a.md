@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1910s
 place: 跨地域
 china: false
-creator: Agence Rol. Agence photographique (commanditaire)
+creator: Agence Rol. Agence photographique
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -79,8 +79,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: f66fdd7a2f7fc9292326e730ebd3a170b62ca30f1d21d61342d7e65d449b1d79
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1915 年 3 月 21 日的新闻照片：勒瓦卢瓦-佩雷 Cormeille 广场，被齐柏林炸弹炸开的房屋（另一编号版本）。记录署名 Agence Rol 新闻摄影社，藏法国国家图书馆，公有领域；主题词为『空中轰炸』与『战争破坏』。
+  
+  与同场景另一编号为同一事件的连拍或异角度记录：1915 年 3 月，德国飞艇对巴黎近郊的勒瓦卢瓦实施轰炸，民房被炸开。ROL 图片社为报纸供应这类损毁现场照片，构成一战城市空袭最早的图像档案之一——多角度的记录说明摄影社把空袭当作了可重复采买的新闻题材。
+  
+  来源为法国国家图书馆 Rol 影像档案（编号 Rol, 44200 系列），公有领域。看这张照片先对比残骸的分布范围：炸弹落点周围的碎砖与坍塌程度，能大致反推爆炸当量——这类现场照片在 1915 年兼具新闻与信息功能，让报纸读者第一次『看见』空袭的破坏方式，恐惧被换算成了可见的砖石。
 ---
 
 ![Maison éventrée par une bombe de zeppe](https://20century.chenhua.net/photos/1910s/auto-8ff7cc8a-f66fdd7a.jpg)
 
-1915，跨地域。Agence Rol. Agence photographique (commanditaire)；来源：维基共享资源，馆藏编号 File:Maison éventrée par une bombe de zeppelin, place Cormeille à Levallois (21-3-15) - btv1b6933634g.jpg。这是一张摄影影像。
+一张 1915 年 3 月 21 日的新闻照片：勒瓦卢瓦-佩雷 Cormeille 广场，被齐柏林炸弹炸开的房屋（另一编号版本）。记录署名 Agence Rol 新闻摄影社，藏法国国家图书馆，公有领域；主题词为『空中轰炸』与『战争破坏』。
+
+与同场景另一编号为同一事件的连拍或异角度记录：1915 年 3 月，德国飞艇对巴黎近郊的勒瓦卢瓦实施轰炸，民房被炸开。ROL 图片社为报纸供应这类损毁现场照片，构成一战城市空袭最早的图像档案之一——多角度的记录说明摄影社把空袭当作了可重复采买的新闻题材。
+
+来源为法国国家图书馆 Rol 影像档案（编号 Rol, 44200 系列），公有领域。看这张照片先对比残骸的分布范围：炸弹落点周围的碎砖与坍塌程度，能大致反推爆炸当量——这类现场照片在 1915 年兼具新闻与信息功能，让报纸读者第一次『看见』空袭的破坏方式，恐惧被换算成了可见的砖石。

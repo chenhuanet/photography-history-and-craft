@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1890s
 place: 南亚
 china: false
-creator: Photoglob Co. (Zurich, active c. 1890–1910)
+creator: Photoglob Co
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -65,8 +65,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: cbdcfd024d7b7fab96bb0cd93e521a0d4a4a742a9f002276e61244589878e1a5
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1890 至 1910 年的照片：「India. Benares. Aurangzeb’s Mosque」——印度贝拿勒斯（瓦拉纳西）的奥朗则布清真寺，依库尔特·博克博士的原照制作。记录出自苏黎世 Photoglob 公司，藏克利夫兰艺术博物馆，编号 2019.185，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+  
+  贝拿勒斯是印度教圣城，恒河岸边的宗教建筑密集；「奥朗则布清真寺」的题名指向莫卧儿皇帝奥朗则布时期在贝拿勒斯建立的清真寺，这类带有争议历史的建筑题名，本身就是殖民时代命名的痕迹。Photoglob 把宗教建筑转成彩色画片，供欧美家庭收藏「印度」——建筑照片在世纪末是「帝国知识」的商品形态。
+  
+  看这张照片先注意清真寺的穹顶与宣礼塔：宗教建筑照的看点在轮廓线与天空的关系——Photoglob 的年代里，这张图是「印度」在西方客厅里的样子；一座清真寺，就这样被印成了明信片。
 ---
 
 ![India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck](https://19century.chenhua.net/photos/1890s/cle-aba5b439-cbdcfd02.jpg)
 
-c. 1890–1910，南亚。Photoglob Co. (Zurich, active c. 1890–1910)；来源：克利夫兰艺术博物馆，馆藏编号 2019.185。这是一张摄影影像。
+一张约 1890 至 1910 年的照片：「India. Benares. Aurangzeb’s Mosque」——印度贝拿勒斯（瓦拉纳西）的奥朗则布清真寺，依库尔特·博克博士的原照制作。记录出自苏黎世 Photoglob 公司，藏克利夫兰艺术博物馆，编号 2019.185，CC0 1.0 开放。源站著录为简式，画面依题名与这批影像的通例收敛描述。
+
+贝拿勒斯是印度教圣城，恒河岸边的宗教建筑密集；「奥朗则布清真寺」的题名指向莫卧儿皇帝奥朗则布时期在贝拿勒斯建立的清真寺，这类带有争议历史的建筑题名，本身就是殖民时代命名的痕迹。Photoglob 把宗教建筑转成彩色画片，供欧美家庭收藏「印度」——建筑照片在世纪末是「帝国知识」的商品形态。
+
+看这张照片先注意清真寺的穹顶与宣礼塔：宗教建筑照的看点在轮廓线与天空的关系——Photoglob 的年代里，这张图是「印度」在西方客厅里的样子；一座清真寺，就这样被印成了明信片。

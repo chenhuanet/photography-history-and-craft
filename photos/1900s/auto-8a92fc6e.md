@@ -18,8 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 中南美
 china: false
-creator: Jardim Botânico do Rio de Janeiro; Rodrigues, J. Barbosa (João Barbosa),
-  1842-1909
+creator: Jardim Botânico do Rio de Janeiro
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -80,8 +79,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 14859714df06fe3aaa5b9019c59c7d65d43097b54502566be476ff83b8b20083
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1901 年出版的里约热内卢植物园丛刊（Contributions du Jardin botanique de Rio de Janeiro）影像，作者为里约热内卢植物园（Jardim Botânico do Rio de Janeiro）与植物园研究员 J. Barbosa Rodrigues（若昂·巴尔博萨·罗德里格斯，1842—1909），出版方为 L’Étoile du Sud（南之星），哈佛图书馆贡献数字化，经维基共享资源开放。
+  
+  里约热内卢植物园建于 1808 年，是南半球最重要的植物园之一，罗德里格斯是其长期主持者，巴西植物学的奠基人物。这部丛刊以法文出版，反映世纪之交巴西科学界与欧洲学术网络的连接——用法文出版、面向国际读者，是当时南美科学界的常见做法。源站主题标注为植物学（Botany），图像内容为植物园的研究出版物，而非街景照片。
+  
+  哈佛图书馆的数字化使其成为全球可检索的科学史文献。需要说明：此件为出版物的摄影复制记录，其价值在于植物学出版史而非影像本身。公有领域意味着可自由利用。
+  
+  看这张记录先找出版信息与植物园题名，再想一本法文丛刊背后的巴西植物学网络——热带的实验室，用的是欧洲的语言。
 ---
 
 ![Contributions du Jardin botanique de R](https://20century.chenhua.net/photos/1900s/auto-8a92fc6e-14859714.jpg)
 
-1901，中南美。Jardim Botânico do Rio de Janeiro; Rodrigues, J. Barbosa (João Barbosa), 1842-1909；来源：维基共享资源，馆藏编号 File:Contributions du Jardin botanique de Rio de Janeiro (1901) (20686134675).jpg。这是一张摄影影像。
+一张 1901 年出版的里约热内卢植物园丛刊（Contributions du Jardin botanique de Rio de Janeiro）影像，作者为里约热内卢植物园（Jardim Botânico do Rio de Janeiro）与植物园研究员 J. Barbosa Rodrigues（若昂·巴尔博萨·罗德里格斯，1842—1909），出版方为 L’Étoile du Sud（南之星），哈佛图书馆贡献数字化，经维基共享资源开放。
+
+里约热内卢植物园建于 1808 年，是南半球最重要的植物园之一，罗德里格斯是其长期主持者，巴西植物学的奠基人物。这部丛刊以法文出版，反映世纪之交巴西科学界与欧洲学术网络的连接——用法文出版、面向国际读者，是当时南美科学界的常见做法。源站主题标注为植物学（Botany），图像内容为植物园的研究出版物，而非街景照片。
+
+哈佛图书馆的数字化使其成为全球可检索的科学史文献。需要说明：此件为出版物的摄影复制记录，其价值在于植物学出版史而非影像本身。公有领域意味着可自由利用。
+
+看这张记录先找出版信息与植物园题名，再想一本法文丛刊背后的巴西植物学网络——热带的实验室，用的是欧洲的语言。

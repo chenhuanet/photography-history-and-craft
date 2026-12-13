@@ -25,7 +25,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Portret_van_een_jongeman_in_un
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -75,8 +75,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e32430e886a9f36c2cda542574a13b105c5bb84fb8cf79b7e06e72f4850fa2de
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1880 至 1920 年间的 carte-de-visite 肖像照片：一位穿制服的年轻人，出自荷兰国家档案馆（Rijksmuseum，编号 RP-F-F00724-13-3），底片署名摄影师 Dirk Pander；来源维基共享资源，CC0 开放。
+  
+  源站著录说明：这张照片属于一册相册（album）的组成页，载体为硬纸卡基（foto carte-de-visite albumblad）——carte-de-visite 即「名片照」，1860 至 1900 年代流行的小尺寸肖像格式，常成册收藏，贴在 album 页上。制服提示画中人是军人、学生或职团成员，具体身份未著录。
+  
+  19 世纪末的 album 肖像多由商业照相馆制作，收藏者把亲友与名人照贴进册页，形成家族与社交的图像档案。
+  
+  看这张照片先看制服的样式、肩章与领口细节——格式越小，衣饰的信息越密；再想 album 的收藏语境：这张照片曾是谁的亲友册页里的一页。album 页的收藏语境，让一张小小的名片照成为家族记忆的载体。制服、肩章与领口的细节，是身份判断的全部线索。
 ---
 
 ![Portret van een jongeman in uniform, R](https://19century.chenhua.net/photos/1880s/auto-3a9da375-e32430e8.jpg)
 
-1880，跨地域。Rijksmuseum；来源：维基共享资源，馆藏编号 File:Portret van een jongeman in uniform, RP-F-F00724-13-3.jpg。这是一张摄影影像。
+一张约 1880 至 1920 年间的 carte-de-visite 肖像照片：一位穿制服的年轻人，出自荷兰国家档案馆（Rijksmuseum，编号 RP-F-F00724-13-3），底片署名摄影师 Dirk Pander；来源维基共享资源，CC0 开放。
+
+源站著录说明：这张照片属于一册相册（album）的组成页，载体为硬纸卡基（foto carte-de-visite albumblad）——carte-de-visite 即「名片照」，1860 至 1900 年代流行的小尺寸肖像格式，常成册收藏，贴在 album 页上。制服提示画中人是军人、学生或职团成员，具体身份未著录。
+
+19 世纪末的 album 肖像多由商业照相馆制作，收藏者把亲友与名人照贴进册页，形成家族与社交的图像档案。
+
+看这张照片先看制服的样式、肩章与领口细节——格式越小，衣饰的信息越密；再想 album 的收藏语境：这张照片曾是谁的亲友册页里的一页。album 页的收藏语境，让一张小小的名片照成为家族记忆的载体。制服、肩章与领口的细节，是身份判断的全部线索。

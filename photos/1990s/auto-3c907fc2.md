@@ -73,8 +73,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 4e0f5174b109b82edb2d9f5ee2cd8490a4db4ce8ef2f2f8a06e98651d5c5b5d3
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 1990 年 4 月 29 日的航天影像：STS-31 乘组在爱德华兹空军基地混凝土跑道旁、发现号轨道器前合影，编号 STS031-S-130。源站著录写明五人自左至右为霍利、小博尔登、沙利文、施赖弗与麦克坎德雷斯，任务顺利完成五天飞行。记录署名 NASA，公有领域。
+  
+  任务后的合影是航天的传统收尾：人、机器、完成的任务同框。STS-31 把哈勃送入轨道，五位宇航员里有两位将执行舱外活动、一位后来成为 NASA 局长——但这帧影像此刻只是一次平安落地后的普通合影：跑道、轨道器、五张笑脸。
+  
+  看这帧合影先找身后的发现号：机身的热釉瓦与轮胎——一架飞过的机器，落地后要重新变成「可飞」的样子。
 ---
 
 ![STS-31 crew poses on EAFB concrete runway after egressing Discovery](https://20century.chenhua.net/photos/1990s/auto-3c907fc2-4e0f5174.jpg)
 
-1990-04-29，太空。NASA；来源：维基共享资源，馆藏编号 File:STS-31 crew poses on EAFB concrete runway after egressing Discovery.jpg。这是一张航天影像。
+一帧 1990 年 4 月 29 日的航天影像：STS-31 乘组在爱德华兹空军基地混凝土跑道旁、发现号轨道器前合影，编号 STS031-S-130。源站著录写明五人自左至右为霍利、小博尔登、沙利文、施赖弗与麦克坎德雷斯，任务顺利完成五天飞行。记录署名 NASA，公有领域。
+
+任务后的合影是航天的传统收尾：人、机器、完成的任务同框。STS-31 把哈勃送入轨道，五位宇航员里有两位将执行舱外活动、一位后来成为 NASA 局长——但这帧影像此刻只是一次平安落地后的普通合影：跑道、轨道器、五张笑脸。
+
+看这帧合影先找身后的发现号：机身的热釉瓦与轮胎——一架飞过的机器，落地后要重新变成「可飞」的样子。

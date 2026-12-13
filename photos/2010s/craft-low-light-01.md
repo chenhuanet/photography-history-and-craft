@@ -60,12 +60,23 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/International_Space_Station_star_trails_-_JSC2012E039800.jpg/1920px-International_Space_Station_star_trails_-_JSC2012E039800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f2/International_Space_Station_star_trails_-_JSC2012E039800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2012 年 4 月 5 日从国际空间站拍摄的星轨照片，NASA 唐·佩蒂特（Don Pettit）摄，公有领域；源站编号 JSC2012E039800 为 NASA 影像档案号。
+  
+  原注的定位是「暗光拍摄的极限案例」：从空间站拍摄的星轨——长时间曝光把恒星移动拉成弧线。暗光拍摄的三件套是三脚架、长时间曝光、低感光度；星轨是它的极端形态，长时曝光把星星的运行轨迹画成圆弧。空间站上的拍摄更特殊：连地球的光都盖不住星轨的暗部，还要与轨道环境的震动对抗。
+  
+  这张照片把「长时间曝光」从地面搬到了近地轨道。
+  
+  看这张星轨先找圆心：所有弧线绕着天极转——圆心的位置决定曝光时长与跟踪方式，星轨是地球自转的签名。
 ---
 
 
 ![国际空间站星轨](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/International_Space_Station_star_trails_-_JSC2012E039800.jpg/1920px-International_Space_Station_star_trails_-_JSC2012E039800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2012 年 4 月 5 日从国际空间站拍摄的星轨照片，NASA 唐·佩蒂特（Don Pettit）摄，公有领域；源站编号 JSC2012E039800 为 NASA 影像档案号。
 
-2012，跨地域。NASA/Don Pettit；来源：维基共享资源，馆藏编号 File:International Space Station star trails - JSC2012E039800.jpg。从国际空间站拍摄的星轨：长时间曝光把恒星移动拉成弧线，暗光拍摄的极限案例。
+原注的定位是「暗光拍摄的极限案例」：从空间站拍摄的星轨——长时间曝光把恒星移动拉成弧线。暗光拍摄的三件套是三脚架、长时间曝光、低感光度；星轨是它的极端形态，长时曝光把星星的运行轨迹画成圆弧。空间站上的拍摄更特殊：连地球的光都盖不住星轨的暗部，还要与轨道环境的震动对抗。
 
-暗光拍摄的三件套：三脚架、长时间曝光、低感光度。星轨是极端形态——长时曝光把星星的运行轨迹画成圆弧，国际空间站上的星轨连地球的光都盖不住。看星轨先找圆心：所有弧线绕着天极转——圆心的位置决定曝光时长与跟踪方式，星轨是地球的自转签名。
+这张照片把「长时间曝光」从地面搬到了近地轨道。
+
+看这张星轨先找圆心：所有弧线绕着天极转——圆心的位置决定曝光时长与跟踪方式，星轨是地球自转的签名。

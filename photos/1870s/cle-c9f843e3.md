@@ -16,7 +16,7 @@ medium: 蛋白印相
 period: 1870s
 place: 跨地域
 china: false
-creator: John Burke (Irish, 1845–1915)
+creator: John Burke
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,26 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 686a582ac11a4463a6f0d80002157a54f53746e733b74664d37a4d078675569c
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1870 年的蛋白印相照片，题名《Kadm Villages and Pass, Left of Jumrood》（Jumrood 左侧的 Kadm 村庄与山口），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.g），CC0 1.0 开放。
+  
+  源站未提供画面著录，可确认的信息来自题名与作者背景：Burke 是常驻印度的爱尔兰摄影师，这批南亚照片属于他 1870 年代的行程记录；他后来在 1878 至 1880 年又随英军拍摄了第二次英阿战争影像，该馆同批入藏的多张照片即属那一组。题名中的 Jumrood 与 Kadm 均为地名音译，指向开伯尔山口一带的边境地带——照片记录的正是山地村寨与路口的地形。
+  
+  蛋白印相是当时随军与商业摄影的主流工艺，便于成册与存档。
+  
+  这类影像的价值在于：它们往往是一个地区最早的系统图像记录之一。
+  
+  看这张照片先找山口走向与村舍分布，再想照片的用途——边境地理在 1870 年代是军事与外交情报的一部分，照片即档案。
 ---
 
 ![Kadm Villages and Pass, Left of Jumrood](https://19century.chenhua.net/photos/1870s/cle-c9f843e3-686a582a.jpg)
 
-1870，跨地域。John Burke (Irish, 1845–1915)；来源：克利夫兰艺术博物馆，馆藏编号 2024.6.g。这是一张蛋白印相照片。
+一张 1870 年的蛋白印相照片，题名《Kadm Villages and Pass, Left of Jumrood》（Jumrood 左侧的 Kadm 村庄与山口），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.g），CC0 1.0 开放。
+
+源站未提供画面著录，可确认的信息来自题名与作者背景：Burke 是常驻印度的爱尔兰摄影师，这批南亚照片属于他 1870 年代的行程记录；他后来在 1878 至 1880 年又随英军拍摄了第二次英阿战争影像，该馆同批入藏的多张照片即属那一组。题名中的 Jumrood 与 Kadm 均为地名音译，指向开伯尔山口一带的边境地带——照片记录的正是山地村寨与路口的地形。
+
+蛋白印相是当时随军与商业摄影的主流工艺，便于成册与存档。
+
+这类影像的价值在于：它们往往是一个地区最早的系统图像记录之一。
+
+看这张照片先找山口走向与村舍分布，再想照片的用途——边境地理在 1870 年代是军事与外交情报的一部分，照片即档案。

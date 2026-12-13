@@ -16,7 +16,7 @@ medium: 航天影像
 period: 1970s
 place: Low Earth Orbit / Moscow / Central Pacific
 china: false
-creator: NASA Johnson Space Center
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +77,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 15c19b90ddd91cf5069210ed7b511bc4077961825079337d084662d1bf3a5f24
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 1975 年 7 月的航天影像：阿波罗-联盟测试计划期间，美国宇航员斯塔福德与苏联航天员列昂诺夫在舱口会面，编号 AST-03-191，拍摄于 7 月 17 至 19 日之间。源站著录写明：列昂诺夫在联盟号轨道舱内，斯塔福德在阿波罗对接舱内，列昂诺夫手里拿着相机。记录署名 NASA，公有领域。
+  
+  对接完成后的「串门」是这次任务最受关注的环节：两个系统的人第一次在轨道上进入彼此的舱段。列昂诺夫是苏联首位舱外活动宇航员，斯塔福德后来指令阿波罗-联盟测试计划——这帧影像拍下的两位，都是各自系统里的「第一次」保持者。相机在列昂诺夫手里，说明记录是双向的。
+  
+  看这帧影像先找舱口的宽度：两个人与一台相机，挤在两个国家飞船的接缝处——太空握手的物理尺寸。
 ---
 
 ![Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191)](https://20century.chenhua.net/photos/1970s/auto-a1f442c5-15c19b90.jpg)
 
-1975-07，太空。NASA Johnson Space Center；来源：维基共享资源，馆藏编号 File:Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191).jpg。这是一张航天影像。
+一帧 1975 年 7 月的航天影像：阿波罗-联盟测试计划期间，美国宇航员斯塔福德与苏联航天员列昂诺夫在舱口会面，编号 AST-03-191，拍摄于 7 月 17 至 19 日之间。源站著录写明：列昂诺夫在联盟号轨道舱内，斯塔福德在阿波罗对接舱内，列昂诺夫手里拿着相机。记录署名 NASA，公有领域。
+
+对接完成后的「串门」是这次任务最受关注的环节：两个系统的人第一次在轨道上进入彼此的舱段。列昂诺夫是苏联首位舱外活动宇航员，斯塔福德后来指令阿波罗-联盟测试计划——这帧影像拍下的两位，都是各自系统里的「第一次」保持者。相机在列昂诺夫手里，说明记录是双向的。
+
+看这帧影像先找舱口的宽度：两个人与一台相机，挤在两个国家飞船的接缝处——太空握手的物理尺寸。

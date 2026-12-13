@@ -81,8 +81,18 @@ image_original_sha256: 6791d57208b6f67bcc99c1b2c7670d82db72f3e4cfee28025e92c860b
 image_processing: long-edge-1600-q82
 title_original: Portrait of Billie Holiday and Mister,
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1947 年 2 月的爵士乐肖像照：歌手比莉·霍利迪（Billie Holiday）与一位「先生」（Mister）在纽约 Downbeat 俱乐部的合影。记录署名为国会图书馆藏，属威廉·P·戈特利布（William P. Gottlieb）爵士摄影集，底片为黑白、规格 2¼×2¼ 英寸，经维基共享资源开放，公有领域。
+  
+  比莉·霍利迪是 1940 年代最具影响力的美国歌手之一，Downbeat 是纽约她的常驻演出场所之一；戈特利布的俱乐部肖像系列把舞台上的瞬间定格为档案，这批底片后来成为爵士乐视觉史的核心收藏。裁切版本的画面更集中于人物本身，把俱乐部的背景压缩到最少——一张 1947 年的霍利迪，就是战后爵士黄金年代的一张脸。
+  
+  看这张肖像先看人物的姿态与眼神：霍利迪的神情、画面裁切后的构图——爵士歌手肖像的魔力，全在她的表情里——那是 1947 年的霍利迪，也是爵士史的定格。
 ---
 
 ![Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 (LOC, 5020400274, cropped)](https://20century.chenhua.net/photos/1940s/auto-5cac422d-6791d572.jpg)
 
-1947，北美。William P. Gottlieb；来源：维基共享资源，馆藏编号 File:Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 (LOC, 5020400274, cropped).jpg。这是一张摄影影像。
+一张约 1947 年 2 月的爵士乐肖像照：歌手比莉·霍利迪（Billie Holiday）与一位「先生」（Mister）在纽约 Downbeat 俱乐部的合影。记录署名为国会图书馆藏，属威廉·P·戈特利布（William P. Gottlieb）爵士摄影集，底片为黑白、规格 2¼×2¼ 英寸，经维基共享资源开放，公有领域。
+
+比莉·霍利迪是 1940 年代最具影响力的美国歌手之一，Downbeat 是纽约她的常驻演出场所之一；戈特利布的俱乐部肖像系列把舞台上的瞬间定格为档案，这批底片后来成为爵士乐视觉史的核心收藏。裁切版本的画面更集中于人物本身，把俱乐部的背景压缩到最少——一张 1947 年的霍利迪，就是战后爵士黄金年代的一张脸。
+
+看这张肖像先看人物的姿态与眼神：霍利迪的神情、画面裁切后的构图——爵士歌手肖像的魔力，全在她的表情里——那是 1947 年的霍利迪，也是爵士史的定格。

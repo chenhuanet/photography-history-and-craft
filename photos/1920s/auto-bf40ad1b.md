@@ -73,8 +73,22 @@ image_original_sha256: 8332fea260206fc6998863c69dd4a3625539fcdaafb8a850149772af6
 image_processing: long-edge-1600-q82
 title_original: 'The potato harvest (unknown date), by '
 title_note: 去除题名尾随空格
+note: |-
+  一张约 1923 年（不晚于 1923 年）的影像：意大利画家 Adolfo Tommasi 题下的《马铃薯收获》（La raccolta delle patate）。源站题名即画题，影像出版于 enricogallerie.com，记录未详署名，经维基共享资源开放，公有领域。
+  
+  画面是马铃薯收获的劳动场景：田野与农人构成主体；这类以摄影复制画作的影像，本身是画作进入公共流通的常见途径，复制品与原作在传播上互为镜像，也常常比原作更早进入公众视野。
+  
+  Tommasi（1851–1934）以托斯卡纳风景与风俗画著称，描绘乡村劳动是其常见题材；照片复制画作的方式，在世纪二十年代已是成熟的文化流通手段——名作的「分身」由此遍布报刊与家庭。
+  
+  看这张「照片」先分清画与摄影的层次——劳动场景在画框里被定格，又在复制品里第二次流通；题名的意大利文与英文并置，也是档案双语化的痕迹。
 ---
 
 ![The potato harvest (unknown date), by](https://20century.chenhua.net/photos/1920s/auto-bf40ad1b-8332fea2.jpg)
 
-1923，跨地域。Adolfo Tommasi；来源：维基共享资源，馆藏编号 File:The potato harvest (unknown date), by Adolfo Tommasi.jpg。这是一张摄影影像。
+一张约 1923 年（不晚于 1923 年）的影像：意大利画家 Adolfo Tommasi 题下的《马铃薯收获》（La raccolta delle patate）。源站题名即画题，影像出版于 enricogallerie.com，记录未详署名，经维基共享资源开放，公有领域。
+
+画面是马铃薯收获的劳动场景：田野与农人构成主体；这类以摄影复制画作的影像，本身是画作进入公共流通的常见途径，复制品与原作在传播上互为镜像，也常常比原作更早进入公众视野。
+
+Tommasi（1851–1934）以托斯卡纳风景与风俗画著称，描绘乡村劳动是其常见题材；照片复制画作的方式，在世纪二十年代已是成熟的文化流通手段——名作的「分身」由此遍布报刊与家庭。
+
+看这张「照片」先分清画与摄影的层次——劳动场景在画框里被定格，又在复制品里第二次流通；题名的意大利文与英文并置，也是档案双语化的痕迹。

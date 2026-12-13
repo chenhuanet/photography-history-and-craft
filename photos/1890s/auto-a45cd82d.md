@@ -70,8 +70,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: fe92a33ca661e5ca2b298b29f8f732b8853c469abbf14b9afa355ddb0ec85722
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1893 年的照片：教堂内部，一位希腊妇女点亮还愿灯（sanctuary lamp）。记录署名西奥多·拉利（Théodore Ralli），经维基共享资源开放，公有领域；源站题名标为「Church Interior (Ralli)」，另注「Greek Woman Lighting Sanctuary Lamp」。
+  
+  西奥多·拉利是希俄斯（Chios）希腊家族成员，家族在奥斯曼帝国与欧洲商界均有影响，拉利之名常见于地中海贸易网络。照片记录的是东正教传统：还愿灯（lampas / sanctuary lamp）点亮于圣像前，信众以点灯代祈祷——烛火是东正教堂里最持久的光源，照片以它为中心，等于记录了一次最日常的虔诚。1893 年的摄影对室内弱光仍是挑战，此帧的曝光与颗粒正是「暗部技术」的标本：烛焰、金底圣像与暗处的衣褶，构成光的层次。
+  
+  看这张照片先找圣像壁（iconostasis）：东正教堂里圣像壁分隔中殿与至圣所，是空间的骨架；再看点灯妇女的姿势——手、灯与烛焰的关系是动作的核心；最后看光比：烛火是唯一光源还是辅以窗光，决定画面的氛围。
 ---
 
 ![Church Interior (Ralli)](https://19century.chenhua.net/photos/1890s/auto-a45cd82d-fe92a33c.jpg)
 
-1893，跨地域。Théodore Ralli；来源：维基共享资源，馆藏编号 File:Church Interior (Ralli).jpg。这是一张摄影影像。
+一张 1893 年的照片：教堂内部，一位希腊妇女点亮还愿灯（sanctuary lamp）。记录署名西奥多·拉利（Théodore Ralli），经维基共享资源开放，公有领域；源站题名标为「Church Interior (Ralli)」，另注「Greek Woman Lighting Sanctuary Lamp」。
+
+西奥多·拉利是希俄斯（Chios）希腊家族成员，家族在奥斯曼帝国与欧洲商界均有影响，拉利之名常见于地中海贸易网络。照片记录的是东正教传统：还愿灯（lampas / sanctuary lamp）点亮于圣像前，信众以点灯代祈祷——烛火是东正教堂里最持久的光源，照片以它为中心，等于记录了一次最日常的虔诚。1893 年的摄影对室内弱光仍是挑战，此帧的曝光与颗粒正是「暗部技术」的标本：烛焰、金底圣像与暗处的衣褶，构成光的层次。
+
+看这张照片先找圣像壁（iconostasis）：东正教堂里圣像壁分隔中殿与至圣所，是空间的骨架；再看点灯妇女的姿势——手、灯与烛焰的关系是动作的核心；最后看光比：烛火是唯一光源还是辅以窗光，决定画面的氛围。

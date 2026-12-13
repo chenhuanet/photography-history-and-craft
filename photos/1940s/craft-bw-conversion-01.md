@@ -60,12 +60,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Adams_The_Tetons_and_the_Snake_River.jpg/1920px-Adams_The_Tetons_and_the_Snake_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/21/Adams_The_Tetons_and_the_Snake_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张安塞尔·亚当斯 1942 年拍摄的特顿山与蛇河黑白照片：记录来源维基共享资源，公有领域。画面呈现特顿山脉的尖锐山脊与蛇河的蜿蜒水面——这是亚当斯最著名的作品之一：1942 年他从直升机上俯拍，山脊的棱线与河流的曲线构成罕见的几何构图；区域曝光法把黑白影调分级推到极致，是黑白转换的标杆。黑白不是去掉颜色，是重新分配影调：彩色场景转黑白时，红镜压暗天空、黄镜提亮皮肤、绿镜拉开植被——滤镜决定哪种颜色变亮哪种变暗。亚当斯的区域曝光法把黑白影调分级推到极致：从纯黑到纯白分十个区，每个区有独立的曝光与显影策略——天空的蓝变多深、云的高光保留多少，都是算出来的。
+  
+  这张照片先找十个区：从天空到山脊到水面，影调分了几级；再看棱线——构图的几何学藏在取景里。
 ---
 
 
 ![特顿山与蛇河（亚当斯）](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Adams_The_Tetons_and_the_Snake_River.jpg/1920px-Adams_The_Tetons_and_the_Snake_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张安塞尔·亚当斯 1942 年拍摄的特顿山与蛇河黑白照片：记录来源维基共享资源，公有领域。画面呈现特顿山脉的尖锐山脊与蛇河的蜿蜒水面——这是亚当斯最著名的作品之一：1942 年他从直升机上俯拍，山脊的棱线与河流的曲线构成罕见的几何构图；区域曝光法把黑白影调分级推到极致，是黑白转换的标杆。黑白不是去掉颜色，是重新分配影调：彩色场景转黑白时，红镜压暗天空、黄镜提亮皮肤、绿镜拉开植被——滤镜决定哪种颜色变亮哪种变暗。亚当斯的区域曝光法把黑白影调分级推到极致：从纯黑到纯白分十个区，每个区有独立的曝光与显影策略——天空的蓝变多深、云的高光保留多少，都是算出来的。
 
-1942，北美。Ansel Adams；来源：维基共享资源，馆藏编号 File:Adams The Tetons and the Snake River.jpg。安塞尔·亚当斯 1942 年的《特顿山与蛇河》：区域曝光法把黑白影调分级推到极致，是黑白转换的标杆。
-
-黑白不是去掉颜色，是重新分配影调。彩色场景转黑白时，红镜压暗天空、黄镜提亮皮肤、绿镜拉开植被——滤镜决定哪种颜色变亮哪种变暗。亚当斯的区域曝光法把黑白影调分级推到极致：从纯黑到纯白分十个区，每个区有独立的曝光与显影策略。
+这张照片先找十个区：从天空到山脊到水面，影调分了几级；再看棱线——构图的几何学藏在取景里。

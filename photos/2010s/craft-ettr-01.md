@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Jack_and_the_light_meter_%285659601382%29.jpg/1920px-Jack_and_the_light_meter_%285659601382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/74/Jack_and_the_light_meter_%285659601382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2011 年 4 月 23 日由 marsupium photography 拍摄的手持测光表实拍照片：记录来源维基共享资源，授权 CC BY-SA 2.0。画面呈现摄影师手持测光表读数为拍摄做曝光计划——向右曝光（ETTR）的核心就是先看测光与直方图，再决定整体曝光量；测光表读的是光量，直方图读的是分布，两者结合才能决定「往哪边曝」，测光表是计划的起点，直方图是计划的校对。向右曝光（ETTR，Expose To The Right）：在不过曝的前提下尽量让直方图靠右，最大化信噪比——暗部细节被更多光子记录，后期压暗时噪声最小；入射式测光表不反光测光，暗场景与逆光下比反射式更稳——它读的是照向被摄体的光，不是反射回来的光；「向右」不是「过曝」，红线是高光不溢出。
+  
+  这张照片先找测光表的读数窗口——曝光计划的起点；再想 ETTR 的逻辑：宁可右曝不可欠曝，直方图靠右是信噪比的最大化。
 ---
 
 
 ![手持测光表实拍](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Jack_and_the_light_meter_%285659601382%29.jpg/1920px-Jack_and_the_light_meter_%285659601382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2011 年 4 月 23 日由 marsupium photography 拍摄的手持测光表实拍照片：记录来源维基共享资源，授权 CC BY-SA 2.0。画面呈现摄影师手持测光表读数为拍摄做曝光计划——向右曝光（ETTR）的核心就是先看测光与直方图，再决定整体曝光量；测光表读的是光量，直方图读的是分布，两者结合才能决定「往哪边曝」，测光表是计划的起点，直方图是计划的校对。向右曝光（ETTR，Expose To The Right）：在不过曝的前提下尽量让直方图靠右，最大化信噪比——暗部细节被更多光子记录，后期压暗时噪声最小；入射式测光表不反光测光，暗场景与逆光下比反射式更稳——它读的是照向被摄体的光，不是反射回来的光；「向右」不是「过曝」，红线是高光不溢出。
 
-2011，跨地域。marsupium photography；来源：维基共享资源，馆藏编号 File:Jack and the light meter (5659601382).jpg。摄影师手持测光表读数为拍摄做曝光计划：向右曝光（ETTR）的核心就是先看测光与直方图，再决定整体曝光量。
-
-向右曝光（ETTR，Expose To The Right）：在不过曝的前提下尽量让直方图靠右，最大化信噪比。入射式测光表不反光测光，暗场景与逆光下比反射式更稳——它读的是照向被摄体的光，不是反射回来的光。
+这张照片先找测光表的读数窗口——曝光计划的起点；再想 ETTR 的逻辑：宁可右曝不可欠曝，直方图靠右是信噪比的最大化。

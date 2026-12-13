@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 中国
 china: true
-creator: William Pryor Floyd (British, 1834–c. 1900)
+creator: William Pryor Floyd
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 81ea9e957852382635e52ed3501cba88a9f71964decda3b5c44f9bff9d9a21ac
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1866–73 年间的照片：《无题（河流，中国香港的河流）》。记录署名英国摄影师弗洛伊德（William Pryor Floyd，1834–约 1900），藏克利夫兰艺术博物馆（编号 2020.235），CC0 开放。源站未附著录描述，画面以题名为准。
+  
+  弗洛伊德是 1860–70 年代香港的执业摄影师，其作品覆盖港岛街景、海湾与海岸线；这张「河流」影像属其风景系列，题名中的「或澳门」说明藏馆也无法完全确定具体水域——殖民港口的水道与丘陵正是这类影像的常见题材。1866–73 年间，香港的摄影正从旅行记录转向商业影楼经营。
+  
+  看这张照片先找水面的交通工具与岸线聚落：河流是港口经济的血管，影像里的船、渡头与沿岸屋舍构成一幅没有文字的水路经济图。
 ---
 
 ![Untitled (River, Hong Kong or Macau, China)](https://19century.chenhua.net/photos/1860s/cle-1e6bf358-81ea9e95.jpg)
 
-1866–73，中国。William Pryor Floyd (British, 1834–c. 1900)；来源：克利夫兰艺术博物馆，馆藏编号 2020.235。这是一张摄影影像。
+一张 1866–73 年间的照片：《无题（河流，中国香港的河流）》。记录署名英国摄影师弗洛伊德（William Pryor Floyd，1834–约 1900），藏克利夫兰艺术博物馆（编号 2020.235），CC0 开放。源站未附著录描述，画面以题名为准。
+
+弗洛伊德是 1860–70 年代香港的执业摄影师，其作品覆盖港岛街景、海湾与海岸线；这张「河流」影像属其风景系列，题名中的「或澳门」说明藏馆也无法完全确定具体水域——殖民港口的水道与丘陵正是这类影像的常见题材。1866–73 年间，香港的摄影正从旅行记录转向商业影楼经营。
+
+看这张照片先找水面的交通工具与岸线聚落：河流是港口经济的血管，影像里的船、渡头与沿岸屋舍构成一幅没有文字的水路经济图。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 跨地域
 china: false
-creator: Raja Deen Dayal (Indian, 1844–1905)
+creator: Raja Deen Dayal
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 7d7335e0fc6fa6c27b0a3f0084a237a4a97fb84c75b650ad0306b749d99b1bdd
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1886 年的肖像照片「His Highness the Maharaja of Rewa」：雷瓦（Rewa）土邦王公殿下（His Highness the Maharaja of Rewa）的正式肖像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2016.266.17），CC0 开放。
+  
+  1886 年 Deen Dayal 为雷瓦宫廷做了一次成组拍摄：王公单像、祈祷像、与首领合影、与同学合影同册并存，这套「王公影像档案」功能上接近宫廷的正统肖像集——王公需要被记录，摄影师需要被信任。单帧肖像是其中规格最高的一帧。看这张照片先看肖像的规制：王公的冠饰、披饰与坐姿，19 世纪土邦王公的正式肖像有一套高度仪式化的视觉语言——每一处都是权力的声明；肖像的价值不在表情，而在整套符号的完整性。肖像的价值不在表情，而在整套符号的完整性——仪式化视觉语言的范本。王公需要被记录，摄影师需要被信任，这套档案是双方的契约。
 ---
 
 ![His Highness the Maharaja of Rewa](https://19century.chenhua.net/photos/1880s/cle-ba751bbb-7d7335e0.jpg)
 
-1886，跨地域。Raja Deen Dayal (Indian, 1844–1905)；来源：克利夫兰艺术博物馆，馆藏编号 2016.266.17。这是一张摄影影像。
+一张 1886 年的肖像照片「His Highness the Maharaja of Rewa」：雷瓦（Rewa）土邦王公殿下（His Highness the Maharaja of Rewa）的正式肖像。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2016.266.17），CC0 开放。
+
+1886 年 Deen Dayal 为雷瓦宫廷做了一次成组拍摄：王公单像、祈祷像、与首领合影、与同学合影同册并存，这套「王公影像档案」功能上接近宫廷的正统肖像集——王公需要被记录，摄影师需要被信任。单帧肖像是其中规格最高的一帧。看这张照片先看肖像的规制：王公的冠饰、披饰与坐姿，19 世纪土邦王公的正式肖像有一套高度仪式化的视觉语言——每一处都是权力的声明；肖像的价值不在表情，而在整套符号的完整性。肖像的价值不在表情，而在整套符号的完整性——仪式化视觉语言的范本。王公需要被记录，摄影师需要被信任，这套档案是双方的契约。

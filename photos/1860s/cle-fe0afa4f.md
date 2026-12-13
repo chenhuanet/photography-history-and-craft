@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 跨地域
 china: false
-creator: Ludovico Wolfgang Hart (British)
+creator: Ludovico Wolfgang Hart
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9134a2fb9c336b8118c8bfcede0f1acfb7de4ac19509f8e4a6b5077e4e0c9fb6
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1864 年的影像：阿拉伯乐师（Arab Musicians）。记录署名英国摄影家 Ludovico Wolfgang Hart，现藏克利夫兰艺术博物馆（编号 1995.236），以 CC0 开放。
+  
+  源站著录只给出题名，画面细节待核。1860 年代的中东与北非是欧洲旅行者与摄影师的新题材区，人物与风俗照片是图集的常见内容：乐师、市集、服饰，构成「东方日常」的图像目录——这些照片多面向欧洲市场发行，是当时「东方学」趣味的一部分。这类照片的价值在「在场」：摄影术让远方的声音第一次有了可视的记录——乐器、姿态与合奏的关系，都是读一段地方音乐史的入口；1864 年的留声时代尚未到来，照片是唯一的现场，也是最接近现场的东西。
+  
+  看这张照片先找乐器：形制、持握方式与演奏姿态；再看人的排列——合奏的位置关系，往往藏着音乐的社会结构。
 ---
 
 ![Arab Musicians](https://19century.chenhua.net/photos/1860s/cle-fe0afa4f-9134a2fb.jpg)
 
-1864，跨地域。Ludovico Wolfgang Hart (British)；来源：克利夫兰艺术博物馆，馆藏编号 1995.236。这是一张摄影影像。
+一张 1864 年的影像：阿拉伯乐师（Arab Musicians）。记录署名英国摄影家 Ludovico Wolfgang Hart，现藏克利夫兰艺术博物馆（编号 1995.236），以 CC0 开放。
+
+源站著录只给出题名，画面细节待核。1860 年代的中东与北非是欧洲旅行者与摄影师的新题材区，人物与风俗照片是图集的常见内容：乐师、市集、服饰，构成「东方日常」的图像目录——这些照片多面向欧洲市场发行，是当时「东方学」趣味的一部分。这类照片的价值在「在场」：摄影术让远方的声音第一次有了可视的记录——乐器、姿态与合奏的关系，都是读一段地方音乐史的入口；1864 年的留声时代尚未到来，照片是唯一的现场，也是最接近现场的东西。
+
+看这张照片先找乐器：形制、持握方式与演奏姿态；再看人的排列——合奏的位置关系，往往藏着音乐的社会结构。

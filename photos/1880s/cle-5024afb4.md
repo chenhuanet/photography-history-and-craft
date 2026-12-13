@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 跨地域
 china: false
-creator: Raja Deen Dayal (Indian, 1844–1905)
+creator: Raja Deen Dayal
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 2c36b94925554da178898044cd9cc3e81be71105f2027486f922d16bb627e90b
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1882 至 1887 年间的纪实照片「Captain Watkins and Non Com. officers」：沃特金斯上尉（Captain Watkins）与军士军官（non-commissioned officers）的合影。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.1），CC0 开放。
+  
+  英属印度军队的连队级合影是军事影像的基础品类：军官与军士同框，记录的是日常指挥链的实貌。1880 年代的驻地摄影棚以军官客户为主，这类合影常被军官自行购买留存，随调动带往新的驻地——合影是流动的档案，跟着人走。看这张照片先数军衔：制服与肩章区分军官与军士，合影里的位置安排本身就是军内等级的图解——连队影像的价值正在于这种「无序中的秩序」：谁挨着上尉、谁站在边缘，都是一份无声的名册。合影是流动的档案，跟着人走——连队影像的价值在无序中的秩序。合影是流动的档案，跟着人走——随调动抵达新驻地。
 ---
 
 ![Captain Watkins and Non Com. officers](https://19century.chenhua.net/photos/1880s/cle-5024afb4-2c36b949.jpg)
 
-c. 1882–87，跨地域。Raja Deen Dayal (Indian, 1844–1905)；来源：克利夫兰艺术博物馆，馆藏编号 2023.121.1。这是一张摄影影像。
+一张约 1882 至 1887 年间的纪实照片「Captain Watkins and Non Com. officers」：沃特金斯上尉（Captain Watkins）与军士军官（non-commissioned officers）的合影。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.1），CC0 开放。
+
+英属印度军队的连队级合影是军事影像的基础品类：军官与军士同框，记录的是日常指挥链的实貌。1880 年代的驻地摄影棚以军官客户为主，这类合影常被军官自行购买留存，随调动带往新的驻地——合影是流动的档案，跟着人走。看这张照片先数军衔：制服与肩章区分军官与军士，合影里的位置安排本身就是军内等级的图解——连队影像的价值正在于这种「无序中的秩序」：谁挨着上尉、谁站在边缘，都是一份无声的名册。合影是流动的档案，跟着人走——连队影像的价值在无序中的秩序。合影是流动的档案，跟着人走——随调动抵达新驻地。

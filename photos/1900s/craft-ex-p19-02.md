@@ -59,8 +59,14 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/c/cf/Vintage_Railway_Album-_3_%28detail%29_-_signal_box_possibly_at_Harrow_%26_Wealdstone_%284728309305%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/cf/Vintage_Railway_Album-_3_%28detail%29_-_signal_box_possibly_at_Harrow_%26_Wealdstone_%284728309305%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1900 年前后铁路相册细节的照片：内容为信号楼照片，拍摄地据信可能是英国哈罗与韦尔德斯通（Harrow & Wealdstone）的信号楼，记录由汉利（London Hanwell）的 whatsthatpicture 上传，来源维基共享资源，授权 CC BY 2.0。画面呈现老照片的棕褐影调——信号楼是铁路系统的神经中枢，道岔与进路由此控制，铁路公司为其留下了大量档案照片：每一座信号楼都是线路图上不起眼却致命的小小的建筑；这本「老铁路相册」把零散的影像按线路与站点装订成册，是民间铁路档案的典型形态，铁路迷的收藏传统由此延续。蛋白与盐纸时代的影调以棕褐为主：早期印相工艺的化学特性让照片自带温暖的年代色。
+  
+  这张照片先看棕褐的均匀度——印相纸与药液的批次差异会在色相里留下痕迹；再看信号楼的结构——铁路档案的取景总是把「设施」放在中心。
 ---
 
 ![老铁路相册细节](https://upload.wikimedia.org/wikipedia/commons/c/cf/Vintage_Railway_Album-_3_%28detail%29_-_signal_box_possibly_at_Harrow_%26_Wealdstone_%284728309305%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
-1900，欧洲。whatsthatpicture from Hanwell, London, UK；来源：维基共享资源，馆藏编号 File:Vintage Railway Album- 3 (detail) - signal box possibly at Harrow & Wealdstone (4728309305).jpg。1900年前后的铁路相册细节：信号楼照片的棕褐影调——蛋白与盐纸时代的色相记忆。
+一张 1900 年前后铁路相册细节的照片：内容为信号楼照片，拍摄地据信可能是英国哈罗与韦尔德斯通（Harrow & Wealdstone）的信号楼，记录由汉利（London Hanwell）的 whatsthatpicture 上传，来源维基共享资源，授权 CC BY 2.0。画面呈现老照片的棕褐影调——信号楼是铁路系统的神经中枢，道岔与进路由此控制，铁路公司为其留下了大量档案照片：每一座信号楼都是线路图上不起眼却致命的小小的建筑；这本「老铁路相册」把零散的影像按线路与站点装订成册，是民间铁路档案的典型形态，铁路迷的收藏传统由此延续。蛋白与盐纸时代的影调以棕褐为主：早期印相工艺的化学特性让照片自带温暖的年代色。
+
+这张照片先看棕褐的均匀度——印相纸与药液的批次差异会在色相里留下痕迹；再看信号楼的结构——铁路档案的取景总是把「设施」放在中心。

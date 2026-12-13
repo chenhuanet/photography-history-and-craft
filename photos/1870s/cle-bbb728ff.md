@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1870s
 place: 跨地域
 china: false
-creator: Charles Marville (French, 1813–1879)
+creator: Charles Marville
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,26 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: c68c93fe8a974e62364ba11e1b6c76b4fe075daee76466a983f730c2d93e12c9
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1875 年的摄影影像，题名《Opéra (Rostral Column)》（歌剧院，Corso 大街的圆柱），作者为法国摄影家查尔斯·马维尔（Charles Marville，1813–1879）；记录归属跨地域，现藏克利夫兰艺术博物馆（馆藏编号 2006.6），CC0 1.0 开放。
+  
+  源站未提供画面著录，可确认的信息来自题名与作者：马维尔是奥斯曼改造时期巴黎的官方记录摄影师，留下了数千张旧城街景与新建街道的照片。「Rostral Column」指新建歌剧院周边街道上的圆柱，这类纪念柱以浮雕与铭文装点城市。
+  
+  1870 年代正是巴黎面貌剧变的时期，马维尔的工作就是为这场改造留下图像证据。
+  
+  这张照片因此既是街道记录，也是城市档案。
+  
+  看这张照片先看柱身与周边街景的关系，再想照片背后的双重时间——柱立起来，城正在被改造，照片同时属于两个巴黎。这类纪念柱既是街景装饰，也是王朝叙事的公共符号。
 ---
 
 ![Opéra (Rostral Column)](https://19century.chenhua.net/photos/1870s/cle-bbb728ff-c68c93fe.jpg)
 
-c. 1875，跨地域。Charles Marville (French, 1813–1879)；来源：克利夫兰艺术博物馆，馆藏编号 2006.6。这是一张摄影影像。
+一张约 1875 年的摄影影像，题名《Opéra (Rostral Column)》（歌剧院，Corso 大街的圆柱），作者为法国摄影家查尔斯·马维尔（Charles Marville，1813–1879）；记录归属跨地域，现藏克利夫兰艺术博物馆（馆藏编号 2006.6），CC0 1.0 开放。
+
+源站未提供画面著录，可确认的信息来自题名与作者：马维尔是奥斯曼改造时期巴黎的官方记录摄影师，留下了数千张旧城街景与新建街道的照片。「Rostral Column」指新建歌剧院周边街道上的圆柱，这类纪念柱以浮雕与铭文装点城市。
+
+1870 年代正是巴黎面貌剧变的时期，马维尔的工作就是为这场改造留下图像证据。
+
+这张照片因此既是街道记录，也是城市档案。
+
+看这张照片先看柱身与周边街景的关系，再想照片背后的双重时间——柱立起来，城正在被改造，照片同时属于两个巴黎。这类纪念柱既是街景装饰，也是王朝叙事的公共符号。

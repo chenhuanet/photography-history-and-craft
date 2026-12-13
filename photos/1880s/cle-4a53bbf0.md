@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 南亚
 china: false
-creator: Raja Deen Dayal (Indian, 1844–1905)
+creator: Raja Deen Dayal
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 1ef04ee98328341dfc13dda4e2ed86320bd69ed8bdcaadaecf5714628efe7c57
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1882 至 1887 年间的纪实照片：占西专员公署（Commissioner’s house）建筑外观，位于相片正面。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.10.1），CC0 开放。
+  
+  专员（Commissioner）是英属印度分区的行政长官，其官邸是驻地的权力地标；Deen Dayal 拍摄了大量驻地建筑——官邸、教堂、兵营——它们与人物合影共同构成 1880 年代占西的「城市档案」，而这类建筑影像在当时的留存极为有限，是重建驻地城镇面貌的少数材料。看这张照片先找建筑的细部：外廊、窗户与屋顶的形式是殖民时期公共建筑的通用语汇；再看镜头前有无行人——官邸影像的价值一半在建筑，一半在其周围的生活痕迹；同一页上还有牧师居所与无题帧，一页拼出一段驻地史。一页拼出一段驻地史：官邸、牧师居所与无题帧同页，行政与宗教互为注脚。
 ---
 
 ![Commissioner's house, Jhansi (recto)](https://19century.chenhua.net/photos/1880s/cle-4a53bbf0-1ef04ee9.jpg)
 
-c. 1882–87，南亚。Raja Deen Dayal (Indian, 1844–1905)；来源：克利夫兰艺术博物馆，馆藏编号 2023.121.10.1。这是一张摄影影像。
+一张约 1882 至 1887 年间的纪实照片：占西专员公署（Commissioner’s house）建筑外观，位于相片正面。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.10.1），CC0 开放。
+
+专员（Commissioner）是英属印度分区的行政长官，其官邸是驻地的权力地标；Deen Dayal 拍摄了大量驻地建筑——官邸、教堂、兵营——它们与人物合影共同构成 1880 年代占西的「城市档案」，而这类建筑影像在当时的留存极为有限，是重建驻地城镇面貌的少数材料。看这张照片先找建筑的细部：外廊、窗户与屋顶的形式是殖民时期公共建筑的通用语汇；再看镜头前有无行人——官邸影像的价值一半在建筑，一半在其周围的生活痕迹；同一页上还有牧师居所与无题帧，一页拼出一段驻地史。一页拼出一段驻地史：官邸、牧师居所与无题帧同页，行政与宗教互为注脚。

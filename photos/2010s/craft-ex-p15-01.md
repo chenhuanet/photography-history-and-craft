@@ -60,12 +60,23 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/5/5f/Friends_-_Bergen%2C_Norway_-_Black_and_white_street_photography_%2821278482230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5f/Friends_-_Bergen%2C_Norway_-_Black_and_white_street_photography_%2821278482230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2015 年 8 月 13 日傍晚拍摄于挪威卑尔根的黑白街头照片：街头的朋友，来自里斯本的 Giuseppe Milo 摄，CC BY 2.0 授权；源站题名著明「黑白街头摄影」。
+  
+  原注点出了这张照片的手法：拿走颜色之后，明暗把朋友从背景里请出来。雾是天然的柔光罩，黑白把层次让给影调——卑尔根的朋友在黑白里只剩形状与光。黑白不是去掉颜色，是重新分配影调：彩色世界里靠色相区分的东西，在黑白里全靠明度分层。
+  
+  卑尔根多雾多雨，这种天气对彩色摄影是麻烦，对黑白摄影却是免费的柔光箱。
+  
+  看这张照片先找影调分层：雾把远景压成灰、人物压成黑——黑白摄影比的就是灰阶的层次，颜色退场后影调独奏。
 ---
 
 
 ![卑尔根的朋友](https://upload.wikimedia.org/wikipedia/commons/5/5f/Friends_-_Bergen%2C_Norway_-_Black_and_white_street_photography_%2821278482230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2015 年 8 月 13 日傍晚拍摄于挪威卑尔根的黑白街头照片：街头的朋友，来自里斯本的 Giuseppe Milo 摄，CC BY 2.0 授权；源站题名著明「黑白街头摄影」。
 
-2015，欧洲。Giuseppe Milo from Lisbon, Portugal；来源：维基共享资源，馆藏编号 File:Friends - Bergen, Norway - Black and white street photography (21278482230).jpg。卑尔根街头的黑白人像：拿走颜色之后，明暗把朋友从背景里请出来。
+原注点出了这张照片的手法：拿走颜色之后，明暗把朋友从背景里请出来。雾是天然的柔光罩，黑白把层次让给影调——卑尔根的朋友在黑白里只剩形状与光。黑白不是去掉颜色，是重新分配影调：彩色世界里靠色相区分的东西，在黑白里全靠明度分层。
 
-黑白之眼练习：雾是天然的柔光罩，黑白把层次让给影调；卑尔根的朋友在黑白里只剩形状与光。黑白不是去掉颜色，是重新分配影调。看黑白先找影调分层：雾把远景压成灰、人物压成黑——黑白摄影比的就是灰阶的层次，颜色退场后影调独奏。
+卑尔根多雾多雨，这种天气对彩色摄影是麻烦，对黑白摄影却是免费的柔光箱。
+
+看这张照片先找影调分层：雾把远景压成灰、人物压成黑——黑白摄影比的就是灰阶的层次，颜色退场后影调独奏。

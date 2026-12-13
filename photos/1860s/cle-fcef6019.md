@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 跨地域
 china: false
-creator: Louis-Théophile Marie Rousselet (French, 1845–1929)
+creator: Louis-Théophile Marie Rousselet
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 48b6472f2687300b9863e5c62dfccfa4369ac989a10f1f9a71e54ecd56efda7c
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影影像：阿拉哈巴德（Allahabad）的一座欧洲人住宅。记录署名法国摄影家 Louis-Théophile Marie Rousselet（1845–1929），现藏克利夫兰艺术博物馆（编号 2022.58.30），以 CC0 开放。
+  
+  源站著录只给出题名，画面细节待核。阿拉哈巴德是恒河与亚穆纳河交汇处的城市，英属印度时期是重要的行政与军事中心，城郊分布着欧洲人住宅区。这类「欧洲住宅」照片拍的是殖民生活的空间：房屋、花园、围墙，把英国的居住方式移植到南亚；源站著录未详细节，但住宅照片的价值正在「日常性」——它记录的不是大事件，而是异乡生活的具体形态。
+  
+  看这张照片先找建筑的形式：廊柱、百叶窗、屋顶的形制，是读殖民建筑的基本线索；再看花园与道路——住宅照片里的环境，往往比住宅本身更能说明时代。
 ---
 
 ![European House, Allahabad](https://19century.chenhua.net/photos/1860s/cle-fcef6019-48b6472f.jpg)
 
-1865–68, published 1869–70，跨地域。Louis-Théophile Marie Rousselet (French, 1845–1929)；来源：克利夫兰艺术博物馆，馆藏编号 2022.58.30。这是一张摄影影像。
+一张 1865 至 1868 年间拍摄、1869 至 1870 年间刊行的摄影影像：阿拉哈巴德（Allahabad）的一座欧洲人住宅。记录署名法国摄影家 Louis-Théophile Marie Rousselet（1845–1929），现藏克利夫兰艺术博物馆（编号 2022.58.30），以 CC0 开放。
+
+源站著录只给出题名，画面细节待核。阿拉哈巴德是恒河与亚穆纳河交汇处的城市，英属印度时期是重要的行政与军事中心，城郊分布着欧洲人住宅区。这类「欧洲住宅」照片拍的是殖民生活的空间：房屋、花园、围墙，把英国的居住方式移植到南亚；源站著录未详细节，但住宅照片的价值正在「日常性」——它记录的不是大事件，而是异乡生活的具体形态。
+
+看这张照片先找建筑的形式：廊柱、百叶窗、屋顶的形制，是读殖民建筑的基本线索；再看花园与道路——住宅照片里的环境，往往比住宅本身更能说明时代。

@@ -79,8 +79,22 @@ image_original_sha256: af8fac085b3e0ad9f49a0a12a7aca2f198bfe856a34fb0e5ec294019b
 image_processing: long-edge-1600-q82
 title_original: 'In 1922 trouwt Lord Louis Mountbatten '
 title_note: 按源站描述补全题名
+note: |-
+  一张 1922 年的英国纪实照片：Louis Mountbatten（1900–1979）与 Edwina Ashley 的婚礼。荷兰 Spaarnestad 影像档案（编号 SFA022002978）著录：Ashley 为当时英国最富有的女继承人，Mountbatten 后成为末代印度总督，档案并提及后续史实。记录未署名作者，1922 年，经维基共享资源开放，公有领域。
+  
+  画面是婚礼场景的记录：新人与宾客构成主体；档案的文字著录把人物关系与后续命运一并交代，照片因此不只是影像，而是一段被注释过的历史。
+  
+  1922 年的这场联姻在英国报刊是头条话题：贵族军官与巨额继承人的结合，是那个年代社交版面的固定题材；婚礼照片的排场本身就是阶层信息，宾客名单与仪式规格都是时代的注脚。
+  
+  看这张照片先看婚礼的阵容与场合——一张照片里的财富与门第，比社论更直白；档案著录的后续评述提醒我们，照片只保存瞬间，命运在照片之外。
 ---
 
 ![In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van Engeland, SFA022002978](https://20century.chenhua.net/photos/1920s/auto-ae21f7cb-af8fac08.jpg)
 
-1922，跨地域。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:In 1922 trouwt Lord Louis Mountbatten (1900-1979) met de destijds rijkste erfdochter van Engeland, SFA022002978.jpg。这是一张摄影影像。
+一张 1922 年的英国纪实照片：Louis Mountbatten（1900–1979）与 Edwina Ashley 的婚礼。荷兰 Spaarnestad 影像档案（编号 SFA022002978）著录：Ashley 为当时英国最富有的女继承人，Mountbatten 后成为末代印度总督，档案并提及后续史实。记录未署名作者，1922 年，经维基共享资源开放，公有领域。
+
+画面是婚礼场景的记录：新人与宾客构成主体；档案的文字著录把人物关系与后续命运一并交代，照片因此不只是影像，而是一段被注释过的历史。
+
+1922 年的这场联姻在英国报刊是头条话题：贵族军官与巨额继承人的结合，是那个年代社交版面的固定题材；婚礼照片的排场本身就是阶层信息，宾客名单与仪式规格都是时代的注脚。
+
+看这张照片先看婚礼的阵容与场合——一张照片里的财富与门第，比社论更直白；档案著录的后续评述提醒我们，照片只保存瞬间，命运在照片之外。

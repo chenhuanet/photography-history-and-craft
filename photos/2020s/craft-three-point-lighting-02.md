@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Three_point_lighting_front.jpg/1920px-Three_point_lighting_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/49/Three_point_lighting_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2020 年 1 月 23 日中午拍摄的布光设置照片：同一三点布光设置的正面视角，SweetCanadianMullet 摄，CC BY-SA 4.0 授权；源站题名即「三点布光 正面」。
+  
+  原注的读法是「被摄体、灯位与相机的三角关系」：可见被摄体、灯位与相机的三角关系。三点布光：主光定调、辅光补暗、轮廓光分离背景——主光与辅光的光比决定反差，轮廓光把主体从背景里拎出来，这是人像布光的最小完整方案；正面视角补全了背面视角看不到的被摄体与相机位置。
+  
+  看这张正面图先找被摄体与相机的位置：三盏灯围着被摄体成三角，相机在三角的缺口处——正面与背面两个视角合起来，灯位关系才完整。
 ---
 
 
 ![三点布光设置（正面视角）](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Three_point_lighting_front.jpg/1920px-Three_point_lighting_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2020 年 1 月 23 日中午拍摄的布光设置照片：同一三点布光设置的正面视角，SweetCanadianMullet 摄，CC BY-SA 4.0 授权；源站题名即「三点布光 正面」。
 
-2020，跨地域。SweetCanadianMullet；来源：维基共享资源，馆藏编号 File:Three point lighting front.jpg。同一三点布光设置的正面视角，可见被摄体、灯位与相机的三角关系。
+原注的读法是「被摄体、灯位与相机的三角关系」：可见被摄体、灯位与相机的三角关系。三点布光：主光定调、辅光补暗、轮廓光分离背景——主光与辅光的光比决定反差，轮廓光把主体从背景里拎出来，这是人像布光的最小完整方案；正面视角补全了背面视角看不到的被摄体与相机位置。
 
-三点布光：主光定调、辅光补暗、轮廓光分离背景。主光与辅光的光比决定反差，轮廓光把主体从背景里拎出来——这是人像布光的最小完整方案，从背面与正面两个视角看灯位关系一目了然。看三点布光先找三角：主光、辅光、轮廓光围着被摄体成三角——光比定反差，轮廓光定分离。
+看这张正面图先找被摄体与相机的位置：三盏灯围着被摄体成三角，相机在三角的缺口处——正面与背面两个视角合起来，灯位关系才完整。

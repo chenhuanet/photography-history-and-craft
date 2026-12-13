@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/a/a1/Photographic_darkroom%2C_probably_Geoff_Charles%27s_darkroom%2C_Bangor_%281532104%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a1/Photographic_darkroom%2C_probably_Geoff_Charles%27s_darkroom%2C_Bangor_%281532104%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1969 年 12 月 1 日英国班戈（Bangor）摄影暗房的照片：记录署名杰夫·查尔斯（Geoff Charles，1923–2005），藏于大不列颠图库（编号 1532104），来源维基共享资源，授权 CC BY-SA 4.0。画面呈现暗房的标准配置：放大机、显影盘与安全灯各司其位——查尔斯是地质学家兼业余摄影家，他的暗房是战后业余摄影的缩影；业余暗房的标准配置不豪华，但放大机的光路、药液的次序、安全灯的波长一样都不能错。暗房是摄影的另一半：显影、停显、定影、水洗，每一步的温度与时间决定影调；从报纸照片到个人暗房，暗房既是技术也是仪式——照片在药水里慢慢浮现的过程，是数字时代稀缺的「等待」。
+  
+  这张照片先找安全灯：红灯下的显影盘——暗房的光学纪律；再看放大机的光路——从底片到相纸的一条直线。安全灯的波长选择也有讲究：相纸用的橙红灯与胶片用的暗红灯不同，暗房里每种光都有自己的「禁区」。
 ---
 
 
 ![班戈的摄影暗房](https://upload.wikimedia.org/wikipedia/commons/a/a1/Photographic_darkroom%2C_probably_Geoff_Charles%27s_darkroom%2C_Bangor_%281532104%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 1969 年 12 月 1 日英国班戈（Bangor）摄影暗房的照片：记录署名杰夫·查尔斯（Geoff Charles，1923–2005），藏于大不列颠图库（编号 1532104），来源维基共享资源，授权 CC BY-SA 4.0。画面呈现暗房的标准配置：放大机、显影盘与安全灯各司其位——查尔斯是地质学家兼业余摄影家，他的暗房是战后业余摄影的缩影；业余暗房的标准配置不豪华，但放大机的光路、药液的次序、安全灯的波长一样都不能错。暗房是摄影的另一半：显影、停显、定影、水洗，每一步的温度与时间决定影调；从报纸照片到个人暗房，暗房既是技术也是仪式——照片在药水里慢慢浮现的过程，是数字时代稀缺的「等待」。
 
-1969，欧洲。Geoff Charles；来源：维基共享资源，馆藏编号 File:Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg。1996年地质学家 Geoff Charles 在班戈的暗房：放大机、显影盘与安全灯各司其位——业余暗房的标准配置，照片的影调在这里定型。
-
-暗房是摄影的另一半：显影、停显、定影、水洗，每一步的温度与时间决定影调。从报纸照片到个人暗房，暗房既是技术也是仪式——照片在药水里慢慢浮现的过程，是数字时代稀缺的“等待”。
+这张照片先找安全灯：红灯下的显影盘——暗房的光学纪律；再看放大机的光路——从底片到相纸的一条直线。安全灯的波长选择也有讲究：相纸用的橙红灯与胶片用的暗红灯不同，暗房里每种光都有自己的「禁区」。

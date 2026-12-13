@@ -17,7 +17,7 @@ medium: 航天影像
 period: 2020s
 place: 太空
 china: false
-creator: NASA Johnson Space Center
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -84,8 +84,18 @@ image_original_sha256: 84915b0d672d2381a3d3ce7af5e1b04bc515fa57f015ca1b815f6c0d4
 image_processing: long-edge-1600-q82
 title_original: 'Iss071e490546 (July 31, 2024) --- The '
 title_note: 按源站描述补全题名
+note: |-
+  一帧 2024 年 7 月的航天影像：国际空间站上的南半球极光把联盟 MS-25 号载人飞船衬成剪影，空间站飞越印度洋上空 437 公里处，编号 iss071e490546，记录署名 NASA 约翰逊航天中心，公有领域。与同任务的加拿大臂剪影版同属一次观测。
+  
+  联盟 MS-25 是执行空间站轮换任务的载人飞船，这帧影像拍的是它停靠在空间站时的剪影——极光在背景，飞船在前景，人类往返天地的「交通工具」第一次以剪影形式进入极光。空间站摄影的「剪影传统」由此延续：机械臂、飞船、太阳翼，都是被拍过的剪影主角。
+  
+  看这帧影像先找飞船的返回舱与轨道舱轮廓：三个舱室的剪影，是「联盟」六十年不变的形状。
 ---
 
 ![Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship in this photograph from the International Space](https://21century.chenhua.net/photos/2020s/auto-e55c2b70-84915b0d.jpg)
 
-2024，太空。NASA Johnson Space Center；来源：维基共享资源，馆藏编号 File:Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship in this photograph from the International Space Station as it soared 272 miles above the Indian Ocean halfway between Austral.jpg。这是一张航天影像。
+一帧 2024 年 7 月的航天影像：国际空间站上的南半球极光把联盟 MS-25 号载人飞船衬成剪影，空间站飞越印度洋上空 437 公里处，编号 iss071e490546，记录署名 NASA 约翰逊航天中心，公有领域。与同任务的加拿大臂剪影版同属一次观测。
+
+联盟 MS-25 是执行空间站轮换任务的载人飞船，这帧影像拍的是它停靠在空间站时的剪影——极光在背景，飞船在前景，人类往返天地的「交通工具」第一次以剪影形式进入极光。空间站摄影的「剪影传统」由此延续：机械臂、飞船、太阳翼，都是被拍过的剪影主角。
+
+看这帧影像先找飞船的返回舱与轨道舱轮廓：三个舱室的剪影，是「联盟」六十年不变的形状。

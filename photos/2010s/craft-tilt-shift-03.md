@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/6/64/Hartblei_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/64/Hartblei_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2015 年 5 月 18 日拍摄的镜头器材照片：Hartblei 80mm f/2.8 TS-PC Super-Rotator 移轴旋转镜头，记录署名 Opiumus，CC BY-SA 4.0 授权；源站题名即「Hartblei」。
+  
+  原注的读法是「可旋转的移轴」：这款镜头可旋转 tilt/shift 方向——常规移轴镜头的 tilt 与 shift 只能沿固定轴移动，Super-Rotator 把整个前组做成可旋转，构图时不再被横平竖直绑死。移轴镜头的分工不变：shift 控制透视（垂直线不收敛），tilt 控制焦平面（选择性清晰）——建筑摄影用 upward shift 拉直垂直线，微距用 tilt 做沙姆定律景深，移轴是把相机后背的光学 playground。Hartblei 是德国老厂，Super-Rotator 系列以旋转前组著称，这支 80mm f/2.8 是其中的代表型号。
+  
+  看这支镜头先找旋转环：前组可旋转的结构就是它名字的来源——方向可转，移轴的用法才完整。
 ---
 
 
 ![Hartblei TS-PC 移轴镜头](https://upload.wikimedia.org/wikipedia/commons/6/64/Hartblei_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2015 年 5 月 18 日拍摄的镜头器材照片：Hartblei 80mm f/2.8 TS-PC Super-Rotator 移轴旋转镜头，记录署名 Opiumus，CC BY-SA 4.0 授权；源站题名即「Hartblei」。
 
-2015，欧洲。Opiumus；来源：维基共享资源，馆藏编号 File:Hartblei .jpg。Hartblei 80mm f/2.8 TS-PC Super-Rotator 移轴旋转镜头，可旋转 tilt/shift 方向。
+原注的读法是「可旋转的移轴」：这款镜头可旋转 tilt/shift 方向——常规移轴镜头的 tilt 与 shift 只能沿固定轴移动，Super-Rotator 把整个前组做成可旋转，构图时不再被横平竖直绑死。移轴镜头的分工不变：shift 控制透视（垂直线不收敛），tilt 控制焦平面（选择性清晰）——建筑摄影用 upward shift 拉直垂直线，微距用 tilt 做沙姆定律景深，移轴是把相机后背的光学 playground。Hartblei 是德国老厂，Super-Rotator 系列以旋转前组著称，这支 80mm f/2.8 是其中的代表型号。
 
-移轴镜头：shift 控制透视（垂直线不收敛），tilt 控制焦平面（选择性清晰）。建筑摄影用 upward shift 把垂直线拉直，微距用 tilt 做沙姆定律景深——移轴是把相机后背的光学 playground。
+看这支镜头先找旋转环：前组可旋转的结构就是它名字的来源——方向可转，移轴的用法才完整。

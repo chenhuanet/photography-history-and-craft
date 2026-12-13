@@ -16,7 +16,7 @@ medium: 航天影像
 period: 1990s
 place: 太空
 china: false
-creator: NASA Hubble Space Telescope
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +77,18 @@ image_original_sha256: 7b5b5302c8f7737b70f077478b7eae68b9b110db401e13caddc3e6d94
 image_processing: long-edge-1600-q82
 title_original: Hubble Space Telescope Deployment from
 title_note: 按源站描述补全题名
+note: |-
+  一帧 1990 年的航天影像：哈勃空间望远镜仍被「发现号」机械臂抓持，背景是下方 332 海里处的地球，源站著录写明此时望远镜已展开一块太阳翼、第二块尚未展开，影像以 35 毫米相机透过舷窗拍摄，记录署名 NASA，公有领域。
+  
+  这帧影像的构图是「三重结构」：机械臂、望远镜、地球。机械臂是人的延伸，望远镜是机器，地球是背景也是目的地——一台为观测宇宙而生的设备，被另一台机器举在自己服务的星球上方。332 海里的距离在影像里被压缩成一个背景，尺度感正是航天摄影的特产。
+  
+  看这帧影像先找已展开与未展开的太阳翼：一开一合之间，望远镜的「生命状态」被拍得清清楚楚。
 ---
 
 ![Hubble Space Telescope Deployment from Shuttle Discovery (27512135784)](https://20century.chenhua.net/photos/1990s/auto-dba461fe-7b5b5302.jpg)
 
-1990，太空。NASA Hubble Space Telescope；来源：维基共享资源，馆藏编号 File:Hubble Space Telescope Deployment from Shuttle Discovery (27512135784).jpg。这是一张航天影像。
+一帧 1990 年的航天影像：哈勃空间望远镜仍被「发现号」机械臂抓持，背景是下方 332 海里处的地球，源站著录写明此时望远镜已展开一块太阳翼、第二块尚未展开，影像以 35 毫米相机透过舷窗拍摄，记录署名 NASA，公有领域。
+
+这帧影像的构图是「三重结构」：机械臂、望远镜、地球。机械臂是人的延伸，望远镜是机器，地球是背景也是目的地——一台为观测宇宙而生的设备，被另一台机器举在自己服务的星球上方。332 海里的距离在影像里被压缩成一个背景，尺度感正是航天摄影的特产。
+
+看这帧影像先找已展开与未展开的太阳翼：一开一合之间，望远镜的「生命状态」被拍得清清楚楚。

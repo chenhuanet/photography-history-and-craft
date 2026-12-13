@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 南亚
 china: false
-creator: Raja Deen Dayal (Indian, 1844–1905)
+creator: Raja Deen Dayal
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 08d15e17a508a17427c8868f3013e05578fd21adc07c95c96bfbad0a4bca5260
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1882 至 1887 年间的纪实照片：印度占西（Jhansi）的贝沃德上尉（Captain Bailward）之马「Jhansi」，此帧位于一张多帧拼页相片的背面右侧。记录署名 Raja Deen Dayal（1844–1905），19 世纪南亚最重要的摄影家之一，其海得拉巴工作室以拍摄宫廷、军警、马匹与建筑闻名，现藏克利夫兰艺术博物馆（编号 2023.121.13.3），CC0 开放。
+  
+  1880 年代的英属印度驻军里，马匹既是坐骑也是身份；为军官记录坐骑是工作室面向顾客最常见的订单之一，贝沃德上尉之马即属此类。这类影像多以画室背景布完成，人物或马匹居中，背景经简化以突出主体。看这张照片先注意马匹的姿态与装束：鞍具、辔头的细节是马匹影像的价值所在，一匹马的站姿、毛色与品相，比任何文字描述都更可靠——这也是「动物摄影」在殖民驻地语境里的功能。
 ---
 
 ![Captain Bailward's horse, Jhansi (verso, right)](https://19century.chenhua.net/photos/1880s/cle-01811dbc-08d15e17.jpg)
 
-c. 1882–87，南亚。Raja Deen Dayal (Indian, 1844–1905)；来源：克利夫兰艺术博物馆，馆藏编号 2023.121.13.3。这是一张摄影影像。
+一张约 1882 至 1887 年间的纪实照片：印度占西（Jhansi）的贝沃德上尉（Captain Bailward）之马「Jhansi」，此帧位于一张多帧拼页相片的背面右侧。记录署名 Raja Deen Dayal（1844–1905），19 世纪南亚最重要的摄影家之一，其海得拉巴工作室以拍摄宫廷、军警、马匹与建筑闻名，现藏克利夫兰艺术博物馆（编号 2023.121.13.3），CC0 开放。
+
+1880 年代的英属印度驻军里，马匹既是坐骑也是身份；为军官记录坐骑是工作室面向顾客最常见的订单之一，贝沃德上尉之马即属此类。这类影像多以画室背景布完成，人物或马匹居中，背景经简化以突出主体。看这张照片先注意马匹的姿态与装束：鞍具、辔头的细节是马匹影像的价值所在，一匹马的站姿、毛色与品相，比任何文字描述都更可靠——这也是「动物摄影」在殖民驻地语境里的功能。

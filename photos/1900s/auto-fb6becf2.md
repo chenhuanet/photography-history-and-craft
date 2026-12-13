@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 跨地域
 china: false
-creator: Société Industrielle de Photographie ou S.I.P., agence de photographe
+creator: Société Industrielle de Photographie
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Exposition_universelle_de_1900
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -78,8 +78,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 789fd15184beb2bef30fcbf79efdfc68776f3f2a8427b43929b9eab21c02c11f
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1900 年的立体照片：巴黎万国博览会期间的园艺节场景。记录署名工业摄影社（Société Industrielle de Photographie，简称 S.I.P.），来源维基共享资源，CC0 开放；源站著录注明这是立体视图（vue stéréoscopique），银盐（gélatino-bromure）工艺印相，图上手写编号为「97. EXPON 1900」。
+  
+  这是 S.I.P. 园艺节系列的第 97 号立体视图——与同系列的 96、98、99 号一样，属于摄影机构在博览会现场成组拍摄的影像商品。1900 年巴黎万国博览会期间，园艺节展示园林艺术与花卉栽培，展览的花坛、植物与参观者构成市民趣味最浓的场景。看这张照片先找编号 97：它把这张照片归回当年成组的系列；再看双影结构——立体照片的左右双影经立体镜融合出深度。
+  
+  S.I.P. 的这批立体照片经博物馆与档案馆保存，以 CC0 开放，可自由使用。
+  
+  看这张照片先对准双影：两幅略异的画面就是立体感的来源；再看园艺节的布置——花坛、植物与参观者，博览会园艺的展示逻辑就在画面里。
 ---
 
 ![Exposition universelle de 1900. La fêt](https://20century.chenhua.net/photos/1900s/auto-fb6becf2-789fd151.jpg)
 
-1900，跨地域。Société Industrielle de Photographie ou S.I.P., agence de photographe；来源：维基共享资源，馆藏编号 File:Exposition universelle de 1900. La fête de l'horticulture, PH24637.jpg。这是一张摄影影像。
+一张 1900 年的立体照片：巴黎万国博览会期间的园艺节场景。记录署名工业摄影社（Société Industrielle de Photographie，简称 S.I.P.），来源维基共享资源，CC0 开放；源站著录注明这是立体视图（vue stéréoscopique），银盐（gélatino-bromure）工艺印相，图上手写编号为「97. EXPON 1900」。
+
+这是 S.I.P. 园艺节系列的第 97 号立体视图——与同系列的 96、98、99 号一样，属于摄影机构在博览会现场成组拍摄的影像商品。1900 年巴黎万国博览会期间，园艺节展示园林艺术与花卉栽培，展览的花坛、植物与参观者构成市民趣味最浓的场景。看这张照片先找编号 97：它把这张照片归回当年成组的系列；再看双影结构——立体照片的左右双影经立体镜融合出深度。
+
+S.I.P. 的这批立体照片经博物馆与档案馆保存，以 CC0 开放，可自由使用。
+
+看这张照片先对准双影：两幅略异的画面就是立体感的来源；再看园艺节的布置——花坛、植物与参观者，博览会园艺的展示逻辑就在画面里。

@@ -61,12 +61,15 @@ audit:
   checks_applicable: 4
 image: https://openaccess-cdn.clevelandart.org/2019.49/2019.49_web.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2019.49/2019.49_full.tif
+note: |-
+  一张 1877 年伦敦 Covent Garden 卖花女的 woodburytype 照片：记录署名约翰·汤姆逊（1837–1921），克利夫兰艺术博物馆藏（编号 2019.49），CC0。Covent Garden 是当时伦敦的花卉与水果市场，清晨的花贩与卖花女是汤姆逊街景系列里最常见的角色——他让她们拿着花束站进画面，照片因此既是市场记录也是肖像；花是她们生计的象征，也是画面里唯一的亮色，劳动与美被汤姆逊并置在同一帧里。woodburytype 是 1860–1890 年代的照相机械制版工艺：明胶浮雕版转印油墨，影调连续、无网点，能把底片灰阶完整转印到纸上；汤姆逊 1877 年在伦敦拍的七岔街旧衣店与 Covent Garden 卖花女，是 woodburytype 记录街头日常的代表。
+  
+  这张照片先看花的明度：浅色花束在深色街道背景里如何分离——连续影调让层次不靠网点堆叠；再看人物的手与花——劳动与美在同一个画面里。汤姆逊的街景系列后来印成画册出版，让 woodburytype 从实验室工艺变成大众读物的图像语言。
 ---
 
 
 ![ Covent Garden 卖花女](https://openaccess-cdn.clevelandart.org/2019.49/2019.49_web.jpg)
 
+一张 1877 年伦敦 Covent Garden 卖花女的 woodburytype 照片：记录署名约翰·汤姆逊（1837–1921），克利夫兰艺术博物馆藏（编号 2019.49），CC0。Covent Garden 是当时伦敦的花卉与水果市场，清晨的花贩与卖花女是汤姆逊街景系列里最常见的角色——他让她们拿着花束站进画面，照片因此既是市场记录也是肖像；花是她们生计的象征，也是画面里唯一的亮色，劳动与美被汤姆逊并置在同一帧里。woodburytype 是 1860–1890 年代的照相机械制版工艺：明胶浮雕版转印油墨，影调连续、无网点，能把底片灰阶完整转印到纸上；汤姆逊 1877 年在伦敦拍的七岔街旧衣店与 Covent Garden 卖花女，是 woodburytype 记录街头日常的代表。
 
-1877，欧洲。John Thomson (Scottish, 1837–1921)；来源：克利夫兰艺术博物馆，馆藏编号 2019.49。伦敦 Covent Garden 的卖花女，1877 年，woodburytype 照片，克利夫兰艺术博物馆藏。
-
-伍德伯里型（woodburytype）：1860–1890 年代的photo-mechanical reproduction 工艺，用明胶浮雕转印墨水，影调连续无网点。约翰·汤姆逊 1877 年在伦敦拍的七岔街旧衣店与 Covent Garden 卖花女，是 woodburytype 记录街头日常的代表。
+这张照片先看花的明度：浅色花束在深色街道背景里如何分离——连续影调让层次不靠网点堆叠；再看人物的手与花——劳动与美在同一个画面里。汤姆逊的街景系列后来印成画册出版，让 woodburytype 从实验室工艺变成大众读物的图像语言。

@@ -16,7 +16,7 @@ medium: 彩色印刷
 period: 1890s
 place: 西亚·北非
 china: false
-creator: Miscellaneous Items in High Demand, PPOC, Library of Congress
+creator: Library of Congress
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -72,8 +72,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: edc0df57a14e06da52ef7ae22bb876e779bd581f391e14a61081b710ec942663
 image_processing: long-edge-1600-q82
+note: |-
+  一幅约 1890 年的 Photochrom 彩色印刷：「Resting Bedouins and the Grand Pyramid, Cairo, Egypt」——开罗的贝都因人休息与大金字塔。出自美国国会图书馆彩色印刷藏集，记录署名 Library of Congress，经维基共享资源开放，公有领域；源站著录写明原件为一张彩色光刻印刷（photochrom, color）。
+  
+  Photochrom 工艺在黑白底片上分版刻版、逐色套印，是十九世纪末彩色风景复制的主流；大金字塔与贝都因人的组合，则是那个年代埃及影像的经典配方——古迹提供尺度，人物提供异域气息，旅行者买的就是这样的画面。十九世纪末的开罗是欧洲游客经苏伊士运河抵达埃及的第一站，金字塔旅游已相当成熟，旅游摄影业随之成形。
+  
+  看这张印刷先注意金字塔与人物的大小关系：画面靠这个比例交代古迹的尺度；再看颜色——沙漠的暖色与人物衣料的色阶，是套印工艺最经不起细看的地方。
 ---
 
 ![Resting Bedouins and the Grand Pyramid](https://19century.chenhua.net/photos/1890s/auto-d92c38c9-edc0df57.jpg)
 
-1890，西亚·北非。Miscellaneous Items in High Demand, PPOC, Library of Congress；来源：维基共享资源，馆藏编号 File:Resting Bedouins and the Grand Pyramid, Cairo, Egypt LCCN2003653102.jpg。这是一幅彩色印刷。
+一幅约 1890 年的 Photochrom 彩色印刷：「Resting Bedouins and the Grand Pyramid, Cairo, Egypt」——开罗的贝都因人休息与大金字塔。出自美国国会图书馆彩色印刷藏集，记录署名 Library of Congress，经维基共享资源开放，公有领域；源站著录写明原件为一张彩色光刻印刷（photochrom, color）。
+
+Photochrom 工艺在黑白底片上分版刻版、逐色套印，是十九世纪末彩色风景复制的主流；大金字塔与贝都因人的组合，则是那个年代埃及影像的经典配方——古迹提供尺度，人物提供异域气息，旅行者买的就是这样的画面。十九世纪末的开罗是欧洲游客经苏伊士运河抵达埃及的第一站，金字塔旅游已相当成熟，旅游摄影业随之成形。
+
+看这张印刷先注意金字塔与人物的大小关系：画面靠这个比例交代古迹的尺度；再看颜色——沙漠的暖色与人物衣料的色阶，是套印工艺最经不起细看的地方。

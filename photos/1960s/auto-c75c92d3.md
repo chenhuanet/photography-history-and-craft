@@ -78,8 +78,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: ea214fb0a8cc15f20a1d8847d28f94c3cf95c7c8364d9a71e536fe0fc0844d2e
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1960 年 6 月 29 日的纪实照片：斯洛文尼亚语「Ribiška 街幼儿园 children 演出——结业表演」（Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev）的场景。记录作者不详（源站未著录），影像出自韦切尔（Večer）网站（编号 220267），经维基共享资源开放，公有领域。
+  
+  1960 年的南斯拉夫（今斯洛文尼亚科佩尔一带），幼儿园的结业演出是社区文化生活的常见形式：孩子表演节目、家长观看，属于社会主义年代公共教育的日常记录，照片由地方报纸韦切尔存档。这类照片由地方报纸存档，记录的是普通家庭的仪式时刻。
+  
+  看这张照片先看演出场景：孩子的表演、观众的位置——一场 1960 年的幼儿园结业演出，就是小镇社区生活的切片；报纸编号说明这是连续存档的一部分，韦切尔报记录了小镇的演出季，结业表演是学年的仪式，家长的掌声是奖励，演出是社区的共同记忆。
 ---
 
 ![Nastop cicibanov v vrtcu v Ribiški uli](https://20century.chenhua.net/photos/1960s/auto-c75c92d3-ea214fb0.jpg)
 
-1960，跨地域。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960 (3).jpg。这是一张摄影影像。
+一张 1960 年 6 月 29 日的纪实照片：斯洛文尼亚语「Ribiška 街幼儿园 children 演出——结业表演」（Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev）的场景。记录作者不详（源站未著录），影像出自韦切尔（Večer）网站（编号 220267），经维基共享资源开放，公有领域。
+
+1960 年的南斯拉夫（今斯洛文尼亚科佩尔一带），幼儿园的结业演出是社区文化生活的常见形式：孩子表演节目、家长观看，属于社会主义年代公共教育的日常记录，照片由地方报纸韦切尔存档。这类照片由地方报纸存档，记录的是普通家庭的仪式时刻。
+
+看这张照片先看演出场景：孩子的表演、观众的位置——一场 1960 年的幼儿园结业演出，就是小镇社区生活的切片；报纸编号说明这是连续存档的一部分，韦切尔报记录了小镇的演出季，结业表演是学年的仪式，家长的掌声是奖励，演出是社区的共同记忆。

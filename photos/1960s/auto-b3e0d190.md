@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1960s
 place: 太空
 china: false
-creator: NASA Johnson Space Center
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +77,18 @@ image_original_sha256: 31034b7dd623cea2ff80b84d5ed422f74f40c38e3ada21e2d04f69927
 image_processing: long-edge-1600-q82
 title_original: Mercury Redstone 3 imagery (jsc2007e04
 title_note: 按源站描述补全题名
+note: |-
+  一张 1961 年的航天纪实照片：宇航员艾伦·B·谢泼德 Jr. 在美国海军离心机上做测试准备——他是 NASA 为水星计划首次载人亚轨道飞行选出的三名宇航员之一；测试地点为宾夕法尼亚州约翰斯维尔，照片编号 61-MR3-19。影像编号 JSC2007-E-046476，记录署名 NASA，经维基共享资源开放，公有领域。
+  
+  离心机测试是载人航天的基本功：谢泼德在海军离心机里承受高加速度，模拟发射与再入的过载。水星计划的宇航员多从海军试飞员中选拔，离心机的训练就是选拔的一部分——谢泼德是七人中第一位上机的。这张照片记录了美国首次载人飞行前的体能准备。
+  
+  看这张照片先看离心机：谢泼德在吊舱内的姿态、机器的结构——一次训练的过载，就是航天员的日常；离心机在宾夕法尼亚的约翰斯维尔，是美国海军的训练设施。
 ---
 
 ![Mercury Redstone 3 imagery (jsc2007e046476)](https://20century.chenhua.net/photos/1960s/auto-b3e0d190-31034b7d.jpg)
 
-1961，太空。NASA Johnson Space Center；来源：维基共享资源，馆藏编号 File:Mercury Redstone 3 imagery (jsc2007e046476).jpg。这是一张摄影影像。
+一张 1961 年的航天纪实照片：宇航员艾伦·B·谢泼德 Jr. 在美国海军离心机上做测试准备——他是 NASA 为水星计划首次载人亚轨道飞行选出的三名宇航员之一；测试地点为宾夕法尼亚州约翰斯维尔，照片编号 61-MR3-19。影像编号 JSC2007-E-046476，记录署名 NASA，经维基共享资源开放，公有领域。
+
+离心机测试是载人航天的基本功：谢泼德在海军离心机里承受高加速度，模拟发射与再入的过载。水星计划的宇航员多从海军试飞员中选拔，离心机的训练就是选拔的一部分——谢泼德是七人中第一位上机的。这张照片记录了美国首次载人飞行前的体能准备。
+
+看这张照片先看离心机：谢泼德在吊舱内的姿态、机器的结构——一次训练的过载，就是航天员的日常；离心机在宾夕法尼亚的约翰斯维尔，是美国海军的训练设施。

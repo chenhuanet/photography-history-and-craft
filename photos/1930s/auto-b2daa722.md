@@ -71,8 +71,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: b7358e3928210644ee59ee007a8b0f5fc6c36de24b1c0728c96b57a8655a79b2
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1930 年 4 月 29 日的新闻照片：Camille du Gast（-du Gast 夫人）。影像由法国 Rol 通讯社（Agence Rol）拍摄，经 Gallica（法国国家图书馆数字图书馆）流通，画面经裁剪。记录未详署名，经维基共享资源开放，公有领域。
+  
+  画面以人物肖像为主体：-du Gast 夫人的形象构成场景；她是世纪 early 著名的女驾驶员与航空先驱，也是时尚人物；Rol 通讯社的这张照片记录了她的公众形象。
+  
+  1930 年 -du Gast 夫人已是年长但仍活跃于公众视野的人物；她的形象多次进入报刊；这张 Rol 通讯社照片因此是早期女性交通史与媒体史的档案——裁剪版与原版另存 Gallica，版本信息是档案的一部分。
+  
+  -du Gast 夫人是世纪 early 著名的女驾驶员与航空先驱，也是时尚人物；Rol 通讯社的这张照片记录了她的公众形象，裁剪版与原版另存 Gallica，版本信息是档案的一部分。看这张照片先找人物的姿态与服饰——先驱女性的公众形象；一张照片里的名人，是媒体时代的形象样本。
 ---
 
 ![Camille du Gast (Rol, 1930-04-30) crop](https://20century.chenhua.net/photos/1930s/auto-b2daa722-b7358e39.jpg)
 
-1930，跨地域。Agence Rol；来源：维基共享资源，馆藏编号 File:Camille du Gast (Rol, 1930-04-30) cropped.jpg。这是一张摄影影像。
+一张 1930 年 4 月 29 日的新闻照片：Camille du Gast（-du Gast 夫人）。影像由法国 Rol 通讯社（Agence Rol）拍摄，经 Gallica（法国国家图书馆数字图书馆）流通，画面经裁剪。记录未详署名，经维基共享资源开放，公有领域。
+
+画面以人物肖像为主体：-du Gast 夫人的形象构成场景；她是世纪 early 著名的女驾驶员与航空先驱，也是时尚人物；Rol 通讯社的这张照片记录了她的公众形象。
+
+1930 年 -du Gast 夫人已是年长但仍活跃于公众视野的人物；她的形象多次进入报刊；这张 Rol 通讯社照片因此是早期女性交通史与媒体史的档案——裁剪版与原版另存 Gallica，版本信息是档案的一部分。
+
+-du Gast 夫人是世纪 early 著名的女驾驶员与航空先驱，也是时尚人物；Rol 通讯社的这张照片记录了她的公众形象，裁剪版与原版另存 Gallica，版本信息是档案的一部分。看这张照片先找人物的姿态与服饰——先驱女性的公众形象；一张照片里的名人，是媒体时代的形象样本。

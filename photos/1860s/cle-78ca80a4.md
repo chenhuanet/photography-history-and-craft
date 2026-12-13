@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Louis-Théophile Marie Rousselet (French, 1845–1929)
+creator: Louis-Théophile Marie Rousselet
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 84315bb014d1744e90680088d18e8431ab9dbd0c4404ac6b3f8f461ce7ea2865
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度建筑照片：德里贾马清真寺（Jummah Musjid）的立面。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.14，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是贾马清真寺的正面：巨大的拱门、庭院与立面构成德里最大的清真寺之一——即今日德里红堡旁的清真寺。卢梭在北印度的建筑影集以系统编号与说明著称，这张即其中一页。就年代推断，这张多为蛋白印相。
+  
+  1860 年代，德里旧城的莫卧儿建筑正在殖民管理下被记录与修缮；照片既是旅行读物，也是「遗产意识」的早期证据。CC0 意味着这张照片可自由下载与再利用。
+  
+  看这张照片先找立面的对称轴线：中央拱门与两侧开间的关系；再看庭院的地面与人物点缀——清真寺照片的尺度感，往往来自院中的人。
 ---
 
 ![Facade of the Jummah Musjid, Delhi](https://19century.chenhua.net/photos/1860s/cle-78ca80a4-84315bb0.jpg)
 
-1865–68, published 1869–70，南亚。Louis-Théophile Marie Rousselet (French, 1845–1929)；来源：克利夫兰艺术博物馆，馆藏编号 2022.58.14。这是一张摄影影像。
+一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度建筑照片：德里贾马清真寺（Jummah Musjid）的立面。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.14，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是贾马清真寺的正面：巨大的拱门、庭院与立面构成德里最大的清真寺之一——即今日德里红堡旁的清真寺。卢梭在北印度的建筑影集以系统编号与说明著称，这张即其中一页。就年代推断，这张多为蛋白印相。
+
+1860 年代，德里旧城的莫卧儿建筑正在殖民管理下被记录与修缮；照片既是旅行读物，也是「遗产意识」的早期证据。CC0 意味着这张照片可自由下载与再利用。
+
+看这张照片先找立面的对称轴线：中央拱门与两侧开间的关系；再看庭院的地面与人物点缀——清真寺照片的尺度感，往往来自院中的人。

@@ -17,7 +17,7 @@ medium: 纪实照片
 period: 1940s
 place: 欧洲
 china: false
-creator: Ministry of Information Photo Division Photographer
+creator: Ministry of Information Photo Division
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -82,8 +82,18 @@ image_original_sha256: 0d46e3471a78bfbed236ef8470b8205d6193b72eadf644747e5ee7123
 image_processing: long-edge-1600-q82
 title_original: 'Britain Hears News of End of Jap War- '
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1945 年 8 月 15 日的伦敦纪实照片：日本投降消息传来，人群聚集在白厅与唐宁街交界处等待官方确认——军人与平民混在一起，等待来自广播与政府的最后证实。记录出自情报部摄影处（Ministry of Information Photo Division），影像属帝国战争博物馆馆藏（编号 D 25639），经维基共享资源开放，公有领域。
+  
+  1945 年 8 月 14 日日本宣布投降，但正式签字在 9 月 2 日；消息传来时，伦敦街头的人群以等待与欢呼迎接「对日战争胜利日」（V-J Day）。情报部摄影队记录的正是这种等待：白厅是政府中枢，人群在那里听消息、互相确认——战争最后一章的开启，是从一群站着等广播的人开始的——消息确认之前，等待本身就是庆典的前奏。
+  
+  看这张照片先看人群的状态：等待的表情、街头的密度——一群人在白厅街口站着，就是 1945 年 8 月伦敦的时间。
 ---
 
 ![Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, England, UK, c 15 August 1945 D25639](https://20century.chenhua.net/photos/1940s/auto-e4a9ef1d-0d46e347.jpg)
 
-1945，欧洲。Ministry of Information Photo Division Photographer；来源：维基共享资源，馆藏编号 File:Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, England, UK, c 15 August 1945 D25639.jpg。这是一张摄影影像。
+一张约 1945 年 8 月 15 日的伦敦纪实照片：日本投降消息传来，人群聚集在白厅与唐宁街交界处等待官方确认——军人与平民混在一起，等待来自广播与政府的最后证实。记录出自情报部摄影处（Ministry of Information Photo Division），影像属帝国战争博物馆馆藏（编号 D 25639），经维基共享资源开放，公有领域。
+
+1945 年 8 月 14 日日本宣布投降，但正式签字在 9 月 2 日；消息传来时，伦敦街头的人群以等待与欢呼迎接「对日战争胜利日」（V-J Day）。情报部摄影队记录的正是这种等待：白厅是政府中枢，人群在那里听消息、互相确认——战争最后一章的开启，是从一群站着等广播的人开始的——消息确认之前，等待本身就是庆典的前奏。
+
+看这张照片先看人群的状态：等待的表情、街头的密度——一群人在白厅街口站着，就是 1945 年 8 月伦敦的时间。

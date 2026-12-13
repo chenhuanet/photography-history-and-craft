@@ -60,12 +60,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Empire_State_Building_pano.jpg/1920px-Empire_State_Building_pano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/45/Empire_State_Building_pano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2008 年 5 月 26 日由 Daniel Schwen 拍摄的帝国大厦全景 HDR 拼接照片：记录来源维基共享资源，授权 CC BY-SA 4.0。画面呈现帝国大厦的全景影像——多帧合成加全景接片：包围曝光序列压住高光与阴影，全景接片扩展视野，天空与地面同时压住是城市题材与日出日落的常用做法；单帧装不下的光比与视野，用「多帧」同时解决。高动态范围合成：单帧拍不全的光比，用包围曝光序列合成；但要小心光晕与噪点放大——天空与地面交界处的亮边是合成的破绽，HDR 的痕迹往往在边缘最先暴露。
+  
+   HDR 先查光晕：好的 HDR 让光比消失得无痕，破绽就在边缘的亮圈；再看全景的接缝——拼接处的错位是另一种破绽；最后看整体——城市题材的 HDR 容易「假亮」，自然的影调才是合成成功。帝国大厦是纽约天际线的锚点，全景 HDR 让它从「一座楼」变成「一片城」——视角的扩展也是叙事的扩展。
 ---
 
 
 ![帝国大厦全景 HDR](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Empire_State_Building_pano.jpg/1920px-Empire_State_Building_pano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2008 年 5 月 26 日由 Daniel Schwen 拍摄的帝国大厦全景 HDR 拼接照片：记录来源维基共享资源，授权 CC BY-SA 4.0。画面呈现帝国大厦的全景影像——多帧合成加全景接片：包围曝光序列压住高光与阴影，全景接片扩展视野，天空与地面同时压住是城市题材与日出日落的常用做法；单帧装不下的光比与视野，用「多帧」同时解决。高动态范围合成：单帧拍不全的光比，用包围曝光序列合成；但要小心光晕与噪点放大——天空与地面交界处的亮边是合成的破绽，HDR 的痕迹往往在边缘最先暴露。
 
-2008，北美。Daniel Schwen；来源：维基共享资源，馆藏编号 File:Empire State Building pano.jpg。帝国大厦全景 HDR 拼接：多帧合成加全景接片，高光与阴影同时压住，是城市题材常用的做法。
-
-高动态范围合成：单帧拍不全的光比，用包围曝光序列合成。天空与地面同时压住，高光与阴影都保留细节——城市题材与日出日落的常用做法，但要小心光晕与噪点放大。看 HDR 先查光晕：天空与地面交界处的亮边是合成的破绽——好的 HDR 让光比消失得无痕。
+ HDR 先查光晕：好的 HDR 让光比消失得无痕，破绽就在边缘的亮圈；再看全景的接缝——拼接处的错位是另一种破绽；最后看整体——城市题材的 HDR 容易「假亮」，自然的影调才是合成成功。帝国大厦是纽约天际线的锚点，全景 HDR 让它从「一座楼」变成「一片城」——视角的扩展也是叙事的扩展。

@@ -60,8 +60,14 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/The_Little_Galleries_of_the_Photo-Secession_..._opening_exhibition%2C_November_24%2C_1905-January_5%2C_1906_LCCN2003652522.jpg/1920px-The_Little_Galleries_of_the_Photo-Secession_..._opening_exhibition%2C_November_24%2C_1905-January_5%2C_1906_LCCN2003652522.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/af/The_Little_Galleries_of_the_Photo-Secession_..._opening_exhibition%2C_November_24%2C_1905-January_5%2C_1906_LCCN2003652522.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1906 年纽约摄影分离派小画廊（Little Galleries of the Photo-Secession）开幕展览的照片：展览期为 1905 年 11 月 24 日至 1906 年 1 月 5 日，记录来自美国国会图书馆（编号 LCCN2003652522），公有领域。画面呈现画廊空间与观众——摄影分离派由阿尔弗雷德·斯蒂格里茨于 1905 年前后推动：他要在美国建立画意摄影的最高标准，小画廊是他们的展厅，后来还出了《摄影作品》（Camera Work）刊物；画意派正是纯粹摄影要划清界限的对位：一方要柔焦与手工印相，一方要锐利与直接——这场「摄影是不是艺术」的争论从此有了阵地，展览、刊物与市场三位一体。
+  
+  这张照片先看展墙与观众：画意派展览的陈列方式——摄影作品第一次被像绘画一样挂上墙；再看画廊的格局——一个小空间如何承载一场运动。小画廊后来迁址并持续运营到 1917 年，斯蒂格里茨把欧洲画意摄影的 standards 与美国本土实践在这里接了轨。
 ---
 
 ![摄影分离派小画廊](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/The_Little_Galleries_of_the_Photo-Secession_..._opening_exhibition%2C_November_24%2C_1905-January_5%2C_1906_LCCN2003652522.jpg/1920px-The_Little_Galleries_of_the_Photo-Secession_..._opening_exhibition%2C_November_24%2C_1905-January_5%2C_1906_LCCN2003652522.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-1906，北美。Miscellaneous Items in High Demand, PPOC, Library of Congress；来源：维基共享资源，馆藏编号 File:The Little Galleries of the Photo-Secession ... opening exhibition, November 24, 1905-January 5, 1906 LCCN2003652522.jpg。斯蒂格里茨 1906 年在纽约创立的摄影分离派小画廊（Little Galleries of the Photo-Secession）。画意派正是纯粹摄影要划清界限的对位：一方要柔焦与手工印相，一方要锐利与直接。
+一张 1906 年纽约摄影分离派小画廊（Little Galleries of the Photo-Secession）开幕展览的照片：展览期为 1905 年 11 月 24 日至 1906 年 1 月 5 日，记录来自美国国会图书馆（编号 LCCN2003652522），公有领域。画面呈现画廊空间与观众——摄影分离派由阿尔弗雷德·斯蒂格里茨于 1905 年前后推动：他要在美国建立画意摄影的最高标准，小画廊是他们的展厅，后来还出了《摄影作品》（Camera Work）刊物；画意派正是纯粹摄影要划清界限的对位：一方要柔焦与手工印相，一方要锐利与直接——这场「摄影是不是艺术」的争论从此有了阵地，展览、刊物与市场三位一体。
+
+这张照片先看展墙与观众：画意派展览的陈列方式——摄影作品第一次被像绘画一样挂上墙；再看画廊的格局——一个小空间如何承载一场运动。小画廊后来迁址并持续运营到 1917 年，斯蒂格里茨把欧洲画意摄影的 standards 与美国本土实践在这里接了轨。

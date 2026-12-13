@@ -18,7 +18,7 @@ medium: 航天影像
 period: 1940s
 place: 太空
 china: false
-creator: Department of State. Agency for International Development. 1961-10/1/1979
+creator: U.S. Department of State
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -78,8 +78,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 430e6a7ac08882afcdc9deabf879113a8dcc4b06b6dcda4ba0785204e1822472
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1948 年的纪实照片：马歇尔计划下的玉米饲料进口——美国玉米作为援助物资运抵欧洲。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
+  
+  1948 年的欧洲面临严重的粮食与饲料短缺：牲畜缺料意味着肉类与奶制品短缺，直接威胁民生；马歇尔计划把粮食与饲料列为援助重点，美国的玉米、小麦以贷款与赠予方式输入欧洲。这批照片出自国务院公共影像档案，记录的是援助链上最基础的一环—— 饲料的抵达，就是民生恢复的起点——人先吃饭，牲畜先吃料，一船粮就是一个冬天。
+  
+  看这张照片先看玉米与装卸场面：袋装粮料的堆积、码头的作业——一船玉米的重量，就是一个冬天的口粮。
 ---
 
 ![Corn Shipment) - (Corn Feed Imported U](https://20century.chenhua.net/photos/1940s/auto-a8e7b564-430e6a7a.jpg)
 
-1948，太空。Department of State. Agency for International Development. 1961-10/1/1979；来源：维基共享资源，馆藏编号 File:Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e306cf09debe9667ce457298.jpg。这是一张航天影像。
+一张 1948 年的纪实照片：马歇尔计划下的玉米饲料进口——美国玉米作为援助物资运抵欧洲。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
+
+1948 年的欧洲面临严重的粮食与饲料短缺：牲畜缺料意味着肉类与奶制品短缺，直接威胁民生；马歇尔计划把粮食与饲料列为援助重点，美国的玉米、小麦以贷款与赠予方式输入欧洲。这批照片出自国务院公共影像档案，记录的是援助链上最基础的一环—— 饲料的抵达，就是民生恢复的起点——人先吃饭，牲畜先吃料，一船粮就是一个冬天。
+
+看这张照片先看玉米与装卸场面：袋装粮料的堆积、码头的作业——一船玉米的重量，就是一个冬天的口粮。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 跨地域
 china: false
-creator: Henri Le Secq (French, 1818–1882)
+creator: Henri Le Secq
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9a04aa8b881d6e01c96ed81200ddca2a0824f87bacfb05e0c1ca0327a5843b98
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1854 至 1855 年的照片：题名「德保利斯收藏的石膏模型」（Plaster Cast from the Depaulis Collection），画面主体是一件石膏雕塑模型。记录署名 Henri Le Secq（1818–1882），法国摄影师，现藏克利夫兰艺术博物馆，编号 1999.7，CC0 开放。
+  
+  勒 Secq 是 19 世纪「艺术摄影」的代表人物之一，与鲍尔多斯、马尔维尔同代：他们主张摄影可以像绘画一样经营光线与构图。石膏模型是 19 世纪美术教育的标准教具——博物馆与工作室以石膏复制古典雕塑，供学生学习；拍摄石膏模型本身即是一种「以摄影研究摄影前史」的自觉：如何在平面上表现三维的白，考验的是布光与影调的控制。德保利斯（Depaulis）为收藏者或机构名，具体待考。
+  
+  看这张照片先找石膏表面的明暗过渡：如何在二维照片里表现三维的白——布光决定体积感，这是石膏静物给摄影的「考试」。
 ---
 
 ![Plaster Cast from the Depaulis Collection](https://19century.chenhua.net/photos/1850s/cle-fd64292a-9a04aa8b.jpg)
 
-c. 1854–55，跨地域。Henri Le Secq (French, 1818–1882)；来源：克利夫兰艺术博物馆，馆藏编号 1999.7。这是一张摄影影像。
+一张约 1854 至 1855 年的照片：题名「德保利斯收藏的石膏模型」（Plaster Cast from the Depaulis Collection），画面主体是一件石膏雕塑模型。记录署名 Henri Le Secq（1818–1882），法国摄影师，现藏克利夫兰艺术博物馆，编号 1999.7，CC0 开放。
+
+勒 Secq 是 19 世纪「艺术摄影」的代表人物之一，与鲍尔多斯、马尔维尔同代：他们主张摄影可以像绘画一样经营光线与构图。石膏模型是 19 世纪美术教育的标准教具——博物馆与工作室以石膏复制古典雕塑，供学生学习；拍摄石膏模型本身即是一种「以摄影研究摄影前史」的自觉：如何在平面上表现三维的白，考验的是布光与影调的控制。德保利斯（Depaulis）为收藏者或机构名，具体待考。
+
+看这张照片先找石膏表面的明暗过渡：如何在二维照片里表现三维的白——布光决定体积感，这是石膏静物给摄影的「考试」。

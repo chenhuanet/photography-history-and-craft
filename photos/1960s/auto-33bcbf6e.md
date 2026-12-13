@@ -16,7 +16,7 @@ medium: 航天影像
 period: 1960s
 place: Low Earth Orbit / Atlantic Ocean
 china: false
-creator: NASA Johnson Space Center / N/A
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -74,8 +74,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 7c41622817e4fcb0e7779e52da265d76813529910358e7d9c3feb3083254b64a
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1965 年 6 月 3 日的航天档案影像：双子星-泰坦 4 号（GT-4）飞船从卡纳维拉尔角 19 号发射台升空的远景。影像编号 S65-29601，记录署名 NASA，经维基共享资源开放，公有领域。源站著录写明：发射于东部时间上午 10:16，双子星 4 号载着指令长麦克迪维特与驾驶员怀特，执行四天、绕地 62 圈、总计 97 小时 56 分的任务。
+  
+  这张照片拍的是发射瞬间：火箭离台、尾焰与烟柱——双子星计划的第四飞，也是美国首次四天轨道任务，由远距离机位拍摄。远景拍摄让发射台与火箭的比例入画，是 NASA 发射档案的标准视角。
+  
+  看这张影像先看尾焰与烟柱：火箭离台的瞬间、发射台的规模——一场发射的全部力量，都在这一帧的底部；远景让 GT-4 的发射成为可测量的事件，发射档案常以远景记录，尾焰与烟柱是力量最直接的证据。
 ---
 
 ![LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601)](https://20century.chenhua.net/photos/1960s/auto-33bcbf6e-7c416228.jpg)
 
-1965-06-03，太空。NASA Johnson Space Center / N/A；来源：维基共享资源，馆藏编号 File:LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601).jpg。这是一张航天影像。
+一张 1965 年 6 月 3 日的航天档案影像：双子星-泰坦 4 号（GT-4）飞船从卡纳维拉尔角 19 号发射台升空的远景。影像编号 S65-29601，记录署名 NASA，经维基共享资源开放，公有领域。源站著录写明：发射于东部时间上午 10:16，双子星 4 号载着指令长麦克迪维特与驾驶员怀特，执行四天、绕地 62 圈、总计 97 小时 56 分的任务。
+
+这张照片拍的是发射瞬间：火箭离台、尾焰与烟柱——双子星计划的第四飞，也是美国首次四天轨道任务，由远距离机位拍摄。远景拍摄让发射台与火箭的比例入画，是 NASA 发射档案的标准视角。
+
+看这张影像先看尾焰与烟柱：火箭离台的瞬间、发射台的规模——一场发射的全部力量，都在这一帧的底部；远景让 GT-4 的发射成为可测量的事件，发射档案常以远景记录，尾焰与烟柱是力量最直接的证据。

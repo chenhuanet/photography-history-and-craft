@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1840s
 place: 跨地域
 china: false
-creator: David Octavius Hill (British, 1802–1870)
+creator: David Octavius Hill
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 47e8d167f743a3f8b3f4ae169d6b68d0ae77cdd926fea925a99deb8ca74779f1
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1845 年的照片：源站题名「Newhaven Fishwives, Jeanie Wilson and Annie Linton」——纽黑文的两位渔妇 Jeanie Wilson 与 Annie Linton。记录署名 David Octavius Hill（英国，1802–1870），现藏克利夫兰艺术博物馆（编号 1987.18），CC0 开放。
+  
+  Newhaven 是苏格兰费夫的渔港。Hill 与巴盖特不仅拍牧师，也拍渔民、船工与街头人物——这张两位渔妇的肖像是 19 世纪纪实摄影中「劳动女性」影像的代表之一：名字被记录在案，说明她们不是无名群众，而是被认真当作拍摄对象的个体。照片为纪实照片类别，此期 Hill 多用达盖尔式银版与早期火棉胶湿版工艺；曝光数十秒，两位渔妇能在风里保持这个姿态，本身已是劳动纪律之外的耐心。
+  
+  看这张照片先看两位渔妇的衣着与背景：粗布外衣、海风里的日常——与爱丁堡沙龙肖像并排看，同一位摄影师的镜头同时装着两种苏格兰，这正是一批好照片的宽度。
 ---
 
 ![Newhaven Fishwives, Jeanie Wilson and Annie Linton](https://19century.chenhua.net/photos/1840s/cle-f127afde-47e8d167.jpg)
 
-1845，跨地域。David Octavius Hill (British, 1802–1870)；来源：克利夫兰艺术博物馆，馆藏编号 1987.18。这是一张摄影影像。
+一张 1845 年的照片：源站题名「Newhaven Fishwives, Jeanie Wilson and Annie Linton」——纽黑文的两位渔妇 Jeanie Wilson 与 Annie Linton。记录署名 David Octavius Hill（英国，1802–1870），现藏克利夫兰艺术博物馆（编号 1987.18），CC0 开放。
+
+Newhaven 是苏格兰费夫的渔港。Hill 与巴盖特不仅拍牧师，也拍渔民、船工与街头人物——这张两位渔妇的肖像是 19 世纪纪实摄影中「劳动女性」影像的代表之一：名字被记录在案，说明她们不是无名群众，而是被认真当作拍摄对象的个体。照片为纪实照片类别，此期 Hill 多用达盖尔式银版与早期火棉胶湿版工艺；曝光数十秒，两位渔妇能在风里保持这个姿态，本身已是劳动纪律之外的耐心。
+
+看这张照片先看两位渔妇的衣着与背景：粗布外衣、海风里的日常——与爱丁堡沙龙肖像并排看，同一位摄影师的镜头同时装着两种苏格兰，这正是一批好照片的宽度。

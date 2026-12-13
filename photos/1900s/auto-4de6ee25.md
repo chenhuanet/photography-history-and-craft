@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1900s
 place: 跨地域
 china: false
-creator: Item is held by John Oxley Library, State Library of Queensland.
+creator: State Library of Queensland
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -76,8 +76,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 9a83a4bf84940fd19de33fff20b07c734de16e7b469cf437fcd8a30c82a4a550
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 至 1910 年的黑白纪实照片：一群孩子坐在草地上读书，现藏昆士兰州立图书馆约翰·奥克斯利图书馆（John Oxley Library），编号 StateLibQld 2 125327，公有领域。源站著录写道：两名女孩手持书本，一个男孩与一个女孩正从她们肩头探头看一本大开本的图画书。
+  
+  儿童与书是世纪之交摄影里最常见的「进步」意象：公共教育扩张、识字率上升，孩子读书的画面既是记录也是观念的展示。这张照片的场景安排并不随意——草地、围坐、共享一本书，构图本身就是一堂关于阅读的静物画。照片由昆士兰州立图书馆经维基共享资源开放，公有领域。
+  
+  看这张照片先找那本被两人共读的大开本图文书：世纪之交的公共图书馆与学校，正是靠这样的画面把自己讲给公众听的。
 ---
 
 ![StateLibQld 2 125327 Group of children](https://20century.chenhua.net/photos/1900s/auto-4de6ee25-9a83a4bf.jpg)
 
-1900，跨地域。Item is held by John Oxley Library, State Library of Queensland.；来源：维基共享资源，馆藏编号 File:StateLibQld 2 125327 Group of children sitting on the grass reading books, 1900-1910.jpg。这是一张摄影影像。
+一张约 1900 至 1910 年的黑白纪实照片：一群孩子坐在草地上读书，现藏昆士兰州立图书馆约翰·奥克斯利图书馆（John Oxley Library），编号 StateLibQld 2 125327，公有领域。源站著录写道：两名女孩手持书本，一个男孩与一个女孩正从她们肩头探头看一本大开本的图画书。
+
+儿童与书是世纪之交摄影里最常见的「进步」意象：公共教育扩张、识字率上升，孩子读书的画面既是记录也是观念的展示。这张照片的场景安排并不随意——草地、围坐、共享一本书，构图本身就是一堂关于阅读的静物画。照片由昆士兰州立图书馆经维基共享资源开放，公有领域。
+
+看这张照片先找那本被两人共读的大开本图文书：世纪之交的公共图书馆与学校，正是靠这样的画面把自己讲给公众听的。

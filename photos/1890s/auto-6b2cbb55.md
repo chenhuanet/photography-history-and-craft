@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1890s
 place: 北美
 china: false
-creator: Pierce, C.C. (Charles C.), 1861-1946
+creator: Pierce, C.C. , 1861-1946
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -76,8 +76,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e6b25dbc8cfbad521627b7219b1e5a5824e379caffbb5a9c489083ca1a24b383
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1890 至 1900 年的照片：南加州一间酒馆（saloon）内的男子群像。记录署名 C. C. 皮尔斯（Pierce, C.C., 1861–1946），藏加州历史学会（California Historical Society），编号 CHS-802，经维基共享资源开放，公有领域。源站著录描述：酒馆内至少十六名男子，有人立在吧台旁、有人坐在两张桌边；调酒师身穿马甲立于吧台后，举杯向镜头致意。
+  
+  19 世纪末的加州酒馆是小镇生活的枢纽：移民、矿工、铁路工人与农民在吧台交换消息，威士忌与啤酒是日常饮料，钢琴与牌桌是娱乐。照片里调酒师举杯向镜头致意，说明拍摄者与被摄者有互动——这不是偷拍，更像被允许的记录；皮尔斯的署名提示它出自职业摄影或调查项目。此类 interior 照片在 1890 年代并不常见（酒吧光线暗、曝光难），此帧因此是「暗部技术」的标本。
+  
+  看这张照片先找吧台的层次：酒瓶、杯子与镜子构成酒馆的标准布景；再看调酒师的姿势——举杯向镜头是 1890 年代照片里罕见的直接互动；最后看桌边人的衣饰：马甲、领带与帽子，是判断他们职业身份的线索。
 ---
 
 ![Men in a tavern in Southern California](https://19century.chenhua.net/photos/1890s/auto-6b2cbb55-e6b25dbc.jpg)
 
-1890，北美。Pierce, C.C. (Charles C.), 1861-1946；来源：维基共享资源，馆藏编号 File:Men in a tavern in Southern California, ca.1890-1900 (CHS-802).jpg。这是一张摄影影像。
+一张约 1890 至 1900 年的照片：南加州一间酒馆（saloon）内的男子群像。记录署名 C. C. 皮尔斯（Pierce, C.C., 1861–1946），藏加州历史学会（California Historical Society），编号 CHS-802，经维基共享资源开放，公有领域。源站著录描述：酒馆内至少十六名男子，有人立在吧台旁、有人坐在两张桌边；调酒师身穿马甲立于吧台后，举杯向镜头致意。
+
+19 世纪末的加州酒馆是小镇生活的枢纽：移民、矿工、铁路工人与农民在吧台交换消息，威士忌与啤酒是日常饮料，钢琴与牌桌是娱乐。照片里调酒师举杯向镜头致意，说明拍摄者与被摄者有互动——这不是偷拍，更像被允许的记录；皮尔斯的署名提示它出自职业摄影或调查项目。此类 interior 照片在 1890 年代并不常见（酒吧光线暗、曝光难），此帧因此是「暗部技术」的标本。
+
+看这张照片先找吧台的层次：酒瓶、杯子与镜子构成酒馆的标准布景；再看调酒师的姿势——举杯向镜头是 1890 年代照片里罕见的直接互动；最后看桌边人的衣饰：马甲、领带与帽子，是判断他们职业身份的线索。

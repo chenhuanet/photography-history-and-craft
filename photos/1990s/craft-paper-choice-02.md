@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Elektrostal._Street_Bolnichny_proezd._Photographic_papers.jpg/1920px-Elektrostal._Street_Bolnichny_proezd._Photographic_papers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a0/Elektrostal._Street_Bolnichny_proezd._Photographic_papers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1993 年由 Dmitry Makeev 拍摄、后人扫描的相纸样品照片：记录题为「相纸样品」，藏于维基共享资源，授权 CC BY-SA 4.0。画面呈现 300×210 毫米的纸样一沓——相纸样品是暗房的选择工具：每张小样印出同一段影像在不同纸上的效果，光面、亚光、绒面、纤维基的反差与质感差异并排可见；纸的差别要在同纸同光下比，样品是选择的起点，也是暗房的「试衣间」。相纸是输出的最后一环：光面、亚光、绒面、纤维基，各自不同的反差与质感；ORWO 与依尔福的样张册是暗房的选择依据——同一段影像，换一种纸就是换一种气质；选纸就是选「这张照片想被怎么看」。
+  
+  这组样品先比反差：同一张底片在不同纸上的黑白分布；再看表面质感——光面的亮与绒面的柔，决定影像的「性格」。样张的保存同样重要：相纸样品会随时间褪色，暗房师习惯在样张上标注纸名与批次，让「选择记录」本身也持久。
 ---
 
 
 ![相纸样品扫描件](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Elektrostal._Street_Bolnichny_proezd._Photographic_papers.jpg/1920px-Elektrostal._Street_Bolnichny_proezd._Photographic_papers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 1993 年由 Dmitry Makeev 拍摄、后人扫描的相纸样品照片：记录题为「相纸样品」，藏于维基共享资源，授权 CC BY-SA 4.0。画面呈现 300×210 毫米的纸样一沓——相纸样品是暗房的选择工具：每张小样印出同一段影像在不同纸上的效果，光面、亚光、绒面、纤维基的反差与质感差异并排可见；纸的差别要在同纸同光下比，样品是选择的起点，也是暗房的「试衣间」。相纸是输出的最后一环：光面、亚光、绒面、纤维基，各自不同的反差与质感；ORWO 与依尔福的样张册是暗房的选择依据——同一段影像，换一种纸就是换一种气质；选纸就是选「这张照片想被怎么看」。
 
-1993，欧洲。Dmitry Makeev；来源：维基共享资源，馆藏编号 File:Elektrostal. Street Bolnichny proezd. Photographic papers.jpg。1993年拍摄、后人扫描的相纸样品：300×210毫米的纸样一沓——纸的差别要在同纸同光下比，样品是选择的起点。
-
-相纸是输出的最后一环：光面、亚光、绒面、纤维基，各自不同的反差与质感。ORWO 与依尔福的样张册是暗房的选择依据——同一段影像，换一种纸就是换一种气质。
+这组样品先比反差：同一张底片在不同纸上的黑白分布；再看表面质感——光面的亮与绒面的柔，决定影像的「性格」。样张的保存同样重要：相纸样品会随时间褪色，暗房师习惯在样张上标注纸名与批次，让「选择记录」本身也持久。

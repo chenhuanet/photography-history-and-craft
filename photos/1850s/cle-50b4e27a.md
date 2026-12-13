@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 跨地域
 china: false
-creator: Louis-Rémy Robert (French, 1811–1882)
+creator: Louis-Rémy Robert
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 777b4e64b716b1595256f4487b1b8cc3f14f47bdab460daabe55cbc257b68e67
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1852 年的照片，源站题名「Doorway to Sèvres Factory」——塞夫尔瓷器厂的入口。记录署名 Louis-Rémy Robert（法国，1811–1882），他是巴黎的摄影师与石印工出身，曾为卢浮宫与博物馆拍摄艺术品，现藏克利夫兰艺术博物馆（编号 1991.37），CC0 开放。
+  
+  塞夫尔（Sèvres）是法国国家瓷器厂，19 世纪中叶隶属王室与政府，是「国家工艺」的象征。Robert 为博物馆与公共机构拍摄艺术品与工坊记录，这张工厂入口照片属于「工业与工艺档案」：门口是工坊的脸，照片把生产的地方变成被观看的对象。照片为纪实照片类别，具体印相工艺源站未著录。
+  
+  看这张照片先找门楣与工坊的标识：一座瓷器厂的正门被拍成「建筑」——1852 年的照片里，工业建筑也开始拥有自己的肖像；这张入口照因此是塞夫尔厂最早的形象之一，门里的工坊与门外的世界隔着一道门槛。
 ---
 
 ![Doorway to Sèvres Factory](https://19century.chenhua.net/photos/1850s/cle-50b4e27a-777b4e64.jpg)
 
-c. 1852，跨地域。Louis-Rémy Robert (French, 1811–1882)；来源：克利夫兰艺术博物馆，馆藏编号 1991.37。这是一张摄影影像。
+一张约 1852 年的照片，源站题名「Doorway to Sèvres Factory」——塞夫尔瓷器厂的入口。记录署名 Louis-Rémy Robert（法国，1811–1882），他是巴黎的摄影师与石印工出身，曾为卢浮宫与博物馆拍摄艺术品，现藏克利夫兰艺术博物馆（编号 1991.37），CC0 开放。
+
+塞夫尔（Sèvres）是法国国家瓷器厂，19 世纪中叶隶属王室与政府，是「国家工艺」的象征。Robert 为博物馆与公共机构拍摄艺术品与工坊记录，这张工厂入口照片属于「工业与工艺档案」：门口是工坊的脸，照片把生产的地方变成被观看的对象。照片为纪实照片类别，具体印相工艺源站未著录。
+
+看这张照片先找门楣与工坊的标识：一座瓷器厂的正门被拍成「建筑」——1852 年的照片里，工业建筑也开始拥有自己的肖像；这张入口照因此是塞夫尔厂最早的形象之一，门里的工坊与门外的世界隔着一道门槛。

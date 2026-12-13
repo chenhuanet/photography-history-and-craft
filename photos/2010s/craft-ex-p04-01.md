@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Man_On_Bike_Night_%2898372045%29.jpeg/1920px-Man_On_Bike_Night_%2898372045%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8a/Man_On_Bike_Night_%2898372045%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2014 年 11 月 8 日由 Sascha Kohlmann 拍摄的夜骑者照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现夜里的骑车人：慢门把车轮与背景拉成光带，车架结构仍然清晰——运动与轨迹同框的教科书；夜骑的曝光通常在秒级：三脚架稳住相机，骑行者与光带同框，车架结构是凝固的点，光带是流动的线，「动」与「静」在同一帧里和解。慢门运动练习：秒级快门把运动拉成光带，车架结构仍然清晰——运动与轨迹同框；夜骑者与洛杉矶车灯轨迹是两种形态：前者主体清晰背景成带，后者全画面成光的书法。
+  
+  慢门样张先分两层：车架结构是凝固的点，光带是流动的线——点线同框，慢门才算拍对了；再看背景的光带走向——车灯轨迹就是夜的书法。夜骑摄影的技术要点是「追焦与慢门」的平衡：车架清晰要求主体相对静止，光带要求背景运动——两者同框全靠快门时机的选择。
 ---
 
 
 ![夜骑者](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Man_On_Bike_Night_%2898372045%29.jpeg/1920px-Man_On_Bike_Night_%2898372045%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2014 年 11 月 8 日由 Sascha Kohlmann 拍摄的夜骑者照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现夜里的骑车人：慢门把车轮与背景拉成光带，车架结构仍然清晰——运动与轨迹同框的教科书；夜骑的曝光通常在秒级：三脚架稳住相机，骑行者与光带同框，车架结构是凝固的点，光带是流动的线，「动」与「静」在同一帧里和解。慢门运动练习：秒级快门把运动拉成光带，车架结构仍然清晰——运动与轨迹同框；夜骑者与洛杉矶车灯轨迹是两种形态：前者主体清晰背景成带，后者全画面成光的书法。
 
-2014，跨地域。Sascha Kohlmann；来源：维基共享资源，馆藏编号 File:Man On Bike Night (98372045).jpeg。夜里的骑车人：慢门把车轮与背景拉成光带，车架结构仍然清晰——运动与轨迹同框的教科书。
-
-慢门运动练习：秒级快门把运动拉成光带，车架结构仍然清晰——运动与轨迹同框。夜骑者与洛杉矶车灯轨迹是两种形态：前者主体清晰背景成带，后者全画面成光的书法。看慢门样张先分两层：车架结构是凝固的点，光带是流动的线——点线同框，慢门才算拍对了。
+慢门样张先分两层：车架结构是凝固的点，光带是流动的线——点线同框，慢门才算拍对了；再看背景的光带走向——车灯轨迹就是夜的书法。夜骑摄影的技术要点是「追焦与慢门」的平衡：车架清晰要求主体相对静止，光带要求背景运动——两者同框全靠快门时机的选择。

@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1890s
 place: 跨地域
 china: false
-creator: African American Photographs Assembled for 1900 Paris Exposition
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +77,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: aa822408a0298b78995aa0034b575b78911e216daf9469b5b1b2f5eba13032f8
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1899 年的照片：南卡罗来纳州奥兰治堡（Orangeburg, S.C.）克拉夫林大学（Claflin University）的印刷车间。记录作者不详（源站未著录），出自「为 1900 年巴黎博览会收集的非洲裔美国人照片」（African American Photographs Assembled for 1900 Paris Exposition）藏系，藏美国国会图书馆，编号 LCCN93506648，经维基共享资源开放，公有领域。
+  
+  克拉夫林大学是 1869 年创建于奥兰治堡的非裔美国人大学（HBCU），印刷与工业培训是其职业教育的重要部分；照片记录学生或工人在印刷机前操作——排版、上墨与摇机的劳动场景。这批照片为 1900 年巴黎世界博览会准备：美国以「非洲裔美国人进步」为叙事参加世博会，展示重建后黑人教育、经济与公民参与——克拉夫林的印刷车间正是这一叙事的图像证据：技能与工业，是当时黑人共同体自我表述的核心。
+  
+  看这张照片先找印刷机的形制：手动压印机与活字盘是 1890 年代的标准配置；再看操作者的姿势与分工——印刷是协作劳动，站位即工序；最后找纸页与墨迹——成品是「技能」的最直接证明。
 ---
 
 ![Printing with printing presses at Claf](https://19century.chenhua.net/photos/1890s/auto-7ea844fe-aa822408.jpg)
 
-1899，跨地域。African American Photographs Assembled for 1900 Paris Exposition；来源：维基共享资源，馆藏编号 File:Printing with printing presses at Claflin University, Orangeburg, S.C. LCCN93506648.jpg。这是一张摄影影像。
+一张 1899 年的照片：南卡罗来纳州奥兰治堡（Orangeburg, S.C.）克拉夫林大学（Claflin University）的印刷车间。记录作者不详（源站未著录），出自「为 1900 年巴黎博览会收集的非洲裔美国人照片」（African American Photographs Assembled for 1900 Paris Exposition）藏系，藏美国国会图书馆，编号 LCCN93506648，经维基共享资源开放，公有领域。
+
+克拉夫林大学是 1869 年创建于奥兰治堡的非裔美国人大学（HBCU），印刷与工业培训是其职业教育的重要部分；照片记录学生或工人在印刷机前操作——排版、上墨与摇机的劳动场景。这批照片为 1900 年巴黎世界博览会准备：美国以「非洲裔美国人进步」为叙事参加世博会，展示重建后黑人教育、经济与公民参与——克拉夫林的印刷车间正是这一叙事的图像证据：技能与工业，是当时黑人共同体自我表述的核心。
+
+看这张照片先找印刷机的形制：手动压印机与活字盘是 1890 年代的标准配置；再看操作者的姿势与分工——印刷是协作劳动，站位即工序；最后找纸页与墨迹——成品是「技能」的最直接证明。

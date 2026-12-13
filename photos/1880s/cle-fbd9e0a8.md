@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 南亚
 china: false
-creator: Raja Deen Dayal (Indian, 1844–1905)
+creator: Raja Deen Dayal
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -67,8 +67,18 @@ image_original_sha256: 99157de7ae098b5fb3de40a155be3ab20060eaf5bae778e7ea5eaa255
 image_processing: long-edge-1600-q82
 title_original: High Class Students and Teachers at Bishop Cotton School, Shimla (vers…
 title_note: 按 Cleveland 对象页补全
+note: |-
+  一张约 1882 至 87 年拍于南亚的照片：希姆拉（Shimla）主教科顿学校（Bishop Cotton School）的高班学生与教师，为达亚尔 album 册页中的一幅，以背面（verso）编号 2023.121.24.2 存藏。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，以 CC0 开放；源站未附著录，画面内容以题名为据。
+  
+  主教科顿学校是北印度最悠久的寄宿中学之一，1859 年以「主教」之名创办于希姆拉，校址在喜马拉雅山麓的夏都——英印社群把子女教育放在凉爽山地，是那个时代殖民社会的常规安排。团体肖像照（group portrait）在 1880 年代的摄影术已很成熟：数人至数十人排成数列，曝光数秒即可定格，师生们的坐姿、制服与书本都是「学校形象」的道具。达亚尔把这帧收进册页，等于为英属印度的教育机构留了一份影像名册。
+  
+  看这张照片先数列与排班：前排坐者多为教师、后排立者为学生，这种队形是团体照的语法；再看制服与领饰——校服形制是判断学校身份最直接的证据。
 ---
 
 ![High Class Students and Teachers at Bishop Cotton School, Shimla (verso)](https://19century.chenhua.net/photos/1880s/cle-fbd9e0a8-99157de7.jpg)
 
-c. 1882–87，南亚。Raja Deen Dayal (Indian, 1844–1905)；来源：克利夫兰艺术博物馆，馆藏编号 2023.121.24.2。这是一张摄影影像。
+一张约 1882 至 87 年拍于南亚的照片：希姆拉（Shimla）主教科顿学校（Bishop Cotton School）的高班学生与教师，为达亚尔 album 册页中的一幅，以背面（verso）编号 2023.121.24.2 存藏。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，以 CC0 开放；源站未附著录，画面内容以题名为据。
+
+主教科顿学校是北印度最悠久的寄宿中学之一，1859 年以「主教」之名创办于希姆拉，校址在喜马拉雅山麓的夏都——英印社群把子女教育放在凉爽山地，是那个时代殖民社会的常规安排。团体肖像照（group portrait）在 1880 年代的摄影术已很成熟：数人至数十人排成数列，曝光数秒即可定格，师生们的坐姿、制服与书本都是「学校形象」的道具。达亚尔把这帧收进册页，等于为英属印度的教育机构留了一份影像名册。
+
+看这张照片先数列与排班：前排坐者多为教师、后排立者为学生，这种队形是团体照的语法；再看制服与领饰——校服形制是判断学校身份最直接的证据。

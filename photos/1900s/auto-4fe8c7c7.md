@@ -78,8 +78,18 @@ image_original_sha256: 7ba5949f22243b8e4b748bee05df5dbaa0196a129b39dd46ca0f8f36f
 image_processing: long-edge-1600-q82
 title_original: Miami and Erie Canal, Defiance, Ohio (
 title_note: 按源站描述补全题名
+note: |-
+  一张约 1900 年的上色纪实照片：俄亥俄州代顿（Defiance）的迈阿密—伊利运河（Miami and Erie Canal），一艘 canal boat 正通过 13 号船闸，经数字公共图书馆（DPLA）开放，公有领域。源站著录给出的关键词是：船闸、运河船、迈阿密—伊利运河（代顿）。
+  
+  迈阿密—伊利运河是俄亥俄州早期最重要的运输动脉，连接俄亥俄河与伊利湖，船闸是它克服地形高差的工程语言；世纪之交运河客运货运渐让位于铁路，但运河仍是工业城镇的供水与排污通道。这张照片的上色（colorized）说明它经过了后期手工着色处理——这是那个年代照片进入家庭相册与商业展示的常见做法。照片经维基共享资源开放，公有领域。
+  
+  看这张照片先找船闸的闸门与水位差：运河船过闸，靠的是水的重力——这是前铁路时代工程最直观的一课。
 ---
 
 ![Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3](https://20century.chenhua.net/photos/1900s/auto-4fe8c7c7-7ba5949f.jpg)
 
-1900，北美。File URL IIIF manifest Catalog record；来源：维基共享资源，馆藏编号 File:Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3.jpg。这是一张摄影影像。
+一张约 1900 年的上色纪实照片：俄亥俄州代顿（Defiance）的迈阿密—伊利运河（Miami and Erie Canal），一艘 canal boat 正通过 13 号船闸，经数字公共图书馆（DPLA）开放，公有领域。源站著录给出的关键词是：船闸、运河船、迈阿密—伊利运河（代顿）。
+
+迈阿密—伊利运河是俄亥俄州早期最重要的运输动脉，连接俄亥俄河与伊利湖，船闸是它克服地形高差的工程语言；世纪之交运河客运货运渐让位于铁路，但运河仍是工业城镇的供水与排污通道。这张照片的上色（colorized）说明它经过了后期手工着色处理——这是那个年代照片进入家庭相册与商业展示的常见做法。照片经维基共享资源开放，公有领域。
+
+看这张照片先找船闸的闸门与水位差：运河船过闸，靠的是水的重力——这是前铁路时代工程最直观的一课。

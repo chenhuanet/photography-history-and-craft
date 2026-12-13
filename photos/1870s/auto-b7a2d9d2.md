@@ -26,7 +26,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Hoofdgebouw_van_het_tempelcomp
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -81,8 +81,18 @@ image_original_sha256: a24bf90219e0781745ce64cf5476020e9de2f1dcbd5bb4b3ecdb7f1c5
 image_processing: long-edge-1600-q82
 title_original: 'Hoofdgebouw van het tempelcomplex van '
 title_note: 按源站描述补全题名
+note: |-
+  一张 1870 年的东南亚纪实照片：曼谷玉佛寺（Wat Pra Keo，翡翠佛寺）建筑群的主殿。记录出自荷兰国家博物馆（编号 RP-F-F01197-AC），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert 新加坡，以 CC0 开放。
+  
+  源站著录写明：照片正面有 G.R. Lambert 新加坡压印，属一册 50 帧的东南亚旅行相册；画面为玉佛寺主殿。玉佛寺是曼谷最重要的寺庙，主殿供奉玉佛，建筑等级最高；1870 年代的寺庙照片多由旅行摄影师拍摄并收入相册，这类影像既是宗教建筑记录，也是海峡殖民地「东方图像」商品的一部分。主殿是玉佛寺等级最高的建筑，照片因此是读其建筑语言的一手材料。
+  
+  看这张照片先找主殿的屋顶与山墙：泰式寺庙的多层屋顶与装饰；再看殿前空间——朝拜路线与庭院布局，是读寺庙空间的基本入口。
 ---
 
 ![Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AC](https://19century.chenhua.net/photos/1870s/auto-b7a2d9d2-a24bf902.jpg)
 
-1870，东南亚。Rijksmuseum；来源：维基共享资源，馆藏编号 File:Hoofdgebouw van het tempelcomplex van Wat Pra Keo (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AC.jpg。这是一张摄影影像。
+一张 1870 年的东南亚纪实照片：曼谷玉佛寺（Wat Pra Keo，翡翠佛寺）建筑群的主殿。记录出自荷兰国家博物馆（编号 RP-F-F01197-AC），属「东南亚旅行 50 帧」相册，压印标记为 G.R. Lambert 新加坡，以 CC0 开放。
+
+源站著录写明：照片正面有 G.R. Lambert 新加坡压印，属一册 50 帧的东南亚旅行相册；画面为玉佛寺主殿。玉佛寺是曼谷最重要的寺庙，主殿供奉玉佛，建筑等级最高；1870 年代的寺庙照片多由旅行摄影师拍摄并收入相册，这类影像既是宗教建筑记录，也是海峡殖民地「东方图像」商品的一部分。主殿是玉佛寺等级最高的建筑，照片因此是读其建筑语言的一手材料。
+
+看这张照片先找主殿的屋顶与山墙：泰式寺庙的多层屋顶与装饰；再看殿前空间——朝拜路线与庭院布局，是读寺庙空间的基本入口。

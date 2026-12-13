@@ -16,7 +16,7 @@ medium: 航天影像
 period: 2020s
 place: 太空
 china: false
-creator: NASA, ESA, CSA, and STScI
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 99ef2ae6e917799028089d7a6336f6826375d94c8785faa86c698d569efce425
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 2022 年的影像：韦布空间望远镜的首个深场——SMACS 0723-73 星系团，源站著录写明这是迄今最深、最清晰的远宇宙红外影像，画面里星系数量以千计，包含红外波段观测到的最暗天体，记录署名 NASA、ESA、CSA 与 STScI，公有领域。
+  
+  深场是韦布的「自我介绍」：把望远镜对准一小块天区，长时间曝光，让宇宙的早期历史显形。SMACS 0723 星系团的引力透镜效应把更远处的星系拉成弧——深场因此不只是「深」，还是「被放大镜加倍的深」。与哈勃 1995 年的深场相比，韦布的红外视野让宇宙又向前走了一段。
+  
+  看这帧影像先找扭曲的弧光：那是引力透镜——星系团的质量在替望远镜「调焦」。
 ---
 
 ![Webb's First Deep Field](https://21century.chenhua.net/photos/2020s/auto-2b7a468b-99ef2ae6.jpg)
 
-2022，太空。NASA, ESA, CSA, and STScI；来源：维基共享资源，馆藏编号 File:Webb's First Deep Field.jpg。这是一张航天影像。
+一帧 2022 年的影像：韦布空间望远镜的首个深场——SMACS 0723-73 星系团，源站著录写明这是迄今最深、最清晰的远宇宙红外影像，画面里星系数量以千计，包含红外波段观测到的最暗天体，记录署名 NASA、ESA、CSA 与 STScI，公有领域。
+
+深场是韦布的「自我介绍」：把望远镜对准一小块天区，长时间曝光，让宇宙的早期历史显形。SMACS 0723 星系团的引力透镜效应把更远处的星系拉成弧——深场因此不只是「深」，还是「被放大镜加倍的深」。与哈勃 1995 年的深场相比，韦布的红外视野让宇宙又向前走了一段。
+
+看这帧影像先找扭曲的弧光：那是引力透镜——星系团的质量在替望远镜「调焦」。

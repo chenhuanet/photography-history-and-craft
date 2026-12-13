@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 欧洲
 china: false
-creator: Louis-Rémy Robert (French, 1811–1882)
+creator: Louis-Rémy Robert
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 2fca728d9ce4e2090d164a20831334bd14a99d9464608e359a979590abf2089b
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1853 年的照片，源站题名「Fountain of Notre-Dame at Saint-Brieuc, Brittany」——布列塔尼圣布里厄的圣母喷泉。记录署名 Louis-Rémy Robert（法国，1811–1882），现藏克利夫兰艺术博物馆（编号 1984.17），CC0 开放。
+  
+  圣布里厄是布列塔尼的城市，圣母喷泉是当地的公共纪念物：喷泉既是市政设施也是信仰象征，19 世纪的摄影师常把这类「城镇公共空间」拍成档案。Robert 的摄影题材广泛，从艺术品到城市景观；这张布列塔尼喷泉照片属于「地方档案」类型——照片为小城留下公共生活的影像。照片为纪实照片类别，具体印相工艺源站未著录。
+  
+  看这张照片先找喷泉的雕塑与建筑背景：一座喷泉的影像等于一份「城镇公共生活」的记录——水、石头、雕像与路过的人，1853 年的布列塔尼小城就这样被一帧画面收进档案；喷泉是城市的心脏，照片替它把心跳留了下来。
 ---
 
 ![Fountain of Notre-Dame at Saint-Brieuc, Brittany](https://19century.chenhua.net/photos/1850s/cle-5221dbd5-2fca728d.jpg)
 
-c. 1853，欧洲。Louis-Rémy Robert (French, 1811–1882)；来源：克利夫兰艺术博物馆，馆藏编号 1984.17。这是一张摄影影像。
+一张约 1853 年的照片，源站题名「Fountain of Notre-Dame at Saint-Brieuc, Brittany」——布列塔尼圣布里厄的圣母喷泉。记录署名 Louis-Rémy Robert（法国，1811–1882），现藏克利夫兰艺术博物馆（编号 1984.17），CC0 开放。
+
+圣布里厄是布列塔尼的城市，圣母喷泉是当地的公共纪念物：喷泉既是市政设施也是信仰象征，19 世纪的摄影师常把这类「城镇公共空间」拍成档案。Robert 的摄影题材广泛，从艺术品到城市景观；这张布列塔尼喷泉照片属于「地方档案」类型——照片为小城留下公共生活的影像。照片为纪实照片类别，具体印相工艺源站未著录。
+
+看这张照片先找喷泉的雕塑与建筑背景：一座喷泉的影像等于一份「城镇公共生活」的记录——水、石头、雕像与路过的人，1853 年的布列塔尼小城就这样被一帧画面收进档案；喷泉是城市的心脏，照片替它把心跳留了下来。

@@ -61,8 +61,14 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/PALESTINIAN_PANORAMA._COLOR_PHOTO_TAKEN_IN_THE_LATE_19TH_CENTURY_BY_FRENCH_PHOTOGRAPHER%2C_BONFILS._%D7%A6%D7%99%D7%9C%D7%95%D7%9D_%D7%A6%D7%91%D7%A2_%D7%9E%D7%A1%D7%95%D7%A3_%D7%94%D7%9E%D7%90%D7%94_%D7%9419_%D7%A9%D7%9C_%D7%94%D7%A6%D7%9C%D7%9D_%D7%94%D7%A6%D7%A8%D7%A4%D7%AA%D7%99_%D7%91%D7%95%D7%A0%D7%A4%D7%99%D7%A1_%D7%90%D7%A9%D7%A8_%D7%AA%D7%A2%D7%93_%D7%91D311-044.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a8/PALESTINIAN_PANORAMA._COLOR_PHOTO_TAKEN_IN_THE_LATE_19TH_CENTURY_BY_FRENCH_PHOTOGRAPHER%2C_BONFILS._%D7%A6%D7%99%D7%9C%D7%95%D7%9D_%D7%A6%D7%91%D7%A2_%D7%9E%D7%A1%D7%95%D7%A3_%D7%94%D7%9E%D7%90%D7%94_%D7%9419_%D7%A9%D7%9C_%D7%94%D7%A6%D7%9C%D7%9D_%D7%94%D7%A6%D7%A8%D7%A4%D7%AA%D7%99_%D7%91%D7%95%D7%A0%D7%A4%D7%99%D7%A1_%D7%90%D7%A9%D7%A8_%D7%AA%D7%A2%D7%93_%D7%91D311-044.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 19 世纪末巴勒斯坦 Garizim（以革仁）山的全景彩色照片：记录署名法国摄影师费利克斯·邦菲尔（Félix Bonfils），来源维基共享资源，公有领域。画面呈现山岭与全景构图——Garizim 山在今巴勒斯坦地区，是撒玛利亚人的圣山，19 世纪末由欧洲摄影家以彩色工艺记录；这类全景彩色照片是早期全景摄影与彩色工艺结合的实例，把远方的圣地变成可以张贴、收藏与出售的图像，「圣地」第一次可以按张买走。邦菲尔工作室是 19 世纪黎凡特地区最大的摄影企业，以东方主义题材的风景与风俗照闻名，彩色版（如 autochrome 前身工艺）照片是当时的珍品，欧洲客厅里的「东方」大半来自这类照片。
+  
+  这张照片先看全景的展开方式：山势如何随视角延伸；再看色彩——早期彩色工艺的饱和度与褪色痕迹，本身就是年代的证据。
 ---
 
 ![Garizim 山全景彩色照](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/PALESTINIAN_PANORAMA._COLOR_PHOTO_TAKEN_IN_THE_LATE_19TH_CENTURY_BY_FRENCH_PHOTOGRAPHER%2C_BONFILS._%D7%A6%D7%99%D7%9C%D7%95%D7%9D_%D7%A6%D7%91%D7%A2_%D7%9E%D7%A1%D7%95%D7%A3_%D7%94%D7%9E%D7%90%D7%94_%D7%9419_%D7%A9%D7%9C_%D7%94%D7%A6%D7%9C%D7%9D_%D7%94%D7%A6%D7%A8%D7%A4%D7%AA%D7%99_%D7%91%D7%95%D7%A0%D7%A4%D7%99%D7%A1_%D7%90%D7%A9%D7%A8_%D7%AA%D7%A2%D7%93_%D7%91D311-044.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-1890，西亚·北非。Félix Bonfils；来源：维基共享资源，馆藏编号 File:PALESTINIAN PANORAMA. COLOR PHOTO TAKEN IN THE LATE 19TH CENTURY BY FRENCH PHOTOGRAPHER, BONFILS. צילום צבע מסוף המאה ה19 של הצלם הצרפתי בונפיס אשר תעד בD311-044.jpg。19 世纪末巴勒斯坦 Garizim（以革仁）山的全景彩色照片——早期全景摄影与彩色工艺结合的实例。
+一张 19 世纪末巴勒斯坦 Garizim（以革仁）山的全景彩色照片：记录署名法国摄影师费利克斯·邦菲尔（Félix Bonfils），来源维基共享资源，公有领域。画面呈现山岭与全景构图——Garizim 山在今巴勒斯坦地区，是撒玛利亚人的圣山，19 世纪末由欧洲摄影家以彩色工艺记录；这类全景彩色照片是早期全景摄影与彩色工艺结合的实例，把远方的圣地变成可以张贴、收藏与出售的图像，「圣地」第一次可以按张买走。邦菲尔工作室是 19 世纪黎凡特地区最大的摄影企业，以东方主义题材的风景与风俗照闻名，彩色版（如 autochrome 前身工艺）照片是当时的珍品，欧洲客厅里的「东方」大半来自这类照片。
+
+这张照片先看全景的展开方式：山势如何随视角延伸；再看色彩——早期彩色工艺的饱和度与褪色痕迹，本身就是年代的证据。

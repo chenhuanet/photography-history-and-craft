@@ -77,8 +77,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 450c06405092abc814b24ff3f972be26a2a97a4d7bc1375b5baf43252e60938f
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1920 年的银盐肖像照片：男中音歌唱家 John Francis McCormack。摄影出自 Arnold Genthe——以旧金山华人社区影像与现代主义肖像著称的摄影师；画面藏于美国国家肖像画廊（编号 NPG-NPG 77 339），该馆以 CC0 释出数字影像，经维基共享资源开放。
+  
+  画面是艺术家肖像的形制：人物半身、光影分明、背景处理克制；Genthe 的肖像以画意摄影的语言拍摄，面部的柔光与背景的虚化构成统一调性。
+  
+  McCormack 是二十世纪前期最卖座的圣乐与歌剧男中音之一，其唱片与音乐会横跨欧美；Genthe 的肖像多为艺术家留影，灯光与构图带着画意摄影的余韵，照片的功能是确立艺术家的公众形象。
+  
+  看这张照片先看面部光与背景的处理——那是「摄影作为艺术」主张的样本：名人肖像不靠头衔布景，靠光影立传；一张好肖像，让人先看见人，再看见职业。
 ---
 
 ![John Francis McCormack by Arnold Genth](https://20century.chenhua.net/photos/1920s/auto-c47cb437-450c0640.jpg)
 
-1920，跨地域。Arnold Genthe；来源：维基共享资源，馆藏编号 File:John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the National Portrait Gallery - NPG-NPG 77 339.jpg。这是一张摄影影像。
+一张约 1920 年的银盐肖像照片：男中音歌唱家 John Francis McCormack。摄影出自 Arnold Genthe——以旧金山华人社区影像与现代主义肖像著称的摄影师；画面藏于美国国家肖像画廊（编号 NPG-NPG 77 339），该馆以 CC0 释出数字影像，经维基共享资源开放。
+
+画面是艺术家肖像的形制：人物半身、光影分明、背景处理克制；Genthe 的肖像以画意摄影的语言拍摄，面部的柔光与背景的虚化构成统一调性。
+
+McCormack 是二十世纪前期最卖座的圣乐与歌剧男中音之一，其唱片与音乐会横跨欧美；Genthe 的肖像多为艺术家留影，灯光与构图带着画意摄影的余韵，照片的功能是确立艺术家的公众形象。
+
+看这张照片先看面部光与背景的处理——那是「摄影作为艺术」主张的样本：名人肖像不靠头衔布景，靠光影立传；一张好肖像，让人先看见人，再看见职业。

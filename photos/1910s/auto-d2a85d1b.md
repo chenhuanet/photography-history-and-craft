@@ -75,8 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a0ce438d0e636fa06a4d4fd4b14b4ba85cc2ddb44ccbf95a01849004851920e7
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1912 年的新闻照片：瑞典王室成员出席斯德哥尔摩奥运会。记录署名 Bain News Service，藏美国国会图书馆，玻璃底片 5×7 英寸，公有领域；源站题名中的『Prince William - Crown Prince, King Sweden』指当时的瑞典王储（后来的古斯塔夫六世·阿道夫）。
+  
+  1912 年斯德哥尔摩奥运会是现代奥运史上第一次由北欧国家承办的重要赛事，瑞典王室全程参与；贝因图片社为美国报纸供应奥运现场照片，王室的出席让这届运动会获得更高的国际曝光——体育与国家形象的结合在 1912 年已经成型，奥运会从邀请赛变成了国家舞台。
+  
+  来源为美国国会图书馆贝因新闻社收藏，公有领域。看这张照片先注意王室成员的着装与场合布置：奥运会开幕式上的正式礼服说明这场赛事从起点就被赋予了国家仪式感——照片记录的是体育与王权的合影；留意背景中的观众席，那是奥运观众的第一代影像。
 ---
 
 ![Prince William - Crown Prince, King Sw](https://20century.chenhua.net/photos/1910s/auto-d2a85d1b-a0ce438d.jpg)
 
-1912，欧洲。Bain News Service, publisher；来源：维基共享资源，馆藏编号 File:Prince William - Crown Prince, King Sweden at Olympic games LCCN2014692780.jpg。这是一张摄影影像。
+一张 1912 年的新闻照片：瑞典王室成员出席斯德哥尔摩奥运会。记录署名 Bain News Service，藏美国国会图书馆，玻璃底片 5×7 英寸，公有领域；源站题名中的『Prince William - Crown Prince, King Sweden』指当时的瑞典王储（后来的古斯塔夫六世·阿道夫）。
+
+1912 年斯德哥尔摩奥运会是现代奥运史上第一次由北欧国家承办的重要赛事，瑞典王室全程参与；贝因图片社为美国报纸供应奥运现场照片，王室的出席让这届运动会获得更高的国际曝光——体育与国家形象的结合在 1912 年已经成型，奥运会从邀请赛变成了国家舞台。
+
+来源为美国国会图书馆贝因新闻社收藏，公有领域。看这张照片先注意王室成员的着装与场合布置：奥运会开幕式上的正式礼服说明这场赛事从起点就被赋予了国家仪式感——照片记录的是体育与王权的合影；留意背景中的观众席，那是奥运观众的第一代影像。

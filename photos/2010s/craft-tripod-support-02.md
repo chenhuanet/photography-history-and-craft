@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Photographer_with_Camera_and_Tripod_%2851832409816%29.jpg/1920px-Photographer_with_Camera_and_Tripod_%2851832409816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/78/Photographer_with_Camera_and_Tripod_%2851832409816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2014 年 9 月 17 日上午拍摄的照片：携带相机与三脚架的摄影师，ShenandoahNPS（美国国家公园管理局）摄，公有领域；源站题名即「摄影师与相机、三脚架」。
+  
+  原注的读法是「支撑的另一面是背负」：携带相机与三脚架的摄影师——重量、展开速度与地形适应性同样重要。三脚架是长曝光与延时的地基：云台阻尼决定微调精度，中轴锁定决定稳定性；携带它出门的人，背的是整套支撑系统——支撑不稳，曝光再长也白搭。国家公园的步道场景，正是「背着支撑系统徒步」的写实。
+  
+  看这张照片先注意三脚架的携带方式：挂在肩上还是握在手里——展开速度决定摄影师能不能赶上光线，重量决定他愿意走多远。
 ---
 
 
 ![持相机与三脚架的摄影师](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Photographer_with_Camera_and_Tripod_%2851832409816%29.jpg/1920px-Photographer_with_Camera_and_Tripod_%2851832409816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2014 年 9 月 17 日上午拍摄的照片：携带相机与三脚架的摄影师，ShenandoahNPS（美国国家公园管理局）摄，公有领域；源站题名即「摄影师与相机、三脚架」。
 
-2014，跨地域。ShenandoahNPS；来源：维基共享资源，馆藏编号 File:Photographer with Camera and Tripod (51832409816).jpg。携带相机与三脚架的摄影师：支撑系统的另一面是背负——重量、展开速度与地形适应性同样重要。
+原注的读法是「支撑的另一面是背负」：携带相机与三脚架的摄影师——重量、展开速度与地形适应性同样重要。三脚架是长曝光与延时的地基：云台阻尼决定微调精度，中轴锁定决定稳定性；携带它出门的人，背的是整套支撑系统——支撑不稳，曝光再长也白搭。国家公园的步道场景，正是「背着支撑系统徒步」的写实。
 
-三脚架是长曝光与延时的地基：云台阻尼决定微调精度，中轴锁定决定稳定性。携带相机与三脚架的摄影师，背的是整套支撑系统——支撑不稳，曝光再长也白搭。看三脚架先查锁定：云台阻尼、中轴锁定、脚管角度——支撑不稳，长曝光就是模糊曝光。
+看这张照片先注意三脚架的携带方式：挂在肩上还是握在手里——展开速度决定摄影师能不能赶上光线，重量决定他愿意走多远。

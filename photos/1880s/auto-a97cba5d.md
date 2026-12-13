@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 跨地域
 china: false
-creator: The Library of Congress
+creator: Library of Congress
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -79,8 +79,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 285cc45fe2503330471226ab46f097d15c8570c22c898bbefe986875f7858ff6
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1888 年的氰蓝照片（cyanotype）：弗朗西丝·本杰明·约翰斯顿（Frances Benjamin Johnston）在一座建筑的露台上操作三脚架相机，拍摄一名身份不明的男子；地点出自美国国会图书馆藏（编号 LOC 5890981208）；来源维基共享资源，标注为「无已知版权限制」（来源声明，非许可）。
+  
+  源站著录交代了画面与工艺：标题由国会图书馆馆员拟定；照片以氰蓝工艺印制——氰蓝是 19 世纪广泛使用的印相工艺，成像呈普鲁士蓝色调，耐光且成本低，常用于图录与档案复制。约翰斯顿是美国早期职业女摄影师之一，这张照片记录的正是「摄影师在拍照」的场景——拍摄行为本身成为题材，属于摄影史中的自反性记录。
+  
+  1888 年的华盛顿，State, War and Navy Building 是联邦政府的重要建筑。
+  
+  看这张照片先找三脚架与相机，再看露台与建筑立面——「拍照的人」出现在照片里，是这类自反影像的看点。
 ---
 
 ![Frances Benjamin Johnston on a balcony](https://19century.chenhua.net/photos/1880s/auto-a97cba5d-285cc45f.jpg)
 
-1888，跨地域。The Library of Congress；来源：维基共享资源，馆藏编号 File:Frances Benjamin Johnston on a balcony of the State, War and Navy Building with a tripod-mounted camera, photographing an unidentified man LOC 5890981208.jpg。这是一张摄影影像。
+一张 1888 年的氰蓝照片（cyanotype）：弗朗西丝·本杰明·约翰斯顿（Frances Benjamin Johnston）在一座建筑的露台上操作三脚架相机，拍摄一名身份不明的男子；地点出自美国国会图书馆藏（编号 LOC 5890981208）；来源维基共享资源，标注为「无已知版权限制」（来源声明，非许可）。
+
+源站著录交代了画面与工艺：标题由国会图书馆馆员拟定；照片以氰蓝工艺印制——氰蓝是 19 世纪广泛使用的印相工艺，成像呈普鲁士蓝色调，耐光且成本低，常用于图录与档案复制。约翰斯顿是美国早期职业女摄影师之一，这张照片记录的正是「摄影师在拍照」的场景——拍摄行为本身成为题材，属于摄影史中的自反性记录。
+
+1888 年的华盛顿，State, War and Navy Building 是联邦政府的重要建筑。
+
+看这张照片先找三脚架与相机，再看露台与建筑立面——「拍照的人」出现在照片里，是这类自反影像的看点。

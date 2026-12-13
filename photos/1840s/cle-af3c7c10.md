@@ -16,7 +16,7 @@ medium: 盐纸
 period: 1840s
 place: 跨地域
 china: false
-creator: William Henry Fox Talbot (British, 1800–1877)
+creator: William Henry Fox Talbot
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 20c155992af9f68509c54e2e22bfc46ca441a2b7b5cbf6a9ff2623059cc21547
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1841–42 年的盐纸照片：源站题名「Winter Trees Reflected in a Pond」——冬季树木映在池中的倒影。记录署名 William Henry Fox Talbot（英国，1800–1877）——卡罗法（calotype）的发明人，现藏克利夫兰艺术博物馆（编号 2006.4），CC0 开放。
+  
+  Talbot 的卡罗法以碘化银纸上涂单宁没食子敏化，1841 年获专利；盐纸法是同时代更便宜的路线，两者同属「纸负片」体系，印相可复制——这与银版的一块版一张孤品根本不同，也是摄影后来走向大众的关键。1841–42 年 Talbot 正致力于改进印相与出版《自然的铅笔》，这张冬树倒影正是把风景当作光影实验：树是实景，水面是第二层真实的镜像，暗部与倒影的层次考验着纸基工艺的宽容度。
+  
+  看这张照片先看水面：倒影把树翻过来重画一遍，纸基上银的颗粒让暗部发暖——盐纸照片的调子是棕褐的，那种「旧纸感」就是它的皮肤。
 ---
 
 ![Winter Trees Reflected in a Pond](https://19century.chenhua.net/photos/1840s/cle-af3c7c10-20c15599.jpg)
 
-1841–42，跨地域。William Henry Fox Talbot (British, 1800–1877)；来源：克利夫兰艺术博物馆，馆藏编号 2006.4。这是一张盐纸照片。
+一张 1841–42 年的盐纸照片：源站题名「Winter Trees Reflected in a Pond」——冬季树木映在池中的倒影。记录署名 William Henry Fox Talbot（英国，1800–1877）——卡罗法（calotype）的发明人，现藏克利夫兰艺术博物馆（编号 2006.4），CC0 开放。
+
+Talbot 的卡罗法以碘化银纸上涂单宁没食子敏化，1841 年获专利；盐纸法是同时代更便宜的路线，两者同属「纸负片」体系，印相可复制——这与银版的一块版一张孤品根本不同，也是摄影后来走向大众的关键。1841–42 年 Talbot 正致力于改进印相与出版《自然的铅笔》，这张冬树倒影正是把风景当作光影实验：树是实景，水面是第二层真实的镜像，暗部与倒影的层次考验着纸基工艺的宽容度。
+
+看这张照片先看水面：倒影把树翻过来重画一遍，纸基上银的颗粒让暗部发暖——盐纸照片的调子是棕褐的，那种「旧纸感」就是它的皮肤。

@@ -75,8 +75,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9e13d885f7efcdd4a97f3df516e1bfc4337f9bdf7fcef94bdd91c69757fb0c22
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1870 年代末的立体照片：布鲁克林大桥施工中桥塔的影像，出自 Robert N. Dennis 立体视图收藏。作者佚名，经维基共享资源开放，公有领域。
+  
+  1870 年代正是布鲁克林大桥的建造期：桥塔在东河两岸先后立起，钢丝缆索横跨水面，工程本身即是最重要的「新闻」：大桥是当时世界上最长的悬索桥，施工过程本身就是持续的新闻事件。Dennis 收藏是 19 世纪美国最大的立体视图出版档案——立体照片卡经立体镜观看，把桥塔的深度与高度带进普通家庭的客厅。这张照片的价值在「过程」：桥塔施工中，钢索与脚手架都在画面里，是读一座桥「如何长出来」的材料，也是读 1870 年代纽约的入口。
+  
+  看这张照片先找桥塔的结构：石砌塔身与钢索的接口；再看立体卡的双影像——左右两帧的偏移，正是桥塔深度的来源。
 ---
 
 ![Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views](https://19century.chenhua.net/photos/1870s/auto-9e41a7ee-9e13d885.jpg)
 
-约 1870s，New York。佚名；来源：维基共享资源，馆藏编号 File:Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views.jpg。
+一张约 1870 年代末的立体照片：布鲁克林大桥施工中桥塔的影像，出自 Robert N. Dennis 立体视图收藏。作者佚名，经维基共享资源开放，公有领域。
+
+1870 年代正是布鲁克林大桥的建造期：桥塔在东河两岸先后立起，钢丝缆索横跨水面，工程本身即是最重要的「新闻」：大桥是当时世界上最长的悬索桥，施工过程本身就是持续的新闻事件。Dennis 收藏是 19 世纪美国最大的立体视图出版档案——立体照片卡经立体镜观看，把桥塔的深度与高度带进普通家庭的客厅。这张照片的价值在「过程」：桥塔施工中，钢索与脚手架都在画面里，是读一座桥「如何长出来」的材料，也是读 1870 年代纽约的入口。
+
+看这张照片先找桥塔的结构：石砌塔身与钢索的接口；再看立体卡的双影像——左右两帧的偏移，正是桥塔深度的来源。

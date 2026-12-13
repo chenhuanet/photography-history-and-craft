@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Sony_NP-FZ100_camera_battery_pack_with_BC-QZ1_battery_charger_%2834514009901%29.jpg/1920px-Sony_NP-FZ100_camera_battery_pack_with_BC-QZ1_battery_charger_%2834514009901%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/ce/Sony_NP-FZ100_camera_battery_pack_with_BC-QZ1_battery_charger_%2834514009901%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2017 年 5 月 7 日由 Tinh tế Photo 拍摄的索尼 NP-FZ100 电池与 BC-QZ1 充电器照片：记录来源维基共享资源，CC0。画面呈现 NP-FZ100 电池与 BC-QZ1 充电器——无反相机耗电大，备电数量与充电排班是外拍的基本功；无反的光学取景器与连拍马达都是电老虎，一块电池的容量决定你一天能拍多久，电量管理从「出门前」就开始。电池是摄影系统的消耗件：低温掉电快、长期满电或空电都伤寿命；手柄的意义不止多装一块电池——竖拍快门、对焦拨盘与配重都按专业习惯设计；出门前满电备用、触点清洁，是最便宜的保养——电池的健康是「用出来」的，不是「省出来」的。
+  
+  这组电池与充电器先想备电排班：一块在用、一块在充、一块备用——外拍的电量管理就是排班表；再看触点——清洁的触点是最便宜的保养。充电器上的指示灯与排班逻辑看似小事，却是外拍纪律的起点：电量管理从「出门前」开始，而不是从「没电时」开始。
 ---
 
 
 ![索尼 NP-FZ100 电池与充电器](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Sony_NP-FZ100_camera_battery_pack_with_BC-QZ1_battery_charger_%2834514009901%29.jpg/1920px-Sony_NP-FZ100_camera_battery_pack_with_BC-QZ1_battery_charger_%2834514009901%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2017 年 5 月 7 日由 Tinh tế Photo 拍摄的索尼 NP-FZ100 电池与 BC-QZ1 充电器照片：记录来源维基共享资源，CC0。画面呈现 NP-FZ100 电池与 BC-QZ1 充电器——无反相机耗电大，备电数量与充电排班是外拍的基本功；无反的光学取景器与连拍马达都是电老虎，一块电池的容量决定你一天能拍多久，电量管理从「出门前」就开始。电池是摄影系统的消耗件：低温掉电快、长期满电或空电都伤寿命；手柄的意义不止多装一块电池——竖拍快门、对焦拨盘与配重都按专业习惯设计；出门前满电备用、触点清洁，是最便宜的保养——电池的健康是「用出来」的，不是「省出来」的。
 
-2017，跨地域。Tinh tế Photo；来源：维基共享资源，馆藏编号 File:Sony NP-FZ100 camera battery pack with BC-QZ1 battery charger (34514009901).jpg。索尼 NP-FZ100 电池与 BC-QZ1 充电器：无反耗电大，备电数量与充电排班是外拍的基本功。
-
-电池是摄影系统的消耗件：低温掉电快、长期满电或空电都伤寿命。手柄的意义不止多装一块电池——竖拍快门、对焦拨盘与配重都按专业习惯设计。出门前满电备用、触点清洁，是最便宜的保养。
+这组电池与充电器先想备电排班：一块在用、一块在充、一块备用——外拍的电量管理就是排班表；再看触点——清洁的触点是最便宜的保养。充电器上的指示灯与排班逻辑看似小事，却是外拍纪律的起点：电量管理从「出门前」开始，而不是从「没电时」开始。

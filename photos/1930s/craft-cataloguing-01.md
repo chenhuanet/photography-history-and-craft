@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Contact_prints_Marcia_AM_Clark_slnsw.jpg/1920px-Contact_prints_Marcia_AM_Clark_slnsw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/ed/Contact_prints_Marcia_AM_Clark_slnsw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张约 1939 年由 Marcia AM Clark 拍摄的接触印相样本册照片：藏于澳大利亚州图书馆（编号 slnsw），来源维基共享资源，公有领域。画面呈现职业摄影师的接触印相册：底片按序接触印放、编页归档——接触印相是把底片直接贴在相纸上曝光，得到与实际底片等大或缩小的正像，一版多帧的网格让摄影师快速浏览全部画面；前数码时代，这正是照片目录化的标准做法。编目的纪律体现在编号与排序上：机构藏品的接触印相册按序装订、编页归档，找帧靠编号不靠记忆；数码时代我们有了缩略图与关键词，但「一版网格、一眼扫过」的直觉没有变。
+  
+  这页接触印相先练三秒扫视：整版网格一眼扫过，先被抓住的那帧就是候选——选片练的就是这种直觉速度；再看页码与编号——编目的骨架。
 ---
 
 
 ![接触印相样本册](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Contact_prints_Marcia_AM_Clark_slnsw.jpg/1920px-Contact_prints_Marcia_AM_Clark_slnsw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张约 1939 年由 Marcia AM Clark 拍摄的接触印相样本册照片：藏于澳大利亚州图书馆（编号 slnsw），来源维基共享资源，公有领域。画面呈现职业摄影师的接触印相册：底片按序接触印放、编页归档——接触印相是把底片直接贴在相纸上曝光，得到与实际底片等大或缩小的正像，一版多帧的网格让摄影师快速浏览全部画面；前数码时代，这正是照片目录化的标准做法。编目的纪律体现在编号与排序上：机构藏品的接触印相册按序装订、编页归档，找帧靠编号不靠记忆；数码时代我们有了缩略图与关键词，但「一版网格、一眼扫过」的直觉没有变。
 
-1939，大洋洲。Marcia AM Clark；来源：维基共享资源，馆藏编号 File:Contact prints Marcia AM Clark slnsw.jpg。澳大利亚州图书馆藏的职业摄影接触印相册：底片按序接触印放、编页归档，是前数码时代照片目录化的标准做法。
-
-接触印相是底片的“目录页”：一版多帧缩略排成网格，候选与废弃一目了然。编目的纪律体现在编号与排序上——机构藏品的接触印相册按序装订、编页归档，找帧靠编号不靠记忆。
+这页接触印相先练三秒扫视：整版网格一眼扫过，先被抓住的那帧就是候选——选片练的就是这种直觉速度；再看页码与编号——编目的骨架。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 北美
 china: false
-creator: Charles Leander Weed (American, 1824–1903)
+creator: Charles Leander Weed
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 7aff5074f282f8bda3ec09b0020fa357b22c1217765e5b516ed06d77b44afbd7
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1865 年的北美纪实照片：从马里波萨步道（Mariposa Trail）眺望约塞米蒂山谷（Yosemite Valley）。记录署名美国摄影家 Charles Leander Weed（1824–1903），现藏克利夫兰艺术博物馆（编号 2002.43），以 CC0 开放。
+  
+  Weed 是第一批进入约塞米蒂的摄影家之一：1860 年代他随西部探险与报道的浪潮进入加州，把约塞米蒂的瀑布、花岗岩峭壁与巨树拍进照片——这些影像与画家 Moran 的画作互相印证，共同把约塞米蒂推向「国家奇观」的位置，也推向世界遗产的名单。从马里波萨步道取景是当时的经典角度：步道是进入山谷的门户，照片因此既是风景，也是「到达」的记录——照片里往往还留着步道的痕迹，提醒观看者：这是一次有路线的抵达。
+  
+  看这张照片先找山谷的轮廓：峭壁、瀑布与云的关系；再看步道方向上的人或痕迹——「观看」本身，就是这类照片的主题。
 ---
 
 ![Yosemite Valley from Mariposa Trail](https://19century.chenhua.net/photos/1860s/cle-f6b7c787-7aff5074.jpg)
 
-c. 1865，北美。Charles Leander Weed (American, 1824–1903)；来源：克利夫兰艺术博物馆，馆藏编号 2002.43。这是一张摄影影像。
+一张约 1865 年的北美纪实照片：从马里波萨步道（Mariposa Trail）眺望约塞米蒂山谷（Yosemite Valley）。记录署名美国摄影家 Charles Leander Weed（1824–1903），现藏克利夫兰艺术博物馆（编号 2002.43），以 CC0 开放。
+
+Weed 是第一批进入约塞米蒂的摄影家之一：1860 年代他随西部探险与报道的浪潮进入加州，把约塞米蒂的瀑布、花岗岩峭壁与巨树拍进照片——这些影像与画家 Moran 的画作互相印证，共同把约塞米蒂推向「国家奇观」的位置，也推向世界遗产的名单。从马里波萨步道取景是当时的经典角度：步道是进入山谷的门户，照片因此既是风景，也是「到达」的记录——照片里往往还留着步道的痕迹，提醒观看者：这是一次有路线的抵达。
+
+看这张照片先找山谷的轮廓：峭壁、瀑布与云的关系；再看步道方向上的人或痕迹——「观看」本身，就是这类照片的主题。

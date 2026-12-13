@@ -60,8 +60,14 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/-Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg/1920px--Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/01/-Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一组 1860 年代的立体照片视图卡照片：共九张，题材为马车、驿车与货运马车，藏于大都会艺术博物馆（编号 DP75416），记录署名作者不详，来源维基共享资源，CC0。立体照片是从左右两个略不同的角度拍摄的一对照片，贴在同一张卡纸上，经立体镜观看时两幅影像在大脑里融合成有深度的单幅影像——这是 1850–1900 年最流行的家庭娱乐，相当于那个年代的「3D 电影」；一对照片必须基线一致、曝光一致，融合才不晕眩，制作是有技术门槛的手艺。马车题材正是当时交通场景的日常切片：驿车、运货马车与私人马车各司其职，立体效果让街道的纵深与车厢结构格外突出，看车如看景。
+  
+  这组视图卡先想象使用场景：卡片插入立体镜、旋钮调焦，平面影像在眼前「立」起来——19 世纪的 3D 不靠眼镜，靠大脑。
 ---
 
 ![1860 年代立体照片组卡](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/-Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg/1920px--Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-1860，北美。Unknown author Unknown author；来源：维基共享资源，馆藏编号 File:-Group of 9 Stereograph Views of Carriages, Stagecoaches, and Wagons- MET DP75416.jpg。一组 1860 年代的立体照片视图卡，马车与驿车题材。立体镜把左右两幅近似影像合并成三维幻象，是 1850–1900 年最流行的家庭娱乐。
+一组 1860 年代的立体照片视图卡照片：共九张，题材为马车、驿车与货运马车，藏于大都会艺术博物馆（编号 DP75416），记录署名作者不详，来源维基共享资源，CC0。立体照片是从左右两个略不同的角度拍摄的一对照片，贴在同一张卡纸上，经立体镜观看时两幅影像在大脑里融合成有深度的单幅影像——这是 1850–1900 年最流行的家庭娱乐，相当于那个年代的「3D 电影」；一对照片必须基线一致、曝光一致，融合才不晕眩，制作是有技术门槛的手艺。马车题材正是当时交通场景的日常切片：驿车、运货马车与私人马车各司其职，立体效果让街道的纵深与车厢结构格外突出，看车如看景。
+
+这组视图卡先想象使用场景：卡片插入立体镜、旋钮调焦，平面影像在眼前「立」起来——19 世纪的 3D 不靠眼镜，靠大脑。

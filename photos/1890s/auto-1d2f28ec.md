@@ -27,7 +27,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Blinde_vrouwelijke_straatmuzik
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -80,8 +80,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 4c130556a5e5c241a428e2f0661bde8f0fee1a12bd35d6f31c53ac9f9ac34f7f
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1895 年的照片，荷兰题材「盲眼女街头音乐家」（Blinde vrouwelijke straatmuzikant / A Blind Street Musician）：源站著录标为 photomechanische afdruk（机械感光印刷品），藏荷兰国家博物馆（Rijksmuseum），编号 RP-F-2001-7-1570-47，经维基共享资源开放，CC0。著录另录一行印出的文字：「Corresponding with (...) humble situation.」
+  
+  19 世纪末的欧洲城市，街头音乐家是底层生计的典型图像：手风琴、小提琴与歌唱换取铜板，盲人音乐家更被当作「命运的寓言」而被摄影师反复拍摄。这帧的印文「与其卑微处境相称」提示了它的出版语境——很可能出自某部以社会类型为题的摄影图集（如各国「类型照片」集册），每张配一句道德化或感伤的题词。盲眼女乞乐者的影像因此不只是纪实，也是维多利亚时代「同情式观看」的标本：镜头对准贫困，却把贫困讲成故事。
+  
+  看这张照片先读印文残句，再找画面里的乐器与手：盲人的手指往往在「听」音乐——那个姿态是这类影像最动人的细节；最后看服装的完整度：体面的衣着与残缺的视力的反差，正是题词要讲的故事。
 ---
 
 ![Blinde vrouwelijke straatmuzikant A Bl](https://19century.chenhua.net/photos/1890s/auto-1d2f28ec-4c130556.jpg)
 
-1895，跨地域。Rijksmuseum；来源：维基共享资源，馆藏编号 File:Blinde vrouwelijke straatmuzikant A Blind Street Musician (titel op object), RP-F-2001-7-1570-47.jpg。这是一张摄影影像。
+一张约 1895 年的照片，荷兰题材「盲眼女街头音乐家」（Blinde vrouwelijke straatmuzikant / A Blind Street Musician）：源站著录标为 photomechanische afdruk（机械感光印刷品），藏荷兰国家博物馆（Rijksmuseum），编号 RP-F-2001-7-1570-47，经维基共享资源开放，CC0。著录另录一行印出的文字：「Corresponding with (...) humble situation.」
+
+19 世纪末的欧洲城市，街头音乐家是底层生计的典型图像：手风琴、小提琴与歌唱换取铜板，盲人音乐家更被当作「命运的寓言」而被摄影师反复拍摄。这帧的印文「与其卑微处境相称」提示了它的出版语境——很可能出自某部以社会类型为题的摄影图集（如各国「类型照片」集册），每张配一句道德化或感伤的题词。盲眼女乞乐者的影像因此不只是纪实，也是维多利亚时代「同情式观看」的标本：镜头对准贫困，却把贫困讲成故事。
+
+看这张照片先读印文残句，再找画面里的乐器与手：盲人的手指往往在「听」音乐——那个姿态是这类影像最动人的细节；最后看服装的完整度：体面的衣着与残缺的视力的反差，正是题词要讲的故事。

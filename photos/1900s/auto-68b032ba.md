@@ -25,7 +25,7 @@ page_url: https://commons.wikimedia.org/wiki/File:Strand_bij_Colombo_(Ceylon)_me
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -75,8 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: a8a02b291059620e6b4d1559b697b5f43072c890b9a6b1470b0ffb3e0014b8f0
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的黑白纪实照片：锡兰（今斯里兰卡）科伦坡（Colombo）的海滩，有棕榈树与长椅，编号 RP-F-F01149-QL，作者不详，出自阿姆斯特丹国家图书馆收藏，CC0 开放。源站著录写明：照片右下角压印「Plate Ltd. Ceylon copy right」；这张照片属于一本旅行相册，收录苏门答腊与爪哇的活动与名胜，以及往返荷属东印度的行程。
+  
+  科伦坡是锡兰（今斯里兰卡）的主要港口与殖民城市，海滩是欧洲旅行者与殖民官员的休闲场所；棕榈与长椅的组合提示了殖民海滨浴场的标准配置——英国海滨度假文化在热带的移植。这本旅行相册的收藏脉络提示了它的来源——一位荷兰旅行者的行程记录。照片经维基共享资源开放，CC0 许可。
+  
+  看这张照片先找海滩上的人与长椅的排布：殖民海滨的秩序，就摆在这几把长椅的位置上——谁坐哪里，是那个年代社交地图的一部分。
 ---
 
 ![Strand bij Colombo (Ceylon) met palmen](https://20century.chenhua.net/photos/1900s/auto-68b032ba-a8a02b29.jpg)
 
-1900，南亚。Rijksmuseum；来源：维基共享资源，馆藏编号 File:Strand bij Colombo (Ceylon) met palmen en bank, RP-F-F01149-QL.jpg。这是一张摄影影像。
+一张约 1900 年的黑白纪实照片：锡兰（今斯里兰卡）科伦坡（Colombo）的海滩，有棕榈树与长椅，编号 RP-F-F01149-QL，作者不详，出自阿姆斯特丹国家图书馆收藏，CC0 开放。源站著录写明：照片右下角压印「Plate Ltd. Ceylon copy right」；这张照片属于一本旅行相册，收录苏门答腊与爪哇的活动与名胜，以及往返荷属东印度的行程。
+
+科伦坡是锡兰（今斯里兰卡）的主要港口与殖民城市，海滩是欧洲旅行者与殖民官员的休闲场所；棕榈与长椅的组合提示了殖民海滨浴场的标准配置——英国海滨度假文化在热带的移植。这本旅行相册的收藏脉络提示了它的来源——一位荷兰旅行者的行程记录。照片经维基共享资源开放，CC0 许可。
+
+看这张照片先找海滩上的人与长椅的排布：殖民海滨的秩序，就摆在这几把长椅的位置上——谁坐哪里，是那个年代社交地图的一部分。

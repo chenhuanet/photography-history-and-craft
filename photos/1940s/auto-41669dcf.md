@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1940s
 place: 欧洲
 china: false
-creator: Official U.S. Navy photograph
+creator: U.S. Navy
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -74,8 +74,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 032a894888560c038d117271072f2b804d7015a8331109d1e92ee2244d1ab1f6
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1944 年 6 月的诺曼底纪实照片： USS LST-543 成为第一艘在诺曼底海岸 Loebnitz 码头卸载的登陆舰，码头属于美国「桑树」（Mulberry）人工港的构件。记录出自美国海军官方摄影（编号 80-G-285176），经维基共享资源开放，公有领域。
+  
+  诺曼底没有大型港口可直接使用，盟军因此建造了两座「桑树」人工港：由混凝土防波堤与浮箱码头（Phoenix 构件）在海底组装而成，让船只直接靠上预制码头卸货。Loebnitz 码头正是其中一单元。这张照片的记录意义在于「第一艘」：从抢滩作战到码头卸载，盟军的后勤链条在 D 日后几天内就延伸到了人工港上，而浮箱码头还要在潮汐间不断拼接延伸。
+  
+  看这张照片先找码头结构：浮箱码头如何拼在海上、LST 靠泊的姿态——一座人造港口的诞生，就在这张照片里——没有码头，登陆再多兵也得堆在滩头。
 ---
 
 ![80-G-285176- Normandy Invasion, Mulber](https://20century.chenhua.net/photos/1940s/auto-41669dcf-032a8948.png)
 
-1944，欧洲。Official U.S. Navy photograph；来源：维基共享资源，馆藏编号 File:80-G-285176- Normandy Invasion, Mulberries, June 1944.png。这是一张摄影影像。
+一张 1944 年 6 月的诺曼底纪实照片： USS LST-543 成为第一艘在诺曼底海岸 Loebnitz 码头卸载的登陆舰，码头属于美国「桑树」（Mulberry）人工港的构件。记录出自美国海军官方摄影（编号 80-G-285176），经维基共享资源开放，公有领域。
+
+诺曼底没有大型港口可直接使用，盟军因此建造了两座「桑树」人工港：由混凝土防波堤与浮箱码头（Phoenix 构件）在海底组装而成，让船只直接靠上预制码头卸货。Loebnitz 码头正是其中一单元。这张照片的记录意义在于「第一艘」：从抢滩作战到码头卸载，盟军的后勤链条在 D 日后几天内就延伸到了人工港上，而浮箱码头还要在潮汐间不断拼接延伸。
+
+看这张照片先找码头结构：浮箱码头如何拼在海上、LST 靠泊的姿态——一座人造港口的诞生，就在这张照片里——没有码头，登陆再多兵也得堆在滩头。

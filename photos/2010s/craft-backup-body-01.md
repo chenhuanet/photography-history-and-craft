@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/7/74/Canon_EOS-1D_X_body.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/74/Canon_EOS-1D_X_body.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2013 年 5 月 27 日由 decltype 拍摄的佳能 EOS-1D X 机身照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现 EOS-1D X 专业机身——体育与新闻机的标杆，备份机身的经典答案：同卡口同操作，坏了换上不重新学；专业机身的设计哲学是「可靠性优先」：密封、双卡槽、手柄一体化，全部为高强度连续作业设计，体育记者的机器要在泥地、雨里、闪光灯下连续工作一整天。备份机身不是买更贵的，是买一模一样的：同卡口、同按键布局、同菜单逻辑，故障时换上不用重新学；体育与新闻机之所以常备双机，就是因为它把「换机成本」压到最低——操作肌肉记忆比参数更重要，换机不是换设备，是换「手」。
+  
+  这台机身先找双卡槽与手柄——专业机的可靠性配置；再看按键布局——肌肉记忆的物理基础。EOS-1D X 的双电池手柄与双卡槽设计，把「备份」做进了机身本身：备份不只是多一台机器，是每个环节的冗余。
 ---
 
 
 ![Canon EOS-1D X 机身](https://upload.wikimedia.org/wikipedia/commons/7/74/Canon_EOS-1D_X_body.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2013 年 5 月 27 日由 decltype 拍摄的佳能 EOS-1D X 机身照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现 EOS-1D X 专业机身——体育与新闻机的标杆，备份机身的经典答案：同卡口同操作，坏了换上不重新学；专业机身的设计哲学是「可靠性优先」：密封、双卡槽、手柄一体化，全部为高强度连续作业设计，体育记者的机器要在泥地、雨里、闪光灯下连续工作一整天。备份机身不是买更贵的，是买一模一样的：同卡口、同按键布局、同菜单逻辑，故障时换上不用重新学；体育与新闻机之所以常备双机，就是因为它把「换机成本」压到最低——操作肌肉记忆比参数更重要，换机不是换设备，是换「手」。
 
-2013，跨地域。decltype；来源：维基共享资源，馆藏编号 File:Canon EOS-1D X body.JPG。佳能 EOS-1D X 专业机身：体育与新闻机的标杆，备份机身的经典答案——同卡口同操作，坏了换上不重新学。
-
-备份机身不是买更贵的，是买一模一样的：同卡口、同按键布局、同菜单逻辑，故障时换上不用重新学。体育与新闻机之所以常备双机，就是因为它把“换机成本”压到最低——操作肌肉记忆比参数更重要。
+这台机身先找双卡槽与手柄——专业机的可靠性配置；再看按键布局——肌肉记忆的物理基础。EOS-1D X 的双电池手柄与双卡槽设计，把「备份」做进了机身本身：备份不只是多一台机器，是每个环节的冗余。

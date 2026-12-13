@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1840s
 place: 欧洲
 china: false
-creator: David Octavius Hill (British, 1802–1870)
+creator: David Octavius Hill
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: de3d7b7690f868f76b4ca8a09b313db55ca4d7fdadc55c363321e989a08bd30d
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1846 年的照片：源站题名「Scots Guards at Edinburgh Castle」——爱丁堡城堡中的苏格兰卫队。记录署名 David Octavius Hill（英国，1802–1870），现藏克利夫兰艺术博物馆（编号 1997.17 系同批），CC0 开放。
+  
+  Hill 在 1840 年代不仅拍牧师群像，也为爱丁堡的公共生活留影——驻军与城堡是其中一类。1846 年的摄影曝光仍以数十秒计，站岗的士兵若要在镜头前保持清晰，就得练习某种「军事化的静止」：这比任何摆拍都更接近照片的本来动作，也解释了为什么早期影像里的人物普遍带着雕塑感。照片为纪实照片类别，Hill 此期多用达盖尔式银版与早期火棉胶湿版工艺。
+  
+  看这张照片先数画面里的士兵与制服细节，再看城堡的石墙：一块版同时留下了人、建筑与 1846 年英国军队的一个日常瞬间——这种「日常」在当年并不比战役更常见，只是没有名字。
 ---
 
 ![Scots Guards at Edinburgh Castle](https://19century.chenhua.net/photos/1840s/cle-6dfde0ae-de3d7b76.jpg)
 
-1846，欧洲。David Octavius Hill (British, 1802–1870)；来源：克利夫兰艺术博物馆，馆藏编号 1987.17。这是一张摄影影像。
+一张 1846 年的照片：源站题名「Scots Guards at Edinburgh Castle」——爱丁堡城堡中的苏格兰卫队。记录署名 David Octavius Hill（英国，1802–1870），现藏克利夫兰艺术博物馆（编号 1997.17 系同批），CC0 开放。
+
+Hill 在 1840 年代不仅拍牧师群像，也为爱丁堡的公共生活留影——驻军与城堡是其中一类。1846 年的摄影曝光仍以数十秒计，站岗的士兵若要在镜头前保持清晰，就得练习某种「军事化的静止」：这比任何摆拍都更接近照片的本来动作，也解释了为什么早期影像里的人物普遍带着雕塑感。照片为纪实照片类别，Hill 此期多用达盖尔式银版与早期火棉胶湿版工艺。
+
+看这张照片先数画面里的士兵与制服细节，再看城堡的石墙：一块版同时留下了人、建筑与 1846 年英国军队的一个日常瞬间——这种「日常」在当年并不比战役更常见，只是没有名字。

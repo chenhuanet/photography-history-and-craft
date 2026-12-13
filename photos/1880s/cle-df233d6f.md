@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 南亚
 china: false
-creator: Raja Deen Dayal (Indian, 1844–1905)
+creator: Raja Deen Dayal
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 91933a2cbff567fbdeff930a986bf283ff37a2039f29fb54404f06a91c7cdc75
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1882 至 87 年拍于南亚的照片：占西（Jhansi） elephant battery（乘象队）的牛。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，编号 2023.121.7，以 CC0 开放；源站未附著录，画面内容以题名为据。
+  
+  19 世纪后期的英属印度，军队后勤与工程运输大量倚重象队与牛车：大象驮运炮具与物资，牛车承担辎重，「elephant battery」即编入象的军事单位。占西位于今北方邦南部，是连接德里与南印度铁路线上的要站。达亚尔的影像册常为印度各土邦与军事驻地留档，这类「动物与装备」题材在他手中与人物肖像、建筑风景同属一册——军队如何移动，本身就是殖民时代的后勤史。
+  
+  看这张照片先看牛的役具：挽具、轭与笼头的形制能判断用途；再看画面边缘有没有象队的身影——牛与象在同一支后勤体系里分工，题名的复数形式正提示了这一点。
 ---
 
 ![Bullocks of Elephant Battery, Jhansi](https://19century.chenhua.net/photos/1880s/cle-df233d6f-91933a2c.jpg)
 
-c. 1882–87，南亚。Raja Deen Dayal (Indian, 1844–1905)；来源：克利夫兰艺术博物馆，馆藏编号 2023.121.7。这是一张摄影影像。
+一张约 1882 至 87 年拍于南亚的照片：占西（Jhansi） elephant battery（乘象队）的牛。记录署名拉贾·丁·达亚尔（Raja Deen Dayal，1844–1905），现藏克利夫兰艺术博物馆，编号 2023.121.7，以 CC0 开放；源站未附著录，画面内容以题名为据。
+
+19 世纪后期的英属印度，军队后勤与工程运输大量倚重象队与牛车：大象驮运炮具与物资，牛车承担辎重，「elephant battery」即编入象的军事单位。占西位于今北方邦南部，是连接德里与南印度铁路线上的要站。达亚尔的影像册常为印度各土邦与军事驻地留档，这类「动物与装备」题材在他手中与人物肖像、建筑风景同属一册——军队如何移动，本身就是殖民时代的后勤史。
+
+看这张照片先看牛的役具：挽具、轭与笼头的形制能判断用途；再看画面边缘有没有象队的身影——牛与象在同一支后勤体系里分工，题名的复数形式正提示了这一点。

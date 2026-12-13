@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1880s
 place: 南亚
 china: false
-creator: Raja Deen Dayal (Indian, 1844–1905)
+creator: Raja Deen Dayal
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -65,8 +65,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 806cd6dde03bf4021d0c781d615e8a7dba25bfcba069fbfaf5d7172de9a039b4
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1882 至 1887 年间的多帧拼页相片：正面为占西（Jhansi）的文官合影，背面为威廉姆斯先生的宅邸（Mr. William’s House）在占西。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.9），CC0 开放。
+  
+  一正一背分别载着人物与建筑——文官群体与私人宅邸并置，恰好呈现驻地影像的两个维度：人是谁、住在哪。Deen Dayal 为欧裔居民拍摄宅邸外观，是面向顾客家庭留档的业务；这些建筑影像与城市街景一起，重建了 1880 年代占西的城镇面貌——建筑是社群的骨架，影像是骨架的图纸。看这张照片先比较正背两帧：人物帧的队列秩序与建筑帧的空间纵深，两种影像语言在一页纸上互补；文官与宅邸同页，暗示顾客的身份。文官与宅邸同页，暗示顾客的身份——建筑影像是社群的骨架图纸。建筑是社群的骨架，影像是骨架的图纸。
 ---
 
 ![Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso)](https://19century.chenhua.net/photos/1880s/cle-a289b1f4-806cd6dd.jpg)
 
-c. 1882–87，南亚。Raja Deen Dayal (Indian, 1844–1905)；来源：克利夫兰艺术博物馆，馆藏编号 2023.121.9。这是一张摄影影像。
+一张约 1882 至 1887 年间的多帧拼页相片：正面为占西（Jhansi）的文官合影，背面为威廉姆斯先生的宅邸（Mr. William’s House）在占西。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.9），CC0 开放。
+
+一正一背分别载着人物与建筑——文官群体与私人宅邸并置，恰好呈现驻地影像的两个维度：人是谁、住在哪。Deen Dayal 为欧裔居民拍摄宅邸外观，是面向顾客家庭留档的业务；这些建筑影像与城市街景一起，重建了 1880 年代占西的城镇面貌——建筑是社群的骨架，影像是骨架的图纸。看这张照片先比较正背两帧：人物帧的队列秩序与建筑帧的空间纵深，两种影像语言在一页纸上互补；文官与宅邸同页，暗示顾客的身份。文官与宅邸同页，暗示顾客的身份——建筑影像是社群的骨架图纸。建筑是社群的骨架，影像是骨架的图纸。

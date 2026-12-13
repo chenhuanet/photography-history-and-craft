@@ -59,12 +59,23 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/2/21/Jay_Rowden_creative_wedding_reportage_photography_London-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/21/Jay_Rowden_creative_wedding_reportage_photography_London-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2010 年 3 月 27 日拍摄的伦敦婚礼纪实照片：Jay Rowden 镜头下的仪式现场——记录署名 Jayrowden，来源维基共享资源，CC BY-SA 4.0 授权，是作者「创意婚礼纪实」系列中的一帧。
+  
+  原注的关键词是「序列」：仪式、人群与细节各就各位——一场小事的完整叙事，从入场到送别。纪实不是单张照片，而是有来处、有节奏的序列：人物各有背景，场景各有起承，单张只是点，串起来才是线。原注还借赶骡路作比——一张纪实肖像的背后同样是一条完整的路。
+  
+  婚礼纪实是纪实摄影里门槛看似最低、实则最考验组织能力的品类：它要求摄影师在仪式流程之间同时兼顾大场景、人物关系与细节特写，让整组照片合起来能讲完一天。
+  
+  看这帧照片先找叙事层次：仪式在哪个位置、人群站在哪、细节藏在哪个角落——再想这张单帧放回整场婚礼的序列里，承担的是哪一环。
 ---
 
 
 ![伦敦婚礼纪实](https://upload.wikimedia.org/wikipedia/commons/2/21/Jay_Rowden_creative_wedding_reportage_photography_London-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2010 年 3 月 27 日拍摄的伦敦婚礼纪实照片：Jay Rowden 镜头下的仪式现场——记录署名 Jayrowden，来源维基共享资源，CC BY-SA 4.0 授权，是作者「创意婚礼纪实」系列中的一帧。
 
-2010，欧洲。Jayrowden；来源：维基共享资源，馆藏编号 File:Jay Rowden creative wedding reportage photography London-2.jpg。伦敦婚礼的纪实一瞥：仪式、人群与细节各就各位——一场小事的完整叙事，从入场到送别。
+原注的关键词是「序列」：仪式、人群与细节各就各位——一场小事的完整叙事，从入场到送别。纪实不是单张照片，而是有来处、有节奏的序列：人物各有背景，场景各有起承，单张只是点，串起来才是线。原注还借赶骡路作比——一张纪实肖像的背后同样是一条完整的路。
 
-纪实序列练习：一张纪实肖像背后是一条赶骡路，一场婚礼有仪式、人群与细节各一个层次。纪实不是单张，是序列——人物各有来处，场景各有节奏。看纪实序列先看人物来处：骡夫背后是赶骡路，婚礼背后是仪式流程——单张照片是点，序列才是线。
+婚礼纪实是纪实摄影里门槛看似最低、实则最考验组织能力的品类：它要求摄影师在仪式流程之间同时兼顾大场景、人物关系与细节特写，让整组照片合起来能讲完一天。
+
+看这帧照片先找叙事层次：仪式在哪个位置、人群站在哪、细节藏在哪个角落——再想这张单帧放回整场婚礼的序列里，承担的是哪一环。

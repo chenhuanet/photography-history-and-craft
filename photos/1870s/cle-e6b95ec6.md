@@ -16,7 +16,7 @@ medium: 蛋白印相
 period: 1870s
 place: 跨地域
 china: false
-creator: John Burke (Irish, 1845–1915)
+creator: John Burke
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,26 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 5f02a397aa26776c1c9895c3a4e966b21906870d7552be6f72f9e3cce2387a78
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1878 至 1880 年的蛋白印相照片，题名《General View from Ali Musjid》（自阿里马斯吉德远望），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.k），CC0 1.0 开放。
+  
+  源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，这批照片属于他在第二次英阿战争期间随英军拍摄的记录；阿里马斯吉德（Ali Musjid）是开伯尔山口南段著名的堡垒，自其上可俯瞰山口通道——英军进出阿富汗的路线即沿此而行。这张照片记录的正是从堡垒高处的全景视野。
+  
+  蛋白印相是当时随军记录的主流工艺，这类「制高点全景」常与军事地理记录配合使用。
+  
+  其价值在于：山口的「扼守」关系被完整的视野呈现出来。
+  
+  看这张照片先找山口的走向与道路痕迹，再看远近山脊的层次——从堡垒看出去的全景，本身就是防御工事的说明书。
 ---
 
 ![General View from Ali Musjid](https://19century.chenhua.net/photos/1870s/cle-e6b95ec6-5f02a397.jpg)
 
-1878–80，跨地域。John Burke (Irish, 1845–1915)；来源：克利夫兰艺术博物馆，馆藏编号 2024.6.k。这是一张蛋白印相照片。
+一张 1878 至 1880 年的蛋白印相照片，题名《General View from Ali Musjid》（自阿里马斯吉德远望），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.k），CC0 1.0 开放。
+
+源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，这批照片属于他在第二次英阿战争期间随英军拍摄的记录；阿里马斯吉德（Ali Musjid）是开伯尔山口南段著名的堡垒，自其上可俯瞰山口通道——英军进出阿富汗的路线即沿此而行。这张照片记录的正是从堡垒高处的全景视野。
+
+蛋白印相是当时随军记录的主流工艺，这类「制高点全景」常与军事地理记录配合使用。
+
+其价值在于：山口的「扼守」关系被完整的视野呈现出来。
+
+看这张照片先找山口的走向与道路痕迹，再看远近山脊的层次——从堡垒看出去的全景，本身就是防御工事的说明书。

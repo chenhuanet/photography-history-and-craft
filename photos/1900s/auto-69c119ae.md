@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1900s
 place: 北美
 china: false
-creator: Thresher, George P.
+creator: Thresher, George P
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -80,8 +80,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: e37626db17262a291cce8bd10a26f7788039dfbca76d11062d08dc7fae560f51
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1900 年的黑白纪实照片：加利福尼亚州圣胡安卡皮斯特拉诺传教站（Mission San Juan Capistrano）为 Vicente Arce 举行的送葬行列，编号 CHS-957，记录署名 George P. Thresher，公有领域。源站著录写道：背景中一位名叫 Acu 的老人正以传统方式敲响钟楼的钟；六名抬棺人抬着棺木。
+  
+  世纪之交的南加州，西班牙殖民时期的传教站仍是本地社群生活的中心：葬礼在传教站举行、钟声按传统敲响、抬棺行列穿过庭院——这是一套延续了一个多世纪的仪式，宗教与本地习俗在其中难分彼此。Thresher 是加州历史照片的收藏者，这张照片记录了加州原住民社群与殖民遗产并存的葬礼场景：老人在钟楼敲钟，说明仪式仍由社群自己主持。照片经维基共享资源开放，公有领域。
+  
+  看这张照片先找敲钟的老人与抬棺的行列：一场葬礼里的两套传统——教堂的钟与本地的哀荣——同时在进行。
 ---
 
 ![Funeral procession of Vicente Arce, Mi](https://20century.chenhua.net/photos/1900s/auto-69c119ae-e37626db.jpg)
 
-1900，北美。Thresher, George P.；来源：维基共享资源，馆藏编号 File:Funeral procession of Vicente Arce, Mission San Juan Capistrano, California, 1900 (CHS-957).jpg。这是一张摄影影像。
+一张 1900 年的黑白纪实照片：加利福尼亚州圣胡安卡皮斯特拉诺传教站（Mission San Juan Capistrano）为 Vicente Arce 举行的送葬行列，编号 CHS-957，记录署名 George P. Thresher，公有领域。源站著录写道：背景中一位名叫 Acu 的老人正以传统方式敲响钟楼的钟；六名抬棺人抬着棺木。
+
+世纪之交的南加州，西班牙殖民时期的传教站仍是本地社群生活的中心：葬礼在传教站举行、钟声按传统敲响、抬棺行列穿过庭院——这是一套延续了一个多世纪的仪式，宗教与本地习俗在其中难分彼此。Thresher 是加州历史照片的收藏者，这张照片记录了加州原住民社群与殖民遗产并存的葬礼场景：老人在钟楼敲钟，说明仪式仍由社群自己主持。照片经维基共享资源开放，公有领域。
+
+看这张照片先找敲钟的老人与抬棺的行列：一场葬礼里的两套传统——教堂的钟与本地的哀荣——同时在进行。

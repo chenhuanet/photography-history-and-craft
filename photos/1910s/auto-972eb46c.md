@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1910s
 place: 跨地域
 china: false
-creator: Hine, Lewis Wickes; National Child Labor Committee Collection
+creator: Hine, Lewis Wickes
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -83,8 +83,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: fa87de2de124e2db7a853454b00fff49a7ee14854c09688eb5a0ae8440a4928d
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1913 年的纪实照片：密西西比州劳雷尔一家棉纺厂里十三岁的换纱工（doffer）Charlie Lott。记录署名刘易斯·海因（Lewis Hine），藏美国国会图书馆国家童工委员会收藏（数字号 cph.3b21320），公有领域。
+  
+  1910 年代海因为美国全国童工委员会深入南方纺织厂，拍摄童工的工作场景；换纱工是童工最常见的岗位之一——个子矮小者能在纺机之间穿行接线。源站著录了 Lott 的家籍记录：生于 1900 年 3 月 12 日，已工作一年，刚从劳雷尔附近的工厂转来。这些影像连同精确记录，成为童工立法的直接证据。
+  
+  来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意人身与纺机的比例：机器远高于人，手在机器间的动作说明这不是摆拍——海因的照片里，每个童工都有名字、年龄与工种，这种著录本身就是照片的武器；照片的愤怒不在表情里，在数据的精确里。
 ---
 
 ![Charlie Lott a thirteen year old doffe](https://20century.chenhua.net/photos/1910s/auto-972eb46c-fa87de2d.jpg)
 
-1913，跨地域。Hine, Lewis Wickes; National Child Labor Committee Collection；来源：维基共享资源，馆藏编号 File:Charlie Lott a thirteen year old doffer in cotton mill at West. His Family Record says born March 12, 1900. Has been working for a year in the mill at Laurel, Miss. Came here recently and LOC cph.3b21320.jpg。这是一张摄影影像。
+一张约 1913 年的纪实照片：密西西比州劳雷尔一家棉纺厂里十三岁的换纱工（doffer）Charlie Lott。记录署名刘易斯·海因（Lewis Hine），藏美国国会图书馆国家童工委员会收藏（数字号 cph.3b21320），公有领域。
+
+1910 年代海因为美国全国童工委员会深入南方纺织厂，拍摄童工的工作场景；换纱工是童工最常见的岗位之一——个子矮小者能在纺机之间穿行接线。源站著录了 Lott 的家籍记录：生于 1900 年 3 月 12 日，已工作一年，刚从劳雷尔附近的工厂转来。这些影像连同精确记录，成为童工立法的直接证据。
+
+来源为美国国会图书馆 Prints & Photographs 部门，公有领域。看这张照片先注意人身与纺机的比例：机器远高于人，手在机器间的动作说明这不是摆拍——海因的照片里，每个童工都有名字、年龄与工种，这种著录本身就是照片的武器；照片的愤怒不在表情里，在数据的精确里。

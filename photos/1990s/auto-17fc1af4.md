@@ -16,7 +16,7 @@ medium: 航天影像
 period: 1990s
 place: 太空
 china: false
-creator: Mars Pathfinder, JPL, NASA
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 21ce2ee6835c1d5ff5e241aaa1b6fd98da3305519eb60e7be8b7bd37460b8dae
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 1997 年的航天影像：火星探路者号着陆后传回的马赛克影像。源站著录写明：1997 年 7 月 4 日，探测器依靠降落伞、气囊与反推火箭在火星表面像「大浪球」一样弹跳至少 15 次后停住（太平洋夏令时间上午 10 时 07 分）；气囊着陆完成后，探路者传回这幅彩色拼图，记录署名 JPL/NASA，公有领域。
+  
+  气囊着陆是当时的新方案：火星表面崎岖，气囊把「硬着陆」变成「软弹跳」，省去了着陆腿的复杂结构。探路者由此带上了一台小机器人——旅居者号，人类第一辆火星车。这帧影像的拍摄位置就在火星上：相机在探测器本体上，是「站在另一颗行星上」拍下的第一批全景。
+  
+  看这帧影像先找地平线：另一颗行星的地平线，颜色是锈红——视角换了，地面就换了。
 ---
 
 ![Pathfinder on Mars (apod)](https://20century.chenhua.net/photos/1990s/auto-17fc1af4-21ce2ee6.jpg)
 
-1997，太空。Mars Pathfinder, JPL, NASA；来源：维基共享资源，馆藏编号 File:Pathfinder on Mars (apod).jpg。这是一张航天影像。
+一帧 1997 年的航天影像：火星探路者号着陆后传回的马赛克影像。源站著录写明：1997 年 7 月 4 日，探测器依靠降落伞、气囊与反推火箭在火星表面像「大浪球」一样弹跳至少 15 次后停住（太平洋夏令时间上午 10 时 07 分）；气囊着陆完成后，探路者传回这幅彩色拼图，记录署名 JPL/NASA，公有领域。
+
+气囊着陆是当时的新方案：火星表面崎岖，气囊把「硬着陆」变成「软弹跳」，省去了着陆腿的复杂结构。探路者由此带上了一台小机器人——旅居者号，人类第一辆火星车。这帧影像的拍摄位置就在火星上：相机在探测器本体上，是「站在另一颗行星上」拍下的第一批全景。
+
+看这帧影像先找地平线：另一颗行星的地平线，颜色是锈红——视角换了，地面就换了。

@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/e/e1/Eos-1D_Mark_III_Top_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e1/Eos-1D_Mark_III_Top_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2007 年 6 月 3 日由 Nikonmadness 拍摄的佳能 EOS-1D Mark III 顶视图照片：记录来源维基共享资源，公有领域。画面呈现专业机身顶视图：快门、光圈与曝光补偿转盘布局一目了然，曝光三要素的分工在机身上就能读出来；专业机身的顶盖是「操作地图」：快门速度盘、光圈盘、曝光补偿与模式选择各就各位，摄影师不必看菜单就能调整曝光，战场上的手速就是布局的速度。曝光三角：快门、光圈、感光度三者联动，动一个角另外两个替你付账；机身顶盖的转盘布局就是这三要素的物理映射——熟悉布局，等于把曝光逻辑长在手上。
+  
+  机身顶盖先找三要素转盘：快门、光圈、曝光补偿各占一个位置——布局就是逻辑，摸熟了闭眼也能调；再看手柄与按钮——专业机的人体工学。专业机身的转盘多有锁定与自定义键，布局的「稳定」是专业摄影的隐性资产：肌肉记忆越可靠，现场越不慌。
 ---
 
 
 ![EOS-1D Mark III 顶视图](https://upload.wikimedia.org/wikipedia/commons/e/e1/Eos-1D_Mark_III_Top_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+一张 2007 年 6 月 3 日由 Nikonmadness 拍摄的佳能 EOS-1D Mark III 顶视图照片：记录来源维基共享资源，公有领域。画面呈现专业机身顶视图：快门、光圈与曝光补偿转盘布局一目了然，曝光三要素的分工在机身上就能读出来；专业机身的顶盖是「操作地图」：快门速度盘、光圈盘、曝光补偿与模式选择各就各位，摄影师不必看菜单就能调整曝光，战场上的手速就是布局的速度。曝光三角：快门、光圈、感光度三者联动，动一个角另外两个替你付账；机身顶盖的转盘布局就是这三要素的物理映射——熟悉布局，等于把曝光逻辑长在手上。
 
-2007，跨地域。Nikonmadness；来源：维基共享资源，馆藏编号 File:Eos-1D Mark III Top View.jpg。专业机身顶视图：快门、光圈与曝光补偿转盘布局一目了然，曝光三要素的分工在机身上就能读出来。
-
-曝光三角：快门、光圈、感光度三者联动，动一个角另外两个替你付账。机身顶盖的转盘布局就是这三要素的物理映射——熟悉布局，等于把曝光逻辑长在手上。看机身顶盖先找三要素转盘：快门、光圈、曝光补偿各占一个位置——布局就是逻辑，摸熟了闭眼也能调。
+机身顶盖先找三要素转盘：快门、光圈、曝光补偿各占一个位置——布局就是逻辑，摸熟了闭眼也能调；再看手柄与按钮——专业机的人体工学。专业机身的转盘多有锁定与自定义键，布局的「稳定」是专业摄影的隐性资产：肌肉记忆越可靠，现场越不慌。

@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1850s
 place: 跨地域
 china: false
-creator: Félix Teynard (French, 1817–1892)
+creator: Félix Teynard
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -67,8 +67,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9ca40222bbf7954e55fc2d6166e9bd7cc2a6e496d1ed2b561dd7572b2fc126b8
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1851–52 年的照片，源站题名「General View of Monuments Carved into Bedrock with Photographers’ Dahabieh. Abu Simbel」——阿布辛贝凿山雕像群与摄影帐篷 Dahabieh 的全景。记录署名 Félix Teynard（法国，1817–1892），现藏克利夫兰艺术博物馆（编号 2010.268），CC0 开放。
+  
+  阿布辛贝是拉美西斯二世凿山而建的岩窟神庙，1850 年代尚在欧洲视野的边缘；Teynard 在 1851–52 年的埃及—努比亚拍摄中记录了它，照片里还出现了摄影帐篷（Dahabieh）——摄影队伍本身入镜，等于给「观看」拍了照。这类「摄影师在场」的照片在早期travel摄影中很典型：设备、帐篷、骆驼都是风景的一部分。照片为纪实照片类别，具体印相工艺源站未著录。
+  
+  看这张照片先找凿山神庙的立面与摄影帐篷的对比：神庙凿于山，相机架于沙——1851 年的阿布辛贝，人类的两种「刻痕」同时出现，这张照片是摄影术进入尼罗河上游的见证；帐篷入镜，等于给「观看」本身拍了一张照片。
 ---
 
 ![General View of Monuments Carved into Bedrock with Photographer's Daha](https://19century.chenhua.net/photos/1850s/cle-3fd0b29d-9ca40222.jpg)
 
-1851–1852，跨地域。Félix Teynard (French, 1817–1892)；来源：克利夫兰艺术博物馆，馆藏编号 2010.268。这是一张摄影影像。
+一张 1851–52 年的照片，源站题名「General View of Monuments Carved into Bedrock with Photographers’ Dahabieh. Abu Simbel」——阿布辛贝凿山雕像群与摄影帐篷 Dahabieh 的全景。记录署名 Félix Teynard（法国，1817–1892），现藏克利夫兰艺术博物馆（编号 2010.268），CC0 开放。
+
+阿布辛贝是拉美西斯二世凿山而建的岩窟神庙，1850 年代尚在欧洲视野的边缘；Teynard 在 1851–52 年的埃及—努比亚拍摄中记录了它，照片里还出现了摄影帐篷（Dahabieh）——摄影队伍本身入镜，等于给「观看」拍了照。这类「摄影师在场」的照片在早期travel摄影中很典型：设备、帐篷、骆驼都是风景的一部分。照片为纪实照片类别，具体印相工艺源站未著录。
+
+看这张照片先找凿山神庙的立面与摄影帐篷的对比：神庙凿于山，相机架于沙——1851 年的阿布辛贝，人类的两种「刻痕」同时出现，这张照片是摄影术进入尼罗河上游的见证；帐篷入镜，等于给「观看」本身拍了一张照片。

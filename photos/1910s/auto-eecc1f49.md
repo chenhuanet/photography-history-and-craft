@@ -26,7 +26,7 @@ page_url: https://commons.wikimedia.org/wiki/File:WORLD_WAR_1._Soon_after_the_ar
 page_url_basis: 维基共享资源文件页
 license: CC0
 license_raw: null
-license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
 tier: L0
 rights_status: CC0
 commercial_ok: true
@@ -81,8 +81,18 @@ image_original_sha256: 3e8259eaa506f399271ee2864e5ece40f047f01c5432f128ae6972079
 image_processing: long-edge-1600-q82
 title_original: WORLD WAR 1. Soon after the armistice,
 title_note: 按源站描述补全题名
+note: |-
+  一张 1918 年的纪实照片：停战协定签署后不久，德军进入林堡省（荷兰），荷兰军队解除其武装。记录出自荷兰国家档案馆（编号 158-0831），以 CC0 开放；源站著录：德方称此行动为必要之举，由荷方解除武装。
+  
+  1918 年 11 月停战协定后，部分德军仍滞留被占领区或退入中立国荷兰；这张照片记录的正是德军进入荷兰林堡省并被解除武装的场景——战争结束时，军事撤离与中立国的应对构成了停战初期的复杂局面：停战不是一声令下，而是一连串的交接与解除。
+  
+  来源为荷兰国家档案馆第一次世界大战摄影收藏，CC0 公有领域。看这张照片先注意德军与荷军的队列关系：解除武装的过程被照片记录，双方姿态的差异说明了胜利与失败在停战时刻的具象化；注意装备的堆放方式，那是军事秩序瓦解的视觉证据。
 ---
 
 ![WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim, Bestanddeelnr 158-0831](https://20century.chenhua.net/photos/1910s/auto-eecc1f49-3e8259ea.jpg)
 
-1918，欧洲。Nationaal Archief；来源：维基共享资源，馆藏编号 File:WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim, Bestanddeelnr 158-0831.jpg。这是一张摄影影像。
+一张 1918 年的纪实照片：停战协定签署后不久，德军进入林堡省（荷兰），荷兰军队解除其武装。记录出自荷兰国家档案馆（编号 158-0831），以 CC0 开放；源站著录：德方称此行动为必要之举，由荷方解除武装。
+
+1918 年 11 月停战协定后，部分德军仍滞留被占领区或退入中立国荷兰；这张照片记录的正是德军进入荷兰林堡省并被解除武装的场景——战争结束时，军事撤离与中立国的应对构成了停战初期的复杂局面：停战不是一声令下，而是一连串的交接与解除。
+
+来源为荷兰国家档案馆第一次世界大战摄影收藏，CC0 公有领域。看这张照片先注意德军与荷军的队列关系：解除武装的过程被照片记录，双方姿态的差异说明了胜利与失败在停战时刻的具象化；注意装备的堆放方式，那是军事秩序瓦解的视觉证据。

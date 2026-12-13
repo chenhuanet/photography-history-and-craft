@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 中国
 china: true
-creator: William Thomas Saunders (British, 1832–1892)
+creator: William Thomas Saunders
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 26a3dc4f5685d6e86a3da44672721270a7cd07d443f71d5add5b152ab2aa19dc
 image_processing: long-edge-1600-q82
+note: |-
+  一帧约 1860 年代的中国照片：《上海的茶馆》（Teahouse in Shanghai）。记录署名威廉·托马斯·桑德斯（William Thomas Saunders，1832–1892，英国人）——最早系统拍摄中国风土的外籍摄影师之一，1850 至 60 年代在口岸与内地活动。现藏克利夫兰艺术博物馆，馆藏编号 2026.68，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是上海茶馆的内部或门面：茶客、桌椅与店堂的陈设构成市井生活场景。茶馆是近代中国城市公共生活的核心场所，也是外籍摄影师镜头下最常见的题材之一。就年代推断，这张多为蛋白印相。
+  
+  1860 年代的上海开埠未久，租界与华界并存的格局正在形成；茶馆照片记录了口岸城市的日常——与洋行、码头一起，构成上海最早的视觉档案。CC0 许可下，这张照片可自由使用。
+  
+  看这张照片先找茶客的姿态与桌面的器具：茶碗、水烟与闲谈如何构成公共空间；再看店堂的光线与进深——室内照片的层次，往往来自门外的光。
 ---
 
 ![Teahouse in Shanghai](https://19century.chenhua.net/photos/1860s/cle-a6d1ead3-26a3dc4f.jpg)
 
-1860s，中国。William Thomas Saunders (British, 1832–1892)；来源：克利夫兰艺术博物馆，馆藏编号 2026.68。这是一张摄影影像。
+一帧约 1860 年代的中国照片：《上海的茶馆》（Teahouse in Shanghai）。记录署名威廉·托马斯·桑德斯（William Thomas Saunders，1832–1892，英国人）——最早系统拍摄中国风土的外籍摄影师之一，1850 至 60 年代在口岸与内地活动。现藏克利夫兰艺术博物馆，馆藏编号 2026.68，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是上海茶馆的内部或门面：茶客、桌椅与店堂的陈设构成市井生活场景。茶馆是近代中国城市公共生活的核心场所，也是外籍摄影师镜头下最常见的题材之一。就年代推断，这张多为蛋白印相。
+
+1860 年代的上海开埠未久，租界与华界并存的格局正在形成；茶馆照片记录了口岸城市的日常——与洋行、码头一起，构成上海最早的视觉档案。CC0 许可下，这张照片可自由使用。
+
+看这张照片先找茶客的姿态与桌面的器具：茶碗、水烟与闲谈如何构成公共空间；再看店堂的光线与进深——室内照片的层次，往往来自门外的光。

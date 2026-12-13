@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Transcend_Information_CFexpress_card-top_PNr%C2%B00910.jpg/1920px-Transcend_Information_CFexpress_card-top_PNr%C2%B00910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/98/Transcend_Information_CFexpress_card-top_PNr%C2%B00910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2022 年 3 月 26 日拍摄的照片：创见 256GB CFexpress Type B 卡，记录署名 D-Kuru，CC BY-SA 4.0 授权；源站题名即「创见 CFexpress 卡顶部，PNr°0910」。
+  
+  原注的读法是「现场同录的底气」：高速卡的速度与容量是现场同录的底气——双卡同录，换卡即备份。CFexpress 的高速让 RAW 连拍不卡顿，但现场备份的纪律不变：拍一张备一张，卡里不留原件。外拍现场的工作流里，上网本与高速存储卡是两个时代的备份节点。
+  
+  看这张卡先认规格：CFexpress Type B 的金色触点与 256GB 容量——高速与大容量是现场同录的底气，备份纪律不因卡快而变；256GB 的容量让「整场拍摄双份存」成为可能——速度解决连拍，容量解决备份，现场同录的底气就是这两样。
 ---
 
 
 ![CFexpress 存储卡](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Transcend_Information_CFexpress_card-top_PNr%C2%B00910.jpg/1920px-Transcend_Information_CFexpress_card-top_PNr%C2%B00910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2022 年 3 月 26 日拍摄的照片：创见 256GB CFexpress Type B 卡，记录署名 D-Kuru，CC BY-SA 4.0 授权；源站题名即「创见 CFexpress 卡顶部，PNr°0910」。
 
-2022，跨地域。D-Kuru；来源：维基共享资源，馆藏编号 File:Transcend Information CFexpress card-top PNr°0910.jpg。创见 256GB CFexpress Type B 卡：高速卡的速度与容量是现场同录的底气——双卡同录，换卡即备份。
+原注的读法是「现场同录的底气」：高速卡的速度与容量是现场同录的底气——双卡同录，换卡即备份。CFexpress 的高速让 RAW 连拍不卡顿，但现场备份的纪律不变：拍一张备一张，卡里不留原件。外拍现场的工作流里，上网本与高速存储卡是两个时代的备份节点。
 
-外拍现场的工作流：上网本与高速存储卡是两个时代的备份节点。CFexpress 的高速让 RAW 连拍不卡顿，但现场备份的纪律不变——拍一张备一张，卡里不留原件。
+看这张卡先认规格：CFexpress Type B 的金色触点与 256GB 容量——高速与大容量是现场同录的底气，备份纪律不因卡快而变；256GB 的容量让「整场拍摄双份存」成为可能——速度解决连拍，容量解决备份，现场同录的底气就是这两样。

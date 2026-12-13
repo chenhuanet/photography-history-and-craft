@@ -18,7 +18,7 @@ medium: 航天影像
 period: 1940s
 place: 欧洲
 china: false
-creator: Department of State. Agency for International Development. 1961-10/1/1979
+creator: U.S. Department of State
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: d074800096aef480da08cf2de400fe3af5afbb9f9e579df4b564aaa02bdc6e42
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1948 年的纪实照片：巴黎一位马歇尔计划秘书的日常生活。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
+  
+  1948 年的巴黎是马歇尔计划在西欧的运作中心之一：美国国务院与相关机构在巴黎设办事处，协调对法援助的分配，「秘书」是这套援助机器里的文职人员。这批照片属于国务院的公共影像档案，拍摄对象是援助体系里的普通人——办公室、通勤、巴黎生活，把宏大的经济计划落回具体的日常——办公室、街角与案头，是援助计划最日常的剖面，文书工作也是战线——巴黎办事处的每一页纸都在分配援助。
+  
+  看这张照片先找办公与生活的细节：桌面、文件、窗外的巴黎——一场经济计划，最终落在秘书的案头。
 ---
 
 ![Life of a Marshall plan Secretary in P](https://20century.chenhua.net/photos/1940s/auto-87aad6ae-d0748000.jpg)
 
-1948，欧洲。Department of State. Agency for International Development. 1961-10/1/1979；来源：维基共享资源，馆藏编号 File:Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d.jpg。这是一张航天影像。
+一张 1948 年的纪实照片：巴黎一位马歇尔计划秘书的日常生活。记录署名美国国务院，影像由美国国家档案馆转出（经数字公共图书馆 DPLA 合作项目数字化），经维基共享资源开放，公有领域。
+
+1948 年的巴黎是马歇尔计划在西欧的运作中心之一：美国国务院与相关机构在巴黎设办事处，协调对法援助的分配，「秘书」是这套援助机器里的文职人员。这批照片属于国务院的公共影像档案，拍摄对象是援助体系里的普通人——办公室、通勤、巴黎生活，把宏大的经济计划落回具体的日常——办公室、街角与案头，是援助计划最日常的剖面，文书工作也是战线——巴黎办事处的每一页纸都在分配援助。
+
+看这张照片先找办公与生活的细节：桌面、文件、窗外的巴黎——一场经济计划，最终落在秘书的案头。

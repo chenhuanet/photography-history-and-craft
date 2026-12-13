@@ -59,12 +59,23 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Color_print_film_strip_01_-_negative.jpg/1920px-Color_print_film_strip_01_-_negative.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/61/Color_print_film_strip_01_-_negative.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2018 年 9 月 23 日拍摄的彩色负片条照片，LoMit 摄，CC BY 4.0 授权；源站题名即「彩色负片条 01——负像」。
+  
+  原注把它定位为扫描教学的起点：一条彩色负片的原始负像，橙色系片基包裹银影——扫描的第一课是把负像读回正像。彩色负片的片基本身带橙色蒙版，用来校正乳剂层的色彩偏差；这层橙色是负片的身份证，不是影像的颜色。负片与正片对照，能让人直观理解扫描软件反转色彩的逻辑。
+  
+  把胶片数字化，先从读懂负像开始。
+  
+  看这条负片先认橙色片基，再看银影的互补色走向——橙色蒙版是彩色负片的身份标记，扫描反转之后才会还原真色，负像读正像是扫描的第一课。
 ---
 
 
 ![彩色负片条](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Color_print_film_strip_01_-_negative.jpg/1920px-Color_print_film_strip_01_-_negative.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2018 年 9 月 23 日拍摄的彩色负片条照片，LoMit 摄，CC BY 4.0 授权；源站题名即「彩色负片条 01——负像」。
 
-2018，跨地域。LoMit；来源：维基共享资源，馆藏编号 File:Color print film strip 01 - negative.jpg。一条彩色负片的原始负像：橙色系片基包裹银影——扫描的第一课是把负像读回正像。
+原注把它定位为扫描教学的起点：一条彩色负片的原始负像，橙色系片基包裹银影——扫描的第一课是把负像读回正像。彩色负片的片基本身带橙色蒙版，用来校正乳剂层的色彩偏差；这层橙色是负片的身份证，不是影像的颜色。负片与正片对照，能让人直观理解扫描软件反转色彩的逻辑。
 
-底片扫描练习：彩色负片的橙色系片基包裹银影，扫描的第一课是把负像读回正像。负片与正片对照让你理解扫描的反转逻辑——橙色片基是彩色负片的身份证。看负片先认橙色片基：彩色负片的橙色是片基颜色不是影像颜色，扫描反转后才会还原真色——负像读正像是扫描的第一课。
+把胶片数字化，先从读懂负像开始。
+
+看这条负片先认橙色片基，再看银影的互补色走向——橙色蒙版是彩色负片的身份标记，扫描反转之后才会还原真色，负像读正像是扫描的第一课。

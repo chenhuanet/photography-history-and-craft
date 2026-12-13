@@ -77,8 +77,22 @@ image_original_sha256: 7f9a9ad14d6d3dcade021613c48656e6c663724aa054c5230fff10725
 image_processing: long-edge-1600-q82
 title_original: 'Horacio Coppola - Buenos Aires 1936 - '
 title_note: 按源站描述补全题名
+note: |-
+  一张 1936 年的布宜诺斯艾利斯街景照片：Florida 街的遮阳篷（Marquesinas sobre la calle Florida）。摄影出自 Horacio Coppola；源站说明：按原始档案名称，影像应为 Corrientes 街 900 号段，但该路段的拓宽工程在 1936 年前已完成，故存疑；画面左侧为 Florida 240 号 Lutz Ferrando 钟表眼镜店。影像出自《Buenos Aires 1936》摄影集。经维基共享资源开放，公有领域。
+  
+  画面以 Florida 街为主体：连续的遮阳篷、店面与行人构成场景；源站著录的档案名称矛盾（Florida 与 Corrientes）本身是档案研究的细节——影像的断代与定位常需多源比对。
+  
+  1936 年布宜诺斯艾利斯的 Florida 街是主要商业步行街；Lutz Ferrando 是知名钟表珠宝店；Coppola 的摄影集记录城市商业景观，这张照片因此是商业史与摄影史的双重档案，档案名称的存疑也是城市影像研究的常态。
+  
+  看这张照片先找连续的遮阳篷与店面——商业步行街的景观；一张照片里的街，是南美城市商业史的切片，连档案的矛盾都诚实保留。
 ---
 
 ![Horacio Coppola - Buenos Aires 1936 - Florida 2](https://20century.chenhua.net/photos/1930s/auto-cb523fb7-7f9a9ad1.jpg)
 
-1936，中南美。Horacio Coppola；来源：维基共享资源，馆藏编号 File:Horacio Coppola - Buenos Aires 1936 - Florida 2.jpg。这是一张摄影影像。
+一张 1936 年的布宜诺斯艾利斯街景照片：Florida 街的遮阳篷（Marquesinas sobre la calle Florida）。摄影出自 Horacio Coppola；源站说明：按原始档案名称，影像应为 Corrientes 街 900 号段，但该路段的拓宽工程在 1936 年前已完成，故存疑；画面左侧为 Florida 240 号 Lutz Ferrando 钟表眼镜店。影像出自《Buenos Aires 1936》摄影集。经维基共享资源开放，公有领域。
+
+画面以 Florida 街为主体：连续的遮阳篷、店面与行人构成场景；源站著录的档案名称矛盾（Florida 与 Corrientes）本身是档案研究的细节——影像的断代与定位常需多源比对。
+
+1936 年布宜诺斯艾利斯的 Florida 街是主要商业步行街；Lutz Ferrando 是知名钟表珠宝店；Coppola 的摄影集记录城市商业景观，这张照片因此是商业史与摄影史的双重档案，档案名称的存疑也是城市影像研究的常态。
+
+看这张照片先找连续的遮阳篷与店面——商业步行街的景观；一张照片里的街，是南美城市商业史的切片，连档案的矛盾都诚实保留。

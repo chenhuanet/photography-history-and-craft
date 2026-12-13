@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1870s
 place: 跨地域
 china: false
-creator: Bourne & Shepherd (British, active India, 1868–2016)
+creator: Bourne & Shepherd
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: e6aee27487a41a68e04af4f75522254719ffb958680905dfc05ddfe0f89a2a57
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1870 年代的纪实照片：「Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers」——查谟与克什米尔大君朗比尔·辛格与皇子、朝臣的合影。记录署名 Bourne & Shepherd（英国，活跃于印度，1868 年起），来源克利夫兰艺术博物馆，馆藏编号 2024.80，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+  
+  Bourne & Shepherd 是十九世纪印度最著名的摄影行：Daniel Bourne 与 Shepherd 各自创办、后又合作，行里长期承接宫廷、风景与建筑摄影，是欧洲了解印度图像的重要来源。朗比尔·辛格在位期间（1856–1885）正值查谟与克什米尔土邦的扩张期，王室合影把君主、皇子与朝臣并置入画，是宫廷权威的图像化。当时的工作室照片多为蛋白印相：蛋清与盐调感光纸接触印相，人物衣饰的织纹与首饰在银褐色调里仍有层次可辨。
+  
+  看这张照片先排座次：君主在哪、皇子与朝臣如何分列——十九世纪的王室合影，位置就是权力图；再看衣料与饰件的影调，那是工作室布光与工艺共同的结果。
 ---
 
 ![Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers](https://19century.chenhua.net/photos/1870s/cle-1210bfd8-e6aee274.jpg)
 
-1870s，跨地域。Bourne & Shepherd (British, active India, 1868–2016)；来源：克利夫兰艺术博物馆，馆藏编号 2024.80。这是一张摄影影像。
+一张 1870 年代的纪实照片：「Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers」——查谟与克什米尔大君朗比尔·辛格与皇子、朝臣的合影。记录署名 Bourne & Shepherd（英国，活跃于印度，1868 年起），来源克利夫兰艺术博物馆，馆藏编号 2024.80，CC0 1.0 开放。源站著录为简式，画面依题名与这批照片的通例收敛描述。
+
+Bourne & Shepherd 是十九世纪印度最著名的摄影行：Daniel Bourne 与 Shepherd 各自创办、后又合作，行里长期承接宫廷、风景与建筑摄影，是欧洲了解印度图像的重要来源。朗比尔·辛格在位期间（1856–1885）正值查谟与克什米尔土邦的扩张期，王室合影把君主、皇子与朝臣并置入画，是宫廷权威的图像化。当时的工作室照片多为蛋白印相：蛋清与盐调感光纸接触印相，人物衣饰的织纹与首饰在银褐色调里仍有层次可辨。
+
+看这张照片先排座次：君主在哪、皇子与朝臣如何分列——十九世纪的王室合影，位置就是权力图；再看衣料与饰件的影调，那是工作室布光与工艺共同的结果。

@@ -60,12 +60,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Formby_Beach_sand_dunes_-_geograph.org.uk_-_7042888.jpg/1920px-Formby_Beach_sand_dunes_-_geograph.org.uk_-_7042888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/41/Formby_Beach_sand_dunes_-_geograph.org.uk_-_7042888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2009 年 6 月 30 日由 Lauren 拍摄的英国福比海滩（Formby Beach）沙丘照片：记录来自 geograph.org.uk，来源维基共享资源，授权 CC BY-SA 2.0。画面呈现浅色沙面与沙丘——福比海滩位于英国默西塞德郡，以大面积沙丘著称；浅色沙面同样推高反射率：沙滩摄影的曝光补偿逻辑与雪地一致——大面积反光会把测光表骗向「中灰」，机身测光会欠曝，白成一片的场景在测光表眼里都是「太亮」。雪地拍摄必须加曝光补偿（+1 到 +2 档），或者用入射式测光——白色不等于错误曝光；沙滩同理：浅色的沙在测光表眼里是「太亮」，自动曝光会把画面拍灰，加补偿才能把白还回来。
+  
+  这张照片先想测光陷阱：沙面的高反射率会让机身以为场景太亮而自动减光；再看沙丘的层次——阴影与亮部的过渡就是曝光补偿的试金石。沙丘的浅色表面在正午光线下反射极强，测光补偿与雪地同理：白色场景的曝光要「反着来」，机身会自动骗你。
 ---
 
 
 ![福比海滩沙丘](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Formby_Beach_sand_dunes_-_geograph.org.uk_-_7042888.jpg/1920px-Formby_Beach_sand_dunes_-_geograph.org.uk_-_7042888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2009 年 6 月 30 日由 Lauren 拍摄的英国福比海滩（Formby Beach）沙丘照片：记录来自 geograph.org.uk，来源维基共享资源，授权 CC BY-SA 2.0。画面呈现浅色沙面与沙丘——福比海滩位于英国默西塞德郡，以大面积沙丘著称；浅色沙面同样推高反射率：沙滩摄影的曝光补偿逻辑与雪地一致——大面积反光会把测光表骗向「中灰」，机身测光会欠曝，白成一片的场景在测光表眼里都是「太亮」。雪地拍摄必须加曝光补偿（+1 到 +2 档），或者用入射式测光——白色不等于错误曝光；沙滩同理：浅色的沙在测光表眼里是「太亮」，自动曝光会把画面拍灰，加补偿才能把白还回来。
 
-2009，欧洲。Lauren；来源：维基共享资源，馆藏编号 File:Formby Beach sand dunes - geograph.org.uk - 7042888.jpg。英国福比海滩的沙丘：浅色沙面同样推高反射率，沙滩摄影的曝光补偿逻辑与雪地一致。
-
-大面积反光会把测光表骗向“中灰”：雪地与沙滩的反射率远高于中灰，机身测光会欠曝。雪地拍摄必须加曝光补偿（+1 到 +2 档），或者用入射式测光——白色不等于错误曝光。
+这张照片先想测光陷阱：沙面的高反射率会让机身以为场景太亮而自动减光；再看沙丘的层次——阴影与亮部的过渡就是曝光补偿的试金石。沙丘的浅色表面在正午光线下反射极强，测光补偿与雪地同理：白色场景的曝光要「反着来」，机身会自动骗你。

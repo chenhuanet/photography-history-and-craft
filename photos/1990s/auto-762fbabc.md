@@ -18,8 +18,7 @@ medium: 航天影像
 period: 1990s
 place: 太空
 china: false
-creator: John Caldwell, Institute for Space and Terrestrial Science, and York University;
-  and NASA/ESA
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -79,8 +78,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: be75700ae418d90a778dc21a7923493b67d4c970bace0f868d4db4a7bcc6c074
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 1992 年的航天影像：哈勃空间望远镜拍摄的木星极光，源站著录写明这是欧洲空间局暗弱天体相机（FOC）在 1992 年 2 月 8 日于哈勃上获得的观测，是首张紫外波段（1600 埃）直接拍摄的极光影像，编号 1992-13-62，NASA 作品，公有领域。记录署名 John Caldwell 等与 NASA/ESA。
+  
+  木星极光是太阳风与木星强磁场相互作用的结果，比地球极光强得多；紫外波段人眼看不见，相机与滤光片替人「看见」了它。这帧影像属于哈勃早期科学输出的代表：望远镜刚入轨不久，就开始拍地球人从未见过的东西。
+  
+  看这帧影像先找极光的环状结构：看不见的波段被翻成图像——摄影在这里是翻译，不是复制。
 ---
 
 ![NASA Hubble Space Telescope Photograph](https://20century.chenhua.net/photos/1990s/auto-762fbabc-be75700a.jpg)
 
-1992，太空。John Caldwell, Institute for Space and Terrestrial Science, and York University; and NASA/ESA；来源：维基共享资源，馆藏编号 File:NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62).jpg。这是一张航天影像。
+一帧 1992 年的航天影像：哈勃空间望远镜拍摄的木星极光，源站著录写明这是欧洲空间局暗弱天体相机（FOC）在 1992 年 2 月 8 日于哈勃上获得的观测，是首张紫外波段（1600 埃）直接拍摄的极光影像，编号 1992-13-62，NASA 作品，公有领域。记录署名 John Caldwell 等与 NASA/ESA。
+
+木星极光是太阳风与木星强磁场相互作用的结果，比地球极光强得多；紫外波段人眼看不见，相机与滤光片替人「看见」了它。这帧影像属于哈勃早期科学输出的代表：望远镜刚入轨不久，就开始拍地球人从未见过的东西。
+
+看这帧影像先找极光的环状结构：看不见的波段被翻成图像——摄影在这里是翻译，不是复制。

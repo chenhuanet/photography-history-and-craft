@@ -16,8 +16,7 @@ medium: 彩色印刷
 period: 1890s
 place: 西亚·北非
 china: false
-creator: 'From Library of Congress . TITLE: Place de Tophane, Constantinople [i.e.,
-  Istanbul, Turkey] CALL NUMBER: FOREIGN GEOG FI'
+creator: Library of Congress
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +76,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: c930b095344837466d03ddf3bc844131c95f483d8aba97563a620a2563920730
 image_processing: long-edge-1600-q82
+note: |-
+  一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：君士坦丁堡（今伊斯坦布尔）托普哈内广场（Tophane / Place de Tophane）。记录出自美国国会图书馆（Library of Congress），编号 LCCN 与 reproduction number LC-DIG-ppmsca-03045，经维基共享资源开放，公有领域；著录标「No known restrictions on publication」，媒介为 photomechanical print: photochrom, color。
+  
+  托普哈内位于博斯普鲁斯海峡入口的金角湾南岸，自奥斯曼时代起就是军械厂（Tophane 即兵工厂）与港口区；广场临水，蒸汽船与帆船在此停靠，欧洲游客由此进入老城。Photochrom 在 1890 年代把君士坦丁堡的景观以彩色印刷品行销，法文题名（Place de Tophane, Constantinople）说明它面向国际法语市场——奥斯曼首都的「东方风景」是当时欧美出版市场的稳定题材。
+  
+  看这幅印刷品先找水岸线与船只：蒸汽船与帆船同框是 1890 年代港口的时间胶囊；再看背景的天际线——宣礼塔与圆顶是君士坦丁堡的轮廓标志；最后看套印色彩：Photochrom 的蓝水与赭墙对比，是它的招牌配色。
 ---
 
 ![Tophane Place Istanbul](https://19century.chenhua.net/photos/1890s/auto-6dc1e33d-c930b095.jpg)
 
-1890，西亚·北非。From Library of Congress . TITLE: Place de Tophane, Constantinople [i.e., Istanbul, Turkey] CALL NUMBER: FOREIGN GEOG FI；来源：维基共享资源，馆藏编号 File:Tophane Place Istanbul.jpg。这是一幅彩色印刷。
+一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：君士坦丁堡（今伊斯坦布尔）托普哈内广场（Tophane / Place de Tophane）。记录出自美国国会图书馆（Library of Congress），编号 LCCN 与 reproduction number LC-DIG-ppmsca-03045，经维基共享资源开放，公有领域；著录标「No known restrictions on publication」，媒介为 photomechanical print: photochrom, color。
+
+托普哈内位于博斯普鲁斯海峡入口的金角湾南岸，自奥斯曼时代起就是军械厂（Tophane 即兵工厂）与港口区；广场临水，蒸汽船与帆船在此停靠，欧洲游客由此进入老城。Photochrom 在 1890 年代把君士坦丁堡的景观以彩色印刷品行销，法文题名（Place de Tophane, Constantinople）说明它面向国际法语市场——奥斯曼首都的「东方风景」是当时欧美出版市场的稳定题材。
+
+看这幅印刷品先找水岸线与船只：蒸汽船与帆船同框是 1890 年代港口的时间胶囊；再看背景的天际线——宣礼塔与圆顶是君士坦丁堡的轮廓标志；最后看套印色彩：Photochrom 的蓝水与赭墙对比，是它的招牌配色。

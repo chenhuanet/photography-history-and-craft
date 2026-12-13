@@ -16,8 +16,7 @@ medium: 航天影像
 period: 2000s
 place: 太空
 china: false
-creator: 'NASA’s Terra satellite for the MODIS imageries, combined by Meow . Credit:
-  NASA Goddard Space Flight Center Image by Ret'
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +76,18 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 967e766a8be1622cdb75e2203474f9e337e1abef65f815f88ae57214be5aabe2
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 2002 年的影像：「蓝色弹珠」2002 版，源站著录写明这是当时最详细的地球真彩色影像：科学家与可视化人员用 Terra 卫星 MODIS 等卫星观测数据，把数月的陆地、海洋、海冰与云观测拼接成每平方公里无缝的真彩色拼图，记录署名 NASA 戈达德空间飞行中心，公有领域。
+  
+  「数月观测拼成一天」是这帧影像的核心：它不是拍摄，是重建——用一整年的数据挑出「最好的一天」，再缝合成无缝的全球图。每平方公里一个像素的分辨率，让地球第一次以「等距、等时、无缝」的方式被看全。这帧影像因此成为气候传播的基石图像。
+  
+  看这帧影像先找云与陆地的接缝：无缝不是没有缝，是缝被算法藏起来了——合成图的美，建立在「被隐藏的工作量」上。
 ---
 
 ![Blue Marble 2002](https://21century.chenhua.net/photos/2000s/auto-f83edb0e-967e766a.png)
 
-2002，太空。NASA’s Terra satellite for the MODIS imageries, combined by Meow . Credit: NASA Goddard Space Flight Center Image by Ret；来源：维基共享资源，馆藏编号 File:Blue Marble 2002.png。这是一张航天影像。
+一帧 2002 年的影像：「蓝色弹珠」2002 版，源站著录写明这是当时最详细的地球真彩色影像：科学家与可视化人员用 Terra 卫星 MODIS 等卫星观测数据，把数月的陆地、海洋、海冰与云观测拼接成每平方公里无缝的真彩色拼图，记录署名 NASA 戈达德空间飞行中心，公有领域。
+
+「数月观测拼成一天」是这帧影像的核心：它不是拍摄，是重建——用一整年的数据挑出「最好的一天」，再缝合成无缝的全球图。每平方公里一个像素的分辨率，让地球第一次以「等距、等时、无缝」的方式被看全。这帧影像因此成为气候传播的基石图像。
+
+看这帧影像先找云与陆地的接缝：无缝不是没有缝，是缝被算法藏起来了——合成图的美，建立在「被隐藏的工作量」上。

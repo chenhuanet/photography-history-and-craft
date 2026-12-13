@@ -69,8 +69,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: bb1bcc00155232c81de2a266a03c35d8158037280f11e10f8c7e1a3fe5f449da
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1950 年的哈瓦那明信片：威利俱乐部（Willie’s Club），采用摄影印刷（photographic print），背面分隔（divided back）。源站著录写明其位置：古巴哈瓦那维达多区 21 街与 N 街交界处（21 and N Streets, Vedado, Havana, Cuba）。记录作者不详（源站未著录），影像为明信片数字扫描，经维基共享资源开放，公有领域。
+  
+  1950 年的哈瓦那维达多区是娱乐与夜生活集中地，俱乐部是其中一类场所；明信片把夜生活场景印成可携带的纪念品，21 街与 N 街的路口位置说明其临街属性。摄影印刷（photographic print）与网点彩色印刷不同，更接近照片质感，是明信片工艺里较讲究的一种。
+  
+  看这张明信片先看正面图：俱乐部门面与招牌、街道位置——一张 1950 年的哈瓦那俱乐部明信片，就是城市夜生活的印刷证词，维达多的街角在它背后亮着灯，1950 年的夜生活被印成卡片，俱乐部的名字就是街角的招牌。
 ---
 
 ![Havana - Willie's Club](https://20century.chenhua.net/photos/1950s/auto-c6ff17b6-bb1bcc00.jpg)
 
-1950，中南美。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:Havana - Willie's Club.jpg。这是一张明信片。
+一张约 1950 年的哈瓦那明信片：威利俱乐部（Willie’s Club），采用摄影印刷（photographic print），背面分隔（divided back）。源站著录写明其位置：古巴哈瓦那维达多区 21 街与 N 街交界处（21 and N Streets, Vedado, Havana, Cuba）。记录作者不详（源站未著录），影像为明信片数字扫描，经维基共享资源开放，公有领域。
+
+1950 年的哈瓦那维达多区是娱乐与夜生活集中地，俱乐部是其中一类场所；明信片把夜生活场景印成可携带的纪念品，21 街与 N 街的路口位置说明其临街属性。摄影印刷（photographic print）与网点彩色印刷不同，更接近照片质感，是明信片工艺里较讲究的一种。
+
+看这张明信片先看正面图：俱乐部门面与招牌、街道位置——一张 1950 年的哈瓦那俱乐部明信片，就是城市夜生活的印刷证词，维达多的街角在它背后亮着灯，1950 年的夜生活被印成卡片，俱乐部的名字就是街角的招牌。

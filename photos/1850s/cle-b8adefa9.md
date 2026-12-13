@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 西亚·北非
 china: false
-creator: Louis de Clercq (French, 1836–1901)
+creator: Louis de Clercq
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 55c57144f3253290ed772ff77e879a9b2e9d5ac8cf25727f7c2bf3eb98ecf5ba
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1859 年的照片：题名「叙利亚阿德拉利特城堡，海景视角」（Kaalat el Athlit, Syria, View from the Seaside），画面主体是黎巴嫩海岸的阿德拉利特城堡（今 Athlit）。记录署名 Louis de Clercq（1836–1901），法国摄影师，现藏克利夫兰艺术博物馆，编号 1996.254，CC0 开放。
+  
+  阿德拉利特是中世纪十字军时代的港口城堡，今存遗址属十字军时期遗存。1850 年代的地中海东岸是法国「东方学」视觉生产的重心：十字军史迹、海湾与古港构成旅行摄影的黄金货架，摄影师们——多为法国官方或准官方考察队成员——按学术与猎奇的双重脚本取景。德·克莱尔克当时年仅二十三岁，作品多与其间的黎凡特考察相关。此类影像兼有考古记录与风景画的双重性格。
+  
+  看这张照片先找海岸线与城堡残余的关系：海水如何围住石墙——十字军港口的兴废叙事，一帧海景就说尽了。
 ---
 
 ![Kaalat el Athlit, Syria, View from the Seaside](https://19century.chenhua.net/photos/1850s/cle-b8adefa9-55c57144.jpg)
 
-1859，西亚·北非。Louis de Clercq (French, 1836–1901)；来源：克利夫兰艺术博物馆，馆藏编号 1996.254。这是一张摄影影像。
+一张 1859 年的照片：题名「叙利亚阿德拉利特城堡，海景视角」（Kaalat el Athlit, Syria, View from the Seaside），画面主体是黎巴嫩海岸的阿德拉利特城堡（今 Athlit）。记录署名 Louis de Clercq（1836–1901），法国摄影师，现藏克利夫兰艺术博物馆，编号 1996.254，CC0 开放。
+
+阿德拉利特是中世纪十字军时代的港口城堡，今存遗址属十字军时期遗存。1850 年代的地中海东岸是法国「东方学」视觉生产的重心：十字军史迹、海湾与古港构成旅行摄影的黄金货架，摄影师们——多为法国官方或准官方考察队成员——按学术与猎奇的双重脚本取景。德·克莱尔克当时年仅二十三岁，作品多与其间的黎凡特考察相关。此类影像兼有考古记录与风景画的双重性格。
+
+看这张照片先找海岸线与城堡残余的关系：海水如何围住石墙——十字军港口的兴废叙事，一帧海景就说尽了。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 跨地域
 china: false
-creator: Louis-Théophile Marie Rousselet (French, 1845–1929)
+creator: Louis-Théophile Marie Rousselet
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 00ba0b8f525190a32bfaac02e6f56725c40125710aa929fdf1b4c85c7bc374d1
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度建筑照片：《Secundra 阿克巴陵的上层》（Upper Stories of 阿克巴陵, Secundra）。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.10，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是阿克巴陵的上层局部：穹顶、拱窗与塔楼的收分构成建筑的垂直段落。法特普尔西克里的阿克巴陵以多层结构与折衷风格著称，局部特写让照片成为建筑细部的研究材料。就年代推断，这张多为蛋白印相。
+  
+  1860 年代的西克里影像常取全景与特写两种格式：全景记录陵墓的几何秩序，特写记录构造细节——卢梭的影集两者兼备，是当时最系统的莫卧儿建筑档案之一。CC0 许可下，这张照片可自由使用。
+  
+  看这张照片先找楼层的收分与开窗的节奏：上层如何比下层收窄；再看石作的接缝与装饰带——细部特写照片的价值，就在于让石材的岁月显形。
 ---
 
 ![Upper Stories of Akber's Tomb, Secundra](https://19century.chenhua.net/photos/1860s/cle-aec75c7a-00ba0b8f.jpg)
 
-1865–68, published 1869–70，跨地域。Louis-Théophile Marie Rousselet (French, 1845–1929)；来源：克利夫兰艺术博物馆，馆藏编号 2022.58.10。这是一张摄影影像。
+一帧摄于 1865 至 1868 年间、并于 1869 至 1870 年出版的印度建筑照片：《Secundra 阿克巴陵的上层》（Upper Stories of 阿克巴陵, Secundra）。记录署名路易–泰奥菲尔·玛丽·卢梭（Louis-Théophile Marie Rousselet，1845–1929，法国人）。现藏克利夫兰艺术博物馆，馆藏编号 2022.58.10，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是阿克巴陵的上层局部：穹顶、拱窗与塔楼的收分构成建筑的垂直段落。法特普尔西克里的阿克巴陵以多层结构与折衷风格著称，局部特写让照片成为建筑细部的研究材料。就年代推断，这张多为蛋白印相。
+
+1860 年代的西克里影像常取全景与特写两种格式：全景记录陵墓的几何秩序，特写记录构造细节——卢梭的影集两者兼备，是当时最系统的莫卧儿建筑档案之一。CC0 许可下，这张照片可自由使用。
+
+看这张照片先找楼层的收分与开窗的节奏：上层如何比下层收窄；再看石作的接缝与装饰带——细部特写照片的价值，就在于让石材的岁月显形。

@@ -59,12 +59,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/EGG_PACKAGING_LCCN2016865122.jpg/1920px-EGG_PACKAGING_LCCN2016865122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6a/EGG_PACKAGING_LCCN2016865122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1915 年的鸡蛋包装玻璃底片照片：记录署名哈里斯-尤因摄影室，藏于美国国会图书馆（编号 LCCN2016865122），公有领域。画面呈现鸡蛋包装的作业场景——易碎品的包装与寄送是交付环节最操心的事：蛋托、木箱与缓冲层保护每一枚蛋穿越运输；蛋托的凹槽把每枚蛋独立隔开，冲击被分散到整个结构——1915 年的包装工程已经懂得「结构抗冲击」的原理。玻璃底片时代的工业摄影把这种日常流程变成档案，也是印刷品广告与商品史的一手材料：包装怎么改、运输怎么省，都在照片里可见。交付环节常被忽视：包装、寄送、签收，每一步都决定作品能否完好到达——易碎品的包装讲究缓冲与固定，玻璃底片更是怕震怕潮；交付不是拍摄后的琐事，是作品生命的一部分。
+  
+  这张照片先看蛋的排列：蛋托如何把冲击力分散——包装工程的直觉版；再看装箱与封箱流程——交付的质量藏在每道工序里。
 ---
 
 
 ![鸡蛋包装玻璃底片](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/EGG_PACKAGING_LCCN2016865122.jpg/1920px-EGG_PACKAGING_LCCN2016865122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 1915 年的鸡蛋包装玻璃底片照片：记录署名哈里斯-尤因摄影室，藏于美国国会图书馆（编号 LCCN2016865122），公有领域。画面呈现鸡蛋包装的作业场景——易碎品的包装与寄送是交付环节最操心的事：蛋托、木箱与缓冲层保护每一枚蛋穿越运输；蛋托的凹槽把每枚蛋独立隔开，冲击被分散到整个结构——1915 年的包装工程已经懂得「结构抗冲击」的原理。玻璃底片时代的工业摄影把这种日常流程变成档案，也是印刷品广告与商品史的一手材料：包装怎么改、运输怎么省，都在照片里可见。交付环节常被忽视：包装、寄送、签收，每一步都决定作品能否完好到达——易碎品的包装讲究缓冲与固定，玻璃底片更是怕震怕潮；交付不是拍摄后的琐事，是作品生命的一部分。
 
-1915，北美。Harris & Ewing, photographer；来源：维基共享资源，馆藏编号 File:EGG PACKAGING LCCN2016865122.jpg。1915年的鸡蛋包装玻璃底片：易碎品的包装与寄送——交付环节最操心的就是这类东西。
-
-交付环节常被忽视：包装、寄送、签收，每一步都决定作品能否完好到达。易碎品的包装讲究缓冲与固定，玻璃底片更是怕震怕潮——交付不是拍摄后的琐事，是作品生命的一部分。
+这张照片先看蛋的排列：蛋托如何把冲击力分散——包装工程的直觉版；再看装箱与封箱流程——交付的质量藏在每道工序里。

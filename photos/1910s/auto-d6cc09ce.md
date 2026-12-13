@@ -16,8 +16,7 @@ medium: 纪实照片
 period: 1910s
 place: 极地
 china: false
-creator: Edward Ratcliffe Garth Russell Evans; Huxley, Leonard; Ponting, Herbert George;
-  Scott, Robert Falcon
+creator: Edward Ratcliffe Garth Russell Evans
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +74,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 0a70aeae0f52e5b81b94eaffe7cdebe68dc87ef7f6c28f5831c60ffc1064a781
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1913 年的照片：刊于《To the South Pole》书中的第 122 页插图。记录关联 Edward Evans、整理者 Leonard Huxley、摄影师 Herbert Ponting 与 Robert Falcon Scott 船长，藏 Biodiversity Heritage Library 扫描（编号 BHL48505310），公有领域。
+  
+  这本以 Scott 船长日记为底本的著作，由 Huxley 整理、Ponting 摄影，1913 年出版；书中插图记录了探险队在南极的营地、犬队与冰原行军。探险队全员遇难的结局使这批影像具有了纪念性质——书是纪念碑，照片是碑文；每一页插图都在参与塑造公众对这次探险的记忆，而记忆需要图像的支撑，图像也依赖书籍的流传而存世。
+  
+  来源为 Biodiversity Heritage Library 图书页扫描，公有领域。看这张照片先注意画面内容与页码语境：第 122 页的插图对应日记中的哪个阶段，需要对照原文才能读出图像的叙事位置——图书插图的阅读永远不能脱离书页顺序；插图与文字的互文关系，是这类出版物的核心结构，也是它的阅读方法。
 ---
 
 ![To the South Pole. Captain Scott's own](https://20century.chenhua.net/photos/1910s/auto-d6cc09ce-0a70aeae.jpg)
 
-1913，极地。Edward Ratcliffe Garth Russell Evans; Huxley, Leonard; Ponting, Herbert George; Scott, Robert Falcon；来源：维基共享资源，馆藏编号 File:To the South Pole. Captain Scott's own story told from his journals (Page (122)) BHL48505310.jpg。这是一张摄影影像。
+一张约 1913 年的照片：刊于《To the South Pole》书中的第 122 页插图。记录关联 Edward Evans、整理者 Leonard Huxley、摄影师 Herbert Ponting 与 Robert Falcon Scott 船长，藏 Biodiversity Heritage Library 扫描（编号 BHL48505310），公有领域。
+
+这本以 Scott 船长日记为底本的著作，由 Huxley 整理、Ponting 摄影，1913 年出版；书中插图记录了探险队在南极的营地、犬队与冰原行军。探险队全员遇难的结局使这批影像具有了纪念性质——书是纪念碑，照片是碑文；每一页插图都在参与塑造公众对这次探险的记忆，而记忆需要图像的支撑，图像也依赖书籍的流传而存世。
+
+来源为 Biodiversity Heritage Library 图书页扫描，公有领域。看这张照片先注意画面内容与页码语境：第 122 页的插图对应日记中的哪个阶段，需要对照原文才能读出图像的叙事位置——图书插图的阅读永远不能脱离书页顺序；插图与文字的互文关系，是这类出版物的核心结构，也是它的阅读方法。

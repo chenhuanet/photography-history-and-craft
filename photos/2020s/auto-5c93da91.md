@@ -18,7 +18,7 @@ medium: 航天影像
 period: 2020s
 place: 太空
 china: false
-creator: NASA Johnson Space Center
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -80,8 +80,18 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: ea543ae2dd86110b37c0502d8d4c0ddc62009ee5d812d1d0602df8d7b05f9724
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 2025 年 5 月的航天影像：从国际空间站拍摄的埃及索哈杰市，源站著录写明拍摄于当地凌晨 12 时 17 分左右，空间站以约 417 公里高度过顶，城市人口约 27 万，位于尼罗河肥沃平原上，编号 iss073e0134645，记录署名 NASA 约翰逊航天中心，公有领域。
+  
+  凌晨拍摄一座城市，是宇航员摄影的「暗面视角」：没有阳光，城市只剩灯光的轮廓。索哈杰在尼罗河平原上——一条河define了一座城，灯光的分布就是河网的形状。空间站摄影在这里成了城市地理的记录：人类聚落与水源的关系，从轨道上看最清楚。
+  
+  看这帧影像先找灯光与河的走向：灯沿河亮——地图的「水」与照片的「光」，说的是同一件事。
 ---
 
 ![Sohag, Egypt, on the River Nile's fert](https://21century.chenhua.net/photos/2020s/auto-5c93da91-ea543ae2.jpg)
 
-2025，太空。NASA Johnson Space Center；来源：维基共享资源，馆藏编号 File:Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station (iss073e0134645).jpg。这是一张航天影像。
+一帧 2025 年 5 月的航天影像：从国际空间站拍摄的埃及索哈杰市，源站著录写明拍摄于当地凌晨 12 时 17 分左右，空间站以约 417 公里高度过顶，城市人口约 27 万，位于尼罗河肥沃平原上，编号 iss073e0134645，记录署名 NASA 约翰逊航天中心，公有领域。
+
+凌晨拍摄一座城市，是宇航员摄影的「暗面视角」：没有阳光，城市只剩灯光的轮廓。索哈杰在尼罗河平原上——一条河define了一座城，灯光的分布就是河网的形状。空间站摄影在这里成了城市地理的记录：人类聚落与水源的关系，从轨道上看最清楚。
+
+看这帧影像先找灯光与河的走向：灯沿河亮——地图的「水」与照片的「光」，说的是同一件事。

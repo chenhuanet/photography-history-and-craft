@@ -70,8 +70,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 6ab638a8273520786b682c5d78d85beed6cb5a4be83c10c09fd42dbf61b09b08
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 年的纪实照片：蒸汽机车「Burrawa」号。记录署名澳大利亚新南威尔士州格兰维尔（Granville, NSW）的 Clyde Works——即 Clyde Engineering 工厂，来源维基共享资源，公有领域；源站著录只标注了机车名称与年代。
+  
+  Clyde Works 是新南威尔士历史悠久的机车车辆制造厂，这张照片记录的「Burrawa」号正是该厂出品的蒸汽机车。世纪之交正是蒸汽机车的成熟期：机车的名字常取自地方、部族或吉祥词，「Burrawa」即一例。看这张照片先找机车侧面的铭牌与名字——机车的身份就刻在车身上；再看车轮、连杆与锅炉的构造——那是蒸汽动力时代铁路机器的标准组成。
+  
+  1900 年前后，澳大利亚铁路网仍在扩张，本地制造厂承担机车供应；这张照片经 Flickr 上的 Powerhouse Museum 相册流出，公有领域开放。看这张照片先数动轮：动轮数量与排布决定机车的速度与牵引力分配；再找烟囱与汽包——蒸汽机车的标志性轮廓都在画面上半部。
 ---
 
 ![F a steam locomotive, 'Burrawa'](https://20century.chenhua.net/photos/1900s/auto-d3ffdadb-6ab638a8.jpg)
 
-1900，跨地域。Clyde works in Granville, NSW；来源：维基共享资源，馆藏编号 File:F a steam locomotive, 'Burrawa'.jpg。这是一张摄影影像。
+一张约 1900 年的纪实照片：蒸汽机车「Burrawa」号。记录署名澳大利亚新南威尔士州格兰维尔（Granville, NSW）的 Clyde Works——即 Clyde Engineering 工厂，来源维基共享资源，公有领域；源站著录只标注了机车名称与年代。
+
+Clyde Works 是新南威尔士历史悠久的机车车辆制造厂，这张照片记录的「Burrawa」号正是该厂出品的蒸汽机车。世纪之交正是蒸汽机车的成熟期：机车的名字常取自地方、部族或吉祥词，「Burrawa」即一例。看这张照片先找机车侧面的铭牌与名字——机车的身份就刻在车身上；再看车轮、连杆与锅炉的构造——那是蒸汽动力时代铁路机器的标准组成。
+
+1900 年前后，澳大利亚铁路网仍在扩张，本地制造厂承担机车供应；这张照片经 Flickr 上的 Powerhouse Museum 相册流出，公有领域开放。看这张照片先数动轮：动轮数量与排布决定机车的速度与牵引力分配；再找烟囱与汽包——蒸汽机车的标志性轮廓都在画面上半部。

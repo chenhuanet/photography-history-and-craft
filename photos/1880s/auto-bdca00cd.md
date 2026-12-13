@@ -37,10 +37,9 @@ license_snapshot:
   fetched_at: '2026-11-09T11:43:41'
   raw_license: Public domain
   credit: Gösta Florman
-  description: Sven Hedin on 31 May 1889 (cropped) | Sven Anders Hedin, svensk oppdagelsesreisende.
-    Han gikk over Pamir (Asia) og krysset deretter den store sandørkenen Takla-Makan
-    i Øst Turkestan. Senere var han også i Tibet. Slik krysset han Asia fra vest til
-    øst, 1893-97. | National Library of Norway | between 1880 and 1890 date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1880-00-00T00:00:00Z/9,P1326,+1890-00-00T00:00:00Z/9
+  description: Sven Hedin on 31 May 1889 (cropped) | Swedish explorer. He crossed
+    the Pamir and the Taklamakan Desert in Central Asia, and later travelled in the
+    Himalayan plateau, crossing Asia from west to east, 1893-97. | National Library of Norway | between 1880 and 1890 date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1880-00-00T00:00:00Z/9,P1326,+1890-00-00T00:00:00Z/9
   date_original: '1880'
   source_ref: File:Sven Hedin on 31 May 1889 (cropped).jpg
   file_or_record: File:Sven Hedin on 31 May 1889 (cropped).jpg
@@ -71,8 +70,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: ca43bc79b51fba40a2e13903cda0a8839e019fc817846c82618322c808a76d98
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1889 年 5 月 31 日拍摄的摄影影像（裁切版）：瑞典探险家斯文·赫定（Sven Hedin），记录者 Gösta Florman，中亚；来源维基共享资源，公有领域，藏于挪威国家图书馆。
+  
+  源站著录交代了人物与背景：赫定是瑞典探险家，曾穿越帕米尔与塔克拉玛干沙漠，1893 至 1897 年又自西向东横穿亚洲；照片拍摄于 1889 年 5 月 31 日，属于他早期中亚行程中的记录。与馆藏完整版相比，这张是「cropped」裁切版——只保留主体、裁去部分背景的二次版本，在档案流通中常见。
+  
+  1880 年代末赫定刚完成首次亚洲内陆考察，这类影像是科学探险档案的组成部分。
+  
+  看这张照片先看裁切后的构图：主体被放大，背景信息减少——裁切改变了观看的焦点，这是图像在流传中被再编辑的例子。裁切版是档案流通中的再编辑，改变了原作的观看焦点。
 ---
 
 ![Sven Hedin on 31 May 1889 (cropped)](https://19century.chenhua.net/photos/1880s/auto-bdca00cd-ca43bc79.jpg)
 
-1880，中亚。Gösta Florman；来源：维基共享资源，馆藏编号 File:Sven Hedin on 31 May 1889 (cropped).jpg。这是一张摄影影像。
+一张 1889 年 5 月 31 日拍摄的摄影影像（裁切版）：瑞典探险家斯文·赫定（Sven Hedin），记录者 Gösta Florman，中亚；来源维基共享资源，公有领域，藏于挪威国家图书馆。
+
+源站著录交代了人物与背景：赫定是瑞典探险家，曾穿越帕米尔与塔克拉玛干沙漠，1893 至 1897 年又自西向东横穿亚洲；照片拍摄于 1889 年 5 月 31 日，属于他早期中亚行程中的记录。与馆藏完整版相比，这张是「cropped」裁切版——只保留主体、裁去部分背景的二次版本，在档案流通中常见。
+
+1880 年代末赫定刚完成首次亚洲内陆考察，这类影像是科学探险档案的组成部分。
+
+看这张照片先看裁切后的构图：主体被放大，背景信息减少——裁切改变了观看的焦点，这是图像在流传中被再编辑的例子。裁切版是档案流通中的再编辑，改变了原作的观看焦点。

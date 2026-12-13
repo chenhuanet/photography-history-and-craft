@@ -60,12 +60,15 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1920px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张法国博物馆修复研究中心（C2RMF）修复版蒙娜丽莎的摄影影像，原画约作于 1503 至 1506 年间，记录署名列奥纳多·达·芬奇，来源维基共享资源，公有领域。画面呈现的是卢浮宫藏蒙娜丽莎经修复清理后的样貌——清除了发黄的旧光油与后世重绘层，图像比修复前的版本更明亮通透。修版与改画从古典时代就难分彼此：清理可以除去数世纪的油污与清漆，但越过某条线就成了改画——C2RMF 的修复版蒙娜丽莎与菲茨杰拉德肖像的修复版，都在问同一个问题：修复与篡改的边界在哪。伦理讨论古已有之，技术只是让边界更模糊——当算法能一键完成「修复」，意图与告知的分量反而更重。
+  
+  这张图先想两个版本的对照：修复前去掉了什么、保住了什么——修复不是让它变新，是让它回到接近被制作时的状态，每一步都要有依据。
 ---
 
 
 ![C2RMF 修复版蒙娜丽莎](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1920px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张法国博物馆修复研究中心（C2RMF）修复版蒙娜丽莎的摄影影像，原画约作于 1503 至 1506 年间，记录署名列奥纳多·达·芬奇，来源维基共享资源，公有领域。画面呈现的是卢浮宫藏蒙娜丽莎经修复清理后的样貌——清除了发黄的旧光油与后世重绘层，图像比修复前的版本更明亮通透。修版与改画从古典时代就难分彼此：清理可以除去数世纪的油污与清漆，但越过某条线就成了改画——C2RMF 的修复版蒙娜丽莎与菲茨杰拉德肖像的修复版，都在问同一个问题：修复与篡改的边界在哪。伦理讨论古已有之，技术只是让边界更模糊——当算法能一键完成「修复」，意图与告知的分量反而更重。
 
-1503，欧洲。Leonardo da Vinci；来源：维基共享资源，馆藏编号 File:Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg。法国修复中心（C2RMF）藏的修复版蒙娜丽莎影像：修版与改画从古典时代就难分彼此，伦理讨论古已有之。
-
-修版与改画从古典时代就难分彼此：C2RMF 的修复版蒙娜丽莎、菲茨杰拉德肖像的修复版，都在问同一个问题——修复与篡改的边界在哪。伦理讨论古已有之，技术只是让边界更模糊。
+这张图先想两个版本的对照：修复前去掉了什么、保住了什么——修复不是让它变新，是让它回到接近被制作时的状态，每一步都要有依据。

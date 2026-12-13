@@ -77,8 +77,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 5556e53a31fb107ce5b664f4b8ae59ba153aa7e52ee1b0acded728bc206bf129
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1893 年的纪实照片：「A room in the New England Cabin – Chicago World’s Fair」——芝加哥世博会内「新英格兰小屋」的一间房间。出自 1894 年 1 月 Historical Publishing Company 出版、J. W. Buel 所著的世博会图录，经维基共享资源开放，公有领域。1893 年的哥伦布纪念博览会上，各州与各国以建筑叙述自己的身份。
+  
+  「新英格兰小屋」是一间按新英格兰传统民居式样搭建的展屋：以一间农舍般的室内空间，把一个地区的建筑传统与生活方式摆进展厅——世博会不仅是机器与奇观的展会，也是地区形象的舞台。照片记录的是布景的内部：陈设、墙面与光线，都是为观众安排的，观众走进去看到的「乡村」，是被搭出来的。
+  
+  看这张照片先注意房间的透视与陈设的布局：一间「农舍」被原样搬进博览会，家具与壁炉的位置就是策展的语言——地区叙事，是用一间屋子讲的。
 ---
 
 ![A room in the New England Cabin - Chic](https://19century.chenhua.net/photos/1890s/auto-e962a7bf-5556e53a.jpg)
 
-1893，北美。Aussie~mobs；来源：维基共享资源，馆藏编号 File:A room in the New England Cabin - Chicago World's Fair 1893.jpg。这是一张摄影影像。
+一张 1893 年的纪实照片：「A room in the New England Cabin – Chicago World’s Fair」——芝加哥世博会内「新英格兰小屋」的一间房间。出自 1894 年 1 月 Historical Publishing Company 出版、J. W. Buel 所著的世博会图录，经维基共享资源开放，公有领域。1893 年的哥伦布纪念博览会上，各州与各国以建筑叙述自己的身份。
+
+「新英格兰小屋」是一间按新英格兰传统民居式样搭建的展屋：以一间农舍般的室内空间，把一个地区的建筑传统与生活方式摆进展厅——世博会不仅是机器与奇观的展会，也是地区形象的舞台。照片记录的是布景的内部：陈设、墙面与光线，都是为观众安排的，观众走进去看到的「乡村」，是被搭出来的。
+
+看这张照片先注意房间的透视与陈设的布局：一间「农舍」被原样搬进博览会，家具与壁炉的位置就是策展的语言——地区叙事，是用一间屋子讲的。

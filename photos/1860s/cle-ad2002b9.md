@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: c392bdc98c175ee55a96a1bb8e4231503aef6e73cd58f7e955b639c2bf2dcca2
 image_processing: long-edge-1600-q82
+note: |-
+  一帧摄于 1863 至 1870 年间的印度城市照片：《拉合尔城。自 Huzeer Khan 住宅拍摄的又一处景观》（The City of Lahore. Another View Taken from Huzeer Khan 的住宅）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.27，以 CC0 开放。
+  
+  源站未另附画面著录；从题名可知画面是从某处住宅高点拍摄的拉合尔城景：城市的屋顶、城墙或宗教建筑构成俯瞰景观；「Another View」提示同一地点有系列取景。拉合尔是旁遮普的历史名城，19 世纪中叶仍是锡克帝国与英国势力交接地。就年代推断，这张多为蛋白印相。
+  
+  1860 年代拉合尔的影像多取自高处：城市全景是旅行摄影的惯用格式，住宅、堡垒与清真寺的轮廓构成东方面孔。CC0 许可下，这张照片可自由使用。
+  
+  看这张照片先找城市的天际线：哪一座是清真寺的穹顶或尖塔、哪一段是城墙；再看拍摄点的高度——从住宅望出去的城市，视角本身就说明摄影师的处境。
 ---
 
 ![The City of Lahore. Another View Taken from Huzeer Khan's House](https://19century.chenhua.net/photos/1860s/cle-ad2002b9-c392bdc9.jpg)
 
-1863–70，南亚。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.27。这是一张摄影影像。
+一帧摄于 1863 至 1870 年间的印度城市照片：《拉合尔城。自 Huzeer Khan 住宅拍摄的又一处景观》（The City of Lahore. Another View Taken from Huzeer Khan 的住宅）。记录署名塞缪尔·伯恩（Samuel Bourne，1834–1912，英国人）。现藏克利夫兰艺术博物馆，馆藏编号 2024.5.27，以 CC0 开放。
+
+源站未另附画面著录；从题名可知画面是从某处住宅高点拍摄的拉合尔城景：城市的屋顶、城墙或宗教建筑构成俯瞰景观；「Another View」提示同一地点有系列取景。拉合尔是旁遮普的历史名城，19 世纪中叶仍是锡克帝国与英国势力交接地。就年代推断，这张多为蛋白印相。
+
+1860 年代拉合尔的影像多取自高处：城市全景是旅行摄影的惯用格式，住宅、堡垒与清真寺的轮廓构成东方面孔。CC0 许可下，这张照片可自由使用。
+
+看这张照片先找城市的天际线：哪一座是清真寺的穹顶或尖塔、哪一段是城墙；再看拍摄点的高度——从住宅望出去的城市，视角本身就说明摄影师的处境。

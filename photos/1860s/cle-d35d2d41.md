@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1860s
 place: 南亚
 china: false
-creator: Samuel Bourne (British, 1834–1912)
+creator: Samuel Bourne
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 0d342646c1f30b1393732b5c2abc50a5d474e82b8c4efc7ce58985c33918fed3
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shimla）Jakko 山以北的景观。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.12），以 CC0 开放。
+  
+  Bourne 是 1860 年代印度旅行摄影的代表人物：与同伴携带整套器材徒步进入喜马拉雅，把山景、城镇与人物拍成可销售的图集。西姆拉是英国殖民官员的避暑地，山景照片既是地理记录，也是殖民社会的自我呈现——这类影像多面向英国本土市场发行，是那个年代「纸上旅行」的主要产品。西姆拉在 1860 年代刚建成不久，山景照片因此记录了这座山城最年轻的样子。
+  
+  看这张照片先找山脊线与云的关系：喜马拉雅的景深靠空气透视拉开，远山淡、近山深；再看画面里有没有人—— Bourne 的山景照片里，人往往是最能说明时代的细节。
 ---
 
 ![Shimla. View North of Mount Jakko](https://19century.chenhua.net/photos/1860s/cle-d35d2d41-0d342646.jpg)
 
-1863–70，南亚。Samuel Bourne (British, 1834–1912)；来源：克利夫兰艺术博物馆，馆藏编号 2024.5.12。这是一张摄影影像。
+一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shimla）Jakko 山以北的景观。记录署名英国摄影家 Samuel Bourne（1834–1912），现藏克利夫兰艺术博物馆（编号 2024.5.12），以 CC0 开放。
+
+Bourne 是 1860 年代印度旅行摄影的代表人物：与同伴携带整套器材徒步进入喜马拉雅，把山景、城镇与人物拍成可销售的图集。西姆拉是英国殖民官员的避暑地，山景照片既是地理记录，也是殖民社会的自我呈现——这类影像多面向英国本土市场发行，是那个年代「纸上旅行」的主要产品。西姆拉在 1860 年代刚建成不久，山景照片因此记录了这座山城最年轻的样子。
+
+看这张照片先找山脊线与云的关系：喜马拉雅的景深靠空气透视拉开，远山淡、近山深；再看画面里有没有人—— Bourne 的山景照片里，人往往是最能说明时代的细节。

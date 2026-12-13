@@ -59,12 +59,19 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Canon_Zoom-Lens_EF_70-200_F2.8L_IS_II_USM-01a.jpg/1920px-Canon_Zoom-Lens_EF_70-200_F2.8L_IS_II_USM-01a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/2a/Canon_Zoom-Lens_EF_70-200_F2.8L_IS_II_USM-01a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2015 年 3 月 5 日拍摄的镜头器材照片：Canon EF 70-200mm f/2.8L IS II USM 远摄变焦镜头，CEphoto, Uwe Aranas 摄，CC BY-SA 3.0 授权；源站题名完整著录了型号。
+  
+  原注的读法是「大三元代表」：这支镜头是佳能 L 级红圈远摄变焦，变焦覆盖中远摄常用段。变焦镜头一支覆盖多个焦段：70-200mm f/2.8 是体育与活动的万能焦段，11-22mm 超广角变焦是风光与建筑的备选——变焦的便利是构图自由，代价通常是光圈小一档、体积大一号。
+  
+  看这支镜头先认型号刻度：70 到 200 的变焦环行程，就是「一支顶三支」的物理体现——大光圈的恒定 f/2.8 是它的价值所在；IS 防抖与 USM 马达的著录，则对应手持与对焦的实际需求——一支镜头的配置清单，就是它的工作说明书。
 ---
 
 
 ![Canon EF 70-200mm f/2.8L](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Canon_Zoom-Lens_EF_70-200_F2.8L_IS_II_USM-01a.jpg/1920px-Canon_Zoom-Lens_EF_70-200_F2.8L_IS_II_USM-01a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2015 年 3 月 5 日拍摄的镜头器材照片：Canon EF 70-200mm f/2.8L IS II USM 远摄变焦镜头，CEphoto, Uwe Aranas 摄，CC BY-SA 3.0 授权；源站题名完整著录了型号。
 
-2015，跨地域。CEphoto, Uwe Aranas；来源：维基共享资源，馆藏编号 File:Canon Zoom-Lens EF 70-200 F2.8L IS II USM-01a.jpg。Canon EF 70-200mm f/2.8L IS II USM 远摄变焦镜头，大三元代表。变焦覆盖中远摄常用段。
+原注的读法是「大三元代表」：这支镜头是佳能 L 级红圈远摄变焦，变焦覆盖中远摄常用段。变焦镜头一支覆盖多个焦段：70-200mm f/2.8 是体育与活动的万能焦段，11-22mm 超广角变焦是风光与建筑的备选——变焦的便利是构图自由，代价通常是光圈小一档、体积大一号。
 
-变焦镜头：一支镜头覆盖多个焦段。70-200mm f/2.8 是体育与活动的万能焦段，11-22mm 超广角变焦是风光与建筑的备选——变焦的便利是构图自由，代价通常是光圈小一档、体积大一号。
+看这支镜头先认型号刻度：70 到 200 的变焦环行程，就是「一支顶三支」的物理体现——大光圈的恒定 f/2.8 是它的价值所在；IS 防抖与 USM 马达的著录，则对应手持与对焦的实际需求——一支镜头的配置清单，就是它的工作说明书。

@@ -16,8 +16,7 @@ medium: 纪实照片
 period: 1910s
 place: 中南美
 china: false
-creator: Hiram Bingham III , « Work Accomplished by the Peruvian Expedition of 1912,
-  under the Auspices of Yale University and th
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -77,8 +76,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: f0bbb8100663da87836f2ea01174bbcecfd58f03a18bf4977587d238abd28414
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1912 年的照片：马丘比丘全景，约半数城址入画。记录关联 Hiram Bingham III 的 1912 年秘鲁考察（耶鲁大学与国家地理学会资助），刊于考察报告《Work Accomplished by the Peruvian Expedition of 1912》，经维基共享资源开放，公有领域。
+  
+  源站著录给出了画面结构：左侧为西部农业梯田，上方为神圣广场，其上有主庙与三窗庙——1911 年发现后，1912 年考察队进行了大规模清除植被的工作，这批照片正是清理过半后的记录，为公众第一次拼出马丘比丘的整体布局。图像在这里承担的是空间说明功能：一张照片就是一页考察报告。
+  
+  来源为维基共享资源，公有领域。看这张照片先按著录的顺序找三样东西：梯田、广场、神庙——照片的阅读方式就是报告的阅读方式，图像在这里承担的是空间说明，而非审美展示；对照 1911 年的照片，你能直观看到清理工作改变了多少。
 ---
 
 ![Machupicchu hb10](https://20century.chenhua.net/photos/1910s/auto-9a9b7a02-f0bbb810.jpg)
 
-1912，中南美。Hiram Bingham III , « Work Accomplished by the Peruvian Expedition of 1912, under the Auspices of Yale University and th；来源：维基共享资源，馆藏编号 File:Machupicchu hb10.jpg。这是一张摄影影像。
+一张约 1912 年的照片：马丘比丘全景，约半数城址入画。记录关联 Hiram Bingham III 的 1912 年秘鲁考察（耶鲁大学与国家地理学会资助），刊于考察报告《Work Accomplished by the Peruvian Expedition of 1912》，经维基共享资源开放，公有领域。
+
+源站著录给出了画面结构：左侧为西部农业梯田，上方为神圣广场，其上有主庙与三窗庙——1911 年发现后，1912 年考察队进行了大规模清除植被的工作，这批照片正是清理过半后的记录，为公众第一次拼出马丘比丘的整体布局。图像在这里承担的是空间说明功能：一张照片就是一页考察报告。
+
+来源为维基共享资源，公有领域。看这张照片先按著录的顺序找三样东西：梯田、广场、神庙——照片的阅读方式就是报告的阅读方式，图像在这里承担的是空间说明，而非审美展示；对照 1911 年的照片，你能直观看到清理工作改变了多少。

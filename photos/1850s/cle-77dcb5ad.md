@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 西亚·北非
 china: false
-creator: Ernest de Caranza (French, 1837–1863)
+creator: Ernest de Caranza
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 171c4ae7b3474953229f8a21461bb00f9237e3a6c5c7be927d071cdbe8586b08
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1854 年的照片：题名「索菲喷泉，君士坦丁堡」（Fountaine de la Sophie, Constantinople），画面主体是伊斯坦布尔的一座喷泉。记录署名欧内斯特·德·卡兰扎（Ernest de Caranza，1837–1863），法国摄影师，现藏克利夫兰艺术博物馆，编号 2001.148，CC0 开放。
+  
+  1850 年代的君士坦丁堡是欧洲旅行者必经之地：克里米亚战争（1853–56）就在邻境进行，使这座城市对西方读者格外醒目。「东方」题材——喷泉、宣礼塔、市场——构成早期旅行摄影的主流货架，摄影师按游客的期待配货，游客按自己的想象验收。卡兰扎去世时年仅二十六岁，留下的作品因此弥足珍贵。湿版时代户外曝光需要数秒，画面里静止的人与流动的人都有记录价值。
+  
+  看这张照片先找喷泉的拱与水的轨迹：建筑几何与水的无序在一帧里共存，这是喷泉题材永远的看点；再看远景——1854 年的城市天际线里有什么。
 ---
 
 ![Fountaine de la Sophie, Constantinople](https://19century.chenhua.net/photos/1850s/cle-77dcb5ad-171c4ae7.jpg)
 
-c. 1854，西亚·北非。Ernest de Caranza (French, 1837–1863)；来源：克利夫兰艺术博物馆，馆藏编号 2001.148。这是一张摄影影像。
+一张约 1854 年的照片：题名「索菲喷泉，君士坦丁堡」（Fountaine de la Sophie, Constantinople），画面主体是伊斯坦布尔的一座喷泉。记录署名欧内斯特·德·卡兰扎（Ernest de Caranza，1837–1863），法国摄影师，现藏克利夫兰艺术博物馆，编号 2001.148，CC0 开放。
+
+1850 年代的君士坦丁堡是欧洲旅行者必经之地：克里米亚战争（1853–56）就在邻境进行，使这座城市对西方读者格外醒目。「东方」题材——喷泉、宣礼塔、市场——构成早期旅行摄影的主流货架，摄影师按游客的期待配货，游客按自己的想象验收。卡兰扎去世时年仅二十六岁，留下的作品因此弥足珍贵。湿版时代户外曝光需要数秒，画面里静止的人与流动的人都有记录价值。
+
+看这张照片先找喷泉的拱与水的轨迹：建筑几何与水的无序在一帧里共存，这是喷泉题材永远的看点；再看远景——1854 年的城市天际线里有什么。

@@ -16,7 +16,7 @@ medium: 蛋白印相
 period: 1870s
 place: 跨地域
 china: false
-creator: John Burke (Irish, 1845–1915)
+creator: John Burke
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,22 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 0163d424df9d276f5dcfe89f1809e5a1b35e779be60ff825ffa9fed23b04bbe6
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1878 至 1880 年的蛋白印相照片，题名《South Wall, Bala Hissar & Residency》（南城墙、BALA HISSAR 与驻节公所），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.ww），CC0 1.0 开放。
+  
+  源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，这批照片属于他在第二次英阿战争期间随英军拍摄的记录；Bala Hissar（城堡）是喀布尔的旧城要塞，Residency（驻节公所）则是外国使团的驻地——1879 年英国驻喀布尔使团即在城堡一带活动，这张照片记录的正是要塞城墙与使团建筑的关系。
+  
+  蛋白印相是当时随军记录的主流工艺，这类影像常与军事与外交档案互相印证。
+  
+  看这张照片先找城墙的走向与要塞的高差，再看 Residency 的位置——城墙上谁在内、谁在外，是 1879 年喀布尔政治局势的图像化呈现。城堡、城墙与使团驻地同框，本身就是政治关系的图像呈现。
 ---
 
 ![South Wall, Bala Hissar & Residency](https://19century.chenhua.net/photos/1870s/cle-ef7fdc4e-0163d424.jpg)
 
-1878–80，跨地域。John Burke (Irish, 1845–1915)；来源：克利夫兰艺术博物馆，馆藏编号 2024.6.ww。这是一张蛋白印相照片。
+一张 1878 至 1880 年的蛋白印相照片，题名《South Wall, Bala Hissar & Residency》（南城墙、BALA HISSAR 与驻节公所），记录署名 John Burke；来源为克利夫兰艺术博物馆（馆藏编号 2024.6.ww），CC0 1.0 开放。
+
+源站未提供画面著录，可确认的信息来自题名与摄影师背景：Burke 是常驻印度的爱尔兰摄影师，这批照片属于他在第二次英阿战争期间随英军拍摄的记录；Bala Hissar（城堡）是喀布尔的旧城要塞，Residency（驻节公所）则是外国使团的驻地——1879 年英国驻喀布尔使团即在城堡一带活动，这张照片记录的正是要塞城墙与使团建筑的关系。
+
+蛋白印相是当时随军记录的主流工艺，这类影像常与军事与外交档案互相印证。
+
+看这张照片先找城墙的走向与要塞的高差，再看 Residency 的位置——城墙上谁在内、谁在外，是 1879 年喀布尔政治局势的图像化呈现。城堡、城墙与使团驻地同框，本身就是政治关系的图像呈现。

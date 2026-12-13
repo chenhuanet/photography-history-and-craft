@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1950s
 place: 跨地域
 china: false
-creator: U.S. Army; Logan, William L
+creator: U.S. Army
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -80,8 +80,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 64dd2b902173264090eafb369176e303114003bc2361a906b7c5a0e538f9f2b9
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1950 年 2 月 14 日的纪实照片：歌手欧内斯廷·安德森（Ernestine Anderson）在华盛顿州劳特顿堡（Fort Lawton）的士兵俱乐部（Service Club No. 2）演唱。记录署名美国陆军，摄影师为陆军中士威廉·L·洛根（Sgt William L. Logan），编号 9779-123-3/AM，影像由数字公共图书馆（DPLA）转出，经维基共享资源开放，公有领域。
+  
+  1950 年的劳特顿堡位于西雅图（今发现公园一带），士兵俱乐部为驻军提供娱乐；情人节的演出名单上写着「Miss Ernestine Anderson singing」——安德森是 1940 至 50 年代活跃的爵士歌手，这场演出属于美军慰问演出的体系。照片出自陆军摄影队，属于军营文化档案。
+  
+  看这张照片先看舞台：歌手的位置、俱乐部的陈设——一场 1950 年的军营演出，就是战后美军娱乐生活的切片；劳特顿堡后来成为西雅图的公园，俱乐部早已不在；情人节日期由档案清单注明，演出属于陆军慰问体系，军营俱乐部是驻军的客厅。
 ---
 
 ![Ernestine Anderson singing at Fort Law](https://20century.chenhua.net/photos/1950s/auto-f43b787e-64dd2b90.jpg)
 
-1950，跨地域。U.S. Army; Logan, William L；来源：维基共享资源，馆藏编号 File:Ernestine Anderson singing at Fort Lawton service club, February 14, 1950 - DPLA - 0a87fdfd90ebb44edd835db26cefd2b5.jpg。这是一张摄影影像。
+一张 1950 年 2 月 14 日的纪实照片：歌手欧内斯廷·安德森（Ernestine Anderson）在华盛顿州劳特顿堡（Fort Lawton）的士兵俱乐部（Service Club No. 2）演唱。记录署名美国陆军，摄影师为陆军中士威廉·L·洛根（Sgt William L. Logan），编号 9779-123-3/AM，影像由数字公共图书馆（DPLA）转出，经维基共享资源开放，公有领域。
+
+1950 年的劳特顿堡位于西雅图（今发现公园一带），士兵俱乐部为驻军提供娱乐；情人节的演出名单上写着「Miss Ernestine Anderson singing」——安德森是 1940 至 50 年代活跃的爵士歌手，这场演出属于美军慰问演出的体系。照片出自陆军摄影队，属于军营文化档案。
+
+看这张照片先看舞台：歌手的位置、俱乐部的陈设——一场 1950 年的军营演出，就是战后美军娱乐生活的切片；劳特顿堡后来成为西雅图的公园，俱乐部早已不在；情人节日期由档案清单注明，演出属于陆军慰问体系，军营俱乐部是驻军的客厅。

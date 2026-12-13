@@ -16,7 +16,7 @@ medium: 航天影像
 period: 2010s
 place: 太空
 china: false
-creator: NASA / JPL - Caltech / Malin Space Science Systems .
+creator: NASA
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 21century
 image_repo: 21century
 image_original_sha256: 667514466a3e605010d41e4ceecc25b4a2f0b878a2fe567e212128d3ba1b11ad
 image_processing: long-edge-1600-q82
+note: |-
+  一帧 2012 年 8 月的火星影像：好奇号火星车以桅杆相机（左）拍摄的火星表面，源站著录记为火星太阳日 3（2012 年 8 月 9 日世界时 5 时 40 分 29 秒），记录署名 NASA/JPL-加州理工/马尔文空间科学系统，公有领域。
+  
+  Sol 3 的环拍序列继续进行：几分钟一帧，角度渐转，直到覆盖完整地平线。这批影像后来被用于制作好奇号着陆点的 360 度全景图——今天回看，每一帧都是全景图的一块砖。火星摄影的工作方式与地球测绘同源：先拍「点」，再拼「面」，最后才有「地方」。
+  
+  看这帧影像先找远处地平线的坡度：好奇号停在一个缓坡上——着陆点的「地形」，就是从这类单帧里被读出来的。
 ---
 
 ![Photograph of Mars by NASA's Curiosity](https://21century.chenhua.net/photos/2010s/auto-627dec30-66751446.jpg)
 
-2012，太空。NASA / JPL - Caltech / Malin Space Science Systems .；来源：维基共享资源，馆藏编号 File:Photograph of Mars by NASA's Curiosity rover using Mastcam Left - 20120809-04.jpg。这是一张航天影像。
+一帧 2012 年 8 月的火星影像：好奇号火星车以桅杆相机（左）拍摄的火星表面，源站著录记为火星太阳日 3（2012 年 8 月 9 日世界时 5 时 40 分 29 秒），记录署名 NASA/JPL-加州理工/马尔文空间科学系统，公有领域。
+
+Sol 3 的环拍序列继续进行：几分钟一帧，角度渐转，直到覆盖完整地平线。这批影像后来被用于制作好奇号着陆点的 360 度全景图——今天回看，每一帧都是全景图的一块砖。火星摄影的工作方式与地球测绘同源：先拍「点」，再拼「面」，最后才有「地方」。
+
+看这帧影像先找远处地平线的坡度：好奇号停在一个缓坡上——着陆点的「地形」，就是从这类单帧里被读出来的。

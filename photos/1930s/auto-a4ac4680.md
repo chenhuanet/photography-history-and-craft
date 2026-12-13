@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1930s
 place: 跨地域
 china: false
-creator: Gordon Burt (photographer)
+creator: Gordon Burt (
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -72,8 +72,22 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: eb04a18dd5751b132d722f796f98a7f49ba748b89263c5ae28ac6da5387020b0
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1930 年的时尚摄影照片：无题时尚模特。摄影出自 Gordon Burt；影像出自新西兰蒂帕帕国家博物馆（Te Papa）收藏（编号 O027261 / 592853）。经维基共享资源开放，公有领域。
+  
+  画面以模特为主体：源站著录——女性在影室场景中摆姿，身体向后左侧倚，双臂抬起、手近肩部；背景左侧有一张矮凳，上置两个靠垫；中央与右侧有一盏台灯。这些著录细节复原了影室布景：靠垫、台灯与模特的姿态构成世纪三十年代初的时尚摄影版式。
+  
+  约 1930 年的时尚摄影以影室摆拍为主，道具（靠垫、台灯）与姿态设计是标准配置；蒂帕帕的收藏使这张照片成为新西兰时尚史与摄影史的档案，Gordon Burt 是当地摄影从业者。
+  
+  看这张照片先找道具与姿态的关系——靠垫、台灯如何服务时尚叙事；一张照片里的影室，是时尚摄影的布景学。
 ---
 
 ![O027261 Untitled fashion model Te Papa](https://20century.chenhua.net/photos/1930s/auto-a4ac4680-eb04a18d.jpg)
 
-1930，跨地域。Gordon Burt (photographer)；来源：维基共享资源，馆藏编号 File:O027261 Untitled fashion model Te Papa 592853 82902.jpg。这是一张摄影影像。
+一张约 1930 年的时尚摄影照片：无题时尚模特。摄影出自 Gordon Burt；影像出自新西兰蒂帕帕国家博物馆（Te Papa）收藏（编号 O027261 / 592853）。经维基共享资源开放，公有领域。
+
+画面以模特为主体：源站著录——女性在影室场景中摆姿，身体向后左侧倚，双臂抬起、手近肩部；背景左侧有一张矮凳，上置两个靠垫；中央与右侧有一盏台灯。这些著录细节复原了影室布景：靠垫、台灯与模特的姿态构成世纪三十年代初的时尚摄影版式。
+
+约 1930 年的时尚摄影以影室摆拍为主，道具（靠垫、台灯）与姿态设计是标准配置；蒂帕帕的收藏使这张照片成为新西兰时尚史与摄影史的档案，Gordon Burt 是当地摄影从业者。
+
+看这张照片先找道具与姿态的关系——靠垫、台灯如何服务时尚叙事；一张照片里的影室，是时尚摄影的布景学。

@@ -78,8 +78,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 5dae4bcd721fcbf1aadbb9f88ad1558467303324312147b22361d4fe542616e3
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1900 至 1920 年的黑白纪实照片：悉尼渡轮 KURRABA 号停靠在米尔斯角（Milsons Point）原渡轮火车码头，背景可见 KIANDRA 号，作者不详（源站未著录），公有领域。源站著录写明：Sydney Ferries Ltd 曾拥有超过 50 艘营运渡轮，它们常在白天停泊以进行维护与加油；记录者 Graeme Andrews 注明这是渡轮 KURRABA 在米尔斯角的照片。
+  
+  世纪之交的悉尼，渡轮是悉尼港日常交通的骨干：火车与渡轮的接驳构成城市通勤的早期形态；米尔斯角位于海港北岸，是渡轮航线的重要节点，渡轮火车码头则让列车乘客直接登船过港。渡轮公司的船队记录属于城市交通史的档案类型，船名与停泊状态是最小的交通史单位。照片经维基共享资源开放，公有领域。
+  
+  看这张照片先找两艘渡轮的并排：船队停泊维护的场面，就是一座城市交通系统的休息姿势。
 ---
 
 ![Sydney ferry KURRABA at former Milsons](https://20century.chenhua.net/photos/1900s/auto-6cf3eb70-5dae4bcd.jpg)
 
-1900，大洋洲。作者不详（源站未著录）；来源：维基共享资源，馆藏编号 File:Sydney ferry KURRABA at former Milsons Point ferry train terminal circa circa 1900 to 1920.jpg。这是一张摄影影像。
+一张约 1900 至 1920 年的黑白纪实照片：悉尼渡轮 KURRABA 号停靠在米尔斯角（Milsons Point）原渡轮火车码头，背景可见 KIANDRA 号，作者不详（源站未著录），公有领域。源站著录写明：Sydney Ferries Ltd 曾拥有超过 50 艘营运渡轮，它们常在白天停泊以进行维护与加油；记录者 Graeme Andrews 注明这是渡轮 KURRABA 在米尔斯角的照片。
+
+世纪之交的悉尼，渡轮是悉尼港日常交通的骨干：火车与渡轮的接驳构成城市通勤的早期形态；米尔斯角位于海港北岸，是渡轮航线的重要节点，渡轮火车码头则让列车乘客直接登船过港。渡轮公司的船队记录属于城市交通史的档案类型，船名与停泊状态是最小的交通史单位。照片经维基共享资源开放，公有领域。
+
+看这张照片先找两艘渡轮的并排：船队停泊维护的场面，就是一座城市交通系统的休息姿势。

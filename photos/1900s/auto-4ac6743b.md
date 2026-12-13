@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1900s
 place: 北美
 china: false
-creator: Book edited and compiled by Alfred D. Bowen. The photos are uncredited.
+creator: 作者不详（源站未著录）
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -75,8 +75,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 8049df3d7bb3f035510a40fbe8e4f70f636c8acee5353f3ba133639bbb2de31a
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1900 年的黑白纪实照片：《西雅图每日时报》（The Seattle Daily Times）营业部，作者不详，出自 1900 年纪念册《西雅图与东方》（Seattle and the Orient）。记录按 Alfred D. Bowen 编辑的版本著录，照片未署名，公有领域。
+  
+  源站著录交代：这张照片刊于该册关于《每日时报》的长篇章节——报纸本身正是这本纪念册的出版方；1900 年时报社位于西雅图第二大道与哥伦比亚街东南角的 Boston Block。时报即今《西雅图时报》（Seattle Times）的前身。世纪之交正是美国日报业扩张的年代，报纸既是新闻业也是商业体：营业部兼具编辑、广告与发行功能。这本纪念册是 1900 年西雅图工商界的自我展示，报社与造船厂、港口并列为城市实力的证据。照片经维基共享资源开放，公有领域。
+  
+  看这张照片先找招牌与橱窗：一家报纸的门面，就是它在城市商业街上的位置。
 ---
 
 ![Seattle Daily Times office - 1900](https://20century.chenhua.net/photos/1900s/auto-4ac6743b-8049df3d.jpg)
 
-1900，北美。Book edited and compiled by Alfred D. Bowen. The photos are uncredited.；来源：维基共享资源，馆藏编号 File:Seattle Daily Times office - 1900.jpg。这是一张摄影影像。
+一张 1900 年的黑白纪实照片：《西雅图每日时报》（The Seattle Daily Times）营业部，作者不详，出自 1900 年纪念册《西雅图与东方》（Seattle and the Orient）。记录按 Alfred D. Bowen 编辑的版本著录，照片未署名，公有领域。
+
+源站著录交代：这张照片刊于该册关于《每日时报》的长篇章节——报纸本身正是这本纪念册的出版方；1900 年时报社位于西雅图第二大道与哥伦比亚街东南角的 Boston Block。时报即今《西雅图时报》（Seattle Times）的前身。世纪之交正是美国日报业扩张的年代，报纸既是新闻业也是商业体：营业部兼具编辑、广告与发行功能。这本纪念册是 1900 年西雅图工商界的自我展示，报社与造船厂、港口并列为城市实力的证据。照片经维基共享资源开放，公有领域。
+
+看这张照片先找招牌与橱窗：一家报纸的门面，就是它在城市商业街上的位置。

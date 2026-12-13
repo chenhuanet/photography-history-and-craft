@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1880s
 place: 南亚
 china: false
-creator: Raja Deen Dayal (Indian, 1844–1905)
+creator: Raja Deen Dayal
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -67,8 +67,14 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 0ea8505fe0f00ebf4807866ae872567f504c733d68d06a23490e7de0356a759a
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1882 至 1887 年间的纪实照片：印度西姆拉（Shimla）的主教科顿学校（Bishop Cotton School）两个班级合影——正面为初级班，背面为高级班学生与教师。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.24），CC0 开放。
+  
+  西姆拉是英属印度夏季首都，主教科顿学校是当地知名的教会学校；把班级合影按正面、背面分别著录，说明这册页是一张正背两用的多帧拼页——同一张纸上拍多帧、再逐格标注，是 Deen Dayal 工作室面向游客与机构的常见做法，一册相册因此既是档案也是产品。看这张照片先找师生的队列：前排坐、后排站的排布，以及教师与学生服饰的差异，能读出殖民时代教会学校的秩序感；儿童与成人的身高差让队形天然分层，这是学校影像里最整齐的画面。同一张纸上两代人的队列对照，是那个年代学校影像最耐看的地方——整齐里藏着时间。
 ---
 
 ![Primary Class Bishop Cotton School, Shimla (recto); High Class Student](https://19century.chenhua.net/photos/1880s/cle-05ef7aa3-0ea8505f.jpg)
 
-c. 1882–87，南亚。Raja Deen Dayal (Indian, 1844–1905)；来源：克利夫兰艺术博物馆，馆藏编号 2023.121.24。这是一张摄影影像。
+一张约 1882 至 1887 年间的纪实照片：印度西姆拉（Shimla）的主教科顿学校（Bishop Cotton School）两个班级合影——正面为初级班，背面为高级班学生与教师。记录署名 Raja Deen Dayal（1844–1905），现藏克利夫兰艺术博物馆（编号 2023.121.24），CC0 开放。
+
+西姆拉是英属印度夏季首都，主教科顿学校是当地知名的教会学校；把班级合影按正面、背面分别著录，说明这册页是一张正背两用的多帧拼页——同一张纸上拍多帧、再逐格标注，是 Deen Dayal 工作室面向游客与机构的常见做法，一册相册因此既是档案也是产品。看这张照片先找师生的队列：前排坐、后排站的排布，以及教师与学生服饰的差异，能读出殖民时代教会学校的秩序感；儿童与成人的身高差让队形天然分层，这是学校影像里最整齐的画面。同一张纸上两代人的队列对照，是那个年代学校影像最耐看的地方——整齐里藏着时间。

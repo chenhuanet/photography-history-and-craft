@@ -60,8 +60,14 @@ audit:
   checks_applicable: 4
 image: https://upload.wikimedia.org/wikipedia/commons/7/7f/FMIB_42287_Photograph_of_adace_in_the_act_of_spawning_The_female_is_in_the_upright_position_The_male_has_either_not_completed_his_embrace.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7f/FMIB_42287_Photograph_of_adace_in_the_act_of_spawning_The_female_is_in_the_upright_position_The_male_has_either_not_completed_his_embrace.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 1910 年由雅各布·埃尔斯沃思·赖哈德在水下拍摄的鱼产卵记录照片：记录题为「产卵中的杜父鱼：雌鱼直立，雄鱼尚未完成抱对」，来源维基共享资源，公有领域。画面呈现水下鱼类的繁殖行为——赖哈德是密歇根大学的动物学家，长期在密歇根湖进行水下摄影实验：他设计了水下相机外壳与防水装置，把「水下观察」从猜测变成影像证据，这类科学影像是早期水下摄影的代表。在 1910 年，水下拍照需要解决的第一个问题是光线与折射——水对红光的吸收让水下影像偏蓝，摄影师要靠人工照明或浮标定位；第二个问题是运动——鱼群的瞬间动作需要高速快门。
+  
+  这张照片先看鱼的姿态：雌鱼直立、雄鱼环绕的抱对序列——行为记录的价值在于时序；再看水体通透度——能见度决定了这类照片的极限。
 ---
 
 ![水下拍摄产卵的杜父鱼](https://upload.wikimedia.org/wikipedia/commons/7/7f/FMIB_42287_Photograph_of_adace_in_the_act_of_spawning_The_female_is_in_the_upright_position_The_male_has_either_not_completed_his_embrace.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
-1910，北美。Jacob Ellsworth Reighard；来源：维基共享资源，馆藏编号 File:FMIB 42287 Photograph of adace in the act of spawning The female is in the upright position The male has either not completed his embrace.jpeg。1910 年 Jacob Reighard 在水下拍摄的鱼产卵记录——早期水下摄影装置拍成的科学影像之一。
+一张 1910 年由雅各布·埃尔斯沃思·赖哈德在水下拍摄的鱼产卵记录照片：记录题为「产卵中的杜父鱼：雌鱼直立，雄鱼尚未完成抱对」，来源维基共享资源，公有领域。画面呈现水下鱼类的繁殖行为——赖哈德是密歇根大学的动物学家，长期在密歇根湖进行水下摄影实验：他设计了水下相机外壳与防水装置，把「水下观察」从猜测变成影像证据，这类科学影像是早期水下摄影的代表。在 1910 年，水下拍照需要解决的第一个问题是光线与折射——水对红光的吸收让水下影像偏蓝，摄影师要靠人工照明或浮标定位；第二个问题是运动——鱼群的瞬间动作需要高速快门。
+
+这张照片先看鱼的姿态：雌鱼直立、雄鱼环绕的抱对序列——行为记录的价值在于时序；再看水体通透度——能见度决定了这类照片的极限。

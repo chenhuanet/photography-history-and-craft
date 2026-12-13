@@ -18,7 +18,7 @@ medium: 纪实照片
 period: 1940s
 place: 北美
 china: false
-creator: The Library of Congress
+creator: Library of Congress
 creator_status: named
 source: Wikimedia Commons
 source_short: 维基共享资源
@@ -80,8 +80,18 @@ image_century: 20century
 image_repo: 20century
 image_original_sha256: 5eb1c074c439b215b40bc17278b611e4d67492a2c4f92a4848b6093e76ef3cb5
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1948 年 7 月的纽约彩色纪实照片：雨夜中的西 52 街（West 52nd Street），霓虹灯光反射在湿漉漉的街面上。记录署名为国会图书馆藏，属威廉·P·戈特利布（William P. Gottlieb）爵士摄影集，底片为彩色、规格 3¼×4¼ 英寸，经维基共享资源开放，公有领域。
+  
+  1948 年的纽约 52 街是爵士乐与夜生活的集中地，霓虹招牌是这条街的夜间标识；戈特利布以爵士乐手肖像闻名，但这批底片里也有城市夜景——雨后的霓虹反射，是战后纽约夜晚最诗意的画面。彩色底片在 1940 年代尚属少见，这张街景因此兼具爵士时代与彩色摄影史的双重价值。
+  
+  看这张照片先看雨与光：霓虹在湿路面上的倒影、街面的色温——一张雨夜街景，就是 1948 年纽约夜晚的颜色——雨、霓虹与街面，一张照片装下整条 52 街的夜——彩色底片让夜晚有了温度——霓虹的彩色在雨里晕开。
 ---
 
 ![Neon lights reflect off rain-soaked st](https://20century.chenhua.net/photos/1940s/auto-c8ee83db-5eb1c074.jpg)
 
-1948，北美。The Library of Congress；来源：维基共享资源，馆藏编号 File:Neon lights reflect off rain-soaked street, (52nd Street, New York, N.Y., ca. July 1948) (LOC) (4977075418) (cropped).jpg。这是一张摄影影像。
+一张约 1948 年 7 月的纽约彩色纪实照片：雨夜中的西 52 街（West 52nd Street），霓虹灯光反射在湿漉漉的街面上。记录署名为国会图书馆藏，属威廉·P·戈特利布（William P. Gottlieb）爵士摄影集，底片为彩色、规格 3¼×4¼ 英寸，经维基共享资源开放，公有领域。
+
+1948 年的纽约 52 街是爵士乐与夜生活的集中地，霓虹招牌是这条街的夜间标识；戈特利布以爵士乐手肖像闻名，但这批底片里也有城市夜景——雨后的霓虹反射，是战后纽约夜晚最诗意的画面。彩色底片在 1940 年代尚属少见，这张街景因此兼具爵士时代与彩色摄影史的双重价值。
+
+看这张照片先看雨与光：霓虹在湿路面上的倒影、街面的色温——一张雨夜街景，就是 1948 年纽约夜晚的颜色——雨、霓虹与街面，一张照片装下整条 52 街的夜——彩色底片让夜晚有了温度——霓虹的彩色在雨里晕开。

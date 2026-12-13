@@ -75,8 +75,22 @@ image_original_sha256: 69cd34ec665c406adef3bc98e9c0691b73ab43d71aac784c0bd4e4b96
 image_processing: long-edge-1600-q82
 title_original: German Baghdad Railway, 190 . Tents of
 title_note: 按源站描述补全题名
+note: |-
+  一张 1900 至 1910 年间的纪实照片：德国巴格达铁路（German Baghdad Railway）沿线的阿拉伯帐篷。记录署名 Matson Collection（G. Eric 与 Edith Matson 摄影合集），来源维基共享资源，公有领域，藏于美国国会图书馆（编号 matpc.04679）。
+  
+  巴格达铁路是世纪之交德意志帝国的战略工程：从安纳托利亚经叙利亚延伸至波斯湾，计划连接柏林与巴格达；铁路勘测与建设队伍沿线活动，与当地部落社群发生接触。Matson 合集记录了中东的景观与人物，这张照片拍下了铁路工程语境中的阿拉伯帐篷。看这张照片先找帐篷的形制：黑色羊毛帐篷是阿拉伯游牧社群的标志性居所；再看帐篷与周边环境的组合——营地、牲畜与地形。
+  
+  1900 年前后的美索不达米亚正被欧洲列强的铁路与管线计划重塑；Matson 的照片经国会图书馆编目，公有领域开放。
+  
+  看这张照片先找帐篷与人的组合：游牧社群的居住形态；再想铁路语境——帐篷与「现代工程」的同框，是两种时间的相遇。
 ---
 
 ![German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679](https://20century.chenhua.net/photos/1900s/auto-fb0c143b-69cd34ec.jpg)
 
-1900，西亚·北非。Matson Collection；来源：维基共享资源，馆藏编号 File:German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679.jpg。这是一张摄影影像。
+一张 1900 至 1910 年间的纪实照片：德国巴格达铁路（German Baghdad Railway）沿线的阿拉伯帐篷。记录署名 Matson Collection（G. Eric 与 Edith Matson 摄影合集），来源维基共享资源，公有领域，藏于美国国会图书馆（编号 matpc.04679）。
+
+巴格达铁路是世纪之交德意志帝国的战略工程：从安纳托利亚经叙利亚延伸至波斯湾，计划连接柏林与巴格达；铁路勘测与建设队伍沿线活动，与当地部落社群发生接触。Matson 合集记录了中东的景观与人物，这张照片拍下了铁路工程语境中的阿拉伯帐篷。看这张照片先找帐篷的形制：黑色羊毛帐篷是阿拉伯游牧社群的标志性居所；再看帐篷与周边环境的组合——营地、牲畜与地形。
+
+1900 年前后的美索不达米亚正被欧洲列强的铁路与管线计划重塑；Matson 的照片经国会图书馆编目，公有领域开放。
+
+看这张照片先找帐篷与人的组合：游牧社群的居住形态；再想铁路语境——帐篷与「现代工程」的同框，是两种时间的相遇。

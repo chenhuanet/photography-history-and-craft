@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1840s
 place: 跨地域
 china: false
-creator: Louis-Adolphe Humbert de Molard (French, 1800–1874)
+creator: Louis-Adolphe Humbert de Molard
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: bfae552237732e682354003af5f82102fd040f3271ed61978a1f532fd4e9fb72
 image_processing: long-edge-1600-q82
+note: |-
+  一张约 1848 年的照片：源站题名「Portrait of a Young Boy」——一个男孩的肖像。记录署名 Louis-Adolphe Humbert de Molard（法国，1800–1874），他是法国早期摄影的先驱之一，早年以石印与绘画起家，后投身摄影，现藏克利夫兰艺术博物馆（编号 1998.9），CC0 开放。
+  
+  1848 年是法国二月革命与摄影术普及交汇的年份：银版肖像在巴黎已不是稀罕物，中产家庭开始为孩子留影。这张少年像属于当时肖像作品的一路：曝光数十秒，孩子必须在镜头前保持极端的静止，于是「不配合」被压制成一种超龄的安静。照片为纪实照片类别，1840 年代末法国肖像多为银版或蜡纸印相，源站未注明具体工艺。
+  
+  看这张照片先找男孩的神情：那个年代的儿童肖像普遍如此，镜头前的孩子都提前学会了大人物的沉稳——这份沉稳不是性格，是工艺要求的产物。
 ---
 
 ![Portrait of a Young Boy](https://19century.chenhua.net/photos/1840s/cle-b4dcac33-bfae5522.jpg)
 
-c. 1848，跨地域。Louis-Adolphe Humbert de Molard (French, 1800–1874)；来源：克利夫兰艺术博物馆，馆藏编号 1998.9。这是一张摄影影像。
+一张约 1848 年的照片：源站题名「Portrait of a Young Boy」——一个男孩的肖像。记录署名 Louis-Adolphe Humbert de Molard（法国，1800–1874），他是法国早期摄影的先驱之一，早年以石印与绘画起家，后投身摄影，现藏克利夫兰艺术博物馆（编号 1998.9），CC0 开放。
+
+1848 年是法国二月革命与摄影术普及交汇的年份：银版肖像在巴黎已不是稀罕物，中产家庭开始为孩子留影。这张少年像属于当时肖像作品的一路：曝光数十秒，孩子必须在镜头前保持极端的静止，于是「不配合」被压制成一种超龄的安静。照片为纪实照片类别，1840 年代末法国肖像多为银版或蜡纸印相，源站未注明具体工艺。
+
+看这张照片先找男孩的神情：那个年代的儿童肖像普遍如此，镜头前的孩子都提前学会了大人物的沉稳——这份沉稳不是性格，是工艺要求的产物。

@@ -16,7 +16,7 @@ medium: 纪实照片
 period: 1850s
 place: 跨地域
 china: false
-creator: Maxime Du Camp (French, 1822–1894)
+creator: Maxime Du Camp
 creator_status: named
 source: Cleveland Museum of Art
 source_short: 克利夫兰艺术博物馆
@@ -64,8 +64,18 @@ image_century: 19century
 image_repo: 19century
 image_original_sha256: 9c20214cb9f731639b5c34ac02be49f4630e7ba8c7ce8d01f500408c6f49bbcf
 image_processing: long-edge-1600-q82
+note: |-
+  一张 1850 年的照片：题名「阿布辛贝哈索尔岩凿神庙南半部」（Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel），画面主体是埃及阿布辛贝神庙雕刻立面的局部。记录署名马克西姆·迪康（Maxime Du Camp，1822–1894），法国作家，现藏克利夫兰艺术博物馆，编号 1989.53，CC0 开放。
+  
+  迪康是摄影史上绕不开的名字：1850 年他与画家弗拉芒尼赴埃及、努比亚旅行，用火棉胶湿版拍摄数百帧，编成《埃及、努比亚与巴勒斯坦》——公认最早的摄影图集之一，比本批多数藏品都早。阿布辛贝的哈索尔神庙在 19 世纪中叶仍半埋于沙中，岩凿立面的色彩依稀可辨；文人的镜头带着浪漫主义，但底片的诚实超过了修辞。这批影像也是研究神庙保存状态的早期基线。
+  
+  看这张照片先找砂岩的风化面：岩凿神庙的雕刻是「减法」艺术，减了千年——你能读出减痕，就读懂了时间。
 ---
 
 ![Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel](https://19century.chenhua.net/photos/1850s/cle-7cde50d0-9c20214c.jpg)
 
-1850，跨地域。Maxime Du Camp (French, 1822–1894)；来源：克利夫兰艺术博物馆，馆藏编号 1989.53。这是一张摄影影像。
+一张 1850 年的照片：题名「阿布辛贝哈索尔岩凿神庙南半部」（Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel），画面主体是埃及阿布辛贝神庙雕刻立面的局部。记录署名马克西姆·迪康（Maxime Du Camp，1822–1894），法国作家，现藏克利夫兰艺术博物馆，编号 1989.53，CC0 开放。
+
+迪康是摄影史上绕不开的名字：1850 年他与画家弗拉芒尼赴埃及、努比亚旅行，用火棉胶湿版拍摄数百帧，编成《埃及、努比亚与巴勒斯坦》——公认最早的摄影图集之一，比本批多数藏品都早。阿布辛贝的哈索尔神庙在 19 世纪中叶仍半埋于沙中，岩凿立面的色彩依稀可辨；文人的镜头带着浪漫主义，但底片的诚实超过了修辞。这批影像也是研究神庙保存状态的早期基线。
+
+看这张照片先找砂岩的风化面：岩凿神庙的雕刻是「减法」艺术，减了千年——你能读出减痕，就读懂了时间。

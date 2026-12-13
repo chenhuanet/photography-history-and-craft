@@ -59,12 +59,23 @@ audit:
   checks_applicable: 4
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Sony_Cyber-shot_DSC-S650_face_2010-09-13.jpg/1920px-Sony_Cyber-shot_DSC-S650_face_2010-09-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/64/Sony_Cyber-shot_DSC-S650_face_2010-09-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+note: |-
+  一张 2010 年 9 月 13 日拍摄的相机照片：索尼 Cyber-shot DSC-S650 正面，来自新西兰达尼丁的 Alistair Paterson 摄，CC BY-SA 2.0 授权；源站题名即「Sony Cyber-shot DSC-S650 face」。
+  
+  原注把它读成元数据的可视化入口：相机屏幕上的拍摄参数就是元数据的可视化入口——EXIF 记录快门、光圈、ISO 与时间。元数据住在文件头里：拍摄参数、时间、地点、版权信息；没有元数据，照片的时间地点全靠猜。屏幕是读取它的第一现场，文件重命名、EXIF 清洗都会让它丢失。
+  
+  这台消费级卡片机的屏幕，正是普通人接触 EXIF 的第一现场。
+  
+  看这张正面照先找屏幕上的参数显示，再想文件头：拍摄参数、时间、版权——元数据是照片的身份档案，丢了它照片就成了无名氏。
 ---
 
 
 ![索尼 Cyber-shot DSC-S650](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Sony_Cyber-shot_DSC-S650_face_2010-09-13.jpg/1920px-Sony_Cyber-shot_DSC-S650_face_2010-09-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
+一张 2010 年 9 月 13 日拍摄的相机照片：索尼 Cyber-shot DSC-S650 正面，来自新西兰达尼丁的 Alistair Paterson 摄，CC BY-SA 2.0 授权；源站题名即「Sony Cyber-shot DSC-S650 face」。
 
-2010，东亚。Alistair Paterson from Dunedin, New Zealand；来源：维基共享资源，馆藏编号 File:Sony Cyber-shot DSC-S650 face 2010-09-13.jpg。索尼 Cyber-shot DSC-S650 正面：相机屏幕上的拍摄参数就是元数据的可视化入口，EXIF 记录快门、光圈、ISO 与时间。
+原注把它读成元数据的可视化入口：相机屏幕上的拍摄参数就是元数据的可视化入口——EXIF 记录快门、光圈、ISO 与时间。元数据住在文件头里：拍摄参数、时间、地点、版权信息；没有元数据，照片的时间地点全靠猜。屏幕是读取它的第一现场，文件重命名、EXIF 清洗都会让它丢失。
 
-元数据住在文件头里：拍摄参数、时间、地点、版权信息。没有元数据，照片的时间地点全靠猜——屏幕是读取它的第一现场，文件重命名、EXIF 清洗都会让它丢失。看照片先查文件头：拍摄参数、时间、版权——元数据是照片的身份档案，丢了它照片就成了无名氏。
+这台消费级卡片机的屏幕，正是普通人接触 EXIF 的第一现场。
+
+看这张正面照先找屏幕上的参数显示，再想文件头：拍摄参数、时间、版权——元数据是照片的身份档案，丢了它照片就成了无名氏。
