@@ -62,10 +62,9 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Circumpolar_star
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0a/Circumpolar_stars_in_star_trails_over_antennas_in_Tuntorp%2C_Brastad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2024 年 9 月 6 日夜间拍摄的照片：瑞典 Tuntorp 天线上空的拱极星轨，W.carter 摄，CC BY-SA 4.0 授权；源站题名即「瑞典 Tuntorp 天线上空的拱极星轨」。
-  
   原注的读法是「地球自转肉眼可见」：恒星绕北极旋转的弧线，长时间序列记录让地球自转肉眼可见。延时摄影把长时间压缩成短视频，星轨堆栈（starstax）是它的极端形态——多张夜空叠加成星轨图，时间本身成了快门；延时的核心是间隔一致与序列完整，断一帧就是一道闪。
-  
   看这张星轨先找圆心：所有弧线绕着天极转，拱极星不离地平线——天线做前景参照，地球的自转签名就写在弧线的圆心里；Tuntorp 的天线做前景，把「地面」与「天旋」钉在同一帧里——延时序列的完整性，决定弧线是否连续。
+  弧线绕天极旋转，拱极星不离地平线——天线做前景参照，地面与天旋钉在同一帧里，地球自转的签名写在圆心。
 ---
 
 

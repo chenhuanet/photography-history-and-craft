@@ -72,10 +72,9 @@ title_note: 按 Cleveland 对象页补全
 topic_note: 人工按题名/画面复核校正
 note: |-
   一张 1863–70 年间的照片：《希里湖：喜马拉雅山地疗养地，泰姬湖与集会厅景观》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.14），CC0 开放。源站未附著录描述，画面以题名为准。
-  
   希里湖（Hyree Lake）是喜马拉雅山地英属疗养地之一，「泰姬湖」（Taj Lake）为其水面称谓；「集会厅」（Assembly Rooms）是山地城镇的社交建筑——舞会、会议与避暑社交在此举行。博恩的山景影集记录了英国殖民社会在印度的「第二故乡」：湖水、林线与集会建筑共同构成夏都生活图。
-  
   看这张照片先找水面与建筑的关系：集会厅的体量被湖岸线托出，风景照片在此兼任社会史——谁在何处避暑社交，本身就是殖民地等级空间的呈现。
+  补充：画面为希里湖泰姬湖与集会厅，湖泊与建筑构成主体；观看时先找湖泊的走向，再看集会厅的位置。
 ---
 
 ![Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse](https://19century.chenhua.net/photos/1860s/cle-2e4f1ddc-5492b0ce.jpg)

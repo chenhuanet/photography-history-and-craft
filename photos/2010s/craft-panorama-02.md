@@ -62,10 +62,9 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Dyrh%C3%B3laey%2
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f1/Dyrh%C3%B3laey%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-17%2C_DD_149-151_PAN.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2014 年 8 月 17 日傍晚拍摄的全景照片：冰岛 Dyrhólaey 海蚀拱门的接片全景，Diego Delso 摄，CC BY-SA 4.0 授权；源站编号含「PAN」——即全景接片。
-  
   原注的读法是「接片的难点」：多帧合成加透视校正，海岸线的弧度一览无余。全景接片用多帧拼出宽幅画面，难点在重叠区对齐与透视一致——节点 rotation 没调好，接出来就是断裂的地平线。冰岛南海岸的 Dyrhólaey 以海蚀拱门闻名，超宽视角正是它的正确打开方式：海岸线的弧度只有横幅才展得开，单帧无论如何也装不下。
-  
   看这张全景先查地平线：拱门与海岸线是否连贯——接缝藏在重叠区里，接片的质量就在这一条线上；再看透视是否一致，透视对了，弧度才圆。
+  海蚀拱门在横幅里占据画面一侧，海岸线以完整弧度延伸——单帧装不下的场面在接片里摊开，拱门与海岸的连贯性正是检验接缝质量的标尺。
 ---
 
 

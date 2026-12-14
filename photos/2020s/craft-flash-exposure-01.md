@@ -61,9 +61,8 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Germany_Squad_34
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/c2/Germany_Squad_343rd_MPAD_practices_Flash_Photography_%288053054%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2023 年 9 月 26 日拍摄的照片：德国陆军预备役摄影兵练习外场闪光，SpC. William Kuang 摄，公有领域；源站题名即「德国 343rd MPAD 小组练习闪光摄影」。
-  
   原注的读法是「闪光曝光靠测量不靠估计」：灯头、引闪与被摄体的相对位置决定闪光曝光的成败，快门只控制环境光。闪光曝光不靠估计靠测量：入射式闪光测光表读的是被摄体接收到的闪光量，与距离和附件无关。外场训练与影室布光的核心都是同一件事——让光量可控、可复现。
-  
+  外场训练与影室布光的核心都是同一件事——让光量可控、可复现；灯头、引闪与被摄体的相对位置决定闪光曝光的成败，快门只控制环境光。
   看这张训练照先找位置关系：灯头、被摄体、相机三者的相对位置——闪光曝光的成败，就写在位置与测量的配合里。
 ---
 

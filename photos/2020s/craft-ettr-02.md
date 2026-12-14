@@ -61,9 +61,8 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Gossen_Sixtar-75
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d3/Gossen_Sixtar-7592.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2020 年 1 月 23 日拍摄的测光表照片：高森（Gossen）Sixtar 测光表，Raimond Spekking 摄，CC BY-SA 4.0 授权；源站编号含「Sixtar-7592」。
-  
   原注的读法是「ETTR 的读数工具」：入射式读数不反光测光，暗场景与逆光下比反射式更稳，是 ETTR 判断曝光量的常用工具。向右曝光（ETTR，Expose To The Right）：在不过曝的前提下尽量让直方图靠右，最大化信噪比。入射式测光表读的是照向被摄体的光，不是反射回来的光——暗场景与逆光下，它比反射式更稳。
-  
+  入射罩把照向被摄体的光收进来，表针给出的读数就是向右曝光时「还能推多亮」的依据——入射式读数不反光测光，暗场景与逆光下比反射式更稳。
   看这块表先找入射罩：白色球罩就是入射式读数的传感器——它读的是落在被摄体上的光，ETTR 的曝光判断就从这里开始：入射罩把照向被摄体的光收进来，表针给出的读数，就是向右曝光时「还能推多亮」的依据。
 ---
 

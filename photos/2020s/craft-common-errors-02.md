@@ -61,9 +61,8 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Person_holds_a_m
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8b/Person_holds_a_modern_camera_while_preparing_to_capture_moments_in_a_cozy_indoor_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2023 年 4 月 22 日下午拍摄的照片：举起相机准备拍摄前的检查姿态，Shixart1985 摄，CC BY 2.0 授权；源站题名即「在舒适室内准备捕捉瞬间的人拿着现代相机」。
-  
   原注的读法是「按下快门前的逐项过」：取景、对焦点与曝光参数在按下快门前逐项过一遍，能挡住大多数低级失误。拍摄前检查相机是最被低估的习惯：电量、存储卡、日期、白平衡、模式转盘——每项一秒钟，省下的是整趟白拍；常见错误不是技术难度高，而是根本没检查。
-  
+  举起相机准备拍摄的姿态，就是「检查」的身体语言——取景、对焦、曝光参数在按下快门前逐项过一遍，能挡住大多数低级失误。
   看这张照片先找握持的姿态：相机举到眼前、手指在快门上——按下快门前的那一秒检查，就是这张照片记录的全部内容。
 ---
 

@@ -61,9 +61,8 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flash_shutter_dr
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/79/Flash_shutter_dragging_with_a_tortoiseshell_cat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2026 年 8 月 27 日下午拍摄的照片：闪灯加慢门拖影的玳瑁猫，Yoshyoshyoshyosh 摄，CC0 授权；源站题名即「闪灯慢门拖影与一只玳瑁猫」。
-  
   原注的读法是「补光与拖影的同框示范」：主体被闪光凝固、环境被慢门记录——闪灯加慢门拖影，主体被闪光凝固、环境被慢门拉成光带。前帘同步与后帘同步决定拖影在主体前还是后；内置闪光触发是闪光系统的最小单元。玳瑁猫是这种技法的常见测试对象：它的好动让凝固与拖影的对比格外明显。
-  
+  玳瑁猫是这种技法的常见测试对象：它的好动让凝固与拖影的对比格外明显——主体被闪光凝固、环境被慢门拉成光带，两种曝光叠在同一帧里。
   看这张照片先找「凝固」与「拖影」的分界：猫的边缘清晰（闪光凝固），背景有光带（慢门记录）——两种曝光叠在同一帧里。
 ---
 

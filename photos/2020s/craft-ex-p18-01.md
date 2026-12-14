@@ -62,9 +62,8 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/D%C3%BClmen%2C_K
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5f/D%C3%BClmen%2C_Kirchspiel%2C_Felder_und_Wiesen_--_2021_--_7415_%28bw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2021 年 4 月 16 日下午拍摄的照片：杜尔门田野的黑白版，Dietmar Rabich 摄，CC BY-SA 4.0 授权；源站题名即「杜尔门、Kirchspiel，田野与草地 2024（黑白）」。
-  
   原注的读法是「暗房的局部权力」：天空压暗、前景提亮，影调的轻重全靠手——加减光练习的风景卷。局部加减光练习：放大时局部遮挡或额外曝光，压暗天空或提亮主体；减光与加光是暗房的局部权力。田野的黑白版里，天空压暗让云层的层次更突出，前景提亮让田野的纹理更清楚——同一张底片，两种权力分配。
-  
+  田野的黑白版里，天空压暗让云层的层次更突出，前景提亮让田野的纹理更清楚——同一张底片，两种权力分配，这就是加减光的暗房手艺。
   看这张黑白先找「手」的痕迹：天空与田野的明暗分配是否自然——加减光做得好，看不出加过减过，只看到更对的层次。
 ---
 

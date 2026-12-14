@@ -62,12 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2013-08-14_23-15
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/21/2013-08-14_23-15-05-startrails-malsaucy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2013 年 8 月 14 日深夜 23 时 15 分拍摄的星轨照片：法国马尔索的星轨长曝，Thomas Bresson 摄，CC BY 3.0 授权；源站编号即「startrails-malsaucy」。
-  
   原注的读法是「三件套缺一不可」：三脚架加长时间曝光加低感光度，暗光拍摄的三件套缺一不可。星轨是暗光拍摄的极端形态——长时曝光把星星的运行轨迹画成圆弧；圆心位置决定曝光时长与跟踪方式，星轨是地球的自转签名。
-  
   深夜的马尔索湖地区远离城市光污染，正是拍星轨的场地条件。
-  
   看这张星轨先找弧线的圆心：所有弧线绕着天极转，圆心越高、弧线越完整——曝光时长决定弧线长度，这是星轨照片的读数方式。
+  弧线从画面一角扫向另一角，圆心落在构图的空白处——长曝之下星点连成连续轨迹，星轨的完整程度与曝光时长直接相关。
 ---
 
 

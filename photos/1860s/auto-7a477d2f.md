@@ -78,10 +78,9 @@ image_original_sha256: c06c4fcd06f87814d677d3f6113d73c03e2eb846113a3afb860439e0d
 image_processing: long-edge-1600-q82
 note: |-
   一帧 1860 年代苏伊士地峡 album 照片：《苏伊士地峡相册》第 35 幅（共 48 幅）。记录署名库维耶（Cuvier），1860 年代驻埃及摄影师，为法国承包商 A. 库弗雷（Entreprise Couvreux，维涅）拍摄；经维基共享资源开放，公有领域，法国国家图书馆藏（编号 btv1b84514946）。
-  
   源站法文主题词标得很明确：运河的构想与施工、工地、土方机械与机车，涉及苏伊士运河、塞得港与伊斯梅利亚——1859 至 1869 年开凿的这条地峡运河是当时最大的工程新闻，法国承包商与随行摄影师以相册形式记录其全过程。本帧属工程记录：画面应为工地、机械或运输场景之一，而非风景。
-  
   看这帧图先找机械与土方的规模：在没有起重机的年代，把地峡挖通靠的是铁锹队与少量蒸汽机械，照片是这一工程史的最初影像存档。
+  补充：画面为苏伊士地峡相册第 35 幅，地峡工程与沙漠构成主体；观看时先找工程的走向，再看地貌的分布。
 ---
 
 ![Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à El-Guisr (Egypte) - btv1b84514946 (35 of 48)](https://19century.chenhua.net/photos/1860s/auto-7a477d2f-c06c4fcd.jpg)

@@ -61,10 +61,9 @@ image: https://upload.wikimedia.org/wikipedia/commons/1/14/Book_still_photograph
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/14/Book_still_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2023 年 12 月 17 日拍摄的照片：一桌摊开的摄影书，Praveenapraviii 摄，CC0 授权；源站题名即「静物·摄影书」。
-  
   原注的读法是「授权与版税写在书页之间」：摄影授权与版税写在合同与书页之间——署名、用途、期限、地域，四个维度决定一张照片能怎么用。签字前的最后一页，是报价与授权落在纸面才作数；没有授权条款的作品，流通全靠信任。
-  
   看授权先问四个问题：署名给谁、用在哪、用多久、在哪些地区——四个答案决定一张照片的商业生命，书页间的授权知识就是这门生意的基础；摄影书是授权条款最集中的载体——署名、用途、期限、地域，每一条都写在合同里，也写在这类书页之间。
+  摊开的书页与封面在画面里占据主体——书籍作为授权条款最集中的载体，静物化的拍摄方式恰好呼应了源站题名「静物·摄影书」。
 ---
 
 

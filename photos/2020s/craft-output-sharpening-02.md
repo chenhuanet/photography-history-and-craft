@@ -61,10 +61,9 @@ image: https://upload.wikimedia.org/wikipedia/commons/7/79/Macro_photograph_of_a
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/79/Macro_photograph_of_an_ant_foraging_on_a_flower_bud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2025 年 12 月 8 日拍摄的微距照片：印度花苞上觅食的蚂蚁，AswinMaheswaran 摄，CC BY-SA 4.0 授权；源站题名即「在花苞上觅食的蚂蚁微距」。
-  
   原注的读法是「按尺寸校锐」：触角与复眼纤毫毕现——放大的细节同时放大锐化不足与过锐，输出前必须按尺寸校锐。输出锐化是最后一步：屏幕锐度不等于打印锐度，喷墨会吃掉一点边缘；微距的锐度以复眼为极限考题，靠的是光学分辨率与锐化的平衡，锐化过度就是白边。
-  
   看这张蚂蚁先找触角与复眼：纤毫毕现的细节同时放大锐化不足与过锐——按输出尺寸校锐，是微距输出的最后一课：花苞的柔与蚂蚁的刚在同一帧里，锐化要对两者分别负责——按输出尺寸校锐，就是这门功课的全部内容。
+  蚂蚁的触角与复眼在画面里占据视觉中心，花苞的柔和曲面构成背景——一刚一柔的同框让「按尺寸校锐」的功课有了具体对象。
 ---
 
 

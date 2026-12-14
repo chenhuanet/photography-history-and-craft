@@ -61,9 +61,8 @@ image: https://upload.wikimedia.org/wikipedia/commons/1/14/Leica_M6_%22Classic%2
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/14/Leica_M6_%22Classic%22_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2020 年 12 月 27 日拍摄的旁轴相机照片：徕卡 M6 Classic 黑色版，Drican26 摄，CC BY-SA 4.0 授权；源站题名即「徕卡 M6 Classic 黑」。
-  
   原注的读法是「旁轴的取景逻辑」：旁轴取景不反光照镜，黄场对焦与单反无反的视野逻辑完全不同。单反、无反、旁轴、中画幅的形态差异先于参数：反光镜箱决定取景方式，法兰距决定镜头设计自由度，幅面决定画质与体积的取舍。M6 是 1984 年问世的经典机械旁轴，黄场对焦框的视野与镜头实际视野存在视差，这是旁轴独有的取景方式。
-  
+  M6 的机械快门与黄场对焦在数码时代已不常见，但它代表的旁轴取景逻辑——取景与成像光路分离、视野存在视差——仍是理解相机形态差异的经典案例。
   看这台 M6 先找取景窗与黄场框：旁轴取景没有反光镜箱，取景与成像光路分离——形态的差异，就写在取景窗的位置上。
 ---
 

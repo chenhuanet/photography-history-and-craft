@@ -61,10 +61,9 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Owl_Photographer
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8a/Owl_Photographer_Volha_Nikon_D850_Nikkor_200-400_%C5%81azienki_Kr%C3%B3lewskie_Warsaw_May_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2026 年 5 月 19 日傍晚拍摄的照片：华沙皇家浴场公园拍鸮的摄影师与 200-400 长焦，Siarhei V 摄，CC BY-SA 4.0 授权；源站题名完整著录了器材（尼康 D850 与尼科尔 200-400）与地点。
-  
   原注的读法是「生态摄影的焦距焦虑」：距离越远，焦段越长——200-400 的超远摄变焦，正是为「拍不到」的距离而生的。每支镜头是一种看世界的方式：长焦压缩空间、广角夸张透视、标准镜头接近肉眼；选型先想清楚要什么空间感，再谈焦段与光圈。
-  
   看这张照片先找长焦的存在：200-400 的镜身长度与距离感——生态摄影的焦距焦虑，就是「距离越远、焦段越长」的循环；拍鸮者守着公园里的鸮类，距离不可缩短，焦段就只能加长——生态摄影的器材选择，几乎全被这个循环决定。
+  画面里摄影师倚着粗大的长焦蹲守，镜身长度几乎与人等高——200-400 的存在感被直接拍进画面，器材的分量与拍摄的距离感同时可见。
 ---
 
 

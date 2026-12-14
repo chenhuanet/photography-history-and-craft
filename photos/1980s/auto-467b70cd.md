@@ -75,10 +75,9 @@ image_original_sha256: 1cddb6c4e9c5e1df50f469dcbf56967f701265b25eb2dc35dc13b170c
 image_processing: long-edge-1600-q82
 note: |-
   一帧 1981 年 4 月 14 日的航天影像：「哥伦比亚号」在 STS-1 任务末端降落，源站著录写明它在加州爱德华兹空军基地着陆，此前 54 小时内绕地球 36 圈，记录署名 John W. Young 的照片档案，NASA，公有领域。
-  
   STS-1 是航天飞机计划的第一次轨道飞行：没有部署卫星、没有科学实验，任务本身就是一次证明——可重复使用的载具能否安全往返。36 圈的绕行是对整个计划的检验，落地则是对「第一次」的回答。这帧影像属于那次降落的记录链：从发射到着陆，每一段都有档案。
-  
   看这帧影像先找机身周围的拖车与人员：航天飞机降落的不是终点，是一条被仔细归档的流程。
+  补充：画面中航天飞机位于跑道，周围拖车与人员环绕，机身色深、背景开阔；帧出自 John W. Young 照片档案，NASA，摄于 1981 年 4 月 14 日，记录的是 STS-1 降落当日。
 ---
 
 ![Space Shuttle Columbia lands at the en](https://20century.chenhua.net/photos/1980s/auto-467b70cd-1cddb6c4.jpg)

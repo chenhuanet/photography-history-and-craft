@@ -62,9 +62,8 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Wu_Kai_Sha_Seren
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/46/Wu_Kai_Sha_Serenity_%286-sec_ND400_LE%29_-_SML.20130416.6D.00721.SQ_%288653839299%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2013 年 4 月 16 日拍摄的长曝光照片：ND400 减 13 档镜下的六秒长曝，来自香港的 See-ming Lee 摄，CC BY 2.0 授权；源站编号里的「6-sec ND400」即记录了这次曝光的滤镜与时长。
-  
   原注的定位是「白昼长曝的门票」：白昼海面拉成雾状——ND 减光镜让长时间曝光成为可能，六秒 ND400 把水面拉成雾，白天也能慢门。ND400 约减 13 档曝光，正午的海面也能曝出丝滑的雾面。原注还顺带提到偏振镜的用法：压反光、提饱和度，旋转前框找到最强效果——但会损失一到两档光，且天空与水面效果不均。
-  
+  ND400 约减 13 档曝光，正午的海面也能曝出丝滑的雾面——没有 ND 镜，同样的白昼只能曝成一团白；ND 减光镜让白昼长曝成为可能。
   看这张照片先找水面的雾化程度：波纹被六秒曝光抹平成雾面——没有 ND 镜，同样的白昼只能曝成一团白。
 ---
 

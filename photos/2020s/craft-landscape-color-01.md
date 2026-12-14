@@ -62,10 +62,9 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Karst_mountains_
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/cd/Karst_mountains_colorful_clouds_and_mist_at_sunrise_from_the_top_of_Mount_Nam_Xay_Vang_Vieng_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2020 年 6 月 22 日清晨 5 时 57 分拍摄的照片：老挝万荣楠辛旺山顶的喀斯特山日出，Basile Morin 摄，CC BY-SA 4.0 授权；源站题名完整著录了地点与主题。
-  
   原注的读法是「色彩是等出来的」：晨雾、彩云与山体层次，风景色彩最丰沛的时刻往往只有日出后半小时。风光色彩的关键在光线时段：日出日落的低色温把天空染暖，喀斯特地貌的雾气温和了岩壁硬度——色彩不是后期调出来的，是等出来的：等光、等雾、等云。
-  
   看这张日出先找色彩时段：彩云与晨雾的层次是否丰沛——风景色彩最丰沛的时刻往往只有日出后半小时，这张照片正是等来的。
+  画面里，楠辛旺山下的喀斯特群峰浮在晨雾之上，云层被日出染成橙红与青紫两层——雾气温和了岩壁的硬度，色彩层次在时段里自行展开，无须后期制造。
 ---
 
 

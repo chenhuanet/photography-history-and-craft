@@ -62,12 +62,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Beneath_the_Milk
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/fe/Beneath_the_Milky_Way.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2016 年 3 月 28 日清晨拍摄的银河照片：ESO 天文台摄影，记录署名 ESO／Luis Calçada／Herbert Zodet，CC BY 4.0 授权；源站题名即「银河之下」。
-  
   原注的读法是「暗空保护下的长曝光」：银河从地平线升起，长曝光把星点与气辉一并记录。ESO 天文台位于智利北部干旱高原，光污染极低，是南半球观星与天文的圣地——这张照片的价值，正是「暗空资源」的实物示范：光污染是夜空摄影最大的敌人，暗空是资源。
-  
   高感光度加大光圈加星空跟踪，是这类照片的标准参数组合。
-  
   看这张银河先找地平线上的银心：暗空之下星点密度肉眼可见——天文台的暗空，就是摄影师与天文学家的共同资源。
+  地平线附近的银心明亮，星点密度自下而上递减——ESO 所在的干旱高原让这条银河带呈现出教科书级的形态，暗空资源的实物示范。
 ---
 
 

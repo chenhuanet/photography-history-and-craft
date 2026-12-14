@@ -61,9 +61,8 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Tranquil_White_B
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/43/Tranquil_White_Blossoms_in_Soft_Focus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2025 年 12 月 1 日上午拍摄的柔焦花卉照片：柔焦里的白色花簇，Derk29 摄，CC BY-SA 4.0 授权；源站题名即「柔焦中的白色花朵」。
-  
   原注的读法是「虚化是选择不是失败」：同一支镜头收小光圈，这些花会全部站直。大光圈浅景深让主体锐利、焦平面之外全部溶解；柔焦是选择不是失败——这张全柔焦的白色花簇，正是「选择虚化」的极端样本：没有清晰主体，整帧都是氛围。景深控制练习的另一面就在这里：什么时候收小光圈，什么时候放开。
-  
+  这张全柔焦的白色花簇，正是「选择虚化」的极端样本：没有清晰主体，整帧都是氛围——景深控制练习的另一面就在这里：什么时候收小光圈，什么时候放开。
   看这张照片先找「虚化」的意图：整帧没有一处锐利——这是故意的选择，不是失手；同一支镜头收小光圈，花会全部站直。
 ---
 

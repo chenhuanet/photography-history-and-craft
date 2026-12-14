@@ -61,12 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/8/83/SEKONIC_TWINMATE_L208
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/83/SEKONIC_TWINMATE_L208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2017 年 4 月 24 日拍摄的测光表照片：世光（Sekonic）Twinmate L-208 指针式测光表，记录署名 Gisling，CC BY-SA 4.0 授权；源站题名即「SEKONIC TWINMATE L208」。
-  
   原注的读法是「表盘上的模式一目了然」：双指针分别指示光圈与快门组合，测光模式的差异在表盘上一目了然。测光模式里评价测光看全局、中央重点看中心、点测看小块；指针式表盘把光圈与快门两组数值直接画在刻度盘上，读数与模式的关系看得见、摸得着。模式选错，读数再准也白搭。
-  
   指针式测光表没有屏幕，一切读数都靠表盘——这也是它直观的原因。
-  
   看这块表盘先找双指针：一根指光圈、一根指快门，两根针落在哪组刻度上，就是当前模式的读数——读对模式才读得对数。
+  表盘正面朝向镜头，双指针与刻度环的细节清晰可辨——指针式测光表把读数方式全部画在盘面上，直观性正是它的设计语言。
 ---
 
 

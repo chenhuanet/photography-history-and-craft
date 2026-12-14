@@ -62,10 +62,9 @@ image: https://upload.wikimedia.org/wikipedia/commons/9/9f/Hong_Kong_Peak_Tilt_S
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/9f/Hong_Kong_Peak_Tilt_Shift_Lens_shifted.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2012 年 12 月 26 日拍摄于香港的风景照片：与上一条同一场景做 upward shift 后的版本，Christian Schröder 摄，CC BY 3.0 授权；源站题名即「移轴镜头 shift 后的维多利亚峰」。
-  
   原注的读法是「对照即原理」：同一场景做 upward shift 后，垂直线保持平行——对比两张即可理解 shift 校正透视的原理。普通镜头仰拍必收敛，移轴镜头靠镜片相对感光面的平移，把透视的「歪」还原成「直」；shift 管透视、tilt 管焦平面，是移轴镜头的两大分工。这一对记录正是移轴教材的标准配图：两张同日同景、只差一个 shift 操作，透视的因果被压缩进两帧画面里。
-  
   看这两张先并排比对竖线：未 shift 的一张竖线向顶部收敛，shift 后的一张竖线保持平行——原理不用文字讲，对比就是讲解。
+  shift 之后峰景垂直线保持平行——与未矫正版对照，透视校正的因果被压缩进两帧画面，原理不用文字讲，对比就是讲解。
 ---
 
 

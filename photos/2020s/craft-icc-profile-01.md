@@ -61,10 +61,9 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/35mm_IT8_Calibra
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/57/35mm_IT8_Calibration_Target_LaserSoft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2026 年 7 月 3 日上午拍摄的照片：35 毫米 IT8 校准目标片，记录署名 DYVER，CC BY-SA 4.0 授权；源站题名即「35mm IT8 校准目标片 LaserSoft」。
-  
   原注的读法是「链路验证的第一件工具」：为色彩校准而生的标准色块——链路验证的第一件工具，一张胶片就是一次体检。色彩管理链路里，相机、显示器、打印机各有色彩特性文件（ICC），链路验证靠标准色块；IT8 校准目标片与喷墨介质色标组，是让「所见即所得」成为可能的基础设施——没有校准，色彩只是运气。
-  
   看这张目标片先找色块阵列：每一格都是已标定的色值——扫描它、比对实测值，就是链路的一次体检；色块对了，剖面才可信。
+  目标片上的色块按网格排列，从暖到冷、从深到浅铺开——每一格都是实验室标定过的色值，胶片形态的校准目标也因此便于随身携带与批量比对。
 ---
 
 

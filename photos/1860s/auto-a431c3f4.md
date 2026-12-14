@@ -78,10 +78,9 @@ image_original_sha256: d1a449b503abd1cb3531d67bee13f7dedfc31334a8320470e0bccba71
 image_processing: long-edge-1600-q82
 note: |-
   一帧 1860 年代苏伊士地峡 album 照片：《苏伊士地峡相册》第 43 幅（共 48 幅）。记录署名库维耶（Cuvier），1860 年代驻埃及摄影师，为法国承包商 A. 库弗雷（Entreprise Couvreux，维涅）拍摄；经维基共享资源开放，公有领域，法国国家图书馆藏（编号 btv1b84514946）。
-  
   相册编号 43 已近尾声——源站法文主题词显示相册覆盖运河施工各工序与塞得港、伊斯梅利亚等聚落，后段多为竣工阶段的场景。1869 年运河通航在即，工程影像从「挖土」转向「成形」：码头、船闸与城镇面貌逐步取代单纯的工地。
-  
   看这帧图先找工程成形的迹象：渠道、岸壁或建筑——与相册前段的机械特写对读，可以看出同一工程在影像里的生命周期。
+  补充：画面为苏伊士地峡相册第 43 幅，地峡工程与沙漠构成主体；观看时先找工程的走向，再看地貌的分布。
 ---
 
 ![Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à El-Guisr (Egypte) - btv1b84514946 (43 of 48)](https://19century.chenhua.net/photos/1860s/auto-a431c3f4-d1a449b5.jpg)

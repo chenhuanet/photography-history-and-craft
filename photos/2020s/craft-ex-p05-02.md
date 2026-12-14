@@ -61,9 +61,8 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/D%C3%BClmen%2C_K
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/54/D%C3%BClmen%2C_Kirchspiel%2C_Sondermunitionslager_D%C3%BClmen-Visbeck%2C_Light_painting_--_2024_--_5913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2024 年 10 月 14 日傍晚拍摄的照片：杜尔门旧弹药库的光绘作业，Dietmar Rabich 摄，CC BY-SA 4.0 授权；源站题名即「杜尔门、Kirchspiel、特殊弹药库 Dülmen-Visbeck，光绘 2024」。
-  
   原注的读法是「光源就是画笔」：长时间曝光就是画布——光绘是夜景长曝的实验形态。光源就是画笔，长时间曝光就是画布；旧弹药库的光绘把建筑与光轨叠在一起，与银河摄影的高感光度、大光圈、星空跟踪三件套同属夜景长曝的练习谱系——一个用星光，一个用人工光。
-  
+  旧弹药库的砖墙做底，光轨叠上去，就是一张夜景长曝的实验答卷——光源就是画笔，长时间曝光就是画布，曝光时长决定这笔有多长。
   看这张光绘先找光轨的走向：光源移动的轨迹就是画笔的路径——建筑是画布，光是笔，曝光时长决定这笔有多长；旧弹药库的砖墙做底，光轨叠上去，就是一张夜景长曝的实验答卷。
 ---
 

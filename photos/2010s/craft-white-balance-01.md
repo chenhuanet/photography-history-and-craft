@@ -61,12 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/X-rite_ColorChec
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/69/X-rite_ColorChecker_Passport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2014 年 10 月 26 日早晨拍摄的色卡照片：X-Rite ColorChecker Passport 实拍，MrDerrik 摄，CC BY-SA 4.0 授权；源站题名即「X-Rite ColorChecker Passport」。
-  
   原注的读法是「白平衡的物理锚点」：灰阶与标准色块是白平衡的物理基准——对着它定义「白」，其他颜色才不会偏。白平衡是色彩还原的基准：没有基准的白平衡只是「看起来不蓝」，有了基准才能量化偏色并修正；色卡是白平衡的物理锚点，拍一张、软件取样，白平衡就从感觉变成数据。色卡上的每一格都是实验室标定过的色值，对着它校准，等于给屏幕和文件之间立了一把尺子。
-  
   ColorChecker Passport 的便携尺寸，正是为「随手拍一张基准」设计的。
-  
   看这张色卡先找灰阶与标准色块：对着它定义的「白」，就是整组照片的色彩原点——锚点定了，其他颜色才有坐标。
+  色卡的便携形态与色块阵列被直接记录——灰阶与标准色块作为白平衡物理锚点的角色，在这张器材照里有了实物对应。
 ---
 
 

@@ -61,10 +61,9 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/SanDisk_CompactF
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/eb/SanDisk_CompactFlash_card_8MB_for_Nikon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2021 年 11 月 16 日下午拍摄的存储卡照片：SanDisk 8MB CompactFlash 卡（尼康用），Threecharlie 摄，CC BY-SA 4.0 授权；源站题名即「尼康用 SanDisk 8MB CF 卡」。
-  
   原注的读法是「容量史即像素史」：从 8MB 到 2TB，存储卡的容量史就是像素史的注脚；这张 8MB 的 CF 卡是尼康时代的存储卡——今天的相机早已换成 CFexpress 与 SD，但「带多少卡出门」的焦虑从未变过。存储卡是消耗件也是瓶颈：速度决定连拍与视频上限，容量决定带多少帧出门；从 8MB CF 卡到 CFexpress，卡口规格更替期适配器是过渡的桥——但别把适配器当常态，它多一个故障点。
-  
   看这张卡先认容量与规格：8MB 的 CF 卡装不下现在一张照片——存储卡是消耗件也是瓶颈，容量史就是像素史的注脚；这张 8MB 的 CF 卡是尼康时代的存储卡——今天的相机早已换成 CFexpress 与 SD，但「带多少卡出门」的焦虑从未变过。
+  卡身正面朝向镜头，品牌标识与容量标注清晰可辨——8MB 这个数字被直接拍进画面，容量史的对照感因此更加直观。
 ---
 
 

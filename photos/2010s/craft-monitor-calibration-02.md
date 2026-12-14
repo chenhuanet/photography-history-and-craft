@@ -61,12 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/c/cb/Monitor_Calibration_2
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/cb/Monitor_Calibration_2010-by-RaBoe-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2010 年 10 月 31 日拍摄的显示器校准现场照片，Ra Boe 摄（署名自维基共享资源），CC BY-SA 3.0 de 授权；源站编号含「Monitor Calibration 2010-by-RaBoe-20」。
-  
   原注的读法是「色彩管理链条的起点」：显示器校准现场实拍——校色仪吸附在屏幕上运行校准软件，这是色彩管理链条的起点。校准不是玄学，是测量：校色仪读屏幕发出的色块，软件生成修正剖面，显示器从此按剖面工作。链条的第一环校不准，后面的打印、输出全部跟着偏。
-  
   这台校色现场与 ColorHug2 的记录同属「显示器校准」主题，一为现场、一为器材。
-  
   看这张现场照先找校色仪吸附的位置与屏幕上的校准软件界面——链条起点的工作状态，就是一切色彩工作的第一道质检。
+  现场照里校色仪与屏幕、软件界面同框——校准工作的完整状态被记录，链条起点的工作方式看得见的。
 ---
 
 ![显示器校准现场](https://upload.wikimedia.org/wikipedia/commons/c/cb/Monitor_Calibration_2010-by-RaBoe-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

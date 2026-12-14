@@ -61,12 +61,10 @@ image: https://upload.wikimedia.org/wikipedia/commons/f/f5/Photo_studio_flash.jp
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f5/Photo_studio_flash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2019 年 4 月 16 日拍摄的器材照片：方形柔光箱（squarebox）与影室灯头，Dmitry Makeev 摄，CC BY-SA 4.0 授权；源站题名即「影室闪光」。
-  
   原注的读法是「方形出光面的特征」：方形柔光箱与影室灯头——方形出光面比圆形更易在眼中形成方形眼神光。柔光箱把闪光的硬光变成大面积柔光：光源面积越大，阴影越软；圆形眼神光圆、方形眼神光方——光的面貌写在被摄者的眼睛里。
-  
   与同日的圆形柔光箱记录对照，正是「形状决定眼神」的教具：两只箱子原理相同，差别只在出光面的几何。
-  
   看这只方形柔光箱先找四个角：方形出光面的边缘更明确，眼神光也随之呈方形——形状就是光的签名。
+  方形箱体的四个棱角与灯头的组合形态清晰可辨——与同日圆形柔光箱的对照关系在画面之外成立，形状决定眼神的教具就此配对。
 ---
 
 

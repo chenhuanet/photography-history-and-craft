@@ -61,10 +61,9 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Tripod_with_Came
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/15/Tripod_with_Camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2018 年 4 月 25 日（依 EXIF 数据著录）拍摄的器材照片：相机架在三脚架上，Bert_Niehaus 摄，CC BY-SA 3.0 授权；源站题名即「三脚架与相机」。
-  
   原注的读法是「支撑系统的地基」：相机架在三脚架上——长曝光与延时的地基，云台阻尼与中轴锁定决定构图的精度。三脚架是长曝光与延时的地基：云台阻尼决定微调精度，中轴锁定决定稳定性；携带相机与三脚架的摄影师，背的是整套支撑系统——支撑不稳，曝光再长也白搭。三脚架与云台合起来才是完整的支撑系统：任何一环松了，画面都会替你记账。
-  
   看这张照片先查锁定：云台阻尼、中轴锁定、脚管角度——支撑不稳，长曝光就是模糊曝光，三脚架的每个锁扣都是画面的保险。
+  相机与三脚架的组合形态被直接记录——支撑系统的地基属性在这张器材照里一目了然，锁定结构的细节可见。
 ---
 
 

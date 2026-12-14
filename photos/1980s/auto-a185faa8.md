@@ -90,10 +90,9 @@ image_original_sha256: 16ad3feb62c21ba02f6d6b31fdfe454ed39b6e425eb454bfd904f95bd
 image_processing: long-edge-1600-q82
 note: |-
   一帧 1988 年 9 月的影像：哈勃空间望远镜由「发现号」在 STS-31 任务中部署入轨后的艺术家概念图，源站著录写明画面含跟踪与数据中继卫星（TDRS）与地面站，编号 S88-47723，记录署名 NASA，公有领域。哈勃是「大型天文台」计划的第一台在役望远镜。
-  
   概念图与照片的分工在此很清楚：望远镜入轨后的真实影像由相机拍摄，而概念图用于公众传播——把「望远镜在大气层之上工作」这件事画出来。哈勃后来因主镜像差经历著名修复，而部署它的第一帧「官方想象」，早在 1988 年就画好了。
-  
   看这帧概念图先找地球大气层的分界：望远镜与地面之间隔着的那层「抖动」，正是哈勃存在的理由。
+  补充：画面中望远镜位于地球上空，大气层分界以色带表现；帧编号 S88-47723，出自 NASA 档案影像。
 ---
 
 ![Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment](https://20century.chenhua.net/photos/1980s/auto-a185faa8-16ad3feb.jpg)

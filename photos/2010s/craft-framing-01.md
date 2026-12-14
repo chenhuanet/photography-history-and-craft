@@ -61,11 +61,9 @@ image: https://upload.wikimedia.org/wikipedia/commons/e/e6/Frame_styles_at_Alacr
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e6/Frame_styles_at_Alacrity_Frame_%2834945184885%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2017 年 5 月 28 日拍摄于美国纽约州特洛伊的画框工坊照片，Henry Bellagnome 摄，CC BY-SA 2.0 授权；源站题名即「Alacrity Frame 的框样」，原注称奥尔巴尼的画框工坊。
-  
   原注把它读成装裱的陈列逻辑：各种样式、颜色与形状的框样摆满工作台——选框像选纸，先看清所有选项再定。画框是作品的最后一层包装：卡纸窗口压住画边，纸面与作品之间留呼吸的空间；不同材质与颜色的框条对应不同作品气质。装裱不是附属品，是作品与观众之间的第一层对话。
-  
   框样墙的存在意义，就是把「选框」从凭感觉变成有选项。
-  
+  框样墙的存在意义，就是把「选框」从凭感觉变成有选项——不同材质与颜色的框条对应不同作品气质；装裱不是附属品，是作品与观众之间的第一层对话。
   看这面墙先按材质与颜色分区：木质、金属、亮色、哑光各占一片——再看每根框条的断面形状，同一张作品换个框就是换种气质。
 ---
 

@@ -61,11 +61,9 @@ image: https://upload.wikimedia.org/wikipedia/commons/4/43/55mm_Tiffen_Polarizin
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/43/55mm_Tiffen_Polarizing_filter_%286979503930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2012 年 4 月 29 日拍摄的器材照片：Tiffen 55mm 圆偏振镜，来自美国 Olympia 的 teresatrimm 摄，CC BY-SA 2.0 授权；源站题名直接著录了口径与品牌。
-  
   原注把它读成滤镜的标准用法示范：压反光、提饱和度、穿透大气，转一圈看变化是它的标准用法。偏振镜是少数「效果必须亲手转一遍才知道」的滤镜：旋转前框改变偏振方向，反光被压下去、天空变蓝、饱和度上升——但会损失一到两档光，且天空与水面效果不均。
-  
   55mm 是老镜头的常见口径，这类老偏振镜今天仍有人在用。
-  
+  旋转前框改变偏振方向，反光被压下去、天空变蓝、饱和度上升——偏振镜是少数「效果必须亲手转一遍才知道」的滤镜，转与不转之间隔着整个饱和度。
   看这张器材照先注意口径与品牌标识，再想使用场景：同一块偏振镜，转与不转之间隔着整个饱和度——转一圈看变化，就是偏振镜的全部用法。
 ---
 

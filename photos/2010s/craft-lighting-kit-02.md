@@ -61,12 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Studio_Lighting_
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/33/Studio_Lighting_Equipment_WMDE_IMG_3227_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2012 年 5 月 12 日拍摄的影室灯光设备照片，Christoph Braun 摄，CC0 授权；源站题名含「WMDE」（西德意志展览公司展会的场馆缩写）——这是展会上拍摄的器材实拍。
-  
   原注的读法是「器材纪律」：灯架、引闪与附件各就各位，器材的完整性决定布光的自由度。影室灯光的设备清单并不复杂——灯架、引闪、柔光箱、反光罩各就各位，但器材的完好与归位是布光效率的前提：灯架不锁紧、引闪不配对，再好的光位也摆不出来。
-  
   展会上的设备陈列，恰恰是检验一套灯光「齐不齐」的最直接场景。
-  
   看这张设备照先查完好的归位：灯架锁紧、引闪配对、附件齐全——布光效率藏在器材纪律里。
+  灯架与附件在画面里成排陈列，场馆空间把它们的高矮与疏密直接呈现出来——展会场景让「齐不齐」成为一眼可见的检验。
 ---
 
 

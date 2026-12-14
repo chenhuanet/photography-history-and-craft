@@ -61,11 +61,9 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/2015_04_08_009_A
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/c0/2015_04_08_009_Analogfilme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2015 年 4 月 8 日早晨拍摄的胶片照片，Friedrich Haag 摄，CC BY-SA 4.0 授权；源站题名用德语写着「Analogfilme」——胶片。
-  
   原注把它读成扫描前的分类现场：平铺的各类胶片，135、120 与即时成像并存——扫描前要先分清幅面与类型，决定扫描精度与流程。135 胶卷是常见的 36×24 毫米幅面，120 胶卷幅面更大，即时成像相纸又是另一种介质；幅面越大、颗粒越细，扫描分辨率要求越高。
-  
   扫描是胶片数字化的关口：尘点划痕在放大后无所遁形，清洁与修复由此开始——扫描不只是转换格式，也是对胶片状态的第一次体检。
-  
+  135 胶卷是常见的 36×24 毫米幅面，120 胶卷幅面更大，即时成像相纸又是另一种介质——扫描前要先分清幅面与类型，分错类参数就全错。
   看这张照片先数幅面：哪几条是 135、哪几条是 120、哪几张是即时成像——分错类，扫描参数就全错。
 ---
 

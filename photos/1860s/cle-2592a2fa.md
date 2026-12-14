@@ -66,10 +66,9 @@ image_original_sha256: 1663ded2e34f40efd89f17745accd88fbda8447656e8f7738f38708b6
 image_processing: long-edge-1600-q82
 note: |-
   一张 1864 年的照片：《约塞米蒂：教堂岩与倒影》（Cathedral Rocks and Reflections, Yosemite）。记录署名美国摄影师查尔斯·利兰德·威德（Charles Leander Weed，1824–1903），藏克利夫兰艺术博物馆（编号 1995.78），CC0 开放。源站未附著录描述，画面以题名为准。
-  
   1860 年代是约塞米蒂影像史的起点期：威德是首个进入约塞米蒂拍摄的摄影师之一（1864 年），与基尔布赖德、沃特金斯同代；教堂岩（Cathedral Rocks）是优胜美地谷底的花岗岩巨砾群，倒影画面利用水面复制岩体。这批影像随东部出版物流传，为约塞米蒂的保护运动提供了视觉证据。
-  
   看这张照片先找水面线与岩体的对称：倒影让「拍摄」变成「复制」，画面宁静得近乎制图——1864 年的约塞米蒂照片，既是风景也是地质档案。
+  补充：画面为约塞米蒂教堂岩与倒影，岩壁与水面构成主体；观看时先找岩壁的形态，再看倒影的完整性。
 ---
 
 ![Cathedral Rocks and Reflections, Yosemite](https://19century.chenhua.net/photos/1860s/cle-2592a2fa-1663ded2.jpg)

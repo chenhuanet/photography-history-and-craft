@@ -61,9 +61,8 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Sony_Alpha_7R_IV
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a7/Sony_Alpha_7R_IV_elevated_front_view_of_camera_body_with_exposed_sensor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2021 年 2 月 19 日拍摄的机身照片：索尼 A7R IV 机身正面、传感器外露——高像素全幅无反，Franz van Duns 摄，CC BY-SA 4.0 授权；源站题名即「A7R IV 抬高俯视角度的机身正面，传感器外露」。
-  
   原注的读法是「备份机身的逻辑」：换机备份时传感器清洁与卡口保护是重点。备份机身不是买更贵的，是买一模一样的：同卡口、同按键布局、同菜单逻辑，故障时换上不用重新学。体育与新闻机之所以常备双机，就是因为它把「换机成本」压到最低——操作肌肉记忆比参数更重要。传感器外露的画面，正是清洁保养的对象。
-  
+  备份机身的「备份」不在参数更高，而在完全一致——同卡口、同按键布局、同菜单逻辑，故障时换上不用重新学；体育记者常备双机就是这个道理。
   看这张机身先找传感器：裸露的感光面就是清洁与卡口保护的对象——备份的逻辑不在贵贱，在「换上去不用重新学」。
 ---
 

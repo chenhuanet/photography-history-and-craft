@@ -61,10 +61,9 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/X-Rite_ColorChec
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/19/X-Rite_ColorChecker_Passport_%28detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2013 年 2 月 21 日傍晚拍摄的色卡细部照片：X-Rite ColorChecker 试拍细部，来自德国的 Wolfgang Lonien 摄，CC BY-SA 2.0 授权；源站题名即「X-Rite ColorChecker Passport（细部）」。
-  
   原注的读法是「校色的可信度」：24 个色块的还原质量决定校色的可信度——色块拍糊、曝光失准，取出来的数值就是错的，校色从第一步就输了。sRGB 是屏幕色彩的最大公约数：绝大多数显示器与浏览器以 sRGB 为基准；Adobe RGB 色域更宽但兼容性差，没有广色域输出链路，sRGB 是最安全的工作空间。色卡先拍得准，后面的剖面与校色才有依据。
-  
   看这张细部先找色块边缘：24 个色块是否边缘清晰、颜色均匀——细部质量决定校色可信度，色卡拍糊了，剖面就是错的。
+  色块的边缘与表面质感被放大呈现——细部质量的可读性正是这张记录的价值，色块拍得清不清，一眼就能判断。
 ---
 
 

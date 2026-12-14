@@ -62,9 +62,8 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Norderney%2C_Pro
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/72/Norderney%2C_Promenade%2C_Wegbeleuchtung_--_2025_--_9013_%28bw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2025 年 8 月 24 日傍晚拍摄的照片：诺德奈海滨步道的黑白夜景，Dietmar Rabich 摄，CC BY-SA 4.0 授权；源站题名即「诺德奈、Promenade，步道照明 2025（黑白）」。
-  
   原注的读法是「加减光练习的夜景卷」：灯带与暗部的层次全靠印相时的手。局部加减光练习：放大时局部遮挡或额外曝光，压暗天空或提亮主体——减光与加光是暗房的局部权力；这张夜景里，灯带提亮、暗部压深，黑白把层次让给影调，正是加减光权力的夜景示范。
-  
+  灯带提亮、暗部压深，黑白把层次让给影调——加减光的权力在这张夜景里用得最明显；灯带与暗部的分界是否自然，是成败关键。
   看这张夜景先找灯带与暗部的分界：灯的层次是否完整、暗部是否死黑——黑白夜景的成败，全在灰阶的分层上；灯带提亮、暗部压深，加减光的权力在这张夜景里用得最明显。
 ---
 

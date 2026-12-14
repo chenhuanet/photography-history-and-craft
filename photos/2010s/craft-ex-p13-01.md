@@ -61,11 +61,9 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Wasp_eye.jpg/192
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4a/Wasp_eye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2015 年 5 月 15 日拍摄的黄蜂复眼微距照片，Nunzio Santisi 摄，CC BY-SA 4.0 授权。
-  
   原注说得好：小格里藏着整个成像系统，微距的锐度以复眼为极限考题。复眼由上千只独立小眼组成，每一只都有自己的透镜与感光结构——黄蜂看世界靠的是这种马赛克式阵列，对运动敏感、分辨率有限。倒接环加变焦是高倍放大的入门方案：让镜头反接当显微镜用，成本远低于专用微距镜头。
-  
   微距拍摄把肉眼忽略的秩序放大给你看：复眼的小格是一层结构，鳞片的细瓦是另一层结构——这张照片考的是同一种能力。
-  
+  倒接环加变焦是高倍放大的入门方案：让镜头反接当显微镜用，成本远低于专用微距镜头——黄蜂看世界靠的是马赛克式阵列。
   看这张照片先找焦平面上的结构：复眼的小格是否每一只都清晰——微距的锐度考题不是拍得到，是拍得清结构。
 ---
 

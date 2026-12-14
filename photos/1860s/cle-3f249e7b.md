@@ -69,10 +69,9 @@ image_original_sha256: ba7a29643df65ea0a119b1e82d5ec9b1fcb5878736086a5159476e8a9
 image_processing: long-edge-1600-q82
 note: |-
   一张 1863–70 年间的照片：《德里：库特卜高塔旁的大拱门与铁柱，旧德里废址》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.32），CC0 开放。源站未附著录描述，画面以题名为准。
-  
   库特卜高塔旁的「大拱门」属旧德里（Qila Rai Pithora）遗址群的凯旋门式构造，「铁柱」（Lava iron pillar）以抗锈闻名，柱体铸造工艺至今是材料史课题；博恩把这组遗迹同框拍摄，等于把德里的多层历史压缩进一个画面：苏丹国拱门、铁柱与高塔同属「废城」叙事的不同年代。
-  
   看这张照片先找拱门、铁柱与高塔的三点关系：三个时代的地标被一个镜头收编，影像成为德里层积史的目录页——读旧德里照片，先认建筑再断代。
+  补充：画面为库特卜高塔旁大拱门与铁柱，高塔与遗迹构成主体；观看时先找高塔的体量，再看铁柱的形态。
 ---
 
 ![Delhi. Great Arch and Iron Pillar Near the Kootub Minar, Ruin of Old D](https://19century.chenhua.net/photos/1860s/cle-3f249e7b-ba7a2964.jpg)

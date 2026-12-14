@@ -62,9 +62,8 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Balancing_Stones
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5a/Balancing_Stones_by_the_Stormy_Shore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2025 年 6 月 6 日上午拍摄的照片（依 EXIF 数据著录）：风暴岸边的人手叠石，Derk29 摄，CC BY-SA 4.0 授权；源站题名即「风暴岸边平衡的石头」。
-  
   原注的读法是「三层纵深」：低机位、近前景、远海天——三层纵深在一块石头里排好。风光前景练习的要点就在这里：近处岩群是入口，远处山脊是目的；前景决定画面的纵深，没有前景的风光只有一半。叠石是前景中的主角，风暴的岸边是环境，海天是远景——三层都在框里，纵深才立得住。
-  
+  叠石是前景中的主角，风暴的岸边是环境，海天是远景——三层都在框里，纵深才立得住；前景决定画面的纵深，没有前景的风光只有一半。
   看这张照片先数纵深：近景叠石、中景岸线、远景海天，三层都在框里——前景塌了，纵深就没了；低机位是排好这三层的前提。
 ---
 

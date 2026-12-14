@@ -66,10 +66,9 @@ image_original_sha256: 99f17ebbf969ba081f4b0a034e254e2064c75eff76e5854427d9169af
 image_processing: long-edge-1600-q82
 note: |-
   一张 1863–70 年间的照片：《德里：皇帝宫殿，私厅（Dewani）内部》。记录署名塞缪尔·博恩（Samuel Bourne，1834–1912），藏克利夫兰艺术博物馆（编号 2024.5.28），CC0 开放。源站未附著录描述，画面以题名为准。
-  
   德里红堡的皇帝宫殿在 1857 年兵变后被英军占据与改造， palace 内部成为「征服的展览空间」；「Dewani」即帝王的公共接见厅（Diwan-i-Khas/Aam 一类），私厅题名说明取景进入宫殿深处。博恩的内景影像让莫卧儿宫廷空间第一次被摄影记录——空间本身即权力的陈列。
-  
   看这张照片先读厅内的柱列与光从何处进入：宫殿内景照片的核心是「光与纵深」——博恩以窗洞光强调轴线，观看位置即仪式位置，这是宫廷影像的隐形语法。
+  补充：画面为德里皇帝宫殿私厅内部，厅堂与装饰构成主体；观看时先找厅堂的结构，再看装饰的分布。
 ---
 
 ![Delhi. The Emperor's Palace. Interior of Dewani in Private Hall](https://19century.chenhua.net/photos/1860s/cle-4704e9ef-99f17ebb.jpg)

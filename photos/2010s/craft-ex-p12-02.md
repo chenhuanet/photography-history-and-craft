@@ -61,11 +61,9 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Still_life_-_var
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b7/Still_life_-_various_objects_on_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2015 年 3 月 8 日拍摄的桌面静物照片：各种物件摆在桌上，来自温哥华的 Ruth Hartnup 摄，CC BY 2.0 授权。
-  
   原注把这张照片读成布光练习：桌面上的杂物静物——一件主件、几件配角、一块板，是单灯布光的最低成本配置。静物摄影的最小布光就是单灯侧上、反光板补暗；水晶碗的透明与反光、桌面杂物的主次关系，都是布光要回答的问题——主件最亮、陪衬次之、留白透气，三档亮度排好，画面才有秩序。
-  
   静物是练习布光的理想题材：物件不会动、可以反复摆位，每一次调整都能立刻在取景器里看到结果。
-  
+  静物是练习布光的理想题材：物件不会动、可以反复摆位，每一次调整都能立刻在取景器里看到结果——主件最亮、陪衬次之、留白透气。
   看这张静物先分主次：找出最亮的那一件，再看它的亮度是否明显高于陪衬——三档亮度排布就是这类照片的骨架。
 ---
 

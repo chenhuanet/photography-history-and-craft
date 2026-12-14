@@ -61,10 +61,9 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Location_Scoutin
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f4/Location_Scouting_%28crater-052025-loiacono-2854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2025 年 11 月 6 日上传的照片：CRATER 团队在哥斯达黎加徒步勘察火山口场地，NASA／Milan Loiacono 摄，公有领域；源站题名即「场地勘察（crater-052025-loiacono-2854）」。
-  
   原注的读法是「前期准备的科研版」：为大气研究选定观测点——实地踩点就是拍摄前期准备的科研版。前期准备把拍什么提前画出来：分镜草图是画面的预演，勘察队是现场的预演；CRATER 团队徒步勘察火山口，为的是行星模拟场的拍摄计划——好照片在按下快门之前就已经决定了一半。
-  
   看分镜先排优先级：哪格必拍、哪格可弃——清单不是限制，是把创意提前排好序，现场才有余地给意外；勘察队走的就是这条预演之路。
+  勘察队行进在火山口的岩壳地带，地形起伏与植被分布入镜——实地踩点的现场感被直接记录，前期准备的科研版有了画面对应。
 ---
 
 

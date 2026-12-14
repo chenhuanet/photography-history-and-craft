@@ -61,10 +61,9 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/LSST_2016_Camera
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a9/LSST_2016_Camera_Workshop_Group_Photo_%28rubin-camera-team-2016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2016 年上传的合影照片（记录日期著录为 2018 年 5 月 8 日）：LSST 巡天相机工作组——记录署名 NOIRLab／薇拉·鲁宾天文台／NSF／AURA，CC BY 4.0 授权。
-  
   原注的读法是「团队工程」：人类大型数码相机的维护是团队工程，保养与校准写在流程里。LSST 巡天相机是有史以来最大的数码相机之一，它的建造、保养与校准不是一个人的事，而是一整个工作组的流程纪律。相机是机械设备：快门组与反光板箱是消耗件，定期保养把故障挡在拍摄之前——技师的工作台是摄影行业的另一半，让每一台在役设备多活几年。
-  
   看这张合影先认「相机」：画面里那台巨大的数码相机就是巡天相机本体——再想它背后的保养流程：消耗件更换、校准记录，都是这台「人类最大相机」的日常。
+  合影里团队成员围在巡天相机周边，这台巨型设备的体积与人形成直接对照——人类大型数码相机的工程尺度，在合影里一目了然。
 ---
 
 

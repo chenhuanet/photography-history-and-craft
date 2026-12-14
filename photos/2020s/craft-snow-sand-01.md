@@ -62,10 +62,9 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Winter_in_Tatry_
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4e/Winter_in_Tatry_Mountains_-_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2026 年 1 月 15 日上午拍摄的照片：波兰塔特拉山冬景，Radek Kucharski 摄，CC BY 4.0 授权；源站题名即「波兰塔特拉山的冬天」。
-  
   原注的读法是「雪地曝光的补偿」：大面积反光把测光表骗向「中灰」，雪地拍摄必须加曝光补偿。大面积反光会把测光表骗向「中灰」：雪地与沙滩的反射率远高于中灰，机身测光会欠曝；雪地拍摄必须加曝光补偿（+1 到 +2 档），或者用入射式测光——白色不等于错误曝光。
-  
   看这张冬景先想测光的陷阱：雪地把反射率推向「中灰」，机身会欠曝——白色不等于错误曝光，加补偿是雪地的必修课；塔特拉山的冬景把雪地反射的极端案例摆进画面——大面积白色面前，机身测光的「中灰」假设必然失灵，补偿是唯一的修正。
+  山体覆雪、天空清朗，雪面反射的亮度占据画面主体——大面积白色面前，测光表的「中灰」假设面临的考验被直接摆进画面。
 ---
 
 

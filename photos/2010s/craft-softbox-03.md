@@ -61,12 +61,10 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/PhotoSEL_LS21E52
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f9/PhotoSEL_LS21E52_Softbox_Studio_Lighting_Kit.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2013 年 9 月 13 日拍摄的器材照片：一套完整的柔光箱灯光设备（PhotoSEL LS21E52 灯光套组），Katie Chan 摄，CC BY-SA 3.0 授权。
-  
   原注的读法是「便携布光」：含灯架、柔光箱与灯头，适合外拍人像的便携布光。柔光箱把闪光的硬光变成大面积柔光：光源面积越大，阴影越软；圆形出光面在眼中形成圆形眼神光，方形出光面形成方形眼神光——柔光箱是影室人像最常用的修饰方式。
-  
   整套设备摆开的样子，就是一套灯光系统的完整清单：从灯头到出光面，每一件都参与决定光的软硬与方向。
-  
   看这套设备先数件数：灯架、灯头、柔光箱、引闪各一件——外拍布光的便携性，就藏在件数与收纳体积里。
+  灯架、灯头与柔光箱成套摆开，件数与收纳形态清晰可辨——便携布光的完整清单被直接记录，外拍配置的物质基础一目了然。
 ---
 
 

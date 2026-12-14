@@ -61,9 +61,8 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/The_built_in_fla
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/3d/The_built_in_flash_of_a_SLR_camera%2C_Pentax_MZ-30%2C_firing_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: |-
   一张 2023 年 1 月 15 日傍晚拍摄的照片：宾得 MZ-30 的内置闪光灯正在触发，W.carter 摄，CC BY-SA 4.0 授权；源站题名即「单反相机的内置闪光、宾得 MZ-30，触发中」。
-  
   原注的读法是「闪光系统的最小单元」：机顶弹起的瞬间——补光从机顶第一灯开始学起。闪灯加慢门拖影的练习里，内置闪光触发是闪光系统的最小单元：前帘同步与后帘同步决定拖影在主体前还是后，机顶灯虽小，补光逻辑与影室灯同源。
-  
+  机顶灯虽小，补光逻辑与影室灯同源——弹起、触发、回电，整套动作与影室灯同源，只是把整个闪光系统压缩进了机顶。
   看这张照片先找触发瞬间：闪光灯弹起、正在发光的那一帧——补光的第一课，就从这只机顶灯开始：弹起、触发、回电，整套动作与影室灯同源——只是把整个闪光系统压缩进了机顶。
 ---
 
