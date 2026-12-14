@@ -113,6 +113,26 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+**小传**
+肖瓦萨涅是 19 世纪法国的业余摄影师，生平资料很少，生卒年与职业都没有可靠记载。作品以盐纸与蛋白照片为主，拍林间小路、河边岩石和带人物的风景，画面安静，尺度不大。因为存世量少，他常被写进早期风景摄影的边角，而不是主线。
+
+**背景与影响**
+他的位置提醒我们：摄影史不只有名家。19 世纪的业余摄影师不必赶订单，可以反复试同一角度，很多观看方式正是他们试出来的；他们的照片尺寸接近一本书，适合拿在手里看，而不是挂在墙上。这类作者没有流派标签，也没有市场推手，是「无名摄影」的主要成分。
+
+**代表作品**
+《林间小路》（约 1860–80 年代）：低地平线、树与岩石占满画面。
+《溪边人物》（约 1860–80 年代）：背对镜头坐在溪边的人，「无事发生」的状态。
+《河边岩石》（约 1860–80 年代）：构图简单到近乎图式。
+
+**说明**
+看他的照片，注意三点：地平线放得低，画面被树石填满；人物很小，像不小心走进来的；曝光慢，决定也慢，没有戏剧性。这种「慢」正是业余身份的产物，也是他照片里那种不赶时间的安静的来源。
+
+**来源**
+法国国家图书馆与地方博物馆的藏品著录。
+19 世纪法国业余摄影研究文献。
+同时代摄影期刊与相册的比对材料。
+
+
 ## English
 
 Chauvassaignes was a nineteenth-century French amateur photographer about whom little is known; his surviving work is mainly salt and albumen prints. He photographed forest paths, river rocks and landscapes with figures, quiet in mood and modest in scale. Because so little survives, he appears at the edge rather than the centre of early landscape photography.

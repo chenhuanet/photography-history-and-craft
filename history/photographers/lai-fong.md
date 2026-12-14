@@ -141,6 +141,26 @@ updated: '2026-12-01'
 
 这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
+**小传**
+赖阿芳（Lai Fong，音译）是 19 世纪香港的华人摄影师，经营阿芳照相馆，活跃于 1860–90 年代。他拍港口、街道、建筑和人物，也为中外客户拍肖像，作品在构图和用光上兼有中国肖像画习惯与欧洲商业摄影规范。他是早期跨文化视觉实践的代表，其工作室照片在当时的欧美市场也有流通。
+
+**背景与影响**
+他的实践说明：通商口岸的摄影从一开始就不是单方面的「西方看东方」。他给华人客户拍照时，常用中式家具、花瓶和书画作背景；给欧洲客户拍照时，背景换成圆柱、窗帘和地毯——同一个人，两套舞台。这种切换说明肖像不仅是记录，也是身份表演。他的港口与街景照片既卖给游客，也被机构收藏，成为城市早期形象的基础。
+
+**代表作品**
+《香港港口与街景》（约 1860–90 年代）：码头、船只与依山而建的街道。
+《两套背景的肖像》（约 1870–90 年代）：中式背景与西式背景并置。
+《商店与行业》（约 1880 年代）：店铺、招牌与工匠。
+
+**说明**
+看他的照片，先注意雾与曝光：远景常被压淡，层次靠建筑密度。再看人物姿势偏正式——湿版与长曝光要求被拍者坐稳，技术条件直接写进了身体语言。给孩子和动物拍照很难，这也是那个时代共同的限制。
+
+**来源**
+美国国会图书馆与亚洲收藏机构的著录。
+阿芳照相馆的题签与编号研究。
+19 世纪华南摄影史文献。
+
+
 ## English
 
 Lai Fong was among the best-known Chinese photographers in nineteenth-century Hong Kong, running the Afong Studio. He photographed the harbour, streets, buildings and people, and made portraits for Chinese and foreign clients. His work combines habits from Chinese portraiture with European commercial practice, an important case of early cross-cultural image-making.

@@ -117,6 +117,26 @@ updated: '2026-12-01'
 
 这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
+**小传**
+郎静山 1892 年生于江苏淮安，长于上海，是中国最早的摄影记者之一，后来专注「集锦摄影」：把不同时间、地点拍的山、树、云、鹤叠放、遮挡、拼合，做成符合传统画理的构图。他在国际上多次获奖，晚年移居海外，1995 年卒于台北。
+
+**背景与影响**
+他的集锦摄影是「摄影中国化」的代表实验：摄影在这里不是记录现实，而是证明自己也能进入「意境」的门槛。留白、远山、孤树、飞鸟，他的构图遵循文人画的章法。争议也由此而生：有人视他为把摄影提升为艺术的先驱，也有人认为他让照片失去了摄影本身的证据性。两种评价都成立，因为他确实用相机画了画。
+
+**代表作品**
+《集锦摄影》系列（约 1930–70 年代）：多底片合成的山水意象。
+《松、鹤、云》题材（约 1950–70 年代）：画理构图的代表作。
+国际沙龙获奖作品（20 世纪中期）：海外展览与获奖记录。
+
+**说明**
+看他的照片，先确认它是「合成」的：山、树、云来自不同底片，遮挡与修版发生在暗房。这不是造假，而是一种自觉的立场——照片因此不是一次曝光，而是一次绘画式的编排。看时不必问「这山在哪里」，要问「这山为什么这样摆」。
+
+**来源**
+郎静山摄影集与展览文献。
+华人摄影史研究。
+国际沙龙摄影史料。
+
+
 ## English
 
 One of China's earliest photojournalists, Lang later concentrated on composite photography: mountains, trees, clouds and cranes shot at different times and places were superimposed, masked and combined into compositions following literati painting. He won international prizes and brought photography into the aesthetic frame of Chinese literati art.

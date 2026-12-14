@@ -113,6 +113,26 @@ updated: '2026-12-01'
 
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
+**小传**
+夸杜是 19 世纪法国摄影师，生平资料稀少，作品以风景与建筑为主，约在 1860–90 年代活动。他拍乡村住宅、庭院、道路和树木，构图朴素，曝光充分。因为存世量有限，他常被放在地方摄影史而非全国摄影史里，其照片多藏于市政档案与地方博物馆。
+
+**背景与影响**
+他的位置提醒我们：摄影史不只有名家，还有大量维持地方记忆的无名工作者。研究者靠建筑样式和底片编号判断年代，这类作者没有流派标签，也没有市场推手，照片的功能朴素：记录一方水土。他们的工作是摄影史里沉默的地基层。
+
+**代表作品**
+《乡村住宅》（约 1860–90 年代）：空着的房子与院子。
+《路与树》（约 1860–90 年代）：乡间道路与两侧的行道树。
+《庭院细部》（约 1860–90 年代）：门、栅栏与植物。
+
+**说明**
+看他的照片，注意三点：拍房子时常常不等人出现，门窗关着，照片描述「房子本身」而不是「住在里面的人」；路从画面下方进入，向远处收窄，树像护栏；曝光充分，没有戏剧性。这种简单到近乎图式的构图，恰恰说明了「走进去」的空间感。
+
+**来源**
+法国市政档案与地方博物馆著录。
+19 世纪地方摄影研究。
+底片编号与建筑样式比对材料。
+
+
 ## English
 
 Couadou was a nineteenth-century French photographer with scarce biographical records, working mainly on landscape and architecture. He photographed country houses, courtyards, roads and trees with plain composition and full exposure. Because so little survives, he belongs to local rather than national histories of photography.

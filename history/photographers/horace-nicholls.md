@@ -113,6 +113,26 @@ updated: '2026-12-01'
 
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
+**小传**
+尼科尔斯是英国摄影师，早期拍肖像与新闻照片，第一次世界大战期间为政府拍摄工业与后方，记录造船、军需、医院与妇女劳动，照片用于展览与宣传。战后他继续记录社会生活，直到 1930 年代前后。关于他的生平细节，公开文献记载有限，其作品多存于英国官方与工业档案。
+
+**背景与影响**
+他是「官方战争摄影」体系里的记录者之一：与官方宣传保持距离，语气比宣传更复杂。他拍女工进入工厂与船厂的照片，既证明「国家需要她们」，也暴露了临时性——战争结束，这些岗位很快被收回。这类影像今天被社会史研究反复引用，作为理解战争与性别分工的视觉证据。
+
+**代表作品**
+《船厂与脚手架》（约 1915–1918 年）：巨舰、铁板与没有护栏的高处。
+《女工》（约 1915–1918 年）：操作机器、搬运材料、休息抽烟的妇女。
+《战后街头》（1920 年代）：失业者、小贩与退伍军人。
+
+**说明**
+看他的船厂照片，注意宣传与实况在同一条线上：强调工程规模，也保留危险——铁板、绳索、阴影里的人。看女工照片，注意她们不看镜头的瞬间；看战后照片，注意人物更靠近镜头，语气松散，不再需要说服谁，只需要留住日子。
+
+**来源**
+英国帝国战争博物馆与官方档案。
+一战工业动员研究文献。
+英国社会摄影史料。
+
+
 ## English
 
 A British photographer who began with portraits and news, Nicholls worked for the government during the First World War, photographing industry and the home front. He recorded shipbuilding, munitions, hospitals and women's labour; the pictures were used in exhibitions and propaganda. He also photographed postwar unemployment and daily life with a tone more complicated than official messaging.

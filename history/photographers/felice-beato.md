@@ -139,6 +139,26 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+**小传**
+贝亚托 1834 年生于意大利米兰附近，先在都灵学习，1855 年前后移居伦敦，1863 年入英国籍。他先拍英格兰与苏格兰的风景与建筑，后随《伦敦新闻画报》报道克里米亚战争，又远征印度与波斯。1866 年起他定居日本，先在横滨经营照相馆，后随军队记录中日甲午战争前后的日本。1919 年他在法国里维埃拉去世。
+
+**背景与影响**
+他是 19 世纪战争摄影商业化的代表：摄影与报刊、旅行图册、纪念品贸易绑在一起。他拍克里米亚战场时移动遗物、安排构图，被后世视为「摆拍战争照」的著名案例；但在横滨，他的工作室与手工艺人合作，以手工上色的照片供应外国侨民，保存了明治初期日本的服饰、手艺与市井细节，是研究通商口岸视觉材料的重要来源。
+
+**代表作品**
+《克里米亚战争》系列（1855 年）：包括被指摆布的「伤亡士兵」场景。
+《日本：行程与风景》图册（1870 年代）：横滨与内地的风光与人物。
+《印度与波斯》图集（1860–70 年代）：途中所拍建筑与人物。
+
+**说明**
+看他的战争照片，先问「构图为什么这么完整」——遗物与尸体的位置常被安排过；看他的日本照片，则注意手工上色的色相与背景选择，那是面向外国买家的商品逻辑。记录与商品在他身上从未分开。
+
+**来源**
+大英博物馆与帝国战争博物馆的藏品著录。
+《伦敦新闻画报》相关刊印。
+19 世纪战争摄影与日本摄影史研究文献。
+
+
 ## English
 
 Born in Italy and later a British subject, Beato was among the best-known war photographers of the nineteenth century. He worked in the Crimea, India, China and Japan, and ran a studio in Yokohama making portraits, craft studies and views for travellers and expatriates. His war pictures are often said to involve arrangement, yet their composition and sense of place are powerful.

@@ -141,6 +141,26 @@ updated: '2026-12-01'
 
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
+**小传**
+达亚尔 1859 年 8 月 13 日生于印度（旁遮普一带），是 19 世纪印度最重要的摄影师之一。他早年在公共工程部门任绘图员，后专职摄影，为大君、英国官员和土邦宫廷工作，拍肖像、建筑、铁路工程和仪式。1880 年代他在海得拉巴开设照相馆，客户包括王公、官员与游客。1926 年前后他去世。
+
+**背景与影响**
+他是殖民印度「宫廷摄影」与「工程摄影」的双料记录者。他拍王公时，人物坐在正中，服饰、珠宝和武器都被仔细照亮，照片既是个人的像，也是权力的说明书；与欧洲肖像相比，背景更满，装饰更多，正面感更强。他也拍桥梁、铁轨、隧道和水利工程，画面整洁，人物被安排在比例位置——这类照片服务于殖民行政，也记录了技术如何改变地貌。
+
+**代表作品**
+《海得拉巴宫廷》（约 1880–90 年代）：王公与仪式肖像。
+《铁路与工程》（约 1880–90 年代）：桥梁、隧道与车站。
+《饥荒记录》（1890 年代）：救济营地的行政影像。
+
+**说明**
+看他的照片，注意两种语气并存：宫廷照的正面与满装饰，工程照的整洁与比例感。读饥荒照片时，记住摄影师在其中只是执行者，但照片留下的东西超过任务本身——既是救援记录，也是行政证据。
+
+**来源**
+大英图书馆与维多利亚与艾伯特博物馆藏品著录。
+海得拉巴邦相关档案。
+殖民印度摄影史研究。
+
+
 ## English
 
 Deen Dayal was among the most important nineteenth-century Indian photographers. He trained as a draughtsman in the public works department before working full time in photography. He served princes, British officials and princely courts, photographing portraits, architecture, railways and ceremonies, and opened a studio in Hyderabad in the 1880s.

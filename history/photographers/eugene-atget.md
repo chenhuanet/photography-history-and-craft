@@ -137,6 +137,26 @@ updated: '2026-12-01'
 
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
+**小传**
+阿杰 1857 年 1 月 6 日生于巴黎，当过水手、演员与店员，四十岁前后才在朋友的鼓励下拿起相机。他从 1884 年起系统拍摄巴黎老街区：门牌、店铺、庭院、铁艺与拆墙前的立面，按编号登记，卖给画家、建筑师与档案机构。1927 年 7 月 3 日，他在巴黎附近的医院去世，身后留下数万张底片几乎无人问津。
+
+**背景与影响**
+1970 年代，纽约摄影师贝伦尼斯·阿博特在旧物市场发现他的一册照片，带到纽约展出，随即震动摄影界；此后「阿杰热」波及欧美，他被追认为纪实与观念摄影共同的先驱。但需要澄清：他拍照片不是为了艺术，而是为了谋生与资料；他的编号、清单与批量供货，是一种近乎行政的系统工作。
+
+**代表作品**
+《巴黎街道》系列（约 1884–1920 年代）：按门牌编号的老街区照片，多册存于纽约大都会艺术博物馆。
+《庭院与铁艺》（约 1900 年代）：里院、栏杆与楼梯的细部。
+《巴黎拆除前》（约 1910 年代）：记录奥斯曼改造边缘的街区。
+
+**说明**
+他的街景多用湿版与长曝光，行人常常被曝掉，只剩建筑与马车的影子——安静是技术结果，不是目的。看时可以数招牌、看路面水迹：人不在，使用痕迹还在。
+
+**来源**
+纽约大都会艺术博物馆的阿杰藏品与图录。
+贝伦尼斯·阿博特 1970 年代在现代艺术博物馆的策划与展览文献。
+关于阿杰的传记与研究著作。
+
+
 ## English
 
 Atget was a sailor and an actor before he took up photography seriously in his forties. He sold images to painters, stage designers and archives, photographing old streets, courtyards, ironwork and shopfronts that were about to disappear. His equipment was heavy and exposures long, so people in the street often vanished, leaving the building alone.

@@ -120,6 +120,26 @@ updated: '2026-12-01'
 
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
+**小传**
+赫定 1865 年 2 月 19 日生于瑞典哥德堡，未受正规高等教育，自学 languages 后于 1880 年代进入中亚考察行列。1890 至 1930 年代他多次考察中亚，绘制地图、测量湖泊、记录遗址，随队带摄影师和画师，自己也拍照，出版大量图文游记。他的成果在地理与考古上重要，政治立场后来备受争议。1952 年 11 月 26 日，他卒于斯德哥尔摩。
+
+**背景与影响**
+他是「探险作为读物」的代表：游记插图多、地图多、故事强，读者可以在家里完成旅行，摄影在这里的功能是证明与煽动——证明艰苦，煽动想象。科学报告和通俗读物在他身上几乎没有界线。他拍沙丘、盐壳、干涸的河床和帐篷营地，画面空阔，人物极小，说服力在于「确实到过」。他记录的古城、佛塔和壁画成为考古研究的起点，也参与了文物流散的历史，看这类照片，需要同时看发现与后果。
+
+**代表作品**
+《中亚考察游记》系列（约 1890–1930 年代）：图文游记与地图。
+《塔里木盆地与罗布泊》考察记录（约 1890–1900 年代）：湖泊与遗址照片。
+《丝绸之路遗址》（约 1900–30 年代）：古城、佛塔与壁画记录。
+
+**说明**
+看他的照片，先注意比例：人物极小，画面空阔——没有树，没有路，只有队伍和地平线，这就是「确实到过」的证据。再看遗址照片与测绘草图的关系：图像是考古的起点，但也是文物流散的现场记录。发现与后果，要一起看。
+
+**来源**
+瑞典探险家档案与赫定游记出版物。
+中亚考古与探险史研究。
+斯德哥尔摩民族学博物馆藏品著录。
+
+
 ## English
 
 Hedin was a Swedish explorer who made several expeditions to Central Asia between the 1890s and 1930s, mapping terrain, measuring lakes and recording sites. He travelled with photographers and draughtsmen, photographed himself and published heavily illustrated accounts. His geographic and archaeological results matter; his political stance later became controversial.

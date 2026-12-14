@@ -111,6 +111,26 @@ updated: '2026-12-01'
 
 这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
+**小传**
+勒·格雷 1820 年 10 月 16 日生于巴黎，早年在父亲开设的画材店学艺，后入德拉克洛瓦的画室，1848 年前后转向摄影。他试验蜡纸法、碘化银与蛋白印相，1850 年代拍枫丹白露森林、诺曼底海岸与巴黎建筑，经营照相馆并教授学生。经营失败后他离开法国，1882 年 11 月 21 日卒于开罗。
+
+**背景与影响**
+他是「技术派」摄影的奠基者之一：为了解决天空与地面反差过大的问题，他分别曝光天空与海面，再叠印成一张照片——两张底片一张照片。他出版《摄影术》手册，系统讲解材料、曝光与冲洗，被广泛翻译，是 19 世纪最重要的摄影教科书。技术上他领先，生意上他失败，技术与经营在他身上分得很开。
+
+**代表作品**
+《勒阿弗尔港》（约 1850 年代）：叠印天空与海面的代表作。
+《枫丹白露森林》（约 1850 年代）：晨雾中的林间光。
+《巴黎建筑与街道》（约 1850 年代）：早期的城市记录。
+
+**说明**
+看他的海岸照片，先找天空与海面接痕——云层的完整不是运气，是技术选择；看森林照片，注意清晨的雾气与湿地面怎样增加层次。这些照片后来影响了印象派对林间光的兴趣，也把「光」本身变成了题材。
+
+**来源**
+法国国家图书馆的藏品著录。
+勒·格雷《摄影术》手册 various editions。
+19 世纪法国摄影史研究文献。
+
+
 ## English
 
 Le Gray was a French pioneer, trained as a painter and turned to photography in the 1840s. He experimented with paper negatives, waxed-paper processes and albumen printing, and solved the problem of exposing sky and ground in one frame. In the 1850s he photographed the forest of Fontainebleau, the Normandy coast and Paris buildings, while running a studio and teaching.

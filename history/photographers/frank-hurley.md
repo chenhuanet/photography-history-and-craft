@@ -115,6 +115,26 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+**小传**
+赫尔利 1885 年 2 月 10 日生于伦敦，少年时随母亲移居澳大利亚，先学摄影，后入新闻界。1907 年他加入沙克尔顿的帝国跨南极探险队任官方摄影师；1915 至 1918 年第一次世界大战期间，他在西线任官方摄影师，以多张底片合成战场的做法与上级争执。1941 年 8 月 11 日，他卒于伦敦。
+
+**背景与影响**
+他是探险摄影与图像叙事的桥梁人物。沙克尔顿船「坚忍号」被浮冰压碎后，他跳上冰面抢救玻璃底版，用相机记录船体下沉的全过程，这些图像成为探险摄影的模板：壮丽，也危险。大战中他坚持「更完整的真实」，把炮火与行军叠印成一张——这种对单张真实性的质疑，比新闻摄影的常规早了半个世纪。
+
+**代表作品**
+《坚忍号沉没》（1915 年）：船体下沉与冰面求生的连续影像。
+《合成战场》（约 1917 年）：多底片叠印的西线风景。
+《极地营地》（1907–1912 年）：帐篷、雪橇与队员的日常记录。
+
+**说明**
+看他的战争照片，先注意叠印的痕迹：两个场景在天空处接痕，影调被强行统一；看探险照片，则注意人在画面里的极小比例——那不是构图失误，而是极地尺度的诚实呈现。画面与制作方法，要一起看。
+
+**来源**
+英国国家地图馆与苏格兰国家博物馆的藏品著录。
+帝国跨南极探险队相关档案与出版物。
+一战官方摄影档案。
+
+
 ## English
 
 Hurley was an Australian photographer who joined an Antarctic expedition in 1911. When the ship was trapped and crushed, he salvaged the negatives and recorded the whole sequence. In the First World War he worked as an official photographer on the Western Front, often combining several negatives into one image to convey the scale of battle, which brought him into conflict with his superiors.
