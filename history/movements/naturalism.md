@@ -151,33 +151,28 @@ updated: '2026-12-01'
 
 
 ## English
-
-Emerson published Naturalistic Photography in 1889, arguing for available light, real settings and selective focus in pictures of peasants and landscape, against pictorial collage and retouching. He later partly withdrew his theory, but the call to nature influenced straight photography.
+Emerson published Naturalistic Photography in 1889, arguing for available light, real settings and selective focus in pictures of peasants and landscape, against pictorial collage and retouching. He later partly withdrew his theory, but the call to nature influenced straight photography. Emerson was a British clergyman and photographer who from the 1880s photographed in the English countryside and the Lake District; his works often appeared as instant scenes, unfinished and in the posture of a snapshot, squarely against the pictorial salon style of the day.
 
 ### Available light
 
-He did not wait for studio light but photographed in fields, on rivers and in fog. Weather and season enter the picture, and the photograph carries unrepeatable conditions.
+He did not wait for studio light but photographed in fields, on rivers and in fog. Weather and season enter the picture, and the photograph carries unrepeatable conditions. Available light and ready-made scenes freed photographs from the stage feel of the studio, and peasants and landscape became things met rather than arranged models.
 
 ### Focus
 
-Selective focus keeps the subject clear and softens the background without collage. Blur comes from lens and distance, not from a hand in the darkroom.
+Selective focus keeps the subject sharp and softens the background, without post-production collage. The blur comes from lens and distance, not from a hand in the darkroom. Emerson appreciated the unfinished look: a photograph need not be sharp everywhere; a clear subject with a vague environment is closer to the truth of seeing.
 
-### Retraction
+### Withdrawal
 
-Emerson later admitted photography could not be wholly true to nature and withdrew parts of his argument. That self-doubt makes naturalism more honest: not a dogma but an argument about a medium's limits.
+Emerson later admitted that photography could hardly be fully faithful to nature, and withdrew part of his claims. This self-doubt made naturalism more honest: it was not a doctrine but an argument about the limits of the medium. After the 1890s his position turned, and photographic criticism regards him as a transitional figure from pictorialism to direct photography rather than a mature school.
 
-{{figure:cle-b5cd91a5}}
+### Key facts
 
-{{figure:cle-c6d5c037}}
+Peter Henry Emerson published Naturalistic Photography in 1889, advocating shooting as it comes; his snapshot aesthetics ran in parallel with the photographic separation movement of 1880s Britain, and after the 1890s he withdrew part of his theory, yet the call to nature was absorbed by twentieth-century straight photography. Emerson's works are mostly held in British museums and libraries and are key material for studying the transformation of Victorian photography.
 
-{{figure:cle-d745b7a4}}
+### Misconceptions
 
-{{figure:cle-eae9c8e2}}
+First, naturalism is not realism: it stresses the medium's own way of seeing, not the realistic standards borrowed from painting. Second, Emerson is not straight photography: straight photographers such as Strand, Weston and Adams argued for full focus and clarity, while Emerson preferred selective focus; the two point in opposite directions. Third, withdrawal is not failure: self-doubt made naturalism a starting point for reflection on the medium rather than a doctrine.
 
-{{figure:cle-52808ce4}}
+### Influence and legacy
 
-{{figure:cle-d278a949}}
-
-{{figure:auto-a84b38d7}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Naturalism pulled photography out of the standards of pictorial painting and posed the question of fidelity to the medium; its available light and unfinished feel rehearsed the snapshot aesthetics and street photography of the twentieth century. Today's discussions of natural-light photography and documentary ethics can still hear Emerson's echo.

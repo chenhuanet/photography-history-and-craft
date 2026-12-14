@@ -162,35 +162,30 @@ updated: '2026-12-01'
 
 
 ## English
-
-Colour photography was experimented with in the nineteenth century, but only with films such as Kodachrome (1935) and Agfacolor (1936) did it become a stable industrial medium. Magazines, advertising and wartime propaganda used it at scale first; art photography long suspected colour of being too sweet, too much like advertising.
+Colour photography was experimented with in the nineteenth century, but only with films such as Kodachrome (1935) and Agfacolor (1936) did it become a stable industrial medium. Magazines, advertising and wartime propaganda used it at scale first; art photography long suspected colour of being too sweet, too much like advertising. The nineteenth-century experiments were not few: in 1861 Maxwell took the first colour photograph with filters, and in 1907 the Lumiere brothers' Autochrome let colour photographs enter shops for the first time, but the process was complex and the sensitivity low, so it stayed a minority. The meaning of industrial colour film was to make colour an everyday thing at hand.
 
 The last 8 plates are period references, not works by the subject of this page.
 
 ### Dye layers
 
-Colour film separates red, green and blue into layers and generates dyes during development. Colour is not recorded directly but assembled from three black-and-white records; realism is manufactured from the start.
+Colour film separates red, green and blue into layers and generates dyes during development. Colour is not recorded directly but assembled from three black-and-white records; realism is manufactured from the start. Kodachrome used a multi-layer subtractive development process in which the three silver images turn respectively into cyan, magenta and yellow dyes; its gamut and grain were top-class in the film era. Production stopped in the late 1980s, and it has been revived and supplied again in recent years.
 
 ### Magazine
 
-Picture magazines such as Life brought colour into homes and made advertising and news share the same saturated palette. The more saturated the colour, the more easily it became persuasion.
+Picture magazines such as Life brought colour into homes and made advertising and news share the same vivid colour. The more saturated the colour, the more easily it became a tool of persuasion. In the 1940s to 1960s colour printing, photogravure and later offset, caught up with film, and colour pictures for the first time occupied pages as equals with black-and-white ones.
 
 ### Evidence
 
-Colour photographs later entered war, disaster and courtrooms because they looked closer to the eye. But film, processing and scanning all alter colour; colour evidence always depends on a technical chain.
+Colour photographs were later used in war, disaster and court, because they look closer to the naked eye. But film, processing and scanning all change colour; colour evidence always needs a complete technical chain. Forensic science therefore developed norms of colour comparison: the same batch of film, the same processing, the same light source; miss one link and the colour cannot serve as evidence.
 
-{{figure:auto-09600962}}
+### Key facts
 
-{{figure:auto-0b0252e5}}
+Kodachrome was announced in 1935 and, for saturated colour and long keeping, became the first choice of news and advertising; Kodak stopped processing service in 2009. Agfa followed in 1936 and Fujifilm in 1937, and colour film entered the global market. The Lumiere Autochrome of 1907 was the first commercial colour process and was widely used in France on the Western Front in the First World War. Colour film was the mainstream of professional photography from the 1950s to the 1980s, until digital sensors took over from the 1990s.
 
-{{figure:auto-13bd4cec}}
+### Misconceptions
 
-{{figure:auto-515427d2}}
+First, colour is not more real: film dyes, processing chemistry and printing inks all shift colour, and the realism of colour photographs is a consensus of processes. Second, the art world's suspicion of colour has historical grounds: direct photography before the war took black-and-white as orthodox, and colour was seen as the colour of commerce and advertising. Third, early colour experiments are not the history of colour photography: the Autochrome and Maxwell's experiment are precursors; industrial film made colour a medium.
 
-{{figure:auto-68a7e90a}}
+### Influence and legacy
 
-{{figure:auto-843ff6a2}}
-
-{{figure:auto-2901fe40}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Colour film reshaped the visual language of news, advertising and family pictures, and forced photography to rethink the definition of evidence; today the Bayer array and colour interpolation of digital sensors continue the same three-layer logic. The turning point of colour taste, from too sweet to natural, reminds us that the acceptance of a medium was never a purely technical question.

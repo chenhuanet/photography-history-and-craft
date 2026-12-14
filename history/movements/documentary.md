@@ -161,33 +161,28 @@ Hine 拍童工，Lange 拍迁徙母亲，Evans 拍佃农。照片让远方的观
 
 
 ## English
+Social documentary turned its lens to labour, poverty, housing and migration, often working with reform movements, government projects and picture magazines. It produced sympathy and also policy; the photographed gained visibility but not necessarily power. Its American genealogy is clear: in 1905 Lewis Hine photographed child labour and pushed state legislation; from 1935 to 1943 the Farm Security Administration employed Walker Evans, Dorothea Lange and others for the New Deal archive; in the 1940s Life magazine sent documentary images into tens of millions of homes.
 
-Social documentary points the camera at labour, poverty, housing and migration, often working with reform movements, government projects and picture magazines. It produces sympathy and policy; the photographed gain visibility but not necessarily power.
+### Evidence
 
-### Witness
-
-Hine photographed child labour, Lange migrant mothers, Evans tenant farmers. The pictures let distant viewers see particular people and gave institutions displayable evidence.
+Hine photographed child workers, Lange the migrating mother, Evans the tenants. Photographs let distant audiences see specific people and gave institutions displayable evidence. Hine's child-labour photographs were cited directly by state legislators as legislative testimony; Lange's Migrant Mother, 1936, became the best-known single frame of the Depression; Evans's tenant-farming series proved that documentary can be archive and aesthetics at once.
 
 ### Staging
 
-Documentary is not candid theft. Photographers choose angles, wait for expressions, arrange context and sometimes ask for repetition; the feel of truth comes from selection, not its absence.
+Documentary is not candid shooting. Photographers choose angles, wait for expressions, arrange settings, and sometimes ask people to repeat actions; realism comes from choosing, not from the absence of choice. For Migrant Mother Lange had the sitter walk back into the field once more before pressing the shutter. Realism is directed reality, a point the documentary world has never concealed.
 
 ### Policy
 
-Photographs can push legislation and turn poverty into a manageable image. When agencies use photographs to allocate aid, the photographed must fit a look of deserving sympathy.
+Photographs can push legislation and can also turn poverty into a manageable image. When institutions use photographs to allocate aid, the photographed must look worthy of sympathy. The selection criteria of the FSA archive itself carried the bias of the age: healthy children, intact families, dignified poverty. Worth photographing and being real do not coincide.
 
-{{figure:auto-1ee48dde}}
+### Key facts
 
-{{figure:auto-28c47b2e}}
+The Farm Security Administration, founded in 1935, is the institutional matrix of documentary photography: Roy Stryker directed the project and employed about twenty photographers including Evans, Lange and Kleinhardt, leaving some eighty thousand negatives. In 1941 Henri Cartier-Bresson published The Decisive Moment, and European documentary responded in another grammar. From the 1950s to the 1970s the tradition of Jacob Riis and Eugene Smith's Minamata pushed documentary toward the depth of investigative journalism. Today documentary remains the visual language shared by journalism, NGOs and sociology.
 
-{{figure:auto-3e367596}}
+### Misconceptions
 
-{{figure:auto-61da3366}}
+First, documentary is not objective: from framing to cropping every step is editing; its power comes from honest choices, not from zero choices. Second, sympathy is not power: photographs can make people see, not make them decide; the situation of the photographed may not change because of one picture. Third, the FSA archive is not the whole picture of the bottom: the project had aesthetic and policy criteria, and refusal and silence were rarely photographed.
 
-{{figure:auto-6d48cac4}}
+### Influence and legacy
 
-{{figure:auto-dd3553cd}}
-
-{{figure:auto-83ff94f5}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Social documentary laid the modern system of the photograph as public evidence and also left ethical arguments: who has the right to shoot, for whom, and for whom to show. Today's project documentary, long-term features and investigative reporting still work in this grammar; its lesson is that visibility is a starting point, not an end.

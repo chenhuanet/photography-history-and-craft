@@ -153,35 +153,30 @@ updated: '2026-12-01'
 
 
 ## English
-
-To answer whether a galloping horse ever has all four hooves off the ground, Muybridge set a row of cameras along a track, each fired by a trip wire. The result was not only an answer but a new kind of image: successive slices of one action. It led both to cinema and to the study of motion.
+To answer whether a galloping horse ever has all four hooves off the ground, Muybridge set a row of cameras along a track, each fired by a trip wire. The result was not only an answer but a new kind of image: successive slices of one action. It led both to cinema and to the study of motion. The experiment began at a California ranch in 1872; dry-plate technique and progress in shutters made millisecond slicing of time possible for the first time. After the Horse in Motion series of 1878 he photographed people, dogs, boxing and hurdles, applying the same method to every sport.
 
 The last 6 plates are period reference images, not works by the subject.
 
 ### A row of cameras
 
-Twelve or twenty-four cameras stood along the track, all aimed at the same background, each shutter released by a wire the animal broke. Exposures were very short and the background constant, so the frames could be compared side by side. The experiment's design became the image's grammar.
+Twelve or twenty-four cameras stood along the track, all aimed at the same background, each shutter released by a wire the animal broke. Exposures were very short and the background constant, so the frames could be compared side by side. The experiment's design became the image's grammar. Each camera was powered and triggered independently, and marks and scales were deliberately left in the background so that position and speed could be measured frame by frame: the photographs were data at the same time as images.
 
 ### The painter's problem
 
-Horses had usually been painted with legs stretched apart; the sequences showed otherwise. Degas and others adjusted their pictures accordingly. The argument was not whether photographs were beautiful but whether the eye or the record was more trustworthy.
+Horses had usually been painted with legs stretched apart; chronophotography showed that the true gait was otherwise. Degas, Marey and others adjusted their pictures accordingly. The point of the argument was not whether the photographs looked good but which was more credible, what the eye saw or what actually happened. The French physician Etienne-Jules Marey later turned this thinking into the chronophotographic gun and the photographic chronogram, directly inspiring the futurist painting of movement.
 
-### From study to projection
+### From research to projection
 
-Muybridge put the sequences on a revolving disc to be watched in motion. The same material was sold to universities as research and to theatres as entertainment. Technique did not fix its use; buyers did.
+Muybridge put successive images on a spinning disc to make moving pictures that could be watched. The same material was sold at one end to universities for research and at the other to theatres for entertainment. Technology did not prescribe the use; buyers decided it. His Zoopraxiscope toured Europe and America in the 1880s, and what audiences saw was already the embryo of cinema.
 
-{{figure:today-06-15-img6}}
+### Key facts
 
-{{figure:cle-12fc8252}}
+The Horse in Motion series of 1878 answered the wager put by Leland Stanford, governor of California: all four hooves do leave the ground together. Muybridge improved the dry plates and trip-wire trigger himself, with exposures measured in thousandths of a second. The methods of Marey and Muybridge were complementary: one arranged slices, the other superimposed time; their confluence became the double source of high-speed photography and cinema. Motion study and sports biomechanics still use the same logic today.
 
-{{figure:cle-2fcc8f9c}}
+### Misconceptions
 
-{{figure:cle-63f85dd7}}
+First, Muybridge was not the inventor of cinema: he was a pioneer of successive images, and the Lumiere brothers are the recognized commercial starting point of film. Second, the true gait was not the final answer: later high-speed photography showed that horses do have moments of flight in certain gaits, so the conclusions must be read within kinematics. Third, these photographs are not only science: their composition and rhythm were borrowed heavily by cinema and painting, and aesthetics and technique were never separate.
 
-{{figure:cle-a6304fe8}}
+### Influence and legacy
 
-{{figure:auto-a25d297e}}
-
-{{figure:cle-23a2ad06}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Chronophotography turned time into a measurable image dimension, leading directly to the projectors of Le Prince and the Lumiere brothers, to Marey's timed photography, and to today's motion-analysis software. Its real legacy is a way of asking: any question that can be answered by slicing deserves a first try with a camera.

@@ -156,33 +156,28 @@ Bourne、Burke 和 Baldus 的相机跟着贸易、铁路和军队移动。画面
 
 
 ## English
-
-Albumen paper used egg white to bind light-sensitive salts to paper, exposed under a glass negative. Cheaper and reproducible than the daguerreotype, it became the standard positive for nineteenth-century travel, architecture and colonial survey; the paper base yellows and detail is less stable than platinum or gelatin silver.
+Albumen prints used egg white to bind light-sensitive salts to paper, then exposed the sheet under a glass negative. Cheaper and reproducible than the daguerreotype, they became the most common positive process of the nineteenth century for travel, architecture and colonial survey; the paper base yellows, and detail is less stable than in platinum or silver-gelatin prints. The standard process was fixed in the 1850s: egg white with sodium chloride and potassium iodide was mixed into a coating, dried, and contact-exposed under a glass dry-plate negative; hyposulphite fixed the image and washing removed the surplus salts. The life of a print depended more than anything on thorough washing, since residues are the main cause of later yellowing.
 
 ### Paper base
 
-The egg-white coating holds the image on paper and lets photographs enter books and archives like printed matter. Paper texture and yellowing later become clues for dating.
+The egg-white coating holds the image on paper and lets photographs enter books and archives like printed matter for the first time. Paper texture and yellowing later become clues for dating. Different mills, the common Atlas and Van Dyke bases, coated to different thicknesses, so prints differ in contrast and hue, and collectors often judge origin and date by the paper base alone.
 
 ### Reproduction
 
-One glass negative could yield many prints, so the same temple or street appeared in different collections. Reproduction brought circulation and also repetition and standardized looking.
+One glass negative could yield many prints, so the same temple or street appeared in different collections. Reproduction brought circulation and also repetition and standardized looking. Colonial landscapes entered textbooks, travel books and officials' parlours precisely through this reproducibility, acquiring for the first time the form of a popular geography.
 
 ### Empire
 
-Cameras by Bourne, Burke and Baldus travelled with trade, railways and armies. The more precise the architecture, the more easily the land and labour behind it could be treated as recordable assets.
+Cameras by Bourne, Burke and Baldus travelled with trade, railways and armies. The more precise the architecture, the more easily the land and labour behind it could be treated as recordable assets. The supply of prints in quantity let the empire's visual archive circulate for the first time as volumes, as libraries and as a system.
 
-{{figure:cle-0d92f1c7}}
+### Key facts
 
-{{figure:cle-26411205}}
+Around 1851 the Frenchmen Blason and others commercialized the albumen paper process; during the Paris Exposition of 1855 it already printed scenic views at scale. For the second half of the century the albumen print was the mainstream form of the photograph worldwide, until silver-gelatin paper gradually replaced it in the 1890s. In the conservation of old photographs today, yellowing of the paper base and cracking of the coating are the two most common forms of damage.
 
-{{figure:cle-30d7dd5e}}
+### Misconceptions
 
-{{figure:cle-39b9b5da}}
+First, the albumen print is not a paper photograph: its image is metallic silver particles held in an egg-white layer, a different generation of technology from later silver-gelatin papers developed directly in the print. Second, yellowing is not a failure of age: moderate yellowing is a period feature, and forceful bleaching damages the coating. Third, it is not a inferior process: platinum prints and albumen prints each hold a legitimate place in the history of art; albumen was simply cheaper and more reproducible.
 
-{{figure:cle-43af4872}}
+### Influence and legacy
 
-{{figure:cle-7cbe18f0}}
-
-{{figure:cle-1233d2c3}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+The albumen print turned the photograph from a laboratory product into a commodity and a publication, paving the way for mass image publishing; its coating logic, light-sensitive agents bound to paper fibres, leads directly to later photographic papers. The albumen process has revived today among hand-workers, regarded as the classic carrier that looks most like painting, and as a living specimen for studying the materiality of images.

@@ -153,35 +153,30 @@ updated: '2026-12-01'
 
 
 ## English
-
-In the late 1960s American photographers began using cool, frontal, undramatic compositions for urban edges and infrastructure. The 1975 exhibition New Topographics: Photographs of a Man-Altered Landscape named the tendency; pictures worked as evidence and refused to make development tragedy or progress.
+In the late 1960s American photographers began using cool, frontal, undramatic compositions for urban edges and infrastructure. The 1975 exhibition New Topographics: Photographs of a Man-Altered Landscape named the tendency; pictures worked as evidence and refused to make development tragedy or progress. The exhibition was held at the Museum of Modern Art in New York, where John Szarkowski's team named the shared orientation of a generation including Robert Adams, Lewis Baltz and Stephen Shore.
 
 The last 6 plates are period references, not works by the subject of this page.
 
 ### Frontal
 
-Photographers often hold the camera level, facing houses, walls and parking lots like surveyors. There is no heroic angle and no picturesque distance.
+Photographers often hold the camera level, facing houses, walls and parking lots like surveyors. There is no heroic angle and no landscape-painting invitation of distance. Frontal composition is an ethical statement: no tilt, no lean, letting the photographed place exist at its own scale.
 
-### Banality
+### Mediocre
 
-Subjects are new subdivisions, empty lots, warehouses and highways. Banality is not failure but a refusal to make altered places picturesque.
+The subjects are newly built housing, empty parking lots, warehouses and roads. Mediocre is not a failure but a refusal to photograph altered places as scenery worth admiring. Mediocrity is the core strategy of new topographics: redefining landscape as ground already rewritten by people.
 
 ### Politics
 
-The pictures do not protest directly but make the structure of development visible. Viewers must decide whether it is progress, loss, or both at once.
+The photographs do not protest directly, yet make the structure of development visible. The viewer must judge: is this progress, loss, or both at once? New topographics freed aesthetics from the landscape-painting tradition and made who has the right to define landscape a political question.
 
-{{figure:today-11-01-img2}}
+### Key facts
 
-{{figure:today-11-01-img3}}
+The 1975 exhibition New Topographics: Photographs of a Man-Altered Landscape was held at the Museum of Modern Art in New York; the participants included Adams, Baltz, Shore, Mises, Friedlander, Nolan, Gittings and Dranek, ten in all; the catalogue and preface took no-position as a shared manifesto. This generation of photographers was mostly active from the late 1960s to the 1970s, using large-format cameras and cool compositions for the American West and suburban expansion, and their works are held in major museums.
 
-{{figure:today-11-01-img4}}
+### Misconceptions
 
-{{figure:today-11-01-img5}}
+First, new topographics is not anti-beauty: it neither praises nor criticizes, and refuses to romanticize or tragicize development. Second, coolness is not the absence of position: choosing what to shoot and how is itself a contest over the definition of American landscape. Third, new topographics is not an isolated phenomenon: it shares the aesthetics of classification and evidence with contemporary conceptual art and typological photography in the August Sander tradition.
 
-{{figure:today-11-01-img6}}
+### Influence and legacy
 
-{{figure:newtopo-view}}
-
-{{figure:newtopo-perspective}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+New topographics reshaped the definition of landscape and brought the man-made environment into the proper subject of photography; its cool typology influenced later urban photography, environmental documentary and New Colour, Shore's coloured road series being an example. Today's landscape photography under the Anthropocene agenda still continues the new topographic question: taking the traces left by human activity as the landscape itself to be seen.

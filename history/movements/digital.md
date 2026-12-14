@@ -156,33 +156,28 @@ updated: '2026-12-01'
 
 
 ## English
-
-Digital cameras entered news and commerce in the 1990s; sensors replaced film and files replaced negatives. Shooting, transmission, editing and publishing were compressed into one chain; every photograph carries metadata and can be altered without trace.
+In the 1990s digital cameras entered news and commerce: sensors replaced film and files replaced negatives. Shooting, transmission, editing and publication were compressed into one chain; every photograph carries metadata, and every one can be altered without trace. The key node was 1975, when Kodak engineer Steven Sasson built the first digital camera prototype, about ten thousand pixels; in the 1990s Nikon and Kodak brought commercial models, and after 2000 sensor costs fell and digital fully took over news, sport and family pictures.
 
 ### File
 
-A photograph is no longer paper or glass but pixels and metadata. It can be copied endlessly, transmitted instantly and rewritten without a negative.
+A photograph is no longer a sheet of paper or a piece of glass but a set of pixels and metadata. It can be copied without limit, transmitted instantly and rewritten without a negative. Metadata, EXIF, records shutter, aperture, lens and time, the file's accompanying papers, and it can be erased or forged; the system of evidence was therefore rebuilt.
 
 ### Algorithm
 
-Noise reduction, sharpening, white balance and computational photography make the camera decide at capture. Even a 'straight' JPEG is an algorithm, with choices hidden in defaults.
+Noise reduction, sharpening, white balance and today's computational photography let the camera make judgements for us at the moment of shooting. Even the so-called straight-out-of-camera image is an algorithmic result; the choice is simply hidden in the default settings. Multi-frame synthesis, night mode, portrait blur: a modern phone photograph is a mathematical average of a dozen exposures, and the boundary between capturing and computing has blurred.
 
 ### Evidence
 
-Digital files are easy to verify and easy to fake. Metadata, hashes and provenance chains become the new evidentiary system; without a chain, pixels prove nothing.
+Digital files are easy to verify and easy to forge. Metadata, hashes and the chain of raw files become the new system of evidence; without the chain the pixels themselves prove nothing. Journalism has therefore developed norms of image provenance: archiving the raw file, recording edits, documenting the publication chain, the same negative-to-print logic as in the film era.
 
-{{figure:auto-413b012e}}
+### Key facts
 
-{{figure:auto-762fbabc}}
+In 1975 Sasson invented the first digital camera prototype at Kodak; in 1991 Kodak released the first commercial digital camera, about 1.3 megapixels. Digital SLRs rose in the late 1990s and compact digital cameras spread in the 2000s; after 2007 the iPhone put camera, editing and publishing on the same screen, and in the 2010s phone photography overtook compacts. Sensor size, pixel count and lens determine image quality; the negative has become a rewritable memory card.
 
-{{figure:auto-9faed094}}
+### Misconceptions
 
-{{figure:auto-e4307c61}}
+First, digital is not real: sensor readings pass through interpolation, noise reduction and compression, so every straight-out image is an algorithmic product. Second, RAW is not unprocessed: it is a package of the sensor's raw readings and still carries presets such as white balance and colour matrix. Third, digital did not end film: film nearly disappeared in the 2000s and returned as an aesthetic choice after the 2010s, proving that the competition between media is a matter of taste and identity.
 
-{{figure:auto-e51085cd}}
+### Influence and legacy
 
-{{figure:auto-3d26286d}}
-
-{{figure:auto-938fd1ad}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Digital photography turned photography from a scarce craft into a daily act; the number of photographs exploded and circulation became instant, amplifying the ethical and archival questions of forgery, deletion and storage. It also rewrote photographic education: the darkroom is no longer a necessary passage, and reading images and building chains have become the new basic skills.

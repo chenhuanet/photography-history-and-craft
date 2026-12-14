@@ -154,33 +154,28 @@ updated: '2026-12-01'
 
 
 ## English
+British India, Ceylon, Australia, Afghanistan: photography entered with armies, railways and survey parties. Engineering progress, tribal types and the state of monuments were systematically photographed, numbered and archived. These archives remain the main material for the visual history of South and Southeast Asia today. Most of these images were made in the mid-to-late nineteenth century: wet-plate and dry-plate technique let photographers carry a darkroom with the team, railways and steamships made it possible to ship glass plates back to Europe, and survey offices and engineering departments supplied the funds and the lists.
 
-Photography entered British India, Ceylon, Australia and Afghanistan with armies, railways and survey parties. Works in progress, tribal types and monuments were systematically photographed, numbered and filed. These archives remain the main material for the visual history of South Asia and Southeast Asia.
+### Engineering images
 
-### Images of works
-
-Railways, bridges, canals and harbours were photographed section by section, before and after, with works numbers. The audience was engineers and officials, not art lovers. Today they are the most direct material for the history of infrastructure.
+Railways, bridges, canals and ports were photographed section by section, with before-and-after pairs and engineering numbers. The readers of these photographs were engineers and officials, not art lovers. Today they are the most direct material for the history of infrastructure. Many engineering photographs carry clear file numbers that correspond one to one with the survey drawings, so the photographs are records and also vouchers of acceptance and audit.
 
 ### Typology
 
-Cingalese cultivator, Afghan tribesman, Indian merchant: front and profile, with height and place. The format came from anthropology and was used by administrators. Sitters were asked to remove or wear particular clothes so that they would be comparable.
+The Ceylon farmer, the Afghan tribe, the Indian merchant: one photograph front, one in profile, with height and place name. This format came from anthropology and was also used by administration. The sitters were asked to remove or put on particular clothes in order to be comparable. The numbering systems of typological photographs often survive better than names: administrative archives run on numbers, and names were commonly omitted.
 
-### The archive's other side
+### The reverse of the archive
 
-The colonial officer saw order in a photograph; the scholar today sees an arranged gaze. Archives do not speak for themselves; the reading decides what they prove. Restoring numbers, places and photographers is the first step to reading them otherwise.
+The same photograph showed order to the colonial official and arranged gazes to scholars today. The archive does not speak for itself; the reading decides what it proves. Restoring numbers, place names and photographers is the first step to reading it again. Postcolonial studies stress that the objectivity of these photographs was conferred by institutions, not self-evident in the picture.
 
-{{figure:cle-1e6bf358}}
+### Key facts
 
-{{figure:cle-529365e1}}
+Survey and photographic archives of British India are mostly held in the Library of the India Office, the British Library and survey institutions of various countries; between 1850 and 1900 large numbers of photographs were numbered in route-and-station order by accompanying photographers, often engineers as well. The typological photograph sets of Ceylon, now Sri Lanka, and of Afghanistan are primary material for studying the dress, architecture and ethnic classification of the time. Museums and archives of many countries have now opened digital collections, so these images can be searched again apart from the colonial context.
 
-{{figure:cle-5595cea5}}
+### Misconceptions
 
-{{figure:cle-37a2583b}}
+First, colonial survey photographs are not purely objective records: framing, numbering and filing all served administrative purposes, and the land tenure and labour deployment behind the picture rarely enter the frame. Second, the sitters were not passive props: some photographs show traces of gazes straight into the lens, refusal to cooperate or deliberate dress, and a reverse reading can recover agency. Third, openness does not mean de-contextualization: digitization makes archives easy to obtain, but interpretation still has to return to the colonial context.
 
-{{figure:cle-c9f843e3}}
+### Influence and legacy
 
-{{figure:cle-031a7d14}}
-
-{{figure:cle-09198f5b}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+These archives laid the foundation of the visual history of South and Southeast Asia, and are also the main objects of today's decolonizing-archive movement: many institutions have added local perspectives and multiple names to new captions. They remind us that the power of images lies not in what was photographed but in who has the right to number, file and cite.

@@ -151,33 +151,28 @@ updated: '2026-12-01'
 
 
 ## English
-
-The calotype exposed iodized silver paper to make a paper negative, then contact-printed it onto salt paper. Paper fibres soften edges and blur detail, yet suit portraits and terrain; Talbot's patent limited its spread in Britain, while Hill and Adamson's Scottish portraits left its most moving body of work.
+The calotype exposed iodized silver paper to make a paper negative, then contact-printed it onto salt paper. Paper fibres soften edges and blur detail, yet suit portraits and terrain; Talbot's patent limited its spread in Britain, while Hill and Adamson's Scottish portraits left its most moving body of work. It was invented almost at the same time as the daguerreotype: Talbot experimented from 1835, took out a British patent in 1841, and wrote the process up in The Pencil of Nature, published in fascicles from 1844 to 1846, the first book published with photographic illustrations.
 
 ### Soft paper
 
-Paper fibres scatter light so contours lack the daguerreotype's sharpness. Softness is not a defect; it gives portraits breath and distance.
+Paper fibres scatter light so contours lack the daguerreotype's sharpness. Softness is not a defect; it gives portraits breath and distance. The paper base could also be reused: one negative could be printed many times, which the daguerreotype could not do, and this was the first landing of negative-to-positive thinking.
 
 ### Patent
 
-Talbot controlled the calotype by patent, and others paid to use it. Technique is therefore not only a tool but property; photography's spread was entangled with licensing from the start.
+Talbot controlled the calotype by patent, and others paid to use it. Technique is therefore not only a tool but property; photography's spread was entangled with licensing from the start. The dispute lay here as well: critics held that the patent claimed a natural process, while Talbot answered that he had invented the whole procedure, not a mere chemical principle. The argument became a long-standing topic of photographic ethics and law.
 
 ### Fisherfolk
 
-Hill and Adamson seated fisherfolk, wives and children before the lens without turning them into paintings. Clothes, hands and wrinkles stayed on paper, and the documentary portrait found an early form.
+Hill and Adamson seated fisherfolk, wives and children before the lens without turning them into figures from a painting. Clothes, hands and wrinkles stayed on paper, and the documentary portrait found an early form. From the 1840s the two worked in Edinburgh and the fishing villages around it, leaving thousands of calotype images that are regarded today as one spiritual source of documentary photography.
 
-{{figure:cle-6dfde0ae}}
+### Key facts
 
-{{figure:cle-a5fa7c85}}
+Calotype and daguerreotype are twins of photography: what Daguerre announced in 1839 was a single unique positive, while Talbot's calotype could be reproduced. The paper had to be made fresh for use, since the silver-iodide coating fails in light, and exposures were longer than on the daguerreotype. In the later nineteenth century it was replaced in turn by wet and dry plates, yet it opened the road of paper-based imaging. The hills and fisherfolk portraits of Scotland remain the calotype's most famous visual asset.
 
-{{figure:cle-d73f3388}}
+### Misconceptions
 
-{{figure:cle-f127afde}}
+First, the calotype is not a blurred daguerreotype: the two are different chemical systems, and its softness comes from paper fibres scattering light, not from being out of focus. Second, the patent did not stop the spread: France never enforced Talbot's patent strictly, and the calotype was for a time more popular on the continent than in Britain. Third, it is not a byword for poor quality: the breathing softness of paper was later deliberately reclaimed by pictorial photography.
 
-{{figure:cle-af3c7c10}}
+### Influence and legacy
 
-{{figure:cle-16358f89}}
-
-{{figure:cle-b2a7a767}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+The calotype established the negative-to-positive workflow, the basic logic of all photographic industry since; the paper-based road leads directly to today's photographic papers and inkjet media. The practice of Hill and Adamson proves that softness and restraint can also carry human dignity, and the moral position of the documentary portrait begins to grow from these sheets of paper.

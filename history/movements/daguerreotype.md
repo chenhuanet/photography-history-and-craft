@@ -152,33 +152,28 @@ updated: '2026-12-01'
 
 
 ## English
-
-In 1839 Daguerre announced the process: silvered copper, iodine, exposure, mercury development. Each plate is a unique positive with extreme detail, but it cannot be reproduced, exposure is long and cost is high. It was used first for portraits, then for cities, war and distant places.
+In 1839 Daguerre announced the daguerreotype: a copper plate silvered, iodized, exposed and developed with mercury vapour. Every image was a unique positive, extremely fine in detail, but unrepeatable, slow to expose and expensive. It was used first for portraits and also to record cities, wars and distant places. On 19 August 1839 the French Academy of Sciences published, in its Comptes rendus, the joint result of Daguerre and Niepce's heir Isene Daguerre; photography thus entered public time. That same year it was brought to America by Eaton and Morse, and the daguerreotype quickly globalized.
 
 ### Unique
 
-Without a negative there is no reproduction. Each plate is an original object; the owner buys not a photograph but an unrepeatable surface.
+Without a negative there could be no reproduction. Every daguerreotype was an original; its owner bought not a photograph but an unrepeatable surface. The positive hides beneath the silvered metal, and as the viewing angle changes the light and dark reverse: the same image can be a portrait seen straight on and a ghost seen at an angle, a physical property that made it both mysterious and fragile.
 
 ### Detail
 
-The silver surface records extremely fine texture: hair, cloth and window frames stay sharp. Up close, the viewer approaches a small window.
+The silvered surface records the finest textures: hair, cloth and window frames are all clear. The viewer steps close, as if approaching a small window. The price of detail was extremely shallow depth of field: exposures ran in minutes, and the sitter had to hold still on a chin rest, or the textures would smear.
 
 ### Portrait
 
-Early exposures were long and sitters had to keep still. Expressions flatten, and the portrait becomes a state held by time rather than a snapshot.
+Exposures were long, and the seated person had to stay still. Expression was therefore flattened; the portrait became more a state held down by time than a snapshot. In the 1840s and 1850s the daguerreotype portrait was the main image form of the middle and upper classes; after the rise of the wet plate in the 1850s, reproducible and cheaper images displaced it with glass dry plates.
 
-{{figure:1843-daguerreotype}}
+### Key facts
 
-{{figure:auto-9958c214}}
+In 1839 the French government awarded a pension to Niepce's heir and gave the process free to the world, the famous free announcement of photographic history. Exposure times fell from several minutes at first to seconds by the 1850s; the silvered copper surface was a bright metal mirror, usually cased with velvet for protection. A daguerreotype is a single unique positive with no negative: copying could only be done by re-photographing or hand-colouring.
 
-{{figure:auto-4c1be3bf}}
+### Misconceptions
 
-{{figure:auto-63faa2a2}}
+First, a daguerreotype is not a photograph: it is a latent image developed on a metal surface, reflective to the naked eye, so it must be cased and viewed at an angle in light. Second, Daguerre was not the only inventor: Niepce had earlier achieved the heliographic process, around 1826; the daguerreotype is the confluence of two lines. Third, long exposures are a moving target: after the 1840s they fell to minutes, to seconds by the 1850s, so one cannot simply say the sitter sat motionless for ten minutes.
 
-{{figure:auto-6d0ec663}}
+### Influence and legacy
 
-{{figure:auto-b6af4fb2}}
-
-{{figure:auto-f1401665}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+The daguerreotype established the first generation of photographic visual language: frontal portraits, static dignity and physical uniqueness. Its unrepeatable character is revalued today, since in the digital age the daguerreotype has become the symbol of the original. In the collecting market, well-preserved daguerreotype portraits remain a high-end field of the image arts.

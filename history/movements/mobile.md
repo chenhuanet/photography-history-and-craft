@@ -145,33 +145,28 @@ updated: '2026-12-01'
 
 
 ## English
-
-Phone cameras spread in the 2000s, compressing shooting, editing, sending and publishing into one screen. Photographs no longer need a dedicated device or ritual; quantity explodes and viewing becomes swiping, while location, time and social relations are written into every image. The only plate here is a rover selfie, not a phone photograph; it is included to contrast how the selfie shifts from a human gesture to a robot arm's composite.
+Phone cameras spread in the 2000s, compressing shooting, editing, sending and publishing into one screen. Photographs no longer need a dedicated device or ritual; quantity explodes and viewing becomes swiping, while location, time and social relations are written into every image. The only plate here is a rover selfie, not a phone photograph; it is included to contrast how the selfie shifts from a human gesture to a robot arm's composite. The Sharp J-SH04 of 2000 is often regarded as the first camera phone; since then a triple upgrade in sensor pixels, imaging algorithms and social platforms turned the phone from an accessory camera into the main camera, so that from the mid-2010s most photographs were taken first by phones.
 
 ### Vertical
 
-Phones are held vertically, and the vertical frame shifted from mistake to norm. Screen ratio changes posture and the direction in which pictures are seen.
+Phones are held vertically by default, and the vertical frame shifted from mistake to norm. The screen's ratio changed the body's posture and also the direction in which photographs are viewed. The historical convention was horizontal, film and prints alike; the phone made the vertical screen default, rewriting the direction of looking.
 
 ### Instant
 
-Shoot and publish immediately, with almost no wait between event and image. Instantaneity makes photographs more like speech than monument, and deletion or retake costs nothing.
+Shoot and send at once, with almost no wait between event and image. Immediacy makes photographs more like speech than memorial; it also makes deletion and reshooting costless. Shoot-and-delete became a new habit, and the public and private sides of photographs switch repeatedly on the same screen.
 
 ### Platform
 
-Algorithms decide which photograph is seen and filters which face is accepted. The 'natural' look of phone photography is often what the platform trained.
+Algorithms decide which photograph is seen, and filters decide which face is accepted. The naturalness of phone photography is often the look trained by platforms. Beauty filters, presets and recommendation mechanisms jointly define the good photograph, and personal taste is quietly absorbed by platform norms.
 
-{{figure:mobile-stack}}
+### Key facts
 
-{{figure:mobile-vertical}}
+The first commercial camera phone appeared in 2000, the Sharp J-SH04 with 110,000 pixels; in 2007 the iPhone integrated capacitive touch and imaging, and front cameras and social apps drove selfie culture in the 2010s; after 2016 multi-camera setups and computational photography spread, and phone imaging entered professional review contexts. Today phone photography produces images in the billions per day, the largest image production system in human history.
 
-{{figure:mobile-upload}}
+### Misconceptions
 
-{{figure:mobile-loop}}
+First, phone photography is not a byword for poor quality: computational photography makes small sensors output close to professional equipment, and comparisons must be read in their use scenarios. Second, immediacy is not truth: shoot-and-send also means traceless deletion and editing, and the sense of presence of social images is operated into being. Third, the selfie is not narcissism: it is identity practice and social currency, belonging, from an anthropological view, with early portraiture in the tradition of self-presentation.
 
-{{figure:mobile-meta}}
+### Influence and legacy
 
-{{figure:mobile-screen}}
-
-{{figure:mobile-archive}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Phone photography turned photography from event recording into daily behaviour; the number of images exploded and circulation became instant, rewriting how public memory forms. It also turned photographic ability from professional training into a universal default skill, forcing professional photography toward video, in-depth features and an irreplaceable sense of presence.

@@ -158,35 +158,30 @@ updated: '2026-12-01'
 
 
 ## English
-
-Antarctic expeditions carried cameras, darkrooms and glass plates, photographing ice walls, sledges, men and animals. The pictures were used for lectures, fundraising and newspaper serials, part of the economy of exploration. Plates cracked in the cold and water for processing had to be melted from ice; photography here was physical labour.
+Antarctic expeditions carried cameras, darkrooms and glass plates, photographing ice walls, sledges, men and animals. The pictures were used for lectures, fundraising and newspaper serials, part of the economy of exploration. Plates cracked in the cold and water for processing had to be melted from ice; photography here was physical labour. The golden age of expedition photography was the 1890s to the 1920s: the accompanying photographer Herbert Ponting left a complete image set for Scott's 1910 Antarctic journey, and the photographs of the Endurance entrapment of 1914 to 1916 were taken in rotation by the party's photographers and members, becoming a model of expedition-image ethics.
 
 The last 4 plates are period reference images, not works by the subject.
 
 ### Cold
 
-Glass plates become brittle below freezing and crack at a touch; shutter grease stiffens and exposure times must be recalculated. Photographers carried cameras against the body for warmth. None of this shows in the picture, and every picture shows it.
+Glass plates become brittle below freezing and crack at a touch; shutter grease stiffens and exposure times must be recalculated. Photographers carried cameras against the body for warmth. None of this shows in the picture, and every picture shows it. The darkroom had to be kept from freezing too: developer reacts slowly in the cold, temperature management in the tent was daily work, and melted snow was often the only water source.
 
 ### The grammar of heroism
 
-A man on a ridge, back to the camera, looking out; a ship trapped in ice with masts tilted. These compositions became the standard sentences of expedition photography, borrowed by advertising and cinema. They speak of endurance rather than geography.
+A man on a ridge, back to the camera, looking into the distance; the ship gripped by ice, mast leaning. These compositions became the standard syntax of expedition photography, borrowed repeatedly by advertising and cinema. What they say is endurance, not geography. Shackleton's photographs are especially typical: the image of the crushed hull with the caption we are still safe rewrote disaster as legend.
 
 ### Whose name
 
-Pictures were usually credited to the expedition or its leader, while the actual photographer was the hired cameraman. Ownership, publication rights and income were set out in contracts. In such images the credit line is worth reading more closely than the view.
+Photographs were usually credited to the expedition or the leader, while the actual photographer was the accompanying one. Ownership of negatives, publication rights and profit shares were written clearly into the contracts. When reading such images, the credit column is more worth reading than the picture. The contracts of Ponting and Frank Hurley both involved photo copyright and shares of newspaper serials; expedition imagery was a media business from the start.
 
-{{figure:today-01-17-img4}}
+### Key facts
 
-{{figure:today-12-05-img3}}
+Between 1911 and 1912 the accompanying photographer of Scott's Antarctic journey left the only systematic set of ice images; in the Endurance affair of 1914 to 1916 Hurley and the crew saved the negatives under extreme conditions and earned a living afterwards from newspaper serials and lantern lectures. The main buyers of expedition photographs were newspapers, lantern lectures and book publishing; today expedition images remain core material for environmental and colonial history.
 
-{{figure:today-12-05-img5}}
+### Misconceptions
 
-{{figure:auto-2d4cf70a}}
+First, expedition photographs are not geographic records: their compositions serve narrative, endurance, sacrifice and victory, and geographic detail is often covered by rhetoric. Second, the photographer is not a nameless man: accompanying photographers had contracts, shares and struggles over credit; read the contracts and credits before the pictures. Third, the survival of the negatives was not luck: the preservation of the photographs in the Endurance affair was organized labour, including an explicit decision to protect the negatives first.
 
-{{figure:auto-5d99d3fc}}
+### Influence and legacy
 
-{{figure:auto-82efe2ec}}
-
-{{figure:auto-8a92fc6e}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Expedition photography established the commercial and narrative model of the distant image, from lantern lectures to documentaries to today's extreme-sport footage; it also reminds us that image-making in extreme environments is the sum of labour, equipment and institutions, and behind the personal hero narrative stands always a whole logistics.

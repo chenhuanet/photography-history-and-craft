@@ -162,35 +162,30 @@ updated: '2026-12-01'
 
 
 ## English
-
-After the 1960s artists used photographs to record actions, texts, instructions and archives rather than to make a good picture. A photograph could be evidence, memo, advertisement or a refusal of the image; the idea came first and craft receded, and photography entered galleries and art schools.
+After the 1960s artists began to use photographs to record actions, texts, instructions and archives, instead of pursuing a good photograph. A photograph could be evidence, a memorandum, an advertisement or a refusal of images themselves; concept first, craft behind, photography thereby entered galleries and art schools. The background was the rise of Conceptual Art: after 1966 Sol LeWitt, Joseph Kosuth, Lawrence Weiner and others held that the core of art is the idea rather than the object, and photography was precisely the cheapest tool for recording ideas.
 
 The last 8 plates are period references, not works by the subject of this page.
 
 ### Record
 
-Performance happens once, and the photograph carries it into the gallery and archive. But the photograph is not the act, only a remainder; viewers see a chosen moment.
+Performance art happens once; the photograph lets it enter the gallery and the archive. But the photograph is not the action itself, only a residue; the viewer sees a selected moment. Recording thus becomes a secondary creation: which moment, what title, what sequence are all continuations of the concept.
 
 ### Text
 
-Many works place text beside photographs until the caption becomes the subject. The image is no longer self-sufficient; it needs a title, instruction or contract to mean.
+Many works set text beside photograph and make the caption the subject. The image is no longer self-sufficient; it needs a title, an instruction or a contract to complete its meaning. Kosuth's One and Three Chairs, 1965, is typical: object, photograph and dictionary definition placed together, asking what this is. Language here is not a subsidiary but the protagonist.
 
 ### Institution
 
-Conceptual photography questioned museums and authorship yet was quickly collected by museums. Rebellion became archive, and archive became value: this is its sharpest contradiction.
+Conceptual photography questioned museums and authorship, yet was quickly collected by museums. Rebellion becomes archive, archive becomes value: this is its sharpest contradiction. From the 1970s museums set up photography departments and biennials photography sections; the target of conceptual photography's critique, the institution, was precisely its buyer.
 
-{{figure:auto-46800749}}
+### Key facts
 
-{{figure:auto-ad1dd333}}
+Conceptual photography had no single manifesto; its common point is concept first. In the 1960s and 1970s a group of artists used photography as a tool of record, publication and teaching; representative works include Kosuth's One and Three Chairs, Baldessari's text-and-photo series, and Weiner's word works. After the 1970s photography entered art-school curricula and the biennial system; from the 1980s the performative photography of Sherrie Levine, Cindy Sherman and others brought body and role back into the picture, entering into dialogue with the conceptual line.
 
-{{figure:auto-9565ffef}}
+### Misconceptions
 
-{{figure:auto-ec30368b}}
+First, conceptual photography is not indifferent to technique: craft behind is a choice, not incompetence; many conceptual photographers are fluent in darkroom and publication alike. Second, a photograph is not the concept itself: change the title and context of the same record photograph and the meaning changes entirely; reading the picture must begin with reading the text layer. Third, it is not anti-photography: it opposes the single standard of the good photograph, not the medium of photography.
 
-{{figure:auto-29488e99}}
+### Influence and legacy
 
-{{figure:auto-84795fb0}}
-
-{{figure:cle-a04e11d2}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Conceptual photography extended photography from the art of seeing to the art of language, and directly shaped today's image-text studies, archive art and image production in the social-media age; its institutional critique also wrote the script in advance. When algorithmic platforms become the new galleries, the conceptual question, who defines value, has only changed its stage.

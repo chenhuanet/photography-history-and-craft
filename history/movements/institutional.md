@@ -155,33 +155,28 @@ updated: '2026-12-01'
 
 
 ## English
-
-Colonial governments, museums, railway companies and survey offices hired photographers to record territory, monuments, racial types and resources according to lists. Images were numbered, classified and bound into retrievable evidence; they recorded objects and produced objects that could be managed.
+Colonial governments, museums, railway companies and survey offices hired photographers to record territory, monuments, racial types and resources according to lists. Images were numbered, classified and bound into retrievable evidence; they recorded objects and produced objects that could be managed. The scale of such imagery peaked in the second half of the nineteenth century: the Great Trigonometrical Survey of British India, railway companies, museum ethnography departments and geographical societies were the main employers; photographers worked from project lists, and photographs entered archive systems when they came home.
 
 ### List
 
-Photographers worked from lists: what to shoot, from which angle, with what caption. The archive's order was written before the shutter.
+Photographers worked from lists: what to shoot, from which angle, with what caption, all prescribed. The archive's order was written before the shutter. The lists often came with survey drawings and engineering reports, so the photographs were part of the acceptance material, and their numbers, place names and dates had to match the drawings.
 
 ### Type
 
-Colonial archives often photographed people as types, frontal, profile, full body, like specimens. Individuals were flattened into categories, and the photograph helped produce what it claimed only to record.
+Colonial archives often photographed people as types, front, profile and full length, like specimens. The individual was pressed into a category, and the photograph thus helped manufacture what it claimed only to record. Typological photographs usually required the sitter to stand still, facing the lens or turned sideways, with posture and dress prescribed for comparability; the classificatory impulse of anthropology and the administrative need for comparability met here.
 
 ### Retrieval
 
-Numbers and albums make photographs findable, comparable and citable. Retrievability is power: who is included and who is omitted decides what later history can see.
+Numbers and volumes made photographs findable, comparable and citable. Retrievability is power: who is included and who is omitted decides what later history can see. Today's digital archives continue the same logic: catalogues and metadata decide whether a photograph can be found, and therefore whether it can enter the historical narrative.
 
-{{figure:cle-0d92f1c7}}
+### Key facts
 
-{{figure:cle-1233d2c3}}
+Typical employers of institutional photography included colonial survey offices, railway companies, such as the Great Trigonometrical Survey and Indian railways, museums and geographical societies; photographs were usually numbered and bound in route, station and type order, with captions giving place names, dates and survey information. In the later twentieth century many colonial archives were digitized and opened for search, and a reverse-archive movement appeared, adding the sitters' perspectives, renaming places and explaining the colonial context. Institutional archives thus became arenas of argument rather than mere evidence vaults.
 
-{{figure:cle-1d5901cf}}
+### Misconceptions
 
-{{figure:cle-2f8a21aa}}
+First, institutional photography is not neutral recording: lists, numbering and filing all point to management purposes, and the photograph is a tool of governance. Second, typological photographs are not anthropological truth: they serve administrative comparability and differ from the later ethnographic tradition of thick description. Third, digitization is not decolonization: an open catalogue without contextual explanation lets the colonial view persist by default.
 
-{{figure:cle-43af4872}}
+### Influence and legacy
 
-{{figure:cle-7cbe18f0}}
-
-{{figure:cle-16bc1067}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Institutional and archival photography laid the modern system of the image as evidence of governance and left the fundamental questions of archive study: who produces archives, who owns the right of search, and who is excluded from the catalogue. Today's archive fever, stock-photo licensing and image-provenance research all answer the same question: how is the power of the archive balanced?
