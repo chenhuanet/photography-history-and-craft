@@ -129,6 +129,23 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+**代表作品**
+
+- 《名片照》系列（1854年专利，多地收藏）：多镜头相机在一张底片上拍下多个小像，再裁开贴在卡纸上。
+- 《八个姿势》系列：正面、侧面、站、坐、拿书、扶椅，一次曝光产出多张不同姿态。
+- 《拼像》系列：把许多小像拼成一张大图，展示一个群体，比如宫廷或军队。
+
+**背景与影响（续）**
+
+迪斯德里在巴黎经营照相馆，1854年申请了名片照专利。他用一台多镜头相机在一张底片上拍下多个小像，再裁开贴在卡纸上。成本降下来，拍照从一年一次的仪式变成可以送人的日常物件。到1860年代，欧洲和美洲的照相馆都在模仿这套做法。多镜头相机让一次曝光产出多张不同姿态，顾客挑一张，其余也能印出来卖；这套流程把「表情管理」交给了被拍者，也把摄影变成了可复制的商品。迪斯德里拍过演员、作家、政治人物，也拍过王室；卡片背面印着照相馆地址，正面是半身像，收藏者把它们插进相册，像今天的贴纸。肖像因此不再只属于家庭，而进入了一个可流通的公共图像市场。他晚年因竞争和经营不善负债，1890年代在贫困中去世——名片照的发明改变了行业，发明者本人却没有从中得到长久的好处。
+
+**来源**
+
+- 名片照（carte-de-visite）专利与商业史档案
+- 迪斯德里 收藏研究
+- 法国摄影史通论
+
+
 ## English
 
 Disdéri ran a Paris studio and patented the carte-de-visite in 1854. A multi-lens camera exposed several small portraits on one plate; the images were cut apart and mounted on card. Cost fell, and being photographed shifted from an annual ritual to an object one could give away. By the 1860s studios across Europe and the Americas were copying the format.

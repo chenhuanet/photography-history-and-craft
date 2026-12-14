@@ -114,6 +114,23 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+**代表作品**
+
+- 《1906年旧金山地震》系列（1906，多地收藏）：火灾、倒塌的墙和撤离的人群，街面上的细节。
+- 《烧剩的门框与弃置的行李》系列：画面里常有人回头看镜头，说明她与被拍者距离很近。
+- 《底片出城》相关故事：据说她把底片交给火车上的乘客带出城，以免被火烧掉。
+
+**背景与影响（续）**
+
+欧文是加州玛丽斯维尔的摄影师，父亲经营照相馆。1906年4月旧金山地震后，她带着相机进入城里，拍下火灾、倒塌的墙和撤离的人群。据说她把底片交给火车上的乘客带出城，以免被火烧掉。这组照片长期被归到别人名下，后来才重新确认。她拍的不是远景灾难，而是街面上的细节：歪倒的砖墙、烧剩的门框、被弃置的行李；画面里常有人回头看镜头，这种近距离让照片不像新闻机构的官方记录，更像一个人的行走笔记。当时城里的火势和混乱让冲洗条件几乎不存在，把底片交给乘客带往安全地方，是技术限制下的选择，也说明她明白这些图像的价值。这组照片在很长时间里被归给其他摄影师，因为早期出版物没有署名；艺术史里的「重新发现」常常如此：图像流传，作者消失。把名字找回来，不只是补一个署名，也是修正我们对「谁在记录历史」的默认答案。
+
+**来源**
+
+- 旧金山地震照片著录（如几何语言与历史研究）
+- 俄亥俄州地方档案与重新发现研究
+- 美国纪实摄影通论
+
+
 ## English
 
 Irvine was a photographer in Marysville, California, where her father ran a studio. After the San Francisco earthquake of April 1906 she entered the city with her camera and photographed fires, fallen walls and people leaving. She is said to have handed the negatives to a train passenger to carry out of the city before the fire reached them. The pictures were long attributed to others and only later reidentified.

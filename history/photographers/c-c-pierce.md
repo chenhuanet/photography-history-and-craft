@@ -143,6 +143,23 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+**代表作品**
+
+- 《洛杉矶新街区》系列（19世纪末–20世纪初）：站在路中央，透视把街道拉长，尽头留一栋刚完工的楼。
+- 《西班牙传教站与旧屋》系列：正在被拆或改造的建筑，记录有抢救性质。
+- 《原住民类型影像》系列：服饰整齐，背景干净，表情克制，把活生生的社群压缩成可分类的图像。
+
+**背景与影响（续）**
+
+皮尔斯在洛杉矶开照相馆，客户包括地产商、报社和地方机构。他拍新盖的楼、待售的地、刚通车的街，也拍教区老屋、矿区和原住民。商业摄影要求快、清楚、可复制，这套习惯反而让他的底片成了地方史最细的一份底账。他拍新街区时会站在路中央，让透视把街道拉长，照片的用途很直接：告诉东部来的买家，这里有路、有水、有未来；正因如此，画面里很少出现穷人、工地事故或空置的店面。他拍原住民人物多被安排成「类型」，这类照片保存了服饰与生活细节，也把活生生的社群压缩成可分类的图像——今天使用它们，必须同时说明这两件事。
+
+**来源**
+
+- 洛杉矶地方史档案与皮尔斯底片著录
+- 加州摄影史研究
+- 商业摄影与地方史通论
+
+
 ## English
 
 Pierce ran a photographic studio in Los Angeles, working for developers, newspapers and local institutions. He photographed new buildings, land for sale and freshly paved streets, as well as old missions, mining districts and Native communities. Commercial work demanded speed, clarity and reproducibility; that habit turned his negatives into one of the finest ledgers of local history.

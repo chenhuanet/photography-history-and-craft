@@ -94,6 +94,23 @@ updated: '2026-12-01'
 
 照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
+**代表作品**
+
+- 《干草堆》系列（绘画，与摄影并读的参照）：同一对象在不同光线下反复画，与摄影的连拍意识相近。
+- 《教堂立面》系列（绘画，参照）：时间拆成若干瞬间的另一种方式。
+- 《睡莲》系列（绘画，参照）：晚期对光与水的持续观察。
+
+**背景与影响（续）**
+
+莫奈是印象派画家，不是职业摄影师。他留下署名摄影作品极少，本站收录的相关影像多为同代事件与场景照片。这一页因此不按「摄影家作品」来写，而谈他与摄影的关系：他收藏照片、与摄影家交往，并在构图和系列化观看上受其影响。19世纪后期，照片便宜、可携带、能记录瞬间姿态，画家用它作素材、比对和记忆；莫奈更多依赖现场写生，但他并不排斥照片提供的「另一种看」。他画干草堆、教堂立面、睡莲，同一对象在不同光线下反复画，这种把时间拆成若干瞬间的做法，与摄影的连拍意识相近；差别在于：照片自动记录，画画要一笔一笔重来。把莫奈放进摄影家栏目，是索引结构留下的位置；更准确的说法是：他处在摄影被普遍使用的时代，并与之互相影响。阅读时应把这一页当作关系说明，而非作品介绍。
+
+**来源**
+
+- 印象派与摄影关系研究文献
+- 莫奈展览档案
+- 19世纪视觉文化通论
+
+
 ## English
 
 Monet was an Impressionist painter, not a professional photographer. Very few photographs signed by him exist, and most related images in this archive are period scenes. This page therefore does not present him as a photographer but discusses the relationship: he collected photographs, knew photographers and was affected in composition and serial seeing.

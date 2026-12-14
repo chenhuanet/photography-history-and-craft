@@ -120,6 +120,23 @@ updated: '2026-12-01'
 
 这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
+**代表作品**
+
+- 《纽黑文的渔妇》系列（1840年代，与亚当森合作）：背着鱼篓的妇女站得直，手上有活，眼睛不躲。
+- 《爱丁堡街景与肖像》系列（1840年代）：纸质负片拍肖像、街景和渔村，纸纹留在照片上。
+- 《绘画素材照片》系列：希尔始终是画家，拍照是为了收集素材，也会在照片上动笔。
+
+**背景与影响（续）**
+
+希尔原本是风景画家，1843年为了画一幅大型教会会议画，需要记录数百位代表，于是与化学家亚当森合作拍照。两人在爱丁堡开设工作室，用纸质负片拍肖像、街景和渔村。合作只持续到1848年亚当森早逝，却留下了摄影史上最早一批有社会温度的肖像。卡罗法用纸涂感光盐，曝光后得到纸负片，再接触印相；纸纹会留在照片上，细节不如银版锐利，但可以反复印制。正是这种「不完美」，让人物的衣服、手和背景有了绘画般的层次。希尔和亚当森常去爱丁堡附近的纽黑文，拍下背着鱼篓的妇女；照片没有把她们写成「风俗类型」，而是留下了具体的人：谁在笑，谁累了，谁的披肩旧了。看这些照片，可以注意人物的手——那是画家最在意、也最难拍好的部分。
+
+**来源**
+
+- 希尔与亚当森合作档案（苏格兰国家肖像画廊等）
+- 卡罗法工艺研究
+- 摄影史通论
+
+
 ## English
 
 Hill was a landscape painter. In 1843, needing to record hundreds of delegates for a large painting of a church assembly, he began photographing them with the chemist Robert Adamson. They opened a studio in Edinburgh and used paper negatives for portraits, street scenes and fishing villages. The partnership ended with Adamson's early death in 1848, leaving one of the earliest bodies of portraiture with social warmth.

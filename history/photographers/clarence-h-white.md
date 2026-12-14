@@ -113,6 +113,23 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+**代表作品**
+
+- 《窗边》系列（1900年代前后）：女人的侧脸几乎融进窗帘，只有手和领口是清楚的。
+- 《自家人与邻居》系列（1900–20年代）：孩子读书、母亲缝衣、雪后的小路，柔焦没有把生活美化，反而让它显得易碎。
+- 《教学与商业应用》系列：课程包括构图、暗房和商业应用。
+
+**背景与影响（续）**
+
+怀特是画意摄影在美国的代表人物。他原本在俄亥俄州做账，业余拍照，作品被杂志发表后进入纽约圈。与欧洲画意摄影不同，他很少拍古装或寓言，更常拍自家人、邻居和窗前的光。1900年后他投入教学，影响了一整代商业与艺术摄影师。他在哥伦比亚大学和自办学校教书，课程包括构图、暗房和商业应用；学生后来进入杂志、广告和电影。画意摄影作为一种风格衰落了，但「先把光安排好，再按快门」的教学方法留了下来。他的特别之处，是把柔焦、留白和层次用在非常普通的题材上——柔软的处理没有把生活美化，反而让它显得易碎。
+
+**来源**
+
+- 怀特 收藏与教学档案研究
+- 美国画意摄影史通论
+- 纽约摄影圈文献
+
+
 ## English
 
 White was a leading American pictorialist. He worked as a bookkeeper in Ohio, photographed in his spare time and entered New York circles after his pictures were published. Unlike European pictorialists, he rarely staged costume or allegory, preferring his own family, neighbours and window light. After 1900 he devoted himself to teaching and shaped a generation of commercial and art photographers.

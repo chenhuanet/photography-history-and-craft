@@ -136,6 +136,23 @@ updated: '2026-12-01'
 
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
+**代表作品**
+
+- 《沙尘暴与佃农》系列（1935–36，农业安全局档案）：黑云压到地面，栅栏只剩一条线——那不是「风景」，而是正在失去土地的人看到的天气。
+- 《牛头骨照片》（1930年代，争议作品）：把牛头骨移到干裂的地上拍照，被报纸指责伪造灾情。
+- 《工业与航空系列》（离开FSA后）：风格变得更规整，少了早期那种尘土味。
+
+**背景与影响（续）**
+
+罗思坦是农业安全局（农业安全局）摄影项目最年轻的成员之一。1936年他被派到美国中西部，记录沙尘暴和佃农的生活。他的照片讲究构图，人物站得稳，光线清楚，这既是优点也是麻烦：越像「好照片」，越容易被质疑是在替政府做宣传。牛头骨争议的争论关键不在骨头真假，而在「代表性」：一张照片能否代表一片地区？摄影记者后来学会在说明里交代拍摄方法，这次争议是早期最清楚的教训之一。离开FSA后，他在军队、杂志和大学之间工作，这也说明一个事实：纪实摄影的样子，很大程度上由委托方决定——谁出钱，照片就朝谁需要的方向站。
+
+**来源**
+
+- 农业安全局（农业安全局）照片档案（美国国会图书馆）
+- 罗思坦传记与研究文献
+- 美国纪实摄影通论
+
+
 ## English
 
 Rothstein was one of the youngest photographers in the Farm Security Administration project. Sent to the Midwest in 1936 to record dust storms and tenant farmers, he made pictures with firm composition, steady subjects and clear light. That was both a strength and a problem: the more they looked like good photographs, the more easily they could be accused of advertising the government's case.

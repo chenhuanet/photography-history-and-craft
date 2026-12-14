@@ -120,6 +120,23 @@ updated: '2026-12-01'
 
 照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
+**代表作品**
+
+- 《约塞米蒂山谷》系列（1940年代–50年代，各地收藏）：岩壁、雪与松林，区域系统的示范。
+- 《月升》（1941年前后）：新墨西哥的荒原与月光。
+- 《国家公园委托作品》（1940年代–60年代）：照片进入报告、听证会与日历，既被当作艺术，也被当作证据。
+
+**背景与影响（续）**
+
+亚当斯的名字几乎等同于美国西部风景：约塞米蒂的岩壁、内华达山脉的雪、国家公园的松林。他真正的贡献不在「拍了什么」，而在把曝光和冲洗变成一套可以讲授、可以重复的方法。他与弗雷德·阿彻整理的区域系统，把从深黑到纯白的影调分成十级，让摄影师在按快门之前就知道成片会落在哪一段。他少年时练钢琴，一度想当职业乐手；音乐训练留下的不是技巧，而是对「段落」和「强弱」的敏感。他拍国家公园，也替环保组织做委托，照片进入报告、听证会与日历——这层用途常被忽略：那些看起来纯粹的风景，其实一直在为「这片地该不该被开发」投票。他的方法被后世无数风景摄影师继承，也常被批评过于「完美」；区域系统至今仍是黑白摄影教学的基础。
+
+**来源**
+
+- 区域系统著作（《相机与镜头》《负片与 prints》等）
+- 约塞米蒂与国家公园档案
+- 美国摄影史通论
+
+
 ## English
 
 Adams's name is almost synonymous with the American West: the walls of Yosemite, the snow of the Sierra Nevada, the pines of the national parks. His real contribution, though, was not what he photographed but turning exposure and development into a teachable, repeatable method. The zone system he worked out with Fred Archer divided tonal values from black to white into ten zones, so a photographer could know before pressing the shutter roughly where the print would land.

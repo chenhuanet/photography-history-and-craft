@@ -114,6 +114,23 @@ postwar 时期他大量使用彩色胶片，颜色艳，对比强，衣服和背
 
 照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
+**代表作品**
+
+- 《兰斯顿·休斯肖像》（1920年代，各地收藏）：作家坐得直，身体语言被素墙背景放大。
+- 《佐拉·尼尔·赫斯顿肖像》（1920年代）：固定布景让每个人的身体语言更清楚。
+- 《彩色舞台肖像》（战后时期）：颜色艳，对比强，衣服和背景经常撞在一起。
+
+**背景与影响（续）**
+
+范·韦克滕早年是音乐与戏剧评论家，后来写小说，1920年代成为哈莱姆文艺复兴最重要的白人支持者之一。他给作家、舞者、演员和音乐家拍肖像，数量惊人，大多在自家客厅或后台完成。他的照片不是「纪实」，更像一种社交档案：谁来过，谁正在成名。他拍过兰斯顿·休斯、佐拉·尼尔·赫斯顿、贝茜·史密斯等人，这些照片让当时的黑人文化界进入主流出版，也带来一个老问题：由一位富有的白人同性恋者来「介绍」这个圈子，权力并不对等。照片有用，但不等于平等。战后他大量使用彩色胶片，有人嫌俗，他却像在记录舞台灯光下的另一种真实。
+
+**来源**
+
+- 哈莱姆文艺复兴档案与范·韦克滕 收藏研究
+- 相关编年研究文献
+- 非裔美国人摄影史通论
+
+
 ## English
 
 Van Vechten began as a music and drama critic, then wrote novels, and in the 1920s became one of the most important white patrons of the Harlem Renaissance. He made portraits of writers, dancers, actors and musicians in extraordinary numbers, mostly in his living room or backstage. They are less documentary than social records: who came, who was becoming famous.

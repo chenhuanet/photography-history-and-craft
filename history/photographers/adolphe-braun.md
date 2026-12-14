@@ -137,6 +137,23 @@ updated: '2026-12-01'
 
 照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
+**代表作品**
+
+- 《阿尔萨斯风景系列》（1850年代，多处收藏）：村庄、葡萄园和山路，对象摆正、分开、逐一刻画，像整理一套标本。
+- 《花卉图册》（1850年代，多处收藏）：温室里的花，用均匀光线把细节压到边缘也不丢失。
+- 《卢浮宫名画复制集》（1850年代，卢浮宫等）：碳印工艺放大底片，把画作做成可以反复印制的「原件副本」。
+
+**背景与影响（续）**
+
+布劳恩原本做纺织品图案设计，1848年前后才认真转入摄影。这个出身很重要——他关心的不是「像不像人」，而是花纹、层次和可复制性。1850年代，他用碳印工艺放大底片，把卢浮宫的画、阿尔萨斯的风景和成百上千种花做成大尺寸图册，卖给艺术家、学校和收藏者。碳印用颜料而非银盐成像，色调厚，耐晒，适合长期陈列；底片放到阳光下曝光，再用锯末转移显影，能做出接近一米宽的成品。尺寸一大，照片就不再是夹在相册里的物件，而是可以挂在教室里讲课的图版——这套「图像档案」生意，是他对摄影史最实际的贡献。
+
+**来源**
+
+- 巴黎摄影史料与布劳恩图册著录
+- 19世纪摄影工艺史（碳印工艺研究）
+- 阿尔萨斯地方档案
+
+
 ## English
 
 Braun trained as a designer of textile patterns and only turned seriously to photography around 1848. That background mattered: he cared less about likeness than about pattern, tonal separation and reproducibility. In the 1850s he used the carbon process to enlarge negatives, turning paintings in the Louvre, the landscapes of Alsace and hundreds of flowers into large plates sold to artists, schools and collectors.

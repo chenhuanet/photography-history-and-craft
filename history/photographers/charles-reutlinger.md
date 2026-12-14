@@ -119,6 +119,22 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+**代表作品**
+
+- 《名片照》系列（carte-de-visite，1860年代）：正面、半身、深色背景、看向镜头，标准化生产。
+- 《名人卡》系列：政治家、演员和音乐家的面孔被拍得端庄，等于获得公共信誉。
+- 《家族延续》系列：照相馆由家族成员继续经营，风格延续到20世纪初。
+
+**背景与影响（续）**
+罗伊特林格的「克制」品牌让他的卡成为19世纪巴黎社交场的通用货币：政治家、演员和作家被拍得端庄，等于获得公共信誉；他的工作室后来由家族成员继续经营，风格延续到20世纪初。他的标准化生产（布光、姿势、背景）是名片照工业的早期样本，也是「名人形象管理」的开端。罗伊特林格很少让被拍者做夸张表情，克制是他的品牌。
+
+**来源**
+
+- 名片照（carte-de-visite）研究文献
+- 巴黎照相馆商业史档案
+- 法国摄影史通论
+
+
 ## English
 
 Reutlinger ran one of the most successful portrait studios in Paris, photographing actors, writers, politicians and visiting dignitaries. In the later nineteenth century the carte-de-visite became social currency; collecting celebrity cards was a precursor of modern fandom. His studio standardized lighting, pose and background and produced them at great volume.

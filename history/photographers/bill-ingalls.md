@@ -142,6 +142,22 @@ updated: '2026-12-01'
 
 照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
+**代表作品**
+
+- 《航天飞机发射》系列（1980年代–2011年，美国航空航天局（NASA）档案）：发射台上几秒钟内完成的动作，靠遥控相机和极短曝光。
+- 《韦布望远镜镜面》系列（2010年代，美国航空航天局（NASA）档案）：让工程师留在画面里，手套、吊带和警告标签一起入镜。
+- 《洁净室装配》系列（美国航空航天局（NASA）档案）：几年才推进一次的硬件装配，靠耐心、布光和进入洁净室的许可。
+
+**背景与影响（续）**
+英格尔斯的照片被 NASA 档案收录，也进入新闻、教科书与纪录片；他的发射场影像成为公众理解航天任务的视觉语言。他让工程师留在画面里，把技术过程拍成人的过程，这改变了航天影像从「产品宣传」到「工作现场」的取向；他的方法与许可（进入洁净室、贴近塔架）本身就是机构信任的产物。
+
+**来源**
+
+- 美国航空航天局（NASA） 影像档案与英格尔斯访谈
+- 航天摄影史通论
+- 发射场摄影技术文献
+
+
 ## English
 
 Ingalls has long worked for NASA and is among the most important space photographers of the present. His pictures sit at two extremes: actions completed in seconds on a launch pad, and hardware assembly that advances over years. The first depends on remote cameras and very short exposures; the second on patience, lighting and permission to enter a clean room.

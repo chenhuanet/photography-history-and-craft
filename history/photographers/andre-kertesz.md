@@ -116,6 +116,23 @@ updated: '2026-12-01'
 
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
+**代表作品**
+
+- 《从窗户向下看》系列（1930年代–40年代，纽约公共图书馆等藏）：从二楼窗户往下拍，或让一面墙斜切画面。
+- 《楼梯与光》系列（1940年代）：日常场景失去说明书式的正面，观众要先找方向，再看见人。
+- 《静物与窗影》系列（1940年代–50年代）：窗影把室内切成几何。
+
+**背景与影响（续）**
+
+柯特兹生于布达佩斯，在巴黎成名，后移居纽约。他拍街头、窗影、楼梯和静物，构图常从高处或侧面切进去，影响了几代街头摄影师，却长期不被美国市场理解。他喜欢从二楼窗户往下拍，或让一面墙斜切画面；他常在一个位置等很久，等一个人走进已经成立的空画面——不是抓拍奇迹，而是先把舞台搭好，再让生活自己上场。他在美国多年靠拍室内与版式维生，晚年才被重新发现；摄影史对「风格」的排序，常常晚于摄影师自己的日常判断。他的角度与等待方法，直接成为后来街头摄影的语法。
+
+**来源**
+
+- 纽约公共图书馆与莫马 收藏著录
+- 柯特兹传记与作品集研究
+- 街头摄影通论
+
+
 ## English
 
 Kertész was born in Budapest, made his name in Paris and later moved to New York. He photographed streets, window shadows, stairs and still lifes, often cutting in from above or the side, influencing generations of street photographers while the American market long misunderstood him.

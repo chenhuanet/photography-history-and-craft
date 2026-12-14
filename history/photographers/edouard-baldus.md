@@ -136,6 +136,23 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+**代表作品**
+
+- 《法国历史建筑》系列（1851年起，使命委托）：系统拍摄教堂与古迹，斜切立面让浮雕显出层次。
+- 《铁路与桥梁》系列：桥很高，隧道很长，人很小；常把人或马车放进画面，作为比例尺。
+- 《蛋白照片图册》：大画幅玻璃负片和蛋白纸，棕紫色，层次细，适合装订成册。
+
+**背景与影响（续）**
+
+巴尔杜原籍普鲁士，1830年代到巴黎学画，后来转向摄影。1851年他参加法国历史建筑摄影使命，系统拍摄教堂与古迹；随后又受铁路公司委托，记录桥梁、隧道和沿线风景。他的大画幅蛋白照片以构图稳、细节多、尺度感强著称。政府需要一套可用于修复和宣传的图像，巴尔杜的任务是把建筑拍得准确又体面：他会等到光线斜切立面，让浮雕显出层次；也会在照片边缘留出空间，让建筑不与画面打架。这些选择后来成了建筑摄影的基本语法。铁路照片的难点是尺度：桥很高，隧道很长，人很小；他也会从高处俯拍，让线路像一笔画穿过地形。工程因此不只是工程，而是一种新的国土观看方式。照片的「漂亮」有明确用途：让花钱的人相信工程值得——图册送给部长、工程师和投资者，是工作报告，也是礼物。
+
+**来源**
+
+- 法国历史建筑摄影使命档案
+- 铁路公司委托图册著录
+- 法国摄影史通论
+
+
 ## English
 
 Born in Prussia, Baldus went to Paris in the 1830s to study painting and later turned to photography. In 1851 he joined the French mission to photograph historic buildings, systematically recording cathedrals and monuments. Railway companies then commissioned him to document bridges, tunnels and the landscapes along their lines. His large albumen prints are known for stable composition, dense detail and a strong sense of scale.

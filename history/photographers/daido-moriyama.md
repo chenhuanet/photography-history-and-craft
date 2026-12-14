@@ -119,6 +119,23 @@ updated: '2026-12-01'
 
 这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
+**代表作品**
+
+- 《挑衅》（provoke，1960年代，参与杂志）：以「粗糙、摇晃、模糊」风格拍东京街头。
+- 《东京碎片》系列（1960年代–70年代）：广告牌、巷口、腿和霓虹的碎片。
+- 《东京》（1980年代–90年代，写真集）：大量复制、裁切、重复使用底片，反对精致原作。
+
+**背景与影响（续）**
+
+森山大道1960年代进入日本摄影圈，参与《Provoke》杂志，以「粗糙、摇晃、模糊」（are-bure-boke）风格拍东京的街头、小巷和消费社会。他大量复制、裁切、重复使用自己的底片，反对精致原作。他不用三脚架，常在移动中按下快门，胶片也故意冲得颗粒很重；技术上的失控让城市显得不稳定，而不是被整理好的风景。他反复翻拍自己的照片，在印刷品、展览和书中重复使用，原作的光环被消耗掉，图像像街头传单一样流通。他的东京不是明信片，而是广告牌、巷口、腿和霓虹的碎片——城市太大，摄影师只能抓几块碎片，承认自己看不全。他是日本战后摄影最重要的声音之一。
+
+**来源**
+
+- 《Provoke》杂志影印与研究
+- 森山大道作品集与展览档案
+- 日本战后摄影通论
+
+
 ## English
 
 Moriyama entered Japanese photography in the 1960s and joined Provoke, photographing Tokyo streets, alleys and consumer culture in the are-bure-boke style—rough, blurred, out of focus. He copied, cropped and reused his own negatives, rejecting the polished original.

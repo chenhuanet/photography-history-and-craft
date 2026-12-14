@@ -114,6 +114,22 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+**代表作品**
+
+- 《巴黎公社街垒》系列（1871，多地收藏）：被摧毁的街垒、广场和建筑，公社时期少见的现场影像。
+- 《裸体研究》系列（19世纪照相馆生意）：身体被摆成雕塑的样子，卖给画家当参考。
+- 《废墟与空场》系列：画面里通常没有人，只有人刚离开的痕迹。
+
+**背景与影响（续）**
+布拉凯的公社影像与同期其他记录一起，成为研究巴黎公社街垒位置与损毁程度的图像证据；他的照相馆在19世纪后半叶是巴黎商业摄影的代表之一。他的裸体研究被画家用作参考，也进入收藏市场；他的「记录者」身份至今被讨论——照片保存了现场，但拍摄选择（何时在场、拍谁、交给谁）本身就是立场。
+
+**来源**
+
+- 巴黎公社影像研究（如布拉凯图录）
+- 19世纪照相馆商业史
+- 法国摄影史通论
+
+
 ## English
 
 Braquehais ran a portrait studio in Paris, making his living mainly from portraits and nude studies. During the Paris Commune of 1871 he took his camera into the streets and photographed ruined barricades, squares and buildings. The series is one of the few on-the-spot records of the Commune, and it later caused him trouble: having photographed the insurgents did not mean taking their side, but in the aftermath that was hard to explain.

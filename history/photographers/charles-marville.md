@@ -142,6 +142,23 @@ updated: '2026-12-01'
 
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
+**代表作品**
+
+- 《老街巷》系列（1850年代）：墙皮剥落，招牌歪着，路面有水——相机放低，让巷子显得更窄，尽头更远。
+- 《新巴黎》系列（改造后）：整齐、明亮、线条笔直，树刚种下，灯柱还没有锈。
+- 《城市家具》系列：街灯、饮水台、公共厕所和栏杆的系统拍摄。
+
+**背景与影响（续）**
+
+马维尔原为插画家，1850年代转向摄影，受巴黎市政机构委托记录城市改造。他拍老城狭窄的巷子、快要消失的门牌和墙面，也拍新开的林荫大道、公园与街灯。两组照片常被放在一起看，像手术前后的片子。改造后的照片整齐、明亮、线条笔直，能看到「现代城市」如何被拍成一种标准像：对称、干净、可管理。他还系统拍摄了街灯、饮水台、公共厕所和栏杆，这些物件今天看来琐碎，却是城市治理最具体的部分：谁可以在哪里喝水、在哪里停留、在哪里被看见。照片因此不只是美学材料，也是行政档案——马维尔的影像被巴黎市政机构长期使用，成为奥斯曼改造的图像底账。
+
+**来源**
+
+- 巴黎市政档案与马维尔 收藏著录
+- 奥斯曼改造研究文献
+- 法国摄影史通论
+
+
 ## English
 
 Marville began as an illustrator, turned to photography in the 1850s and was commissioned by the Paris administration to record urban change. He photographed narrow lanes, disappearing house numbers and walls, as well as the new boulevards, parks and street lamps. The two bodies of work are usually seen together, like before-and-after scans.

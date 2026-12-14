@@ -116,6 +116,22 @@ updated: '2026-12-01'
 
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
+**代表作品**
+
+- 《威尼斯月光》系列（19世纪中叶）：暗房和底片上做了大量处理，有的把白天拍的建筑与夜晚的天空合成，有的手工加亮窗子。
+- 《圣马可与运河》系列：贡多拉停在固定位置，行人被等到走开，水面平得像布。
+- 《旅游图册》系列：按景点编号，游客可以勾选购买。
+
+**背景与影响（续）**
+纳亚的图册成为19世纪威尼斯旅游影像的标准之一，他的「月光」合成与手工加亮被后来的风景摄影继承；今天他的照片是研究威尼斯19世纪建筑外观（已被修复、改建或沉没）的重要图像档案。他的商业模式（编号、勾选、批量）是旅游影像工业化的早期样本。也正因如此，他的照片保存了大量后来被修复、改建或沉没的建筑外观。
+
+**来源**
+
+- 纳亚图册与威尼斯档案著录
+- 19世纪旅游摄影史研究
+- 威尼斯地方史通论
+
+
 ## English
 
 Born in northern Italy, Naya ran a studio in Venice specializing in city views and architectural details. In the mid-nineteenth century European travellers began buying photographs as souvenirs, and his business caught that demand. He photographed St Mark's, the canals and palaces, and also moonlit scenes, which required long exposures and finishing: technique as much as commerce.

@@ -116,6 +116,23 @@ updated: '2026-12-01'
 
 照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
+**代表作品**
+
+- 《移民母亲》（1936，农业安全局档案）：加州一个豌豆采摘营地遇到一位母亲和几个孩子，拍了六张，选了母亲一手托脸、两个孩子靠在肩上的一张。
+- 《白使面包队》（1930年代，旧金山）：一个男人背对镜头，手插口袋，围栏斜切画面——没有拍脸，因为那种姿势比表情更能说明「等待」。
+- 《政府委托与后期》系列：为政府拍摄意味着照片要能说服人；兰格在说明文字上很谨慎，常写明地点、人数和作物。
+
+**背景与影响（续）**
+
+兰格在纽约学摄影，后在旧金山开肖像工作室。1930年代经济危机让她走上街头，拍失业者、流动工人和受灾农户。她后来为政府农业机构工作，照片被用于报告和报纸。《移民母亲》成为那个时代最广为人知的图像之一，也让她一生都在解释这张照片是怎么拍到的：照片发表后引起救助，也让被拍者觉得自己被利用，兰格后来承认，她没有问对方的名字。这定下了她后来的方法：先找身体，再找故事。为政府拍摄意味着照片要能说服人：贫穷需要被看见，但不能让纳税人觉得钱白花。战后她拍过公共辩护人、监狱和城市更新，语气比战前更冷静。她是二十世纪纪实摄影的核心人物之一。
+
+**来源**
+
+- 农业安全局（FSA）照片档案（美国国会图书馆）
+- 兰格传记与研究文献
+- 美国纪实摄影通论
+
+
 ## English
 
 Lange trained in New York and later ran a portrait studio in San Francisco. The Depression sent her into the streets to photograph the unemployed, migrant workers and farm families. She later worked for a government agricultural agency, and her pictures appeared in reports and newspapers. Migrant Mother became one of the most widely reproduced images of the era and left her explaining for the rest of her life how it was made.

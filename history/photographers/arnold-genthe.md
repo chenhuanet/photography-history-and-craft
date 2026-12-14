@@ -122,6 +122,23 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+**代表作品**
+
+- 《1906年旧金山地震》系列（1906，多地收藏）：起火、撤离和成片废墟，仓促的准确。
+- 《旧金山唐人街》系列（1900年代–10年代）：店铺、祭坛、孩子和老人，光影讲究，气氛浓。
+- 《奥托克罗姆彩色肖像》（1920年代–30年代）：演员、舞者和朋友，像私人相册。
+
+**背景与影响（续）**
+
+根特生于柏林，1895年到旧金山，原本教语言，后来靠肖像摄影谋生。1906年4月18日清晨地震发生时，他抓起一台借来的相机走上街头，拍下起火、撤离和成片废墟。这组照片让他出名，也让他此后一生都在处理同一个问题：镜头面对的灾难，究竟该被当作新闻、艺术，还是证据。也有争议——部分底片在冲洗和印制时被修过，浓烟被加强，构图被裁得更戏剧化；记录与修饰，从他这里就开始纠缠。晚年他转向奥托克罗姆，拍演员、舞者和朋友；彩色片曝光慢，颗粒粗，他却喜欢那种像水彩一样的柔度。
+
+**来源**
+
+- 地震照片著录（如几何语言与历史研究）
+- 旧金山摄影史料
+- 美国纪实摄影通论
+
+
 ## English
 
 Born in Berlin, Genthe arrived in San Francisco in 1895 to teach languages and ended up making his living from portraiture. When the earthquake struck at dawn on 18 April 1906, he took a borrowed camera into the streets and photographed the fires, the evacuation and the ruins. The pictures made his name and left him with a question he never quite resolved: should disaster be photographed as news, as art, or as evidence?
