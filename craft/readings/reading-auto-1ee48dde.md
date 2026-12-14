@@ -28,7 +28,6 @@ work: auto-1ee48dde
 把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看标题里的年限与追问，再看画面：女孩的手与机器提示劳动强度；最后看说明：档案编号与来源。海因的照片之所以有效，是因为标题与画面互相作证——单独一张是肖像，配上数据就成了证词。这种「影像加数据」的方法后来成为社会纪实摄影的标准范式：雅各布·里斯的《另一半人是怎么生活》、Farm Security Administration 的农场档案，都延续这条路径——图像提供情感，数据提供事实，两者相触才能推动改变。这种「影像加数据」的方法后来成为社会纪实摄影的标准范式：雅各布·里斯的《另一半人是怎么生活》、农业安全局的农场档案，都延续这条路径——图像提供情感，数据提供事实，两者相触才能推动改变。海因本人说过，他的相机是「了解人性的工具」；照片的意义不在单张影像，而在整套档案构成的公共证词。
 
 ## English
-
 **Question**
 
 Why do Lewis Hine's child-labour photographs work?
@@ -47,5 +46,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title's years and its question first; then the frame: the girl's hands and the machine describe the intensity of the work; finally the record: archive number and source. Alone a portrait, with data a testimony.
+Read the title's years and its question first; then the frame: the girl's hands and the machine describe the intensity of the work; finally the record: archive number and source. Alone a portrait, with data a testimony.**Background**
 
+Lewis Hine (1874-1940) was trained in sociology and worked successively for the National Child Labour Committee and the children's bureau of the U.S. Department of Labor, using the camera as an instrument of investigation and entering factories, mining districts and immigration stations. Public debate over child labour in the United States reached a peak around 1906, and Hine's photographs supplied tangible testimony for legislative argument. The archive number and the NARA marker in the record show that the image belongs to the system of the U.S. National Archives and Records Administration, where it can be searched, cited and reused. Hine himself called his camera an instrument for understanding humanity; the meaning of the photographs lies not in any single image but in the public testimony made by the whole archive.
+
+
+**Why it matters**
+
+The image-plus-data method later became the standard paradigm of social documentary photography: Jacob Riis's How the Other Half Lives and the Farm Security Administration's farm files both follow the same path - the image supplies feeling, the data supplies fact, and only when the two meet can change be pushed. The years and the question in the title are the core of Hine's method: number and rhetoric together form a chain of evidence, while the frame is only the introduction - the girl's hands, the belt and the wheel of the spinner indicate the intensity of the labour. Put the question back beside the record fields and the frame is no longer neutral scenery: the shooting point, the title and the manner of filing decide together who is seen.

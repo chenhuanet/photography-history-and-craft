@@ -54,7 +54,6 @@ updated: '2026-12-11'
 远离地球的相机决定我们看见什么：它选择拍什么、在什么亮度下拍、把什么交给公众。把问题放回记录字段，画面就不再是中性风景——是任务、归档与许可共同决定了这颗小天体的可见性。观看时先读记录里的年代与任务名，再看画面里的暗点与星场，最后回到说明：这颗天体小到几乎只是几个像素，没有说明就什么都不是。补充：观看时把「暗点与星场」当作信息极少的画面来读——没有说明，它就什么都不是；说明文本把几个像素变成可检索的天体记录。任务、归档与许可共同决定了这颗小天体的可见性：这是「远离地球的相机」决定我们看见什么的直接证据。再补充：新视野号的任务相机在远距离目标上反复受测，说明这颗天体的影像是任务测试的一部分；观看时把「测试」与「记录」分开读：它既是工程数据，也是公共图像。把问题放回记录字段，画面就不再是中性风景。观看时记住：先看记录里的年代与任务名，再看画面里的暗点与星场，最后回到说明——这颗天体小到几乎只是几个像素，没有说明就什么都不是。
 
 ## English
-
 ### Question
 
 How does a camera far from Earth decide what we get to see?
@@ -74,5 +73,9 @@ The distance in this image is doubled: the object sits at the solar system's edg
 
 ### Why it matters
 
-A camera far from Earth decides what we see: what to point at, at what exposure, what to hand to the public. Put the question back beside the record fields and the frame stops being neutral scenery — mission, archive and licence together decide this small body's visibility.
+A camera far from Earth decides what we see: what to point at, at what exposure, what to hand to the public. Put the question back beside the record fields and the frame stops being neutral scenery — mission, archive and licence together decide this small body's visibility.### Context
+The faint dot and the star field are the whole content: without the caption it is nothing, and the caption text turns a few pixels into a retrievable record of a celestial body. The mission camera was tested repeatedly on distant targets, showing that the image of this body was part of mission testing; separate testing from record when reading - it is both engineering data and public image.
 
+
+### Why it matters
+Mission, archive and licence together decide this small body's visibility: this is direct evidence that a camera far from Earth decides what we see. Read the record's date and mission name first, then the faint dot among stars in the frame, and finally return to the caption: the object is barely a few pixels - without the caption it is nothing. Without the caption it is nothing; the caption turns a few pixels into a retrievable record of a celestial body.

@@ -56,7 +56,6 @@ updated: '2026-12-11'
 铁路照片总在拍距离，因为铁路本身就是对距离的回答：把山谷、村镇与港口连成时间表。把问题放回记录字段，年代与地点决定了这张桥照站在哪一边。观看这类照片时，可以先读记录字段，再看画面：顺着桥面找轨枕的方向，再沿河谷找聚落与农田，最后把标题里的「距离」落回具体尺寸——桥跨多长、坡有多陡，答案都藏在结构里。补充：观看这类照片时，可以先读记录字段，再看画面：顺着桥面找轨枕的方向，再沿河谷找聚落与农田，最后把标题里的「距离」落回具体尺寸——桥跨多长、坡有多陡，答案都藏在结构里。再补充：距离是铁路的原生语言：轨距、坡度、桥跨，全是距离。把问题放回记录字段，年代与地点决定了这张桥照站在哪一边——「铁路将被拆除」与「铁路值得保存」的转折点。观看时记住：先读记录字段，再看画面：顺着桥面找轨枕的方向，再沿河谷找聚落与农田，最后把标题里的「距离」落回具体尺寸。铁路照片总在拍距离，因为铁路本身就是对距离的回答：把山谷、村镇与港口连成时间表。年代与地点决定了这张桥照站在哪一边：它记录的是即将被保存的过去。
 
 ## English
-
 ### Question
 
 Why do railway photographs keep measuring distance?
@@ -76,5 +75,9 @@ The Talyllyn opened in 1866 and in 1951 became the world's first preserved railw
 
 ### Why it matters
 
-Railway photographs measure distance because the railway is an answer to distance: valleys, villages and ports joined into a timetable. Set the question back beside the fields — date and place decide which side of that turn this bridge photo stands on.
+Railway photographs measure distance because the railway is an answer to distance: valleys, villages and ports joined into a timetable. Set the question back beside the fields — date and place decide which side of that turn this bridge photo stands on.### Context
+The Talyllyn opened in 1866 and in 1951 became the world's first preserved railway: the bridge photograph sits at the turn between the railway will be cut and the railway is worth keeping. It records a past about to be preserved and is itself evidence of the preservation movement. Distance is the railway's native language: gauge, gradient, span - all distances.
 
+
+### Why it matters
+Read the record fields first, then the frame: follow the direction of the sleepers along the bridge deck, then look along the valley for settlements and fields, and finally bring the distance in the title back to concrete dimensions - how long the span is and how steep the gradient, the answers are hidden in the structure. Railway photographs measure distance because the railway is an answer to distance: valleys, villages and ports joined into a timetable. Date and place decide which side of the turn this bridge photo stands on: it records a past about to be preserved, and the bridge span is itself the answer about gauge and gradient.

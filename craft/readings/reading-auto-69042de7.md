@@ -28,7 +28,6 @@ work: auto-69042de7
 把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看标题：报社与就业办公室并列，提示信息与劳动力市场的关系；再看画面：建筑、招牌与人流；最后看说明：档案如何归类。报社照片的价值在于把「信息」物质化：新闻不是抽象概念，而是有地址、有机器、有雇员的工业过程。地址、机器与雇员，是信息工业的三个支点；照片让这三者第一次在同一个画面里可见。地址、机器与雇员，是信息工业的三个支点；照片让这三者第一次在同一个画面里可见。观看时不要只看建筑外观：招牌上的机构名、街区的密度与人流的方向，都是信息工业空间形态的线索——新闻从哪里出发，又流向哪里，都藏在街景里。再补充一点：标题把报社与就业办公室并置，本身就是一种城市叙事——信息与劳动在同一空间被组织，照片记录了这种并置，也记录了它背后的城市经济结构。最后，观看这类照片时可以把标题当线索：机构并置提示了城市功能的空间组合；画面里的建筑、招牌与人流，则是这种组合的视觉证据——信息与劳动，在同一街角相遇。
 
 ## English
-
 **Question**
 
 How do newspaper-office photographs show the information industry?
@@ -47,5 +46,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: newspaper office beside employment office; then the frame: building, signage and foot traffic; finally the record: how the archive classifies. News is an industrial process with an address, machines and employees.
+Read the title first: newspaper office beside employment office; then the frame: building, signage and foot traffic; finally the record: how the archive classifies. News is an industrial process with an address, machines and employees.**Context**
 
+Seattle in this period was a rapidly expanding western port city; the daily newspaper industry and the employment agency appear in the same frame, suggesting a symbiosis between the news business and labour mobility: the paper reported the labour market while depending on employment in the printing and distribution trades. The collection number shows that the photograph comes from a local history collection, part of the city's archive.
+
+
+**Why it matters**
+
+Address, machines and employees are the three fulcra of the information industry, and the photograph makes all three visible in one frame for the first time. Do not look only at the appearance of the building: the institution names on the signage, the density of the block and the direction of the foot traffic are clues to the spatial form of the information industry - where the news departs from and where it flows are hidden in the street scene. The title's juxtaposition of the newspaper office and the employment office is itself a piece of urban narrative: information and labour are organized in the same space, and the photograph records both the juxtaposition and the urban economic structure behind it.

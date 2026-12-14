@@ -100,4 +100,68 @@ A paper negative is developed, then printed as a positive on salt paper. One neg
 - Print on salt paper
 - Fix and wash
 
-Paper fibres soften the image; edges stay looser than a glass negative. Reproducible positives were the step that moved photography from unique object to circulable image - cheaper than daguerreotype, slightly softer, lower contrast. Talbot patented the paper negative in 1841, fixing the negative-to-positive logic. Materials: quality writing paper, silver nitrate, potassium iodide, gallic acid, fixer, wax for translucency. Problems: coarse paper fibre eats detail; underexposure leaves a thin negative; uneven waxing mottles the print. Exercise: print one salt positive from a paper negative and compare how the paper grain appears in negative and in print.
+Work back the exposure from the density of the negative: the thinner the paper negative, the more exposure the print needs. Before waxing for translucency, confirm the negative is fixed and washed.
+
+**A further layer**
+
+The calotype uses a paper negative, and the fibres soften the image so edges stay looser than on glass. Reproducible positives were the step that moved photography from unique object to circulable image — cheaper than the daguerreotype, slightly softer and lower in contrast. Talbot patented the paper negative in 1841, fixing the negative-to-positive logic.
+
+**Materials and conditions**
+
+Quality writing paper, silver nitrate, potassium iodide, gallic acid, fixer, wax for translucency.
+
+**FAQ**
+
+- Coarse paper fibre eats detail.
+- Underexposure leaves a thin negative.
+- Uneven waxing mottles the print.
+
+**Exercise**
+
+Print one salt positive from a paper negative and compare how the paper grain appears in negative and in print.
+
+**History**
+
+Talbot patented the calotype in 1841, and it is the starting point of the negative-to-positive logic. It ran alongside Daguerre's daguerreotype: the daguerreotype was unique and sharp, the calotype soft and printable many times. Wet plate replaced it in the 1850s, but the business model of many prints from one negative was fixed here.
+
+**Materials**
+
+Quality writing paper, silver nitrate, potassium iodide, gallic acid, fixer, wax.
+
+**Examples**
+
+Talbot, *The Irish Wedding* (1844–1846); *The Pencil of Nature* (1853).
+
+**Common mistakes**
+
+Coarse fibre eating detail; underexposure leaving a thin negative; uneven waxing producing patches.
+
+**Exercise**
+
+Print one salt positive from a paper negative and compare the grain in negative and print.
+
+**Sources**
+
+- Talbot's calotype patent.
+- Edition records of *The Pencil of Nature*.
+- Fibre analysis of early paper negatives in photographic history.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
+
+### Method reminder
+
+Work small before full size: try coating, exposure and development each at a small size, find the feel, then enlarge. Leave enough drying and checking time between steps.
+
+### Further reminder
+
+Room temperature and chemical activity are often ignored: fix your conditions first, and the success rate steadies; record the reason every time a sheet fails.

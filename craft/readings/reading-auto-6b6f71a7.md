@@ -28,7 +28,6 @@ Great Exhibition, Agricutlural Implements, HF Talbot, 1851；William Henry Fox T
 把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看路面：谁在移动——观众还是工人；再看招牌与门：展示面向谁；最后看边缘：谁被裁掉——操作机器的劳工往往缺席。世博会照片因此是双重记录：机器被展示，观看机器的人也被展示。展示是一种权力，观看也是一种权力：谁站在机器旁边、谁被排除在画面边缘，决定了世博会的叙事是谁的世博会。展示是一种权力，观看也是一种权力：谁站在机器旁边、谁被排除在画面边缘，决定了世博会的叙事是谁的世博会。观看时先找画面里的动线——观众从哪里来、机器面向哪里；再找被裁掉的区域：操作机器的劳工、维护展馆的工人，往往是世博会影像里缺席的主体。再补充一点：世博会照片的另一个观看线索是「展示的等级」——机器、农产品与殖民展品被安排在不同位置，位置本身就是殖民贸易结构的视觉化；观看时要读出这种排序。最后，观看世博会照片时要把「被展示」与「展示者」分开：机器是展品，观众是被展示的景观，而缺席的劳工才是被掩盖的主体——三个层次，才是世博会影像的完整结构。一句话收束：世博会照片让机器与观众互相展示，缺席者才是关键。
 
 ## English
-
 **Question**
 
 How were the machines of the first world's fair photographed as exhibits?
@@ -49,5 +48,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the ground first: who moves — visitors or workers; then the signs and doors: for whom the display is meant; finally the edge: who is cropped out — the labourers who operated the machines are often absent. The people who watch the machines are also exhibited.
+Read the ground first: who moves — visitors or workers; then the signs and doors: for whom the display is meant; finally the edge: who is cropped out — the labourers who operated the machines are often absent. The people who watch the machines are also exhibited.**Context**
 
+The Great Exhibition was held in the Crystal Palace in Hyde Park, and the structure of glass and iron was itself a manifesto of the industrial age. Photography and the exhibition belonged to the same age of display and needed each other: the fair gave photography its subject, and photography gave the fair its record.
+
+
+**Why it matters**
+
+Display is a kind of power, and viewing is a kind of power: who stands beside the machines and who is pushed to the edge of the frame decides whose exhibition the exhibition is. First find the lines of movement in the frame - where the visitors come from and what the machines face; then find the cropped regions: the labourers who operated the machines and the workers who maintained the hall are the subjects absent from fair imagery. Another clue is the hierarchy of display: machines, agricultural products and colonial exhibits were arranged in different positions, and position itself is the visualization of the colonial trade structure. Separate the exhibited from the exhibitors: machines are exhibits, visitors are exhibited scenery, and the absent labourers are the concealed subject - three layers make the complete structure of fair imagery.

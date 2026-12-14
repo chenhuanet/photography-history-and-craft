@@ -35,7 +35,6 @@ work: cle-6dc287ba
 先看标题：机构与职务的官方命名提示仪式的指向；再看画面：座次安排与视线方向提示等级结构——谁在前排、谁在两侧、谁被让出中心；最后看说明：馆藏如何定位提示收藏语境。殖民合影的观看要点是读出「座位图」：照片不只是记录会议，而是把等级秩序固定为可反复观看的图像——权力因此获得视觉的合法性。观看时把合影当作权力地图：座位即等级，视线即权力。补充：观看时把合影当作权力地图：座位即等级，视线即权力——照片把等级秩序固定为可反复观看的图像。再补充：迪恩·达亚尔记录了殖民政府的正式场合——观看时把座次、站位与服饰遵循官方礼制当作等级结构的视觉化来读。收束：殖民合影的观看要点是读出座位图——照片把等级秩序固定为可反复观看的图像，权力因此获得视觉的合法性。观看时记住：先看标题，再看画面，最后看说明——座次安排与视线方向提示等级结构。座位即等级：座次、站位与服饰遵循官方礼制，照片把等级秩序固定为图像。观看即读图：照片不只是记录会议，而是把等级秩序固定为可反复观看的图像。权力因此获得视觉的合法性。
 
 ## English
-
 **Question**
 
 How does a colonial government group photograph arrange its seating?
@@ -54,5 +53,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: the official naming of institution and office; then the frame: the seating arrangement and the direction of gazes; finally the record: how the holdings position it. The photograph fixes the rank order into an image that can be watched again and again.
+Read the title first: the official naming of institution and office; then the frame: the seating arrangement and the direction of gazes; finally the record: how the holdings position it. The photograph fixes the rank order into an image that can be watched again and again.**Context**
 
+Raja Deen Dayal (1844-1905) was one of the most important photographers of nineteenth-century India. The 1887 group photograph of the Viceroy of India and Council members was taken by Deen Dayal: seating, standing order and dress all followed official protocol. The record fields show that it has entered a museum collection: the group photograph is the visualization of the power space.
+
+
+**Why it matters**
+
+Read the group photograph as a map of power: seating is rank, gaze is power - the photograph fixes the rank order into an image that can be watched again and again. Deen Dayal recorded the formal occasions of colonial government; read the seating, standing order and dress following official protocol as the visualization of rank structure. The photograph does not only record the meeting but fixes the rank order into a repeatedly watchable image, and power thereby gains visual legitimacy.

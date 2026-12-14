@@ -136,7 +136,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Hurley was an Australian photographer who joined an Antarctic expedition in 1911. When the ship was trapped and crushed, he salvaged the negatives and recorded the whole sequence. In the First World War he worked as an official photographer on the Western Front, often combining several negatives into one image to convey the scale of battle, which brought him into conflict with his superiors.
 
 The last 2 plates are period reference images, not works by the subject.
@@ -162,3 +161,27 @@ After the war he worked in commercial, travel and documentary film, in a more po
 {{figure:auto-2901fe40}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Hurley was born in London on 10 February 1885 and moved to Australia with his mother as a youth. He first learned photography, then entered journalism. In 1907 he joined Shackleton's Imperial Trans-Antarctic Expedition as official photographer. From 1915 to 1918, during the First World War, he served as official photographer on the Western Front, and his practice of combining several negatives into one battlefield image brought him into dispute with his superiors. He died in London on 11 August 1941.
+
+**Context and influence**
+
+He is the bridging figure between expedition photography and image narrative. After Shackleton's ship Endurance was crushed by pack ice, he jumped onto the floe to save the glass plates and used the camera to record the whole sinking of the hull. These images became the template of expedition photography: magnificent and dangerous. In the Great War he insisted on a more complete truth, overprinting fire and march into one picture. This questioning of single-frame truth came half a century before news photography norms.
+
+**Representative works**
+
+**The sinking of the Endurance** (1915): consecutive images of the hull going down and survival on the ice.
+**Composited battlefield** (around 1917): Western Front landscapes printed from several negatives.
+**Polar camps** (1907-1912): daily records of tents, sledges and party members.
+
+**Viewing notes**
+
+When viewing his war photographs, first notice the traces of overprinting: two scenes meeting at the sky, tones forced into unity. When viewing expedition photographs, note the tiny proportion of people in the frame. That is not a compositional failure but an honest presentation of polar scale. Image and method must be read together.
+
+**Sources**
+
+Collection records at the UK National Archives and National Museums Scotland.
+Archives and publications related to the Imperial Trans-Antarctic Expedition.
+First World War official photography archives.

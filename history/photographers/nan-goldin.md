@@ -137,7 +137,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Goldin began photographing her circle in Boston and New York in the 1970s: lovers, drag queens, drug users, people with AIDS. The Ballad of Sexual Dependency was shown as a slide show in 1986 and later published, becoming a key text of diaristic and queer photography.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -163,3 +162,27 @@ Many friends died of AIDS or overdose, and the photographs became a memorial lis
 {{figure:today-01-10-img3}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Goldin was born in Washington, D.C. on 16 September 1953, moved with her family to Texas as a youth, studied in Boston in the 1970s, moved to New York around 1978, and recorded her circle with a camera. Lovers, drag queens, drug users and people with AIDS. The Ballad of Sexual Dependency was shown as a slide show in 1986 and later published, becoming an important text of diaristic and queer photography. Her images also long participated in advocacy on drug dependence and public health.
+
+**Context and influence**
+
+She photographs her own people, so nudity, quarrels and illness in the pictures are not spectacle. The sitters know who will see the photographs. This shared risk keeps diaristic photography from being voyeurism. The Ballad was first projected in clubs and cinemas with music and variable length, more like a live event than a closed book. Each screening re-edited the relationships. Many of her friends died of AIDS or overdose, and the photographs became a memorial list. The images moved from private memory to public action.
+
+**Representative works**
+
+**The Ballad of Sexual Dependency** (published 1986): slide show and photo book.
+**The Boston and New York circle** (around 1978-86): early private records.
+**Other ballads** (later publications): continuing private images.
+
+**Viewing notes**
+
+When viewing her photographs, note the visual evidence of trust. Nudity and illness are not made into spectacle; the relation of person and lens is the relation of acquaintances. When viewing the slide show, note the arrangement and music. The work is not closed. Each screening is a new narrative. Her position was never cold observation but being inside.
+
+**Sources**
+
+Publication literature of The Ballad of Sexual Dependency.
+Exhibition catalogues from the Museum of Modern Art and other institutions.
+Studies of queer images and diaristic photography.

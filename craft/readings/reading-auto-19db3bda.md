@@ -35,7 +35,6 @@ work: auto-19db3bda
 
 
 ## English
-
 **Question**
 
 In the estate image, who works and who watches?
@@ -50,9 +49,17 @@ Viña del señor Germán Colm, Mendoza, Argentina, escena de cosecha (Germán Co
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Estate imagery often presents two gazes at once: labourers working inside the frame, the owner's gaze outside it. The name in the title binds land to family; the frame records a harvest scene. Who is photographed as labourer and who as master of the landscape is the core question of such images.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Estate imagery often presents two gazes at once: labourers working inside the frame, the owner's gaze outside it. The name in the title binds land to family; the frame records a harvest scene. Who is photographed as labourer and who as master of the landscape is the core question of such images. The family name in the title is the archiving of this relationship.
 
 **Why it matters**
 
-Read the title first: whose name; then the frame: on whom the labour concentrates; finally the caption: is the owner present. The harvest narrative often covers the relations of labour and land ownership.
+Read the title first: whose name; then the frame: on whom the labour concentrates; finally the caption: is the owner present. The harvest narrative often covers the relations of labour and land ownership: the labourers work inside the frame, the owner's gaze outside it. Who is photographed as labourer and who as master of the landscape is the core question of such images.
+
+**Notes on the record**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
+
+**Why it matters 2**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
 

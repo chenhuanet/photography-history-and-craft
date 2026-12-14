@@ -112,7 +112,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Monet was an Impressionist painter, not a professional photographer. Very few photographs signed by him exist, and most related images in this archive are period scenes. This page therefore does not present him as a photographer but discusses the relationship: he collected photographs, knew photographers and was affected in composition and serial seeing.
 
 ### Why a painter needed photographs
@@ -132,3 +131,21 @@ Placing Monet among photographers is a position left by the index structure. Mor
 {{figure:today-10-21-alt3}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
+
+**Representative works**
+
+**Haystacks** series (paintings, read alongside photography as reference): the same object painted repeatedly in different light, close to photographic seriality.
+**Cathedral facades** series (paintings, reference): another way of splitting time into instants.
+**Water lilies** series (paintings, reference): the sustained late observation of light and water.
+
+**Context and influence**
+
+Monet was an Impressionist painter, not a professional photographer. Very few photographs signed by him exist, and most related images in this archive are period scenes and events. This page therefore does not present him as a photographer of works but discusses his relationship with photography: he collected photographs, knew photographers, and was affected in composition and serial seeing. In the later nineteenth century photographs were cheap, portable and able to record a fleeting pose; painters used them as material, comparison and memory. Monet relied more on painting on site, but did not reject the other way of seeing that photographs offered. He painted haystacks, cathedral facades and water lilies again and again in different light. This splitting of time into instants resembles photographic seriality. The difference is that a camera records automatically, while painting must be done stroke by stroke. Placing Monet among photographers is a position left by the index structure. More accurately, he lived in an age when photography was widely used, and the two affected each other. This page should be read as a note on that relation, not as an introduction to his work.
+
+**Sources**
+
+- Literature on Impressionism and the relationship with photography
+- Monet exhibition archives
+- General histories of nineteenth-century visual culture

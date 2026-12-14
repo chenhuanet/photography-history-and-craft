@@ -100,4 +100,68 @@ CCD/CMOS turns light into signal and file. After shooting one can instantly view
 - Write file
 - Post-process
 
-The sensor turns photons into electrons, which an analog-to-digital conversion makes into pixels. ISO is no longer film speed but signal amplification: more amplification, more visible noise, narrower dynamic range. The negative becomes a file, and archiving and sharing cost almost nothing. CCD and CMOS are two circuits for one idea: CCD shifts charge row by row to one readout for uniformity; CMOS amplifies at each pixel, saving power and speed - phones and mirrorless made it dominant. Materials and conditions: camera, lens, memory card, controllable light; understand pixel size, full-well capacity and noise reduction. Problems: judging ISO without exposure lifts shadows forcibly; blown highlights cannot be recovered; heavy noise reduction erases skin and texture. Exercise: shoot ISO 100, 800, 3200 in the same light, noise reduction off, comparing shadow noise and detail.
+Digital "ISO" is not film speed but signal amplification: the more amplification, the more visible the noise and the narrower the dynamic range. Set the exposure first, then talk about ISO.
+
+**A further layer**
+
+The sensor turns photons into electrons, which an analog-to-digital conversion makes into pixels. ISO is no longer film speed but signal amplification: more amplification, more visible noise, narrower dynamic range. The negative becomes a file, and archiving and sharing cost almost nothing. CCD and CMOS are two circuits for one idea: CCD shifts charge row by row to one readout for uniformity; CMOS amplifies at each pixel, saving power and speed — phones and mirrorless made it dominant.
+
+**Materials and conditions**
+
+Camera, lens, memory card, controllable light; understand pixel size, full-well capacity and noise reduction.
+
+**FAQ**
+
+- Judging ISO without exposure lifts shadows forcibly.
+- Blown highlights cannot be recovered.
+- Heavy noise reduction erases skin and texture.
+
+**Exercise**
+
+Shoot ISO 100, 800 and 3200 in the same light with noise reduction off, and compare shadow noise and detail.
+
+**History**
+
+The digital sensor is rooted in the CCD invented at Bell Labs in 1969; Kodak's first digital prototype shot test frames with it in 1975. Consumer digital cameras began in the 1990s, CMOS replaced CCD as the mainstream in the 2000s, and phones and mirrorless cameras pushed "the negative is a file" into daily life. Archiving and sharing cost almost nothing, and photography moved from chemistry to data.
+
+**Materials**
+
+Camera, lens, memory card, controllable light; understand pixel size, full-well capacity and noise reduction.
+
+**Examples**
+
+The Kodak digital prototype (1975); early consumer digital cameras; contemporary phone imaging.
+
+**Common mistakes**
+
+Judging ISO without exposure and lifting shadows forcibly; blowing highlights that cannot be recovered; heavy noise reduction flattening skin and texture.
+
+**Exercise**
+
+Shoot ISO 100, 800 and 3200 in the same light with noise reduction off, and compare shadow noise and detail.
+
+**Sources**
+
+- Bell Labs literature on the invention of the CCD.
+- Studies of the history of digital photography.
+- Sensor technology manuals.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
+
+### Method reminder
+
+Work small before full size: try coating, exposure and development each at a small size, find the feel, then enlarge. Leave enough drying and checking time between steps.
+
+### Further reminder
+
+Room temperature and chemical activity are often ignored: fix your conditions first, and the success rate steadies; record the reason every time a sheet fails.

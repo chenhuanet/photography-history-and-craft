@@ -154,7 +154,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Born in Britain and later based in the United States, Muybridge began as a landscape photographer. In the 1870s he was commissioned to settle whether a galloping horse ever has all four hooves off the ground. He lined cameras along a track and triggered them with tripwires, producing consecutive instants. He went on to photograph people, birds and animals, invented a device for projecting the sequences and influenced the coming cinema.
 
 ### A row of cameras
@@ -184,3 +183,21 @@ He drew the sequences on discs and projected them with a spinning device so a ho
 {{figure:today-06-15-img6}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
+
+**Representative works**
+
+**The Horse in Motion** series (1870s, multiple collections): cameras lined along a track, triggered by tripwires, producing consecutive instants.
+**Animal locomotion** series (1880s, Philadelphia and California): walking, running, carrying, falling. Actions broken into comparable units.
+**The rotating projection device** (rotating projection invention): sequences drawn on discs and projected with a spinning device, making a horse run across a wall.
+
+**Context and influence**
+
+Muybridge was born in Britain and later based in the United States. He began with landscapes and in the 1870s was commissioned to settle whether a galloping horse ever has all four hooves off the ground. The key to the experiment was not shutter speed but arrangement. Cameras spaced at equal intervals, each triggered by a thread broken by the horse's legs. A white cloth served as background and exposures were kept short. Individually the plates look harsh; in sequence they produce motion. This is also one of the earliest times time was cut into frames. He later photographed nude and semi-nude men and women in Philadelphia and California: walking, running, carrying, falling. These pictures are usually read as motion studies and also carry a controlling gaze. Bodies placed before a grid, actions broken into comparable units.
+
+**Sources**
+
+- Muybridge animal locomotion research archives (University of Pennsylvania, etc.)
+- General histories of cinema's prehistory
+- Studies in motion photography

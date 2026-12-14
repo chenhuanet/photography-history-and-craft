@@ -160,7 +160,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Marville began as an illustrator, turned to photography in the 1850s and was commissioned by the Paris administration to record urban change. He photographed narrow lanes, disappearing house numbers and walls, as well as the new boulevards, parks and street lamps. The two bodies of work are usually seen together, like before-and-after scans.
 
 ### Before demolition
@@ -190,3 +189,21 @@ He also systematically photographed lamps, drinking fountains, public toilets an
 {{figure:cle-bbb728ff}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+If you plan to look closely at only one, choose the one with a person who is not looking at the lens. Much of the information in early photography lies not in the composition but in the few seconds when the sitter stands, waits and prepares to leave; the stiffness of a pose is often the trace left by the exposure time.
+
+**Representative works**
+
+**Old streets** series (1850s): peeling plaster, crooked signs, water in the road. The camera placed low so the lane looked narrower and the end farther.
+**New Paris** series (after rebuilding): orderly, bright, straight-lined; trees newly planted, lamp posts not yet rusted.
+**Street furniture** series: a systematic record of lamps, drinking fountains, public toilets and railings.
+
+**Context and influence**
+
+Marville began as an illustrator, turned to photography in the 1850s and was commissioned by the Paris administration to record urban change. He photographed the narrow lanes of the old city, disappearing house numbers and walls, as well as the new boulevards, parks and street lamps. The two bodies of work are usually seen together, like before-and-after scans. The rebuilt photographs are orderly, bright and straight-lined, showing how the modern city was photographed into a standard portrait: symmetrical, clean, manageable. He also systematically photographed street lamps, drinking fountains, public toilets and railings. These objects look trivial now but are the most concrete part of urban government: where one may drink, linger and be seen. The pictures are therefore not only aesthetic material but administrative archives. Marville's images were used for a long time by the Paris administration and became the visual ledger of Haussmann's rebuilding.
+
+**Sources**
+
+- Paris municipal archives and Marville collection records
+- Studies of Haussmann's rebuilding
+- General histories of French photography

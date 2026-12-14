@@ -139,7 +139,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Born Endre Friedmann in Hungary, he invented the American photographer Robert Capa in Paris. He covered the Spanish Civil War, D-Day and the Indochina War, and was killed by a landmine in northern Vietnam in 1954.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -165,3 +164,27 @@ He spent hours on Omaha Beach on D-Day, and a processing accident destroyed most
 {{figure:auto-51212dc0}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Capa was originally named Endre Friedmann, born in Budapest in 1913. With the Nazi rise he moved to Berlin and fled to Paris in 1933, debuting as the invented American photographer Robert Capa. He covered the Spanish Civil War, China's war of resistance and the Second World War. In 1947 he co-founded Magnum with Cartier-Bresson and others. On 25 May 1954 he stepped on a landmine in northern Vietnam and died.
+
+**Context and influence**
+
+His photographs are often soft, tilted and grainy, because when shooting he was running or lying down. The technical flaws become evidence of the scene. The photographer is here too, and afraid. Capa began as an invented name that sold pictures better and later became his own wartime persona. An identity an immigrant built for himself finally eclipsed his original name. Photographing the Normandy landing he spent hours on Omaha Beach, and a processing accident destroyed most of the film. Survivors of war photography often depend on luck.
+
+**Representative works**
+
+**The Spanish Civil War** (around 1936-37): the famous image of a soldier falling shot.
+**The Normandy landing** (1944): the assault on Omaha Beach.
+**Indochina** (1954): his last war record.
+
+**Viewing notes**
+
+When viewing his photographs, first accept the lack of sharpness. Blur, tilt and soft focus are all part of the scene. Then the distance. He was always very close, close enough to feel the danger. His career shows. The authority of war photography comes not from technical perfection but from presence.
+
+**Sources**
+
+Magnum photos archive.
+Capa biography and letters research.
+Source materials on the Spanish Civil War and Second World War photography.

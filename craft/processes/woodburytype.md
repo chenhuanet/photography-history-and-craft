@@ -185,7 +185,6 @@ updated: '2026-12-01'
 把「伍德伯里式」拆成三个小样各做一遍：一张只练涂层，一张只练曝光，一张只练显影；合起来再印一张完整的，找出最弱的一环。
 
 ## English
-
 Woodburytype begins with a gelatine relief, presses a lead mould from it, then floods warm pigmented gelatine into the mould and squeezes it onto paper. Tone is set by the thickness of the gelatine layer, so the continuous tone is extremely fine and does not fade. It served book illustrations and portraits.
 
 ### Relief and mould
@@ -199,6 +198,48 @@ Warm pigmented gelatine is pressed into the mould, the excess scraped away, and 
 ### Why it vanished
 
 Lead moulds were heavy, gelatine fragile, and every sheet needed its own flood: costs were extreme. Once photomechanical platemaking and offset matured, Woodburytype withdrew around 1900.
+
+### History
+
+Woodbury was granted a patent for the process in 1864, and it was among the most continuous of the early photomechanical printing methods, used largely for book illustrations and portraits. Lead moulds were heavy, gelatine fragile and every sheet had to be flooded on its own, so costs were extreme; once photomechanical platemaking and offset matured, it withdrew around 1900.
+
+**Materials**
+
+Gelatine, dichromate, lead mould, pigmented gelatine, paper base.
+
+**Steps**
+
+One: sensitise and expose the gelatine to make the relief. Two: press the lead mould. Three: flood warm gelatine and squeeze onto paper.
+
+**Examples**
+
+Nineteenth-century book illustrations printed by Woodburytype; portraits mounted in wooden frames; museum holdings.
+
+**Common mistakes**
+
+A lead mould pressed badly, so the relief collapses; flooding temperature out of control, so the gelatine will not flow; uneven pressure, giving an ink layer of uneven thickness.
+
+**Exercise**
+
+Find a high-resolution Woodburytype print and read the ink thickness and the absence of a screen in side light, comparing with collotype.
+
+**Sources**
+
+- Woodbury's patent.
+- Studies of the history of photomechanical printing.
+- Museum records of prints.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
 
 {{figure:auto-b25fd0c9}}
 
@@ -214,6 +255,6 @@ Lead moulds were heavy, gelatine fragile, and every sheet needed its own flood: 
 
 {{figure:cle-c0fafc86}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.
 
 **Note on plates**  The plates are period images chosen to show the look and material character of the era; they are not specimens of the process itself.

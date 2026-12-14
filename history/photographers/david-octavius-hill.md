@@ -138,7 +138,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Hill was a landscape painter. In 1843, needing to record hundreds of delegates for a large painting of a church assembly, he began photographing them with the chemist Robert Adamson. They opened a studio in Edinburgh and used paper negatives for portraits, street scenes and fishing villages. The partnership ended with Adamson's early death in 1848, leaving one of the earliest bodies of portraiture with social warmth.
 
 ### Calotype and paper negatives
@@ -164,3 +163,21 @@ Hill remained a painter; he photographed to collect material and sometimes drew 
 {{figure:today-08-24-img4}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+These plates are not a selection of the work but everything the site's records can currently support. While looking, notice the repetitions: when one person photographs the same kind of object again and again, that is usually where their living came from, not a casual interest. When the subjects suddenly scatter, the commission has usually changed.
+
+**Representative works**
+
+**The Newhaven fishwives** series (1840s, with Adamson): women carrying creels of fish standing upright, hands at work, eyes unguarded.
+**Edinburgh street scenes and portraits** series (1840s): paper negatives for portraits, streets and fishing villages; the paper texture remains in the print.
+**Painting material photographs** series: Hill remained a painter; he photographed to collect material and sometimes drew on the prints.
+
+**Context and influence**
+
+Hill was originally a landscape painter. In 1843, needing to record hundreds of delegates for a large painting of a church assembly, he began photographing with the chemist Adamson. They opened a studio in Edinburgh and used paper negatives for portraits, street scenes and fishing villages. The partnership lasted only until Adamson's early death in 1848, yet left one of the earliest bodies of portraiture with social warmth. The calotype coated paper with light-sensitive salts; after exposure it produced a paper negative, contact printed. Paper texture remains in the print and detail is less sharp than a daguerreotype, but the negative can be printed repeatedly. That imperfection gives clothes, hands and background a painterly depth. Hill and Adamson often went to Newhaven near Edinburgh and photographed women carrying creels of fish. The pictures do not reduce them to folkloric types; they leave specific people. Who is smiling, who is tired, whose shawl is worn. Look at the hands, the part painters care most about and photographers find hardest.
+
+**Sources**
+
+- Hill-Adamson collaboration archives (National Portrait Gallery Scotland, etc.)
+- Calotype process studies
+- General histories of photography

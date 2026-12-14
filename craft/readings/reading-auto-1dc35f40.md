@@ -37,7 +37,6 @@ Ruins of the Reichstag in Berlin, 3 June 1945. BU8573；No 5 Army Film & Photogr
 
 
 ## English
-
 **Question**
 
 How is the Reichstag ruin photographed as defeat?
@@ -54,9 +53,17 @@ Ruins of the Reichstag in Berlin, 3 June 1945. BU8573; No 5 Army Film & Photogra
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. The Berlin ruins of 1945 were the first visual evidence of the war's end: military photographic units recorded the rubble not for beauty but for archive and proof. The transformation of a building from function to ruin is itself the visualization of defeat; the photographer's identity hints at who had the standing to record victory.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. The Berlin ruins of 1945 were the first visual evidence of the war's end: military photographic units recorded the rubble not for beauty but for archive and proof. The transformation of a building from function to ruin is itself the visualization of defeat; the photographer's identity hints at who had the standing to record victory. The number and date in the title fix it into the archive system.
 
 **Why it matters**
 
-Read the ruin's former function first; then the people: rescuing, clearing or watching; finally the caption: whose hand names it. The Reichstag ruin becomes an official testimony of a nation's defeat.
+Read the ruin's former function first; then the people: rescuing, clearing or watching; finally the caption: whose hand names it. Set the record fields beside the picture and the Reichstag ruin is no longer mere rubble but the official testimony of a nation's defeat at the moment it ended: the title's number and date fix it into the archive system.
+
+**Notes on the record**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
+
+**Why it matters 2**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
 

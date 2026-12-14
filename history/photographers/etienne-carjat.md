@@ -135,7 +135,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Carjat was a French caricaturist, writer and photographer. In the 1860s he ran a studio and portrayed figures from literary and artistic life, including poets, critics and actors. His pictures usually use a dark ground, side light and a half-length frame; the sitter looks away, as if thinking or just interrupted.
 
 The last 1 plates are period reference images, not works by the subject.
@@ -161,3 +160,27 @@ His sitters later became the standard images of French literary history: a poet 
 {{figure:cle-35c7b966}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Carjat, born Alfred Étienne Jules Carjat, was born in 1835 in Colombes south of Paris. He trained young at a school of fine arts, published caricatures in La Vie caricaturale and other journals, and associated closely with painters such as Courbet. In the 1860s he ran a studio in Paris, photographing figures of literary and artistic life: poets, critics, actors and painters all appear on his list. He was also a novelist and caricaturist, gradually withdrew from photography after the 1880s, and his work is later held by the Bibliothèque nationale de France and other institutions.
+
+**Context and influence**
+
+He is one of the pioneers of the photograph as document. From the late Second Empire to the early Third Republic, a group of writers kept each other's images through photography, and Carjat stood at the centre of the network. He used neither pictorial soft focus nor staged sets, but clear side light and a dark ground, letting the sitter's face and hands be the only information.
+
+**Representative works**
+
+**Portrait of Baudelaire** (around the 1860s): the poet's sunken eye sockets and manuscript, one of the most widely circulated versions.
+**Portrait of Gounod** (1860s): the composer seated beside the piano, the gesture of the hand replacing any explanation by the instrument.
+**Caricature self-portrait** and journal illustrations (1860s): recording his other life as a caricaturist.
+
+**Viewing notes**
+
+When viewing his photographs, look at the hands first: holding a cigarette, resting on a chair, laid on a knee. Character is often there. Then the background: a dark cloth, no props, light from the side, the figure rising out of darkness. This subtraction makes the photographs last longer than the caricatures, and made his clients the standard images of French literary history.
+
+**Sources**
+
+Photograph collections of the Bibliothèque nationale de France.
+Research literature on nineteenth-century French literature and photography.
+Caricatures and novels published by Carjat himself.

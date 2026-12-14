@@ -163,7 +163,6 @@ Bourne & Shepherd 照相馆档案。
 
 
 ## English
-
 Bourne was a British photographer who worked in India from 1863 to 1870 and later co-founded the studio Bourne & Shepherd. He travelled long distances, photographing the Himalaya, Kashmir, temples and cities. His work is known for clarity and grandeur and sold widely in Europe.
 
 ### A darkroom in the mountains
@@ -193,3 +192,27 @@ In 1870 he returned to Britain to trade in silk while his partners continued the
 {{figure:cle-2e4f1ddc}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Bourne was born around 1835 in Britain, worked in India from 1863 to 1870, and co-founded the studio Bourne & Shepherd with Shepherd, one of the most important photographic enterprises in British India. He travelled long distances, photographing the Himalaya, Kashmir, temples and cities. His work is known for clarity and grandeur and sold widely in Europe. In 1870 he returned home to trade in silk while the studio continued with his partners into the twentieth century.
+
+**Context and influence**
+
+He represents carrying a darkroom up the mountain. He hired dozens of porters to carry equipment, glass plates and a tent darkroom, coating and exposing at thousands of metres. Each image was extremely expensive, so the composition had to work first time. These conditions produced the steadiness of his pictures. Photographing snow peaks he placed foreground rocks, prayer flags or figures so distant peaks had scale. The mountains often look closer than they are. This accessible sublime was popular in the European market. Many photographs circulating today as Bourne were actually made by other photographers of the studio. The name again outlived the author.
+
+**Representative works**
+
+**The Himalaya and Kashmir** (around 1863-70): snow peaks, passes and camps.
+**Indian temples and cities** (around 1863-70): pilgrimage sites and colonial cities.
+**The Bourne & Shepherd album** (around 1860-70s): atlases for the European market.
+
+**Viewing notes**
+
+When viewing his photographs, note the scale objects in the foreground. Rocks, prayer flags, human figures. All to prove height and distance. Then the steadiness of the composition. The success rate of one exposure left no room for luck. When studying this body of work, distinguish the work of Bourne himself from that of the studio team.
+
+**Sources**
+
+Collection records at the British Library and the Victoria and Albert Museum.
+Bourne & Shepherd studio archives.
+Studies of photography history in colonial India.

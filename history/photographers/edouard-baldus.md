@@ -154,7 +154,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Born in Prussia, Baldus went to Paris in the 1830s to study painting and later turned to photography. In 1851 he joined the French mission to photograph historic buildings, systematically recording cathedrals and monuments. Railway companies then commissioned him to document bridges, tunnels and the landscapes along their lines. His large albumen prints are known for stable composition, dense detail and a strong sense of scale.
 
 ### The architectural mission
@@ -184,3 +183,21 @@ He used large glass negatives and albumen paper; the prints are brown-violet, fi
 {{figure:cle-d5b9bac4}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
+
+**Representative works**
+
+**French historic buildings** series (from 1851, mission commission): cathedrals and monuments systematically photographed, raking light making relief show its layers.
+**Railways and bridges** series: bridges high, tunnels long, people small. Figures or carriages often placed in the frame as a scale.
+**Albumen print albums**: large glass negatives and albumen paper, brown-violet, finely graded, suited to binding into volumes.
+
+**Context and influence**
+
+Baldus was originally from Prussia. He went to Paris in the 1830s to study painting and later turned to photography. In 1851 he joined the French mission to photograph historic buildings, systematically recording churches and monuments. Railway companies then commissioned him to document bridges, tunnels and the scenery along their lines. His large albumen prints are known for stable composition, dense detail and a strong sense of scale. The state needed a set of images usable for restoration and publicity; Baldus's task was to make buildings both accurate and dignified. He waited for light to cut across the facade so relief would show its layers, and left space at the edges so the structure would not fight the frame. These choices later became basic grammar for architectural photography. The difficulty of railway photographs is scale. Bridges are high, tunnels long, people small.
+
+**Sources**
+
+- French historic buildings mission archives
+- Railway company commission album records
+- General histories of French photography

@@ -28,7 +28,6 @@ Baker 的店铺，曼德勒唐人街（原文记录保留）；Willoughby Wallac
 店铺照片因此是双重记录：它记录了日常，也记录了把日常变成「异国」的观看方式。观看时要把镜头的方向当作信息：谁在看谁、谁被留在画面外，决定了这张照片是记录还是消费。再进一步，胡珀的照片常被用于殖民地的行政与出版用途：店铺、市集与居民被拍摄、命名并归档，构成一套可检索的「东方图像库」。观看这类照片时，要意识到标题里的「唐人街」与「面包店」是殖民视角的命名：命名者选择了被摄对象的哪些身份，就决定了观众先看到什么。店铺照片因此既是日常记录，也是命名政治的产物。最后收束一句：店铺照片的双重记录，要求观看者在日常与帝国之间来回移动，才能读出照片的两层历史。此外，观看这类照片还应记住：店铺照片的生产与流通服务于海外观众，标题与命名是面向他们的营销语言；观看时要把「给谁看」纳入理解。补充一点：胡珀的照片常被收入殖民地的档案集，标题与说明是后人层累的著录；观看时要把原始拍摄语境与后世归档语境分开读。收束：观看这类照片，要在日常与帝国、命名与生活之间保持移动，才能读出两层历史。观看时记得：镜头的方向就是观看者的立场，店铺的日常被包装成帝国的景观。
 
 ## English
-
 **Question**
 
 How was a Burmese shop photographed as exotic everyday life?
@@ -49,5 +48,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the eyes first: who looks at whom — who is the audience outside the lens; then the hands: the shopkeeper's or customer's hands suggest labour and trade; finally the background: who is left outside — colonizers and merchants often stay off camera.
+Read the eyes first: who looks at whom — who is the audience outside the lens; then the hands: the shopkeeper's or customer's hands suggest labour and trade; finally the background: who is left outside — colonizers and merchants often stay off camera.**Context**
 
+Hooper was an important early image recorder of British Burma, and his photographs served the production of colonial knowledge: city, markets and residents were all brought into an archivable Oriental picture. The juxtaposition of Chinatown and baker in the title hints at the mixed identity of the street.
+
+
+**Why it matters**
+
+Hooper's photographs were often used for colonial administrative and publishing purposes: shops, markets and residents were photographed, named and filed, forming a searchable Oriental image library. The Chinatown and the baker in the title are namings from a colonial viewpoint: which identities of the subject the namer chooses decides what the audience sees first - the shop photograph is both a record of daily life and a product of the politics of naming. The production and circulation of such photographs served overseas audiences, and titles and namings are marketing language aimed at them; take for whom it is made into the understanding. Hooper's photographs were often collected into colonial archive sets, and titles and captions are later accreted cataloguing; read the original shooting context separately from the later archival context.

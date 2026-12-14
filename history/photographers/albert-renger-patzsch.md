@@ -141,7 +141,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Renger-Patzsch led the New Objectivity tendency and published The World Is Beautiful in 1928. Against pictorial blur and drama, he used clear, balanced, almost catalogue-like compositions for industrial products and natural forms.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -167,3 +166,21 @@ His studio was destroyed in WWII and he turned afterwards to industrial ruins an
 {{figure:auto-8946f96e}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
+
+**Representative works**
+
+**The World Is Beautiful** (album published 1928): gears, conveyors and chimneys photographed as catalogue images.
+**Industrial products series** (1920s): one gear filling the frame, the background receding into even grey.
+**Postwar ruins and vernacular architecture** (after 1945): the clear method unchanged; the world being looked at had broken.
+
+**Context and influence**
+
+Renger-Patzsch represented the New Objectivity and published The World Is Beautiful in 1928. Against pictorial softness and drama he used clear, balanced, almost catalogue-like compositions for industrial products and natural forms. He lowered the camera and came close, letting objects leave their use, seen first as shape and then returning to their machines. The title says the world is beautiful, but his subjects included chimneys, conveyors and mining districts: beauty here is not praise but an order that makes industrial reality viewable. His studio was destroyed in the Second World War; afterwards he turned to industrial ruins and vernacular architecture. His method was inherited by the later Düsseldorf school, and typological photography starts from here.
+
+**Sources**
+
+- Records of The World Is Beautiful album
+- History of New Objectivity photography (studies of Albert Renger-Patzsch)
+- Bauhaus and German photographic education archives

@@ -35,7 +35,6 @@ work: cle-ba5793b0
 先看标题：遗址的官方命名与年代提示它的身份；再看画面：建筑残存状态与拍摄角度提示证据的属性；最后看说明：出版信息与用途提示它的生产方式。考古照片把废墟变成证据的过程是系统化的：编号、角度、出版——每道工序都在把「观看」转化为「记录」，照片因此成为学术档案的一部分。观看时把编号、角度与出版当作证据化的工序来读。补充：观看时把编号、角度与出版当作证据化的工序来读——每道工序都在把「观看」转化为「记录」，照片因此成为学术档案的一部分。再补充：卢塞莱随考察队记录中东与中亚遗址——观看时把每个遗迹的角度、状态与位置都被系统拍摄当作证据记录：摄影成为考古学的方法，废墟从「现场」变成「数据」。收束：考古照片把废墟变成证据的过程是系统化的：编号、角度、出版——每道工序都在把「观看」转化为「记录」。观看时记住：先看标题，再看画面，最后看说明——出版信息与用途提示生产方式。证据的工序：每道工序都在把「观看」转化为「记录」。照片因此成为学术档案的一部分：观看转化为记录。这是学术档案。照片因此成为学术档案的一部分，观看由此转化为记录。
 
 ## English
-
 **Question**
 
 How does an archaeological photograph turn ruin into evidence?
@@ -54,5 +53,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: the official naming and date of the site; then the frame: the surviving state and the angle of shooting; finally the record: publication information and use. Each step converts viewing into record, and the photograph becomes part of the academic archive.
+Read the title first: the official naming and date of the site; then the frame: the surviving state and the angle of shooting; finally the record: publication information and use. Each step converts viewing into record, and the photograph becomes part of the academic archive.**Context**
 
+Louis-Theophile Marie Rousselet (1845-1929) followed expedition teams to record sites in the Middle East and Central Asia. In the 1860s the function of archaeological photographs was evidential record - the angle, state and position of every ruin were photographed systematically for research comparison. The record fields show that it has entered a museum collection: photography thus became a method of archaeology.
+
+
+**Why it matters**
+
+Read numbering, angle and publication as the processes of evidentialization: each step converts viewing into record, and the photograph becomes part of the academic archive. Rousselet followed expedition teams to record sites in the Middle East and Central Asia; read the systematic shooting of the angle, state and position of every ruin as evidential record: photography became a method of archaeology, and the ruin passes from site to data through the photograph. Each step converts viewing into record, and the photograph becomes part of the academic archive.

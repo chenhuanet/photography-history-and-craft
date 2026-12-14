@@ -35,7 +35,6 @@ work: cle-fcbab09e
 先看标题：全景的命名与范围提示它的覆盖；再看画面：视线的覆盖与拼接痕迹提示它的技术；最后看说明：年代与作者信息提示它的生产方式。全景照片制造在场感的方式是视角的僭越：穹顶上的眼睛不是人的眼睛，观看因此被升格为「全知」——在场感来自这种被授权的视角。观看时把拼接痕迹当作技术的证据来读：身体无法到达，眼睛可以到达。补充：观看时把拼接痕迹当作技术的证据来读——身体无法到达，眼睛可以到达；穹顶上的眼睛不是人的眼睛，观看因此被升格为「全知」。再补充：圣彼得全景照片记录从穹顶俯瞰罗马的视野——观看时把全景摄影通过多帧拼接或广角镜头把广阔空间压进一张画面当作技术的证据：在场感来自被授权的视角。收束：全景照片制造在场感的方式是视角的僭越：穹顶上的眼睛不是人的眼睛，观看因此被升格为「全知」——在场感来自这种被授权的视角。观看时记住：先看标题，再看画面，最后看说明——视线的覆盖与拼接痕迹提示技术。全知的视角：在场感来自这种被授权的视角。
 
 ## English
-
 **Question**
 
 How does a panoramic photograph create a sense of presence?
@@ -54,5 +53,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: the naming and scope of the panorama; then the frame: the coverage of the gaze and the traces of stitching; finally the record: date and author information. The eye above the dome is not a human eye, and viewing is upgraded to omniscience.
+Read the title first: the naming and scope of the panorama; then the frame: the coverage of the gaze and the traces of stitching; finally the record: date and author information. The eye above the dome is not a human eye, and viewing is upgraded to omniscience.**Context**
 
+The 1885-95 photograph carries no specific author record: the panoramic photograph of the late nineteenth century records the view over Rome from a dome. Panoramic photography, through multi-frame stitching or wide-angle lenses, compresses a broad space into a single frame. The record fields show that it has entered a museum collection: such images served tourism and publishing - to view a panorama is a substitute for presence.
+
+
+**Why it matters**
+
+Read the traces of stitching as evidence of technology: the body cannot arrive, but the eye can; the eye above the dome is not a human eye, and viewing is upgraded to omniscience. The panorama of St Peter's records the view over Rome from the dome; read panoramic photography's compression of a broad space into a single frame through multi-frame stitching or wide-angle lenses as evidence of technology - the sense of presence comes from this authorized viewpoint.

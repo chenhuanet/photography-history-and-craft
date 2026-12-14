@@ -37,7 +37,6 @@ Arc de Triomphe de l」Etoile, Paris；Édouard Baldus (French, 1813–1889)；1
 先看路面：谁在移动——空街提示仪式化空间；再看招牌与门：建筑的功能标识提示它的纪念性；最后看边缘：谁被裁掉——巴黎的日常生活提示取景的选择。凯旋门成为「空街终点」的方式是构图与权力共同作用：透视法把视线引向拱门，而拱门本身是帝国叙事的浓缩——观看即是阅读帝国的空间语言。观看时把透视法当作权力的工具来读：街道为它而存在，它因街道而被看见。补充：观看时把透视法当作权力的工具来读——街道为它而存在，它因街道而被看见；透视法把视线引向拱门，拱门是帝国叙事的浓缩。再补充：鲍尔杜斯拍摄星门凯旋门呈现街道与纪念碑的关系——观看时把空街、笔直的路面与尽头的拱门构成强烈透视构图当作帝国叙事的浓缩：凯旋门的空间意义正在于「终点」。收束：凯旋门成为「空街终点」的方式是构图与权力共同作用：透视法把视线引向拱门，而拱门本身是帝国叙事的浓缩。观看时记住：先看路面，再看招牌与门，最后看边缘——空街提示仪式化空间。
 
 ## English
-
 **Question**
 
 How was the Arc de Triomphe photographed as the end of an empty street?
@@ -58,5 +57,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the ground first: who moves — the empty street suggests ritualized space; then the signs and doors: the signage; finally the edge: who is cropped out — the daily life of Paris. Perspective draws the eye to the arch, a condensation of imperial narrative.
+Read the ground first: who moves — the empty street suggests ritualized space; then the signs and doors: the signage; finally the edge: who is cropped out — the daily life of Paris. Perspective draws the eye to the arch, a condensation of imperial narrative.**Context**
 
+Edouard Baldus (1813-1889) was an important French architectural photographer of the nineteenth century. Baldus' 1860 photograph of the Arc de Triomphe presents the relation of street and monument: the empty street, the straight paving and the arch at the end form a strong perspective composition. The record fields show that it has entered a museum collection: as a Napoleonic memorial, the arch's spatial meaning lies in being an end.
+
+
+**Why it matters**
+
+Read perspective as an instrument of power: the street exists for the arch and the arch is seen because of the street; perspective draws the eye to the arch, and the arch itself is a condensation of imperial narrative. Baldus photographed the Etoile arch to present the relation of street and monument; read the empty street, straight paving and the arch at the end forming a strong perspective composition as a condensation of imperial narrative - the spatial meaning of the Arc de Triomphe lies in being an end. The way the Arc de Triomphe becomes the end of an empty street is the joint action of composition and power: viewing is reading the spatial language of empire.

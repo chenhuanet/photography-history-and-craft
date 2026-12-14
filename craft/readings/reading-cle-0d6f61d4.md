@@ -35,7 +35,6 @@ work: cle-0d6f61d4
 先看标题：场景的官方表述提示命名者的立场；再看画面：谁在表演——被征集者、士兵还是围观者，每个人的姿态都经过安排；最后看说明：馆藏如何定位它。征兵照片的观看要点是识别「表演性」：军事仪式的每个姿态都被安排过，照片记录的正是这种安排——表演本身就是权力展示的方式。观看时要把「谁在看」也纳入：围观人群的视线方向，就是权力展示的舞台边界。补充：汤姆森的记录功能与展览功能并存——照片既服务档案，也服务公众对军事秩序的阅读；观看时要把这两种功能分开读。军事仪式的表演性提醒我们：照片记录的不是事件，而是被安排的秩序。再补充：观看时先读标题的官方表述，再读队列与围观的构图，最后读馆藏定位；表演性识别的关键是找出「被安排的姿态」——谁站在队列中心，谁被安排在边缘。收束：征兵照片的观看要点是识别表演性——军事仪式的每个姿态都被安排过，照片记录的正是这种安排。观看时记住：先看标题的官方表述，再看队列与围观，最后读馆藏定位——识别表演性。表演本身就是权力展示的方式：照片记录的正是被安排的姿态。
 
 ## English
-
 **Question**
 
 In the conscription scene, who is performing?
@@ -54,5 +53,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: the official wording of the scene; then the frame: who performs — the conscripted, the soldiers or the crowd; finally the record: how the holdings position it. Every posture of the military ritual is arranged, and performance displays power.
+Read the title first: the official wording of the scene; then the frame: who performs — the conscripted, the soldiers or the crowd; finally the record: how the holdings position it. Every posture of the military ritual is arranged, and performance displays power.**Context**
 
+John Thomson (1837-1921) was a Scottish photographer known for photo collections such as The China Photographic Sketches, and in the 1870s shot large quantities of documentary imagery in Europe and Asia. The conscription scene of 1877 belongs to the public record of military mobilization; the record fields show that it has entered a museum collection, meaning it has moved from military archive to art-historical material.
+
+
+**Why it matters**
+
+Thomson's documentary function and exhibition function coexist - the photographs served both archive and the public reading of military order; separate the two functions when reading. The performativity of military ritual reminds us that the photograph records not an event but an arranged order: first read the official wording of the title, then the composition of ranks and onlookers, and finally the position of the collection. The key to recognizing performativity is to find the arranged postures - who stands in the centre of the ranks and who is placed at the edge; the direction of the onlookers' gazes is the stage boundary of the display of power.

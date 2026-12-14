@@ -181,7 +181,6 @@ updated: '2026-12-01'
 操作「树胶重铬酸盐印相」时，每一步都先确认上一步的状态：该干透的要干透，该贴合的要贴合，该控温的要控温；工序越长，越要耐心。
 
 ## English
-
 Gum bichromate mixes gum arabic, pigment and a dichromate on paper and develops the sheet in water. Because it allows repeated coating, multiple colours and local work, it quickly became the pictorialists' signature craft. One photograph might carry three colours or three separate exposures.
 
 ### The recipe
@@ -195,6 +194,40 @@ Polychrome gum requires coating and exposing the same sheet again and again, wit
 ### With pictorialism
 
 Pictorialism wanted photographs that looked like drawings, and gum supplied brushwork and uneven colour. Critics said it was not photography; defenders said it turned a chemical copy into a work. The argument ran through the whole century.
+
+### History
+
+Poitevin and Lake Price brought gum bichromate into pictorialist work in the 1850s and 1860s, and it became the signature craft for photographs that "look like drawings". One photograph might carry three colours or three separate exposures; critics said it was not photography, defenders said it turned a chemical copy into a work, and the argument ran through the whole century.
+
+**Materials**
+
+Gum arabic, pigment, dichromate, coated paper.
+
+**Steps**
+
+One: mix gum, pigment and dichromate. Two: coat and dry in shade. Three: expose in contact, then wash to develop.
+
+**Examples**
+
+Gum prints by pictorialist societies; polychrome gum overprinting of the late nineteenth century; contemporary works in the gum revival.
+
+**Common mistakes**
+
+Too much dichromate, so the whole layer floats off in development; pin registration off, giving ghost images; incomplete washing, so the pigment layer flakes off later.
+
+**Exercise**
+
+Mix three dichromate ratios, coat one sheet of paper for each, expose and wash, then compare contrast and the risk of the layer lifting.
+
+**Sources**
+
+- Poitevin and Lake Price literature on the gum process.
+- Studies of the history of pictorialism.
+- Manuals of gum printing technique.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
 
 {{figure:auto-212f1149}}
 
@@ -210,6 +243,6 @@ Pictorialism wanted photographs that looked like drawings, and gum supplied brus
 
 {{figure:auto-c550ed04}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.
 
 **Note on plates**  The plates are period images chosen to show the look and material character of the era; they are not specimens of the process itself.

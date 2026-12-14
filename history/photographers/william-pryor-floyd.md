@@ -137,7 +137,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Floyd was a British photographer who ran a studio in Hong Kong in the 1860s and later moved to Shanghai. He photographed harbours, buildings, street scenes and portraits, and produced stereographs and albums for foreign residents and visitors. His work is important for studying the form of early treaty-port cities.
 
 The last 1 plates are period reference images, not works by the subject.
@@ -163,3 +162,27 @@ His albums were sold mainly to expatriates and tourists, so the images lean towa
 {{figure:cle-77dcb5ad}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Floyd was born around 1838 in Britain, ran a studio in Hong Kong in the 1860s and later moved to Shanghai, one of the earliest commercial photographers of the treaty-port period. He photographed harbours, buildings, street scenes and portraits, and produced stereographs and albums for foreign residents and travellers. His work is important material for studying the form of early treaty-port cities. Records of his life are limited.
+
+**Context and influence**
+
+His photographs are the displayable city. In the harbour pictures, dense masts, wharves, warehouses and hills beyond. Many ships mean busy trade. A crowded frame means tight space. For urban historians these pictures are more direct than any description. In the street views are signboards, awnings, carriers and stone steps. He waited for people to pass before exposing, so the street looks in use. Such pictures are today the basis for reconstructing blocks. His albums were sold mainly to expatriates and travellers. Commercial purpose decided the selection. This must be remembered when using them.
+
+**Representative works**
+
+**Shanghai harbour and street views** (around 1860-80s): wharves, shops and streets.
+**People and trades** (around 1860-80s): classified occupational portraits.
+**Stereographs and albums** (around 1870-80s): commodities for expatriates.
+
+**Viewing notes**
+
+When viewing his photographs, note the evidence of being in use. Waiting for people to enter the frame before exposing, so the street has traffic. Then the selection. Clean facades, typical streets, unfamiliar customs. Commercial purpose decided the picture. He is both an eyewitness to urban history and a merchant of urban image.
+
+**Sources**
+
+Records at the British Library and Asian collecting institutions.
+Studies of treaty-port photography history.
+Floyd album and caption materials.

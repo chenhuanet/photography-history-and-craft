@@ -35,7 +35,6 @@ c. 1853，欧洲。Louis-Rémy Robert (French, 1811–1882)；来源：克利夫
 先看标题：对象与地点提示拍摄的对象；再看画面：石材质感与光影提示工艺的特性；最后看说明：工艺与年代提示它的位置。早期摄影偏爱石头的原因有三：工艺适配（石材反光稳定）、文化隐喻（石头即历史）、商业需求（建筑视图可出售）——观看这些照片，就是观看摄影术的自我定义。观看时要把「石头的肖像」当作摄影术的自画像来读：稳定、可测量、可复制，正是早期摄影追求的品质。补充：观看时把石头的质感与耐久当作早期工艺的适配证据——摄影术的自我定义，就写在石头的肖像是里。再补充：罗贝尔这类摄影者把建筑细节拍成「石头的肖像」——观看时要把石头的稳定、可测量与可复制当作早期摄影追求的品质来读。收束：观看石头的肖像，就是观看摄影术的自我定义——稳定、可测量、可复制，是早期摄影追求的品质。观看时记住：先看标题，再看画面，最后看说明——石头的质感与耐久提示工艺适配。石头即历史：石材的质感与耐久，是早期摄影低反差长曝光工艺的适配选择。观看即自我定义：这些照片就是摄影术的自画像。这就是摄影术的自我定义。
 
 ## English
-
 **Question**
 
 Why did early photography favour stone?
@@ -54,5 +53,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: object and place; then the frame: stone texture and light and shade; finally the record: process and date. Early photography favoured stone for process fitness, cultural metaphor and commercial demand.
+Read the title first: object and place; then the frame: stone texture and light and shade; finally the record: process and date. Early photography favoured stone for process fitness, cultural metaphor and commercial demand.**Context**
 
+French photography of the 1850s shot fountains, statues and stone buildings in quantity: the texture and durability of stone suited the low contrast and long exposures of early processes. Louis-Remy Robert (1811-1882) was an early French photographer whose works are mostly records of buildings and landscapes. The record fields show that the portraits of stone are evidence of early photographic aesthetics.
+
+
+**Why it matters**
+
+Early photography favoured stone for process fitness, cultural metaphor and commercial demand: stone reflects stably, stone stands for history, and architectural views could be sold. Photographers like Robert framed architectural details as portraits of stone; read the stability, measurability and reproducibility of stone as the qualities early photography pursued - the stable reflection, the low contrast and the long exposure of the early process. Read the portraits of stone as the self-portrait of the medium: watching them is watching the self-definition of photography.

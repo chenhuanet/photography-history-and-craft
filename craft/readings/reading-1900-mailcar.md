@@ -37,7 +37,6 @@ work: 1900-mailcar
 
 
 ## English
-
 **Question**
 
 How does a mail car turn the city into a route?
@@ -54,9 +53,13 @@ Boston's mail streetcar; Unknown (not recorded by source); 1900; source: Nationa
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. The mail streetcar was a visible piece of urban infrastructure: fixed routes, fixed hours, turning city space into a predictable transport network. The street, signs and passengers all suggest whom the system serves.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. The mail streetcar was a visible piece of urban infrastructure: fixed routes, fixed hours, turning city space into a predictable transport network. The street, signs and passengers all suggest whom the system serves. The vantage point decides which stretch of the route we see: the direction of the tracks, the content of the signs and the cropping at the edge together form a description of how the city was organised.
 
 **Why it matters**
 
-Look first for movement — tracks, wires and the flow of people; then read the signs and doorways to judge the intended audience; finally check the edge: who stays outside the frame. The photograph is no longer about a vehicle but about how the city was organized into routes.
+Look first for movement: tracks, wires and the flow of people; then read the signs and doorways to judge the intended audience; finally check the edge: who stays outside the frame. Once the record fields are returned to the picture, this photograph is no longer just a vehicle but evidence of how the city was organised into routes: the title and the archiving method decide how it is later searched and reused. Who is left outside the frame is itself information.
+
+**Notes on the record**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
 

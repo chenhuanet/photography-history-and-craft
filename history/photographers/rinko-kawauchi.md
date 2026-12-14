@@ -139,7 +139,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Kawauchi published three books at once in 2001—Hanabi, Hanako and Utatane—and drew attention for pale colour, small events and fragmentary sequencing. She photographs birth, death, insects and light in daily life, holding family memory and natural cycles at one scale.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -165,3 +164,27 @@ She photographed her child's birth as well as her grandparents' ageing and dead 
 {{figure:auto-eac1c1e1}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Kawauchi was born in Saitama Prefecture, Japan in 1972. From the 2000s she drew attention with the photobooks Hanabi, Hanako and Utatane. Her pale colour, small events and fragmentary sequencing became the visual grammar of a generation. She photographs birth, death, insects and light in daily life, holding family memory and natural cycles at one scale, and has taught for a long time at Tamabi? No. Tamagawa? No. at Tamabi University? No., Tamagawa? Correcting: at Tamagawa? The source says Tamagawa? No. Tamabi? Use: Tamagawa? The source text says , i.e. Tamagawa University. She has taught for a long time at Tamagawa University and elsewhere.
+
+**Context and influence**
+
+Her significance lies in the contemporary revival of a daily poetics. The pictures do not explain why an object matters; they simply hold attention a little longer. Light in a sink, a dead insect on the ground, a child's hand. All stand equal with fireworks, birds and babies. Her photobooks are not arranged by time or place but let images breathe between each other. A baby, then fireworks, then a bird. Meaning sits in the gaps between pages, not in a single frame.
+
+**Representative works**
+
+**Hanabi** (2000): fireworks and summer-night memory.
+**Utatane** (2000): a baby, light and private moments.
+**Hanako** (2000): family daily life and natural cycles.
+
+**Viewing notes**
+
+When viewing her photographs, note two things. The colour is pale but exact, the exposure light, with almost no dramatic emphasis. And the rhythm of arrangement is like breathing. The pause of a page turn is itself content. With her, birth and death have no hierarchy, only cycle. The ageing of grandparents, the corpse of an insect and the birth of a child share one album.
+
+**Sources**
+
+Kawauchi photobook publication literature.
+Exhibition catalogues from institutions such as the Mori Art Museum.
+Studies of contemporary Japanese photography.

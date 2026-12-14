@@ -174,7 +174,6 @@ updated: '2026-12-01'
 操作「碳素印相」时，每一步都先确认上一步的状态：该干透的要干透，该贴合的要贴合，该控温的要控温；工序越长，越要耐心。
 
 ## English
-
 A carbon print suspends carbon black or ochre in gelatin, coats and sensitises the tissue, exposes it, then washes away the unhardened gelatine so that the image consists of pigment itself. With no silver to be attacked by sulphur, it does not yellow like albumen paper. The price is a long, costly procedure with several transfers per finished sheet.
 
 ### Why it lasts
@@ -188,6 +187,40 @@ After exposure the tissue is squeezed onto a temporary support and then transfer
 ### Telling it apart
 
 Carbon shadows are dense without glare, highlights show the paper grain, and there is none of the metallic sheen of silver. In raking light the pigment layer sits in slight relief. These physical signs are more reliable than any caption.
+
+### History
+
+Poitevin patented the carbon process in 1855, and William Willis made it the mainstream of commercial printing; from the 1860s to the 1900s portfolios, reproductions and large decorative prints relied on it heavily. Its durability means carbon prints of the 1870s still read cleanly today, while albumen photographs of the same period long ago yellowed.
+
+**Materials**
+
+Carbon black or ochre pigment, gelatine, dichromate sensitiser, temporary support, final paper base.
+
+**Steps**
+
+One: coat and sensitise the carbon tissue. Two: expose in contact. Three: transfer to the final paper and wash away the unhardened gelatine.
+
+**Examples**
+
+Carbon-printed portfolios of the 1870s; commercial prints by William Willis; early photographic history catalogues.
+
+**Common mistakes**
+
+Blistering and slipping on transfer; uneven sensitiser unbalancing the exposure; incomplete washing, so the pigment layer flakes off later.
+
+**Exercise**
+
+Find a high-resolution carbon print, read the relief of the pigment layer and the non-glaring shadows in side light, and compare with a silver print of the same decade.
+
+**Sources**
+
+- Poitevin's patent on the carbon process.
+- Testing studies on the durability of carbon prints.
+- Museum catalogue records.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
 
 {{figure:cle-2592a2fa}}
 
@@ -203,6 +236,6 @@ Carbon shadows are dense without glare, highlights show the paper grain, and the
 
 {{figure:today-06-29-img1}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.
 
 **Note on plates**  The plates are period images chosen to show the look and material character of the era; they are not specimens of the process itself.

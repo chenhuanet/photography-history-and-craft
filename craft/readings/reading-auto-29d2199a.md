@@ -28,7 +28,6 @@ work: auto-29d2199a
 把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看标题：船名与年代；再看画面：吨位、结构与港口设施；最后看说明：作者与馆藏。船舶照片的价值正在于此：它记录的从来不只是船本身，而是船背后的贸易网络、工业能力与帝国竞争——一个时代如何通过海路被运送。吨位只是参数，时代才是内容：一条锚泊的蒸汽船，连着煤、铁、航运保险与殖民市场的整条链条。吨位只是参数，时代才是内容：一条锚泊的蒸汽船，连着煤、铁、航运保险与殖民市场的整条链条。照片里的烟囱高度与索具密度，都是那个时代动力技术水平的刻度；船体吃水线与货物堆放，则提示贸易的规模与方向。观看这类照片，要把它当作一张被压缩的运输地图来读。此外，船名与编号是照片被检索的第一入口：档案系统靠标题定位影像，观众靠标题理解影像。标题里的船名、地点与年代，共同构成一张照片的「身份」。最后，把吨位与时代并置：吨位是照片可量化的参数，时代是照片不可量化的语境；观看这类照片，要在可量化的细节与不可量化的语境之间来回移动。
 
 ## English
-
 **Question**
 
 Does a ship photograph record tonnage or an era?
@@ -47,5 +46,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: name and date; then the frame: tonnage, structure and port facilities; finally the record: author and holding. The photographs record not the ship itself but the trade network, industrial capacity and imperial rivalry behind it.
+Read the title first: name and date; then the frame: tonnage, structure and port facilities; finally the record: author and holding. The photographs record not the ship itself but the trade network, industrial capacity and imperial rivalry behind it.**Context**
 
+Steamships gradually displaced sailing vessels over the second half of the nineteenth century, and changes in hull structure, funnel height and rigging complexity are themselves a chronology of technical history. Most photographers of this kind of picture were port workers, travellers or amateur photographers, and the uses of the photographs were record, correspondence and collection rather than artistic display. Tonnage is only a parameter; the era is the content: one steamer at anchor connects the whole chain of coal, iron, marine insurance and colonial markets. The height of the funnel and the density of the rigging are scales of the era's power technology, while the hull's waterline and the stacking of cargo indicate the scale and direction of trade.
+
+
+**Why it matters**
+
+The ship name and the number are the first entry point by which the photograph is searched: archives locate images by titles, and audiences understand images by titles; the name, the place and the date in the title together form the identity of a photograph. Set tonnage and era side by side: tonnage is the photograph's quantifiable parameter, the era its unquantifiable context; to view such a photograph is to move back and forth between quantifiable detail and unquantifiable context, reading it as a compressed transport map.

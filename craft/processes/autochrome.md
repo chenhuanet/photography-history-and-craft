@@ -178,7 +178,6 @@ updated: '2026-12-01'
 看一张「奥托克罗姆」印相时，先侧光看表面，再看灰阶，最后看高光与暗部是否透气；物理特征比图注更可靠。
 
 ## English
-
 Autochrome spreads potato-starch grains dyed red, green and blue on glass, then coats a panchromatic emulsion. Light passes through the grains before exposing the plate, and reversal processing yields a positive. The plate is viewed by transmitted light; colour comes from the grain distribution, and the grain is visible.
 
 ### Additive, not subtractive
@@ -192,6 +191,44 @@ The glass positive is held against the light, usually backed with black paper. C
 ### Home and travel
 
 After 1907 well-off households used it for travel and gardens. It carried colour photography from the laboratory into the drawing room and kept the idea of colour as luxury alive for another thirty years.
+
+### History
+
+The Lumière brothers improved it with the Herschel family's help and made it public in 1907, the first commercial colour positive process. It carried colour photography from the laboratory into the sitting room, and well-off households used it for travels and gardens; but the procedure was laborious and could not be copied, and in the 1930s subtractive colour negatives and reversal films replaced it.
+
+**Materials**
+
+Glass dry plates, potato-starch grains, panchromatic emulsion, dye solutions, black paper.
+
+**Steps**
+
+One: coat the layer of starch grains dyed red, green and blue. Two: coat the panchromatic emulsion and expose. Three: reverse-develop and view by transmitted light.
+
+**Examples**
+
+Lumière autochrome family snapshots; colour travel glass positives of the 1910s.
+
+**Common mistakes**
+
+An uneven grain layer that mottles the colour; exposing before the emulsion is dry through; coloured ambient light when viewing by transmission.
+
+**Exercise**
+
+Find a high-resolution autochrome, read the grain and colour cast in side light, and note the direction of the shift in skin and sky.
+
+**Sources**
+
+- Patent literature on the Lumière autochrome.
+- Studies of the history of colour photography.
+- Catalogue records of glass positives in museums.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
 
 {{figure:auto-34c11ee6}}
 
@@ -207,6 +244,6 @@ After 1907 well-off households used it for travel and gardens. It carried colour
 
 {{figure:today-07-07-img5}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.
 
 **Note on plates**  The plates are period images chosen to show the look and material character of the era; they are not specimens of the process itself.

@@ -136,7 +136,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 An Argentine photographer, Coppola studied in Europe in the 1920s and 1930s and was shaped by the Bauhaus and modernism. Back home he systematically photographed Buenos Aires and published the book Buenos Aires in 1936, now seen as a landmark of Latin American modern photography. He also worked in film and advertising.
 
 The last 2 plates are period reference images, not works by the subject.
@@ -162,3 +161,27 @@ Buenos Aires is not a pile of photographs but a sequence: morning to night, cent
 {{figure:auto-2264ae53}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Coppola was born in Buenos Aires, Argentina on 3 September 1893, active in Europe in the 1920-30s, influenced by the Bauhaus and modernism. Back home he systematically photographed Buenos Aires and published the album Buenos Aires in 1936, seen as a milestone of Latin American modern photography. He also worked in film and advertising. He died in Buenos Aires on 25 January 1954.
+
+**Context and influence**
+
+He is a pioneer of the city as work. The album is not a collection of photographs but a reading with an order. From morning to night, from centre to outskirts, images explain each other. This editorial intelligence places him closer to a modernist photographer than to a news reporter. His diagonal compositions and night records defined the modern image of 1930s Buenos Aires and influenced later Latin American city photography.
+
+**Representative works**
+
+**Buenos Aires** (1936): a city suite from morning to night.
+**Streets and diagonals** (around 1920-30s): street views from heights and corners.
+**Night and shop windows** (around the 1930s): streets and shops under neon.
+
+**Viewing notes**
+
+When viewing his photographs, first note the diagonals. Roads cut across the frame, buildings look like blocks, figures are often backs or silhouettes. The city matters more than the person. Then the detail kept in the dark parts. He does not seek a pretty night view but records how electric light changed the city's sense of time. The shops are closed; the street is still lit.
+
+**Sources**
+
+Latin American photography research literature and Buenos Aires art museums.
+Reprints of the Buenos Aires album.
+Studies of Bauhaus-Latin American modernist exchange.

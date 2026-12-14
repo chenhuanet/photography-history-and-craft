@@ -141,7 +141,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Hedin was a Swedish explorer who made several expeditions to Central Asia between the 1890s and 1930s, mapping terrain, measuring lakes and recording sites. He travelled with photographers and draughtsmen, photographed himself and published heavily illustrated accounts. His geographic and archaeological results matter; his political stance later became controversial.
 
 The last 3 plates are period reference images, not works by the subject.
@@ -167,3 +166,27 @@ His travel books were rich in illustrations, maps and narrative, letting readers
 {{figure:today-02-24-img3}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Hedin was born in Gothenburg, Sweden on 19 February 1865. Without formal higher education he taught himself languages and entered the ranks of Central Asian exploration in the 1880s. From the 1890s to the 1930s he made several expeditions to Central Asia, mapping terrain, measuring lakes and recording sites. He travelled with photographers and draughtsmen, photographed himself, and published heavily illustrated accounts. His results matter in geography and archaeology; his political stance later became controversial. He died in Stockholm on 26 November 1952.
+
+**Context and influence**
+
+He represents exploration as reading. His travel books are rich in illustrations, maps and story, letting readers complete the journey at home. Here the function of photography is to prove and to incite. Prove hardship, incite imagination. In his work scientific report and popular reading have almost no boundary. He photographed dunes, salt crust, dry riverbeds and tent camps, vast in frame with tiny figures. The persuasiveness lies in having indeed arrived. The ancient cities, stupas and murals he recorded became starting points for archaeological research and also took part in the history of removed objects. Viewing such photographs, discovery and consequence must be read together.
+
+**Representative works**
+
+**Central Asia expedition travel accounts** series (around 1890-1930s): illustrated travel books and maps.
+**Tarim Basin and Lop Nur** expedition records (around 1890-1900s): photographs of lakes and sites.
+**Silk Road sites** (around 1900-30s): records of ancient cities, stupas and murals.
+
+**Viewing notes**
+
+When viewing his photographs, first note the proportion. Figures tiny, the frame vast. No trees, no road, only the party and the horizon. That is the proof of having indeed arrived. Then the relation of site photographs to survey sketches. The images are the starting point of archaeology, but also records of the scene where objects were removed. Discovery and consequence must be read together.
+
+**Sources**
+
+Swedish explorer archives and Hedin's travel publications.
+Studies of Central Asian archaeology and exploration history.
+Collection records of the Ethnographic Museum in Stockholm.

@@ -138,7 +138,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Kasai Torajirō was a Japanese photographer of the late nineteenth century about whom little is recorded. He left views of Beijing's streets, walls and people around 1900 and also photographed a Japanese imperial wedding. His work spans news and official commemoration, showing how varied an early photographer's commissions could be.
 
 The last 2 plates are period reference images, not works by the subject.
@@ -164,3 +163,27 @@ Written records about him are scarce while the pictures still circulate. The asy
 {{figure:auto-12c0c20c}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Kasai Torajiro was a Japanese photographer of the late nineteenth century. Little is recorded of his life; he was active around Tokyo. He left photographs of Beijing's streets, walls and people around 1900, and also documented a Japanese imperial wedding. His work spans news reporting and official commemoration, showing how varied an early photographer's living could be. His photographs circulated in Sino-Japanese reportage of the time.
+
+**Context and influence**
+
+His existence reminds us that in early Asian photography history images were preserved while authors were forgotten. Written records about him are scarce, and researchers can only reconstruct his working method from the numbers, captions and paper of the photographs. His Beijing photographs are mostly taken from ground level, the line of sight close to that of a passer-by. The city is not turned into spectacle; the pictures read more like a record of having been there. This level eye was not common among contemporary Western travellers.
+
+**Representative works**
+
+**Beijing walls and street views** (around 1900): archways, streets and pedestrians.
+**Imperial wedding record** (around 1900): a complete record of people, dress and setting.
+**Beijing people** (around 1900): pedlars, craftsmen and residents.
+
+**Viewing notes**
+
+When viewing his photographs, note the coexistence of two power structures. The Beijing streets are level-eye records; the imperial wedding is formal, complete and fit for publication. The same photographer switching between two sets of demands, so the formality of the pictures differs. The gap in the record is itself history. Images circulate; the author loses his name.
+
+**Sources**
+
+Records of collecting institutions in Japan and Beijing.
+Research literature on Beijing imagery around 1900.
+Comparison material with contemporary reportage photography.

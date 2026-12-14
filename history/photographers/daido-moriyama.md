@@ -137,7 +137,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Moriyama entered Japanese photography in the 1960s and joined Provoke, photographing Tokyo streets, alleys and consumer culture in the are-bure-boke style—rough, blurred, out of focus. He copied, cropped and reused his own negatives, rejecting the polished original.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -163,3 +162,21 @@ His Tokyo is not a postcard but fragments of billboards, alley mouths, legs and 
 {{figure:auto-5b84c408}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+These plates are not a selection of the work but everything the site's records can currently support. While looking, notice the repetitions: when one person photographs the same kind of object again and again, that is usually where their living came from, not a casual interest. When the subjects suddenly scatter, the commission has usually changed.
+
+**Representative works**
+
+**Provoke** (Provoke, 1960s, magazine he joined): Tokyo streets photographed in the rough, shaking, blurred style.
+**Tokyo fragments** series (1960s-70s): billboards, alley mouths, legs and neon.
+**Tokyo** (1980s-90s, photo books): heavy copying, cropping and reuse of negatives, against the polished original.
+
+**Context and influence**
+
+Moriyama entered Japanese photography circles in the 1960s, joined the magazine Provoke, and photographed Tokyo streets, alleys and consumer society in the are-bure-boke style. He copied, cropped and reused his own negatives heavily, rejecting the polished original. He worked without a tripod, often pressing the shutter while moving, and deliberately developed film for heavy grain. The technical loss of control makes the city look unstable rather than tidily arranged. He re-photographed his own pictures and reused them across print, exhibitions and books, consuming the aura of the original so that images circulate like handbills. His Tokyo is not a postcard but fragments of billboards, alley mouths, legs and neon. The city is too large; the photographer can only grab pieces and admits he cannot see it whole. He is one of the most important voices of postwar Japanese photography.
+
+**Sources**
+
+- Facsimiles and studies of Provoke magazine
+- Moriyama portfolios and exhibition archives
+- General histories of postwar Japanese photography

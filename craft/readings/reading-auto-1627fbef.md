@@ -37,7 +37,6 @@ Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v；A
 
 
 ## English
-
 **Question**
 
 How is a woman shipyard worker photographed as wartime order?
@@ -54,9 +53,17 @@ Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v; An
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Wartime industrial imagery had a clear function: recording labour, displaying production order, serving propaganda and archive. The woman in the photograph is not merely a worker portrait: her job, factory and date together form visual evidence of wartime economic mobilization.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Wartime industrial imagery had a clear function: recording labour, displaying production order, serving propaganda and archive. The woman in the photograph is not merely a worker portrait: her job, factory and date together form visual evidence of wartime economic mobilization. The job title and place in the title turn her from an individual into an institution.
 
 **Why it matters**
 
-Read who is moving first: the rhythm of the production line; then the signs and doors: for whom the image is meant; finally the edge: who is cropped out — the absence of other trades is itself information. The photograph becomes a slice of wartime order rather than an individual portrait.
+Read who is moving first: the rhythm of the production line; then the signs and doors: for whom the image is meant; finally the edge: who is cropped out — the absence of other trades is itself information. Once the record fields are returned to the picture, the photograph stops being an individual portrait and becomes a slice of wartime order: her job and the factory name turn her from an individual into an institution.
+
+**Notes on the record**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
+
+**Why it matters 2**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
 

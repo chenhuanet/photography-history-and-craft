@@ -155,7 +155,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Brady ran a portrait studio in New York, photographing politicians, actors and officers. When the Civil War began he organized photographers to follow the armies and record camps, battlefields and people. Many of the pictures were actually made by his employees but circulated under the name Brady.
 
 ### The studio
@@ -185,3 +184,27 @@ After the war the government did not buy the archive as he had hoped. His busine
 {{figure:today-07-02-img5}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Brady was born in New York on 15 April 1853. He trained young in daguerreotype photography in New York, opened a studio in Washington around 1858, photographed politicians, actors and officers, and served as official photographer to both the Lincoln and Johnson administrations. After the Civil War broke out he organized photographers to follow the armies, recording camps, battlefields and people. Many photographs were actually made by his employees but circulated under the name Brady. He died in New York on 15 January 1896.
+
+**Context and influence**
+
+His studio was a celebrity machine. Careful light, careful background, careful posture. Notables paid high prices because a photograph could make them look steadier and more substantial. In the Civil War photographs, corpses, ruined houses and empty positions entered public view for the first time on a large scale. Brady's team carried equipment by wagon; long exposures meant they could only photograph afterwards. These are not battles but what battles left. After the war the government did not buy the whole archive as he had hoped, and the business failed.
+
+**Representative works**
+
+**Celebrity portraits** (around the 1860s): famous images of Lincoln and his cabinet.
+**Civil War battlefields** (around 1861-65): positions and camps after battles such as Antietam.
+**The Washington studio** (around the 1860s): political and cultural figures.
+
+**Viewing notes**
+
+When viewing his photographs, first separate the Brady studio from Brady himself. Many pictures were made by employees; unified signing was the commercial convention of the time. Then the after-the-fact nature of the battlefield photographs. Corpses, ruined houses, empty positions. Exposure time decided they could only be made after the battle. These are not battles but what battles left.
+
+**Sources**
+
+The Brady album at the Library of Congress.
+Complete collections of Civil War photographs and related research.
+Brady studio archives.

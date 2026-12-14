@@ -140,7 +140,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Souza is an American photojournalist and documentary photographer who worked as a White House photographer under Reagan in the 1980s and as chief official photographer from 2009 to 2017. He covered meetings, trips, family moments and backstage detail; the archive is huge and was released directly through social media.
 
 The last 1 plates are period reference images, not works by the subject.
@@ -166,3 +165,27 @@ Millions of frames eventually enter the national archive as material for underst
 {{figure:today-09-27-img1}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Souza was born in New York on 31 January 1929, a photojournalist and documentary photographer by training who became a White House photographer. He served as White House photographer under Reagan in the 1980s, was one of the presidential image recorders from 1993 to 2001, and served as chief White House photographer in the Obama government from 2009 to 2017. He photographed meetings, trips, family moments and backstage details. The volume of photographs is huge and released directly through social platforms.
+
+**Context and influence**
+
+His photographs rarely use flash, work with available light, and people often are not looking at the lens. The resulting pictures feel more like being allowed to stay in the room than being called for a photo. Politicians thereby gain fatigue, jokes and waiting. He posted the photographs directly online, bypassing traditional picture editing. The gain is speed and completeness; the risk is the absence of third-party selection, which can make the work part of image management. The boundary of official photography becomes harder to judge.
+
+**Representative works**
+
+**White House daily life** (2009-2017): records of meetings, staff and travel.
+**Family moments** (during his terms): holidays, pets and private scenes.
+**Social-platform releases** (during his terms): a first-hand image stream bypassing editing.
+
+**Viewing notes**
+
+When viewing his photographs, note how power occupies time. Who waits, who speaks, who leaves first. A single frame may be ordinary, but seen in sequence one can see the texture of decision-making. Millions of photographs eventually enter the national archive as material for understanding the decision process. That is the new meaning of the office of official photographer in the digital age.
+
+**Sources**
+
+White House photography archives and public releases.
+Relevant records at US National Archives.
+Studies of contemporary documentary photography and media.

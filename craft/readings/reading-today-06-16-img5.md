@@ -54,7 +54,6 @@ updated: '2026-12-11'
 舞台人格在照片里被固定，靠的不是脸而是物：铭牌、护板、磨损的位置。把问题放回记录字段，「大卫·鲍伊」这个标题标错了主体——照片的主体是一把吉他，这正是人格商品化的证据。观看时先看物体：一把吉他，铭牌与护板各说各话；再看说明里的地点——华沙的摇滚咖啡馆；最后想：照片拍的是吉他，还是吉他代表的人。补充：观看时先看物体：一把吉他，铭牌与护板各说各话；再看说明里的地点——华沙的摇滚咖啡馆；最后想：照片拍的是吉他，还是吉他代表的人。物件的档案矛盾，正是人格商品化的痕迹。再补充：物件进了主题咖啡馆，人格就换了容器——照片记录的是容器，不是人格本身。把问题放回记录字段，「大卫·鲍伊」这个标题标错了主体：照片的主体是一把吉他，这正是人格商品化的证据。观看时记住：先看物体：一把吉他，铭牌与护板各说各话；再看说明里的地点——华沙的摇滚咖啡馆；最后想：照片拍的是吉他，还是吉他代表的人。舞台人格在照片里被固定，靠的不是脸而是物：铭牌、护板、磨损的位置——这正是人格商品化的证据。「大卫·鲍伊」这个标题标错了主体——照片的主体是一把吉他，这正是人格商品化的证据。照片记录的是容器，不是人格本身——物件进了咖啡馆，人格就换了容器。铭牌写着 Gibson，琴身护板却是 Vox 的标志——物件的档案本身就带着矛盾。
 
 ## English
-
 ### Question
 
 How does a stage persona get fixed into a photograph?
@@ -75,5 +74,9 @@ A stage persona lives half in the body, half in objects: a guitar, a coat, a ges
 
 ### Why it matters
 
-A stage persona is fixed in photographs not by the face but by things: plaque, pickguard, worn spots. Set the question back beside the fields and note the title mislabels the subject — the photo's subject is a guitar, which is precisely the persona's commodification.
+A stage persona is fixed in photographs not by the face but by things: plaque, pickguard, worn spots. Set the question back beside the fields and note the title mislabels the subject — the photo's subject is a guitar, which is precisely the persona's commodification.### Context
+A stage persona lives half in the body, half in objects: a guitar, a coat, a gesture. Once the object enters a themed cafe, the persona changes containers - the photo records the container, not the persona. The contradiction in the object's own archive - the plaque says Gibson while the pickguard holds a Vox logo - is precisely the trace of the persona's commodification.
 
+
+### Why it matters
+Look first at the object: a guitar whose plaque and pickguard tell different stories; then the caption's location - a rock cafe in Warsaw; finally ask: is this a photo of a guitar, or of the person the guitar stood for? Once the object enters a themed cafe, the persona changes containers - the photo records the container, not the persona. A stage persona is fixed in photographs not by the face but by things: plaque, pickguard, worn spots - the title mislabels the subject, the photo's subject is a guitar, which is precisely the persona's commodification. The object's archival contradiction is the trace of that commodification.

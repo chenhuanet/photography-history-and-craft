@@ -144,7 +144,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 A central figure of Group f/64, Weston insisted on full focus, contact printing and no darkroom tricks. He photographed peppers, shells, dunes and nudes, using extreme closeness and precise tone to turn ordinary things into form.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -170,3 +169,27 @@ He said the camera should reveal the thing itself, yet admitted that choosing an
 {{figure:auto-8946f96e}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Weston was born in Chicago on 24 March 1886. He trained at a business school and worked as an accountant and a baseball player before taking up the camera at thirty-one. In 1937 he co-founded Group f/64 with Cunningham and others, advocating pure photography: full focus, direct printing and no darkroom tricks. He photographed for a long time along the California coast and in the Mexican desert, was commissioned by the Office of Strategic Services period. No. The National Geographic? No., photographing holy sites from 1946 to 1948, taught at the New School for Social Research in New York from 1948 to 1950, and died in Santa Monica, California in 1958.
+
+**Context and influence**
+
+Weston inherited the Separation tradition running from Stieglitz and opened the way to formal analysis and New Color photography. He photographed everyday things as form, directly influencing later authors who took objects as their subject. His obsession with curves and texture is today often placed in the line of California light and still-life photography. Around 1955 his pepper and nude series were posthumously taken up by the art market, and remain frequent guests in institutional collections and exhibitions.
+
+**Representative works**
+
+**Pepper No. 30** (1930): an everyday vegetable enlarged to monumental scale, now in the Museum of Modern Art.
+**Nudes** series (1920s-30s, multiple versions): bodies set in dialogue with shells and dunes; surviving negatives held by the artist's estate and museum collections.
+**Skyline** (1937): rock formations and distant mountains in the Oregon desert, one of the most widely circulated images of Group f/64 aesthetics.
+
+**Viewing notes**
+
+Note two things when viewing: he mostly used large format and small apertures, so the picture is in full focus from near to far; and the print density is extremely high, with detail kept in the shadows. Compare these with the soft-focus, composite pictorialist photographs popular in his time, and the choice of pure photography becomes concrete.
+
+**Sources**
+
+Edward Weston: The Complete Portrait, edited by Nathaniel Weston.
+Group f/64 exhibition catalogues and literature.
+Collection records of the Museum of Modern Art (MoMA) and the San Francisco Museum of Modern Art.

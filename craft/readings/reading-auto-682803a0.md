@@ -28,7 +28,6 @@ First national convention, United Mine；United Mine Workers of America；1890�
 把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看手与工具：矿工的手与工具提示身份；再看身体：队列的整齐提示组织程度；最后看环境：会场与街道提示公共空间。工会大会照片的价值在于把「集体」变成视觉事实：无数个体通过站位与姿态，被拍成一个可以谈判的力量。集体不是天然存在的，是被拍出来的：站位即组织，合影即宣言。集体不是天然存在的，是被拍出来的：站位即组织，合影即宣言。观看工会大会照片时，要读出席位图背后的组织信息：谁在中心、谁在边缘、谁的手举着工具——这些安排对应工会的内部结构，也对应它与雇主、媒体和公众的谈判位置。还要补充：这类合影的观看要点是找出「组织感」——统一的站姿、相近的服装与刻意的留白，都是集体意志的视觉化；个人面孔越模糊，集体的力量感越强。最后，观看工会大会照片时应把它读成「组织的肖像」：合影不是偶然记录，而是运动主动生产的材料；集体身体的呈现，本身就是工会向外界发出的力量声明。一句话收束：集体身体是组织力量的视觉证明，合影即谈判筹码。
 
 ## English
-
 **Question**
 
 How is a union convention photographed as a collective body?
@@ -49,5 +48,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the hands and tools first: miners' hands and tools suggest identity; then the body: the order of the ranks suggests the degree of organization; finally the setting: hall and street suggest public space. The collective becomes a force that can negotiate.
+Read the hands and tools first: miners' hands and tools suggest identity; then the body: the order of the ranks suggests the degree of organization; finally the setting: hall and street suggest public space. The collective becomes a force that can negotiate.**Context**
 
+The United Mine Workers of America was founded around 1890 and was one of the most organized industrial unions in the United States at the time; its convention imagery and strike imagery form a visual archive of self-proof, in which numbers, ranks and discipline are bargaining chips in negotiations with employers.
+
+
+**Why it matters**
+
+The collective does not exist naturally; it is photographed into being: standing order is organization, and the group photograph is a declaration. Read the organizational information behind the seating: who stands in the centre, who at the edges, whose hands hold the tools - these arrangements correspond to the union's internal structure and to its negotiating position vis-a-vis employers, the press and the public. Look for the sense of organization: uniform standing postures, similar clothing and deliberate spacing are the visualization of collective will; the more the individual faces blur, the stronger the impression of collective force. Read the convention photograph as the portrait of an organization: the group photo is not an accidental record but material the movement produced deliberately - the presentation of a collective body is itself a statement of strength issued to the outside world.

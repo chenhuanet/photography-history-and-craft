@@ -100,4 +100,68 @@ Satellite multispectral sensors turn surface reflectance into band data, later c
 - Ground reception
 - Composite image
 
-Satellite remote sensing does not take one photograph; it records several bands at once. Visible, near-infrared and thermal infrared each correspond to different surfaces; colour composites merely translate invisible information into colours the eye can read. The first Landsat of 1972 opened a continuous archive of Earth observation, and fifty years of images under one standard let us measure change with one ruler for the first time. Materials: multispectral sensors, orbital parameters, ground control points, atmospheric correction models, remote sensing software. Problems: unregistered bands leave coloured edges; skipping atmospheric correction lets colour drift with the season; confusing resolution with accuracy ignores positioning error. Exercise: find a true-colour and a false-colour satellite image, and point out where vegetation, water and built-up areas map to.
+Before reading a satellite image, ask three things: which bands, what resolution, what positioning error. Treating resolution as accuracy is the commonest misreading.
+
+**A further layer**
+
+Satellite remote sensing does not take one photograph; it records several bands at once. Visible, near-infrared and thermal infrared each correspond to different surfaces; colour composites merely translate invisible information into colours the eye can read. The first Landsat of 1972 opened a continuous archive of Earth observation, and fifty years of images under one standard let us measure change with one ruler for the first time.
+
+**Materials and conditions**
+
+Multispectral sensors, orbital parameters, ground control points, atmospheric correction models, remote sensing software.
+
+**FAQ**
+
+- Unregistered bands leave coloured edges.
+- Skipping atmospheric correction lets colour drift with the season.
+- Confusing resolution with accuracy ignores positioning error.
+
+**Exercise**
+
+Find a true-colour and a false-colour satellite image, and point out which colours vegetation, water and built-up areas map to.
+
+**History**
+
+The first Landsat of 1972 opened a continuous archive of Earth observation, and more than fifty years of imagery under one standard let "the Earth is changing" be measured with one ruler for the first time. It serves weather, agriculture, the military and mapping, and it has produced a way of seeing at global scale.
+
+**Materials**
+
+Multispectral sensors, orbital parameters, ground control points, atmospheric correction models, remote sensing software.
+
+**Examples**
+
+The Landsat series; cloud images from meteorological satellites; false-colour vegetation monitoring maps.
+
+**Common mistakes**
+
+Bands not registered, leaving coloured edges; no atmospheric correction, letting colour drift with the season; confusing resolution with accuracy and ignoring positioning error.
+
+**Exercise**
+
+Find a true-colour and a false-colour satellite image, and point out where vegetation, water and built-up areas map to.
+
+**Sources**
+
+- Historical literature on the Landsat programme.
+- Textbooks on the principles of remote sensing.
+- Plate records of meteorological satellite imagery.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
+
+### Method reminder
+
+Work small before full size: try coating, exposure and development each at a small size, find the feel, then enlarge. Leave enough drying and checking time between steps.
+
+### Further reminder
+
+Room temperature and chemical activity are often ignored: fix your conditions first, and the success rate steadies; record the reason every time a sheet fails.

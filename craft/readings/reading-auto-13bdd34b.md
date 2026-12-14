@@ -37,7 +37,6 @@ STS-51-L preflight breakfast；NASA；1986；来源：Wikimedia Commons。页面
 
 
 ## English
-
 **Question**
 
 How is a space disaster photographed as everyday life?
@@ -54,9 +53,17 @@ STS-51-L preflight breakfast; NASA; 1986; source: Wikimedia Commons. The page us
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Breakfast photographs in space-agency archives belong to planned imagery: they record the routine of a launch day. After the disaster, such everyday photographs were searched again and set beside later events, acquiring a strong after-the-fact meaning — a temporality peculiar to archival photography.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Breakfast photographs in space-agency archives belong to planned imagery: they record the routine of a launch day. After the disaster, such everyday photographs were searched again and set beside later events, acquiring a strong after-the-fact meaning: a temporality peculiar to archival photography. The title and archiving method turn it from a routine record into a footnote of the disaster narrative.
 
 **Why it matters**
 
-Confirm the site first: before or after the launch; then who is photographed and who photographs; finally the time: the photograph itself does not know the future. The value of everyday photographs is often assigned afterwards.
+Confirm the site first: before or after the launch; then who is photographed and who photographs: what is the intention of institutional photography; finally the time: the photograph itself does not know the future. The value of everyday photographs is often assigned afterwards: this is the deepest structure of the photograph itself, and also its temporality peculiar to archival photography.
+
+**Notes on the record**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
+
+**Why it matters 2**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
 

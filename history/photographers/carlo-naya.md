@@ -133,7 +133,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Born in northern Italy, Naya ran a studio in Venice specializing in city views and architectural details. In the mid-nineteenth century European travellers began buying photographs as souvenirs, and his business caught that demand. He photographed St Mark's, the canals and palaces, and also moonlit scenes, which required long exposures and finishing: technique as much as commerce.
 
 The last 2 plates are period reference images, not works by the subject.
@@ -159,3 +158,21 @@ Naya's catalogues numbered the sights so travellers could tick them off. The sys
 {{figure:cle-1bb5c57f}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+If you plan to look closely at only one, choose the one with a person who is not looking at the lens. Much of the information in early photography lies not in the composition but in the few seconds when the sitter stands, waits and prepares to leave; the stiffness of a pose is often the trace left by the exposure time.
+
+**Representative works**
+
+**Venice in Moonlight** series (mid-nineteenth century): heavy darkroom and negative work. Some combine daylight architecture with a night sky; others brighten windows by hand.
+**St Mark's and the canals** series: gondolas resting in fixed positions, pedestrians waited out, the water flat as cloth.
+**Tourist albums** series: numbered by sight, so travellers could tick them off and buy.
+
+**Context and influence**
+
+Naya's albums became one of the standards of nineteenth-century Venetian tourist imagery. His moonlight composites and hand brightening were inherited by later landscape photography. Today his photographs are important visual archives for studying the appearance of nineteenth-century Venetian buildings. Restored, altered or sunk. His business model, numbering, tick-off purchasing and batch production, is an early sample of the industrialization of tourist imagery. For the same reason his photographs preserve the appearance of many buildings later restored, altered or sunk.
+
+**Sources**
+
+- Naya album and Venice archive records
+- Studies in nineteenth-century tourist photography
+- General histories of Venice local history

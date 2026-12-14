@@ -101,4 +101,68 @@ Colour transparency yields a positive directly, with saturated colour and high c
 - Select frames
 - Plate for print
 
-There is no negative layer for correction; latitude is narrow and exposure must be right, but saturation is high and grain fine - once the standard of magazines and advertising. The processing is the most winding: first a normal development gives a negative image, then overall greying, a second exposure, a second development, the positive layered over the residual - many steps, little tolerance, which is why it is hard to learn. Materials: transparency film, a meter, colour-temperature correction filters, professional processing; stocks balance daylight and tungsten differently. Problems: exposing with negative latitude blows highlights clear; mixed colour temperatures cast the frame yellow or blue; late processing lets the latent image fade. Exercise: bracket three frames - normal, plus one, minus one - and see which end loses detail first.
+Transparency film has narrow latitude, so exposure must be right: meter for the middle value and rather underexpose than overexpose, since once a highlight goes clear you cannot get it back.
+
+**A further layer**
+
+There is no negative layer for correction; latitude is narrow and exposure must be right, but saturation is high and grain fine — once the standard of magazines and advertising. The processing is the most winding: first a normal development gives a negative image, then overall greying, a second exposure, a second development, the positive layered over the residual — many steps, little tolerance, which is why it is hard to learn.
+
+**Materials and conditions**
+
+Transparency film, a meter, colour-temperature correction filters, professional processing; stocks balance daylight and tungsten differently.
+
+**FAQ**
+
+- Exposing with negative latitude blows highlights clear.
+- Mixed colour temperatures cast the frame yellow or blue.
+- Late processing lets the latent image fade.
+
+**Exercise**
+
+Bracket three frames under one light — normal, plus one, minus one — and see which end loses detail first.
+
+**History**
+
+Kodak and Agfa commercialised colour transparency in the 1930s and 1940s, and from the 1950s to the 1980s it was the standard for magazines, advertising and travel photography. It yields a positive directly with no negative layer to correct; narrow latitude and precise exposure are the root of its difficulty. In the DSLR era it fell back to a professional niche.
+
+**Materials**
+
+Transparency film, a meter, colour-temperature correction filters, professional processing.
+
+**Examples**
+
+Kodachrome film (from 1936); *National Geographic* covers of the 1950s–1980s; advertising transparency specimens.
+
+**Common mistakes**
+
+Exposing with negative latitude and blowing highlights clear; mixed colour temperatures; late processing, fading the latent image.
+
+**Exercise**
+
+Bracket three frames under one light — normal, plus one, minus one — and see which end loses detail first.
+
+**Sources**
+
+- Historical literature on Kodachrome.
+- Manuals of transparency processing.
+- Plate records of *National Geographic* covers.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
+
+### Method reminder
+
+Work small before full size: try coating, exposure and development each at a small size, find the feel, then enlarge. Leave enough drying and checking time between steps.
+
+### Further reminder
+
+Room temperature and chemical activity are often ignored: fix your conditions first, and the success rate steadies; record the reason every time a sheet fails.

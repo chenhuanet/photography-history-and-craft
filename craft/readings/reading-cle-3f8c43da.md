@@ -35,7 +35,6 @@ c. 1870，欧洲。Carlo Naya (Italian, 1816–1882)；来源：克利夫兰艺�
 先看标题：城市与景物的商业命名提示它面向的购买者；再看画面：哪些景点被选择呈现提示标准化的图式；最后看说明：工作室与出版信息提示它的生产方式。旅游照片成为商品的过程是：风景被标准化、批量化，观看被预设为消费——照片的价值不只在记录，更在它作为纪念品的流通。观看时要读出「景点选择」背后的商业逻辑：被拍摄的威尼斯，是被销售的威尼斯。补充：纳亚等摄影工作室批量生产威尼斯视图，旅游照片因此成为「商品的摄影」——观看与消费同时发生；观看时把风景被标准化、批量化当作观看被预设为消费的过程来读。再补充：观看时先读标题的商业命名，再读景点选择与标准化图式，最后读工作室与出版信息；风景被标准化的过程，就是观看被预设为消费的过程。收束：旅游照片成为商品的过程是风景被标准化、批量化——照片的价值不只在记录，更在纪念品的流通。观看时记住：先看标题，再看画面，最后看说明——读出风景被标准化的商业逻辑。照片的价值不只在记录，更在纪念品的流通：观看与消费同时发生。
 
 ## English
-
 **Question**
 
 When did travel photographs become commodities?
@@ -54,5 +53,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: the commercial naming of city and view; then the frame: which sights are chosen; finally the record: studio and publication information. Landscape is standardized and batched, and viewing is pre-set as consumption.
+Read the title first: the commercial naming of city and view; then the frame: which sights are chosen; finally the record: studio and publication information. Landscape is standardized and batched, and viewing is pre-set as consumption.**Context**
 
+Carlo Naya (1816-1882) was an Italian photographer and founder of a Venetian photographic studio; he produced Venetian views in batches and represents the early commercialization of travel photography. The record fields show that the photography of commodities has become art-historical material.
+
+
+**Why it matters**
+
+Studios such as Naya's produced Venetian views in batches, and travel photographs became the photography of commodities - viewing and consumption happened at once; read the standardization and batching of landscape as the process by which viewing is pre-set as consumption. Read the commercial naming of the title first, then the choice of sights and the standardized schema, and finally the studio and publication information: the photographed Venice is the Venice for sale. The value of the photograph lies not only in record but in its circulation as souvenir; reading the schema behind the choice of sights reveals the commercial logic of the standardized landscape.

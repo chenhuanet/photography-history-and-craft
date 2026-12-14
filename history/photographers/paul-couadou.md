@@ -134,7 +134,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Couadou was a nineteenth-century French photographer with scarce biographical records, working mainly on landscape and architecture. He photographed country houses, courtyards, roads and trees with plain composition and full exposure. Because so little survives, he belongs to local rather than national histories of photography.
 
 The last 2 plates are period reference images, not works by the subject.
@@ -160,3 +159,27 @@ His prints sit in municipal archives and local museums, dated by architectural s
 {{figure:auto-12c0c20c}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Couadou was a nineteenth-century French photographer of whom little is recorded. His work is mainly landscape and architecture, active around the 1860-90s. He photographed country houses, courtyards, roads and trees with plain composition and full exposure. Because so little survives, he is usually placed in local rather than national photographic history, and his prints are mostly held in municipal archives and local museums.
+
+**Context and influence**
+
+His position reminds us that photographic history includes not only famous names but also a large number of unnamed workers maintaining local memory. Researchers judge dates by architectural style and negative numbers. Such authors have no school labels and no market pushers. The function of the photographs is plain. Record one corner of the world. Their work is the silent ground layer of photographic history.
+
+**Representative works**
+
+**Country houses** (around 1860-90s): empty houses and yards.
+**Roads and trees** (around 1860-90s): country roads and the trees lining both sides.
+**Courtyard details** (around 1860-90s): doors, fences and plants.
+
+**Viewing notes**
+
+When viewing his photographs, note three things. Photographing houses he often waits for no one to appear. Doors and windows shut. The picture describes the house itself, not the people living in it. Roads enter from the bottom of the frame and narrow into the distance, trees like guard rails. Exposure is full and nothing dramatic. This simple, near-diagrammatic composition conveys precisely the space of walking in.
+
+**Sources**
+
+French municipal archives and local museum records.
+Studies of nineteenth-century local photography.
+Negative numbers and architectural style comparison material.

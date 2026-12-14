@@ -37,7 +37,6 @@ Servants of His Honor the Gov. of Punjab；Raja Deen Dayal (Indian, 1844–1905)
 先看手与工具：仆从的动作提示劳动内容；再看身体：姿势的服从程度提示等级关系；最后看环境：建筑空间提示权威位置。仆从队列暴露权力距离的方式是「可见的排序」：谁站在前面、谁站在后面、谁被安排在最远处——照片把不可见的等级变成可见的空间安排。观看时把队列当作权力地图：距离不是物理的，而是空间与身份的距离。补充：观看时把队列当作权力地图：距离不是物理的，而是空间与身份的距离——照片把不可见的等级变成可见的空间安排。再补充：迪恩·达亚尔记录了旁遮普政府的仆从队列——观看时把仆从的站位、服饰与姿态当作殖民政府内部等级秩序的可视化来读。收束：仆从队列暴露权力距离的方式是可见的排序——照片把不可见的等级变成可见的空间安排。观看时记住：先看手和工具，再看身体，最后看环境——动作提示劳动，姿势提示服从，空间提示权威。排序即权力：谁前谁后、谁被安排在最远处——照片把等级变成空间安排。观看即空间安排：照片把不可见的等级变成可见的空间安排。
 
 ## English
-
 **Question**
 
 How does the servants' queue expose the distance of power?
@@ -58,5 +57,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the hands and tools first: the servants' gestures suggest the work; then the body: the degree of obedience in the posture; finally the setting: the architectural space suggests the position of authority. Invisible rank becomes visible spatial arrangement.
+Read the hands and tools first: the servants' gestures suggest the work; then the body: the degree of obedience in the posture; finally the setting: the architectural space suggests the position of authority. Invisible rank becomes visible spatial arrangement.**Context**
 
+Raja Deen Dayal (1844-1905) was one of the most important photographers of nineteenth-century India. The record fields show that it has entered a museum collection: the queue photograph is the visualization of the power structure.
+
+
+**Why it matters**
+
+Read the queue as a map of power: distance is not physical but spatial and social - the photograph turns invisible rank into visible spatial arrangement. Deen Dayal recorded the servants' queue of the Punjab government; read their standing order, dress and posture as the visualization of the rank order within the colonial government. The queue photograph exposes the distance of power through visible ordering: who stands in front, who behind, who is placed furthest away - the photograph turns invisible rank into visible spatial arrangement.

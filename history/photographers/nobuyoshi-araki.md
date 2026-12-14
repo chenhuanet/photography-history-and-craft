@@ -134,7 +134,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Araki joined an advertising agency in the 1960s and later went freelance. Sentimental Journey recorded travel and illness with his wife Yoko; he is equally known for a vast output of female portraits, bondage photographs and Tokyo streets, as controversial as influential.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -160,3 +159,27 @@ His photographs of women are often called objectifying and often defended as can
 {{figure:today-12-15-img5}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Araki was born in Tokyo on 21 June 1940, graduated in film in 1963, joined the Dentsu advertising company as a designer, and went freelance around 1964. His Sentimental Journey recorded travel and illness with his wife Yoko. He is equally known for a vast output of female portraits, bondage photographs and Tokyo street views, as controversial as influential. He died in Tokyo on 9 September 2021.
+
+**Context and influence**
+
+His method is diaristic. He photographed daily and published hundreds of books, without separating work from life. The pictures therefore have no boundary of masterpiece, only a continuous flow of time. Sentimental Journey published the most private photographs, and the line between intimacy and display was unstable from the start. His photographs of women are often criticized as objectifying and often defended as candour about desire. Whichever side one takes, he pushed photography to the edge of public propriety and deeply influenced a generation of Asian photographers.
+
+**Representative works**
+
+**Sentimental Journey** (published 1971): the honeymoon trip and records of Yoko's illness.
+Tokyo-story-like street views (around 1970-80s): urban daily life.
+Women and bondage subjects (from around the 1980s): his most controversial series.
+
+**Viewing notes**
+
+When viewing his photographs, first accept one premise. For him photographs are not works but breathing, so the completion of a single frame is not the point. When viewing Sentimental Journey, note Yoko on the boat, in bed and in the hospital bed. The most private images published. This instability of the boundary is itself the content of the work.
+
+**Sources**
+
+Araki photobooks and exhibition literature.
+Collections of the Tokyo Photographic Art Museum and other institutions.
+Studies of postwar Japanese photography.

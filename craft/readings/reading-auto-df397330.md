@@ -28,7 +28,6 @@ Photographs of Auroras from Space (4106 - 51691 lrg)；Astronaut photographs ISS
 极光照片的价值在于视角转换：大气现象从地面的「天空奇观」变成轨道上的「系统证据」，地球因此获得了一个可被观看的整体。观看时先读设备与拍摄者身份，再读弧线地平线提示的轨道视角，最后读色彩的真实与处理：视角即证据。再进一步，宇航员摄影的特殊性在于：镜头的记录服务于科学数据与公众展示的双重目的。改装数码相机的设备信息提示了仪器摄影的语境：这不是相机记录世界，而是世界被仪器记录。观看时先读设备与拍摄者身份，再读弧线地平线提示的轨道视角，最后读色彩的真实与处理：视角即证据。最后收束一句：极光照片的价值在于视角转换：大气现象从天空奇观变成系统证据，地球因此获得可被观看的整体。此外，观看这类照片还应记住：仪器摄影的特殊性在于世界被仪器记录，设备信息是理解照片语境的入口。补充一点：Kodak DCS760 是改装相机，设备信息提示仪器摄影的特殊性：观看时应把设备语境纳入理解，而非只读画面。收束：观看这类照片，要在设备语境与视角转换之间保持移动，才能读出它的证据属性。观看时记得：视角即证据，轨道让大气现象从奇观变成系统。观看时记得：设备信息与视角同样重要。
 
 ## English
-
 **Question**
 
 How are auroras photographed as Earth seen from orbit?
@@ -49,5 +48,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read scale first: the curved horizon suggests the orbital view; then the instrument: equipment and identity of the photographer; finally the colour: real colour against enhanced processing. The atmospheric phenomenon becomes systematic evidence of the planet.
+Read scale first: the curved horizon suggests the orbital view; then the instrument: equipment and identity of the photographer; finally the colour: real colour against enhanced processing. The atmospheric phenomenon becomes systematic evidence of the planet.**Context**
 
+The astronauts are at once observers and photographers, and the record of the lens serves the double purpose of scientific data and public display. The Kodak DCS760 was a modified camera; the equipment information hints at the specificity of instrument photography and should be taken into the understanding rather than reading the frame alone.
+
+
+**Why it matters**
+
+The specificity of astronaut photography lies in the double purpose of scientific data and public display; the equipment information gives the entry to the context of the photograph: it is not the camera recording the world but the world being recorded by an instrument. The value of the aurora photograph lies in the shift of viewpoint: the atmospheric phenomenon goes from a spectacle of the sky to systematic evidence from orbit, and the Earth thereby gains a whole that can be watched - the viewpoint is the evidence, and the orbit turns the atmospheric phenomenon from spectacle into system.

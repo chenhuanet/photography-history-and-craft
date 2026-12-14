@@ -28,7 +28,6 @@ work: auto-7e476a56
 把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看标题：分类语言来自谁；再看画面：建筑的空间秩序提示功能；最后看说明：馆藏与许可如何定位它。殖民地建筑照片的观看要点是区分两层：照片记录了建筑，也记录了把建筑变成「知识对象」的殖民分类学。分类是权力的一种形式：谁有资格给建筑命名、归类与展出，谁就拥有对这片土地的解释权。分类是权力的一种形式：谁有资格给建筑命名、归类与展出，谁就拥有对这片土地的解释权。观看这类照片时，要把标题的分类语言与画面的空间秩序并置：分类框架是殖民知识的生产，而建筑本身的使用痕迹——门口、院落与修补——提示的是生活，不是档案。再补充一点：殖民建筑照片的标题常使用行政地名（如「东京省」），这提示分类框架来自殖民行政体系；观看时要把行政地名与生活地名并置，才能读出双重命名。最后，观看这类照片时应把分类框架当作一种「知识考古」：标题里的每一个类型词，都是殖民体系对土地的解释方式；读得越细，越能看清建筑如何被变成治理对象。
 
 ## English
-
 **Question**
 
 How were colonial buildings classified in photographs?
@@ -47,5 +46,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: whose classificatory language; then the frame: the spatial order of the building suggests function; finally the record: how holdings and licence position it. The photograph records the building and the colonial taxonomy that turned it into a knowledge object.
+Read the title first: whose classificatory language; then the frame: the spatial order of the building suggests function; finally the record: how holdings and licence position it. The photograph records the building and the colonial taxonomy that turned it into a knowledge object.**Context**
 
+The French colonial archive tradition stressed registration, classification and survey, and the photograph was part of that system: every architectural photograph might correspond to a file card recording place, type and date.
+
+
+**Why it matters**
+
+Classification is a form of power: whoever has the right to name, sort and exhibit a building holds the power to interpret the land. Juxtapose the classificatory language of the title with the spatial order of the frame: the classificatory framework is the production of colonial knowledge, while the traces of use on the building itself - doorways, courtyards and repairs - indicate life, not archive. The titles of colonial architectural photographs often use administrative place names such as Tonkin Province, which shows that the classificatory framework comes from the colonial administrative system; put the administrative name beside the lived name to read the double naming. Treat the classificatory framework as a kind of archaeology of knowledge: every type word in the title is the colonial system's way of interpreting the land, and the finer the reading, the clearer it becomes how a building was turned into an object of governance.

@@ -136,7 +136,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Arbus began in fashion and turned in the late 1950s to the street and the marginal: dwarfs, twins, cross-dressers, people with disabilities, nudists. Her square format and direct flash make sitters face the lens; she killed herself in 1971.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -162,3 +161,21 @@ Some say she turned the vulnerable into spectacle, others that she gave them the
 {{figure:today-05-16-img5}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+If you plan to look closely at only one, choose the one with a person who is not looking at the lens. Much of the information in early photography lies not in the composition but in the few seconds when the sitter stands, waits and prepares to leave; the stiffness of a pose is often the trace left by the exposure time.
+
+**Representative works**
+
+**Nudist colonies** series (late 1960s-70s, various collections): square format and direct flash, making sitters face the lens.
+**Suburban families and prom queens** series (late 1960s-70s): the same unflattering light. Once the normal is photographed this way it looks strange.
+**Twins and cross-dressers** series (1960s): margin and centre share one performance.
+
+**Context and influence**
+
+Arbus began in fashion photography and turned in the late 1950s to the street and the marginal: dwarfs, twins, cross-dressers, people with disabilities, nudists. She used a square format and direct flash to make sitters face the lens, and killed herself in 1971. She spent long periods with her sitters and only raised the camera after trust. The direct gaze in the pictures is not theft but collusion: both parties know the photograph will be looked at. She later photographed suburban families, prom queens and babies in the same unflattering light. Once the normal is photographed this way it looks strange; margin and centre share one performance. Some criticize her for turning the weak into spectacle; others believe she gave them their most formal portraits. The argument will not end, because the pictures hold both the power of looking and the dignity of the looked-at. She is one of the most controversial portrait photographers of the twentieth century.
+
+**Sources**
+
+- Arbus collection studies (such as Museum of Modern Art records)
+- Studies on the ethics of photographing marginal people
+- General histories of contemporary photography

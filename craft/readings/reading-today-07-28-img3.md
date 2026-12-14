@@ -54,7 +54,6 @@ B-25H「芭比三世」（Barbie III），美国空军序列 43-4106，民用注
 武器照片的客观外观是制度化的产物：登记照的角度、铭牌的字体、档案的编号格式。把问题放回记录字段——序列号、注册号、机组名单——会发现这张照片证的是「保存」，不是「战争」。观看时先看机型标识与机号：二战序列号与民用注册号同框；再看机组名单：姓名完整，像机组，也像俱乐部；最后想：客观外观是拍出来的，也是约定出来的。补充：武器照片的「客观」，一半来自相机的平光与标准角度，一半来自观者的约定：看到军机就想到战争。武器照片的客观外观是制度化的产物：登记照的角度、铭牌的字体、档案的编号格式。再补充：把问题放回记录字段——序列号、注册号、机组名单——会发现这张照片证的是「保存」，不是「战争」。客观外观是拍出来的，也是约定出来的：看到军机就想到战争。观看时先看机型标识与机号：二战序列号与民用注册号同框；再看机组名单：姓名完整，像机组，也像俱乐部；最后想：客观外观是拍出来的，也是约定出来的。武器照片的客观外观是制度化的产物：登记照的角度、铭牌的字体、档案的编号格式——这张照片证的是「保存」，不是「战争」。看到军机就想到战争：客观外观是拍出来的，也是约定出来的——这张照片证的是「保存」，不是「战争」。客观外观是拍出来的，也是约定出来的——看到军机就想到战争。
 
 ## English
-
 ### Question
 
 Where does the objectivity of a weapon photograph come from?
@@ -75,5 +74,9 @@ The record's era belongs to the B-25's service history; the photo shows a preser
 
 ### Why it matters
 
-The objectivity of weapon photographs is institutional: the angle of registration shots, the font of plaques, the format of archive numbers. Set the question back beside the fields — serial, registration, crew list — and this photo proves preservation, not war.
+The objectivity of weapon photographs is institutional: the angle of registration shots, the font of plaques, the format of archive numbers. Set the question back beside the fields — serial, registration, crew list — and this photo proves preservation, not war.### Context
+The record's era belongs to the B-25's service history; the photo shows a preserved warbird: civilian registration, private crew, an airport open day. The objectivity of weapon photographs is half camera - flat light, standard angles - and half convention: seeing a military aircraft summons war.
 
+
+### Why it matters
+Look first at the markings and serials: a wartime serial beside a civilian registration; then the crew list: full names - a crew, or a club? Finally ask: is objectivity photographed, or agreed? The objectivity of weapon photographs is institutional: the angle of registration shots, the font of plaques, the format of archive numbers - serial, registration, crew list - and this photo proves preservation, not war. Objectivity is photographed, and also agreed: seeing a military aircraft summons war; the photo's date and place belong to a preserved warbird, not to the war.

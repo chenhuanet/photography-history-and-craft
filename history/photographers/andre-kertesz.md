@@ -134,7 +134,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Kertész was born in Budapest, made his name in Paris and later moved to New York. He photographed streets, window shadows, stairs and still lifes, often cutting in from above or the side, influencing generations of street photographers while the American market long misunderstood him.
 
 The last 2 plates are period reference images, not works by the subject.
@@ -160,3 +159,21 @@ For years in America he earned a living with interiors and layouts and was redis
 {{figure:auto-2264ae53}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+If you plan to look closely at only one, choose the one with a person who is not looking at the lens. Much of the information in early photography lies not in the composition but in the few seconds when the sitter stands, waits and prepares to leave; the stiffness of a pose is often the trace left by the exposure time.
+
+**Representative works**
+
+**Views down from windows** series (1930s-40s, New York Public Library and others): shooting down from a second-floor window, or letting a wall cut diagonally across the frame.
+**Stairs and light** series (1940s): everyday scenes lose their manual-like frontality; the viewer must find direction before finding the person.
+**Still lifes and window shadows** series (1940s-50s): window shadows cut interiors into geometry.
+
+**Context and influence**
+
+Kertesz was born in Budapest, made his name in Paris and later moved to New York. He photographed streets, window shadows, stairs and still lifes, his compositions often cutting in from above or the side; he influenced generations of street photographers, though the American market long misunderstood him. He liked shooting down from a second-floor window or letting a wall cut diagonally across the frame. He often waited a long time in one place for a person to walk into an empty frame that already worked. This was not catching a miracle but building the stage first and letting life walk on. For years in America he earned a living with interiors and layouts and was rediscovered late. The history of photography often sorts styles later than the photographer's own daily judgment. His methods of angle and waiting became directly the grammar of later street photography.
+
+**Sources**
+
+- New York Public Library and MoMA collection records
+- Kertesz biography and portfolio studies
+- General histories of street photography

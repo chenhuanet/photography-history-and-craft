@@ -105,4 +105,72 @@ Dye transfer prints three dye layers separately, giving exceptional colour contr
 - Register
 - Dry
 
-A colour original is separated into three relief matrices, and dye is transferred to the receiving paper one colour at a time. The colours stay stable and saturated; mid-twentieth century it was the standard for Hollywood posters and advertising proofs, and a few artists still use it. Density builds up layer by layer, so blacks go deep, colour stays saturated, and fading is almost unknown. Materials: separation negatives, relief matrices, dyes, receiving paper, registration equipment. Problems: misregistration leaves coloured edges; uneven dye density bands the image; uneven absorbency in the receiving paper makes colour blotch. Exercise: examine a magnified detail of a dye transfer, find the edges of the three register, and judge the registration precision.
+The three dye layers must be registered colour by colour: if registration slips, coloured fringes appear at the edges, and the receiving paper must absorb evenly or the colour goes blotchy.
+
+**A further layer**
+
+A colour original is separated into three relief matrices, and dye is transferred to the receiving paper one colour at a time. The colours stay stable and saturated; mid-twentieth century it was the standard for Hollywood posters and advertising proofs, and a few artists still use it. Density builds up layer by layer, so blacks go deep, colour stays saturated, and fading is almost unknown.
+
+**Materials and conditions**
+
+Separation negatives, relief matrices, dyes, receiving paper, registration equipment.
+
+**FAQ**
+
+- Misregistration leaves coloured edges.
+- Uneven dye density bands the image.
+- Uneven absorbency in the receiving paper makes colour blotch.
+
+**Exercise**
+
+Examine a magnified detail of a dye transfer, find the edges of the three register, and judge the registration precision.
+
+**History**
+
+Dye transfer matured in the mid-twentieth century and was the standard for Hollywood film posters and advertising proofs. Its density builds up layer by layer of dye, so blacks go deep and colour stays saturated with almost no fading; it remains one means of high-end artistic reproduction.
+
+**Materials**
+
+Separation negatives, relief matrices, dyes, receiving paper, registration equipment.
+
+**Examples**
+
+Dye transfer Hollywood posters; advertising proofs of the 1950s–1970s; contemporary dye transfer work by artists.
+
+**Common mistakes**
+
+Misregistration leaving coloured edges; uneven dye density banding the image; uneven absorbency in the receiving paper blotching the colour.
+
+**Exercise**
+
+Examine a magnified detail of a dye transfer, find the edges of the three register, and judge the precision.
+
+**Sources**
+
+- Dye transfer patents and manuals.
+- Studies of the printing history of Hollywood posters.
+- Literature on contemporary art reproduction.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
+
+### Method reminder
+
+Work small before full size: try coating, exposure and development each at a small size, find the feel, then enlarge. Leave enough drying and checking time between steps.
+
+### Further reminder
+
+Room temperature and chemical activity are often ignored: fix your conditions first, and the success rate steadies; record the reason every time a sheet fails.
+
+### Closing reminder
+
+At the end, step back two paces and look at the whole: settle the relations before touching up an edge. Put this sheet beside the last and the difference is usually one detail.

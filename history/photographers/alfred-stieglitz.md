@@ -140,7 +140,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Stieglitz ran the 291 gallery in New York and edited Camera Work, carrying modernism between Europe and America. In his late cloud photographs he called the image an equivalent: form carries feeling first, landscape is only the door.
 
 The last 3 plates are period reference images, not works by the subject.
@@ -166,3 +165,21 @@ He brought European avant-garde photography to America and American photographer
 {{figure:auto-5371cf6c}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
+
+**Representative works**
+
+**Equivalents** series (**Clouds**, 1920s-30s, Metropolitan Museum of Art and others): clouds have no place name and no scale, so the viewer cannot fall back on where this is.
+**Fifth Avenue, New York** series (around the 1920s): pedestrians and vehicles photographed as the rhythm of the city.
+**Portrait of Ernest Whitney** (around 1922): a portrait photographed as psychological structure.
+
+**Context and influence**
+
+Stieglitz ran the 291 gallery in New York and edited Camera Work, carrying modernism between Europe and America. He fought pictorial soft focus on one side and museums' contempt for photography on the other; the 291 exhibitions and the magazine let photographs be discussed as works for the first time, not as painting's servant. In late life he photographed clouds and called the image an equivalent: form carries feeling first, landscape is only the door. Clouds have no place name and no scale; that was exactly what Stieglitz wanted, letting composition and tone act directly on people, like music, without explanation. He introduced European avant-garde photography to America and pushed American photographers into European view. The later straight photography claimed him as an origin, though he never accepted a single correct method.
+
+**Sources**
+
+- Metropolitan Museum of Art and Whitney Museum records
+- Facsimiles and studies of Camera Work magazine
+- General histories of modernist photography

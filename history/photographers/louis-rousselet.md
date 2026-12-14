@@ -165,7 +165,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Rousselet was a French photographer, writer and traveller. Between 1865 and 1868 he travelled in India, photographing palaces, temples, markets and craftsmen. Back in France he turned the images into illustrated travel books, which sold well. His work sits between ethnography, tourism promotion and art photography.
 
 ### Architecture and scale
@@ -195,3 +194,27 @@ Back home he used photographs as sources for engravings, published large travel 
 {{figure:cle-43af4872}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Rousselet was born in France in 1835, a photographer, writer and traveller. He travelled in India from 1865 to 1868, photographing palaces, temples, markets and craftsmen. Back home he organized the photographs into illustrated travel books with travel text, which were popular, and he lectured to societies many times. His work sits between ethnography, tourism promotion and art photography, and was an important circulation channel for Indian imagery in the second half of the nineteenth century.
+
+**Context and influence**
+
+His reproducible grandeur is typical of nineteenth-century travel photography. Photographing palaces and temples he placed figures in doorways or on steps to show the size of the building. Compositions are symmetrical and details clear, suitable for engraving. He also photographed dancers, craftsmen, merchants and villagers, sorted by trade and explained in captions. The pictures preserve dress and tools and fix people as types. This contradiction exists in all colonial-era imagery.
+
+**Representative works**
+
+**Travels in India** album (around 1860-70s): publications with photographs and travel text in parallel.
+**Palaces and temples** (around 1865-68): frontal records with figures for scale.
+**People and trades** (around 1865-68): classified custom photographs.
+
+**Viewing notes**
+
+When viewing his photographs, note the difference of media. The original photographs are dense in detail; the printed illustrations are clear in line. Research must distinguish the two. Then look at how the type photographs are used. Classified, captioned, circulated in sets. This was a visual tool for foreigners to understand India. Using them today means separating representation from record.
+
+**Sources**
+
+Bibliothèque nationale de France and travel publishing archives.
+The Travels in India album and society lecture records.
+Studies of colonial-era imagery.

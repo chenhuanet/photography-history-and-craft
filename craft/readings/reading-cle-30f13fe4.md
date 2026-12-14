@@ -37,7 +37,6 @@ The Viceregal Council；Raja Deen Dayal (Indian, 1844–1905)；1882；来源：
 先看路面：谁在移动——官员与侍从的动线提示空间的权力结构；再看招牌与门：空间面向的权威提示仪式的指向；最后看边缘：谁被裁掉——被治理者往往在画面外。殖民地会议照片的价值在于把权力空间化：座次即等级，建筑即制度，照片因此成为治理档案的一部分。观看时要把「座次图」当作权力地图来读：谁在前排、谁在两侧、谁被让出中心。补充：迪恩·达亚尔的作品记录殖民政府的正式场合，座次、制服与空间布局都经过安排；观看时把照片当作治理档案的一部分。秩序本身就是殖民治理的视觉证明：座次即等级，建筑即制度。再补充：观看时先读标题的机构命名，再读座次与制服的等级线索，最后读空间面向的权威；秩序是殖民治理的视觉证明，照片因此成为治理档案。收束：殖民地会议照片的价值在于把权力空间化——座次即等级，建筑即制度，照片因此成为治理档案。观看时记住：先看路面，再看招牌与门，最后看边缘——读出座次即等级的秩序。
 
 ## English
-
 **Question**
 
 How was a colonial council photographed as order?
@@ -58,5 +57,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the ground first: who moves — the lines of officials and attendants; then the signs and doors: the authority the space faces; finally the edge: who is cropped out — the governed often lie outside the frame. Seating is rank, architecture is institution.
+Read the ground first: who moves — the lines of officials and attendants; then the signs and doors: the authority the space faces; finally the edge: who is cropped out — the governed often lie outside the frame. Seating is rank, architecture is institution.**Context**
 
+Raja Deen Dayal (1844-1905) was one of the most important photographers of nineteenth-century India; he worked in the Hyderabad state and the British Indian court, and his works are mostly records of buildings, people and ceremonies. The record fields show that the visual archive of colonial governance has become art-historical material.
+
+
+**Why it matters**
+
+Deen Dayal's works record the formal occasions of colonial government, with seating, uniforms and spatial layout all arranged; read the photograph as part of the governance archive. Order itself is the visual proof of colonial governance: seating is rank, architecture is institution. Read the institutional naming in the title first, then the rank clues of seating and uniforms, and finally the authority the space faces - order is the visual proof of colonial governance, and the photograph is therefore part of the governance archive.

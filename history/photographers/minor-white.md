@@ -134,7 +134,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 A key figure in postwar American photography education, White edited Aperture and taught at MIT. He photographed natural details, ice, walls and the body, proposed equivalents and sequencing, and treated photography as spiritual practice.
 
 The last 1 plates are period reference images, not works by the subject.
@@ -160,3 +159,27 @@ His classes valued intuition, writing and long looking, often asking students to
 {{figure:1945-vmail}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+White was born in Lomita, California on 9 November 1908. He studied photography young at the New School and in New York, taught at colleges and schools in San Francisco from the 1930s, photographed at beaches and camps during the Second World War, founded Aperture magazine around 1946 and served as its editor for a long time, while teaching at MIT. He died in San Francisco on 25 October 1971.
+
+**Context and influence**
+
+He is a key figure of postwar American photographic education and publishing. Aperture established the photo book as a serious publication. His teaching stressed intuition, writing and repeated looking, often asking students to stay with one photograph for a long time. He photographed natural details, ice, walls and the body, proposed equivalents and sequencing, and treated photography as spiritual practice. The term equivalent was taken from Stieglitz. A photograph need not show a person to carry human feeling.
+
+**Representative works**
+
+**White** series (around 1960-70s): abstract studies of snow, paper and light.
+**Ice and walls** (around 1950-60s): cracks, stains and surfaces.
+**Yosemite** (around 1940-50s): natural details of Yosemite.
+
+**Viewing notes**
+
+When viewing his photographs, first note the sense of series. A single frame is only a sentence; seen in groups there is breath and turn, and the viewer is carried through a psychological passage. Then the equivalent. Ice cracks, wall stains and the weight of stone are all substitutes for inner states. His classroom rhythm seems slow today but preserved photography as experience rather than information.
+
+**Sources**
+
+Aperture magazine archives.
+White's teaching notes and publications.
+Studies of postwar American photographic education.

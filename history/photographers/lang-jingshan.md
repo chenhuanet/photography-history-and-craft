@@ -138,7 +138,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 One of China's earliest photojournalists, Lang later concentrated on composite photography: mountains, trees, clouds and cranes shot at different times and places were superimposed, masked and combined into compositions following literati painting. He won international prizes and brought photography into the aesthetic frame of Chinese literati art.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -164,3 +163,27 @@ Some see a pioneer who raised photography to art; others say he stripped photogr
 {{figure:auto-1217b869}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Lang Jingshan was born in Huai'an, Jiangsu in 1892 and grew up in Shanghai. He was one of China's earliest photojournalists and later concentrated on composite photography: mountains, trees, clouds and cranes shot at different times and places were layered, masked and combined into compositions following traditional painting principles. He won international prizes many times, moved abroad in late life, and died in Taipei in 1995.
+
+**Context and influence**
+
+His composite photography is the representative experiment of Sinicizing photography. Here photography does not record reality but proves it can also enter the threshold of mood. Blank space, distant peaks, a lone tree, flying birds. His compositions follow the grammar of literati painting. Controversy follows. Some see him as a pioneer who raised photography to art; others believe he stripped photographs of their evidentiary nature. Both judgments stand, because he really did use a camera to paint.
+
+**Representative works**
+
+**Composite photography** series (around 1930-70s): landscape images combined from multiple negatives.
+**Pine, crane and cloud** subjects (around 1950-70s): representative works of painterly composition.
+International salon award-winning works (mid-twentieth century): overseas exhibition and award records.
+
+**Viewing notes**
+
+When viewing his photographs, first confirm that they are composites. Mountains, trees and clouds come from different negatives; masking and retouching happen in the darkroom. This is not forgery but a conscious position. The photograph is therefore not one exposure but a painterly arrangement. When looking, do not ask where the mountain is; ask why it is placed so.
+
+**Sources**
+
+Lang Jingshan photobooks and exhibition literature.
+Studies of Chinese photography history.
+Historical materials of international salon photography.

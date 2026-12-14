@@ -138,7 +138,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Bowers was a Royal Navy officer who joined Scott's Antarctic expedition in 1910 as a stores and sledging officer. He carried a camera and recorded camps, companions and the polar landscape. In 1912 he reached the South Pole with Scott and the others; all died in a blizzard on the return, and the negatives and diaries were found by a search party.
 
 The last 1 plates are period reference images, not works by the subject.
@@ -164,3 +163,27 @@ Polar photography meant keeping the camera warm against the body and risking fro
 {{figure:auto-7ea844fe}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Bowers was born in London on 27 November 1883, of naval officer stock. He sailed with Scott's second Antarctic expedition in 1910 as a stores and sledging officer. In January 1912 he reached the South Pole with Scott, Evans, Oates and others, met a blizzard and a break in supplies, and all five died on the return. In March 1912 a search party found their tent and the carried negatives and diaries.
+
+**Context and influence**
+
+He was not a professional photographer. His pictures lack Ponting's polished composition and are more notes: tents, pots, frozen boots, comrades standing on a snow slope. Precisely because they are ordinary, they later became key material for understanding daily polar hardship. His camera, negatives and diary were found together, forming a testimony without a bystander. Photographic history therefore places him at the ethical core of expedition photography: the photographs were paid for with lives.
+
+**Representative works**
+
+**Endurance camp** (1911-1912): daily life of the wintering and supply depots.
+**The return from the pole** (1912): records of the party's struggle after the pole.
+**Portraits of comrades** (1910-1912): companions on the snow slope.
+
+**Viewing notes**
+
+When viewing his photographs, note the conditions of making: polar photography required keeping the camera warm against the body, hands froze while changing plates, and every frame was bought with physical effort. The casualness in the frame is not carelessness but honest recording under extreme conditions. Contrast with Ponting's lighting to see the two eyes, professional and non-professional.
+
+**Sources**
+
+UK Antarctic Heritage and Scott Polar archives.
+Literature related to Scott's last expedition.
+Exploration records of the Royal Geographical Society.

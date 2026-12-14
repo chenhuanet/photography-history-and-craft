@@ -134,7 +134,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Lange trained in New York and later ran a portrait studio in San Francisco. The Depression sent her into the streets to photograph the unemployed, migrant workers and farm families. She later worked for a government agricultural agency, and her pictures appeared in reports and newspapers. Migrant Mother became one of the most widely reproduced images of the era and left her explaining for the rest of her life how it was made.
 
 The last 1 plates are period reference images, not works by the subject.
@@ -160,3 +159,21 @@ Working for government meant pictures had to persuade: poverty had to be visible
 {{figure:auto-016d6fdc}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
+
+**Representative works**
+
+**Migrant Mother** (1936, Farm Security Administration files): at a pea-picking camp in California she met a mother and several children, exposed six frames, and chose the one with the mother's hand at her cheek and two children leaning on her shoulders.
+**White Angel Breadline** (1930s, San Francisco): a man with his back to the camera, hands in pockets, a railing cutting across. No face, because that posture said waiting better than any expression.
+**Government work and after** series: working for government meant pictures had to persuade. Lange was careful with captions, naming place, number of people and crop.
+
+**Context and influence**
+
+Lange trained in New York and later ran a portrait studio in San Francisco. The Depression of the 1930s sent her into the streets to photograph the unemployed, migrant workers and farm families. She later worked for a government agricultural agency, and her pictures appeared in reports and newspapers. Migrant Mother became one of the most widely known images of the era and left her explaining for the rest of her life how it was made. Publication brought aid and also left the subject feeling used. Lange later admitted she had not asked her name.
+
+**Sources**
+
+- Farm Security Administration photograph files (Library of Congress)
+- Lange biography and research literature
+- General histories of American documentary photography

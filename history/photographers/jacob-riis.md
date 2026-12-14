@@ -136,7 +136,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Riis was a Danish immigrant and reporter, not a professional photographer. He photographed Lower East Side tenements, alleys and child labour, paired the images with lectures and How the Other Half Lives, and helped push New York into its first housing reform laws.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -162,3 +161,27 @@ Riis often pictured the poor as objects awaiting rescue, with the superiority of
 {{figure:auto-c4c32260}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Riis was born in Tønsberg, Denmark on 3 February 1849 and moved to America as a youth. He first tried a wool-cutting business; after it failed he turned to journalism and photography. In 1888-89 he photographed the tenements and alleys of the Lower East Side, and in 1890 published How the Other Half Lives, paired with lectures and lantern slides, pushing New York into housing reform. He is the visual representative of America's muck-raking age. He died in New York on 26 March 1914.
+
+**Context and influence**
+
+He was not a professional photographer, yet turned photography into a tool of reform. Magnesium flash let him photograph rooms without electric light. The cost was smoke, alarm and one frame at a time. The gain was that lives otherwise invisible were forcibly exposed. His photographs first circulated in newspapers, magazines and slide lectures. Image, text and speech together created pressure. The limitation is equally clear: he often pictured the poor as objects awaiting rescue, and those photographed rarely had a chance to answer.
+
+**Representative works**
+
+**How the Other Half Lives** (1890): a social survey with photographs.
+**The shared tenements** (1889): photographs of children on rooftops that directly pushed reform.
+**New York's East Side** series (late 1880s): alleys, basements and child labour.
+
+**Viewing notes**
+
+When viewing his photographs, first note the traces left by flash. Figures squint and freeze in the strong light. That is the cost of exposing invisible lives. Then the children and furniture in the frame: the pressure for reform is hidden in these details. Image, text and speech work together; a single frame is not complete alone.
+
+**Sources**
+
+The original How the Other Half Lives and reprints.
+Jacob Riis archive (held by several American libraries).
+American Progressive Era social survey literature.

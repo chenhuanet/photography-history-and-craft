@@ -37,7 +37,6 @@ Street in Dijon；作者不详（源站未著录）；1870；来源：Cleveland 
 先看路面：移动与停留的关系提示街道的功能；再看招牌与门：商业标识的密度提示商业形态；最后看边缘：谁被裁掉提示取景的选择。无名街道照片的价值在于普遍性：它不记录具体地点，而记录「街道」作为现代城市基本单元的形态——没有名字的街道，反而成为所有街道的样本。观看时把「无名」当作普遍性的证据：它记录的不是某条街，而是街道本身。补充：观看时把「无名」当作普遍性的证据：它记录的不是某条街，而是街道作为现代城市基本单元的形态。再补充：1870 年的第戎街道照片没有具体街名记录——观看时把这类影像当作类型记录而非地点档案，为「街道」形态本身而拍。收束：没有名字的街道，反而成为所有街道的样本——它记录的不是具体地点，而是街道作为城市基本单元的形态。观看时记住：先看路面，再看招牌与门，最后看边缘——移动与停留的关系提示街道功能。无名即普遍：没有名字的街道，反而成为所有街道的样本，记录街道本身。
 
 ## English
-
 **Question**
 
 Why does a French street have almost no name?
@@ -58,5 +57,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the ground first: the relation of moving and standing; then the signs and doors: the density of commercial signage; finally the edge: who is cropped out. The street without a name becomes the specimen of all streets.
+Read the ground first: the relation of moving and standing; then the signs and doors: the density of commercial signage; finally the edge: who is cropped out. The street without a name becomes the specimen of all streets.**Context**
 
+The 1870 street photograph of Dijon carries no specific street name and no author: such images were mostly typological records rather than place archives. The record fields show that the unnamed street has become a sample of urban form.
+
+
+**Why it matters**
+
+Read anonymity as evidence of universality: it records not a specific street but the street as the basic unit of the modern city. The street photograph of Dijon in 1870 carries no specific street name - treat such images as typological records rather than place archives, shot for the urban form of street itself: the universal state of buildings, paving and pedestrians. The street without a name becomes the specimen of all streets - it records the street itself.

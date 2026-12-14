@@ -132,7 +132,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Le Gray was a French pioneer, trained as a painter and turned to photography in the 1840s. He experimented with paper negatives, waxed-paper processes and albumen printing, and solved the problem of exposing sky and ground in one frame. In the 1850s he photographed the forest of Fontainebleau, the Normandy coast and Paris buildings, while running a studio and teaching.
 
 ### Two negatives, one print
@@ -156,3 +155,27 @@ His manual Photographie explained materials, exposure and development and was wi
 {{figure:today-08-24-img4}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Le Gray was born in Paris on 16 October 1820. He trained young in his father's art supply shop, then entered Delaroche's studio, and turned to photography around 1848. He experimented with the waxed-paper process, iodized silver and albumen printing, photographed the forest of Fontainebleau, the Normandy coast and Paris buildings in the 1850s, ran a studio and taught students. After the business failed he left France and died in Cairo on 21 November 1882.
+
+**Context and influence**
+
+He is one of the founders of the technical school of photography: to solve the problem of the great contrast between sky and ground, he exposed the sky and the sea separately and printed them into one photograph. Two negatives, one print. He published the manual Photographie, systematically explaining materials, exposure and development. Widely translated, it was the most important photography textbook of the nineteenth century. Technically he was ahead; commercially he failed. Technique and business came apart in him.
+
+**Representative works**
+
+**The port of Le Havre** (around the 1850s): the representative work of combining sky and sea exposures.
+**The forest of Fontainebleau** (around the 1850s): forest light in morning mist.
+**Paris architecture and streets** (around the 1850s): early urban records.
+
+**Viewing notes**
+
+When viewing his coastal photographs, first look for the seam between sky and sea. The completeness of the cloud layer is not luck but a technical choice. When viewing forest photographs, note how morning mist and wet ground add layers. These photographs later fed the Impressionists' interest in forest light and made light itself a subject.
+
+**Sources**
+
+Collection records at the Bibliothèque nationale de France.
+Le Gray's manual Photographie, various editions.
+Research literature on nineteenth-century French photography history.

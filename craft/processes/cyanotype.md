@@ -101,4 +101,68 @@ Iron salts produce a Prussian-blue image after washing. Cheap and easy to reprod
 - Expose to sun
 - Wash to develop
 
-The blue is not a dye but the colour of an iron compound; fuller exposure deepens the blue, and shadows stay transparent. Herschel promoted it around 1842; it long served engineering blueprints and specimen copying - the word blueprint survives - and today returns mainly as hand craft and photograms. Materials: ammonium ferric citrate, potassium ferricyanide, coated paper or cloth, ultraviolet lamp or sun, a washing tray; wear gloves and avoid skin contact with the solution. Problems: uneven coating leaves brush marks and bands; underexposure washes out pale; incomplete washing lets unreacted iron salts keep darkening. Exercise: photogram leaves, gauze and transparencies, printing five, ten and fifteen minutes, comparing blue depth.
+Work the exposure from the weather: about five to fifteen minutes on a clear morning, and double that when overcast. Wash until the water runs clear, since leftover iron salts will keep darkening later.
+
+**A further layer**
+
+The blue is not a dye but the colour of an iron compound; fuller exposure deepens the blue, and shadows stay transparent. Herschel promoted it around 1842; it long served engineering blueprints and specimen copying — the word blueprint survives — and today returns mainly as hand craft and photograms.
+
+**Materials and conditions**
+
+Ammonium ferric citrate, potassium ferricyanide, coated paper or cloth, ultraviolet lamp or sun, a washing tray; wear gloves and avoid skin contact with the solution.
+
+**FAQ**
+
+- Uneven coating leaves brush marks and bands.
+- Underexposure washes out pale.
+- Incomplete washing lets unreacted iron salts keep darkening.
+
+**Exercise**
+
+Make a photogram: leaves, gauze and transparencies on coated paper, printed five, ten and fifteen minutes each, comparing the depth of blue.
+
+**History**
+
+Herschel promoted cyanotype around 1842, and Prussian blue was among the first stable blue pigments. It long served engineering blueprints and the copying of specimens, cheap and easy to print from — the word blueprint survives — and today it returns mainly as hand craft and photograms.
+
+**Materials**
+
+Ammonium ferric citrate, potassium ferricyanide, coated paper or cloth, ultraviolet lamp or sun, a washing tray.
+
+**Examples**
+
+Nineteenth-century engineering blueprints; cyanotype copies of botanical specimens; contemporary photograms.
+
+**Common mistakes**
+
+Uneven coating leaving brush marks and bands; underexposure giving a pale blue; incomplete washing, letting the iron salts keep darkening.
+
+**Exercise**
+
+A photogram with leaves, gauze and transparencies on coated paper, printed five, ten and fifteen minutes, comparing the depth of blue.
+
+**Sources**
+
+- Herschel's records of the cyanotype.
+- Studies of the chemistry of Prussian blue.
+- Plate collections of contemporary photograms.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
+
+### Method reminder
+
+Work small before full size: try coating, exposure and development each at a small size, find the feel, then enlarge. Leave enough drying and checking time between steps.
+
+### Further reminder
+
+Room temperature and chemical activity are often ignored: fix your conditions first, and the success rate steadies; record the reason every time a sheet fails.

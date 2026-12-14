@@ -183,7 +183,6 @@ updated: '2026-12-01'
 把「珂罗版」拆成三个小样各做一遍：一张只练涂层，一张只练曝光，一张只练显影；合起来再印一张完整的，找出最弱的一环。
 
 ## English
-
 Collotype coats glass with gelatine and dichromate; on drying, the layer forms a fine reticulation. Exposure hardens the gelatine in proportion to tone, and the hardened gel holds more or less ink. It was among the first reliable continuous-tone printing methods, used for art books, rubbings and rare editions.
 
 ### The reticulation
@@ -197,6 +196,48 @@ A collotype plate yields a few hundred sheets before the network wears and tone 
 ### Against gravure
 
 Neither shows a screen, but collotype ink is thinner and the sheet flatter, while gravure leaves ink standing up. Run a finger over the verso: gravure shows a faint emboss, collotype almost none.
+
+### History
+
+Niépce de Saint-Victor brought collotype into commercial use in the 1860s, and it was among the first printing methods able to reproduce continuous tone reliably; art books, rubbings and facsimiles of rare editions long relied on it. A plate yields only a few hundred sheets before the network wears and the tone collapses, so editions were small and prices high.
+
+**Materials**
+
+Glass plates, gelatine, dichromate, ink, press.
+
+**Steps**
+
+One: coat gelatine and dichromate and dry to a reticulation. Two: expose in contact to harden. Three: ink and print.
+
+**Examples**
+
+Collotype art books of the late nineteenth century; collotype facsimiles of rare editions; collotype copies of rubbings.
+
+**Common mistakes**
+
+Poor humidity control, giving a reticulation that is too coarse; underexposure, collapsing the tone; printing too many sheets, wearing the network.
+
+**Exercise**
+
+Find a high-resolution collotype print and compare ink thickness and the impression on the verso with a gravure print of the same subject.
+
+**Sources**
+
+- Collotype patents and technical manuals.
+- Studies of the printing history of rare-book facsimiles.
+- Museum records of printed specimens.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
 
 {{figure:auto-edf40d26}}
 
@@ -212,6 +253,6 @@ Neither shows a screen, but collotype ink is thinner and the sheet flatter, whil
 
 {{figure:today-10-01-img4}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.
 
 **Note on plates**  The plates are period images chosen to show the look and material character of the era; they are not specimens of the process itself.

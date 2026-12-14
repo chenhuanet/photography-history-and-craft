@@ -134,7 +134,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 A representative of American social landscape photography in the 1960s–70s, Friedlander photographed city streets, cars, storefronts and himself. Complex foregrounds, mirrors and words fill the frame and keep the viewer aware of the camera.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -145,7 +144,7 @@ He often includes his own shadow or the camera reflected in a window. The pictur
 
 ### Crowding
 
-Signs, wire, car bodies and广告 lettering layer over one another and the subject is often half hidden. He does not tidy the city; he lets its noise stay in the frame.
+Signs, wire, car bodies and advertising lettering layer over one another and the subject is often half hidden. He does not tidy the city; he lets its noise stay in the frame.
 
 ### Self-portrait
 
@@ -160,3 +159,27 @@ He photographed himself repeatedly without an artist's pose: sometimes half a fa
 {{figure:today-03-05-img5}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Friedlander was born in Newark, New Jersey on 14 February 1929, active in New Jersey and Connecticut in the 1950s, and from the 1960-70s became a representative of American social landscape photography. He taught for a long time at the Cooper Union and Yale. He photographed city streets, cars, storefronts and himself, filling the frame with complex foregrounds, mirrors and words, keeping the viewer constantly aware of the camera. He died in New Haven, Connecticut on 17 May 2014.
+
+**Context and influence**
+
+He is a key author in the New Topographics line. He does not photograph wilderness but the used, traced suburbs and city. He often photographs his own shadow into the frame, or lets the window reflect the camera. The pictures therefore record both the world seen and the one who sees. Documentary is no longer a transparent window. His self-portraits are not artist poses but work records. This putting the camera back influenced later conceptual photography.
+
+**Representative works**
+
+**Daily pictures** (1960-70s): small events from sequential negatives.
+**Self-portraits** (around 1960-70s): half a face, a shadow, an old T-shirt.
+**Storefronts and cars** (around 1960-70s): road signs, wire and advertising lettering.
+
+**Viewing notes**
+
+When viewing his photographs, first note the crowding. The subject is often half covered, and the noise of the city stays in the frame. Then look for shadows and mirror reflections. Those are reminders that looking itself is part of the picture. He does not tidy the city. That is his greatest difference from contemporaries.
+
+**Sources**
+
+Collection records at the Whitney Museum and the Museum of Modern Art.
+Publications including Daily Pictures.
+Studies of New Topographics and conceptual photography.

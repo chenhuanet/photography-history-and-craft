@@ -37,7 +37,6 @@ work: 1969-plaque
 
 
 ## English
-
 **Question**
 
 How does a lunar plaque turn humanity into a visitor?
@@ -54,9 +53,17 @@ The plaque left on the Moon; NASA; 1969; source: NASA. The page uses only this r
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. The lunar plaque is not a landscape photograph but an object of sorts: Earth's name left on another world. Scale, instrument and colour fields remind us: this is not a nature photograph but a composite of apparatus, data and public imagination.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. The lunar plaque is not a landscape photograph but an object of sorts: Earth's name left on another world. Scale, instrument and colour fields remind us: this is not a nature photograph but a composite of apparatus, data and public imagination. The vantage point and title and archiving method together decide who is seen.
 
 **Why it matters**
 
-Judge the scale first: what light ratio and shadows tell you about the body; then look for instrument traces: who records, for whom; finally whether the colour is processed. The plaque becomes humanity's declaration of becoming a visitor.
+Judge the scale first: what light ratio and shadows tell you about the body; then look for instrument traces: who records, for whom; finally whether the colour is processed. Return the question to the record fields and the plaque is no longer a metal plate but humanity's declaration of becoming a visitor: the title and archiving method decide how it is reused by public imagination. It leaves our name on another planet.
+
+**Notes on the record**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
+
+**Why it matters 2**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
 

@@ -133,7 +133,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 In 1977–80 Sherman made Untitled Film Stills, playing women from B movies with wigs, clothes and sets to produce images that feel remembered. She kept mutating afterwards, challenging identity, gender and authorship in photography.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -159,3 +158,21 @@ She later made fashion, horror, clown and social-media-like selfies, changing ma
 {{figure:today-02-18-img2}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
+
+**Representative works**
+
+**Untitled Film Stills** series (1977-80, various collections): playing women from B movies herself, using wigs, costume and sets to produce images that feel remembered.
+**Fashion and horror** series (1980s-90s): changing masks on the same face.
+**Clowns and selfies** series (1990s-2010s): identity here is not a core but a replaceable set of surfaces.
+
+**Context and influence**
+
+Sherman made Untitled Film Stills in 1977-80, playing women from B movies herself with wigs, clothes and sets to produce images that feel remembered. She kept mutating afterwards, challenging identity, gender and authorship in photography. She does not become the character; she lets performance show. The wig too neat, the light too cinematic, the pose too familiar. The seam is the content. These women seem watched, but no watcher is in the frame. Sherman hands the power of looking to the viewer and makes one aware of consuming a familiar gender image. She later made fashion, horror, clown and social-media-like selfies, changing masks on the same face. She is the representative of identity performance in contemporary photography, with influence reaching from fashion to film.
+
+**Sources**
+
+- Sherman portfolios and exhibition archives (such as the Museum of Modern Art)
+- Literature on identity politics and photography
+- General histories of contemporary photography

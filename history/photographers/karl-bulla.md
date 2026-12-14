@@ -134,7 +134,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Bulla was a Russian of German descent who ran a photographic studio in St Petersburg from the 1870s, photographing city views, industry, the military and daily life. His output was large and wide-ranging, from shops on Nevsky Prospect to ship launches. After the revolution he handed the studio to his son and lived quietly.
 
 The last 2 plates are period reference images, not works by the subject.
@@ -160,3 +159,27 @@ After 1917 his clients and subjects changed. The imperial city in his old photog
 {{figure:auto-12c0c20c}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Bulla was born in St Petersburg on 3 December 1848, a Russian of German descent. From the 1870s he ran a studio in St Petersburg, photographing city views, industry, the military and citizen life. His output was large and his subjects wide, from shops on Nevsky Prospect to ship launches. After the October Revolution he handed the studio to his son and died around 1926. Records of his birth and death years differ in the literature.
+
+**Context and influence**
+
+He is one of the founders of urban imagery of St Petersburg. Photographing streets he waited for people and carriages to enter the frame, giving the street traffic. Shop signs, street lamps and snow are all preserved. Today these photographs read like time slices of urban history; placed one after another they can piece together how a street changed. What he cared about was that things were happening, not whether the composition was perfect. Such pictures later became important material for industrial history.
+
+**Representative works**
+
+**Nevsky Prospect and street views** (around 1880-1900s): shops, carriages and snow.
+**Shipyards and launches** (around the 1890s): hulls, scaffolding, steam and ropes.
+**Military and ceremonies** (around 1880-1900s): armies, reviews and public events.
+
+**Viewing notes**
+
+When viewing his photographs, note the traffic. There are always moving people and carriages in the frame. The street is in use, not a set. When viewing the industrial photographs, note that he does not tidy up. Steam blocks the view and workers stand in dangerous places. All kept. After 1917 both clients and subjects changed. One who recorded an era was set aside by the next. A common fate of photographers.
+
+**Sources**
+
+Collection records at Russian state archives and museums.
+Studies of St Petersburg urban history imagery.
+Literature on nineteenth-century Russian photography history.

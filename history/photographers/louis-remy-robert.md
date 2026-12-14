@@ -135,7 +135,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Robert was a painter and administrator at the Sèvres porcelain factory and an important early experimenter in photography. He photographed glazes, factory buildings, colleagues and family, mostly on paper negatives and salt prints. His work gave him a special sensitivity to surface, reflection and the behaviour of materials.
 
 The last 1 plates are period reference images, not works by the subject.
@@ -161,3 +160,27 @@ He also photographed his wife, children and himself, testing exposure and printi
 {{figure:cle-b62f7334}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Robert was born in France in 1812, moved to Brazil around 1831, and in the 1840s associated in Paris with photography pioneers such as Le Secq and Chauvassaignes. He was one of the earliest adopters of the paper negative. In late life he returned to work at the Sèvres porcelain factory as an administrator. He photographed glazes, factory buildings, colleagues and family, his work mostly paper negatives and salt prints. Because of his work he was especially sensitive to surface, reflection and the behaviour of materials. He died at Sèvres in 1890.
+
+**Context and influence**
+
+He is a materially sensitive photographer. The hardest thing about photographing porcelain is reflection. Too bright goes white, too dark goes black. He adjusted angle and background to keep the glaze colour in the middle tones, so the photographs read like material samples rather than still lifes. He also photographed factory buildings, chimneys, group portraits of workers and portraits of colleagues. People wear work clothes and stand beside equipment without striking a pose of labour. Early photographic experiment often happened at home. He photographed his wife, children and himself, trying different exposures and printing.
+
+**Representative works**
+
+**Sèvres porcelain** (around the 1850s): records of glaze and form.
+**Factory and workers** (around 1850-70s): buildings, equipment and group portraits.
+**Family and self-portraits** (around the 1850s): exposure experiments with profiles and hands.
+
+**Viewing notes**
+
+When viewing his photographs, note two things. How reflection is controlled. That is the eye of a porcelain-painting workshop. And the ordinariness of the figures. No pose of labour. The tone of an internal record. His practice shows that early photographic experiment often happened at home, not in a laboratory.
+
+**Sources**
+
+Bibliothèque nationale de France and Sèvres porcelain factory archives.
+Studies of paper-negative technique history.
+Literature on nineteenth-century French photography history.

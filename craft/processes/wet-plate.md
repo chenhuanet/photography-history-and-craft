@@ -100,4 +100,68 @@ Glass is coated with collodion, sensitised in silver nitrate, exposed and develo
 - Expose while wet
 - Develop on site
 
-The key word is wet: exposure and development must finish before the collodion dries, so photographers carried darkroom tents, silver baths and developing trays. Sharpness comes from the glass negative, while the hand-coated edges keep a flowing feel. Archer improved the process into collodion in 1851, cutting exposures from minutes to seconds; much of the American West and Civil War photography came from wet-plate operators carrying their darkrooms on wagons. Materials: glass plates, collodion, silver nitrate bath, camera, developer, fixer, darkroom tent. Problems: uneven coating leaves streaks and dry spots at the edges; a contaminated silver bath fogs the plate; exposing a dried plate drops sensitivity sharply. Exercise: practise pouring on scrap glass until the corners are covered, the thickness even and no bubbles remain - then talk exposure.
+The key word is wet: exposure and development must finish before the collodion dries, so photographers carried darkroom tents, silver baths and developing trays. Keep the wrist steady when pouring; covering all four corners and keeping the thickness even is the minimum.
+
+**A further layer**
+
+The key word is wet: exposure and development must finish before the collodion dries, so photographers carried darkroom tents, silver baths and developing trays. Sharpness comes from the glass negative, while the hand-coated edges keep a flowing feel. Archer improved the process into collodion in 1851, cutting exposures from minutes to seconds; much of the American West and Civil War photography came from wet-plate operators carrying their darkrooms on wagons.
+
+**Materials and conditions**
+
+Glass plates, collodion, silver nitrate bath, camera, developer, fixer, darkroom tent.
+
+**FAQ**
+
+- Uneven coating leaves streaks and dry spots at the edges.
+- A contaminated silver bath fogs the plate.
+- Exposing a dried plate drops sensitivity sharply.
+
+**Exercise**
+
+Practise pouring on scrap glass until the corners are covered, the thickness even and no bubbles remain — then talk exposure.
+
+**History**
+
+Archer improved the process into the collodion method in 1851, cutting exposure from minutes in the daguerreotype era to seconds. Photographers went out carrying darkroom tents on their backs, and much of the photography of the American West and of the Civil War came from wet-plate operators.
+
+**Materials**
+
+Glass plates, collodion, silver nitrate bath, camera, developer, fixer, darkroom tent.
+
+**Examples**
+
+Archer's collodion wet plate (1851); Civil War wet plate photographs; wet plate portraits of the American West.
+
+**Common mistakes**
+
+Uneven coating, giving streaks and dry spots at the edge; a contaminated silver bath fogging the plate; exposing only after the plate has dried, dropping sensitivity.
+
+**Exercise**
+
+Practise pouring on scrap glass: corners covered, thickness even, no bubbles — then talk exposure.
+
+**Sources**
+
+- Literature on Archer's collodion process.
+- Studies of the history of Civil War photography.
+- Manuals of wet plate technique.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
+
+### Method reminder
+
+Work small before full size: try coating, exposure and development each at a small size, find the feel, then enlarge. Leave enough drying and checking time between steps.
+
+### Further reminder
+
+Room temperature and chemical activity are often ignored: fix your conditions first, and the success rate steadies; record the reason every time a sheet fails.

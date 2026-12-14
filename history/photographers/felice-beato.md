@@ -160,7 +160,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Born in Italy and later a British subject, Beato was among the best-known war photographers of the nineteenth century. He worked in the Crimea, India, China and Japan, and ran a studio in Yokohama making portraits, craft studies and views for travellers and expatriates. His war pictures are often said to involve arrangement, yet their composition and sense of place are powerful.
 
 ### The war scene
@@ -190,3 +189,27 @@ His albums were arranged by region, photographs mounted beside handwritten capti
 {{figure:auto-7f45ffe9}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Beato was born in 1834 near Milan, Italy, first studied in Turin, moved to London around 1855 and took British nationality in 1863. He first photographed the landscapes and architecture of England and Scotland, then reported the Crimean War for the Illustrated London News, and later expeditioned to India and Persia. From 1866 he settled in Japan, first running a studio in Yokohama, then following the army to record Japan around the First Sino-Japanese War. He died on the French Riviera in 1919.
+
+**Context and influence**
+
+He represents the commercialization of nineteenth-century war photography: photography tied to newspapers, travel albums and the souvenir trade. Photographing the Crimean battlefield he moved relics and arranged compositions, and is later seen as a famous case of staged war photography. But in Yokohama his studio worked with craftsmen, supplying hand-coloured photographs to foreign residents, preserving details of dress, craft and street life in early Meiji Japan. His work is an important source for studying treaty-port visual materials.
+
+**Representative works**
+
+**The Crimean War** series (1855): including the staged casualties scene accused of arrangement.
+**Japan: itinerary and scenery** album (1870s): views and people of Yokohama and the interior.
+**India and Persia** atlas (1860s-70s): architecture and people photographed on the way.
+
+**Viewing notes**
+
+When viewing his war photographs, first ask why the composition is so complete. The positions of relics and bodies were often arranged. When viewing his Japanese photographs, note the hues of hand colouring and the choice of backgrounds: a commodity logic aimed at foreign buyers. Record and commodity were never separated in him.
+
+**Sources**
+
+Collection records of the British Museum and the Imperial War Museum.
+Relevant publications in the Illustrated London News.
+Research literature on nineteenth-century war photography and the history of Japanese photography.

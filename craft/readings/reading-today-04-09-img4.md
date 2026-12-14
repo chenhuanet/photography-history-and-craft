@@ -54,7 +54,6 @@ updated: '2026-12-11'
 战争影像里的空白不是缺席，是痕迹：制度删掉了什么，历史就要追问什么。把这张照片放回记录字段——拍摄者、年代、馆藏——追问才有落点。观看时先看照片的形制，再看说明里的名字、编号与拍摄者，最后问：画面没说什么——空白本身就是制度删除的证据。补充：观看时先看照片的形制：正面、平光、无背景——这是集中营的囚犯登记照；再看说明里的名字、编号与拍摄者；最后问：画面没说什么。战争影像里的空白不是缺席，是痕迹：制度删掉了什么，历史就要追问什么。再补充：布拉斯被迫为每位新到的囚犯拍照登记——照片的「空白」正是制度试图制造的东西：把人行成档案。把这张照片放回记录字段——拍摄者、年代、馆藏——追问才有落点。观看时记住：先看照片的形制：正面、平光、无背景——这是集中营的囚犯登记照；再看说明里的名字、编号与拍摄者；最后问：画面没说什么。战争影像里的空白不是缺席，是痕迹：制度删掉了什么，历史就要追问什么。把这张照片放回记录字段——拍摄者、年代、馆藏——追问才有落点。空白不是缺席，是痕迹：制度删掉了什么，历史就要追问什么。布拉斯被迫为每位新到的囚犯拍照登记：把人行成档案，正是制度试图制造的东西。
 
 ## English
-
 ### Question
 
 What do the silences in a war image tell us?
@@ -75,5 +74,9 @@ Brasse was a prisoner photographer at Auschwitz, forced to register every arriva
 
 ### Why it matters
 
-The silences in war imagery are not absences but traces: whatever the system deleted, history must ask about. Set the photo back beside its fields — photographer, date, collection — and the question gains a footing.
+The silences in war imagery are not absences but traces: whatever the system deleted, history must ask about. Set the photo back beside its fields — photographer, date, collection — and the question gains a footing.### Context
+Czeslawa Kwoka was a Polish Roma child who arrived at Auschwitz with her mother and was killed in 1943. The format of the photograph - frontal, flat light, no background - is the standard format of a registration photo. Brasse was forced to register every new arrival with a photograph: the blankness of these photos - no name, no life, only a number and a frontal face - is what the system was manufacturing: people turned into files.
 
+
+### Why it matters
+Look first at the format of the photograph - frontal, flat light, no context: this is a concentration-camp registration photo; then the caption's name, number and photographer; finally ask what the frame does not say - the blankness itself is evidence of what the system deleted. Brasse was forced to register every arrival with a portrait: turning people into files is what the system was manufacturing. The silences in war imagery are not absences but traces: whatever the system deleted, history must ask about.

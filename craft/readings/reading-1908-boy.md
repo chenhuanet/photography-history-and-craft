@@ -37,7 +37,6 @@ work: 1908-boy
 
 
 ## English
-
 **Question**
 
 How is the boy at the loom photographed as labour?
@@ -54,9 +53,17 @@ The boy at the loom; Unknown (not recorded by source); 1908; source: National Mu
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Early twentieth-century industrial images often set children beside machines: hands and tools describe the work, body posture describes its intensity, and the factory setting describes its system. Together the fields form a visual definition of labour.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Early twentieth-century industrial images often set children beside machines: hands and tools describe the work, body posture describes its intensity, and the factory setting describes its system. Together the fields form a visual definition of labour. The vantage point and title and the way it was archived together decide who is seen.
 
 **Why it matters**
 
-Read the hands and tools first: what motion do they perform; then the body: natural posture or arranged display; finally the setting: the order of the factory space suggests who manages. The boy becomes a position within the structure of industrial labour.
+Read the hands and tools first: what motion do they perform; then the body: natural posture or arranged display; finally the setting: the order of the factory space suggests who manages. The boy becomes a position within the structure of industrial labour. Once the record fields are returned to the picture, the boy is no longer just a boy but a position within the structure of industrial labour: the title and archiving method decide how we later search this labour history.
+
+**Notes on the record**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
+
+**Why it matters 2**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
 

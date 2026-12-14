@@ -134,7 +134,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Sugimoto studied economics before photography. His Theaters expose for the length of a whole film until the screen becomes white light; Seascapes frame the same horizon worldwide; Portraits photograph wax figures. He asks whether photography can picture time itself.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -160,3 +159,27 @@ He photographs wax figures, and only close up does the skin look too perfect. Th
 {{figure:today-05-18-img5}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Sugimoto was born in Tokyo in 1957, original family name Okura, later taking his mother's name Sugimoto. He went to America as a youth, entered The New School in 1974, and after leaving worked as a magazine editor. In the late 1970s he entered the New York field with the Theaters series. From the 1980s he exhibited continuously in Europe, America and Japan, won important international awards around 2001, and long ran the Sugimoto Hiroshi Office while also practising architecture and design.
+
+**Context and influence**
+
+He brought the methods of conceptual art into photography: serialization, de-dramatization, exchanging time for image. Theaters exposes for the length of a whole film, the screen finally becoming a field of white light. Seascapes photograph the same horizon worldwide. Portraits photograph wax figures. What he cares about is whether photography can picture time itself, which sets him apart from contemporaries centred on events and bodies.
+
+**Representative works**
+
+**Theaters** series (from 1978): white screens exposed for a whole film, several versions in existence.
+**Seascapes** series (from 1980): placeless horizons, versions from seas worldwide.
+**Portraits** series (1999-2000s): close-ups of wax figures.
+
+**Viewing notes**
+
+When viewing Theaters, note that the exposure length is the length of the work. The length of watching one film is burned into a field of white. When viewing Seascapes, note that there is no boat and no landmark. Stripped of features, the sea becomes a primary visual experience. When viewing Portraits, note that the more the photographs resemble historical portraits, the more they expose the fake. Realism with him is a trap.
+
+**Sources**
+
+Sugimoto's photobooks and published catalogues for each series.
+Exhibition literature from museums in New York and Tokyo.
+Studies of postwar Japanese conceptual photography.

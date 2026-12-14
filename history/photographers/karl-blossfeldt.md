@@ -144,7 +144,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Blossfeldt taught at a school of applied arts and built his own camera to photograph plant structures for teaching, enlarged many times. When Urformen der Kunst appeared in 1928, these teaching plates were taken up by the avant-garde as models of abstract photography.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -170,3 +169,27 @@ The plates were later used as evidence of a German sense of form and borrowed wi
 {{figure:auto-8946f96e}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Blossfeldt was born in Lehnica near Dresden on 12 July 1865. He first studied sculpture and decoration in Berlin and Dresden, and from 1906 taught at Berlin's craft school. For teaching he built his own camera and enlarging device to photograph plant structures, magnifying seeds, pods and leaf veins onto the wall. Art Forms in Nature was published in 1928, and these teaching photographs were taken by the avant-garde as models of abstract photography. He died near Berlin on 21 August 1932.
+
+**Context and influence**
+
+His photographs were first teaching aids, not artworks. He needed students to see clearly how veins branch and pods split. But when plants are magnified beyond scale, what the viewer sees is repetition, symmetry and structure. Bauhaus and Constructivist artists claimed from this that nature itself was composing, while he always said he was recording. This body of work was later much borrowed by commercial design and given entirely different meanings in different political contexts.
+
+**Representative works**
+
+**Art Forms in Nature** (1928): a collection of magnified plant photographs.
+**Seeds and pods** (around 1900-20s): single teaching-style close-ups.
+**Plant structures** series (around 1900-20s): magnifications of veins, cones and branches.
+
+**Viewing notes**
+
+When viewing his photographs, first think of their first use: magnification is for seeing clearly, not for abstraction. Then the geometry in the composition. Repetition, symmetry, rhythm. This is structure nature already had, not his invention. Teaching material made by one person can be given entirely different political and aesthetic meanings after death. That is the key to understanding him.
+
+**Sources**
+
+The original Art Forms in Nature and reprints.
+Exhibition literature of the Deutscher Werkbund and the Bauhaus.
+Archival research on the Berlin craft school.

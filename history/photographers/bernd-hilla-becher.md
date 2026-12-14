@@ -137,7 +137,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Bernd and Hilla Becher systematically photographed disappearing heavy-industry structures in Germany, insisting on frontal, evenly lit, expressionless framing. They arranged single images by type into typologies and taught a generation including Gursky and Ruff.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -163,3 +162,21 @@ Most structures they photographed were about to be demolished. The pictures carr
 {{figure:auto-5b84c408}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
+
+**Representative works**
+
+**Water towers** series (**Water towers**, 1980s-90s, Düsseldorf and other collections): frontal, even light, expressionless; industrial facilities treated like identity photographs.
+**Typology of industrial buildings** series (1970s-90s): one water tower is only a record; nine side by side reveal difference.
+**Düsseldorf school teaching archives** (1970s-90s): training a generation including Gursky and Ruff.
+
+**Context and influence**
+
+Bernd and Hilla Becher systematically photographed the disappearing heavy-industry architecture of Germany's industrial regions, insisting on frontal, evenly lit, expressionless compositions. They arranged single pictures by type into typologies and trained a generation including Gursky and Ruff. Typology does not erase individuality; it makes individuality appear through comparison. They waited for overcast days, used long lenses and kept the frontal view to avoid dramatic light, so buildings were treated like identity photographs. The viewer cannot be moved by atmosphere and can only look at structure. Most of what they photographed was about to be demolished; the pictures carry no nostalgic captions and therefore read like a rescue inventory: industrial civilization was dismantling its own past. The Düsseldorf school thereby became one of the most important teaching sites of contemporary photography.
+
+**Sources**
+
+- Becher Archive (Düsseldorf) records
+- Typological photography studies (relevant to Thomas Ruff, etc.)
+- General histories of the Düsseldorf school

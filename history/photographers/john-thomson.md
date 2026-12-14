@@ -157,7 +157,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Thomson was among the first Europeans to photograph East Asia systematically. In the late 1860s and early 1870s he worked in Hong Kong, southern and northern China, using wet-plate negatives to record buildings, streets and people. Back in London he collaborated with a journalist on Street Life in London, setting photographs beside interviews.
 
 ### Wet plate on the road
@@ -187,3 +186,27 @@ In Street Life in London each photograph usually faces a first-person account: e
 {{figure:cle-15d67eef}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Thomson was born in Edinburgh in 1837, trained in photography in London young, and in the late 1860s was commissioned by the Illustrated Sporting and Dramatic News to expedition to East Asia. Around 1870 he published Nagasaki: Photos of Japan in Japan, then photographed through northern, central and southern China, publishing Photos of China and People in 1873. Back in London he collaborated with the journalist Weston on Street Life in London, setting photographs beside interviews. He died in Surrey on 23 August 1921.
+
+**Context and influence**
+
+He is one of the earliest European photographers to record East Asia systematically, using wet-plate glass negatives to record buildings, streets and people. A wet plate must be coated and exposed and developed within minutes, so going out meant carrying a darkroom. His photographs were mostly planned: first choose the position, then pitch the tent, coat the plate, focus, and invite passers-by into the frame. The clumsiness brought formality. His Street Life in London, with photographs plus first-person narration, became a standard method of documentary photography and also left the question of who speaks for whom.
+
+**Representative works**
+
+**Photos of China and People** (1873): architecture, streets and people of north and central China.
+**Nagasaki: Photos of Japan** (around 1870): one of Japan's earliest photo albums.
+**Street Life in London** (1877-78): a social record setting photographs beside interviews.
+
+**Viewing notes**
+
+When viewing his East Asian photographs, first note the traces of being invited into the frame. The poses of the figures were arranged; the formality comes from the limits of the wet plate. Then the difference between city and type photographs. He photographed gates, temples and long streets, and also pedlars, boatmen and craftsmen. The latter are much debated today: among the earliest visual records, they also carry a classifying gaze.
+
+**Sources**
+
+Collection records at the Library of Congress and the British Library.
+Thomson's two published photo albums and Street Life in London.
+Studies of nineteenth-century East Asian photography history.

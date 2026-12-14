@@ -181,7 +181,6 @@ updated: '2026-12-01'
 把「碳溴印相」拆成三个小样各做一遍：一张只练涂层，一张只练曝光，一张只练显影；合起来再印一张完整的，找出最弱的一环。
 
 ## English
-
 Carbro transfers the hardening of a silver bromide print's gelatine onto carbon tissue, which is then transferred to a final support. Easier than carbon and richer in colour, it became the premium output for advertising and fashion in the 1920s and 1930s.
 
 ### Two stages
@@ -195,6 +194,48 @@ Three separation negatives each yield a carbro layer; registered together they m
 ### Commercial use
 
 Magazine advertising and display photographs of the 1920s and 1930s often specified carbro because it survived platemaking and enlargement. It turned colour print luxury into an industry assumption.
+
+### History
+
+Carbro is the industrialised branch of the carbon process, mature by the 1900s, and from the 1920s to the 1940s it was the premium output for advertising, fashion and magazine illustration. Three separation negatives each yield a carbro layer, and registered together they make a colour print: the chain is long and failure common, but the colour is deep, far beyond the colour printing of the day.
+
+**Materials**
+
+Silver bromide paper, carbon tissue, separation negatives, a squeezing press.
+
+**Steps**
+
+One: print a bromide print. Two: press the gelatine against carbon tissue and transfer. Three: peel away the unhardened gelatine.
+
+**Examples**
+
+*Vogue* advertising illustrations of the 1920s and 1930s; carbro specimens from fashion photography; three-colour separation prints.
+
+**Common mistakes**
+
+Three-colour registration off, giving coloured fringes; pressing that is not firm enough, so the transfer slips; uneven sensitising, so the tone goes blotchy.
+
+**Exercise**
+
+Find a high-resolution carbro colour print, magnify the edges where the three colours meet, and judge the registration.
+
+**Sources**
+
+- Carbro patents and technical manuals.
+- Studies of the history of advertising photography.
+- Plate records from fashion magazines.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
 
 {{figure:today-08-18-img2}}
 
@@ -210,6 +251,6 @@ Magazine advertising and display photographs of the 1920s and 1930s often specif
 
 {{figure:auto-099e36ba}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.
 
 **Note on plates**  The plates are period images chosen to show the look and material character of the era; they are not specimens of the process itself.

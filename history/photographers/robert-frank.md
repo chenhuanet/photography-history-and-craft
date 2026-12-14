@@ -139,7 +139,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 With a Guggenheim grant in 1955 Frank drove around the US, photographing segregation, car culture, bars and lonely families. The Americans appeared in France in 1958 and in the US a year later, initially attacked and later a watershed of documentary photography.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -165,3 +164,27 @@ The first edition was called anti-American, ugly and technically careless. It is
 {{figure:today-05-16-img3}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Frank was born in Berlin on 9 April 1924. His father committed suicide and his mother died in his early childhood. He moved to Paris in the 1930s and to New York in 1947. He trained in film and photography, received a Guggenheim fellowship in 1955, drove around the United States photographing segregation, car culture, bars and lonely families. The Americans was published in France in 1958 and in the United States the following year. Initially attacked fiercely, it later became a watershed of documentary photography. He died in New York on 9 September 1988.
+
+**Context and influence**
+
+He was not American and was therefore not persuaded by the patriotic story. Flags, cars and churches in his pictures always sit slightly wrong. The outsider's eye sees the crack in the myth. The Americans is not a loose collection. Its 83 photographs are sequenced to the rhythm of a road trip. Adjacent frames explain each other, the page turn becomes narrative, and a single image loses half its force outside the book. The first edition was criticized as anti-American, ugly and technically careless. Today it is treated as a classic, which shows that a classic is not immediate agreement but an argument later generations keep returning to.
+
+**Representative works**
+
+**The Americans** (published 1958): a road narrative in 83 photographs.
+**Twelve-mile road trip** (around 1955-56): negatives from the road.
+**The White Panicked White** (later publications): the continuation on New York streets.
+
+**Viewing notes**
+
+When viewing The Americans, first note the order. From road into city, from drive-in to bar, from segregation notices to lonely people. Any single frame pulled out is half weakened. That is the victory of the book as medium. Then note his roughness. High grain, tilted framing, soft focus. These are positions, not defects.
+
+**Sources**
+
+Publication literature and reprints of The Americans.
+Collections at the Museum of Modern Art and other institutions.
+Studies of postwar American documentary photography.

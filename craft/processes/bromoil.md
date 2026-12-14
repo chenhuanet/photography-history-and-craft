@@ -178,7 +178,6 @@ updated: '2026-12-01'
 看一张「溴釉印相」印相时，先侧光看表面，再看灰阶，最后看高光与暗部是否透气；物理特征比图注更可靠。
 
 ## English
-
 Bromoil starts from a bromide print, bleaches it so that the gelatine hardens according to the original silver, then rolls lithographic ink onto it. The photographer can adjust ink with brush, cloth or thumb, so every print is handmade. It became the last stronghold of pictorialism.
 
 ### Bleach and harden
@@ -192,6 +191,44 @@ Ink goes on with a stiff brush or roller, and a damp cloth takes off the excess.
 ### Why it spread
 
 It needed no expensive equipment, only an ordinary bromide print, and spread quickly among amateurs. It receded only after the war, as silver paper and commercial printing took over.
+
+### History
+
+Bromoil was promoted by pictorialist circles in the 1890s and stands for photography's move from "chemical copy" to "handmade print". An ordinary silver bromide print was enough to start, it was cheap and quick to learn, so it spread fast among amateurs; only after the war and into the 1950s, as silver paper and commercial printing took over, did it slowly leave.
+
+**Materials**
+
+Silver bromide paper, bleach, lithographic ink, a stiff brush or roller, a damp cloth.
+
+**Steps**
+
+One: make a bromide print. Two: bleach to harden the gelatine. Three: ink up, adding and reducing with a damp cloth.
+
+**Examples**
+
+Bromoil prints from pictorialist photographic societies; prints from Camera Club exhibitions of the 1910s.
+
+**Common mistakes**
+
+Bleaching that is incomplete, leaving silver behind after inking; ink too stiff, clogging detail; wiping unevenly with the cloth, so the ink goes mottled.
+
+**Exercise**
+
+Make a small bromide print, bleach it, split it in half, ink one half and leave the other bare, then compare the greys of ink layer and silver image.
+
+**Sources**
+
+- Handbooks of pictorialist bromoil technique.
+- Exhibition catalogues of the Photography Separatists.
+- Studies of colour and hand-printed processes.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
 
 {{figure:auto-34c11ee6}}
 
@@ -207,6 +244,6 @@ It needed no expensive equipment, only an ordinary bromide print, and spread qui
 
 {{figure:today-07-07-img5}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.
 
 **Note on plates**  The plates are period images chosen to show the look and material character of the era; they are not specimens of the process itself.

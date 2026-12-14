@@ -138,7 +138,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Tyrwhitt was a nineteenth-century British officer and amateur photographer who served in India and Burma, photographing buildings, camps and landscape. His albumen prints are orderly in composition and usually belonged to reports or private albums.
 
 ### Inventory framing
@@ -162,3 +161,27 @@ He was not a professional and his photographing was limited by posting and itine
 {{figure:auto-fc8d9c3d}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Tyrwhitt was a nineteenth-century British officer and amateur photographer who served in India and Burma, photographing buildings, camps and landscape, active in the mid-to-late nineteenth century. His prints are mostly albumen, orderly in composition, and usually belonged to reports or private albums. Public records of his birth and death years and detailed career are limited; his work is mostly held in British and South Asian archives.
+
+**Context and influence**
+
+He is typical of inventory photography. He centred the building, left open ground in front and placed figures to the sides, for easy comparison. Objects of one type can be seen side by side. Photography here classifies. He also photographed barracks, roads, bridges and supply points. These images are not attractive but are key to understanding how an empire kept running. Where people lived, how goods moved, where roads led. He was not a professional. Photographing was limited by posting and itinerary. Coverage is uneven. Much near the station, little in remote areas.
+
+**Representative works**
+
+**Indian architecture** (around 1850-70s): temples, palaces and fortresses.
+**Camps and roads** (around 1850-70s): barracks, bridges and supply points.
+**Burma records** (around 1860-70s): stupas and station views.
+
+**Viewing notes**
+
+When viewing his photographs, first note the inventory logic. Centred composition, open ground, classified side-by-side display. That is the production method of administrative knowledge, not aesthetics. Then the uneven coverage. Much near the station, little in remote areas. When studying such images, first establish what could be photographed, then discuss what they express.
+
+**Sources**
+
+Collection records at the British Library and the Victoria and Albert Museum.
+British India military archives.
+Studies of colonial photography and ethnography.

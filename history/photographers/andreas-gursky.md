@@ -136,7 +136,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Trained in the Düsseldorf school under the Bechers, Gursky uses large format and digital stitching to photograph global spaces: exchanges, factories, housing, landscapes. The prints are huge and dense, often reducing individuals to pattern.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -162,3 +161,21 @@ In exchanges and factories people become dots, lines and colour blocks. Gursky n
 {{figure:auto-577c8b37}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
+
+**Representative works**
+
+**Rhine II** (**Rhine II**, 1999, Düsseldorf and other collections): a river landscape over two metres high, dense with detail.
+**Exchanges** series (around 1998): crowds become dots, lines and colour blocks.
+**Factories and housing** series (1990s-2000s): globalized spaces rebuilt as orderly patterns.
+
+**Context and influence**
+
+Trained in the Düsseldorf school under the Bechers, Gursky uses large format and digital stitching to photograph globalized spaces: exchanges, factories, housing, landscapes. His photographs are often over two metres high, and standing before them one is surrounded by detail. Scale is not display; it makes one feel the system is far larger than the body and cannot be seen at once. He removes, repeats and merges elements to make space more orderly, so the photograph is not a record of the scene but a reconstruction of it. The stronger the realism, the deeper the fiction. In exchanges and factories people become dots, lines and colour blocks; Gursky neither condemns nor lyricizes, he simply presents this proportion and leaves judgment to the viewer. He is one of the photographers with the highest auction prices in the contemporary market.
+
+**Sources**
+
+- Gursky portfolio and exhibition archives
+- Düsseldorf school studies (the Bechers' legacy)
+- General histories of contemporary photography

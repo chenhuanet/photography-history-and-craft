@@ -106,4 +106,74 @@ Medium-format negatives are larger than 35mm, with more detail and tone, used fo
 - Expose
 - Process or scan
 
-The negative or sensor is larger than 35mm: more detail enlarged, shallower depth of field. It suits portraits, still life and work needing fine prints, at the cost of a heavier body and slower handling. The Rollei twin-lens of 1929 tied the 6x6 square to portraiture and advertising; Hasselblad, Mamiya and recent digital backs continue the same logic - a larger negative for slower looking - and it remains the byword for slow photography. Materials: a medium-format camera, 120 or 220 roll film or a digital back, a steady tripod, a meter. Problems: slow handheld shutter blurs detail; wide open on groups drops the back row; over-scanning or over-sharpening makes skin fake. Exercise: one half-length portrait at 80mm at f/2.8 and f/8, comparing sharpness from ear to nose tip.
+A medium-format body is heavy and its shutter slow: put it on a tripod, and below 1/60 second use a self-timer or a cable release rather than betting on your hands.
+
+**A further layer**
+
+The negative or sensor is larger than 35mm: more detail enlarged, shallower depth of field. It suits portraits, still life and work needing fine prints, at the cost of a heavier body and slower handling. The Rollei twin-lens of 1929 tied the 6x6 square to portraiture and advertising; Hasselblad, Mamiya and recent digital backs continue the same logic — a larger negative for slower looking — and it remains the byword for slow photography.
+
+**Materials and conditions**
+
+A medium-format camera, 120 or 220 roll film or a digital back, a steady tripod, a meter.
+
+**FAQ**
+
+- Slow handheld shutter blurs detail.
+- Wide open on groups drops the back row out of focus.
+- Over-scanning or over-sharpening makes skin fake.
+
+**Exercise**
+
+Shoot one half-length portrait at 80mm at f/2.8 and f/8, comparing the range of sharpness from ear to nose tip.
+
+**History**
+
+Rollei brought out its twin-lens reflex in 1929, and the 6x6 square has been tied to portraiture and advertising ever since. Hasselblad, Mamiya and the digital backs that have returned in recent years all continue the logic of trading a larger negative for slower looking.
+
+**Materials**
+
+A medium-format camera, 120 or 220 roll film or a digital back, a steady tripod, a meter.
+
+**Examples**
+
+The Rollei twin-lens (from 1929); the Hasselblad 500 series; contemporary medium-format digital backs.
+
+**Common mistakes**
+
+Handheld at too slow a shutter, losing detail to shake; wide open on a group, dropping the back row out of focus; over-scanning and sharpening, making skin look fake.
+
+**Exercise**
+
+One half-length portrait at 80mm at f/2.8 and f/8, comparing sharpness from ear to nose tip.
+
+**Sources**
+
+- Historical literature on the Rollei twin-lens.
+- Brand history of Hasselblad.
+- Manuals of medium-format technique.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
+
+### Method reminder
+
+Work small before full size: try coating, exposure and development each at a small size, find the feel, then enlarge. Leave enough drying and checking time between steps.
+
+### Further reminder
+
+Room temperature and chemical activity are often ignored: fix your conditions first, and the success rate steadies; record the reason every time a sheet fails.
+
+### Closing reminder
+
+At the end, step back two paces and look at the whole: settle the relations before touching up an edge. Put this sheet beside the last and the difference is usually one detail.
+
+Slow is not a fault; it is a choice.

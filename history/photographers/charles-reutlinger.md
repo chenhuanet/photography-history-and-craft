@@ -136,7 +136,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Reutlinger ran one of the most successful portrait studios in Paris, photographing actors, writers, politicians and visiting dignitaries. In the later nineteenth century the carte-de-visite became social currency; collecting celebrity cards was a precursor of modern fandom. His studio standardized lighting, pose and background and produced them at great volume.
 
 ### The production line
@@ -162,3 +161,21 @@ The studio was carried on by family members and its style persisted into the ear
 {{figure:auto-ee0d5151}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
+
+**Representative works**
+
+**Carte-de-visite** series (carte-de-visite, 1860s): frontal, half-length, dark ground, looking at the lens; standardized production.
+**Celebrity cards** series: the faces of politicians, actors and musicians photographed with propriety, equal to acquiring public credit.
+**Family continuity** series: the studio carried on by family members, the style persisting into the early twentieth century.
+
+**Context and influence**
+
+Reutlinger's brand of restraint made his cards the common currency of nineteenth-century Parisian social circles. Politicians, actors and writers photographed with propriety acquired public credit. His studio was later carried on by family members, and the style persisted into the early twentieth century. His standardized production, lighting, pose and background, is an early sample of the carte-de-visite industry and also the beginning of celebrity image management. Reutlinger rarely allowed extravagant expressions; restraint was his brand.
+
+**Sources**
+
+- Carte-de-visite research literature
+- Paris studio commercial history archives
+- General histories of French photography

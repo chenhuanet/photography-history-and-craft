@@ -140,7 +140,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 A key figure in early Chinese film and photography education, Wu Yinxian went to Yan'an during the war and made many photographs of Communist leaders and base-area life, including Dr. Bethune. He later taught at the Beijing Film Academy and shaped Chinese photography education for decades.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -166,3 +165,27 @@ After the war he brought his experience into the film academy, writing textbooks
 {{figure:auto-7792a971}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Wu Yinxian was born in Shuyang, Jiangsu in October 1900. He studied photography young in Shanghai and practised commercial photography. He joined the left-wing film movement in the 1930s as a photography consultant, went to Yan'an during the war of resistance, and made many photographs of Communist leaders and base-area life, including Dr Bethune. He later taught at the Beijing Film Academy and long presided over its affairs, influencing Chinese photographic education for decades. He died in Beijing on 7 September 1993.
+
+**Context and influence**
+
+His Yan'an photographs. Cave dwellings, spinning wheels, land clearing, meetings, record the daily production and political life of the base area. Conditions were crude, yet the pictures are careful in composition and light, not mere publicity snapshots. He photographed leaders but also peasants, soldiers and workers, often letting hands and tools fill the foreground. Labour is made concrete as a pair of hands and a hoe, not an abstract slogan. After the war he brought his experience into the film academy, writing textbooks and training students. Part of the organization and technical standards of Chinese documentary photography grew out of his classroom.
+
+**Representative works**
+
+**Yan'an** (around 1938-45): cave dwellings, spinning wheels and meetings.
+**Dr Bethune** (around 1939): images of Bethune working at the front.
+**The Northeast and the early republic** (around 1946-50s): records of the takeover and construction of the base areas.
+
+**Viewing notes**
+
+When viewing his photographs, note the concretization. Hands, tools and the process of labour fill the foreground; slogans are replaced by actions. Then the light. Conditions were crude while the composition is careful, showing this is not casual recording but a trained eye. His relation with film is also worth noting. His photographs and film images nourished each other.
+
+**Sources**
+
+Archives of the China Photographers Association and the Beijing Film Academy.
+Wu Yinxian portfolios and exhibition literature.
+Studies of the history of Chinese documentary photography.

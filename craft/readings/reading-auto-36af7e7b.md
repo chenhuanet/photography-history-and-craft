@@ -28,7 +28,6 @@ The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean；
 把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看尺度：舷窗或轨道视角提示记录位置；再看仪器：官方摄影的机位与设备；最后看色彩：真实海面与经过处理的影像。返回舱照片的价值在于把「抵达」可视化：航天叙事因此获得了一个具体的、可被公众观看的终点。抵达不是抽象数据，而是一张可以反复观看的照片：伞衣、海面与船影共同证明任务完成，也证明两个对手曾在太空中握手。抵达不是抽象数据，而是一张可以反复观看的照片：伞衣、海面与船影共同证明任务完成，也证明两个对手曾在太空中握手。这类官方影像的机位与设备经过设计，为的是让工程事件获得最易传播的角度；观看时要记得，画面是任务叙事的一部分，既是记录，也是展示。另外，官方影像的许可与归档方式也参与塑造记忆：这张照片之所以被反复引用，正是因为任务档案把「抵达」固定为可检索的视觉事件，让公众有了共同的参照。最后还要问：这张照片为什么被保存与展出？答案在机构档案里——官方影像被保存，是因为它承担了公共记忆的功能；观看时要把机构的选择也纳入理解。一句话收束：返回舱照片把工程事件变成公共记忆，抵达因此有了形状。
 
 ## English
-
 **Question**
 
 How is a return capsule photographed as an arrival at sea?
@@ -49,5 +48,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read scale first: porthole or orbital view marks the recording position; then the instrument: the camera position and equipment of official photography; finally the colour: real sea against processed imagery. The space narrative gains a concrete endpoint that the public can watch.
+Read scale first: porthole or orbital view marks the recording position; then the instrument: the camera position and equipment of official photography; finally the colour: real sea against processed imagery. The space narrative gains a concrete endpoint that the public can watch.**Context**
 
+The ASTP mission code in the title stands for the Apollo-Soyuz Test Project: the spacecraft of the two superpowers met in the same image, and the photograph therefore became evidence of a diplomatic event. The central Pacific was the customary recovery area of American spaceflight at the time, and carrier and helicopter formations were responsible for receiving the command module.
+
+
+**Why it matters**
+
+Arrival is not abstract data but a photograph to be watched again and again: canopy, sea surface and ship's shadow together prove that the mission is complete, and that two rivals once shook hands in space. The camera positions and equipment of such official imagery were designed so that the engineering event would get the most transmissible angle: the frame is part of the mission narrative, both record and display. Licence and filing also shape memory - the photo is repeatedly cited because the mission archive fixed the arrival as a retrievable visual event, giving the public a shared reference. Why was it preserved and exhibited? The answer lies in institutional archives: official imagery is kept because it carries the function of public memory.

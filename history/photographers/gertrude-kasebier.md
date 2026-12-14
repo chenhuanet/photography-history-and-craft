@@ -138,7 +138,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Käsebier only trained seriously in photography at forty, opened a New York studio and supported her family on portraits. Stieglitz brought her into Photo-Secession, yet she kept family, motherhood and Native American portraits more specific than any label.
 
 The last 4 plates are period reference images, not works by the subject.
@@ -164,3 +163,27 @@ When photographing Native Americans she insisted on names and nations rather tha
 {{figure:auto-5aabd50c}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Käsebier was born in New York on 19 March 1852; her father was a dentist. She studied young at Cooper Union, and in 1893 opened a studio on Fifth Avenue in New York with Edward Lambert, supporting the family with society and family portraits. She began photographing seriously around forty, first studying painting, then was drawn by Stieglitz into the Photo-Secession, becoming in 1902 one of its most active members. She died in New York on 27 November 1934.
+
+**Context and influence**
+
+She swung for a long time between pictorialism and straight photography: her early work soft-focused, staged and narrative; her late work turned to direct, clear portraiture. She made family, motherhood and Native American portraits more specific than any school label, and is a key author for understanding the American portrait market at the turn of the century. Around 1900 she insisted on recording names and nations on her portraits, which was not common then.
+
+**Representative works**
+
+**Mother and child** (around 1890-1910s): photographs of mothers holding children, clothes creased.
+**North American Indian portraits** (around 1900): a series with name records.
+**Children and families** (around the 1900s): work breaking the norms of cleanliness and obedience.
+
+**Viewing notes**
+
+When viewing her photographs, look at the hands and the folds of clothing first. The labour of care becomes visible, rare among contemporary child photographs. Then the background: society portraits use dark cloth and side light; the Native American portraits try to preserve details of dress. Clients wanted good looks; she kept a person's expression. This tug is the source of the not-quite-compliant quiet in her pictures.
+
+**Sources**
+
+Collection records at the Metropolitan Museum of Art and the Museum of Modern Art.
+Photo-Secession exhibition literature.
+Studies of early American professional photography.

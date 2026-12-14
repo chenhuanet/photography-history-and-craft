@@ -144,7 +144,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 The only woman among Group f/64's founders, Cunningham ran a portrait studio in Seattle early on. She photographed magnolias, lotuses, nudes and dancers, as well as old people in the street, and worked daily into old age.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -170,3 +169,27 @@ Late in life she photographed old people in the street, keeping wrinkles, hands 
 {{figure:auto-8946f96e}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Cunningham was born in Portland, Oregon on 27 December 1917. She studied photography and design at the University of Washington and in New York, established her position in the San Francisco Bay Area in the 1940s, and joined Group f/64 around 1945 as its only woman member. She kept working daily into late life and died in Mill Valley, California on 17 April 2004.
+
+**Context and influence**
+
+Her practice spans plants, nudes, dance and old people, advocating photographing the thing itself with clear focus and formal sense. Within the male narrative of f/64, her magnolias, lotuses and partial nudes offered a different path: no narrative, no drama, only light and curve. Her obsession with formal structure was later placed in the line of California formalism. In recent years her negatives have been re-edited and her status keeps rising.
+
+**Representative works**
+
+**Magnolias** series (1920-40s): flowers and structure in window light.
+**Partial nudes** (around 1940-50s): studies of the curves of back, legs and belly.
+**Old people** series (around 1970-80s): wrinkles and hands of the elderly on the street.
+
+**Viewing notes**
+
+When viewing her plant photographs, note how petal thickness and shadow form layers on their own. The plant is not an object of admiration but a small building. When viewing the nudes, note that the face is cropped out, so the body is no longer a specific person. When viewing the old people, note that she studies ageing as structure too. A photographer of beauty for a lifetime finally took wrinkles as form.
+
+**Sources**
+
+Group f/64 exhibition literature and reissued catalogues.
+Collection records of the Museum of Modern Art and other institutions.
+Edited publications of Cunningham's negatives.

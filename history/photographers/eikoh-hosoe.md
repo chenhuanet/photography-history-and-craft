@@ -138,7 +138,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 A key postwar Japanese photographer, Hosoe collaborated with butoh founder Tatsumi Hijikata on Kamaitachi, placing body, countryside and legend in one frame. He also photographed Yukio Mishima for Ordeal by Roses, known for baroque body compositions.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -164,3 +163,27 @@ Ordeal by Roses bound the writer among roses, hoses and dark ground, the body po
 {{figure:auto-e99378ce}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Hosoe was born in Yamagata Prefecture, Japan in 1933. He studied oil painting young, entered the night school of the Japan Institute of Photographic Arts in 1956, and was directly influenced by the Japanese VIVO group. In 1959 he held his first one-man exhibition, Men, in Ginza, Tokyo, contemporary with Shomei Tomatsu and others, and became a key figure of independent postwar Japanese photography. His Kamaitachi with Tatsumi Hijikata was exhibited at the Musée des Arts Décoratifs in Paris in 1968; he afterwards exhibited for a long time in Japan and France and long chaired the Sun Award, discovering younger photographers.
+
+**Context and influence**
+
+His practice links the experiments of Japan's VIVO school with European conceptual photography: the body is no longer the object recorded but the carrier of a text. Kamaitachi juxtaposes butoh, rural legend and modernist photography, a representative case of postwar Japanese photography going international. His photographs of Yukio Mishima defined the type of the writer image.
+
+**Representative works**
+
+**Kamaitachi** (1968, with Tatsumi Hijikata): a suite of butoh bodies and the Akita countryside, several versions in existence.
+**Ordeal by Roses** (1963): Mishima bound among roses and hoses; an international classic after publication.
+**Men** (1959): his earliest one-man exhibition, controversial for homosexual bodies and youthful poses.
+
+**Viewing notes**
+
+When viewing his photographs, first notice the available light and high-contrast dark ground. Bodies are often carved out of darkness. Then look at the proportion of figure and land. Rice fields and snowy slopes wrap the body small, and the individual looks like part of a legend.
+
+**Sources**
+
+The Kamaitachi photobook (1968) and later editions.
+Exhibition catalogues related to the Musée des Arts Décoratifs, Paris.
+General histories of Japanese photography and Sun Award archives.

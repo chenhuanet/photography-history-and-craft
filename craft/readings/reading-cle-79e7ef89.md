@@ -35,7 +35,6 @@ work: cle-79e7ef89
 先看标题：地点与对象的官方命名提示拍摄的对象；再看画面：光影、磨损与植被提示时间痕迹；最后看说明：馆藏与工艺信息提示制作方式。教堂照片能记录时间，因为建筑是慢变量：照片之间的差异——修缮、加装、拆除——构成城市变迁的编年史，单张照片则是其中一个时间点。观看时把单张照片当作编年史的一个节点：时间以物质变化的形式留在画面里。补充：观看时把单张照片当作编年史的一个节点：时间以物质变化的形式留在画面里，修缮、加装与拆除都是时间的痕迹。再补充：鲍尔杜斯是政府建筑摄影家——观看时把教堂照片当作城市变迁编年史的一个时间点：建筑是慢变量，照片之间的差异构成编年史。收束：教堂照片能记录时间，因为建筑是慢变量——单张照片是编年史的一个时间点，差异构成城市变迁的编年史。观看时记住：先看标题，再看画面，最后看说明——光影、磨损与植被提示时间痕迹。建筑即慢变量：修缮、加装与拆除构成编年史，单张照片是其中一个时间点。
 
 ## English
-
 **Question**
 
 Can a church photograph record time?
@@ -54,5 +53,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: the official naming of place and object; then the frame: light, wear and vegetation suggest the marks of time; finally the record: holdings and process information. Architecture is a slow variable: differences between photographs form a chronicle of urban change.
+Read the title first: the official naming of place and object; then the frame: light, wear and vegetation suggest the marks of time; finally the record: holdings and process information. Architecture is a slow variable: differences between photographs form a chronicle of urban change.**Context**
 
+Edouard Baldus (1813-1889) was an important French architectural photographer of the nineteenth century whose works covered cathedrals, town halls and monumental buildings, and who once recorded historic buildings for the government. The record fields show that it has entered a museum collection.
+
+
+**Why it matters**
+
+Read a single photograph as one node in a chronicle: time stays in the frame as material change, and repair, addition and demolition are all traces of time. Baldus was a government architectural photographer; read the church photograph as one time point in a chronicle of urban change - architecture is a slow variable, and the differences between photographs form the chronicle. The church photograph records not only the exterior but maintenance state, surroundings and shooting season: time stays in the frame as material change.

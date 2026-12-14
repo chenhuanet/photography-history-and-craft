@@ -159,7 +159,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Ingalls has long worked for NASA and is among the most important space photographers of the present. His pictures sit at two extremes: actions completed in seconds on a launch pad, and hardware assembly that advances over years. The first depends on remote cameras and very short exposures; the second on patience, lighting and permission to enter a clean room.
 
 ### The launch pad
@@ -189,3 +188,21 @@ Space photography has a particular function: when a mission fails or slips, imag
 {{figure:auto-d726a370}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
+
+**Representative works**
+
+**Space shuttle launches** series (1980s-2011, NASA files): actions completed in seconds on the launch pad, with remote cameras and very short exposures.
+**Webb telescope mirrors** series (2010s, NASA files): engineers kept in the frame, with gloves, straps and warning labels entering together.
+**Clean-room assembly** series (NASA files): hardware assembly that advances over years, requiring patience, lighting and permission to enter the clean room.
+
+**Context and influence**
+
+Ingalls's photographs are held in NASA's archives and also enter news, textbooks and documentaries; his launch-pad imagery has become the public visual language for understanding spaceflight. He keeps engineers in the frame, photographing the technical process as a human process, which changed the orientation of space imagery from product publicity to the working site. His methods and permissions, access to clean rooms and proximity to the towers, are themselves products of institutional trust.
+
+**Sources**
+
+- NASA imagery archives and Ingalls interviews
+- General histories of space photography
+- Launch-site photographic technique literature

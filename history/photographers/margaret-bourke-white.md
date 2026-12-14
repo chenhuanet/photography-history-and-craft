@@ -139,7 +139,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 One of Life magazine's founding photographers, Bourke-White first became known for industry: blast furnaces, bridges and Soviet factories. In WWII she covered North Africa and Italy, and in 1945 entered Buchenwald, leaving some of the earliest photographs of the camp.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -165,3 +164,27 @@ After the camps she continued with Partition in India and South African miners, 
 {{figure:auto-1217b869}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Bourke-White was born in New York on 16 May 1904. Her father was a banker; she trained in dance and drama and later turned to photography. Around 1929 she photographed industry for Fortune and Life magazines, and in 1935 became one of the founding photographers of Life. During the Second World War she covered North Africa, Italy and the camps with the army; in 1945 she entered Buchenwald, leaving some of the earliest images of the camp. After the war she continued with the Partition of India and South African miners. She died in East Hampton on 13 December 1971.
+
+**Context and influence**
+
+She is a master of industrial photography. She dared climb beside the steel furnaces and lit machines like cathedrals, translating the scale of modern production into viewable images. The war changed her tone. After the camps she continued, but the optimism in the photographs visibly decreased. A person whose profession was seeing was finally changed by what she saw. That is the key to her later work.
+
+**Representative works**
+
+**Industrial America** (around the 1930s): steel furnaces, bridges and factories.
+**Buchenwald** (1945): some of the earliest images of the camp's liberation.
+**The Soviet Union and India** (around 1930-40s): Stalingrad construction, Indian famine and Partition.
+
+**Viewing notes**
+
+When viewing her industrial photographs, note that machines are photographed as architecture. Low angles, strong light, smoke and dust. When viewing her war photographs, note that the photographer's body enters the frame. In uniform among ruins. That is evidence and also professional performance. The turn between the two tones in her career is the camps.
+
+**Sources**
+
+Collection records at the Metropolitan Museum of Art and the Museum of Modern Art.
+Early Life magazine archives.
+Studies of Second World War photography history.

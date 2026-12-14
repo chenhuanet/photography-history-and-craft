@@ -103,4 +103,68 @@ Platinum printing has a soft tone and long tonal range and is considered one of 
 - Develop
 - Wash repeatedly
 
-Platinum salts stay inside the paper fibres; the image is matte, its blacks made of metal particle density rather than thick ink. The tonal scale is long and highlights resist blocking up, suiting the subtleties of clouds, skin and stone. Promoted by the Willoughby brothers in 1873, its shadows are metallic platinum that hardly reacts with time - the photograph that does not fade. At the end of the nineteenth century it was nearly the title of art photography, and today it remains one of the most esteemed hand processes. Materials: platinum or palladium salts, iron oxalate, coated paper, ultraviolet source, developer, EDTA clearing bath. Problems: iron or copper contamination on paper or hands leaves dirty spots; uneven coating bands the sky; overexposure flattens highlights to grey. Exercise: print a step wedge in five greys and find paper white, light, middle, dark grey and maximum black.
+The tonal scale of a platinum print is long and highlights resist blocking up, so work the exposure from the density of the negative and rather underexpose than overexpose: once a highlight is pressed to grey you cannot get it back.
+
+**A further layer**
+
+Platinum salts stay inside the paper fibres; the image is matte, its blacks made of metal particle density rather than thick ink. The tonal scale is long and highlights resist blocking up, suiting the subtleties of clouds, skin and stone. Promoted by the Willoughby brothers in 1873, its shadows are metallic platinum that hardly reacts with time — the photograph that does not fade. At the end of the nineteenth century it was nearly the title of art photography, and today it remains one of the most esteemed hand processes.
+
+**Materials and conditions**
+
+Platinum or palladium salts, iron oxalate, coated paper, ultraviolet source, developer, EDTA clearing bath.
+
+**FAQ**
+
+- Iron or copper contamination on paper or hands leaves dirty spots.
+- Uneven coating bands the sky.
+- Overexposure flattens highlights to grey.
+
+**Exercise**
+
+Print a step wedge in five greys and find paper white, light grey, middle grey, dark grey and maximum black.
+
+**History**
+
+The Willoughby brothers promoted platinum printing in 1873; its shadows are made of metallic platinum particles that hardly react with time, and it has been called the photograph that does not fade. At the end of the nineteenth century it was nearly the title of art photography, and it remains one of the most esteemed hand processes today.
+
+**Materials**
+
+Platinum or palladium salts, iron oxalate, coated paper, ultraviolet source, developer, EDTA clearing bath.
+
+**Examples**
+
+Pictorialist platinum prints of the late nineteenth century; Stieglitz and the Photo-Secession platinum specimens; contemporary hand platinum printing.
+
+**Common mistakes**
+
+Iron or copper on paper or hands leaving dirty spots; uneven coating banding the sky; overexposure pressing highlights to grey.
+
+**Exercise**
+
+Print a step wedge in five greys and find paper white, light, middle, dark grey and maximum black.
+
+**Sources**
+
+- Literature on the Willoughby brothers' platinum process.
+- Studies of pictorialist platinum printing.
+- Manuals of contemporary hand processes.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
+
+### Method reminder
+
+Work small before full size: try coating, exposure and development each at a small size, find the feel, then enlarge. Leave enough drying and checking time between steps.
+
+### Further reminder
+
+Room temperature and chemical activity are often ignored: fix your conditions first, and the success rate steadies; record the reason every time a sheet fails.

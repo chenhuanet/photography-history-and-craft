@@ -28,7 +28,6 @@ Slavic coal miner in Pittsburgh district, 1910；Lewis Hine；1910；来源：Wi
 把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看手与工具：劳动内容；再看身体：姿势提示劳动强度与自愿程度；最后看环境：矿区空间提示工业组织。海因的照片之所以有效，是因为标题补充了画面之外的数据——类型化标签与个体面孔并置，正是社会摄影的方法核心。类型是档案的语言，面孔是个体的证据：观看时要在两者之间来回移动，才能既看到结构，也看到人。类型是档案的语言，面孔是个体的证据：观看时要在两者之间来回移动，才能既看到结构，也看到人。海因的方法让照片成为移民史与劳工史的双重档案：族裔标签提示结构，工人的手与姿态提示个体；只读一边，都会漏掉照片的一半信息。再补充一点：这类照片的观看还要回到海因的动机——他不是为艺术而拍，而是为改革而拍；理解这一点，才能理解标题里那些看似冷漠的类型标签背后，是希望照片被制度读取的意图。最后，观看这类照片时要把类型标签还原为历史语境：「斯拉夫矿工」既是档案分类，也是当时美国社会对移民的想象；标签越简短，背后的结构越复杂——观看要在两者间保持张力。
 
 ## English
-
 **Question**
 
 How was a coal miner photographed as a type?
@@ -49,5 +48,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the hands and tools first: the work; then the body: posture suggests intensity and degree of volition; finally the setting: the mining space suggests industrial organization. The typological label set beside an individual face is the methodological core.
+Read the hands and tools first: the work; then the body: posture suggests intensity and degree of volition; finally the setting: the mining space suggests industrial organization. The typological label set beside an individual face is the methodological core.**Context**
 
+The Pittsburgh coal districts received large numbers of immigrants from eastern and southern Europe in the 1900s-1920s; the miners came from Italy, Poland, Hungary and the Slavic regions, and the typological label is a direct reflection of that immigration structure. Hine's method is image plus data: the typological label set beside an individual face is the methodological core of social photography.
+
+
+**Why it matters**
+
+Hine's method made the photograph a double archive of migration history and labour history: the ethnic label indicates structure, while the worker's hands and posture indicate the individual; read only one side and half the information is lost. Return to Hine's motive as well: he did not shoot for art but for reform; understanding this shows that behind the seemingly cold type labels in the title is the intention that the photographs be read by institutions. Restore the label to its historical context: Slavic coal miner is at once an archival category and the American society's imagination of immigrants at the time - the shorter the label, the more complex the structure behind it, and viewing must keep the tension between the two.

@@ -140,7 +140,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Born in Berlin, Genthe arrived in San Francisco in 1895 to teach languages and ended up making his living from portraiture. When the earthquake struck at dawn on 18 April 1906, he took a borrowed camera into the streets and photographed the fires, the evacuation and the ruins. The pictures made his name and left him with a question he never quite resolved: should disaster be photographed as news, as art, or as evidence?
 
 ### The morning of the earthquake
@@ -166,3 +165,21 @@ In later years he turned to Autochrome, photographing actors, dancers and friend
 {{figure:auto-1c6781ef}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
+
+**Representative works**
+
+**The San Francisco earthquake of 1906** series (1906, multiple collections): fires, evacuation and ruins, a hurried accuracy.
+**San Francisco Chinatown** series (1900s-10s): shops, altars, children and elders, careful light and a thick atmosphere.
+**Autochrome colour portraits** (1920s-30s): actors, dancers and friends, like a private album.
+
+**Context and influence**
+
+Genthe was born in Berlin and arrived in San Francisco in 1895; he originally taught languages and later made his living from portraiture. When the earthquake struck at dawn on 18 April 1906 he grabbed a borrowed camera and took to the streets, photographing the fires, the evacuation and the ruins. The series made his name and left him handling the same question for the rest of his life: should a disaster faced by the camera be treated as news, as art, or as evidence? There is also a dispute. Some negatives were retouched in developing and printing, the smoke intensified and the crops made more dramatic. Documentation and manipulation began to entangle with him.
+
+**Sources**
+
+- Earthquake photograph records (geometric language and historical studies)
+- San Francisco photographic source materials
+- General histories of American documentary photography

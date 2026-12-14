@@ -134,7 +134,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 A British photographer who began with portraits and news, Nicholls worked for the government during the First World War, photographing industry and the home front. He recorded shipbuilding, munitions, hospitals and women's labour; the pictures were used in exhibitions and propaganda. He also photographed postwar unemployment and daily life with a tone more complicated than official messaging.
 
 The last 1 plates are period reference images, not works by the subject.
@@ -160,3 +159,27 @@ In the 1920s he photographed the unemployed, street sellers and veterans. The st
 {{figure:cle-41548604}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Nicholls was a British photographer. Early on he photographed portraits and news pictures; during the First World War he shot industry and the home front for the government, recording shipbuilding, munitions, hospitals and women's labour. The photographs were used in exhibitions and propaganda. After the war he continued to record social life until around the 1930s. Public records of his life details are limited; his work is mostly held in British official and industrial archives.
+
+**Context and influence**
+
+He is one of the recorders within the official war photography system, keeping a distance from official propaganda, with a tone more complicated than propaganda. His photographs of women entering factories and shipyards both prove that the nation needed them and expose their temporariness. When the war ended, the jobs were quickly taken back. Such images are today repeatedly cited in social history research as visual evidence for understanding war and the gender division of labour.
+
+**Representative works**
+
+**Shipyards and scaffolding** (around 1915-1918): great hulls, steel plates and unguarded heights.
+**Women workers** (around 1915-1918): women operating machines, carrying materials, resting and smoking.
+**Postwar streets** (1920s): the unemployed, street sellers and veterans.
+
+**Viewing notes**
+
+When viewing his shipyard photographs, note that propaganda and actuality lie on the same line: the scale of the work is stressed, and the danger kept. Steel plates, ropes, people in shadow. When viewing the women workers, note the moments when they are not looking at the lens. When viewing the postwar photographs, note that people are closer to the lens and the tone looser. No one needs persuading any more; the days only need to be kept.
+
+**Sources**
+
+Imperial War Museum and official archives, UK.
+Research literature on First World War industrial mobilization.
+British social photography source materials.

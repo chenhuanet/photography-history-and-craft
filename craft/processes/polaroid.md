@@ -101,4 +101,68 @@ Polaroid packs developing chemistry into the film, producing a unique positive m
 - Rupture chemical pod
 - Develop
 
-Negative, positive, developer and light-sealing layer are packed into one card; after the shutter, rollers rupture the pod and diffusion transfer completes within minutes. Colour and contrast are decided by chemistry, so the print cannot be fully reproduced. The origin is a famous anecdote: in 1944 Landis Polaroid's daughter asked why she could not see the picture at once, and the project began; the camera came in 1948, and instant imaging became part of photographic culture. Materials: Polaroid cameras and matching film, a light shield, a temperature-stable environment; expired film dries or discolours. Problems: light during development whitens or shifts colour; low temperature under-develops and casts blue; leaving the print unshielded lets ambient light keep acting. Exercise: three frames of one scene - shielded at once, exposed ten seconds, one minute - comparing colour and contrast.
+Keep the print out of the light while it develops: shield it at once, since light will keep the reaction going and shift the colour; and if it is too cold, development is short and the colour goes cyan.
+
+**A further layer**
+
+Negative, positive, developer and light-sealing layer are packed into one card; after the shutter, rollers rupture the pod and diffusion transfer completes within minutes. Colour and contrast are decided by chemistry, so the print cannot be fully reproduced. The origin is a famous anecdote: in 1944 Land's daughter asked why she could not see the picture at once, and the project began; the camera came in 1948, and instant imaging became part of photographic culture.
+
+**Materials and conditions**
+
+Polaroid cameras and matching film, a light shield, a temperature-stable environment; expired film dries or discolours.
+
+**FAQ**
+
+- Light during development whitens or shifts colour.
+- Low temperature under-develops and casts blue.
+- Leaving the print unshielded lets ambient light keep acting.
+
+**Exercise**
+
+Shoot three frames of one scene — shielded at once, exposed to light for ten seconds, for one minute — and compare colour and contrast.
+
+**History**
+
+In 1944 Land's daughter asked why she could not see the picture at once; he set the project on that question, and the camera went on sale in 1948, making instant imaging part of photographic culture. It packs developing chemistry into the film, giving a unique positive within minutes that cannot be reproduced.
+
+**Materials**
+
+Polaroid cameras and matching film, a light shield, a temperature-stable environment.
+
+**Examples**
+
+The Polaroid 95 (1948); Land's advertising for instant imaging; the contemporary Polaroid revival.
+
+**Common mistakes**
+
+Light during development, whitening or shifting colour; too low a temperature, under-developing into cyan; leaving the print unshielded so ambient light keeps acting.
+
+**Exercise**
+
+Three frames of one scene — shielded at once, ten seconds of light, one minute — comparing colour and contrast.
+
+**Sources**
+
+- History of Land's invention of instant imaging.
+- Studies of Polaroid film chemistry.
+- Plate collections of the contemporary Polaroid revival.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
+
+### Method reminder
+
+Work small before full size: try coating, exposure and development each at a small size, find the feel, then enlarge. Leave enough drying and checking time between steps.
+
+### Further reminder
+
+Room temperature and chemical activity are often ignored: fix your conditions first, and the success rate steadies; record the reason every time a sheet fails.

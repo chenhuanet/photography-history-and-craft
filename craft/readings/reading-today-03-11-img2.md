@@ -54,7 +54,6 @@ updated: '2026-12-11'
 灾难之后的领导人照片承担的功能不是记录表情，而是记录姿态：谁在哀悼、谁在接管、谁有资格被看见。把问题放回记录字段，答案往往藏在日期与标题里。观看时先看画面里的服饰与徽章，再看标题给出的场合与年代，最后回到记录：灾难后的官方影像，通常在「稳定」与「哀悼」之间选边。补充：观看时先看画面里的服饰与徽章，再看标题给出的场合与年代，最后回到记录：灾难后的官方影像，通常在「稳定」与「哀悼」之间选边。日期本身就是语境：地震与就任之间的十二天，决定了这张照片的政治学位置。再补充：照片里的服饰与徽章提示仪式的正式性：这是国家在灾难之后展示延续性的时刻。把问题放回记录字段，答案往往藏在日期与标题里——谁在哀悼、谁在接管、谁有资格被看见。观看时记住：先看画面里的服饰与徽章，再看标题给出的场合与年代，最后回到记录——灾难后的官方影像，通常在「稳定」与「哀悼」之间选边。灾难之后的领导人照片承担的功能不是记录表情，而是记录姿态：谁在哀悼、谁在接管、谁有资格被看见。日期本身就是语境：地震与就任之间的十二天，决定了这张照片的政治学位置。谁在哀悼、谁在接管、谁有资格被看见——答案藏在日期与标题里。
 
 ## English
-
 ### Question
 
 What work do photographs of a leader do in the aftermath of a disaster?
@@ -74,5 +73,9 @@ Beyond the fields, the date is the context: an 8.8-magnitude earthquake struck s
 
 ### Why it matters
 
-Post-disaster leader photographs do not record expressions; they record posture: who mourns, who takes over, who is allowed to be seen. Put the question back beside the fields and the answer usually sits in the date and the title.
+Post-disaster leader photographs do not record expressions; they record posture: who mourns, who takes over, who is allowed to be seen. Put the question back beside the fields and the answer usually sits in the date and the title.### Context
+The dress and insignia in the photograph hint at the formal character of the ceremony: this is a moment in which the state displays continuity after disaster. The twelve days between earthquake and inauguration decide the political position of this photograph; the date itself is context.
 
+
+### Why it matters
+Look first at the dress and insignia in the frame, then at the occasion and date in the title, and return to the record last: post-disaster official imagery usually picks a side between stability and mourning. The date itself is context: the twelve days between the earthquake and the inauguration decide the political position of the photograph. Post-disaster leader photographs do not record expressions; they record posture: who mourns, who takes over, who is allowed to be seen.

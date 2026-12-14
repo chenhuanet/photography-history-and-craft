@@ -132,7 +132,6 @@ postwar 时期他大量使用彩色胶片，颜色艳，对比强，衣服和背
 
 
 ## English
-
 Van Vechten began as a music and drama critic, then wrote novels, and in the 1920s became one of the most important white patrons of the Harlem Renaissance. He made portraits of writers, dancers, actors and musicians in extraordinary numbers, mostly in his living room or backstage. They are less documentary than social records: who came, who was becoming famous.
 
 The last 1 plates are period reference images, not works by the subject.
@@ -158,3 +157,21 @@ In the postwar years he used colour film heavily, with saturated hues and strong
 {{figure:auto-0d876268}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
+
+**Representative works**
+
+**Portrait of Langston Hughes** (1920s, various collections): the writer sitting upright, body language amplified by the plain wall.
+**Portrait of Zora Neale Hurston** (1920s): the fixed set making each body's language clearer.
+**Colour stage portraits** (postwar period): saturated hues, strong contrast, costume often colliding with background.
+
+**Context and influence**
+
+Van Vechten began as a music and drama critic, later wrote novels, and in the 1920s became one of the most important white patrons of the Harlem Renaissance. He made portraits of writers, dancers, actors and musicians in extraordinary numbers, mostly in his own living room or backstage. His photographs are less documentary than a kind of social archive: who came, who was becoming famous. He photographed Langston Hughes, Zora Neale Hurston, Bessie Smith and others; these pictures brought Black cultural life into mainstream publishing, and raised an old question. When a wealthy white gay man introduces the circle, the power is not equal. The photographs are useful; that does not make them equal. After the war he used colour film heavily. Some found it garish; he seems to have been recording another kind of truth under stage light.
+
+**Sources**
+
+- Harlem Renaissance archives and Van Vechten collection studies
+- Relevant chronological research literature
+- General histories of African American photography

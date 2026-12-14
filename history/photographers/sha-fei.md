@@ -137,7 +137,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Born Situ Chuan in Guangdong, Sha Fei studied photography in Shanghai in the 1930s and joined the Jin-Cha-Ji base after the war with Japan began, becoming one of the Communist base areas' most important photographers. He covered combat, production, literacy classes and army-civilian relations, and edited pictorials and trained photographers.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -163,3 +162,27 @@ He was executed in 1950 while mentally ill and rehabilitated in 1986. His images
 {{figure:auto-1e01cc77}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Sha Fei was born in Guangdong in 1912, original name Situ Chuan. He studied photography in Shanghai in the 1930s and joined the left-wing cultural movement. After the war with Japan broke out he went to the Jin-Cha-Ji base area, becoming one of the most important photographic workers of the Communist rear bases. He covered combat, production, literacy classes and army-civilian relations, edited pictorials and trained photographers. He was executed in 1950 while mentally ill and rehabilitated in 1986.
+
+**Context and influence**
+
+His photographs were not only viewed but posted, exhibited and printed in pictorials, alongside recruitment and production campaigns. Photography was therefore part of organizing work, not an independent art. He photographed ruins after fighting, peasants carrying stretchers and children in a class under a tree. Conditions were hard and film precious, so many frames had to be completed quickly right after the event. One man's images once served a grand narrative, while his own fate was swallowed by the same machinery. This makes him the most tragic figure in the history of Chinese photography.
+
+**Representative works**
+
+**Jin-Cha-Ji after the fighting** (around 1937-40): ruins, stretchers and militia.
+**Base-area life** (around 1938-40): literacy classes, production and army-civilian relations.
+**Jin-Cha-Ji Pictorial editorial work** (around the 1940s): one of the earliest base-area photographic journals.
+
+**Viewing notes**
+
+When viewing his photographs, note the traces of organization. The pictures were made for posting, exhibition and publication, so the compositions are upright and the themes clear. Also note the immediacy. Film was precious; many frames could only be completed right after the event. Viewing his images, one must see both the function of the images and the fate of the photographer.
+
+**Sources**
+
+Jin-Cha-Ji Pictorial historical materials and the Sha Fei archive.
+Research literature on the history of Chinese photography.
+Sha Fei memorial and research publications.

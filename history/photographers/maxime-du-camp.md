@@ -131,7 +131,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Du Camp was a French writer and photographer. From 1849 to 1851 he travelled with Gustave Flaubert through Egypt, Nubia and the Near East, photographing temples, pyramids and people on paper negatives. He later published the album Egypte, Nubie, Palestine et Syrie, one of the earliest travel publications illustrated chiefly with photographs.
 
 The last 2 plates are period reference images, not works by the subject.
@@ -157,3 +156,27 @@ The album mounted photographs on printed pages with captions and sold at a high 
 {{figure:turner-fighting-temeraire-1839}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Du Camp was born in France in 1815, a writer, photographer and diplomat, active in Egypt in the 1840s. From 1849 to 1851 he travelled with the writer Flaubert through Egypt, Nubia and the Near East, photographing temples, pyramids and local people on paper negatives. Back home he published the album Égypte, Nubie, Palestine et Syrie, one of the earliest travel publications whose main content is photographs. He died around 1893.
+
+**Context and influence**
+
+Flaubert complained in letters that photographing was too slow, only a few plates a day. But it was precisely this slowness that produced steady composition and accurate proportion. Travel writing and travel photography became tightly entangled on this trip for the first time. He mostly photographed temples frontally, placing a figure in the doorway for scale. The purpose of the photograph was to prove the building existed and was enormous, not to create atmosphere. This archival frontality was later reused by countless travel photographs.
+
+**Representative works**
+
+**Egypte, Nubie, Palestine et Syrie** (published 1854): a travel album with images and text in parallel.
+**Temple fronts** (around 1849-51): frontal records with figures for scale.
+**Pyramids and the Nile** (around 1849-51): landscape and labour scenes.
+
+**Viewing notes**
+
+When viewing his photographs, note the arrangement of the album. Photographs mounted on printed pages with captions, sold at a high price. It let readers go through Egypt page by page without travelling. The photograph became from then on not only a single object but a unit of narrative that could be arranged. This is a key step in the publishing history of photography.
+
+**Sources**
+
+Collection and publishing archives at the Bibliothèque nationale de France.
+Relevant passages in the Flaubert letters.
+Studies of nineteenth-century travel publishing and photography history.

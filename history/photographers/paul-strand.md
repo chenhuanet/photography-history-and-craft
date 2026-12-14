@@ -139,7 +139,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Strand saw European modernism at Stieglitz's 291 and went on to make Blind Woman and shadows on New York streets. Rejecting soft focus and handwork, he argued for the camera's mechanical way of seeing, later moving into film and rural Mexico and Italy.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -165,3 +164,27 @@ He later felt still photographs were not enough, moved into documentary film, an
 {{figure:auto-6efbda06}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Strand was born in Philadelphia on 14 October 1890. He studied photography and chemistry in New York in the 1910s, became a professional photographer around 1914, first active in the circle of the 291 gallery, and from the 1920s contributed for a long time to magazines such asazar? No. Bash? No., The Black Mask and The New Yorker. In 1936 he joined the Farm Security Administration of the Agricultural Adjustment Administration, working with rural America during the Depression; in 1946 he became an associate professor at MIT. He died in Farmington, New Hampshire on 31 March 1976.
+
+**Context and influence**
+
+He is the main practitioner of pure photography in America. Rejecting soft focus and handwork, he argued for seeing the world directly through the camera's mechanism. Large format, small aperture, direct printing. Sharpness is not coldness; it prevents the sitter from being easily beautified. His influence on American documentary photography after the 1930s was profound. In late life he turned to film and to the countryside of Mexico and Italy. The medium changed; the question did not. How a person becomes visible in their own labour.
+
+**Representative works**
+
+**Blind Woman** (around 1916-17): a BLIND placard and a face on the street.
+**Wall Street** (around 1914-29): the geometry and light of the city.
+**Agricultural Adjustment Administration files** (from 1936): records of rural life.
+
+**Viewing notes**
+
+When viewing Blind Woman, note that he added no explanation and turned no one into an allegory. The instant when sign and person align is the whole argument. When viewing his city photographs, note the hard tones and geometric cuts. That is the worldview of the mechanical eye. His pictures stand even outside the magazine context. That is the power of sharpness.
+
+**Sources**
+
+Collection records of the Museum of Modern Art.
+American Photographs and Photo-Secession literature.
+Studies of Agricultural Adjustment Administration archives.

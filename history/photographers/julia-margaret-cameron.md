@@ -115,7 +115,6 @@ updated: '2026-12-01'
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 ## English
-
 Cameron received a camera as a birthday present at forty-eight and went on to make several hundred photographs over the following decade. Her method looks almost unprofessional by later standards: the lens was not focused at infinity, glass plates were often scratched, and exposures were long enough that sitters had to hold still. She was not after technical perfection. She wanted to pull a person out of the everyday and enlarge them into an archetype: mother, saint, figure from a poem.
 
 The last 2 plates are period reference images, not works by the subject.

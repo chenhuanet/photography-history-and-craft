@@ -158,7 +158,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Daniels worked at a United States lifesaving station. On 17 December 1903 at Kitty Hawk the Wright brothers asked him to operate their camera. He exposed the famous plate: the aircraft just off the ground, a man running below. He never considered himself a photographer, yet that negative shaped the visual memory of aviation.
 
 ### One operation
@@ -188,3 +187,27 @@ He stayed with the lifesaving service and was occasionally asked about the photo
 {{figure:auto-fa4d1be1}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Daniels was born in Nags Head, North Carolina on 17 January 1881 and served in the United States Life-Saving Service, responsible for the lifesaving stations of the Outer Banks. On the morning of 17 December 1903, at Kitty Hawk he was called by the Wright brothers to operate the camera and pressed that famous photograph: the aircraft just off the ground, a man running below. He never considered himself a photographer, stayed in the life-saving service, and died in Dayton, Ohio on 17 February 1962.
+
+**Context and influence**
+
+His existence shows that important images are often made by whoever is present, not by a professional. The camera was already set; focus, aperture and shutter were all chosen by the Wright brothers. He only had to squeeze the bulb when the machine lifted. The success of the photograph came from preparation, not his skill. The picture was later reproduced on stamps and in textbooks, becoming the visual memory of aviation history, while he remained at the edge of the story.
+
+**Representative works**
+
+**The first flight of the Wright Flyer** (17 December 1903): Kitty Hawk, a flight of about 12 seconds.
+**The second and third flights** (same day): supplementary records of the same day.
+(Apart from the first-flight photograph, almost no other images of his survive.)
+
+**Viewing notes**
+
+When viewing that photograph, note the emptiness in the frame. The aircraft on the left, a wide empty space on the right, no spectators and no runway. Precisely this emptiness makes the first time believable. No ceremony, only something that has just happened. The value of the photograph lies not in composition but in the fact that it was exposed.
+
+**Sources**
+
+Collection records of the Smithsonian National Air and Space Museum.
+Wright brothers archives and related research.
+United States Life-Saving Service historical records.

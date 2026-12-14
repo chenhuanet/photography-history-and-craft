@@ -157,7 +157,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 An Irish-born photographer long based in India, Burke accompanied the British army during the Afghan war of 1878–80, photographing the march, camps and local people. His albumen prints are dense in detail and documentary in composition, making them important visual evidence for the war and the frontier landscape.
 
 ### The route
@@ -187,3 +186,27 @@ He portrayed local chiefs, soldiers and traders, usually placed before a tent or
 {{figure:cle-22e20c32}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Burke was an Irish-born photographer who worked for a long time in northern India. From 1878 to 1880 he accompanied the British army in the Second Anglo-Afghan War, photographing march routes, camps and local people. His albumen prints are dense in detail and documentary in composition, important visual material for studying the war and frontier geography. Public records of his life details are limited; his work is mostly held in British and South Asian archives.
+
+**Context and influence**
+
+He is typical of imperial frontier photography: the pictures are both military reports and ethnographic material. What he photographed was often places of passage. Passes, riverbeds, temporary bridges, clusters of tents. People stand neatly, showing arrangement before shooting. Using these photographs today requires a double awareness: they are among the earliest visual records and also carry the conqueror's view. The two cannot be separated.
+
+**Representative works**
+
+**The Afghan march** (1878-1880): passes, riverbeds and supply lines.
+**Camps and people** (1878-1880): chiefs, soldiers and traders before tents.
+**Mountains and scale** (1878-1880): compositions where hills fill most of the frame and men and horses are tiny.
+
+**Viewing notes**
+
+When viewing his photographs, first note the proportion. The proportion of hills to marchers is not a mistake but a common device of frontier photography. Let the viewer first feel distance and difficulty, then realize people did get through. Then the arrangement of those photographed: before a tent, by a wall, in neat rows. All are settings of the conquest narrative.
+
+**Sources**
+
+British Library and India Office archives.
+Photographic records of the Second Anglo-Afghan War.
+Research literature on South Asian photography history and imperial images.

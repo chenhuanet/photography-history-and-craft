@@ -37,7 +37,6 @@ River Gorge Above Lalpura；John Burke (Irish, 1845–1915)；1878；来源：Cl
 先看地平线：视线的尽头提示距离；再看道路或水：通行条件的呈现提示通行性；最后看边缘：领土的归属提示治理的框架。峡谷照片的价值在于双重阅读：它既是自然记录，也是工程叙事——被拍成路线的峡谷，正是被纳入治理与运输网络的地理。观看时把峡谷当作「可抵达的土地」来读：风景照片参与塑造了现代地理观。补充：观看时把峡谷当作「可抵达的土地」来读：风景照片参与塑造了现代地理观，被拍成路线的峡谷即被纳入治理的地理。再补充：伯克的作品多为旅行与测绘记录——观看时把峡谷照片当作工程叙事：被拍成路线的峡谷，正是被纳入治理与运输网络的地理。收束：峡谷照片的价值在于双重阅读——它既是自然记录，也是工程叙事；被拍成路线的峡谷，正是被纳入治理的地理。观看时记住：先看地平线，再看道路或水，最后看边缘——视线尽头提示距离，通行条件提示通行性。峡谷即路线：被拍成路线的峡谷，正是被纳入治理与运输网络的地理。
 
 ## English
-
 **Question**
 
 How was a gorge photographed as a passable route?
@@ -58,5 +57,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the horizon first: the end of the line suggests distance; then road or water: the presentation of passage conditions; finally the edge: the hint of territorial ownership. A gorge photographed as a route is geography brought into networks of governance and transport.
+Read the horizon first: the end of the line suggests distance; then road or water: the presentation of passage conditions; finally the edge: the hint of territorial ownership. A gorge photographed as a route is geography brought into networks of governance and transport.**Context**
 
+John Burke (1845-1915) was an important early landscape photographer of British India whose works were travel and survey records. The record fields show that it has entered a museum collection.
+
+
+**Why it matters**
+
+Read the gorge as land that can be reached: landscape photographs helped shape the modern idea of land that can be reached, and a gorge photographed as a route is geography brought into networks of governance and transport. Burke's works were mostly travel and survey records; read the gorge photograph as engineering narrative - the gorge photographed as a passable route is precisely the geography incorporated into governance and transport networks. The horizon suggests distance, the passage conditions suggest passability, and the edge suggests the framework of governance.

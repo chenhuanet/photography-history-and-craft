@@ -37,7 +37,6 @@ Fort of Futheypoor Sikre near Agra. The Residence of the Emperor Akbar；Samuel 
 先看路面：谁在移动——士兵、官员还是游客提示空间的使用者；再看招牌与门：标识系统的官方性提示命名的权力；最后看边缘：谁被裁掉——当地居民的日常生活提示取景的选择。堡垒照片的价值在于揭示「命名」的权力：同一座建筑，在不同标题下成为住所、遗迹或景点——观看就是阅读命名。观看时把「命名」当作知识生产来读：标题决定理解。补充：观看时把「命名」当作知识生产来读——同一座建筑，在不同标题下成为住所、遗迹或景点；标题的选择决定了观众如何理解这座建筑。再补充：伯恩的照片带有官方命名「皇帝的住所」——观看时把堡垒被拍成帝国的住所当作殖民知识生产的一部分：建筑功能被重新解释，历史叙事被影像重新编排。收束：堡垒照片的价值在于揭示「命名」的权力——同一座建筑，在不同标题下成为住所、遗迹或景点；观看就是阅读命名。观看时记住：先看路面，再看招牌与门，最后看边缘——标识系统的官方性提示命名权力。命名的权力：标题的选择决定了观众如何理解这座建筑。
 
 ## English
-
 **Question**
 
 How was a fortress photographed as the empire's residence?
@@ -58,5 +57,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the ground first: who moves — soldiers, officials or visitors; then the signs and doors: the officialness of the signage system; finally the edge: who is cropped out — the everyday life of local residents. The same building becomes residence, ruin or sight under different titles.
+Read the ground first: who moves — soldiers, officials or visitors; then the signs and doors: the officialness of the signage system; finally the edge: who is cropped out — the everyday life of local residents. The same building becomes residence, ruin or sight under different titles.**Context**
 
+Samuel Bourne (1834-1912) was a British photographer; his 1863 photograph of the Agra fortress carries an official naming - the residence of the emperor. The fortress photographed as the empire's residence is part of colonial knowledge production - the building's function is reinterpreted and the narrative rearranged by the image. The record fields show that it has entered a museum collection: the choice of title decides how the audience understands the building.
+
+
+**Why it matters**
+
+Read the naming as knowledge production: the same building becomes residence, ruin or sight under different titles; the choice of title decides how the audience understands the building. Bourne's photograph carries the official naming the residence of the emperor; read the fortress photographed as the empire's residence as part of colonial knowledge production - the building's function is reinterpreted and the historical narrative rearranged by the image. The value of the fortress photograph lies in revealing the power of naming: viewing is reading the naming.

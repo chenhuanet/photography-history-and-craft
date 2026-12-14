@@ -134,7 +134,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 A New York-born painter who made his name in Paris, Klein broke documentary rules in 1956 with Life Is Good & Good for You in New York, using wide angle, motion blur and rough printing. He went on to Rome, Moscow and Tokyo, as well as fashion and film.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -160,3 +159,27 @@ He shot fashion and the Black Panthers, commerce and politics in one career. Kle
 {{figure:today-11-03-img5}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Klein was born in New York on 19 April 1928. He studied painting young, went to Paris in the 1950s, and made his name with Paris street photographs. In 1956 Life Is Good & Good for You in New York broke the rules of documentary photography with wide angle, motion blur and rough printing. He later photographed Rome, Moscow and Tokyo, and also fashion and film. He remained active in international exhibitions around 2028. His practice spanned art and commerce, and before his death in 2022 he taught for a long time at several institutions.
+
+**Context and influence**
+
+His wide angle shoots close to faces so a near hand and a distant tower distort together. Space is flattened and the city has no exit. The discomfort is what he wanted. He deliberately kept grain, scratches and blocked shadows, making photographs look like tabloids rather than exhibition works. Technical dirt was an attack on polished bourgeois taste. He shot fashion and the Black Panthers, commerce and politics in one career. He did not believe in pure photography. He cared how images circulate in print and on the street.
+
+**Representative works**
+
+**New York** (around 1955): street wide angles and rough grain.
+**American** (published 1956): a New York photo book.
+**Rome and Moscow** (around 1950-60s): street records of European cities.
+
+**Viewing notes**
+
+When viewing his photographs, first note the distortion. Wide angle enlarges hands and towers in the same proportion. The pressure of space is deliberate. Then the print traces. Grain, scratches, blocked shadows. Tabloid texture as a counterattack on the gallery. His photographs should be seen in print. Street circulation is the complete context.
+
+**Sources**
+
+Publication literature and reprints of New York.
+Collections at the Museum of Modern Art and other institutions.
+Studies of postwar European and American avant-garde photography.

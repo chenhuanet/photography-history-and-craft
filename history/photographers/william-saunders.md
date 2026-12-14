@@ -141,7 +141,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Saunders was a British photographer who ran a Shanghai studio from the 1860s, making portraits, street views and occupational types. He also staged scenes of punishment, weddings and trade, sold in sets with explanatory captions.
 
 ### Types
@@ -167,3 +166,27 @@ Versos often carry English captions and the studio address in short sentences, c
 {{figure:today-07-26-img6}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Saunders ran a Shanghai studio in the mid-to-late nineteenth century, opening around the 1860s, one of the main commercial photographers of the treaty-port period. He photographed portraits, street views and occupation-classified figures, and also created staged scenes of punishment, weddings and trade, sold in sets with explanatory captions. Public records of his birth and death years and detailed career are limited; his work is mostly held in collecting institutions in Britain and China.
+
+**Context and influence**
+
+His type photographs are the production method of nineteenth-century visual knowledge. He dressed people in occupational costume and stood them before a backdrop. Carriers, fortune-tellers, craftsmen, performers. The pictures turn living people into collectable kinds. This classification is uncomfortable today, but it did preserve details of dress and tools. His staged custom photographs. Weddings, interrogations, punishments, arranged with figures, props and gestures, then captioned, are not on-site records but explanatory images for foreigners. Using such photographs means treating them as re-enactment, not documentation.
+
+**Representative works**
+
+**Shanghai occupational figures** (around 1860-80s): classified photographs of carriers, craftsmen and performers.
+**Custom scenes** (around 1860-80s): staged weddings, punishments and the like.
+**Street views and shops** (around 1860-80s): records of streets and signboards.
+
+**Viewing notes**
+
+When viewing his photographs, note three things. Figures before a backdrop. Occupational portraits are re-enactments. The English captions and studio address on the back. Part of the commodity packaging. The arrangement of the scenes. Punishment and trade were staged. Image, text and packaging together formed a kit for foreigners to understand China. This is both research and a warning.
+
+**Sources**
+
+Records at the British Library and Asian collecting institutions.
+Studies of treaty-port commercial photography.
+Saunders album and caption materials.

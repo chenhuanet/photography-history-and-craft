@@ -139,7 +139,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 A leading postwar Japanese photographer, Tomatsu photographed Nagasaki survivors and ruins in the 1950s, then US bases, Okinawa and consumer society. Rather than events, he used objects, skin and signs to compose the everyday traces of occupation and modernization.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -165,3 +164,27 @@ He photographed chewing gum in a mouth, young men in suits, faces under neon. Mo
 {{figure:today-05-16-img3}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Tomatsu was born in Nagoya, Japan in 1930. He joined the VIVO group in the 1950s, became known after the war for photographs of Nagasaki atomic-bomb survivors and ruins, and in the 1960s, with Eikoh Hosoe and others, pushed the Japanese VIVO movement. He later long served as president of the Japan Institute of Photographic Arts, recording US bases, Okinawa and consumer society. He died in Tokyo on 3 July 2012.
+
+**Context and influence**
+
+He is not centred on events but uses objects, skin and signs to compose the everyday traces of occupation and modernization. Melted glass bottles, burnt lunch boxes, shadows on walls. Objects bear the looking for people and make the scale of disaster touchable. The wire fences, bars, mixed-race children and English signs around US bases are subjects he returned to. Occupation is not a chapter of history but a street view passed daily. Chewing gum, young men in suits, faces under neon. Modernization is photographed as a foreign object held in the mouth, neither swallowed nor spat out.
+
+**Representative works**
+
+**Nagasaki** (around the 1950s): atomic-bomb ruins and survivors.
+**Occupation** (around the 1960s): US bases and Okinawa.
+**Japan, My** (later series): the everyday landscape of consumer society.
+
+**Viewing notes**
+
+When viewing his photographs, note the surrogate role of objects. He does not photograph corpses directly but burnt lunch boxes and melted glass, so the disaster becomes touchable. Then the dailiness of the base pictures. Beside the wire fence are bars and signs. Occupation and life in the same frame. His object evidencing is one of the most important contributions of postwar Japanese photography to world documentary.
+
+**Sources**
+
+Tomatsu photobooks and exhibition literature.
+Historical materials of the Japanese VIVO movement.
+Studies of postwar Japanese photography.

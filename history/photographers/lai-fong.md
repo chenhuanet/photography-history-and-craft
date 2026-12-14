@@ -162,7 +162,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Lai Fong was among the best-known Chinese photographers in nineteenth-century Hong Kong, running the Afong Studio. He photographed the harbour, streets, buildings and people, and made portraits for Chinese and foreign clients. His work combines habits from Chinese portraiture with European commercial practice, an important case of early cross-cultural image-making.
 
 ### Harbour and streets
@@ -192,3 +191,27 @@ Wet plates and long exposures demanded stillness; children and animals were diff
 {{figure:cle-ffc39443}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Lai Fong was a Chinese photographer of nineteenth-century Hong Kong who ran the Afong Studio and was active in the 1860-90s. He photographed the harbour, streets, buildings and people, and made portraits for Chinese and foreign clients. His work combines the habits of Chinese portrait painting with European commercial norms in composition and lighting. He represents early cross-cultural visual practice, and his studio photographs also circulated in the European and American market of the time.
+
+**Context and influence**
+
+His practice shows that treaty-port photography was never one-way Western looking at the East. When photographing Chinese clients he often used Chinese furniture, vases and painting-calligraphy as background; for European clients the background changed to columns, curtains and carpets. One photographer, two stages. The switch shows that portraiture is not only record but identity performance. His harbour and street photographs were sold to travellers and collected by institutions, becoming the base image of the early city.
+
+**Representative works**
+
+**Hong Kong harbour and street views** (around 1860-90s): wharves, boats and streets built against the slope.
+**Portraits with two backdrops** (around 1870-90s): Chinese and Western backgrounds side by side.
+**Shops and trades** (around the 1880s): shops, signboards and craftsmen.
+
+**Viewing notes**
+
+When viewing his photographs, first note the mist and exposure. Distant views are often pressed pale, with layers carried by building density. Then the formal figure postures. Wet plates and long exposures required sitters to sit still; technical conditions are written directly into body language. Photographing children and animals was difficult. A shared limit of the era.
+
+**Sources**
+
+Records at the Library of Congress and Asian collecting institutions.
+Studies of Afong Studio captions and numbering.
+Literature on nineteenth-century South China photography history.

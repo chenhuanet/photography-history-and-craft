@@ -28,7 +28,6 @@ work: auto-f732a491
 建造中的铁塔吸引镜头，是因为它同时是「未完成」与「未来地标」：观众在照片里看见的不是铁塔本身，而是铁塔被想象出来的过程。观看时先读日期提示的建设阶段，再读脚手架的可见程度，最后读作者与馆藏：过程影像的价值在于争议。再进一步，建造中的铁塔影像之所以成为舆论档案，是因为它的「未完成」状态本身就是争议的一部分：铁塔在建成前被批评为铁怪物，建造中的影像记录了这种争议与期待的并存。观看时先读日期提示的建设阶段，再读脚手架的可见程度，最后读作者与馆藏：过程影像的价值在于争议。最后收束一句：建造中的铁塔吸引镜头，是因为它同时是未完成与未来地标——观众看见的不是铁塔，而是铁塔被想象的过程。此外，观看这类照片还应记住：建造中的铁塔影像是舆论档案，争议与期待并存，观看应把日期与脚手架并置。补充一点：Théophile Féau 的这张照片有精确日期，提示它是铁塔完工前的档案记录；观看时应把日期与建设阶段并置。收束：观看这类照片，要在建设阶段与舆论争议之间保持移动，才能读出它的档案价值。观看时记得：观众看见的不是铁塔，而是铁塔被想象出来的过程。观看时记得：建造中的铁塔同时是未完成与未来地标。
 
 ## English
-
 **Question**
 
 Why does the tower under construction attract the lens?
@@ -47,5 +46,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: the date suggests the construction stage; then the frame: how much scaffolding and steelwork are visible; finally the record: author and holdings. The viewer sees not the tower itself but the process by which it was imagined.
+Read the title first: the date suggests the construction stage; then the frame: how much scaffolding and steelwork are visible; finally the record: author and holdings. The viewer sees not the tower itself but the process by which it was imagined.**Context**
 
+The tower was completed before the exposition of 1889 and had long been criticized by artists and intellectuals as an iron monster; imagery of it under construction is therefore evidence in the history of public opinion. The precise date shows that the photograph is an archival record from before the tower's completion.
+
+
+**Why it matters**
+
+The imagery of the tower under construction became a public-opinion archive because its unfinished state was itself part of the controversy: the tower was criticized as an iron monster before completion, and the construction imagery recorded the coexistence of controversy and expectation - put the date beside the scaffolding, and move between the construction stage and the public controversy to read its archival value. The viewer sees not the tower itself but the process by which it was imagined; the tower under construction is at once unfinished and future landmark.

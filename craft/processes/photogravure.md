@@ -185,7 +185,6 @@ updated: '2026-12-01'
 把「照相凹版」拆成三个小样各做一遍：一张只练涂层，一张只练曝光，一张只练显影；合起来再印一张完整的，找出最弱的一环。
 
 ## English
-
 Photogravure turns a negative into a carbon relief, presses it onto a copper plate dusted with asphalt, and etches pits of varying depth. Ink sits in the pits, paper is pressed on, and the ink is drawn out. The result holds photographic continuous tone with the inkiness of print.
 
 ### From negative to plate
@@ -199,6 +198,48 @@ Gravure ink sits on the sheet and shows a faint relief in raking light; under a 
 ### The artist's print
 
 In the early twentieth century photographers sold gravure as an original print: limited, signed, numbered. Photography entered the collectors' market for the first time in the guise of printmaking.
+
+### History
+
+Photogravure matured at the end of the nineteenth century and became the mark of the art book and the artist's print in the early twentieth. Many photographers sold it as an "original print": limited, signed, numbered, and photography entered the collectors' market for the first time as a print.
+
+**Materials**
+
+Copper plate, asphalt dust, carbon positive, etching fluid, ink, press.
+
+**Steps**
+
+One: make a carbon positive from the negative. Two: lay it on the copper and etch. Three: ink and print.
+
+**Examples**
+
+Art photogravures of the early twentieth century; limited, signed, numbered photographic gravures; gravure illustrations in fine books.
+
+**Common mistakes**
+
+Etching time out of control, giving uneven depth; uneven asphalt grain, collapsing the tone; uneven printing pressure, mottling the ink.
+
+**Exercise**
+
+Find a high-resolution photogravure and read the ink relief and grain in side light, comparing with collotype and offset.
+
+**Sources**
+
+- Photogravure patents and manuals.
+- Studies of the history of artist's prints.
+- Museum records of photogravure prints.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
 
 {{figure:cle-12b15de1}}
 
@@ -214,6 +255,6 @@ In the early twentieth century photographers sold gravure as an original print: 
 
 {{figure:auto-24509e70}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.
 
 **Note on plates**  The plates are period images chosen to show the look and material character of the era; they are not specimens of the process itself.

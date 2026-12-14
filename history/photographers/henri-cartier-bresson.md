@@ -136,7 +136,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Originally a painter, Cartier-Bresson turned to photography in the 1930s and co-founded Magnum after WWII. With a Leica he framed quickly in the street, proposed the decisive moment, and also photographed major historical scenes in India, China and the USSR.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -162,3 +161,27 @@ He insisted on no cropping and no staging, yet admitted photography simplifies c
 {{figure:today-08-02-img3}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Cartier-Bresson was born in Châtenay near Paris on 22 August 1908. He studied painting as a youth and made his living from photography from 1930. He held his first one-man exhibition in 1932 and formulated the decisive moment around 1935. During the Second World War he fled to America; after the war he co-founded Magnum with Capa and others in 1947. He photographed India, China, the Soviet Union and the United States over his life, took up the brush again in the 1990s, and died in Paris on 2 August 2004.
+
+**Context and influence**
+
+He is the synonym of street photography: a 50mm standard lens, no cropping, no staging, waiting for the moment when form and meaning arrive together. His sense of geometry comes from painting training. Wall corners, railings and shadows first divide the space; the person then fills the gap. His influence on twentieth-century documentary photography is normative. A generation of photographers took his instant as discipline, and took that discipline as the ethical floor of documentary.
+
+**Representative works**
+
+**The Decisive Moment** (published 1952): his essay and photo book.
+**Streets of Paris** (1930-50s): geometric urban snapshots.
+**India: Mother** (1948-53) and **China** (1948-49) atlases.
+
+**Viewing notes**
+
+When viewing his photographs, first look for the structure: who divides the space, how the person fills the gap. Then the waiting. The instant when a foot leaves the ground and a glance connects. He insisted on no cropping and no staging, but admitted photography simplifies complex politics. His return to painting in late life was an acknowledgment of the medium's limits.
+
+**Sources**
+
+Henri Cartier-Bresson Foundation archive.
+The original Decisive Moment and exhibition catalogues.
+Magnum photos historical materials.

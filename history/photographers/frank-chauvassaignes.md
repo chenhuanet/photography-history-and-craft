@@ -134,7 +134,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Chauvassaignes was a nineteenth-century French amateur photographer about whom little is known; his surviving work is mainly salt and albumen prints. He photographed forest paths, river rocks and landscapes with figures, quiet in mood and modest in scale. Because so little survives, he appears at the edge rather than the centre of early landscape photography.
 
 The last 2 plates are period reference images, not works by the subject.
@@ -160,3 +159,27 @@ An amateur did not have to meet orders and could return to the same angle. Chauv
 {{figure:cle-3e2bb507}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Chauvassaignes was a nineteenth-century French amateur photographer. Little is recorded of his life; his birth and death years and occupation have no reliable record. His work is mainly salt and albumen prints, of forest paths, riverside rocks and landscapes with figures, quiet in mood and modest in scale. Because so little survives, he is often written into the margins rather than the main line of early landscape photography.
+
+**Context and influence**
+
+His position reminds us that photographic history is not only about famous names. Nineteenth-century amateurs did not have to chase orders and could return to the same angle; many ways of seeing were tested out by them. Their prints are close to book size, meant to be held and read, not hung on a wall. Such authors have no school labels and no market pushers; they are the main of unnamed photography.
+
+**Representative works**
+
+**Forest paths** (around the 1860-80s): low horizon, trees and rocks filling the frame.
+**Figures by the stream** (around the 1860-80s): a person sitting by the water with back to the camera, a state of nothing happening.
+**Riverside rocks** (around the 1860-80s): compositions simple to the point of diagram.
+
+**Viewing notes**
+
+When viewing his photographs, note three things: the horizon set low, the frame filled with trees and rocks; figures small, as if they had wandered in by accident; slow exposures and slow decisions, nothing dramatic. This slowness is the product of the amateur position, and the source of the unhurried quiet in his pictures.
+
+**Sources**
+
+Collection records at the Bibliothèque nationale de France and local museums.
+Research literature on nineteenth-century French amateur photography.
+Comparison material from contemporary photographic journals and albums.

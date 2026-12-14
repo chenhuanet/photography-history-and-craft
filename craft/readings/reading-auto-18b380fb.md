@@ -35,7 +35,6 @@ work: auto-18b380fb
 
 
 ## English
-
 **Question**
 
 What does the arrangement of a family group portrait tell us?
@@ -50,9 +49,17 @@ StateLibQld 1 200935 Family posing for, 1900. Item is held by John Oxley Library
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Family group portraits around 1900 were mostly studio-made: arrangement, seating and posture followed the etiquette of the time. Who sat in the centre, who stood behind, who was held — each corresponded to family rank and intimacy. The portrait is therefore both likeness and a visualization of family structure.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Family group portraits around 1900 were mostly studio-made: arrangement, seating and posture followed the etiquette of the time. Who sat in the centre, who stood behind, who was held: each corresponded to family rank and intimacy. The portrait is therefore both likeness and a visualization of family structure. The title and archiving method decide how it is later searched again.
 
 **Why it matters**
 
-Read the title and holdings first, then the order of standing and sitting, then the caption: three steps turn a family photo into a diagram of relations. The arrangement was no accident but the presentation of social norms before the lens.
+Read the title and holdings first, then the order of standing and sitting, then the caption: three steps turn a family photo into a diagram of relations. The arrangement was no accident but the presentation of social norms before the lens. Understand this and the photograph moves from private memory to public archive: who sat in the centre and who stood behind correspond to the rank inside the family.
+
+**Notes on the record**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
+
+**Why it matters 2**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
 

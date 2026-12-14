@@ -135,7 +135,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Born Gyula Halász in Hungary, Brassaï photographed Paris nightlife for magazines in the 1930s. Long exposures and small apertures gave darkness its layers; Paris by Night appeared in 1933 and made night a subject of the modern city in its own right.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -161,3 +160,21 @@ He later photographed graffiti, carvings and Paris stone, calling them conversat
 {{figure:auto-1217b869}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+These plates are not a selection of the work but everything the site's records can currently support. While looking, notice the repetitions: when one person photographs the same kind of object again and again, that is usually where their living came from, not a casual interest. When the subjects suddenly scatter, the commission has usually changed.
+
+**Representative works**
+
+**Paris by Night** (album published 1933): made night an independent subject of the modern city.
+**Night Paris: prostitutes and pimps** series (1930s): putting the part of the city unwilling to be public on display.
+**Stone** series (Paris stone and graffiti): night was not his whole subject; the marks left on the city's surface were.
+
+**Context and influence**
+
+Brassai was born Gyula Halasz in Hungary and in the 1930s photographed Paris nightlife for magazines. He used long exposures and small apertures to give darkness its layers, and published Paris by Night in 1933, making night an independent subject of the modern city. Without fast film he could only hold the shutter open for tens of seconds or work with street and car lights, so pedestrians became shadows and streets looked emptier than by day. He photographed prostitutes, pimps, gay balls and night workers, not out of curiosity but to put the part of the city unwilling to be public on display; the pictures carry sympathy and also the limits of a male gaze. Later he photographed graffiti, carvings and Paris stone, calling them conversations. Night was not his whole subject; the marks left on the city's surface were.
+
+**Sources**
+
+- Records of the Paris by Night album
+- Brassai biography and research literature
+- General histories of French photography

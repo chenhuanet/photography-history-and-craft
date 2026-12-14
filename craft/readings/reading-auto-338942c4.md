@@ -28,7 +28,6 @@ work: auto-338942c4
 把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看标题与来源：谁拍摄、为谁拍摄；再看画面：哪些空间被呈现，哪些被忽略；最后看说明：档案如何归类。通商口岸照片因此具有双重性：它记录了中国城市，也记录了帝国主义观看中国的目光——两个历史同时显影。观看这类照片，要同时看到画面里的内容与画面外的权力关系：镜头的取景框，就是观看者的立场。镜头的取景框，就是观看者的立场：画面里被突出的商铺、码头与行商，被略去的民居与内部空间，都在提示观看者最关心什么——贸易、景观，而非生活。通商口岸照片的历史价值因此是双重的：它保存了城市空间的信息，也保存了观看方式的信息；两者都不可丢弃，否则就会把帝国的视角误当成中性的记录。还要注意到，这类照片常以「风景」或「城市视图」的名义进入海外出版渠道，标题里的城市名即是最初的营销标签；观看时要把标签与画面对照，才能识别其中的想象成分。最后，观看这类照片还要保持对「匿名」的敏感：作者不详的影像往往被当作中性资料，但匿名本身就是生产机制的结果——谁拍、为谁拍，才是它真正的身份问题。
 
 ## English
-
 **Question**
 
 For whom were treaty-port photographs made?
@@ -47,5 +46,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title and source first: who shot, for whom; then the frame: which spaces are shown, which ignored; finally the record: how the archive classifies. They record Chinese cities and also the imperialist gaze that shaped them.
+Read the title and source first: who shot, for whom; then the frame: which spaces are shown, which ignored; finally the record: how the archive classifies. They record Chinese cities and also the imperialist gaze that shaped them.**Context**
 
+Unknown authorship is the normal condition of treaty-port imagery: many photographs left no name of the photographer, and only institutions and collection numbers hint at the paths by which the images travelled. After the Second Opium War of 1856-1860, image production for overseas audiences in Guangzhou was already mature, and shop signs, pedlars and river wharves formed a China image library aimed abroad.
+
+
+**Why it matters**
+
+The frame of the lens is the standpoint of the viewer: the shops, wharves and travelling merchants highlighted in the frame, and the dwellings and interior spaces left out, all indicate what the viewer cared about most - trade and spectacle, not daily life. Such photographs often entered overseas publishing channels under the names of landscape or city view, and the city name in the title is the original marketing label; the label must be set against the frame to identify the imaginative element. Stay alert to anonymity as well: images of unknown authorship are often treated as neutral material, but anonymity itself is the result of the production mechanism - who shot and for whom is the real question of identity.

@@ -138,7 +138,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Coburn was famous young and was treated by Stieglitz as the most gifted of his generation. Later he used three mirrors to make Vortographs, turning the camera from recorder into a geometry instrument, then gradually withdrew from photography.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -164,3 +163,21 @@ He later turned to religion and the occult and photographed far less. That a man
 {{figure:auto-c974d109}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
+
+**Representative works**
+
+**Vortographs** series (around 1917, multiple collections): three mirrors fitted into a kaleidoscope, photographing paper and light to produce fragments with no real-world referent.
+**London fog views** (around the 1900s): low light and reflective weather, buildings emerging from fog.
+**City flat-pattern series** (1900s): the eye that turned the city into flat patterns came from a long interest in Japanese prints.
+
+**Context and influence**
+
+Coburn was famous young and Stieglitz regarded him as the most gifted of his generation. In 1917 he fitted three mirrors into a kaleidoscope and photographed paper and light, producing fragments with no real-world referent: among the earliest pure abstractions in the history of photography, more thorough than many experiments in painting. He later absorbed himself in religion and the occult and his photographic output dropped sharply; that a man who understood the modern medium best chose to leave is itself a reminder that the avant-garde is not a straight line forward. His Vortographs were contemporary with Man Ray's and Surrealist experiments, but pushed photography from record into pure geometry earlier.
+
+**Sources**
+
+- Stieglitz archives and Coburn research literature
+- Vortograph records (such as the Metropolitan Museum and the Whitney)
+- General histories of modernist photography

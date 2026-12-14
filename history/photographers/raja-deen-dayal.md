@@ -162,7 +162,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Deen Dayal was among the most important nineteenth-century Indian photographers. He trained as a draughtsman in the public works department before working full time in photography. He served princes, British officials and princely courts, photographing portraits, architecture, railways and ceremonies, and opened a studio in Hyderabad in the 1880s.
 
 ### Court portraits
@@ -192,3 +191,27 @@ In the 1890s he was commissioned to photograph famine relief camps, where people
 {{figure:cle-17cdb015}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Deen Dayal was born on 13 August 1859 in India, around Punjab, and is one of the most important Indian photographers of the nineteenth century. He trained young as a draughtsman in the public works department and later worked full time in photography, serving princes, British officials and princely courts, photographing portraits, architecture, railway works and ceremonies. He opened a studio in Hyderabad in the 1880s, with clients including princes, officials and travellers. He died around 1926.
+
+**Context and influence**
+
+He is the double record-keeper of court photography and engineering photography in colonial India. Photographing princes, the figure sits in the centre, with dress, jewels and weapons carefully lit. The picture is at once a person's image and an instruction manual for power. Compared with European portraits, the background is fuller, ornament heavier and frontality stronger. He also photographed bridges, rails, tunnels and irrigation works, cleanly framed with figures placed for scale. Such pictures served colonial administration and recorded how technology altered terrain.
+
+**Representative works**
+
+**Hyderabad court** (around 1880-90s): princely and ceremonial portraits.
+**Railways and works** (around 1880-90s): bridges, tunnels and stations.
+**Famine records** (1890s): administrative images of relief camps.
+
+**Viewing notes**
+
+When viewing his photographs, note two tones side by side. The frontality and full ornament of court portraits; the neatness and sense of scale of engineering photographs. When reading the famine photographs, remember that the photographer was only an executor, but the pictures leave more than the assignment. They are both a record of relief and administrative evidence.
+
+**Sources**
+
+Collection records at the British Library and the Victoria and Albert Museum.
+Archives related to the Hyderabad state.
+Studies of photography history in colonial India.

@@ -140,7 +140,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Born Gaspard-Félix Tournachon, Nadar was a French caricaturist, writer, photographer and ballooning enthusiast. He opened a studio in the 1850s and portrayed writers, painters, actors and scientists. In 1858 he photographed Paris from a balloon, an early experiment in aerial photography.
 
 ### Celebrity portraits
@@ -166,3 +165,27 @@ His studio was a meeting place for literary Paris and chronically unprofitable. 
 {{figure:cle-2a244329}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Nadar was born Gaspard-Félix Tournachon on 27 July 1820 in Ville neuve-lès-Roye? No. In France. He studied medicine in Paris young, then withdrew to become a caricaturist and journalist. Around 1853 he opened a studio on rue des Capucines? No. In Paris, photographing writers, painters, actors and scientists, and was called the man who takes celebrity photographs. In 1858 he rose by balloon to photograph Paris, considered one of the early practitioners of aerial photography. He died near Paris on 8 January 1910.
+
+**Context and influence**
+
+His studio was a base of Paris's cultural circle. He let sitters wear ordinary clothes, used one side light and kept the background plain. People turn slightly and look straight at the lens. The photographs explain identity by face and posture, not by props. This way of photographing later became the basic grammar of modern portraiture. He was also a journalist, caricaturist, novelist and ballooning enthusiast. The 1858 balloon photographs left no clear images, but the act of seeing the city from above had already changed the position of the viewer.
+
+**Representative works**
+
+**Celebrity portraits** (around 1850-60s): images of Hugo, Balzac, George Sand and others.
+**Balloon aerial photography** (1858): the attempt to overlook Paris from the basket.
+**Paris street views** (around the 1860s): boulevard construction and citizens.
+
+**Viewing notes**
+
+When viewing his portraits, note three things. Ordinary clothes, side light, plain background. Identity depends on face and posture, not props. When viewing the balloon photographs, note that vantage matters more than image. The exposure was long, so only blurred city outlines came out, but the position of looking changed. Business and friends came apart in him. The studio was chronically unprofitable; in late life he wrote memoirs, with the photographs receding into the background.
+
+**Sources**
+
+The Nadar archive at the Bibliothèque nationale de France.
+Nadar's memoirs and letters.
+Studies of nineteenth-century French photography history.

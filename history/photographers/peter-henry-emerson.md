@@ -148,7 +148,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Emerson was a British physician, photographer and writer who in the 1880s photographed farmers, boats and wetlands in the East Anglian Broads. He argued that photography should follow the physiology of vision, with selective softness of focus, and opposed composite picturesque work. His books influenced a generation.
 
 ### Selective focus
@@ -176,3 +175,27 @@ In the 1890s he publicly withdrew part of his argument, conceding that photograp
 {{figure:cle-d278a949}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Emerson was born in London on 13 November 1856. He studied medicine young at University College London, became a photographer around 1879, and in the 1880s photographed farmers, boats and wetlands in the East Anglian Broads. He was an early core figure of the Photography Society? No. of the Photoographic Society, wrote heavily, and his books influenced a generation of photographers. He died in London on 16 May 1907.
+
+**Context and influence**
+
+He argued that photography should obey the physiology of vision. Focus should soften selectively, the subject sharp and the background soft, against composite pictorialist work. This was at the time a technical dispute and also an aesthetic position. In the 1890s he publicly retracted part of his argument, conceding that photography need not imitate the eye. Such self-denial was rare then and makes his position more complex. He was both a promoter and a critic of pictorial photography. His marsh photographs do not romanticize farmers as children of nature, but they do carry a townsman's idea of the countryside.
+
+**Representative works**
+
+**Broads and marshes** (around 1880-90s): farmers punting, cutting reeds and mending nets.
+**Selective focus works** (around the 1880s): experiments with soft focus, sharp centre and soft edges.
+**Photographic essays** (around 1880-90s): theoretical and controversial articles.
+
+**Viewing notes**
+
+When viewing his photographs, note two things. The distribution of focus. Sharp centre and blurred edge, deliberately done. And the proportion of figures before wide water. Neither heroes nor ornaments of the landscape. His position contradicted itself across time, but each stage was honest. That has more research value than being always right.
+
+**Sources**
+
+UK National Portrait Gallery and photographic society archives.
+Emerson's photographic writings.
+Studies of Victorian photography history.

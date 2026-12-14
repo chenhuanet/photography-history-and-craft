@@ -37,7 +37,6 @@ Untitled (View on the Praya, looking east, Hong Kong)；William Pryor Floyd (Bri
 先看路面：谁在移动——货物与劳工提示港口的劳动结构；再看招牌与门：商业标识面向谁提示贸易的受众；最后看边缘：谁被裁掉——本地居民的声音往往缺席。海岸照片的价值在于双重阅读：它记录港口繁忙，也记录港口被谁定义——贸易入口的「入口」二字，本身就是权力视角。观看时要读出命名者的立场：海岸是贸易的通道，还是帝国的资产。补充：弗洛伊德的照片面向海外观众，标题与命名是商业视野的呈现；观看时要把「贸易入口」的定义权当作权力视角来读。港口的繁忙是真实的，港口的「入口」身份是被定义的。再补充：观看时先读标题里的「Praya」（海岸街）与朝向，把海岸当作贸易通道的空间证据；再读帆船、货栈与码头构成港口景观的密度，判断它的繁忙程度。收束：海岸照片的价值在于双重阅读——它记录港口繁忙，也记录港口被谁定义；「入口」二字本身就是权力视角。观看时记住：先看路面，再看招牌与门，最后看边缘——读出「入口」的权力视角。「入口」二字本身就是权力视角：港口被谁定义，比港口本身更重要。
 
 ## English
-
 **Question**
 
 How was the Hong Kong waterfront photographed as an entry to trade?
@@ -58,5 +57,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the ground first: who moves — goods and labour; then the signs and doors: for whom the commercial signage is meant; finally the edge: who is cropped out — local residents are often absent. The word entry in entry to trade is itself a perspective of power.
+Read the ground first: who moves — goods and labour; then the signs and doors: for whom the commercial signage is meant; finally the edge: who is cropped out — local residents are often absent. The word entry in entry to trade is itself a perspective of power.**Context**
 
+William Pryor Floyd (1834-c. 1900) was a photographer active in China in the nineteenth century, and his works are mostly records of ports, cities and street scenes. The record fields show that the photograph has entered a museum collection and become a visual archive in the history of colonial trade.
+
+
+**Why it matters**
+
+Floyd's photographs were aimed at overseas audiences, and the titles and namings are the presentation of a commercial vision; take the right to define the entry to trade as a perspective of power to be read. The bustle of the port is real, while the entry identity of the port is defined; read the standpoint of the namer: is the coast a passage of trade or an asset of empire? Read the Praya and the orientation in the title first, taking the coast as spatial evidence of a trade channel, then read the density of junks, warehouses and wharves to judge the degree of its bustle.

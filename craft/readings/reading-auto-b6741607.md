@@ -28,7 +28,6 @@ work: auto-b6741607
 地铁照片耐看的原因在于：它记录了「无事件的时刻」——等待本身没有情节，却是城市生活最普遍的真相。观看时先看站姿与视线的分布，再看涂鸦与标识的密度，最后回到档案说明：城市影像的价值不在事件，而在日常的纹理。再进一步，等待的耐看还在于它的普遍性：任何时代的地铁都在等待，任何城市都有站姿与视线的分布。1973 年的涂鸦与站台把等待拍进了一个具体的历史时刻：财政危机、治安治理与城市衰败的讨论都在画面里留下痕迹。观看时先读身体语言，再读涂鸦与标识，最后回到档案说明：城市影像的价值不在事件，而在日常的纹理。最后收束一句：地铁照片记录了无事件的时刻，而恰恰是这种无事件，让等待成为城市生活最普遍的真相。此外，观看这类照片还应记住：涂鸦与候车的身体共同构成城市治理的对象，档案的收录说明城市影像已被视为社会研究的材料。补充一点：Erik Calonius 这类记录者把地铁站拍进档案，说明城市影像的生产者往往是机构而非个人；观看应把档案归属纳入理解。收束：观看这类照片，要在身体语言与档案归属之间保持移动，才能读出它的社会记录属性。
 
 ## English
-
 **Question**
 
 Why is waiting in a subway photograph worth looking at?
@@ -47,5 +46,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: station and graffiti suggest place and date; then the frame: the body language of waiting — stance, gaze and distance; finally the record: how the archive positions it. Waiting has no plot, yet it is the most universal truth of city life.
+Read the title first: station and graffiti suggest place and date; then the frame: the body language of waiting — stance, gaze and distance; finally the record: how the archive positions it. Waiting has no plot, yet it is the most universal truth of city life.**Context**
 
+New York in the 1970s faced a fiscal crisis and public-safety problems, and the graffiti and the waiting bodies were direct objects of urban governance at the time. The NARA number shows that the photograph has entered the U.S. national archive system and is preserved as a social record.
+
+
+**Why it matters**
+
+The endurance of waiting also lies in its universality: subways in any age wait, and any city has a distribution of standing postures and gazes. The graffiti and platform of 1973 photographed waiting into a specific historical moment: fiscal crisis, security governance and the debate over urban decay all left traces in the frame. The producers of urban imagery are often institutions rather than individuals; the fact that Erik Calonius's subway station was entered into the archive shows that the photograph has been accepted as material for social research - take archival belonging into the understanding as well, moving between body language and archival attribution.

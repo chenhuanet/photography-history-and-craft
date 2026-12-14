@@ -181,7 +181,6 @@ updated: '2026-12-01'
 把「调色」拆成三个小样各做一遍：一张只练涂层，一张只练曝光，一张只练显影；合起来再印一张完整的，找出最弱的一环。
 
 ## English
-
 Toning replaces the image silver with another metal compound or deposits a coloured salt on it. Gold gives a warm purple, selenium a cool brown-purple, iron a blue cast. It was done for beauty and for permanence: albumen prints in particular needed gold toning against yellowing.
 
 ### Gold toning
@@ -195,6 +194,48 @@ Selenium converts silver to silver selenide, cooling the hue and deepening shado
 ### Split toning
 
 Bleaching before toning lets highlights and shadows take different colours: warm highlights, cool shadows. The split effect was popular in pictorialism and made photographs look like prints.
+
+### History
+
+Toning matured alongside the silver processes: gold toning was used from the 1850s to protect albumen prints against yellowing, and selenium was widely used in the twentieth century. Split toning — bleaching first, then toning — colours highlights and shadows separately and was much loved in pictorial work.
+
+**Materials**
+
+Gold salts, selenium, iron salts, bleach, toning baths.
+
+**Steps**
+
+One: fix and wash. Two: bleach, or tone directly. Three: fix and wash again.
+
+**Examples**
+
+Gold-toned albumen prints of the nineteenth century; selenium-toned black-and-white prints of the twentieth; split-toned pictorialist prints.
+
+**Common mistakes**
+
+Fixing that is not thorough before toning, leaving silver behind; toning bath out of strength, giving blotchy colour; incomplete washing, letting residue corrode the print.
+
+**Exercise**
+
+Divide one black-and-white print into three parts and tone them gold, selenium and iron, comparing the direction of each cast.
+
+**Sources**
+
+- Manuals of silver toning practice.
+- Studies of gold toning as protection against yellowing in albumen.
+- Plate collections of pictorialist toning.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
 
 {{figure:cle-16a553ab}}
 
@@ -210,6 +251,6 @@ Bleaching before toning lets highlights and shadows take different colours: warm
 
 {{figure:cle-97b59178}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.
 
 **Note on plates**  The plates are period images chosen to show the look and material character of the era; they are not specimens of the process itself.

@@ -134,7 +134,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Man Ray was central to Dada and Surrealism in the US and moved to Paris in 1921. He developed the rayograph, and also made fashion, portraits and experimental films, turning photography into conceptual play rather than record.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -160,3 +159,27 @@ Man Ray blurred original and reproduction, art and advertising. His lightness is
 {{figure:auto-28475497}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Man Ray was born in Philadelphia on 27 September 1890, original name Emmanuel Radnitzky. He trained in engineering in New York young, then turned to painting. He moved to Paris in 1921, first collaborated with Duchamp, then devoted himself to photography, developing the rayograph, and also made fashion, portraits and experimental films. He was a central figure of Dada and Surrealism, and died in Paris on 18 September 1976.
+
+**Context and influence**
+
+He turned photography into conceptual play rather than a recording tool. The photogram lets objects lose volume, keeping only contour and transparency. Photography here leaves looking entirely for the first time. He photographed the literary and artistic circle of Paris, often layering sitters with their work and props. The portrait stops being a report on a face and becomes a person's way of working placed beside it. He did not much distinguish original and reproduction, art and advertising. This lightness is often misread as unseriousness. It was in fact a steady dismantling of authorship and uniqueness.
+
+**Representative works**
+
+**Rayographs** (around 1920-30s): lensless images of nails, keys and hands.
+**Le Revolver parlant** (around 1930): a revolver and lips sewn onto cloth.
+**Portraits** (around the 1930s): layered photographs of literary and artistic figures.
+
+**Viewing notes**
+
+When viewing his photograms, note the rhythm of transparency and overlay. That is a composition exercise, not a mysterious image. When viewing his portraits, note the layering relation of person and work. To understand him, hold one keyword. Play. His dismantling of authorship is more thorough than Dada's manifestos.
+
+**Sources**
+
+Man Ray archive (Paris and Philadelphia).
+Surrealist exhibition catalogues.
+Studies of Dada and conceptual photography.

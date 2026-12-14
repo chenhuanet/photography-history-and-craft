@@ -161,7 +161,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Hine taught social science before taking up a camera to document child labour in the 1900s. Working for the National Child Labor Committee, he travelled through mills, mines and farms, recording children's ages, hours and wages. He later photographed immigrants, the Red Cross, postwar reconstruction and the workers building the Empire State Building.
 
 ### Child labour
@@ -191,3 +190,27 @@ Hine never hid his position: he stood with workers. Yet he insisted on noting pl
 {{figure:cle-19f34e5e}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Hine was born in Philadelphia on 26 September 1874, originally a social science teacher, teaching social science in several American schools. From the 1900s he used the camera to record child labour; from 1908 he worked for the National Child Labor Committee, travelling through factories, mining districts and farms. He later photographed immigrants, the Red Cross, postwar reconstruction and the workers building the Empire State Building. He died in New York on 3 November 1940. His book The Child in America and his child-labour photographs had far-reaching influence.
+
+**Context and influence**
+
+He tied photography to legislative lobbying. He spoke to the children first, measured their height, noted their names, then photographed. In the pictures the children often look straight at the lens, clothes dirty, hands large. This method of letting you see the face puts more pressure than a table of statistics. He never hid his position. He stood with workers. But he also insisted on noting place, date and name so the pictures could be checked. Position and evidence do not contradict.
+
+**Representative works**
+
+**Child labour** (around 1908-1912): children in factories, mines and fields.
+**Empire State Building workers** (around 1930-31): lunch on steel beams and work at height.
+**Immigrants and reconstruction** (around 1910-30s): Ellis Island, the Red Cross and postwar Europe.
+
+**Viewing notes**
+
+When viewing his photographs, note two things side by side. Emotion. Children looking at the lens. And evidence. Captions, registration, archives. He did not come from photography, so his pictures carry no guild constraints. Precisely for that reason his position and honesty stand together. When viewing the Empire State Building pictures, note that there are no safety lines and no guard rails. The body is part of the scaffolding.
+
+**Sources**
+
+The Hine archive at the Library of Congress.
+The child-labour photographs and related books.
+Studies of American labour history and documentary photography.

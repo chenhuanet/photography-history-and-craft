@@ -132,7 +132,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Sander kept a portrait studio in Cologne and in the 1920s began People of the 20th Century: farmers, workers, clerks, artists and the unemployed placed side by side by type. The Nazis blocked the project and some negatives were lost in the war.
 
 The last 1 plates are period reference images, not works by the subject.
@@ -158,3 +157,21 @@ The Nazis disliked this mixed version of Germany and stopped publication. Sander
 {{figure:auto-025a2047}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+If you plan to look closely at only one, choose the one with a person who is not looking at the lens. Much of the information in early photography lies not in the composition but in the few seconds when the sitter stands, waits and prepares to leave; the stiffness of a pose is often the trace left by the exposure time.
+
+**Representative works**
+
+**People of the 20th Century** (**People of the 20th Century**, from 1929, various collections): farmers, workers, clerks, artists and the unemployed, juxtaposed by type.
+**Farmers and bricklayers** series (1920s): a minister and a bricklayer in the same framing and frontal light.
+**Postwar continuing work** (after 1945): Sander kept photographing, but the complete social cross-section could never be restored.
+
+**Context and influence**
+
+Sander kept a portrait studio in Cologne and began the People of the 20th Century project in the 1920s: sitters stood at their own doors with tools and work clothes, letting the setting explain identity. A type is not an abstract label but a whole combination of gestures, objects and spaces. A minister and a bricklayer get the same framing and the same frontal light; this formal equality suspends social rank inside the photograph and forces the viewer to decide who matters. The Nazis disliked this mixed version of the Germans and stopped the publication plan; some negatives were lost in the war. After the war he continued, but the complete social cross-section could never be restored. His method was later inherited by the Düsseldorf school; typological photography starts from here.
+
+**Sources**
+
+- People of the 20th Century publication archives and holdings
+- Sander biography and research literature
+- General histories of German photography

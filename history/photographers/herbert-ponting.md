@@ -170,7 +170,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Ponting was a British photographer who joined Scott's Antarctic expedition in 1910 as its only professional photographer. He used a large-format camera, a stereoscopic camera and a movie camera to record camp life, glaciers and aurora. After the expedition he toured with lectures and published albums, bringing the Antarctic to the public.
 
 ### Lighting ice
@@ -200,3 +199,27 @@ In 1907 he travelled in China, photographing the Great Wall, cities and countrys
 {{figure:auto-d6cc09ce}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Ponting was born in London in 1870, a British photographer. He sailed with Scott's expedition to Antarctica in 1910 as the only professional photographer on the team. He used a large-format camera, a stereoscopic camera and a movie camera to record camp life, glaciers and aurora. After the expedition he lectured on tour and published albums, bringing the Antarctic to the public. He died in London in 1935.
+
+**Context and influence**
+
+He is the founding figure of professional expedition photography. The blue in his photographs is not a filter but the film's response to shadow in extreme cold. He often used long exposures and hand masking to bring out the layers of ice walls. His moving footage was later cut into a documentary with narration, shown in theatres. Photographs, film and together shaped the public imagination of Antarctica: hero, wilderness, science. In 1907 he travelled in China, photographing the Great Wall, cities and countryside, providing a contrast: the same man looking for scale at the polar edge and at the frontier of an empire.
+
+**Representative works**
+
+**The Antarctic expedition** (1910-1913): records of camp, glaciers and aurora.
+**The Endurance documentary** (around 1913-19): moving footage for projection.
+**The China journey** (1907): photographs of the Great Wall, cities and countryside.
+
+**Viewing notes**
+
+When viewing his Antarctic photographs, note the layers of the ice walls and the blue in the shadows. That is a trace of technical conditions, not a later effect. When viewing the relation of his telling and shooting: photographs, film and lecture as a trinity. The public imagination of Antarctica was produced by all three together.
+
+**Sources**
+
+UK Antarctic Heritage and Scott Polar archives.
+Imperial Trans-Antarctic Expedition publications.
+Early studies of polar photography history.

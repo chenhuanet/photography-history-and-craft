@@ -139,7 +139,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Johnston was one of the few women of her era to make an independent living from photography. She photographed the White House, society and schools, left a large record of Southern plantation architecture, and donated her negatives as a key archive of American building.
 
 The last 3 plates are period reference images, not works by the subject.
@@ -165,3 +164,27 @@ She donated negatives and prints to the Library of Congress for public use. A ph
 {{figure:auto-0609da38}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Johnston was born in Essex County, Virginia on 4 July 1864. Her father was killed in the Civil War and the family fortune declined. In 1886 she entered an institution in Washington as a telephone operator, studying arts in her spare time, and from the 1890s made a living from photography, first with celebrity portraits and the White House, then from the 1930s with Southern architecture and daily life. She remained single all her life, died in Washington, D.C. on 25 March 1952, and left about ten thousand negatives.
+
+**Context and influence**
+
+She was one of the few women of her time to live independently by photography, and also one of the most important recorders of the American South. She photographed notables such as Grover Cleveland and Mark Twain. In the 1930s she drove across the South with her camera, recording porches, column orders, stairs and failing roofs for agencies such as the Agricultural Adjustment Administration. The photographs later became an irreplaceable archive for the study of Southern American architecture. She donated her negatives to the Library of Congress for free public access.
+
+**Representative works**
+
+**Southern plantation houses** series (1930s-40s): architectural records of porches, column orders and kitchens, held by the Library of Congress.
+**Celebrity portraits** (1890-1900s): studio photographs of politicians and writers.
+**Daily life** (1930s-40s): rural Southern labour, markets and church scenes.
+
+**Viewing notes**
+
+When viewing her architectural photographs, notice how she lets people stand on porches or steps: both as scale, and as proof the house is still in use. When viewing her celebrity portraits, notice how decent dress and clear delivery bought permission to enter rooms of power. A photographer's longest work is sometimes letting the material survive.
+
+**Sources**
+
+Johnston collection records at the Library of Congress.
+Research literature on Southern architecture and photography history.
+Relevant agency archives (Agricultural Adjustment Administration).

@@ -37,7 +37,6 @@ Versailles, Fountain of Triumphant France；Eugène Atget (French, 1857–1927)�
 先看路面：谁在移动——园丁与游客的秩序提示空间的维护；再看招牌与门：空间面向的权威提示仪式的指向；最后看边缘：谁被裁掉——凡尔赛之外的法国提示取景的选择。喷泉被拍成「权力的水」，因为水在凡尔赛就是政治：喷泉的规模、方位与水流控制，都是王权叙事的组成部分——观看喷泉，就是观看权力被设计。观看时把水当作政治来读：喷泉的规模即王权的规模。补充：观看时把水当作政治来读——喷泉的规模、方位与水流控制都是王权叙事的组成部分；观看喷泉，就是观看权力被设计。再补充：阿热毕生记录巴黎及周边历史建筑——观看时把喷泉在凡尔赛不是水利设施而是王权象征当作权力被展示的证据：水被控制、被分配，正如权力被展示。收束：喷泉被拍成「权力的水」，因为水在凡尔赛就是政治：喷泉的规模、方位与水流控制，都是王权叙事的组成部分。观看时记住：先看路面，再看招牌与门，最后看边缘——园丁与游客的秩序提示空间维护。
 
 ## English
-
 **Question**
 
 How was the fountain of Versailles photographed as water of power?
@@ -58,5 +57,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the ground first: who moves — gardeners and visitors; then the signs and doors: the authority the space faces; finally the edge: who is cropped out — France beyond Versailles. The scale, placement and control of the jets are parts of the royal narrative.
+Read the ground first: who moves — gardeners and visitors; then the signs and doors: the authority the space faces; finally the edge: who is cropped out — France beyond Versailles. The scale, placement and control of the jets are parts of the royal narrative.**Context**
 
+Eugene Atget (1857-1927) was a French photographer who spent his life recording the historic buildings of Paris and its surroundings; his works were later revered by modernist photography. Atget photographed the fountains of Versailles in 1904: at Versailles a fountain is not a hydraulic facility but a symbol of royal power - water is controlled and distributed just as power is displayed. The record fields show that it has entered a museum collection: the fountain is photographed as water of power.
+
+
+**Why it matters**
+
+Read water as politics: the scale, placement and control of the jets are parts of the royal narrative - to view a fountain is to view power being designed. Atget spent his life recording the historic buildings of Paris and its surroundings; read the fountain at Versailles - not a hydraulic facility but a symbol of royal power - as evidence that power is displayed: water is controlled and distributed just as power is displayed. The scale of the fountain is the scale of royal power.

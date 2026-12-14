@@ -37,7 +37,6 @@ Portrait of Ernestine Nadar, 艺术家的妻子, wearing fur stole；Nadar (Fren
 先看眼睛：视线方向提示观看关系——是被摄者看镜头，还是看向别处；再看手：手的位置提示姿态设计，毛皮披肩的摆法提示服装的仪式性；最后看背景：画面外的世界是谁。妻子肖像成为公众人物的过程是：私人身份被摄影师的公共性放大——照片展出、出版、被记住，身份因此超出家庭，进入文化史。观看时要把「艺术家妻子」这个标签当作公共化的机制来读。补充：纳达尔的肖像常带有社会网络与名声策略；观看时把「艺术家妻子」的标签当作公共化的机制：私人身份通过摄影师的名声进入文化史。照片的双重记录——记录一个人，也记录摄影师的社会网络。再补充：观看时先读标题里的「艺术家妻子」标签，再读毛皮披肩与姿态的仪式感，最后读背景与画面外的世界；私人身份公共化的过程，就是照片被展出与引用的过程。收束：妻子肖像成为公众人物的过程是私人身份被摄影师的公共性放大——照片展出、出版、被记住，身份进入文化史。观看时记住：先看眼睛，再看手，最后看背景——读出私人身份公共化的机制。
 
 ## English
-
 **Question**
 
 How does a portrait turn a wife into a public figure?
@@ -58,5 +57,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the eyes first: the direction of the gaze suggests the relation of seeing; then the hands: their position suggests the design of the pose; finally the background: whose world lies outside the frame. Private identity is amplified by the photographer's publicness.
+Read the eyes first: the direction of the gaze suggests the relation of seeing; then the hands: their position suggests the design of the pose; finally the background: whose world lies outside the frame. Private identity is amplified by the photographer's publicness.**Context**
 
+Nadar (1820-1910) was an important Parisian photographer of the nineteenth century, famous for celebrity portraits and social records, and he once founded experiments in aerial photography. The portrait of 1880 shows his wife Ernestine Nadar - the identity of the artist's wife was publicized through costume (the fur stole), posture and display. The record fields show that it has entered a museum collection: private identity entered cultural history through the photographer's reputation.
+
+
+**Why it matters**
+
+Nadar's portraits often carried social networks and strategies of reputation; read the label the artist's wife as a mechanism of publicization: private identity enters cultural history through the photographer's fame. The double record of the photograph - it records a person and also the photographer's social network. Read the label in the title first, then the ritual of the fur stole and the posture, and finally the background and the world outside the frame; the publicization of private identity is the process by which the photograph is exhibited and cited. The process by which a wife's portrait becomes a public figure is the amplification of private identity by the photographer's publicness - the photograph is exhibited, published and remembered, and the identity thus exceeds the family and enters cultural history.

@@ -136,7 +136,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 A French photographer, Le Secq studied with the painter Paul Delaroche in the 1840s and joined the 1851 mission to photograph historic buildings, working in Strasbourg, Reims and Amiens. He also photographed ruins, sculpture and everyday objects, mainly on paper negatives and salt prints.
 
 The last 2 plates are period reference images, not works by the subject.
@@ -162,3 +161,27 @@ After the 1850s he gradually gave up photography for painting and collecting. Hi
 {{figure:turner-slave-ship-1840}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Le Secq was born in Paris on 26 September 1814. He was first an architect and painter, studied under Paul Delaroche, and in the 1850s participated as a photographer in the government mission to record historic buildings, photographing churches in Strasbourg, Reims, Amiens and other places. He also photographed ruins, statues and everyday objects, his work mainly paper negatives and salt prints. He died in Paris in 1878.
+
+**Context and influence**
+
+His 1851 mission was officially organized historic-monument photography: photographers recorded medieval buildings of northern France in separate directions, and Le Secq took the northeast. This body of photographs is both archive and personal notebook of seeing. He gradually reduced photography and turned to painting and collecting. The photographs circulated little in his lifetime and were rediscovered in the twentieth century. In the history of architectural photography he is often seen as the one who turned record into looking.
+
+**Representative works**
+
+**Notre-Dame de Reims** (1851): close records of the facade and carving.
+**Strasbourg church** (1851): combinations of towers and details.
+**Ruins and statues** (1850-60s): personal subjects outside the assignment.
+
+**Viewing notes**
+
+When viewing his church photographs, first note the closeness of the framing. He does not seek a full view but moves close to the carving, letting weathering, breaks and repairs enter the frame. The building is therefore not a style but a material worked on by time. He moved between churches with heavy equipment, staying several days at each. The quiet of the photographs comes from this staying.
+
+**Sources**
+
+Collection records at the Bibliothèque nationale de France and heritage institutions.
+Archives of the 1851 historic buildings mission.
+Research literature on nineteenth-century French photography history.

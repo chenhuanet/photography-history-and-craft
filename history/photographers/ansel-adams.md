@@ -138,7 +138,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Adams's name is almost synonymous with the American West: the walls of Yosemite, the snow of the Sierra Nevada, the pines of the national parks. His real contribution, though, was not what he photographed but turning exposure and development into a teachable, repeatable method. The zone system he worked out with Fred Archer divided tonal values from black to white into ten zones, so a photographer could know before pressing the shutter roughly where the print would land.
 
 ### From music to mountains
@@ -164,3 +163,21 @@ He photographed national parks and worked on commission for conservation groups;
 {{figure:today-11-01-img6}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
+
+**Representative works**
+
+**Yosemite Valley** series (1940s-50s, various collections): rock walls, snow and pines, a demonstration of the zone system.
+**Moonrise** (around 1941): the wasteland and moonlight of New Mexico.
+**National park commissions** (1940s-60s): photographs entering reports, hearings and calendars, taken as both art and evidence.
+
+**Context and influence**
+
+Adams's name is almost synonymous with the landscape of the American West: the walls of Yosemite, the snow of the Sierra Nevada, the pines of the national parks. His real contribution lay not in what he photographed but in turning exposure and development into a teachable, repeatable method. The zone system he worked out with Fred Archer divided tonal values from deep black to pure white into ten zones, letting a photographer know before pressing the shutter roughly where the print would land.
+
+**Sources**
+
+- Zone system books (Camera and Lens, The Negative and prints, etc.)
+- Yosemite and national park archives
+- General histories of American photography

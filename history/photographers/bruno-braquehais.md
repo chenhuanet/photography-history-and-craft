@@ -131,7 +131,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Braquehais ran a portrait studio in Paris, making his living mainly from portraits and nude studies. During the Paris Commune of 1871 he took his camera into the streets and photographed ruined barricades, squares and buildings. The series is one of the few on-the-spot records of the Commune, and it later caused him trouble: having photographed the insurgents did not mean taking their side, but in the aftermath that was hard to explain.
 
 The last 2 plates are period reference images, not works by the subject.
@@ -157,3 +156,21 @@ After the Commune fell, his photographs became evidence and possibly a burden. H
 {{figure:cle-b8adefa9}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
+
+**Representative works**
+
+**Paris Commune barricades** series (1871, multiple collections): destroyed barricades, squares and buildings, rare on-the-spot images of the Commune period.
+**Nude studies** series (nineteenth-century studio business): bodies arranged like sculpture and sold to painters as references.
+**Ruins and empty spaces** series: usually no people in the frame, only the traces of people who have just left.
+
+**Context and influence**
+
+Braquehais's Commune images, together with other contemporary records, became visual evidence for studying the positions and degree of destruction of the Paris Commune barricades. His studio was one of the representatives of Paris commercial photography in the second half of the nineteenth century. His nude studies were used by painters as references and also entered the collecting market. His identity as a recorder is still debated: the photographs preserved the scene, but the choices of shooting, when to be present, whom to photograph and whom to give the negatives to, are themselves positions.
+
+**Sources**
+
+- Paris Commune image studies (the Braquehais catalogue, etc.)
+- Commercial history of the nineteenth-century studio
+- General histories of French photography

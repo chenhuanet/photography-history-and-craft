@@ -100,4 +100,68 @@ Silvered copper, iodine, exposure and mercury development produce a unique posit
 - Expose in camera
 - Develop with mercury vapour
 
-The image is unique: a polished silver plate sensitized with iodine vapour, exposed, then developed with mercury vapour. Highlights act like a mirror, and change the viewing angle and positive and negative swap places - which is why it reproduces and photographs so poorly. Daguerre announced the process to the French Academy in 1839, the first photography made public by official announcement; for over twenty years the daguerreotype gallery was how ordinary people kept their likeness, until prints on paper arrived. Materials: silvered copper, polishing gear, iodine or bromine sensitizing box, camera, mercury vapour cabinet - a historical process needing professional protection - and sodium thiosulfate fixer. Problems: uneven polishing fogs the plate; uneven iodization varies speed; short fixing lets the silver layer keep changing. Exercise without touching mercury: watch three plates' highlights and record how light and dark reverse as the viewing angle shifts.
+A daguerreotype is a unique positive: change the viewing angle and the positive and negative swap places, which is why it is so hard to copy or to photograph. Handling mercury requires professional protection; do not attempt it yourself.
+
+**A further layer**
+
+The image is unique: a polished silver plate sensitized with iodine vapour, exposed, then developed with mercury vapour. Highlights act like a mirror, and change the viewing angle and positive and negative swap places — which is why it reproduces and photographs so poorly. Daguerre announced the process to the French Academy in 1839, the first photography made public by official announcement; for over twenty years the daguerreotype gallery was how ordinary people kept their likeness, until prints on paper arrived.
+
+**Materials and conditions**
+
+Silvered copper, polishing gear, iodine or bromine sensitizing box, camera, mercury vapour cabinet — a historical process needing professional protection — and sodium thiosulfate fixer.
+
+**FAQ**
+
+- Uneven polishing fogs the plate.
+- Uneven iodization varies speed.
+- Short developing or fixing lets the silver layer keep changing.
+
+**Exercise**
+
+Without touching mercury, study the highlights on three daguerreotypes and record how light and dark reverse as the viewing angle shifts.
+
+**History**
+
+Daguerre announced the process to the French Academy in 1839, the first photography made public by official announcement. For more than twenty years after, the daguerreotype gallery was how ordinary people kept their likeness, until photographs could be printed on paper. Every plate was unique and could not be reproduced.
+
+**Materials**
+
+Silvered copper, polishing gear, iodine or bromine sensitizing box, camera, mercury vapour cabinet needing professional protection, sodium thiosulfate fixer.
+
+**Examples**
+
+Daguerre's still life and the view of a Paris street (1838); daguerreotype portraits of the 1840s–1860s; daguerreotype galleries in the American West.
+
+**Common mistakes**
+
+Uneven polishing, giving fog and scratches; uneven iodization, giving inconsistent speed; under-developing or under-fixing, letting the silver layer keep changing.
+
+**Exercise**
+
+Without touching mercury, study the highlights on three daguerreotypes and record how light and dark reverse as the angle shifts.
+
+**Sources**
+
+- Daguerre's 1839 announcement to the French Academy.
+- Studies of the daguerreotype gallery.
+- Museum records of daguerreotypes.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
+
+### Method reminder
+
+Work small before full size: try coating, exposure and development each at a small size, find the feel, then enlarge. Leave enough drying and checking time between steps.
+
+### Further reminder
+
+Room temperature and chemical activity are often ignored: fix your conditions first, and the success rate steadies; record the reason every time a sheet fails.

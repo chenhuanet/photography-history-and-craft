@@ -54,7 +54,6 @@ updated: '2026-12-11'
 新闻照片如何在一夜之间改变含义？这张照片提供了另一种答案：照片的含义不止由画面决定，还由条款决定——同一张就职照，在署名报道里是新闻，在篡改转售里就是越界。把问题放回记录字段，许可文本就是答案的一部分。观看时先看画面：就职典礼的仪式空间与人群；再读到记录里超长的许可文本——这不是照片的附注，是照片的法律边界；最后数一数条款：署名、新闻与公益用途、禁止篡改与转售。补充：官方影像的许可条款把新闻自由与机构权利写在一起：可以报、不可以改、必须署名。字段里的摄影师与机构不是装饰，是条款的执行主体。照片的含义不止由画面决定，还由条款决定。再补充：新闻照片如何在一夜之间改变含义？这张照片提供了另一种答案：照片的含义不止由画面决定，还由条款决定——同一张就职照，在署名报道里是新闻，在篡改转售里就是越界。观看时先看画面：就职典礼的仪式空间与人群；再读到记录里超长的许可文本——这不是照片的附注，是照片的法律边界；最后数一数条款：署名、新闻与公益用途、禁止篡改与转售。
 
 ## English
-
 ### Question
 
 How do licence terms on an official ceremony photo bind news and public use?
@@ -75,5 +74,9 @@ Most photo licences run to one line; this one runs to a page. Official imagery's
 
 ### Why it matters
 
-How do news photographs change meaning overnight? This one answers differently: meaning is set by terms as well as by the frame — the same inauguration photo is news under attribution and a breach under distortion. Set the question back beside the fields, and the licence text becomes part of the answer.
+How do news photographs change meaning overnight? This one answers differently: meaning is set by terms as well as by the frame — the same inauguration photo is news under attribution and a breach under distortion. Set the question back beside the fields, and the licence text becomes part of the answer.### Context
+Government photographs may be used by news organizations and for public purposes with proper attribution; distortion, partial reproduction, alteration or resale require express written permission.
 
+
+### Why it matters
+Look first at the frame: the ceremonial space and crowd of an inauguration; then the record's unusually long licence text - not an annotation but a legal boundary; count the clauses: attribution, news and public-purpose use, no distortion, no resale. The photographer and institution in the fields are not decoration - they are the clauses' enforcement. Meaning is set by terms as well as by the frame - the same inauguration photo is news under attribution and a breach under distortion; set the question back beside the fields, and the licence text becomes part of the answer.

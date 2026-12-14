@@ -161,7 +161,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Pierce ran a photographic studio in Los Angeles, working for developers, newspapers and local institutions. He photographed new buildings, land for sale and freshly paved streets, as well as old missions, mining districts and Native communities. Commercial work demanded speed, clarity and reproducibility; that habit turned his negatives into one of the finest ledgers of local history.
 
 ### The city for sale
@@ -191,3 +190,21 @@ He photographed Native people in California and the Southwest, often arranged as
 {{figure:auto-5a64c2ec}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
+
+**Representative works**
+
+**New Los Angeles districts** series (late 19th-early 20th century): standing in the middle of the road, perspective stretching the street, a newly finished building at the end.
+**Spanish missions and old houses** series: buildings being demolished or remodelled; the record has a salvage character.
+**Native type images** series: neat dress, clean background, restrained expression, compressing living communities into classifiable images.
+
+**Context and influence**
+
+Pierce ran a studio in Los Angeles; his clients included developers, newspapers and local institutions. He photographed newly built blocks, land for sale and freshly opened streets, and also old mission houses, mining districts and Native communities. Commercial photography demanded speed, clarity and reproducibility; that habit turned his negatives into one of the finest ledgers of local history. Photographing a new district he would stand in the middle of the road and let perspective stretch the street. The purpose was direct: to tell buyers from the East that there were roads, water and a future here. For that reason the poor, industrial accidents and vacant storefronts rarely appear. His Native sitters were mostly arranged as types. Such pictures preserve details of dress and daily life while compressing living communities into classifiable images. Using them today means stating both facts at once.
+
+**Sources**
+
+- Los Angeles local history archives and Pierce negative records
+- Studies in California photographic history
+- General histories of commercial photography and local history

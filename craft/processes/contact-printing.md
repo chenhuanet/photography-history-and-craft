@@ -183,7 +183,6 @@ updated: '2026-12-01'
 把「接触印相」拆成三个小样各做一遍：一张只练涂层，一张只练曝光，一张只练显影；合起来再印一张完整的，找出最弱的一环。
 
 ## English
-
 Contact printing lays the negative directly on sensitised paper and exposes it without a lens. Resolution equals that of the negative, so detail is superb, but size is limited by the plate. Most large-format photographs were contact prints; after 35mm arrived, contact sheets became a way of choosing frames.
 
 ### Pressing tight
@@ -197,6 +196,48 @@ An 8×10 inch negative gives an 8×10 inch print; anything larger must be enlarg
 ### The sheet
 
 In the 35mm era a whole roll was printed at once on one sheet, and photographers chose frames with a loupe and a chinagraph. Contact sheets became primary evidence for how a photographer worked.
+
+### History
+
+Contact printing is as old as photography itself: both daguerreotype and the calotype paper negative were printed by direct contact. It was mainstream in the large-format era; after 35mm spread it stepped back to the contact sheet used for choosing frames — a whole roll printed at once on one sheet, with the photographer selecting and circling under a loupe.
+
+**Materials**
+
+Printing frame, negative, sensitised paper, exposure light source.
+
+**Steps**
+
+One: bring negative and paper into full contact and press. Two: expose. Three: develop, fix and wash.
+
+**Examples**
+
+Nineteenth-century large-format contact prints; contact sheets of the 35mm era; photographers' working sheets.
+
+**Common mistakes**
+
+Negative and paper not touching, leaving soft edges; underexposure losing contrast; sloppy circling on the sheet, so nothing can be traced later.
+
+**Exercise**
+
+Make one contact sheet from 35mm film, printing the whole roll on a single sheet, and practise selecting frames with a loupe and circling them.
+
+**Sources**
+
+- Manuals of contact printing technique.
+- Studies of photographers' working sheets.
+- Museum records of prints.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
 
 {{figure:auto-60cd6a39}}
 
@@ -212,6 +253,6 @@ In the 35mm era a whole roll was printed at once on one sheet, and photographers
 
 {{figure:auto-b6765240}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.
 
 **Note on plates**  The plates are period images chosen to show the look and material character of the era; they are not specimens of the process itself.

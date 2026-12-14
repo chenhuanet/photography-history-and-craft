@@ -28,7 +28,6 @@ work: auto-8d1f51a9
 天文照片附说明的原因正在于此：没有说明，观众会把数据映射误当成肉眼所见；说明让颜色回到「科学解释」的位置，而不是「自然外观」。观看这类照片时，先读标题里的望远镜与波段，再看画面里的结构特征，最后读处理说明与处理记录：说明不是附属品，而是照片意义的一部分。再进一步，处理者署名本身就是一种知识分工的记录：原始数据由望远镜与科学家产生，公众图像由影像处理师转换，说明文本由机构发布。观看时要把这三个环节分开：望远镜提供数据，处理师提供颜色，说明提供语境——三者缺一，照片就失去了可被理解的基础。朱迪·施密特这类业余影像处理师的名字被记录在案，说明天文影像的生产链条已经把「谁处理」纳入了档案。最后收束一句：天文照片的颜色是解释，说明是解释的解释——两者共同构成照片的意义，缺一不可。此外，观看这类照片还应记住：天文影像的「真实」是科学真实而非感官真实，说明文本把感官真实还原为科学真实——这正是它区别于普通风景照的地方。
 
 ## English
-
 **Question**
 
 Why must astronomical photographs carry an explanation?
@@ -47,5 +46,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: telescope and band; then the frame: structural features suggest physical phenomena; finally the record: processor and processing notes. Without explanation the audience mistakes data mapping for naked-eye vision.
+Read the title first: telescope and band; then the frame: structural features suggest physical phenomena; finally the record: processor and processing notes. Without explanation the audience mistakes data mapping for naked-eye vision.**Context**
 
+Mapping infrared-band data onto visible colours requires choices of bands and colour schemes, and different mappings produce different visual results - which is exactly why the explanation exists. The NIRCam is a near-infrared camera, and the band information is written in the title: this is not a visible-light photograph.
+
+
+**Why it matters**
+
+The processor's credit is itself a record of the division of knowledge: raw data are produced by the telescope and scientists, the public image is converted by the image processor, and the caption text is issued by the institution; separate the three steps - the telescope supplies data, the processor supplies colour, the caption supplies context - and if any one is missing the photograph loses the basis of its being understood. The name of an amateur image processor like Judy Schmidt is recorded, showing that the production chain of astronomical imagery has already incorporated who processed into the archive. The truth of astronomical imagery is scientific truth rather than sensory truth, and the caption text reduces sensory truth to scientific truth - this is what distinguishes it from an ordinary landscape photograph.

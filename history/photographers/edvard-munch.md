@@ -145,7 +145,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Munch was a painter; photography was secondary in his practice but lasted for decades. From the 1900s he used a small camera to photograph himself, friends, his studio and his travels, and he experimented with exposure. Many frames are loosely composed and cut at the edges, like a glance noted down. They have become important evidence for the mood of his paintings.
 
 ### Self-portraits
@@ -173,3 +172,21 @@ Sometimes he used photographs as studies for paintings, sometimes only to note c
 {{figure:today-02-12-img6}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
+
+**Representative works**
+
+**Self-portraits** series (from the 1900s): the camera placed on a table or windowsill, himself sitting a few metres away, a delay fired or help asked for.
+**Rooms and light** series: corners of the studio, mirrors, beds and chairs. Light often straight through the window, cutting the room into lit and dark halves.
+**Photographs and paintings** series: sometimes photographs used as studies for paintings, sometimes only colour and posture noted down.
+
+**Context and influence**
+
+Munch was a painter. Photography held a secondary place in his work but lasted for decades. From the 1900s he used a small camera to photograph himself, friends, his studio and his travels, and experimented with exposure. Many frames are loosely composed and cut at the edges, like a glance noted down. These images later became important evidence for the mood of his paintings. He photographed corners of the studio, mirrors, beds and chairs, often with light straight through the window cutting the room into halves. These pictures tell no story; they preserve the pressure of a space. Notice the empty chair. It waits more than a person would. Sometimes he used photographs as studies for paintings, sometimes only to note colour and posture. Their blur, repetition and mistakes come close to the recurrence he wanted.
+
+**Sources**
+
+- Munch Museum (Oslo) photograph archive
+- Munch diaries and letters
+- Studies on Expressionism and its relationship with photography

@@ -28,7 +28,6 @@ Alexander Lamont Henderson - Dock Worker, Kingston, Jamaica 3011963841；Alexand
 把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看手与工具：动作提示劳动内容；再看身体：姿势是劳作中的自然状态还是被安排的展示；最后看环境：码头空间与船只提示贸易网络。一名工人的身体因此承担了两个港口：可见的物理港口，与不可见的经济与殖民结构。身体是劳动的载体，也是历史的证词：搬运的节奏、等待的姿势、被货物压弯的肩背，都是殖民经济在个体身上的刻度。身体是劳动的载体，也是历史的证词：搬运的节奏、等待的姿势、被货物压弯的肩背，都是殖民经济在个体身上的刻度。观看这类照片时，要把工人的身体放回港口的结构里：可见的码头只是表层，看不见的贸易网络、船期与雇佣制度，才是身体承担的真正重量。还要补充：码头工人的影像在殖民档案中常与港口管理记录并置，照片因此成为治理体系的一部分；观看时既要看身体，也要看身体被谁记录、为何记录。最后，观看这类照片时要把身体放回结构：码头工人的姿势不是个人选择，而是劳动节奏与雇佣关系的结果；身体是最直接的档案，也是最容易被忽略的档案。
 
 ## English
-
 **Question**
 
 How does a dock worker's body carry the port?
@@ -49,5 +48,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the hands and tools first: motion suggests the work; then the body: natural working posture or arranged display; finally the setting: the dock space and ships suggest the trade network. One worker's body carries two ports.
+Read the hands and tools first: motion suggests the work; then the body: natural working posture or arranged display; finally the setting: the dock space and ships suggest the trade network. One worker's body carries two ports.**Context**
 
+Kingston suffered a great fire and a riot in 1907 and was a port where the social contradictions of the Caribbean concentrated; the labour of dock workers was directly tied to the profits of colonial trade, which gives the photograph the weight of social history. Alexander Lamont Henderson recorded the people and street scenes of Kingston and was one of the early photographic recorders of the city. The title binds person and occupation: name first, profession after - the archive records in units of individuals, but the individual is defined by the occupation.
+
+
+**Why it matters**
+
+One worker's body carries two ports: the visible physical port, and the invisible economic and colonial structure. The rhythm of carrying, the posture of waiting, the shoulders bent under cargo - these are the gradations of the colonial economy on the individual body. Put the worker's body back into the structure of the port: the visible quay is only the surface, while the invisible trade network, shipping schedules and hiring system are the weight the body actually bears. In colonial archives such images are often placed beside port administration records, so the photograph is part of a governance system; see both the body and who recorded it and why. Posture is not personal choice but the result of the rhythm of labour and of hiring relations: the body is the most direct archive and the most easily overlooked one.

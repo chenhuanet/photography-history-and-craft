@@ -147,7 +147,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Disdéri ran a Paris studio and patented the carte-de-visite in 1854. A multi-lens camera exposed several small portraits on one plate; the images were cut apart and mounted on card. Cost fell, and being photographed shifted from an annual ritual to an object one could give away. By the 1860s studios across Europe and the Americas were copying the format.
 
 ### Eight poses
@@ -175,3 +174,21 @@ He also combined many small portraits into a single mosaic representing a group,
 {{figure:today-07-26-img6}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
+
+**Representative works**
+
+**Carte-de-visite** series (patented 1854, multiple collections): a multi-lens camera exposing several small portraits on one plate, cut apart and mounted on card.
+**Eight poses** series: frontal, profile, standing, seated, holding a book, leaning on a chair. One exposure producing several attitudes.
+**Mosaics** series: many small portraits combined into one large image showing a group, such as a court or an army.
+
+**Context and influence**
+
+Disderi ran a studio in Paris and patented the carte-de-visite in 1854. He used a multi-lens camera to expose several small portraits on one plate; the images were cut apart and mounted on card. As cost fell, being photographed shifted from an annual ritual to an object one could give away. By the 1860s studios across Europe and the Americas were copying the method. The multi-lens camera produced several attitudes in one exposure; the client chose one and the rest could still be printed and sold. The process handed expression management to the sitter and turned photography into a reproducible commodity. Disderi photographed actors, writers, politicians and royalty. The back of the card carried the studio address; the front a half-length portrait. Collectors slipped them into albums like stickers today.
+
+**Sources**
+
+- Carte-de-visite patent and commercial history archives
+- Disderi collection studies
+- General histories of French photography

@@ -131,7 +131,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 White was a leading American pictorialist. He worked as a bookkeeper in Ohio, photographed in his spare time and entered New York circles after his pictures were published. Unlike European pictorialists, he rarely staged costume or allegory, preferring his own family, neighbours and window light. After 1900 he devoted himself to teaching and shaped a generation of commercial and art photographers.
 
 The last 1 plates are period reference images, not works by the subject.
@@ -157,3 +156,21 @@ He taught at Columbia and at his own school, with courses in composition, darkro
 {{figure:auto-0d3092e4}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
+
+**Representative works**
+
+**At the Window** series (around the 1900s): a woman's profile almost merging into the curtain, only hands and collar distinct.
+**Family and neighbours** series (1900-20s): a child reading, a mother sewing, a lane after snow. Soft focus does not beautify life so much as make it look fragile.
+**Teaching and commercial application** series: courses in composition, darkroom work and commercial practice.
+
+**Context and influence**
+
+White was the American representative of pictorialism. He originally kept books in Ohio and photographed as an amateur; after his pictures were published in magazines he entered New York circles. Unlike European pictorialists he rarely staged costume or allegory, preferring his own family, neighbours and window light. After 1900 he devoted himself to teaching and influenced a whole generation of commercial and art photographers. He taught at Columbia University and at his own school, with courses in composition, darkroom work and commercial practice. His students later moved into magazines, advertising and film. Pictorialism declined as a style, but the teaching method, arrange the light before pressing the shutter, survived. His distinction was applying soft focus, empty space and tone to very ordinary subjects. The soft treatment does not beautify life so much as make it look fragile.
+
+**Sources**
+
+- White collection and teaching archive studies
+- General histories of American pictorialist photography
+- New York photography circle literature

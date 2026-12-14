@@ -155,7 +155,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Braun trained as a designer of textile patterns and only turned seriously to photography around 1848. That background mattered: he cared less about likeness than about pattern, tonal separation and reproducibility. In the 1850s he used the carbon process to enlarge negatives, turning paintings in the Louvre, the landscapes of Alsace and hundreds of flowers into large plates sold to artists, schools and collectors.
 
 ### From pattern to photograph
@@ -185,3 +184,21 @@ In his later years Braun photographed Alsatian villages, vineyards and mountain 
 {{figure:cle-3900f786}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
+
+**Representative works**
+
+**Landscape series of Alsace** (1850s, multiple collections): villages, vineyards and mountain roads; the object squared up, separated and described one by one, like arranging a herbarium.
+**Album of flowers** (1850s, multiple collections): flowers under glass, with even light carrying detail to the very edge without loss.
+**Copies of Louvre paintings** (1850s, the Louvre and others): carbon enlargements turning paintings into reproducible copies of originals.
+
+**Context and influence**
+
+Braun was trained as a designer of textile patterns and turned seriously to photography only around 1848. That background mattered: what he cared about was not likeness but pattern, tonal layers and reproducibility. In the 1850s he used the carbon process to enlarge negatives, turning Louvre paintings, Alsatian landscapes and hundreds of flowers into large plates sold to artists, schools and collectors. Carbon printing forms the image in pigment rather than silver, giving dense tones that resist light and suit long display; he exposed the negatives in sunlight and developed the transfer with sawdust, producing finished prints close to a metre wide.
+
+**Sources**
+
+- Paris photographic source materials and Braun's album records
+- History of nineteenth-century photographic processes (carbon process studies)
+- Alsace local archives

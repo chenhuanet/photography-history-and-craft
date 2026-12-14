@@ -134,7 +134,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Moholy-Nagy taught the Bauhaus foundation course, putting photography, typography, film and design on one table. He made photograms, bird's-eye views and extreme angles, and wrote theory arguing that technology should extend perception rather than imitate painting.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -160,3 +159,27 @@ He wrote photography into design education: students had to understand lens, lig
 {{figure:auto-28475497}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Moholy-Nagy was born in Pécs, Hungary on 20 February 1895. He studied painting young in Budapest, began photographing while a prisoner of the Russian army in the First World War, worked with the Bauhaus in Weimar Germany in the 1920s, and from 1928 chaired the Bauhaus metalwork and photography course. After the Bauhaus was dissolved he moved through London and New York, and died in Chicago on 1 December 1946.
+
+**Context and influence**
+
+He put photography, typography, film and design on the same table, arguing that technology should extend human perception rather than imitate painting. He photographed photograms, bird's-eye views and extreme angles, and wrote theory. His influence far exceeds photography circles. In the late 1930s he brought the New Vision course to America, and this course later became the foundation of modern design education. In his hands the photogram was a composition exercise, not a mysterious image. This separates him from Man Ray's poetic path.
+
+**Representative works**
+
+**Photogram exercises** (around the 1920s): composition experiments in transparency, overlay and rhythm.
+**Bird's-eye and extreme angles** (around 1920-30s): cities and bodies with habitual perspective broken.
+**New Vision** lectures and Bauhaus course materials (1920-30s).
+
+**Viewing notes**
+
+When viewing his photographs, first look for the wrongness of angle. Bird's-eye, worm's-eye, diagonals. The camera is not for straightening the world but for producing an order the eye cannot see. Then the transparency and overlay of the photograms. Those are teaching demonstrations, not mysterious images. His theoretical writing and photographs must be read together.
+
+**Sources**
+
+Bauhaus archive and New Vision publications.
+Collection records at the Art Institute of Chicago and other institutions.
+Studies of modernist photography and education.

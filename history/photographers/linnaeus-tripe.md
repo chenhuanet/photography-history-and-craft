@@ -164,7 +164,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Tripe was a British officer and photographer who in the 1850s photographed temples, palaces and inscriptions in southern India and Burma. He worked on paper negatives; the prints are soft in tone but accurate in proportion and detail. His work was government-supported, intended to record colonial architecture and antiquities.
 
 ### A photograph to measure
@@ -194,3 +193,27 @@ His work was supported by the East India Company and used in reports, exhibition
 {{figure:cle-ec870056}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Tripe was born in Norwich on 16 August 1824, a British officer and photographer who served in India and Burma. In the 1850s he photographed temples, palaces and inscriptions in southern India and Burma, using paper negatives. The prints are soft in tone but accurate in proportion and detail. His work was government-supported, intended to record colonial architecture and antiquities. He retired to Britain around 1871 and died around 1898.
+
+**Context and influence**
+
+He represents survey-style photography. Before the same building he photographed frontal, side and detail views, with dimensions noted alongside, so that looking becomes checking. How thick the column, how high the door, which level the carving sits on. Photography here approaches surveying. His photographs were used in reports, exhibitions and collections, which means every frame carries a power relation. Who has the right to enter a temple, who decides what is worth recording. Acknowledging this does not cancel the value of the pictures as architectural history.
+
+**Representative works**
+
+**South Indian temples** (around 1850-60s): records of frontal, side and detail views.
+**Burmese temples** (around 1850-60s): stupas and inscriptions.
+**Palaces and cities** (around the 1860s): administrative-centre buildings.
+
+**Viewing notes**
+
+When viewing his photographs, first note the softness of the paper negative. Stone texture softens, the light ratio compresses, and buildings look wrapped in thin mist. That makes them look older. Then the scale notes and numbering. Those are not decoration but the knowledge-production method of colonial administration.
+
+**Sources**
+
+Collection records at the British Library and the Victoria and Albert Museum.
+Archives related to the East India Company.
+Studies of colonial surveying and photography history.

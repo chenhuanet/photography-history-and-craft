@@ -132,7 +132,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Irvine was a photographer in Marysville, California, where her father ran a studio. After the San Francisco earthquake of April 1906 she entered the city with her camera and photographed fires, fallen walls and people leaving. She is said to have handed the negatives to a train passenger to carry out of the city before the fire reached them. The pictures were long attributed to others and only later reidentified.
 
 The last 2 plates are period reference images, not works by the subject.
@@ -158,3 +157,21 @@ For decades the pictures were credited to other photographers because early publ
 {{figure:cezanne-still-life-apples-1894}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Pages of this kind can be read in three steps. First scan the dates and holdings in the captions to judge what the photographs were used for at the time. Then read the text to see how equipment and exposure conditions limited the frame. Finally compare with other authors in the same section to see different framing habits in the same period. Only after these three steps does a single photograph return to a concrete working site, instead of being just an old picture.
+
+**Representative works**
+
+**The San Francisco earthquake of 1906** series (1906, multiple collections): fires, fallen walls and people leaving; details at street level.
+**Burnt door frames and abandoned luggage** series: people often turn to look at the lens, showing how close she stood.
+The story of **sending the negatives out**: she is said to have handed the negatives to a train passenger to carry out of the city before the fire reached them.
+
+**Context and influence**
+
+Irvine was a photographer in Marysville, California, where her father ran a studio. After the San Francisco earthquake of April 1906 she entered the city with her camera and photographed the fires, fallen walls and people leaving. She is said to have handed the negatives to a train passenger to carry out of the city before the fire could reach them. The pictures were long attributed to others and only later reidentified. She did not photograph disaster from a distance but the street surface: leaning brick walls, burnt door frames, abandoned luggage. People often turn to look at the lens, and this closeness makes the work less an official record than a walking notebook.
+
+**Sources**
+
+- San Francisco earthquake photograph records (geometric language and historical studies)
+- Ohio local archives and rediscovery studies
+- General histories of American documentary photography

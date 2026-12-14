@@ -135,7 +135,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Beaton was a central figure in British fashion, portraiture and stage design. In the 1920s he photographed fashion for magazines, using props, mirrors and extravagant costume to place sitters inside a fiction. During the Second World War he was employed to record the London Blitz; the lens turned to ruins and fire crews, but the composition stayed deliberate, which later earned him the criticism of being too beautiful.
 
 The last 2 plates are period reference images, not works by the subject.
@@ -161,3 +160,21 @@ After the war he made official royal portraits and designed costumes for film an
 {{figure:auto-3928550f}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Dates in the captions are usually inferred from collection records, and the early and late work of one author can differ by decades. When a page changes style abruptly, check the dates in the captions first and then judge whether this is the same person and the same use. Records themselves can be wrong: a caption is a clue, not a conclusion.
+
+**Representative works**
+
+**Fashion designs** series (1920s, Vogue magazine and others): props, mirrors and extravagant costume placing figures inside a fiction.
+**The London Blitz** series (1940-41): torn facades, people sleeping in Underground stations, profiles of fire crews. The frames clean, the ruins stage-like.
+**Royal portraits and stage design** (postwar): an increasingly ornate style, sometimes excessive.
+
+**Context and influence**
+
+Beaton was a key figure in British fashion, portraiture and stage design. In the 1920s he photographed fashion for magazines, liking props, mirrors and extravagant costume to place figures inside a fiction. During the Second World War he was employed to record the London Blitz; the lens turned to ruins and fire crews, but the composition stayed deliberate. This later earned him the criticism of being too beautiful. Critics said this made suffering consumable; others argued that precisely because of the restraint, these pictures never became mere propaganda. After the war he made official royal portraits and designed costumes for film and stage. His late photographs are best read as a disappearing taste: the belief that decoration can speak for a person. His fashion photography defined the visual grammar of British Vogue.
+
+**Sources**
+
+- British Vogue archives and Beaton collection studies
+- Studies of London Blitz imagery
+- General histories of fashion photography

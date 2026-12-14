@@ -37,7 +37,6 @@ Sarah Bernhardt in 「Zaire」 by Voltaire；Étienne Carjat (French, 1828–190
 先看路面：舞台空间的提示提示表演的框架；再看招牌与门：剧目的官方命名提示角色的来源；最后看边缘：谁被裁掉——剧场观众的存在提示观看的双重性。姿势同时属于舞台与镜头的原因在于：舞台姿势本来是为观众设计的，镜头只是把这种设计固定下来——剧照因此是「被观看的观看」。观看时把剧照当作「被观看的观看」来读：镜头固定了为观众设计的姿态。补充：观看时把剧照当作「被观看的观看」来读——舞台姿势本来是为观众设计的，镜头只是把这种设计固定下来；照片让角色获得超越剧场的生命。再补充：卡雅拍摄的莎拉·伯恩哈特是著名舞台剧照——观看时把演员在戏剧角色中的姿势被镜头固定当作角色与演员双重身份的图像：剧照处于舞台与摄影的交界。收束：姿势同时属于舞台与镜头的原因在于舞台姿势本来是为观众设计的，镜头只是把这种设计固定下来——剧照因此是「被观看的观看」。观看时记住：先看路面，再看招牌与门，最后看边缘——舞台空间的提示提示表演框架。
 
 ## English
-
 **Question**
 
 How does an actor's posture belong to both stage and lens?
@@ -58,5 +57,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the ground first: the hints of stage space; then the signs and doors: the official naming of the play; finally the edge: who is cropped out — the theatre audience. Stage posture was designed for an audience; the lens only fixes that design.
+Read the ground first: the hints of stage space; then the signs and doors: the official naming of the play; finally the edge: who is cropped out — the theatre audience. Stage posture was designed for an audience; the lens only fixes that design.**Context**
 
+Etienne Carjat (1828-1906) was a French photographer famous for portraits of poets and artists. Carjat's 1874 photograph of Sarah Bernhardt is a famous stage still: the actor's posture in a dramatic role is fixed by the lens into an image of the dual identity of role and performer. The record fields show that it has entered a museum collection: the still gives the role a life beyond the theatre.
+
+
+**Why it matters**
+
+Read the theatrical still as watched viewing: stage posture was designed for an audience, and the lens only fixes that design; the photograph gives the role a life beyond the theatre. Carjat's photograph of Sarah Bernhardt is a famous stage still; read the actor's posture in the dramatic role fixed by the lens as an image of the dual identity of role and performer - the still stands at the border of stage and photography. The reason a posture belongs to both stage and lens is that stage posture was designed for an audience, and the lens only fixes that design; the still is therefore watched viewing.

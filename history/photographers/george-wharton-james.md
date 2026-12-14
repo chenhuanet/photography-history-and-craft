@@ -137,7 +137,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 James was a writer, lecturer and photographer active in the American Southwest. He published several books on California missions, the Colorado River and Native communities, using photographs as both illustration and evidence. His writing is promotional, yet it preserves the look of the region in the early twentieth century.
 
 The last 2 plates are period reference images, not works by the subject.
@@ -163,3 +162,27 @@ He photographed Native dwellings, weaving and ceremony. His text is often sympat
 {{figure:auto-12c0c20c}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+James was born in Lancashire, England on 18 January 1864 and as a youth moved with his family to the United States. He first worked on Nevada ranches and in factories, later became a poet, lecturer and photography enthusiast in California. From the 1880s he systematically photographed the missions, canyons and Native communities of the Southwest, publishing several illustrated books with photographers, and in late life edited the Oriental series for the University of Southern California and Stanford. He died in Carmel, California on 3 November 1945.
+
+**Context and influence**
+
+He represents the author-traveller of the late nineteenth and early twentieth centuries: writing, photography and promotion as one. He made advertising photographs for the Santa Fe Railway and contributed to Harper's Magazine; his pictures were both illustration and evidence. His text carries an obvious promotional colour, but preserved the face of the region in the early twentieth century. Around 1895 he systematically photographed California's twenty-one Spanish missions. This body of work took part in the later restoration movement and local imagination.
+
+**Representative works**
+
+**California missions** series (from the 1890s): an archive of arcades, bell towers and broken walls.
+**The Grand Canyon** (1880-90s): rock-wall scale photographs with figures and wooden boats.
+**Native crafts** (1890-1900s): records of weaving, dwellings and ceremony.
+
+**Viewing notes**
+
+When viewing his canyon photographs, look for ropes, wooden boats and temporary camps. The traces of arrival are more numerous than in later national-park publicity. When viewing mission photographs, note what is original and what was rebuilt. When viewing Native images, one must admit: they are important records and also products of power relations.
+
+**Sources**
+
+Collection records at the Huntington Library and the University of Southern California.
+Illustrated books published by James himself.
+Research literature on the photography history of the American Southwest.

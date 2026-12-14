@@ -137,7 +137,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Yamahata Yōsuke was a Japanese photographer who on 10 August 1945 photographed Nagasaki after the atomic bombing. He recorded ruins, injured people, burnt clothing and ground still smoking; the negatives were published repeatedly and became key visual evidence of the bombing. He continued in photography after the war but seldom spoke of the experience.
 
 ### One day's route
@@ -161,3 +160,27 @@ Occupation authorities restricted circulation of such images, and the negatives 
 {{figure:auto-b88561c8}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Yamahata Yōsuke was a Japanese photographer of whom public records are limited. On 10 August 1945 he photographed the city of Nagasaki after the atomic bombing, recording ruins, injured people, burnt clothing and ground still smoking. These negatives were published repeatedly and became important visual material for studying the bombing. He continued in photography after the war but seldom spoke of the experience.
+
+**Context and influence**
+
+His route for that day. Walking from the station towards the centre, photographing hospitals, schools and housing along the way. The photographs are arranged in marching order, like a list made while walking. Precisely this continuity lets the erasure of a city be checked section by section. He photographed injured faces, burnt skin and the gesture of handing water. The pictures neither avoid pain nor turn it into spectacle. People are mostly waiting or looking away. This unarranged distance is what weighs most in these images. The occupation authorities restricted the circulation of such images, and the negatives were long hard to see in full. Yamahata himself said little, leaving photographs and brief captions. Viewing such records requires acknowledging. Some records are not meant to be admired but to be believed.
+
+**Representative works**
+
+**The Nagasaki atomic bombing** (10 August 1945): a continuous record of ruins, injured people and burnt objects.
+**The city of Nagasaki** (same day): section-by-section images along the route.
+(Other work circulates little publicly.)
+
+**Viewing notes**
+
+When viewing these photographs, note two things. Continuity. A list made while walking, checkable section by section. And distance. No arranging, no spectacle. People are waiting or looking elsewhere. The value of the pictures lies not in the impact of a single frame but in the honesty of the whole set. The restrictions of the occupation authorities and the silence of the author are both part of the history of the images.
+
+**Sources**
+
+Nagasaki peace literature and relevant archives.
+Studies of atomic-bomb imagery.
+Literature on the history of postwar Japanese photography.

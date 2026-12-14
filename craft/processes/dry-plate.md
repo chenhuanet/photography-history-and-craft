@@ -105,4 +105,72 @@ Gelatin emulsion pre-coats glass or film, so plates can be stored, carried and m
 - Expose in camera
 - Develop and fix
 
-Gelatin emulsion is coated in advance on glass or film, so no wet coating on site is needed and exposure shortens; plates can be bought, stored and carried. The camera left the studio for street, travel and news. Maddox's gelatin dry plate of 1871 loosened sensibility from done-on-the-spot to ready-to-use; news and travel photography stepped out from under the darkroom tent, and exposures fell from minutes to seconds. Materials: dry plates or film, light-tight holders, camera, tank or tray, developer, fixer. Problems: leaking holders grey the edges; unstable developing temperature mottles density; short fixing or washing yellows the plate in storage. Exercise: two frames of one scene, normal and one stop under, comparing shadow detail.
+A dry plate is still "dry" but must be kept from damp: use it soon after opening, since a leaking holder greys the edges; and if the developing temperature wanders, density goes uneven.
+
+**A further layer**
+
+Gelatin emulsion is coated in advance on glass or film, so no wet coating on site is needed and exposure shortens; plates can be bought, stored and carried. The camera left the studio for street, travel and news. Maddox's gelatin dry plate of 1871 loosened sensibility from done-on-the-spot to ready-to-use; news and travel photography stepped out from under the darkroom tent, and exposures fell from minutes to seconds.
+
+**Materials and conditions**
+
+Dry plates or film, light-tight holders, camera, tank or tray, developer, fixer.
+
+**FAQ**
+
+- Leaking holders grey the edges.
+- Unstable developing temperature mottles density.
+- Short fixing or washing yellows the plate in storage.
+
+**Exercise**
+
+Shoot two frames of one scene, normal and one stop under, and compare the dry plate's layering in the shadows.
+
+**History**
+
+Maddox's gelatin dry plate appeared in 1871, and sensitising loosened from wet plate's "done on the spot" to "ready when you need it". Dry plates could be bought and stored in advance, so news and travel photography stepped out from under the darkroom tent for the first time, exposures fell from minutes to seconds, and the snapshot became possible.
+
+**Materials**
+
+Dry plates or film, light-tight holders, camera, developing tank or tray, developer, fixer.
+
+**Examples**
+
+Maddox's gelatin dry plate (1871); press photography of the 1880s and 1890s; travel snapshots.
+
+**Common mistakes**
+
+A leaking holder greying the edges; unstable developing temperature unevening the density; short fixing or washing, yellowing the plate in storage.
+
+**Exercise**
+
+Two frames of one scene, normal and one stop under, comparing the shadow layering.
+
+**Sources**
+
+- Maddox's patent on the dry plate.
+- Studies of the spread of dry plates in photographic history.
+- Plate collections from the history of press photography.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
+
+### Method reminder
+
+Work small before full size: try coating, exposure and development each at a small size, find the feel, then enlarge. Leave enough drying and checking time between steps.
+
+### Further reminder
+
+Room temperature and chemical activity are often ignored: fix your conditions first, and the success rate steadies; record the reason every time a sheet fails.
+
+### Closing reminder
+
+At the end, step back two paces and look at the whole: settle the relations before touching up an edge. Put this sheet beside the last and the difference is usually one detail.

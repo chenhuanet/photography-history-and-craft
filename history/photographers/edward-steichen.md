@@ -133,7 +133,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Steichen knew Rodin in Paris and made photographs that looked like prints; after WWI he moved into commercial and fashion work, ran naval aviation photography in WWII, and later curated The Family of Man at MoMA. Art, advertising and state publicity took turns in one career.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -159,3 +158,21 @@ The 1955 exhibition arranged 503 photographs from 68 countries into a history of
 {{figure:auto-0451b69f}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+If you plan to look closely at only one, choose the one with a person who is not looking at the lens. Much of the information in early photography lies not in the composition but in the few seconds when the sitter stands, waits and prepares to leave; the stiffness of a pose is often the trace left by the exposure time.
+
+**Representative works**
+
+**Pictorialism** series (1900s-20s): soft focus, platinum prints and handwork bringing photographs close to painting.
+**Vogue fashion and portraits** series (1930s-40s): geometric compositions for industrial products; commerce forced his light to be more exact and faster.
+**The Family of Man** (**The Family of Man**, 1955 exhibition): 503 photographs from 68 countries arranged into a history of human life.
+
+**Context and influence**
+
+Steichen knew Rodin in Paris early on, and his photographs looked like prints. After the First World War he moved into commercial and fashion work, in the Second World War he ran naval aviation photography, and after the war he curated The Family of Man at MoMA. Art, advertising and state publicity took turns in one career. The early Steichen used soft focus, platinum prints and handwork to make photographs resemble painting. That was not backward technique but the passport photography needed to enter the art market. After the war he shot portraits and fashion for Vogue. Commerce did not make him shallow; it forced his light to be faster and more exact. The 1955 exhibition arranged 503 photographs from 68 countries into a history of human life, and visitors queued. Critics said it sanded down difference, but it did make photography a mass museum event for the first time. He is the key figure in twentieth-century photography's move from pictorialism to the masses.
+
+**Sources**
+
+- MoMA The Family of Man exhibition archives
+- Steichen collection studies (such as Museum of Modern Art records)
+- General histories of photography

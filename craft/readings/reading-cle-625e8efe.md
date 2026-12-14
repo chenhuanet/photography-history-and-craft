@@ -35,7 +35,6 @@ c. 1860，跨地域。Antoine-Samuel Adam-Salomon (French, 1818–1881)；来源
 先看标题：无名提示档案的缺失；再看画面：姿态与光线提示摄影风格——萨洛蒙式的用光提示时代规范；最后看说明：作者与工艺信息提示制作方式。无名肖像的价值在于反转：不是「谁被拍」重要，而是「如何被拍」重要——照片成为研究摄影规范与大众形象的普遍材料。观看时把无名当作时代样本：姿态、服装与光线构成时代肖像规范的证据。补充：观看时把无名当作时代样本：姿态、服装与光线构成时代肖像规范的证据，如何被拍比谁被拍更重要。再补充：萨洛蒙以雕刻感的光影肖像闻名——观看时把姿态、服装与光线当作时代肖像规范的证据，无名肖像因此成为普遍材料。收束：无名肖像的价值在于反转——不是「谁被拍」重要，而是「如何被拍」重要；照片成为研究摄影规范的普遍材料。观看时记住：先看标题，再看画面，最后看说明——无名提示档案的缺失，姿态与光线提示规范。无名即样本：姿态、服装与光线构成时代肖像规范的证据，如何被拍比谁被拍更重要。观看即规范研究：无名肖像是研究摄影规范与大众形象的普遍材料。照片因此成为研究摄影规范的普遍材料。
 
 ## English
-
 **Question**
 
 Where is the value of an unidentified portrait?
@@ -54,5 +53,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: anonymity hints at the absence of the archive; then the frame: posture and light suggest the photographic style; finally the record: author and process information. Not who was photographed matters, but how — the photograph becomes universal material.
+Read the title first: anonymity hints at the absence of the archive; then the frame: posture and light suggest the photographic style; finally the record: author and process information. Not who was photographed matters, but how — the photograph becomes universal material.**Context**
 
+Antoine-Samuel Adam-Salomon (1818-1881) was a celebrated French portrait photographer of the nineteenth century, famous for sculptural light-and-shadow portraits. The record fields show that the unidentified portrait has become a sample of photographic conventions.
+
+
+**Why it matters**
+
+Read anonymity as a sample of an age: posture, dress and light form evidence of the portrait conventions of the time - how one was photographed matters more than who. Salomon is famous for sculptural light-and-shadow portraits; read posture, dress and light as evidence of the age's portrait conventions, and the unidentified portrait becomes universal material for the study of photographic conventions and mass images. Not who was photographed matters, but how - the photograph becomes universal material for the study of photographic norms.

@@ -135,7 +135,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Murray was a Scottish doctor who served in India in the 1840s and later turned to photography. He photographed the Taj Mahal, buildings in Delhi and Agra, and the Himalayan region. Working mainly on paper negatives, he produced soft-toned, restrained compositions that are central to nineteenth-century architectural photography in India.
 
 The last 1 plates are period reference images, not works by the subject.
@@ -161,3 +160,27 @@ He wrote medical reports and photographic notes, both valuing observation and re
 {{figure:cle-6dfde0ae}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Murray was a Scottish doctor who served in India in the 1840s and later turned to photography. He photographed the Taj Mahal and buildings in Delhi and Agra, and also the Himalayan region. His work is mainly paper negatives, soft in tone and restrained in composition, an important part of nineteenth-century architectural photography in India. Public records of his detailed life are limited; his work is mostly held in European and Indian collections.
+
+**Context and influence**
+
+He belongs to the tradition of official photography: doctors, engineers and officers photographed at their stations, the pictures used in reports, atlases and private exchange. Compared with professional photographers his coverage was limited, but his way of seeing was stable. He waited for light, waited for cloud, waited for the colour of stone to warm, and stayed days at one spot. This patience is medical: do not hurry, wait until it is right. His paper negatives round the sharp angles of carving, and the photographs look older than the actual buildings.
+
+**Representative works**
+
+**The Taj Mahal** (around the 1850-60s): the mausoleum and pool reflection in quiet light.
+**Delhi and Agra** (around the 1850-60s): gates, streets and details.
+**Camps on the way to the Himalaya** (around the 1850-60s): records made en route.
+
+**Viewing notes**
+
+When viewing his photographs, note the light. When the tree canopy is dark and the water bright he is willing to wait. The quiet in the photographs comes from waiting. Then the texture of the paper negative. Detail softens and the light ratio compresses. He cares more about overall tonal layers than sharpness. He wrote medical reports and photographic notes. Both value observation and record.
+
+**Sources**
+
+Collection records at the British Library and the Victoria and Albert Museum.
+Studies of nineteenth-century Indian architectural photography.
+Literature on the history of paper-negative technique.

@@ -28,7 +28,6 @@ work: auto-b82d93cd
 婴儿纪念照的仪式性来自三处：被拍摄的场合、家庭的选择与档案的保存——每一层都让照片超出「一张小像」。观看时先读标题的匿名提示，再读襁褓与姿势的安排，最后读档案来源：匿名与保存，正是这类照片进入公共记忆的方式。再进一步，婴儿照的匿名性也提示了档案的局限：未识别身份的照片进入公共图书馆的数字项目，成为「无名的家庭史」。观看时要意识到，这类照片的价值不在个体身份，而在它作为时代样本的普遍性：襁褓、姿势与影室安排，都是 19 世纪末摄影礼仪的证据。匿名不是缺陷，而是这类照片进入公共记忆的方式。最后收束一句：婴儿纪念照的仪式性来自场合、选择与保存三层，匿名与保存正是它进入公共记忆的方式。此外，观看这类照片还应记住：婴儿照的影室安排是时代摄影礼仪的证据，匿名身份让它成为普遍样本而非个案。补充一点：DPLA 合作项目的背景提示这类照片的公共性：它们从家庭纪念进入数字图书馆，身份从私密变为公共样本。收束：观看这类照片，要在私密纪念与公共保存之间保持移动，才能读出它的仪式结构。观看时记得：匿名与保存，正是这类照片从家庭纪念进入公共记忆的通道。观看时记得：每一层仪式安排都让照片超出小像。
 
 ## English
-
 **Question**
 
 Where does the ritual character of a baby photograph come from?
@@ -47,5 +46,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: unidentified status hints at archival anonymity; then the frame: swaddling and posture suggest the ritual arrangement; finally the record: the library cooperation project behind it. Each layer lifts the photograph beyond a mere little likeness.
+Read the title first: unidentified status hints at archival anonymity; then the frame: swaddling and posture suggest the ritual arrangement; finally the record: the library cooperation project behind it. Each layer lifts the photograph beyond a mere little likeness.**Context**
 
+After photography spread, commemorating a newborn became a family tradition: the baby is wrapped, posed and gazed at, and every action is ritual - photography gave the family tradition a preservable material form. The unidentified status and the DPLA number in the title show that the photograph comes from a mass digitization project of the Digital Public Library of America.
+
+
+**Why it matters**
+
+The anonymity of baby photographs also hints at the limits of the archive: unidentified photographs enter the digital projects of public libraries and become anonymous family histories. The value of such photographs lies not in individual identity but in their universality as samples of an age: swaddling, posture and studio arrangement are all evidence of late-nineteenth-century photographic etiquette. Anonymity is not a defect but the way such photographs enter public memory. The DPLA cooperation project hints at the publicness of such photographs: they move from family memorials into digital libraries, their identity changing from private to public sample; move between private memorial and public preservation to read the ritual structure - every layer of ritual arrangement lifts the photograph beyond a mere little likeness.

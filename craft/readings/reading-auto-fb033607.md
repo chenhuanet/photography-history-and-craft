@@ -28,7 +28,6 @@ Son of farmer in dust bowl area, Cimarron County, Oklahoma, 8b38282, original；
 尘暴区照片的价值在于把生态灾难政治化：孩子成为国家必须回答的问题，而不是同情的对象。观看时先读土地状态提示的灾难程度，再读画面面向的公众，最后读被裁掉的救援与制度：个体面孔背后，是国家必须回应的系统。再进一步，罗斯坦因的照片受雇于农业安全局，是有组织的纪实：摄影师的任务不是艺术创作，而是证明危机的规模与紧迫性。观看时先读土地状态提示的灾难程度，再读画面面向的公众，最后读被裁掉的救援与制度：个体面孔背后，是国家必须回应的系统。尘暴区照片因此把生态灾难政治化：孩子成为国家必须回答的问题。最后收束一句：尘暴区照片把生态灾难政治化：孩子成为国家必须回答的问题，而不是同情的对象。此外，观看这类照片还应记住：罗斯坦因受雇于联邦机构，照片是证明危机的材料，观看应把个体面孔与系统危机并置。补充一点：罗斯坦因后来成为《生活》杂志的摄影记者，这张 1936 年的照片是他纪实生涯的早期作品；观看时应把机构任务与个人风格并置。收束：观看这类照片，要在个体面孔与系统危机之间保持移动，才能读出它的政治化结构。
 
 ## English
-
 **Question**
 
 How is a child in the dust photographed as a national problem?
@@ -49,5 +48,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the ground first: the state of the land suggests the disaster; then the signs and doors: the public the image addresses; finally the edge: who is cropped out — absent relief often lies outside the frame. The child becomes a question the state must answer.
+Read the ground first: the state of the land suggests the disaster; then the signs and doors: the public the image addresses; finally the edge: who is cropped out — absent relief often lies outside the frame. The child becomes a question the state must answer.**Context**
 
+The photographic project of the Farm Security Administration was organized documentary work: the photographers were employed by federal agencies, and the photographs were used to prove the scale and urgency of the crisis. Rothstein later became a photojournalist of Life magazine; this 1936 photograph is an early work of his documentary career - put the institutional task beside the personal style when reading.
+
+
+**Why it matters**
+
+Rothstein's photographs were made for the Farm Security Administration as organized documentary work: the task of the photographer was not artistic creation but proof of the scale and urgency of the crisis; the child in the dust becomes a question the state must answer, not an object of sympathy - put the individual face beside the systemic crisis, and move between the two to read its politicized structure.

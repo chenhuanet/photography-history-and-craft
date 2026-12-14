@@ -154,7 +154,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Rothstein was one of the youngest photographers in the Farm Security Administration project. Sent to the Midwest in 1936 to record dust storms and tenant farmers, he made pictures with firm composition, steady subjects and clear light. That was both a strength and a problem: the more they looked like good photographs, the more easily they could be accused of advertising the government's case.
 
 ### The dust bowl
@@ -184,3 +183,21 @@ After the FSA he worked for the army, magazines and universities, photographing 
 {{figure:auto-fb033607}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+If you plan to look closely at only one, choose the one with a person who is not looking at the lens. Much of the information in early photography lies not in the composition but in the few seconds when the sitter stands, waits and prepares to leave; the stiffness of a pose is often the trace left by the exposure time.
+
+**Representative works**
+
+**Dust storm and tenant farmers** series (1935-36, Farm Security Administration files): a black cloud pressing to the ground, a fence reduced to a line. That is not landscape but weather as seen by people losing their land.
+**Cattle skull photograph** (1930s, disputed work): a skull moved onto cracked earth and photographed; newspapers accused him of faking the drought damage.
+**Industry and aviation series** (after leaving the FSA): a neater style, with less of the earlier dust.
+
+**Context and influence**
+
+Rothstein was one of the youngest members of the Farm Security Administration photographic project. In 1936 he was sent to the Midwest to record dust storms and the life of tenant farmers. His photographs were carefully composed, with steady subjects and clear light; that was both a strength and a problem. The more they looked like good photographs, the more easily they could be accused of advertising for the government. In the cattle skull dispute the key issue was not whether the bone was real but representativeness: can one photograph stand for a region? Photojournalists later learned to disclose method in captions, and this dispute is one of the clearest early lessons.
+
+**Sources**
+
+- Farm Security Administration photograph files (Library of Congress)
+- Rothstein biography and research literature
+- General histories of American documentary photography

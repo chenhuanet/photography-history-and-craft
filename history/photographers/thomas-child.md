@@ -147,7 +147,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Child was a British engineer who arrived in Beijing in 1870 to work on customs buildings and stayed for years. He photographed architecture, streets, temples and people in his spare time, selling prints among the diplomatic community and visitors. The series is among the fullest photographic records of nineteenth-century Beijing.
 
 ### An engineer's eye
@@ -173,3 +172,27 @@ His negatives and albums were later scattered among archives and private collect
 {{figure:auto-972eb46c}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Child was born in Britain in 1841, an engineer. In 1870 he was employed in Beijing on customs buildings and stayed for a long time afterwards. In his spare time he photographed Beijing's architecture, streets, temples and people, selling prints among the diplomatic community and visitors. This body of work is one of the fullest photographic records of nineteenth-century Beijing. Records of his birth and death years and detailed life are limited; he is known by his work.
+
+**Context and influence**
+
+His engineer's eye makes his photographs different from contemporary travel views. Photographing gate towers, bridges and archways he took the elevation first, then details, so the pictures resemble survey drawings. Measure, then photograph. His Beijing is therefore more accurate and less dramatic than contemporary travel views. He also photographed markets, camel trains, shops and pedestrians. People are walking rather than posing, so the pictures keep the pace of the day. One can count signboards, stalls and door-block styles.
+
+**Representative works**
+
+**Beijing walls and gates** (around 1870-90s): survey-style records of elevations and details.
+**Hutongs and markets** (around 1870-90s): camel trains, shops and pedestrians.
+**Temples and tombs** (around 1870-90s): records of religious buildings.
+
+**Viewing notes**
+
+When viewing his photographs, first note the accuracy. Frontal elevation, details, numbering. The habit of an engineer. Then the daily pace. People are walking, not posing. His negatives and albums were later scattered among archives and private hands in various countries, with few complete sets. Researchers reassemble the city from numbers and captions. The incompleteness of the archive is itself part of the history.
+
+**Sources**
+
+Collection records at the British Library and archives of various countries.
+Studies of nineteenth-century Beijing imagery.
+Studies of the numbering and captions of the Child albums.

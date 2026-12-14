@@ -37,7 +37,6 @@ Photoglob 公司是苏黎世的摄影出版商，活跃于 1890 至 1910 年代�
 先看眼睛：谁在看谁——镜头外的游客视角提示观看的立场；再看手：人物动作的类型化呈现提示图式的压缩；最后看背景：谁被留在画面外——现代生活的痕迹常被排除提示取景的选择。街道照片成为「类型」的过程是：多样性被压缩为可销售的图式——观看加尔各答，先要看穿这套图式的来源。观看时把「类型」当作消费图式来读：它不是记录，而是销售。补充：观看时把「类型」当作消费图式来读——多样性被压缩为可销售的图式；观看加尔各答，先要看穿这套图式的来源。再补充：Photoglob 的明信片批量生产世界城市景观——观看时把加尔各答街道被拍成「类型」当作旅游市场的图式：它服务销售，也固化观看方式。收束：街道照片成为「类型」的过程是多样性被压缩为可销售的图式——观看加尔各答，先要看穿这套图式的来源。观看时记住：先看眼睛，再看手，最后看背景——镜头外的游客视角提示观看立场。图式的来源：观看加尔各答，先要看穿这套图式的来源。先看穿图式的来源，才能理解类型化的观看方式。这是图式的来源。
 
 ## English
-
 **Question**
 
 How were the streets of Calcutta photographed as types?
@@ -58,5 +57,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the eyes first: who looks at whom — the tourist viewpoint outside the lens; then the hands: the typological presentation of gestures; finally the background: who is left outside — traces of modern life are often excluded. Diversity is compressed into a saleable schema.
+Read the eyes first: who looks at whom — the tourist viewpoint outside the lens; then the hands: the typological presentation of gestures; finally the background: who is left outside — traces of modern life are often excluded. Diversity is compressed into a saleable schema.**Context**
 
+Photoglob was a Zurich photography publisher active from c. 1890 to the 1910s whose postcards reproduced city views of the world in batches. The record fields show that it has entered a museum collection: typological photographs served the tourism market and also fixed the way of seeing.
+
+
+**Why it matters**
+
+Read the type as a schema of consumption: diversity is compressed into a saleable schema; to view Calcutta, first see through the origin of the schema. Photoglob's postcards reproduced city views of the world in batches; read the streets of Calcutta photographed as types as the schema of the tourism market - it serves sale and also fixes the way of seeing. The process by which street photographs become types is the compression of diversity into saleable schemas; the tourist viewpoint outside the lens indicates the standpoint of viewing.

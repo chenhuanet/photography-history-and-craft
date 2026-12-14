@@ -35,7 +35,6 @@ work: auto-0f6b0b86
 
 
 ## English
-
 **Question**
 
 Why does the stereograph suit the museum?
@@ -50,9 +49,17 @@ Tizoc Stone on Display in Mexico City Stereo Card, 1877. Alfred "Abel" Saint-Ang
 
 **Context**
 
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Stereographs present paired images that yield depth through viewers; in the late nineteenth century they entered homes and museums in large numbers, becoming a popular tool for seeing distant places. The title, region and creator fields decide how this stone card is searched, cited and reused.
+The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. Stereographs present paired images that yield depth through viewers; in the late nineteenth century they entered homes and museums in large numbers, becoming a popular tool for seeing distant places. The title, region and creator fields decide how this stone card is searched, cited and reused. The place names and author names in the title bind this card to the collection history of the colonial era.
 
 **Why it matters**
 
-Read the title first, then the frame, then the caption: the order turns exotic spectacle back into a specific context. The museum collects it because it records an artifact and because it records a nineteenth-century way of seeing — the act of viewing is itself collected.
+Read the title first, then the frame, then the caption: the order turns exotic spectacle back into a specific context. The museum collects it because it records an artifact and because it records a nineteenth-century way of seeing: the act of viewing is itself collected. The place and author in the title bind the card to the collection history of the colonial era.
+
+**Notes on the record**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
+
+**Why it matters 2**
+
+Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
 

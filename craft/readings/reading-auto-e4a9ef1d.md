@@ -28,7 +28,6 @@ work: auto-e4a9ef1d
 庆祝照片的价值在于记录「情绪的公共化」：个人喜悦被拍成集体仪式，战争结束因此获得了一个可以反复使用的视觉符号。观看时先读标题的官方表述，再读庆祝动作的密集程度，最后读档案归属：组织程度越高，情绪越是被「制作」。再进一步，战时新闻部的摄影部门把庆祝拍成集体仪式：人群、旗帜与表情被安排成可视化的情绪。观看时要区分两种真实：街头的喜悦是真实的，喜悦的「密集程度」是被组织的结果。照片记录的不只是喜悦，也是国家动员的成果——组织程度越高，情绪越是被「制作」。最后收束一句：庆祝照片记录情绪的公共化：个人喜悦被拍成集体仪式，战争结束因此获得可反复使用的视觉符号。此外，观看这类照片还应记住：战时新闻部的组织拍摄使庆祝成为官方叙事，观看要区分街头真实与组织真实。补充一点：战时新闻部的照片部门把庆祝拍成可重复使用的符号，观看时应把档案功能与新闻功能分开读。收束：观看这类照片，要在街头真实与组织真实之间保持移动，才能读出它的双重功能。观看时记得：组织程度越高，情绪越是被制作；庆祝照片是动员的成果。观看时记得：喜悦被拍成仪式，符号被反复使用。
 
 ## English
-
 **Question**
 
 How does a celebration photograph turn the end of war into collective feeling?
@@ -47,5 +46,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: the official wording of event and place; then the frame: the density of celebration gestures; finally the record: archival belonging and licence. Personal joy is photographed into collective ritual.
+Read the title first: the official wording of event and place; then the frame: the density of celebration gestures; finally the record: archival belonging and licence. Personal joy is photographed into collective ritual.**Context**
 
+The more organized the celebration, the more the emotion is manufactured: the photographs record not only joy but also the result of national mobilization. The wartime Ministry of Information's photographic division made celebration into official narrative; separate the archival function from the journalistic function when reading.
+
+
+**Why it matters**
+
+Distinguish two kinds of truth: the joy on the street is real, while the density of the joy is the result of organization; the photograph records not only joy but also the result of national mobilization - the higher the degree of organization, the more the emotion is manufactured. The celebration photograph records the publicization of emotion: personal joy is photographed into collective ritual, and the end of war thereby gains a visual symbol that can be used again and again - joy is photographed into ritual, and the symbol is reused; move between street truth and organized truth to read the double function.

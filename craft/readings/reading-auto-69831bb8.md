@@ -28,7 +28,6 @@ Mars Pathfinder rover after landing on；NASA/JPL；1997；来源：Wikimedia Co
 把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看尺度：地平线与岩石提示行星地表；再看仪器：谁在记录、为谁记录；最后看色彩：原始数据与增强处理的差别。火星车照片的意义在于把「抵达」变成日常影像：行星科学因此获得了公众可以观看的现场。现场不是比喻，而是像素：每一张返回的影像都让火星从科学对象变成公共经验。现场不是比喻，而是像素：每一张返回的影像都让火星从科学对象变成公共经验。观看时要区分原始数据与增强处理：探测器传回的是科学数据，公众看到的是经过筛选与说明的影像；两者的差别，正是「抵达」被翻译成日常经验的过程。再补充一点：任务影像的发布方式也改变了观看——公众第一次能近乎实时地看到另一颗行星的地表，这种「在场」经验重塑了人们与科学机构的关系。最后，观看火星车照片时应记住：影像的公共意义来自它的发布语境——任务机构把科学数据转化为公众影像，观看者看到的每一张都是这种转化的结果，而非纯粹的「现场」。一句话收束：火星车照片把行星变成现场，像素即抵达。
 
 ## English
-
 **Question**
 
 How does a Mars rover turn another planet into a site?
@@ -49,5 +48,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read scale first: horizon and rocks suggest a planetary surface; then the instrument: who records, for whom; finally the colour: the difference between raw data and enhanced processing. Planetary science gains a site the public can watch.
+Read scale first: horizon and rocks suggest a planetary surface; then the instrument: who records, for whom; finally the colour: the difference between raw data and enhanced processing. Planetary science gains a site the public can watch.**Context**
 
+Sojourner, carried by Mars Pathfinder, was the first rover to drive on another planet, and its imagery gave arrival a moving viewpoint for the first time. The mission imagery was released to the public over the internet in real time, an important event in the history of space communication.
+
+
+**Why it matters**
+
+The site is not a metaphor but pixels: every returned image turned Mars from a scientific object into a public experience. Distinguish raw data from enhanced processing: the probe returns scientific data, while the public sees images screened and captioned; the difference between the two is precisely the process by which arrival is translated into everyday experience. The way mission imagery was published also changed viewing - for the first time the public could see the surface of another planet almost in real time, and this experience of presence reshaped the relationship between people and scientific institutions. The public meaning of the image comes from its publication context: the mission agency transforms scientific data into public imagery, and every frame the viewer sees is the result of that transformation, not a pure site.

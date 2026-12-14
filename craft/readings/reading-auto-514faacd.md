@@ -28,7 +28,6 @@ work: auto-514faacd
 把问题放回记录字段，画面就不再是中性风景：拍摄点、标题与归档方式一起决定了谁被看见。先看标题：港口与年代；再看画面：货物的种类与堆放方式；最后看说明：作者与馆藏背景。港口照片因此是双重记录：既是工业贸易的档案，也是美学选择的产物——观看时要把「画意」与「经济现实」分开来看。货物的秩序是经济的，画面的秩序是美学的，两者并不总是重合：搬运工人的身体在画意构图里往往退为暗影，但港口正是靠这些暗影运转的。货物的秩序是经济的，画面的秩序是美学的，两者并不总是重合：搬运工人的身体在画意构图里往往退为暗影，但港口正是靠这些暗影运转的。观看时要把「画意」与「经济现实」分开：照片的形式感来自摄影师的选择，而货物的种类、堆放与装卸，来自贸易结构本身——前者是美学，后者是历史。再补充一点：艾克迈耶所属的摄影分离派主张摄影是艺术，这一立场本身就会改变港口的呈现方式——画意倾向越强，经济现实越容易被形式感覆盖；观看时要有意识地拆开这两层。
 
 ## English
-
 **Question**
 
 What do the goods in a harbour photograph tell us?
@@ -47,5 +46,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the title first: port and date; then the frame: the kinds of cargo and how they are stacked; finally the record: author and collection background. Separate the pictorialism from the economic reality when you look.
+Read the title first: port and date; then the frame: the kinds of cargo and how they are stacked; finally the record: author and collection background. Separate the pictorialism from the economic reality when you look.**Context**
 
+Rudolf Eickemeyer (1863-1932) was one of the leading figures of American Pictorialist photography and once headed the Photo-Secession; his harbour and dockside photographs move between archive and aesthetics. Pictorialism held that photography is art, so compositions were arranged and tones controlled to approach the effects of painting. The Metropolitan Museum number shows that the photograph has entered an art-historical collection: a picture of a harbour becomes, in a museum context, evidence of photography as art.
+
+
+**Why it matters**
+
+The order of the goods is economic, the order of the frame is aesthetic, and the two do not always coincide: the bodies of the porters recede into shadow in a Pictorialist composition, yet the harbour runs on those very shadows. The form of the photograph comes from the photographer's choice, while the kinds of cargo, their stacking and handling come from the structure of trade itself - the former is aesthetics, the latter history. The stronger the Pictorialist tendency, the more easily the economic reality is covered by formality; keep the two layers apart when you look.

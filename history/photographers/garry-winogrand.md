@@ -138,7 +138,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 A leading New York street photographer, Winogrand used a wide lens and quick shooting to record bodies, gestures and glances in public space. He produced an enormous output, taught and wrote notes, and his late tilted, seemingly casual framing provoked argument.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -164,3 +163,27 @@ He left a mass of negatives no one had seen, and later curators keep drawing fro
 {{figure:auto-e99378ce}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Winogrand was born in New York on 12 September 1928 and became known from the 1950s for street photography. He worked in New York for a long time, using a wide-angle lens and quick shooting to record bodies, gestures and glances in public space. He photographed extremely heavily all his life, also taught and wrote notes, and died in New York on 31 July 1984.
+
+**Context and influence**
+
+He is the representative of New York street photography: his pictures have no story protagonist, only an order a crowd forms temporarily. Who looks at whom, who yields, who holds the pavement. He often tilted the horizon so the frame loses stability, forcing the viewer to find a new centre, just as pedestrians keep adjusting their bodies in a crowd. After his death a mass of unseen negatives remained, and later generations keep curating from them. Did the photographer finish the work, and who decides? This material makes authorial intention doubtful.
+
+**Representative works**
+
+**New York streets** (around 1950-70s): wide-angle street sequels.
+**Tilted horizons** (around 1960-70s): city slices with a sense of weightlessness.
+**Unpublished negatives** (posthumous): the source of later curation.
+
+**Viewing notes**
+
+When viewing his photographs, first notice the slant of the framing: tilted horizon, figures cut off. Not mistakes, but the street's imbalance translated into form. Then the relations among people: no protagonist, only temporary order and distance. His notes and teaching material should be read together with the history of curation.
+
+**Sources**
+
+Garry Winogrand Foundation archive.
+Collections and catalogues of the Museum of Modern Art and other institutions.
+Studies of street photography and postmodern curation.

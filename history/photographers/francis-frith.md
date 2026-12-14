@@ -135,7 +135,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 A successful English grocer, Frith turned to photography and travelled three times to Egypt and the Middle East in the 1850s. He used a large-format camera to photograph pyramids, temples and cities, then founded a company that printed and distributed views and stereographs at scale. His name became a brand, and the images sold for decades.
 
 The last 1 plates are period reference images, not works by the subject.
@@ -161,3 +160,27 @@ In later years Frith ran the business while employees made photographs. The bran
 {{figure:1840s-priest}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Frith was born in Lambeth, London in 1822; the family business was a grocery. After it succeeded, he travelled to Egypt and the Middle East three times in the 1850s, using a large-format Coltish camera to photograph pyramids, temples, the Nile and cities. Back in London he gave his negatives to a company for bulk printing, founded the Frith company, and published landscape photographs and stereograph catalogues. The name later became a brand lasting decades. He died in Surrey on 14 January 1898.
+
+**Context and influence**
+
+He brought photography from the studio into the tourist market: photographs numbered, bound and albumed, sold to people without the means to travel, so the pyramids became objects a household could own. He is also one of the founders of the visual formula of the East: recurring compositions and subjects fixed a reproducible imagination. His Egypt and Palestine of 1855 is a representative early illustrated travel publication.
+
+**Representative works**
+
+**Egypt and Palestine** (1855): a travel album with photographs and text in parallel.
+**The pyramids** series (1850s): frontal, detail and versions with figures for scale.
+Stereographs and album catalogues (1860-90s): commodity photography for household consumption.
+
+**Viewing notes**
+
+When viewing his photographs, first look for the local guide or soldier in the frame: both a scale and a proof of arrival. Then the exposure traces of the glass-plate era: the contrast between sky and sand, the stiff standing poses caused by long exposures. The limits of the large wet plate are written directly into the composition.
+
+**Sources**
+
+Collection records at the Library of Congress and the UK National Archives.
+Albums and stereograph catalogues published by the Frith company.
+Research literature on nineteenth-century tourist photography.

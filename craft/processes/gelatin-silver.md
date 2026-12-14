@@ -105,4 +105,72 @@ Gelatin silver became the standard of twentieth-century black-and-white photogra
 - Fix
 - Enlarge and print
 
-Silver halide is dispersed in gelatin; exposure creates a latent image that development amplifies into metallic silver. The standard material of twentieth-century black-and-white photography, it carries both fine gradation and high contrast. Once the gelatin emulsion matured in the 1870s it quickly replaced wet collodion; papers evolved from salt prints to multigrade. Today's standard black-and-white photograph was defined in this century's darkroom. Materials: silver paper, developer, stop bath, fixer, washing, drying; papers differ in contrast and tone. Problems: over-temperature development coarsens grain and loses contrast; short fixing yellows prints in years; poor washing lets residue keep corroding. Exercise: print one negative three ways - normal, plus one stop, minus one - comparing gradation and black point.
+Keep the developing temperature steady: too high and the grain coarsens and contrast runs away; short fixing yellows the print within a few years; and washing that is not enough lets residue keep corroding the silver.
+
+**A further layer**
+
+Silver halide is dispersed in gelatin; exposure creates a latent image that development amplifies into metallic silver. The standard material of twentieth-century black-and-white photography, it carries both fine gradation and high contrast. Once the gelatin emulsion matured in the 1870s it quickly replaced wet collodion; papers evolved from salt prints to multigrade. Today's standard black-and-white photograph was defined in this century's darkroom.
+
+**Materials and conditions**
+
+Silver paper, developer, stop bath, fixer, washing, drying; papers differ in contrast and tone.
+
+**FAQ**
+
+- Over-temperature development coarsens grain and loses contrast.
+- Short fixing yellows prints in years.
+- Poor washing lets residue keep corroding.
+
+**Exercise**
+
+Print one negative three ways — normal, plus one stop, minus one — comparing gradation and black point.
+
+**History**
+
+Once gelatin silver matured in the 1870s it quickly replaced wet collodion, and papers evolved from salt prints to multigrade. It defined the "modern black-and-white photograph": wide latitude, enlargeable, mass-printable, and the twentieth-century darkroom standard was fixed here.
+
+**Materials**
+
+Silver paper, developer, stop bath, fixer, washing, drying.
+
+**Examples**
+
+Twentieth-century press photography in black and white; pictorialist silver prints; black-and-white holdings in museums today.
+
+**Common mistakes**
+
+Over-temperature development coarsening grain and losing contrast; short fixing yellowing prints; poor washing letting residue corrode the silver.
+
+**Exercise**
+
+Print one negative three ways — normal, plus one stop, minus one — comparing gradation and black point.
+
+**Sources**
+
+- Manuals of gelatin silver technique.
+- Studies of the evolution of printing-out papers.
+- Museum records of black-and-white prints.
+
+### Working detail
+
+Confirm the state of the previous step before each one: what must be dry, be dry; what must sit flat, sit flat; what must be temperature-controlled, be controlled. The longer the sequence, the more patience it takes.
+
+### What to look for
+
+Read the surface in side light first, then the greys, and last whether the highlights and shadows still breathe; physical evidence is more reliable than a caption.
+
+### Exercise reminder
+
+Break the process into three small samples: one for coating only, one for exposure only, one for development only; then print a complete one and find the weakest link.
+
+### Method reminder
+
+Work small before full size: try coating, exposure and development each at a small size, find the feel, then enlarge. Leave enough drying and checking time between steps.
+
+### Further reminder
+
+Room temperature and chemical activity are often ignored: fix your conditions first, and the success rate steadies; record the reason every time a sheet fails.
+
+### Closing reminder
+
+At the end, step back two paces and look at the whole: settle the relations before touching up an edge. Put this sheet beside the last and the difference is usually one detail.

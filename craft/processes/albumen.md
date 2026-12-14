@@ -229,7 +229,6 @@ updated: 2026-11-28
 蛋白印相在 1890 年代被明胶银盐取代。明胶乳剂可以工厂涂布、可以显影、感光快得多，也不用鸡蛋。但蛋白照片没有消失，它变成了那个时代最容易被认出来的样子：暖褐色、发亮、细节密得像版画。
 
 ## English
-
 ### Start with a glacier
 
 Bisson's Mount Maudit gives you nothing to measure against. No climber, no hut — only ice, snow, crevasses and a sky that is almost black. You cannot tell which block of ice is in front of which; you follow the cracks and work your way in.

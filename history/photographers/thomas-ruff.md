@@ -136,7 +136,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Ruff studied under the Bechers in Düsseldorf and made large frontal portraits in the 1980s, then enlarged star negatives, downloaded web images and manipulated press photographs. He does not work as an original shooter but studies how ready-made images are used and believed.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -162,3 +161,27 @@ In the age of digital processing, the photograph's evidentiary status collapses.
 {{figure:today-01-10-img3}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Ruff was born in Münster, Germany in 1958. In the 1980s he studied under the Bechers at the Düsseldorf Academy, becoming one of the representative figures of the Düsseldorf school. He first made large frontal portraits, later enlarged star negatives, downloaded web images and manipulated press photographs. He does not work as an original shooter but studies how ready-made images are used and believed. He has taught for a long time at places such as the University of Applied Sciences and Arts in Northwestern Germany.
+
+**Context and influence**
+
+His portraits let shooting withdraw. Frontal, expressionless, even light, enlarged beyond a metre. The face carries no clue of work or feeling, so the viewer projects their own imagination. He later used press pictures, satellite images and web porn directly, enlarging, toning and retitling them. The author is no longer a shooter but a selector and reuser of images. In the age of digital processing the photograph's evidentiary status collapses. Ruff neither mourns nor celebrates. He presents a heap of unreliable images and leaves belief to the viewer.
+
+**Representative works**
+
+**Portraits** (1977-80s): large expressionless frontal photographs.
+**Web images** (from the 1990s): downloaded from the internet, enlarged and processed.
+**Press photographs** (from around the 2000s): reprocessing of war and disaster images.
+
+**Viewing notes**
+
+When viewing his portraits, note the size and the even light. Enlargement turns detail into pixels, and looking becomes looking at an image. When viewing his ready-made images, note the act of reuse. Enlarging, toning, naming. Each step is conceptual. That he does not shoot new pictures does not mean he does not create. Creation happens in selection and processing.
+
+**Sources**
+
+Düsseldorf school exhibition literature.
+Ruff's publications and exhibition catalogues.
+Studies of digital photography and post-photography.

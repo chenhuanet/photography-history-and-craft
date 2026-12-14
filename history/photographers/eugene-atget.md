@@ -158,7 +158,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Atget was a sailor and an actor before he took up photography seriously in his forties. He sold images to painters, stage designers and archives, photographing old streets, courtyards, ironwork and shopfronts that were about to disappear. His equipment was heavy and exposures long, so people in the street often vanished, leaving the building alone.
 
 ### The cart and the old city
@@ -188,3 +187,27 @@ After his death Berenice Abbott organized the photographs and brought them to Ne
 {{figure:cle-83224cf6}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Atget was born in Paris on 6 January 1857 and worked as a sailor, actor and shopkeeper before taking up the camera around forty, encouraged by friends. From 1884 he systematically photographed the old quarters of Paris: house numbers, shops, courtyards, ironwork and facades before demolition, registering them by number and selling them to painters, architects and archival institutions. He died on 3 July 1927 in a hospital near Paris, leaving tens of thousands of negatives almost entirely unnoticed.
+
+**Context and influence**
+
+In the 1970s the New York photographer Berenice Abbott found an album of his photographs at a second-hand market, brought them to New York to exhibit, and immediately shook the photography world. The Atget fever that followed spread across Europe and America, and he was posthumously recognized as a shared pioneer of documentary and conceptual photography. One clarification is needed: he photographed not for art but for a living and for data. His numbering, lists and bulk supply were a near-administrative systematic work.
+
+**Representative works**
+
+**Paris streets** series (around 1884-1920s): old-quarter photographs numbered by house number, several albums held by the Metropolitan Museum of Art, New York.
+**Courtyards and ironwork** (around the 1900s): details of back courts, railings and stairs.
+**Paris before demolition** (around the 1910s): quarters on the edge of Haussmann's rebuilding recorded.
+
+**Viewing notes**
+
+His street scenes mostly used the wet plate and long exposures; pedestrians were often removed, leaving only buildings and the shadows of carriages. The quiet is a technical result, not a goal. When looking, count the signboards and watch for water on the paving: people are absent, but the marks of use remain.
+
+**Sources**
+
+Atget collections and catalogues at the Metropolitan Museum of Art, New York.
+Berenice Abbott's 1970s curation and exhibition literature at the Museum of Modern Art.
+Biographical and research books on Atget.

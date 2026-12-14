@@ -140,7 +140,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Evans photographed Southern sharecroppers for the New Deal's Farm Security Administration, as well as factories, churches and streets. Against sentimentality he insisted on frontal, clear, almost cool recording; American Photographs appeared in 1938 and became a benchmark of documentary.
 
 The last 5 plates are period reference images, not works by the subject.
@@ -166,3 +165,27 @@ He refused to speak for the poor or explain them. The restraint was criticized a
 {{figure:auto-7792a971}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+**Biography**
+
+Evans was born in St Louis, Missouri on 30 November 1903. He studied photography in Philadelphia and New York, photographed industry for Fortune magazine in the 1930s, and from 1935 was commissioned by the Farm Security Administration of the Agricultural Adjustment Administration, working with the Southern Depression to photograph sharecroppers, factories, churches and street scenes. Against sentimentality he insisted on frontal, clear, almost cool recording. American Photographs appeared in 1938 and became a benchmark of documentary. He died in New York on 10 October 1975.
+
+**Context and influence**
+
+His frontality is a method. He had sitters face the camera without smiling or working, against a board wall or door frame. This passport-like framing strips away story and leaves class and region in clothes and faces. He liked to photograph signs, advertisements, gravestones and newspapers, letting ready-made words enter the frame. America becomes with him a language in circulation. He was unwilling to speak for the poor or explain them. This restraint was criticized as coldness, but it avoided another violence. Turning someone's suffering into the photographer's moral decoration.
+
+**Representative works**
+
+**American Photographs** (published 1938): series of the South and industry.
+**Sharecroppers and workers** (1935-36): Farm Security Administration files.
+**Time and change** (later publications): a chronological image history.
+
+**Viewing notes**
+
+When viewing his photographs, first note the equality brought by frontality. Sitters do not smile and do not work, looking directly at the viewer. Then look for words. Signboards, gravestones, advertisements. The pictures are therefore not only to be seen but to be read. His coolness is not heartlessness. It returns the power of explanation to the viewer.
+
+**Sources**
+
+Collection records of the Museum of Modern Art.
+Publication literature of American Photographs.
+Studies of Farm Security Administration archives.

@@ -37,7 +37,6 @@ Louvre, Façade rue de Rivoli, Paris；Édouard Baldus (French, 1813–1889)；1
 先看路面：谁在移动——行人、马车与士兵的秩序提示空间的组织；再看招牌与门：入口的公共性提示它的开放性；最后看边缘：谁被裁掉——宫殿内部的功能空间提示取景的选择。立面变成国家正面的过程是建筑政治化：正面的设计、拍摄的角度与展出的语境共同作用——观看立面，就是观看国家如何被设计成可见的形象。观看时把立面当作国家的脸面来读：对称、尺度与装饰都是形象设计的组成部分。补充：观看时把立面当作国家的脸面来读——对称、尺度与装饰都是形象设计的组成部分；观看立面，就是观看国家如何被设计成可见的形象。再补充：鲍尔杜斯拍摄卢浮宫里沃利街立面——观看时把宫殿作为王宫与博物馆的双重身份通过立面的对称、尺度与装饰被可视化当作建筑政治化的证据：立面成为国家的「正面」。收束：立面变成国家正面的过程是建筑政治化：正面的设计、拍摄的角度与展出的语境共同作用——观看立面，就是观看国家如何被设计成可见的形象。
 
 ## English
-
 **Question**
 
 How does a palace façade become the front of the state?
@@ -58,5 +57,11 @@ The record fields — date, region, creator, source and licence — decide how t
 
 **Why it matters**
 
-Read the ground first: who moves — pedestrians, carriages and soldiers; then the signs and doors: the publicness of the entrance; finally the edge: who is cropped out — the functional spaces inside. The design of the front is the design of the state.
+Read the ground first: who moves — pedestrians, carriages and soldiers; then the signs and doors: the publicness of the entrance; finally the edge: who is cropped out — the functional spaces inside. The design of the front is the design of the state.**Context**
 
+Edouard Baldus (1813-1889) was an important French architectural photographer of the nineteenth century. Baldus photographed the rue de Rivoli facade of the Louvre in 1855: the palace's dual identity as royal residence and museum was visualized through the symmetry, scale and ornament of the facade. The record fields show that it has entered a museum collection: the facade becomes the front of the state - the face of the building, turned toward the street and the public, carrying the function of image display.
+
+
+**Why it matters**
+
+Read the facade as the face of the state: symmetry, scale and ornament are all parts of image design - to view the facade is to view how the state is designed into a visible image. Baldus photographed the Louvre's rue de Rivoli facade; read the palace's dual identity as royal residence and museum visualized through the symmetry, scale and ornament of the facade as evidence of the politicization of architecture: the facade becomes the front of the state. The design of the front is the design of the state.
