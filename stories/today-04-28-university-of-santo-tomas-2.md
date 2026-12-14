@@ -3,8 +3,7 @@ id: today-04-28-university-of-santo-tomas-2
 collection: photos
 type: 事件
 title: 1611年4月28日：聖多默大學 (菲律賓)
-subtitle: 圣多默大学（英文：University of Santo Tomas, UST），全称宗座与皇家圣多默大学（英文：Pontifical and
-  Royal Un…
+subtitle: 圣多默大学（英文：University of Santo Tomas, UST），全称宗座与皇家圣多默大学（英文：Pontifical and Royal Un…
 status: published
 date: '1611-04-28'
 date_label: '1611-04-28'
@@ -18,25 +17,21 @@ sources:
   url: https://commons.wikimedia.org/wiki/File:FvfUST9617_43.JPG
 chapters:
 - title: 缘起
-  text: 大学建有享誉世界的“圣多默大学合唱团”，曾在英国威尔士兰戈伦国际音乐节（Llangollen International Musical Eisteddfod）中两度获得“世界圣咏团”之殊名。
-    2011年9月21日—23日，设于法国巴黎的联合国教科文组织总部举办的文化展览，以“圣多默大学：推动理解、和平与文化的四个世纪”为主题，展出了圣多默大学的创办及历史、重大历史事件、大学遗留的文化遗产，以及大学作出的贡献等。2012年6月11日，马来西亚前首相马哈蒂尔·穆罕默德被该校授予名誉教授称号。同年11月26日，波兰前总统莱赫·瓦文萨也被授予名誉教授称号。
-    University of Santo Tomas （页面存档备份，存于互联网档案馆） - official website
+  text: 大学建有享誉世界的“圣多默大学合唱团”，曾在英国威尔士兰戈伦国际音乐节（Llangollen International Musical Eisteddfod）中两度获得“世界圣咏团”之殊名。 2011年9月21日—23日，设于法国巴黎的联合国教科文组织总部举办的文化展览，以“圣多默大学：推动理解、和平与文化的四个世纪”为主题，展出了圣多默大学的创办及历史、重大历史事件、大学遗留的文化遗产，以及大学作出的贡献等。2012年6月11日，马来西亚前首相马哈蒂尔·穆罕默德被该校授予名誉教授称号。同年11月26日，波兰前总统莱赫·瓦文萨也被授予名誉教授称号。 University of Santo Tomas （页面存档备份，存于互联网档案馆） - official website圣多默大学位于菲律宾马尼拉，是亚洲最古老的大学之一，四个多世纪以来一直是菲律宾高等教育的重要中心。
   items:
   - id: today-04-28-img1
     caption: 聖多默大學 (菲律賓) · 影像 1
   - id: today-04-28-img2
     caption: 聖多默大學 (菲律賓) · 影像 2
 - title: 现场
-  text: UST Miguel de Benavides Library （页面存档备份，存于互联网档案馆） - Central Library website
-    UST Hospital （页面存档备份，存于互联网档案馆） - UST Hospital
+  text: UST Miguel de Benavides Library （页面存档备份，存于互联网档案馆） - Central Library website UST Hospital （页面存档备份，存于互联网档案馆） - UST Hospital从中学到大学，这所教会学校在数百年的办学中培养了大量神职人员、医生、律师与政治家。
   items:
   - id: today-04-28-img3
     caption: 聖多默大學 (菲律賓) · 影像 3
   - id: today-04-28-img4
     caption: 聖多默大學 (菲律賓) · 影像 4
 - title: 余波
-  text: UST Museum - Museum of Arts and Sciences Santisimo Rosario Parish - Santisimo
-    Rosario Parish
+  text: UST Museum - Museum of Arts and Sciences Santisimo Rosario Parish - Santisimo Rosario Parish
   items:
   - id: today-04-28-img5
     caption: 聖多默大學 (菲律賓) · 影像 5

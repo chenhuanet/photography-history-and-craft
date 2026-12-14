@@ -44,14 +44,15 @@ title_en: Cyanotype
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Iron salts produce a Prussian-blue image after washing. Cheap and easy to reproduce, it was used for botanical specimens, plans and amateur photography.
 
-**步骤**
+**Steps**
 
 - Coat iron salts
 - Dry in dark
 - Expose to sun
 - Wash to develop
+
+The blue is not a dye but the colour of an iron compound; fuller exposure deepens the blue, and shadows stay transparent. Herschel promoted it around 1842; it long served engineering blueprints and specimen copying - the word blueprint survives - and today returns mainly as hand craft and photograms. Materials: ammonium ferric citrate, potassium ferricyanide, coated paper or cloth, ultraviolet lamp or sun, a washing tray; wear gloves and avoid skin contact with the solution. Problems: uneven coating leaves brush marks and bands; underexposure washes out pale; incomplete washing lets unreacted iron salts keep darkening. Exercise: photogram leaves, gauze and transparencies, printing five, ten and fifteen minutes, comparing blue depth.

@@ -44,14 +44,15 @@ title_en: Gelatin Silver
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Gelatin silver became the standard of twentieth-century black-and-white photography: wide latitude, enlargeable, mass-printable. It defined how a 'modern black-and-white photograph' looks.
 
-**步骤**
+**Steps**
 
 - Expose negative
 - Develop
 - Fix
 - Enlarge and print
+
+Silver halide is dispersed in gelatin; exposure creates a latent image that development amplifies into metallic silver. The standard material of twentieth-century black-and-white photography, it carries both fine gradation and high contrast. Once the gelatin emulsion matured in the 1870s it quickly replaced wet collodion; papers evolved from salt prints to multigrade. Today's standard black-and-white photograph was defined in this century's darkroom. Materials: silver paper, developer, stop bath, fixer, washing, drying; papers differ in contrast and tone. Problems: over-temperature development coarsens grain and loses contrast; short fixing yellows prints in years; poor washing lets residue keep corroding. Exercise: print one negative three ways - normal, plus one stop, minus one - comparing gradation and black point.

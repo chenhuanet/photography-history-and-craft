@@ -43,14 +43,15 @@ title_en: Satellite Sensing
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Satellite multispectral sensors turn surface reflectance into band data, later composited into images. They serve weather, agriculture, military and mapping and produce global-scale seeing.
 
-**步骤**
+**Steps**
 
 - Orbital scan
 - Record bands
 - Ground reception
 - Composite image
+
+Satellite remote sensing does not take one photograph; it records several bands at once. Visible, near-infrared and thermal infrared each correspond to different surfaces; colour composites merely translate invisible information into colours the eye can read. The first Landsat of 1972 opened a continuous archive of Earth observation, and fifty years of images under one standard let us measure change with one ruler for the first time. Materials: multispectral sensors, orbital parameters, ground control points, atmospheric correction models, remote sensing software. Problems: unregistered bands leave coloured edges; skipping atmospheric correction lets colour drift with the season; confusing resolution with accuracy ignores positioning error. Exercise: find a true-colour and a false-colour satellite image, and point out where vegetation, water and built-up areas map to.

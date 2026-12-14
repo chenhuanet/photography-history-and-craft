@@ -15,7 +15,6 @@ title_en: Stop Bath
 ---
 
 ## English
-
 **Definition**
 
-Acid that halts development.
+Acid that halts development: a dilute acid - commonly five percent acetic acid or a proprietary stop powder - that ends development in ten to thirty seconds before fixing. It prevents two things: carried-over developer meeting the acid fixer (neutralisation fizzes and spots the print) and overdevelopment, since density drops slightly once development is cut, making exposure judgment steadier. Paper-base prints can be washed out in two changes of water instead; cloth-base must stop. The stop bath spread with Kodak formulas in the 1930s, and the 1950s brought indicating baths that change colour when spent. The digital darkroom sometimes replaces the stop with a water rinse, but the logic is unchanged: development must be cut cleanly before the fixer ever touches the print.

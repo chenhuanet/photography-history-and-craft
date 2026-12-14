@@ -89,5 +89,4 @@ updated: '2026-12-10'
 {{figure:craft-wide-angle-03}}
 
 ## English
-
-A short lens with a big, exaggerated view.
+A short lens with a big, exaggerated view: anything shorter than the roughly 50 mm standard of 135 format - wide angle below 35 mm, ultra-wide below 24 mm. Three properties: a large field of view takes in more scene, near things balloon while background recedes, and depth of field grows deep at small apertures. Architecture, interiors, landscape and street work rely on it. Understand that a wide lens does not create space, it exaggerates it - only with a near, content-rich foreground does the picture have a story. Manage three things: work the foreground, for with no content there the frame is empty; watch the edges, where stretching widens faces, so keep them off the rim; and use the deep field - f/8 to f/11 holds foreground to horizon sharp, the standard landscape play. Below 20 mm with an upward tilt verticals converge and horizons bend; architectural work corrects with a shift lens, street work can use the skew. Errors: treating it as shooting more - it demands closeness; ignoring distortion; group photos, where the edges stretch, stay safer on a standard lens.

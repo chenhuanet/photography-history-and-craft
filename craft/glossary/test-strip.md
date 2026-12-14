@@ -17,7 +17,6 @@ title_en: Test Strip
 ---
 
 ## English
-
 **Definition**
 
-A strip exposed in sections to find the right time.
+A strip exposed in sections to find the right time: before printing, a narrow paper strip is moved across part of the image in steps - say five seconds per section - developed, and the right density read, then scaled to the full exposure. Place it over midtones; with the mids right, highlights and shadows keep room. Pitfalls: testing at a different enlargement (vignetting changes with magnification), writing down nothing (time, aperture, paper grade), and testing on maximum-contrast paper while printing on a lower grade, which invalidates the density judgment. Digital printing keeps the logic - a small, low-resolution test print first - and graded strips, three exposure steps read together with an added base exposure, read time and contrast in one pass. Old timers write the seconds on the back of the strip; a stack becomes this enlarger's notebook, truer than any manual.

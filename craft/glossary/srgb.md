@@ -74,5 +74,4 @@ sRGB 是 1996 年由惠普和微软共同制定的标准色彩空间，目标是
 {{figure:craft-srgb-02}}
 
 ## English
-
-The default colour space of the web.
+The default colour space of the web: a standard defined in 1996 by Hewlett-Packard and Microsoft so that displays, printers and browsers read one colour from another, covering about 72 percent of the NTSC gamut - narrower than AdobeRGB, universal in exchange. Windows, browsers and most cameras assume it, which makes sRGB the delivery standard. Shoot JPEG in it; RAW carries white balance and colour space only as metadata, decided at export. Print work keeps AdobeRGB or ProPhoto RGB for more cyan and green until export. A file without an embedded profile gets read as sRGB by default, so an unconverted AdobeRGB image turns flat - a broken colour chain, not a bug; check the colour profile field in file properties. Calibration: shoot a ColorChecker in the same light and build a correction profile from the patches.

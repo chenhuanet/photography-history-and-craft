@@ -77,5 +77,4 @@ updated: '2026-12-10'
 {{figure:craft-vernacular-02}}
 
 ## English
-
-Photos made for record, not for art.
+Photos made for record, not for art: family snapshots, ID portraits, postcards, tourist shots, surveillance stills. Their value lies in information rather than composition - clothing, poses, rooms, streets, what hangs in the car - first-hand evidence of daily life decades later. Walker Evans collected roadside snapshots and postcards from the 1930s, one of the first to see vernacular work as art, and 1990s American Snapshot shows secured the category's museum place. Three marks: subjects look straight at the lens - look here, not at life - composition is centred and casual because the photographer does not know or care about composition, and the background is home, car, street, private space made public. The grammar is record before expression. Errors: calling it unskilled - the technique is often poor but the information density is extreme; treating it as free material, since shooter and owner are often different people and rights chains are complex before commercial use; and overreading - one photograph speaks only of the moment it caught.

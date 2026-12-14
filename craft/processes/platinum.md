@@ -46,14 +46,15 @@ title_en: Platinum Print
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Platinum printing has a soft tone and long tonal range and is considered one of the most stable hand processes. Pictorial photographers especially favoured it.
 
-**步骤**
+**Steps**
 
 - Coat platinum salts
 - Contact print
 - Develop
 - Wash repeatedly
+
+Platinum salts stay inside the paper fibres; the image is matte, its blacks made of metal particle density rather than thick ink. The tonal scale is long and highlights resist blocking up, suiting the subtleties of clouds, skin and stone. Promoted by the Willoughby brothers in 1873, its shadows are metallic platinum that hardly reacts with time - the photograph that does not fade. At the end of the nineteenth century it was nearly the title of art photography, and today it remains one of the most esteemed hand processes. Materials: platinum or palladium salts, iron oxalate, coated paper, ultraviolet source, developer, EDTA clearing bath. Problems: iron or copper contamination on paper or hands leaves dirty spots; uneven coating bands the sky; overexposure flattens highlights to grey. Exercise: print a step wedge in five greys and find paper white, light, middle, dark grey and maximum black.

@@ -44,14 +44,15 @@ title_en: Polaroid
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Polaroid packs developing chemistry into the film, producing a unique positive minutes after exposure. It made instant viewing possible and created an image that cannot be reproduced.
 
-**步骤**
+**Steps**
 
 - Load film
 - Expose
 - Rupture chemical pod
 - Develop
+
+Negative, positive, developer and light-sealing layer are packed into one card; after the shutter, rollers rupture the pod and diffusion transfer completes within minutes. Colour and contrast are decided by chemistry, so the print cannot be fully reproduced. The origin is a famous anecdote: in 1944 Landis Polaroid's daughter asked why she could not see the picture at once, and the project began; the camera came in 1948, and instant imaging became part of photographic culture. Materials: Polaroid cameras and matching film, a light shield, a temperature-stable environment; expired film dries or discolours. Problems: light during development whitens or shifts colour; low temperature under-develops and casts blue; leaving the print unshielded lets ambient light keep acting. Exercise: three frames of one scene - shielded at once, exposed ten seconds, one minute - comparing colour and contrast.

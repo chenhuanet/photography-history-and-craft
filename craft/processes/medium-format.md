@@ -43,14 +43,15 @@ title_en: Medium Format
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Medium-format negatives are larger than 35mm, with more detail and tone, used for portrait, architecture, advertising and art. It trades a bigger camera for slower looking.
 
-**步骤**
+**Steps**
 
 - Load roll
 - Focus
 - Expose
 - Process or scan
+
+The negative or sensor is larger than 35mm: more detail enlarged, shallower depth of field. It suits portraits, still life and work needing fine prints, at the cost of a heavier body and slower handling. The Rollei twin-lens of 1929 tied the 6x6 square to portraiture and advertising; Hasselblad, Mamiya and recent digital backs continue the same logic - a larger negative for slower looking - and it remains the byword for slow photography. Materials: a medium-format camera, 120 or 220 roll film or a digital back, a steady tripod, a meter. Problems: slow handheld shutter blurs detail; wide open on groups drops the back row; over-scanning or over-sharpening makes skin fake. Exercise: one half-length portrait at 80mm at f/2.8 and f/8, comparing sharpness from ear to nose tip.

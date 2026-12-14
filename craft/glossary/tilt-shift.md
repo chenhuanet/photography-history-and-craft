@@ -95,5 +95,4 @@ updated: '2026-12-10'
 {{figure:craft-tilt-shift-04}}
 
 ## English
-
-Movements that keep verticals and steer the focal plane.
+Movements that keep verticals and steer the focal plane. Shift moves the lens parallel to the film: keep the camera level and do not tilt the head, shift upward, and verticals stop converging - the way architectural elevations stay plumb. Tilt angles the lens plane relative to the film; by the Scheimpflug principle the plane of focus tips with it, so a tabletop can be sharp from near to far - depth of field that stopping down cannot buy, often f/8 is enough. Rotating mounts such as the Hartblei Super-Rotator turn both axes ninety degrees; most modern TS-E lenses travel about 10 to 12 mm of shift, enough for normal correction, not for stitching tall verticals. Shift uses the edge of the image circle, so stop down a notch; forced travel runs into black corners. Tilted portraits with noses sharp and ears blurred read as odd - the strangeness is the grammar.

@@ -86,5 +86,4 @@ updated: '2026-12-10'
 {{figure:craft-vignetting-03}}
 
 ## English
-
-Corners darker than the centre.
+Corners darker than the centre, in three kinds. Optical vignetting: lens edges pass less light, common wide open, nearly gone two stops down - an aberration, not a fault. Mechanical vignetting: a reversed hood, stacked thick filters or a misplaced shade physically blocks the corners. Deliberate vignetting is an aesthetic choice - soft falloff pushing the eye to the centre, standard in nineteenth-century portraiture, where the edges of 1860s to 1890s carte-de-visite and studio portraits are all soft. Tell them apart: if the darkening changes with aperture it is optical; if it is asymmetric it is mechanical. Treatment: stop down or lift corners gently in post for optical; thin filters and a correctly fitted hood for mechanical. Whether to remove it depends on whether you want centre focus - ID photos yes, portraits you may keep. Errors: blaming assembly on style, where hard black corners are an accident, not taste; heavy-handed post; and small sensors with large image circles, where vignetting is stronger - physics, not damage. Phone portrait mode simulates edge blur by the same impulse: pushing the centre to the viewer.

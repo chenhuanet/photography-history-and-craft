@@ -74,5 +74,4 @@ X 射线摄影是 1895 年伦琴发现 X 射线后立刻出现的用途：第一
 {{figure:craft-x-ray-photography-02}}
 
 ## English
-
-Imaging by penetration, not reflection.
+Imaging by penetration, not reflection. Röntgen discovered X-rays in 1895, and the first medical radiograph - his wife Anna Bertha's hand, December 22, 1895 - shows her ring and bones clearly. Dense things such as bone block the rays and read white; soft tissue passes them and reads grey-black. The logic differs from ordinary photography entirely: this is not photographing the surface but the inside. Early work, 1895 to 1910, ran induction coils for exposures of tens of minutes, patients locked into boxes or strapped to boards - one move and a ghost - with no shielding, and many early operators damaged the bones of their own hands. Today exposures last milliseconds, digital detectors replace film, dose is strictly limited, and lead aprons are standard. Errors: believing X-rays see through everything - they read density contrast and resolve soft tissue poorly, which is MRI's tool; ignoring that a hand film once took tens of minutes; and treating radiographs as photographs - they are diagnostic data, grey scale a function of dose and density, not taste. In 1896 a London surgeon's X-ray of a gunshot hand was the public clinical demonstration; Röntgen took the first Nobel Prize in Physics in 1901.

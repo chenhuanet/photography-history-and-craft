@@ -76,5 +76,4 @@ updated: '2026-12-10'
 {{figure:craft-zoom-lens-02}}
 
 ## English
-
-A lens with variable focal length.
+A lens with variable focal length: turn the zoom ring and the angle of view changes, one lens standing in for many. Its value is efficiency - at meetings, sport and travel the time cost of changing lenses outweighs any loss of quality. Three prices: primes are sharper for the same money; maximum aperture often varies with focal length, the f/3.5-5.6 variable kind, which loses in low light; and the complex construction makes zooms heavy with weak close-up ability. Judge a zoom by three parameters: constant aperture - the f/2.8 trinity is professional standard, kit zooms the consumer one; focal range - 24-70 and 70-200 are the common pair; and minimum focusing distance, which decides how far it can double as macro. Stabilisation matters most at the long end, buying two stops on a 70-200. Errors: believing zoom replaces walking closer - the long end only enlarges; trusting a big zoom indoors, where f/3.5-5.6 forces high ISO against a fixed f/1.8; and ignoring zoom creep, where older lenses slide out under vertical hold - test before buying second-hand. Phone multi-camera relay zooms split the idea into primes plus algorithm.

@@ -84,5 +84,4 @@ updated: '2026-12-10'
 {{figure:craft-three-point-lighting-03}}
 
 ## English
-
-Key, fill and rim light: the basic portrait rig.
+Key, fill and rim light: the basic portrait rig. Three lamps do the work of many: the key sets the tone and the direction of shadows, the fill sits camera-side to open them up at roughly a half to a quarter of the key's power - too weak leaves shadows dead black, too strong flattens the frame - and the rim from behind and above separates the subject from the background - it may run stronger than the key because it draws lines, not areas. The key at 30 to 45 degrees and slightly above eye level gives the classic Rembrandt triangle or Paramount pattern. It grew out of 1930s Hollywood set portraiture and is now the default start for portrait and video. Errors: fill brighter than key inverts the ratio and kills modelling; three frontal lamps stick the subject to the background; the background needs its own lamp or reflector. Style hides in the decisions - distance, ratio, background light.

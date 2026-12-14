@@ -69,5 +69,4 @@ updated: '2026-12-10'
 {{figure:craft-washing-01}}
 
 ## English
-
-Rinsing out the fixer before drying.
+Rinsing out the fixer before drying: after fixing, running water clears residual thiosulfate - the fixer - from the paper. Left behind, it slowly attacks the silver image, and the yellow stains and spots on old photographs are often the result of insufficient washing. Traditional practice: thirty minutes under running water, the print hung or laid flat; with no running water, the three-basin method - three dishes, five changes each, about twenty minutes in all - with an HDR hypo-detecting solution dropped on a corner turning blue to confirm the residue. Warm water is faster, but never above 24 degrees Celsius or the emulsion softens. Errors: drying before washing concentrates residual sulfur and yellows faster; mistaking enough fixing for enough washing - fixing only dissolves unused silver halide, thiosulfate stays in the paper base; and improvising in the field - a 1951 Korean War photo shows soldiers washing prints in river water, poor conditions, unchanged logic. Standards tightened through the century to ISO archival limits. Digital inherits the logic at the file layer: backups, checksums, clean formats - digital washing.

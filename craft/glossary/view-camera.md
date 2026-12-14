@@ -86,5 +86,4 @@ updated: '2026-12-10'
 {{figure:craft-view-camera-03}}
 
 ## English
-
-A slow large-format camera with movements.
+A slow large-format camera with movements: a stand camera for 4x5 inch and larger sheet film, front standard and back separate, joined by bellows, focused and composed on ground glass. Its point is not image-quality mystique but two things: shift and tilt movements that govern perspective and depth of field, and the fine tones of a large negative. Work runs slowly - load, focus, meter, expose, develop, every step a decision. Focus on the ground glass first to the sharpest plane, then use tilt to set the slope of depth; keep rise and fall to hold verticals parallel; swing controls the horizontal line. Meter incident or off a grey card; shutter times run in seconds and B is common. Loading happens in a changing bag - a week of ten sheets before the hands stop shaking. Errors: treating it as a costlier 135, for the syntax is that the subject waits for you; ignoring bellows leaks, which ruin a whole box - test a black sheet first; overusing movements, which are tools, not style.

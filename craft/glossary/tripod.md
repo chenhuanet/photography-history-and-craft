@@ -73,5 +73,4 @@ updated: '2026-12-10'
 {{figure:craft-tripod-01}}
 
 ## English
-
-Three legs that free the exposure from any limit.
+Three legs that free the exposure from any limit. A tripod's value is not steadiness but time: it releases shutter speeds from the handheld floor of about one over focal length to any length at all, which is what night scenes, star trails, macro, slow water and stacking depend on. Choose by few leg sections with thick diameters, a head precise enough to compose with, and a weight you will actually carry - there is no silver bullet, the best tripod is the one you take out. Checklist once mounted: legs fully spread, no centre column, weight on the hook in wind or long exposures, a remote or self-timer, stabilisation off since mounting can introduce micro-vibration; keep the heavy lens level rather than nose-down. Errors: half-open legs take the worst load and nod in wind; the raised column lifts the centre of gravity and drops stability; smooth, sandy or uneven ground needs spikes, pads or ties. The design is as old as photography: Daguerre's exposures ran minutes. Carbon fibre, reverse folding and monopods are variants; the logic has not changed in 180 years.

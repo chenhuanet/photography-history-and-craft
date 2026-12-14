@@ -60,5 +60,4 @@ updated: '2026-12-10'
 {{figure:tonality-diagram}}
 
 ## English
-
-The distribution of tone from white to black.
+The distribution of tone from white to black, and the character it gives a photograph. A picture can be low in contrast - small steps, many greys, a quiet mood - or high, black black and white white with impact. Black-and-white photography treats tone as its main language; with colour gone, what remains is the organisation of light and dark planes. Ansel Adams's Zone System made it calculable: eleven zones from Zone 0 pure black to Zone X pure white, metering decides where the important parts fall, development decides the push or pull. Squint to see the tonal structure - large midtones with one small anchor of brightest or darkest read well; grey upon grey without an anchor does not. Errors: studying details and ignoring the large arrangement; equating good tonality with high contrast, when moderate contrast works too; and pushing curves in post without having thought about tone while exposing, which drags out noise and banding together.

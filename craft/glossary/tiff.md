@@ -60,5 +60,4 @@ TIFF（Tagged Image File Format）是标签式位图格式：图像数据按"标
 {{figure:tiff-diagram}}
 
 ## English
-
-A lossless format for print and archive.
+A lossless format for print and archive: Tagged Image File Format stores resolution, bit depth, colour profile and even a thumbnail as tagged records. Developed in 1986 by Aldus and Microsoft for desktop publishing, it is lossless - or LZW-compressed losslessly - so print, archives and medical imaging accept it. Use it as the working file after a RAW export, for print delivery (usually TIFF or an equivalent with an ICC profile), and for long-term storage: the 6.0 specification is public, royalty-free and readable for decades. Work in 16 bit, deliver in 8. Never treat TIFF as a transfer format - a 45-megapixel file runs to roughly 130 MB at 8 bit, 260 at 16; that cost is also its reason for being: every pixel is still there. Lossless is not safe: keep checksums and copies. For cross-software flows pick baseline TIFF, since vendor tags can trip older readers.

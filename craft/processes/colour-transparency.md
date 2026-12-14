@@ -44,14 +44,15 @@ title_en: Colour Transparency
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Colour transparency yields a positive directly, with saturated colour and high contrast. Magazines, advertising and travel photography used it to turn the world into printable colour pages.
 
-**步骤**
+**Steps**
 
 - Expose colour film
 - Reverse process
 - Select frames
 - Plate for print
+
+There is no negative layer for correction; latitude is narrow and exposure must be right, but saturation is high and grain fine - once the standard of magazines and advertising. The processing is the most winding: first a normal development gives a negative image, then overall greying, a second exposure, a second development, the positive layered over the residual - many steps, little tolerance, which is why it is hard to learn. Materials: transparency film, a meter, colour-temperature correction filters, professional processing; stocks balance daylight and tungsten differently. Problems: exposing with negative latitude blows highlights clear; mixed colour temperatures cast the frame yellow or blue; late processing lets the latent image fade. Exercise: bracket three frames - normal, plus one, minus one - and see which end loses detail first.

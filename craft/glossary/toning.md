@@ -75,5 +75,4 @@ updated: '2026-12-10'
 {{figure:craft-toning-02}}
 
 ## English
-
-Changing the hue of a silver image by chemistry.
+Changing the hue of a silver image by chemistry: a fixed print goes into a bath that converts the metallic silver into a more stable compound while shifting its colour. Sepia is the commonest, gold or sulfur formulas turning the image warm brown-black - antique in look and slower to degrade; blue tones run on potassium ferricyanide and sodium carbonate toward Prussian blue; selenium gives purple-black and raises archival stability, which is why museum prints often carry it. Toning therefore means both taste and protection. Gold is the most controllable - weak, slow, stoppable anywhere from brown to purple-black. Bleach-and-redevelop, as in bromoil, is the extreme form: the image is bleached away and rebuilt with printing ink, a print used as a plate. Errors: toning without washing, where residual silver reacts into stains; overtoning until density collapses, worst on fibre-base; and mixing formulas or tools - gold and ferricyanide meet as a precipitate. Sepia dominated 1850 to 1900 because brown read more painterly; filters cannot copy the layered depth.

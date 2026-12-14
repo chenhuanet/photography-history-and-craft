@@ -109,5 +109,4 @@ Woodburytype 的寿命很短（1864–1900 前后），但影响深远：它证�
 {{figure:craft-woodburytype-04}}
 
 ## English
-
-A gelatine relief pressed into lead and flooded with ink.
+A gelatine relief pressed into lead and flooded with ink: the Woodburytype, invented in 1864, prints photographs without a screen. Dichromate-sensitized gelatine hardens in proportion to exposure, forming a relief; the plate is washed to relief, electroplated into a lead shell mould, and warm pigmented gelatine is poured into the hollows, scraped level and pressed onto paper. Image density comes from gelatine thickness, so the tone is continuous and fine with no dot, and the ink is pigment rather than silver - it does not fade. From the 1870s to 1890s it carried book illustration and portrait reproduction, the most refined printing of its day. Every step costs labour: the gelatine plate is fragile, the lead shell heavy, each print inked and pressed alone - expensive, hence high-value work only. Errors: confusing it with photogravure, which is screened; assuming it was cheap; and ignoring keeping - gelatine fears damp and heat, sticking together, and old books show warped plates. It proved photographs could reproduce without a screen, paving the way for photomechanical printing.

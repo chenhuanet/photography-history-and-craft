@@ -80,5 +80,4 @@ updated: '2026-12-10'
 {{figure:craft-straight-photography-02}}
 
 ## English
-
-The camera records directly; no manipulation.
+The camera records directly; no manipulation. A creed set in the early twentieth century by Paul Strand, Edward Weston, Ansel Adams and Imogen Cunningham: sharp focus, a full tonal range from no.0 black to no.0 white, the border as composition - no compositing, no pictorial soft focus, against the Pictorialists' hand-worked softness, with Stieglitz's Little Galleries of the Photo-Secession, in New York from 1906, as the arena of debate. Judge it by three things: sharpness across the frame from large format and small apertures, detail kept in highlights and shadows, and an uncut border with every corner element serving the whole. "Direct" never means casual: metering, exposure and development are creative decisions - Adams's Zone System made directness calculable. Group f/64 formed in 1932; Weston, Adams and Cunningham were members. Sharpness is not the whole - Strand's 1921 Wall Crack draws power from geometry and texture.

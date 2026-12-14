@@ -73,5 +73,4 @@ updated: '2026-12-10'
 {{figure:craft-strobe-02}}
 
 ## English
-
-High-output flash units for the studio.
+High-output flash units for the studio: mains-powered heads that keep their capacitors charged, delivering tens of times more output than battery speedlights, typically 200 to 1200 joules. Two powers a speedlight lacks: a modelling lamp that shows you the light and its shadows in a dark room before you fire, and a colour temperature that stays stable as batteries drift. Work order: test with modelling off to fix exposure and ratio, then fine-tune positions with it on. Flash duration runs from about 1/1000 to 1/50 second, lengthening with output - short bursts freeze droplets, longer ones lend silk. High-speed sync costs reach outdoors. Errors: judging ratio by the modelling lamp, which is a fraction of flash power; firing flash in long bursts until recycle and heat sag; trusting optical cells under strong light when radio triggers are the studio norm. From nineteenth-century flash pans to Balcar's first commercial strobe in 1968, only flash freezes motion.

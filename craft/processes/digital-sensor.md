@@ -43,14 +43,15 @@ CCD/CMOS 把光转成电信号和文件。拍摄后可以立即查看、删除�
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 CCD/CMOS turns light into signal and file. After shooting one can instantly view, delete, upload and re-edit; the 'negative' becomes data.
 
-**步骤**
+**Steps**
 
 - Expose sensor
 - Convert to digital
 - Write file
 - Post-process
+
+The sensor turns photons into electrons, which an analog-to-digital conversion makes into pixels. ISO is no longer film speed but signal amplification: more amplification, more visible noise, narrower dynamic range. The negative becomes a file, and archiving and sharing cost almost nothing. CCD and CMOS are two circuits for one idea: CCD shifts charge row by row to one readout for uniformity; CMOS amplifies at each pixel, saving power and speed - phones and mirrorless made it dominant. Materials and conditions: camera, lens, memory card, controllable light; understand pixel size, full-well capacity and noise reduction. Problems: judging ISO without exposure lifts shadows forcibly; blown highlights cannot be recovered; heavy noise reduction erases skin and texture. Exercise: shoot ISO 100, 800, 3200 in the same light, noise reduction off, comparing shadow noise and detail.

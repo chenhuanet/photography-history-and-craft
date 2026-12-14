@@ -43,14 +43,15 @@ title_en: Calotype / Salt Print
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 A paper negative is developed, then printed as a positive on salt paper. One negative can print many times, giving photography an edition.
 
-**步骤**
+**Steps**
 
 - Expose silver iodide paper
 - Develop the negative
 - Print on salt paper
 - Fix and wash
+
+Paper fibres soften the image; edges stay looser than a glass negative. Reproducible positives were the step that moved photography from unique object to circulable image - cheaper than daguerreotype, slightly softer, lower contrast. Talbot patented the paper negative in 1841, fixing the negative-to-positive logic. Materials: quality writing paper, silver nitrate, potassium iodide, gallic acid, fixer, wax for translucency. Problems: coarse paper fibre eats detail; underexposure leaves a thin negative; uneven waxing mottles the print. Exercise: print one salt positive from a paper negative and compare how the paper grain appears in negative and in print.

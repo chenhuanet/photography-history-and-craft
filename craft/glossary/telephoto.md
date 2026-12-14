@@ -83,5 +83,4 @@ updated: '2026-12-10'
 {{figure:craft-telephoto-03}}
 
 ## English
-
-A lens longer than normal that narrows the view.
+A lens longer than normal that narrows the view: anything well past the roughly 50 mm standard of 135 format - telephoto from about 70 mm, super-telephoto past 135 mm. It does two things: a narrow angle of view magnifies distant subjects, and shallow depth of field peels them from the background, which is why sport, wildlife and stage rely on it. It is not a telescope add-on: it does not change the real distance relationships; it enlarges subject and background together and pulls them nearer, which is what the sense of compression means. Handhold at no slower than one over focal length - 1/125 second at 135 mm, 1/250 or more in practice - and stabilisation buys three or four stops that cannot save a moving subject. Wide-open depth of field on a long lens may be only centimetres; stop down for motion. Weight matters: half an hour handheld with a super-tele is already shaky.

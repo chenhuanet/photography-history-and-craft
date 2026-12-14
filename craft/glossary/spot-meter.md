@@ -69,5 +69,4 @@ updated: '2026-12-10'
 {{figure:craft-spot-meter-02}}
 
 ## English
-
-Metering only a small part of the scene.
+Metering only a small part of the scene: a patch of roughly 1 to 5 percent at the centre or near the focus point, which the camera assumes should render as 18 percent grey. It earns its place when subject and background differ greatly in brightness - stage, backlight, a silhouette edge - letting the subject decide the exposure. Meter on the part that must be right, lock, recompose; with no lock, meter, note the reading, then shoot it. An incident meter with a white dome measures the light falling on the subject instead, the studio and stage choice. The meter understands nothing: point it at snow and it still darkens to grey, at coal it still brightens. In high contrast it guarantees only one patch; read it, then compensate.

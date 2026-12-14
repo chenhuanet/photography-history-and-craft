@@ -43,14 +43,15 @@ title_en: Daguerreotype
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Silvered copper, iodine, exposure and mercury development produce a unique positive. Detail is extreme, but each plate cannot be reproduced.
 
-**步骤**
+**Steps**
 
 - Polish silvered copper
 - Sensitise with iodine vapour
 - Expose in camera
 - Develop with mercury vapour
+
+The image is unique: a polished silver plate sensitized with iodine vapour, exposed, then developed with mercury vapour. Highlights act like a mirror, and change the viewing angle and positive and negative swap places - which is why it reproduces and photographs so poorly. Daguerre announced the process to the French Academy in 1839, the first photography made public by official announcement; for over twenty years the daguerreotype gallery was how ordinary people kept their likeness, until prints on paper arrived. Materials: silvered copper, polishing gear, iodine or bromine sensitizing box, camera, mercury vapour cabinet - a historical process needing professional protection - and sodium thiosulfate fixer. Problems: uneven polishing fogs the plate; uneven iodization varies speed; short fixing lets the silver layer keep changing. Exercise without touching mercury: watch three plates' highlights and record how light and dark reverse as the viewing angle shifts.

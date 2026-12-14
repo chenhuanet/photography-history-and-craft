@@ -90,5 +90,4 @@ updated: '2026-12-10'
 {{figure:craft-softbox-04}}
 
 ## English
-
-A box that turns flash into a broad soft source.
+A box that turns flash into a broad soft source. A translucent diffusion cloth stretched over a metal frame slips over the flash head, so light leaves as one large panel rather than a point: shadow edges soften and surface flaws fill in. Softness depends on the source's angle relative to the subject - the same 90 cm box is soft at two metres and nearly a bare bulb at ten - so bring the light close first. A square box leaves a square catchlight, a round one a round. A grid on the mouth re-restrains spill for cleaner falloff at about one stop of loss. Common mistake: treating it as safe light - it softens direction, never removes it; a big box on a big head can also recycle too slowly for burst work.

@@ -96,5 +96,4 @@ updated: '2026-12-10'
 {{figure:craft-wet-plate-04}}
 
 ## English
-
-Collodion on glass, exposed and developed wet.
+Collodion on glass, exposed and developed wet: the wet plate collodion process promoted by Archibald from 1851, a glass plate coated with collodion and silver salts, exposed and developed while still wet. Some hundred times faster than daguerreotype and calotype, it cut exposures from minutes to seconds and made portraiture truly mass reach. The pipeline never stops: pour collodion on a tilted plate and let it run even, sensitize in the silver bath, expose in seconds to tens of seconds, develop at once with iron or pyrogallic acid, fix, wash, varnish with collodion lacquer - ten to fifteen minutes before the plate dries and is lost; the name says it. Errors: summer heat decomposes the silver bath, winter slows development, so the travelling darkroom keeps adjusting formulas; light leaks through holders and bellows expose a whole plate; rolled glass is flatter, for ripples in the glass warp the image. Dry plates replaced it in the 1880s, but its deep tones, light leaks and texture live on with hand printers.

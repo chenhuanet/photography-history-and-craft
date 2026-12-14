@@ -43,14 +43,15 @@ title_en: Wet Collodion
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Glass is coated with collodion, sensitised in silver nitrate, exposed and developed while wet. It must be done on site but yields a very sharp negative.
 
-**步骤**
+**Steps**
 
 - Pour collodion
 - Sensitise in silver bath
 - Expose while wet
 - Develop on site
+
+The key word is wet: exposure and development must finish before the collodion dries, so photographers carried darkroom tents, silver baths and developing trays. Sharpness comes from the glass negative, while the hand-coated edges keep a flowing feel. Archer improved the process into collodion in 1851, cutting exposures from minutes to seconds; much of the American West and Civil War photography came from wet-plate operators carrying their darkrooms on wagons. Materials: glass plates, collodion, silver nitrate bath, camera, developer, fixer, darkroom tent. Problems: uneven coating leaves streaks and dry spots at the edges; a contaminated silver bath fogs the plate; exposing a dried plate drops sensitivity sharply. Exercise: practise pouring on scrap glass until the corners are covered, the thickness even and no bubbles remain - then talk exposure.

@@ -17,15 +17,14 @@ sources:
   url: https://commons.wikimedia.org/wiki/File:Francis_Scott_Key_Bridge_and_Cargo_Ship_Dali_NTSB_view.jpg
 chapters:
 - title: 缘起
-  text: 基桥是由马里兰州交通管理局（MDTA）营运的收费设施。截至2013年7月1日，汽车通行费为4.00美元。该桥现为E-ZPass系统的一部分，在其收费广场的北行和南行方向均设有两条专用E-ZPass车道。2019年4月，MDTA宣布该桥将于2019年10月成为无现金收费设施。没有E-ZPass的客户将使用视讯收费方式付款。桥于2019年10月30日开始实施无现金收费。
-    2024年3月26日，北美东部时区上午1时27分，注册于新加坡的货柜船达利号与其中一根桥墩相撞，导致整个桁架桥倒塌，并造成六名施工人员死亡。
+  text: 基桥是由马里兰州交通管理局（MDTA）营运的收费设施。截至2013年7月1日，汽车通行费为4.00美元。该桥现为E-ZPass系统的一部分，在其收费广场的北行和南行方向均设有两条专用E-ZPass车道。2019年4月，MDTA宣布该桥将于2019年10月成为无现金收费设施。没有E-ZPass的客户将使用视讯收费方式付款。桥于2019年10月30日开始实施无现金收费。 2024年3月26日，北美东部时区上午1时27分，注册于新加坡的货柜船达利号与其中一根桥墩相撞，导致整个桁架桥倒塌，并造成六名施工人员死亡。这座大桥以《星条旗之歌》作者弗朗西斯·斯科特·基的名字命名，1977年建成通车。
   items:
   - id: today-03-26-img1
     caption: 弗朗西斯·斯科特·基大橋 (巴爾的摩) · 影像 1
   - id: today-03-26-img2
     caption: 弗朗西斯·斯科特·基大橋 (巴爾的摩) · 影像 2
 - title: 现场
-  text: Maryland Transportation Authority, Francis Scott Key Bridge website （页面存档备份，存于互联网档案馆）
+  text: Maryland Transportation Authority, Francis Scott Key Bridge website （页面存档备份，存于互联网档案馆）大桥是巴尔的摩重要的交通命脉，事故造成区域物流与通勤长期中断，重建讨论持续多年。
   items:
   - id: today-03-26-img3
     caption: 弗朗西斯·斯科特·基大橋 (巴爾的摩) · 影像 3

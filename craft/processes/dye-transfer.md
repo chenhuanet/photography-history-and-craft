@@ -44,14 +44,15 @@ title_en: Dye Transfer
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Dye transfer prints three dye layers separately, giving exceptional colour control for high-end commercial and fine-art reproduction. It is expensive, slow and very stable.
 
-**步骤**
+**Steps**
 
 - Separate colour plates
 - Transfer three dye layers
 - Register
 - Dry
+
+A colour original is separated into three relief matrices, and dye is transferred to the receiving paper one colour at a time. The colours stay stable and saturated; mid-twentieth century it was the standard for Hollywood posters and advertising proofs, and a few artists still use it. Density builds up layer by layer, so blacks go deep, colour stays saturated, and fading is almost unknown. Materials: separation negatives, relief matrices, dyes, receiving paper, registration equipment. Problems: misregistration leaves coloured edges; uneven dye density bands the image; uneven absorbency in the receiving paper makes colour blotch. Exercise: examine a magnified detail of a dye transfer, find the edges of the three register, and judge the registration precision.

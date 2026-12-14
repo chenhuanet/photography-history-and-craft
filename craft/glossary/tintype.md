@@ -110,5 +110,4 @@ updated: '2026-12-10'
 {{figure:1860s-tintype}}
 
 ## English
-
-A direct positive on lacquered iron.
+A direct positive on lacquered iron: a thin steel plate coated with dark glossy lacquer, exposed and developed to a positive with no negative - every print is unique, seen only as the object itself. Invented by Adolphe Alexandre Martin in 1853 and popular in the United States after 1856, it was the cheap portrait of the Civil War era - about a tenth of the silver print's price, exposing in seconds on plates that shrug off knocks - soldiers mailed them home by the thousand. Identify it by the iron support with rusted edges and knocks, a mirror-like surface that reflects under raking light, small formats: under 2 by 3 inches for the coin-size piccard and the larger cabinet size, and hand-painted backdrops or dark curtains, the travelling darkroom's standard kit. Do not confuse it with the daguerreotype - copper, 1839, view boxes. The travelling darkroom had to silver, expose and develop inside minutes, one slow step and the plate dried; the chemistry returned in fairground photo booths a century later.

@@ -80,5 +80,4 @@ updated: '2026-12-10'
 {{figure:craft-underwater-photography-02}}
 
 ## English
-
-Shooting underwater: light, colour, safety.
+Shooting underwater: light, colour, safety. Water absorbs red first - almost gone at three metres, orange by five - so images turn blue-green, and the deeper and farther the subject, the heavier the cast. Restore colour with dive lights and close strobes: the shorter the light path, the less water filters it. Exposure runs expose-right on ambient, half to one stop under to keep the sky, while strobes carry colour and near detail; start flash power at a quarter, since water attenuates light faster than air. Wide lenses suit the work - water pulls the view back - and flat ports beat domes for colour. Gear splits between consumer housings and professional ones. Errors: hoping post recovers what distance filtered - closeness is the only edit; trusting auto white balance in blue-green water, which needs strobes or a red filter; and abandoning ear equalisation or air for a shot - signals, buddy, depth gauge, air, photography ranks third. In 1910 Jacob Reighard already photographed fish spawning with a water glass.

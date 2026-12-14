@@ -97,5 +97,4 @@ updated: '2026-12-10'
 {{figure:craft-stereograph-04}}
 
 ## English
-
-A pair of photos that fuses into 3-D through a stereoscope.
+A pair of photos that fuses into 3-D through a stereoscope: two nearly identical images, mounted side by side on a thick card of about 7 by 14 cm, each seen by one eye. The lenses sat roughly 65 mm apart - close to human interocular distance - so the brain merges the small disparity into depth and the scene floats out of the paper. It reached America in the 1850s and stayed the best-selling photograph until 1900, the home stereoscope a parlour staple. On twin-lens cameras keep brightness and composition identical; with a subject too close the two images differ too much, the picture pops out of the frame and the eyes tire, so keep landscape disparity small and depth inside the frame. Identify originals by the publisher's imprint - Underwood, B.W. Kilburn - albumen or carbon prints, worn corners and tape marks. Brewster cross-prism and Holmes lens viewers are both mature products, and free software cross-eye viewing gives the same effect today.

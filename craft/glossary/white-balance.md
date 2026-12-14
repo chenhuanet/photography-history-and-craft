@@ -15,7 +15,6 @@ RAW 格式下白平衡是无损可调的——它只是元数据，导出时再�
 ---
 
 ## English
-
 **Definition**
 
-Calibration that keeps whites white under any light.
+Calibration that keeps whites white under any light. Colour temperature runs in kelvin: candlelight near 1900 K, sunrise 3000 K, noon daylight 5500 K, overcast 6500 K, shade above 7000 K. Auto white balance hesitates in mixed light; set kelvin or a preset, or adjust RAW later - more controllable. In RAW, white balance is losslessly adjustable metadata, decided at export; repeated JPEG tuning degrades the file. An 18 percent grey card calibrates both white balance and exposure under the same light: shoot it once in the given light and correct against it later, far more reliable than judging by eye. It is never only about white: it shapes colour and tonal feeling together, and a warm cast flatters skin while yellowing the background. The idea reached film photography in the 1930s; presets spread after 1995; phone AI now reads scenes - but giving white back to white has not changed in a century.

@@ -17,7 +17,6 @@ USM 锐化（Unsharp Mask）不是真的「不清晰」，而是把原图与一�
 ---
 
 ## English
-
 **Definition**
 
-Edge sharpening by subtracting a blurred copy.
+Edge sharpening by subtracting a blurred copy: Unsharp Mask is not really blur - the original is subtracted from a slightly blurred duplicate and the difference is added back, strengthening local contrast at edges. Amount sets the strength, Radius the width of the edge, Threshold how large a difference counts as an edge; print work often runs Radius 0.5 to 1.0 and Amount 100 to 150 percent, while screen output can be more aggressive if halos are watched. Threshold at zero sharpens noise along with detail and dirties the frame; an oversized radius leaves white halos, obvious at magnification; and sharpening before compression lets artefacts and sharpened edges reinforce each other. The method is older than Photoshop - darkroom enlargers printed a blurred copy and subtracted tones - and modern AI sharpening keeps the same core. High-pass sharpening extracts only edge differences with cleaner halos; both share one premise: sharpening changes the look, never the information.

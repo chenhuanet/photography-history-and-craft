@@ -17,14 +17,14 @@ sources:
   url: https://commons.wikimedia.org/wiki/File:Cantino_planisphere_(1502).jpg
 chapters:
 - title: 缘起
-  text: Encyclopaedia Britannica Pedro Álvarez Cabral （页面存档备份，存于互联网档案馆）
+  text: Encyclopaedia Britannica Pedro Álvarez Cabral （页面存档备份，存于互联网档案馆）1500年4月22日，葡萄牙航海家佩德罗·阿尔瓦雷斯·卡布拉尔率舰队到达巴西盐湖区，欧洲由此正式认识这片南美大陆，这次抵达被巴西史学界视为葡属巴西的开端，卡布拉尔的名字至今仍是巴西地理记忆的一部分，今天巴西东岸的许多地名仍与他有关。
   items:
   - id: today-04-22-img1
     caption: 佩德罗·阿尔瓦雷斯·卡布拉尔 · 影像 1
   - id: today-04-22-img2
     caption: 佩德罗·阿尔瓦雷斯·卡布拉尔 · 影像 2
 - title: 现场
-  text: Geneall网站上关于佩德罗·阿尔瓦里斯·卡布拉尔家族的家谱（葡萄牙文）
+  text: Geneall网站上关于佩德罗·阿尔瓦里斯·卡布拉尔家族的家谱（葡萄牙文）卡布拉尔的船队本打算前往印度，因风向偏航而意外抵达巴西东岸，巴西后来成为葡萄牙在美洲最大的殖民地，其官方语言至今为葡萄牙语，这一偶然改变了两块大陆的历史走向，也开启了欧洲列强瓜分美洲的时代。
   items:
   - id: today-04-22-img3
     caption: 佩德罗·阿尔瓦雷斯·卡布拉尔 · 影像 3

@@ -44,14 +44,15 @@ title_en: Dry Plate
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Gelatin emulsion pre-coats glass or film, so plates can be stored, carried and mass-produced. Exposure shortens and the snapshot becomes possible.
 
-**步骤**
+**Steps**
 
 - Coat gelatin emulsion
 - Dry and store
 - Expose in camera
 - Develop and fix
+
+Gelatin emulsion is coated in advance on glass or film, so no wet coating on site is needed and exposure shortens; plates can be bought, stored and carried. The camera left the studio for street, travel and news. Maddox's gelatin dry plate of 1871 loosened sensibility from done-on-the-spot to ready-to-use; news and travel photography stepped out from under the darkroom tent, and exposures fell from minutes to seconds. Materials: dry plates or film, light-tight holders, camera, tank or tray, developer, fixer. Problems: leaking holders grey the edges; unstable developing temperature mottles density; short fixing or washing yellows the plate in storage. Exercise: two frames of one scene, normal and one stop under, comparing shadow detail.
