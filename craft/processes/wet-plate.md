@@ -1,6 +1,7 @@
 ---
 id: wet-plate
 collection: processes
+difficulty: 入门
 source_module: photo-history/photo_data.py
 years: 1851–1880
 selector:

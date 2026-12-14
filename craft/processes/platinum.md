@@ -1,6 +1,7 @@
 ---
 id: platinum
 collection: processes
+difficulty: 进阶
 source_module: photo-history/photo_data.py
 years: 1873–1930
 selector:

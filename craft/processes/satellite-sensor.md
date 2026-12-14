@@ -1,6 +1,7 @@
 ---
 id: satellite-sensor
 collection: processes
+difficulty: 进阶
 source_module: photo-history/photo_data.py
 years: 1972–2026
 selector:

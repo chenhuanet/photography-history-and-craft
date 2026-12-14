@@ -1,6 +1,7 @@
 ---
 id: dye-transfer
 collection: processes
+difficulty: 进阶
 source_module: photo-history/photo_data.py
 years: 1940–1990
 selector:

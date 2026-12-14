@@ -1,6 +1,7 @@
 ---
 id: dry-plate
 collection: processes
+difficulty: 进阶
 source_module: photo-history/photo_data.py
 years: 1871–1900
 selector:

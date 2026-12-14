@@ -1,6 +1,7 @@
 ---
 id: medium-format
 collection: processes
+difficulty: 入门
 source_module: photo-history/photo_data.py
 years: 1900–2026
 selector:

@@ -1,6 +1,7 @@
 ---
 id: cyanotype
 collection: processes
+difficulty: 入门
 source_module: photo-history/photo_data.py
 years: 1842–1900
 selector:

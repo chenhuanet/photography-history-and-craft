@@ -1,6 +1,7 @@
 ---
 id: polaroid
 collection: processes
+difficulty: 进阶
 source_module: photo-history/photo_data.py
 years: 1948–2000
 selector:

@@ -1,6 +1,7 @@
 ---
 id: colour-transparency
 collection: processes
+difficulty: 进阶
 source_module: photo-history/photo_data.py
 years: 1935–2000
 selector:

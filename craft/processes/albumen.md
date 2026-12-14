@@ -3,6 +3,7 @@ id: albumen
 collection: processes
 site: photography
 tier: A
+difficulty: 入门
 title_zh: 蛋白印相
 title_en: Albumen Print
 dek_zh: 蛋清、盐、硝酸银和太阳。1850 到 1890 年代，世界上大多数照片都印在这层薄薄的蛋白上。
