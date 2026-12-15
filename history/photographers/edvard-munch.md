@@ -135,14 +135,13 @@ updated: '2026-12-01'
 
 **背景与影响（续）**
 
-蒙克是画家，摄影在他的创作里位置次要，却持续了很久。从1900年代起，他用小型相机拍自己、朋友、工作室和旅行见闻，也做曝光实验。很多照片构图松散、边缘被切断，像随手记下的一瞥；这些影像后来成为理解他绘画情绪的重要旁证。他拍工作室的角落、镜子、床和椅子，光线常从窗户直射进来，把房间切成明暗两半；这些照片不讲故事，只保留空间的气压。看的时候可以注意空椅子——它比人物更像在等待。他有时把照片作为绘画的底稿，有时只是记下颜色和姿态；照片的模糊、重复和失误，反而接近他想要的「反复同一个情绪」。这也提醒我们：不是所有摄影都为发表，很多影像只是工作现场的一部分。
+从1900年代起，他用小型相机拍自己、朋友、工作室和旅行见闻，也做曝光实验。很多照片构图松散、边缘被切断，像随手记下的一瞥；这些影像后来成为理解他绘画情绪的重要旁证。他拍工作室的角落、镜子、床和椅子，光线常从窗户直射进来，把房间切成明暗两半；这些照片不讲故事，只保留空间的气压。看的时候可以注意空椅子——它比人物更像在等待。他有时把照片作为绘画的底稿，有时只是记下颜色和姿态；照片的模糊、重复和失误，反而接近他想要的「反复同一个情绪」。这也提醒我们：不是所有摄影都为发表，很多影像只是工作现场的一部分。
 
 **来源**
 
 - 蒙克博物馆（奥斯陆）照片档案
 - 蒙克日记与书信
 - 表现主义与摄影关系研究
-
 
 ## English
 Munch was a painter; photography was secondary in his practice but lasted for decades. From the 1900s he used a small camera to photograph himself, friends, his studio and his travels, and he experimented with exposure. Many frames are loosely composed and cut at the edges, like a glance noted down. They have become important evidence for the mood of his paintings.

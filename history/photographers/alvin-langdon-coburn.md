@@ -128,14 +128,13 @@ updated: '2026-12-01'
 
 **背景与影响（续）**
 
-科伯恩少年成名，被施蒂格利茨视为同代人里最有天赋的一个。1917年，他把三面镜子装成万花筒，对着纸片和光拍照，得到没有现实对应物的碎片——这是摄影史上最早的纯抽象作品之一，比很多绘画实验更彻底。他后来沉迷宗教与神秘学，摄影产量骤减；一个曾经最懂现代媒介的人主动离场，这本身提醒我们：先锋不是一条一直向前的线。他的涡影与曼·雷、超现实主义的实验同期，但更早把摄影从记录推向纯几何。
+1917年，他把三面镜子装成万花筒，对着纸片和光拍照，得到没有现实对应物的碎片——这是摄影史上最早的纯抽象作品之一，比很多绘画实验更彻底。他后来沉迷宗教与神秘学，摄影产量骤减；一个曾经最懂现代媒介的人主动离场，这本身提醒我们：先锋不是一条一直向前的线。他的涡影与曼·雷、超现实主义的实验同期，但更早把摄影从记录推向纯几何。
 
 **来源**
 
 - 施蒂格利茨 档案与科伯恩研究文献
 - 涡影作品著录（如大都会与惠特尼）
 - 现代主义摄影通论
-
 
 ## English
 Coburn was famous young and was treated by Stieglitz as the most gifted of his generation. Later he used three mirrors to make Vortographs, turning the camera from recorder into a geometry instrument, then gradually withdrew from photography.

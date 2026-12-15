@@ -127,14 +127,13 @@ updated: '2026-12-01'
 
 **背景与影响（续）**
 
-贝恩德与希拉·贝歇在德国工业区系统拍摄正在消失的重工业建筑，坚持正面、均匀光、无表情的构图。他们把单张照片按类型排列，形成「类型学」，也培养了古尔斯基、鲁夫等一代摄影师。类型学不是抹平个性，而是让个性在比较中出现；他们等阴天、用长焦、保持正面，避免戏剧性光线，建筑因此像证件照一样被对待，观众无法靠「氛围」感动，只能看结构。他们拍的多是即将拆除的设施，照片没有怀旧配文，却因此更像一份抢救清单：工业文明正在把自己的过去拆掉。杜塞尔多夫学派由此成为当代摄影最重要的教学现场。
+他们把单张照片按类型排列，形成「类型学」，也培养了古尔斯基、鲁夫等一代摄影师。类型学不是抹平个性，而是让个性在比较中出现；他们等阴天、用长焦、保持正面，避免戏剧性光线，建筑因此像证件照一样被对待，观众无法靠「氛围」感动，只能看结构。他们拍的多是即将拆除的设施，照片没有怀旧配文，却因此更像一份抢救清单：工业文明正在把自己的过去拆掉。杜塞尔多夫学派由此成为当代摄影最重要的教学现场。
 
 **来源**
 
 - 贝歇档案馆（杜塞尔多夫）著录
 - 类型学摄影研究（如伯恩·鲁夫特相关研究）
 - 杜塞尔多夫学派通论
-
 
 ## English
 Bernd and Hilla Becher systematically photographed disappearing heavy-industry structures in Germany, insisting on frontal, evenly lit, expressionless framing. They arranged single images by type into typologies and taught a generation including Gursky and Ruff.

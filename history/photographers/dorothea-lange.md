@@ -124,14 +124,13 @@ updated: '2026-12-01'
 
 **背景与影响（续）**
 
-兰格在纽约学摄影，后在旧金山开肖像工作室。1930年代经济危机让她走上街头，拍失业者、流动工人和受灾农户。她后来为政府农业机构工作，照片被用于报告和报纸。《移民母亲》成为那个时代最广为人知的图像之一，也让她一生都在解释这张照片是怎么拍到的：照片发表后引起救助，也让被拍者觉得自己被利用，兰格后来承认，她没有问对方的名字。这定下了她后来的方法：先找身体，再找故事。为政府拍摄意味着照片要能说服人：贫穷需要被看见，但不能让纳税人觉得钱白花。战后她拍过公共辩护人、监狱和城市更新，语气比战前更冷静。她是二十世纪纪实摄影的核心人物之一。
+1930年代经济危机让她走上街头，拍失业者、流动工人和受灾农户。她后来为政府农业机构工作，照片被用于报告和报纸。《移民母亲》成为那个时代最广为人知的图像之一，也让她一生都在解释这张照片是怎么拍到的：照片发表后引起救助，也让被拍者觉得自己被利用，兰格后来承认，她没有问对方的名字。这定下了她后来的方法：先找身体，再找故事。为政府拍摄意味着照片要能说服人：贫穷需要被看见，但不能让纳税人觉得钱白花。战后她拍过公共辩护人、监狱和城市更新，语气比战前更冷静。她是二十世纪纪实摄影的核心人物之一。
 
 **来源**
 
 - 农业安全局（FSA）照片档案（美国国会图书馆）
 - 兰格传记与研究文献
 - 美国纪实摄影通论
-
 
 ## English
 Lange trained in New York and later ran a portrait studio in San Francisco. The Depression sent her into the streets to photograph the unemployed, migrant workers and farm families. She later worked for a government agricultural agency, and her pictures appeared in reports and newspapers. Migrant Mother became one of the most widely reproduced images of the era and left her explaining for the rest of her life how it was made.

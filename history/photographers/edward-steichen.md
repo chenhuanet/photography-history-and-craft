@@ -123,14 +123,13 @@ updated: '2026-12-01'
 
 **背景与影响（续）**
 
-斯泰肯早年在巴黎与罗丹往来，照片像版画；一战后转向商业与时尚，二战主管海军航空摄影，战后在 MoMA 策划《人类一家》。一条生涯里，艺术、广告与国家宣传轮流上场。早期的斯泰肯用柔焦、铂金印相和手工修版，让照片接近绘画——那不是技术落后，而是当时摄影进入艺术市场的通行证。战后他给《Vogue》拍肖像和时装，商业没有让他变浅，反而逼他把光做得更准、更快。1955年的展览把68个国家的503张照片编成一部人类生活史，观众排队进场；批评者说它把差异磨平了；但它确实让摄影第一次成为大众博物馆事件。他是二十世纪摄影从画意走向大众的关键人物。
+早期的斯泰肯用柔焦、铂金印相和手工修版，让照片接近绘画——那不是技术落后，而是当时摄影进入艺术市场的通行证。战后他给《Vogue》拍肖像和时装，商业没有让他变浅，反而逼他把光做得更准、更快。1955年的展览把68个国家的503张照片编成一部人类生活史，观众排队进场；批评者说它把差异磨平了；但它确实让摄影第一次成为大众博物馆事件。他是二十世纪摄影从画意走向大众的关键人物。
 
 **来源**
 
 - 纽约现代艺术博物馆（MoMA）《人类一家》展览档案
 - 斯泰肯 收藏研究（如现代艺术博物馆著录）
 - 摄影史通论
-
 
 ## English
 Steichen knew Rodin in Paris and made photographs that looked like prints; after WWI he moved into commercial and fashion work, ran naval aviation photography in WWII, and later curated The Family of Man at MoMA. Art, advertising and state publicity took turns in one career.

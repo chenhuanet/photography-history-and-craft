@@ -144,14 +144,13 @@ updated: '2026-12-01'
 
 **背景与影响（续）**
 
-迈布里奇生于英国，后到美国，先拍风景，1870年代受委托研究马匹奔跑时四蹄是否同时离地。实验的关键不是快门速度，而是布置：相机等距排开，每台由马腿碰断细线触发；背景挂白布，曝光尽量短。照片单看很硬，连起来看却出现了运动——这也是最早的「时间被切成格子」。他后来在费城和加州拍摄裸体和半裸的男女，走路、跑步、搬东西、跌倒；这些照片常被当作运动研究，也带着观看的控制：人被放到网格前，动作被拆解成可比较的单位。他把序列画在圆盘上放映，这项发明直接指向电影，但他本人更在意「证明」：证明马会腾空，证明人的步态有固定节拍。照片在这里既是艺术，也是实验记录。
+实验的关键不是快门速度，而是布置：相机等距排开，每台由马腿碰断细线触发；背景挂白布，曝光尽量短。照片单看很硬，连起来看却出现了运动——这也是最早的「时间被切成格子」。他后来在费城和加州拍摄裸体和半裸的男女，走路、跑步、搬东西、跌倒；这些照片常被当作运动研究，也带着观看的控制：人被放到网格前，动作被拆解成可比较的单位。他把序列画在圆盘上放映，这项发明直接指向电影，但他本人更在意「证明」：证明马会腾空，证明人的步态有固定节拍。照片在这里既是艺术，也是实验记录。
 
 **来源**
 
 - 迈布里奇动物运动研究档案（宾大等）
 - 电影史前史通论
 - 运动摄影研究文献
-
 
 ## English
 Born in Britain and later based in the United States, Muybridge began as a landscape photographer. In the 1870s he was commissioned to settle whether a galloping horse ever has all four hooves off the ground. He lined cameras along a track and triggered them with tripwires, producing consecutive instants. He went on to photograph people, birds and animals, invented a device for projecting the sequences and influenced the coming cinema.

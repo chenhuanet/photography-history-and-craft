@@ -121,14 +121,13 @@ updated: '2026-12-01'
 
 **背景与影响（续）**
 
-怀特是画意摄影在美国的代表人物。他原本在俄亥俄州做账，业余拍照，作品被杂志发表后进入纽约圈。与欧洲画意摄影不同，他很少拍古装或寓言，更常拍自家人、邻居和窗前的光。1900年后他投入教学，影响了一整代商业与艺术摄影师。他在哥伦比亚大学和自办学校教书，课程包括构图、暗房和商业应用；学生后来进入杂志、广告和电影。画意摄影作为一种风格衰落了，但「先把光安排好，再按快门」的教学方法留了下来。他的特别之处，是把柔焦、留白和层次用在非常普通的题材上——柔软的处理没有把生活美化，反而让它显得易碎。
+1900年后他投入教学，影响了一整代商业与艺术摄影师。他在哥伦比亚大学和自办学校教书，课程包括构图、暗房和商业应用；学生后来进入杂志、广告和电影。画意摄影作为一种风格衰落了，但「先把光安排好，再按快门」的教学方法留了下来。他的特别之处，是把柔焦、留白和层次用在非常普通的题材上——柔软的处理没有把生活美化，反而让它显得易碎。
 
 **来源**
 
 - 怀特 收藏与教学档案研究
 - 美国画意摄影史通论
 - 纽约摄影圈文献
-
 
 ## English
 White was a leading American pictorialist. He worked as a bookkeeper in Ohio, photographed in his spare time and entered New York circles after his pictures were published. Unlike European pictorialists, he rarely staged costume or allegory, preferring his own family, neighbours and window light. After 1900 he devoted himself to teaching and shaped a generation of commercial and art photographers.

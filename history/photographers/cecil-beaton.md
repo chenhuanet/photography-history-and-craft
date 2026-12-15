@@ -125,14 +125,13 @@ updated: '2026-12-01'
 
 **背景与影响（续）**
 
-比顿是英国时装、肖像与舞台设计领域的关键人物。1920年代他为杂志拍时装，喜欢用道具、镜面和夸张服装把人物放进一个虚构场景。二战期间他受雇记录伦敦大轰炸，镜头转向废墟与救火队员，但构图仍然讲究，这让他后来受到「太美」的批评：批评者说这让苦难变得可消费；也有人认为，正因拍得克制，这些照片才没有变成单纯的宣传。战后他为王室拍正式肖像，也为电影和舞台设计服装；看他晚年的照片，最好把它当作一种正在消失的趣味：相信装饰可以替人说话。他的时装摄影定义了英国版 《Vogue》杂志 的视觉语法。
+1920年代他为杂志拍时装，喜欢用道具、镜面和夸张服装把人物放进一个虚构场景。二战期间他受雇记录伦敦大轰炸，镜头转向废墟与救火队员，但构图仍然讲究，这让他后来受到「太美」的批评：批评者说这让苦难变得可消费；也有人认为，正因拍得克制，这些照片才没有变成单纯的宣传。战后他为王室拍正式肖像，也为电影和舞台设计服装；看他晚年的照片，最好把它当作一种正在消失的趣味：相信装饰可以替人说话。他的时装摄影定义了英国版 《Vogue》杂志 的视觉语法。
 
 **来源**
 
 - 英国 《Vogue》杂志 档案与比顿 收藏研究
 - 伦敦大轰炸影像研究
 - 时装摄影通论
-
 
 ## English
 Beaton was a central figure in British fashion, portraiture and stage design. In the 1920s he photographed fashion for magazines, using props, mirrors and extravagant costume to place sitters inside a fiction. During the Second World War he was employed to record the London Blitz; the lens turned to ruins and fire crews, but the composition stayed deliberate, which later earned him the criticism of being too beautiful.
