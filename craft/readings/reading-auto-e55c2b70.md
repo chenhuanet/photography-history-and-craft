@@ -17,7 +17,7 @@ work: auto-e55c2b70
 
 **记录**
 
-Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship in this photograph from the International Space；NASA Johnson Space Center；2024；来源：Wikimedia Commons。页面只使用这条记录与可观察的形式，不补写未核生平。NASA Johnson 的署名提示它出自空间站任务的影像档案。
+Iss071e490546（2024年7月31日）——南极光在这张国际空间站照片中衬出联盟 MS-25 乘组飞船的轮廓；NASA Johnson Space Center；2024；来源：Wikimedia Commons。页面只使用这条记录与可观察的形式，不补写未核生平。NASA Johnson 的署名提示它出自空间站任务的影像档案。
 
 **背景**
 
@@ -40,7 +40,7 @@ How does the aurora turn the atmosphere into a screen?
 
 **Record**
 
-Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship in this photograph from the International Space; NASA Johnson Space Center; 2024; source: Wikimedia Commons. The page uses only this record and observable form, and adds no unverified biography.
+Iss071e490546（2024年7月31日）——南极光在这张国际空间站照片中衬出联盟 MS-25 乘组飞船的轮廓; NASA Johnson Space Center; 2024; source: Wikimedia Commons. The page uses only this record and observable form, and adds no unverified biography.
 
 **Context**
 

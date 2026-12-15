@@ -17,7 +17,7 @@ work: auto-b82d93cd
 
 **记录**
 
-1890，跨地域。This file was contributed to Wikimedia Commons by Columbus Metropolitan Library as part of a cooperation project. The do；来源：维基共享资源，馆藏编号 File:Unidentified baby photograph - DPLA - 2ea045e2514cb5bdc3aa15a95dc44f39.jpg。这是一张摄影影像。标题里的「未识别」与 DPLA 编号提示它来自数字公共图书馆的批量数字化项目。
+1890，跨地域。该文件由 Columbus Metropolitan Library（哥伦布都会图书馆）作为合作项目贡献至维基共享资源；来源：维基共享资源，馆藏编号 File:Unidentified baby photograph - DPLA - 2ea045e2514cb5bdc3aa15a95dc44f39.jpg。这是一张摄影影像。标题里的「未识别」与 DPLA 编号提示它来自数字公共图书馆的批量数字化项目。
 
 **背景**
 

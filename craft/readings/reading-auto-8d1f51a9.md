@@ -17,7 +17,7 @@ work: auto-8d1f51a9
 
 **记录**
 
-2022，太空。NASA 的 James Webb Space Telescope. Image processing by Judy Schmidt.；来源：维基共享资源，馆藏编号 File:Jupiter Showcases Auroras, Hazes (NIRCam Closeup).jpg。这是一张航天影像。NIRCam 是近红外相机，波段信息写在标题里：这张照片不是可见光照片。
+2022，太空。NASA 的 James Webb Space Telescope（詹姆斯·韦布空间望远镜）；图像处理：Judy Schmidt（朱迪·施密特）；来源：维基共享资源，馆藏编号 File:Jupiter Showcases Auroras, Hazes (NIRCam Closeup).jpg。这是一张航天影像。NIRCam 是近红外相机，波段信息写在标题里：这张照片不是可见光照片。
 
 **背景**
 

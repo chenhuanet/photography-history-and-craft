@@ -15,7 +15,7 @@ work: auto-18b380fb
 
 **记录**
 
-1900，跨地域。Item is held by John Oxley Library, State Library of Queensland；来源：维基共享资源，馆藏编号 File:StateLibQld 1 200935 Family posing for a portrait, 1900-1910.jpg。这是一张摄影影像。
+1900，跨地域。藏于 John Oxley Library（约翰·奥克斯利图书馆，昆士兰州立图书馆）；来源：维基共享资源，馆藏编号 File:StateLibQld 1 200935 Family posing for a portrait, 1900-1910.jpg。这是一张摄影影像。
 
 **背景**
 
@@ -40,7 +40,7 @@ What does the arrangement of a family group portrait tell us?
 
 **Record**
 
-StateLibQld 1 200935 Family posing for, 1900. Item is held by John Oxley Library, State Library of Queensland and transregional. Medium: documentary photograph. Source: Wikimedia Commons. Licence: Public domain. This English entry records the object metadata; it adds no attribution, condition report or provenance claim beyond the cited source.
+StateLibQld 1 200935 Family posing for, 1900. 藏于 John Oxley Library（约翰·奥克斯利图书馆，昆士兰州立图书馆） and transregional. Medium: documentary photograph. Source: Wikimedia Commons. Licence: Public domain. This English entry records the object metadata; it adds no attribution, condition report or provenance claim beyond the cited source.
 
 **Context**
 

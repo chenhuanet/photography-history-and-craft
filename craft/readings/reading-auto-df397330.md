@@ -17,7 +17,7 @@ work: auto-df397330
 
 **记录**
 
-Photographs of Auroras from Space (4106 - 51691 lrg)；Astronaut photographs ISS006-E-47517 and ISS006-E-51691, and those comprising the movie were taken with a Kodak DCS760 d；2004；来源：Wikimedia Commons。页面只使用这条记录与可观察的形式，不补写未核生平。设备信息（Kodak DCS760）写在记录里：仪器摄影的特殊性由此可读。
+Photographs of Auroras from Space (4106 - 51691 lrg)；宇航员拍摄了 ISS006-E-47517 与 ISS006-E-51691，构成影像集的照片使用柯达 DCS760 数码相机；2004；来源：Wikimedia Commons。页面只使用这条记录与可观察的形式，不补写未核生平。设备信息（Kodak DCS760）写在记录里：仪器摄影的特殊性由此可读。
 
 **背景**
 

@@ -17,7 +17,7 @@ work: auto-5ebfc849
 
 **记录**
 
-Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603；Otis Historical Archives, National Museum of Health and Medicine；1918；来源：Wikimedia Commons。页面只使用这条记录与可观察的形式，不补写未核生平。
+Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603；Otis Historical Archives（奥蒂斯历史档案库，美国国家医学博物馆）；1918；来源：Wikimedia Commons。页面只使用这条记录与可观察的形式，不补写未核生平。
 
 **背景**
 
@@ -40,7 +40,7 @@ How does an emergency hospital turn disaster into space?
 
 **Record**
 
-Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603; Otis Historical Archives, National Museum of Health and Medicine; 1918; source: Wikimedia Commons. The page uses only this record and observable form, and adds no unverified biography.
+Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603; Otis Historical Archives（奥蒂斯历史档案库，美国国家医学博物馆）; 1918; source: Wikimedia Commons. The page uses only this record and observable form, and adds no unverified biography.
 
 **Context**
 

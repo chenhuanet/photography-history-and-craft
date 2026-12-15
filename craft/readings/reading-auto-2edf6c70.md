@@ -17,7 +17,7 @@ work: auto-2edf6c70
 
 **记录**
 
-058 glass plate photograph by Sven Gustaf Hellström；Sven Gustaf Hellström；1917；来源：Wikimedia Commons。页面只使用这条记录与可观察的形式，不补写未核生平。
+058 玻璃干版照片，Sven Gustaf Hellström（斯文·古斯塔夫·赫尔斯特罗姆）摄；Sven Gustaf Hellström；1917；来源：Wikimedia Commons。页面只使用这条记录与可观察的形式，不补写未核生平。
 
 **背景**
 
@@ -40,7 +40,7 @@ How does a glass plate keep the time of exposure?
 
 **Record**
 
-058 glass plate photograph by Sven Gustaf Hellström; Sven Gustaf Hellström; 1917; source: Wikimedia Commons. The page uses only this record and observable form, and adds no unverified biography.
+058 玻璃干版照片，Sven Gustaf Hellström（斯文·古斯塔夫·赫尔斯特罗姆）摄; Sven Gustaf Hellström; 1917; source: Wikimedia Commons. The page uses only this record and observable form, and adds no unverified biography.
 
 **Context**
 

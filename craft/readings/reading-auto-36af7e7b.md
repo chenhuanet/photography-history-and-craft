@@ -17,7 +17,7 @@ work: auto-36af7e7b
 
 **记录**
 
-The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean；NASA；1975；来源：Wikimedia Commons。页面只使用这条记录与可观察的形式，不补写未核生平。
+The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean（阿波罗-联盟测试计划指令舱接近太平洋中部海面准备着陆）；NASA（美国国家航空航天局）；1975；来源：Wikimedia Commons。页面只使用这条记录与可观察的形式，不补写未核生平。
 
 **背景**
 

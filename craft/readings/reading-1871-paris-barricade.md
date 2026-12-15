@@ -17,7 +17,7 @@ work: 1871-paris-barricade
 
 **记录**
 
-卡斯蒂廖内街的街垒；Attribué à Braquehais, Auguste Bruno (Dieppe, 18–01–1823 - La Celle-Saint-Cloud, 1875), photographe；1871；来源：Wikimedia Commons。页面只使用这条记录与可观察的形式，不补写未核生平。
+卡斯蒂廖内街的街垒；Attribué à Braquehais, Auguste Bruno（归属于奥古斯特·布鲁诺·布拉凯，迪耶普 1823-01-18–拉塞勒圣克卢 1875），摄影师；1871；来源：Wikimedia Commons。页面只使用这条记录与可观察的形式，不补写未核生平。
 
 **背景**
 
@@ -44,7 +44,7 @@ How does a barricade turn a city into a battlefield?
 
 **Record**
 
-The barricade on Rue de Castiglione; Attribué à Braquehais, Auguste Bruno (Dieppe, 18–01–1823 - La Celle-Saint-Cloud, 1875), photographe; 1871; source: Wikimedia Commons. The page uses only this record and observable form, and adds no unverified biography.
+The barricade on Rue de Castiglione; Attribué à Braquehais, Auguste Bruno（归属于奥古斯特·布鲁诺·布拉凯，迪耶普 1823-01-18–拉塞勒圣克卢 1875），摄影师; 1871; source: Wikimedia Commons. The page uses only this record and observable form, and adds no unverified biography.
 
 **Context**
 

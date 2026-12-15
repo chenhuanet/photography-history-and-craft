@@ -17,7 +17,7 @@ work: 1908-boy
 
 **记录**
 
-织机前的男孩；作者不详（源站未著录）；1908；来源：National Museum of American History。页面只使用这条记录与可观察的形式，不补写未核生平。
+织机前的男孩；作者不详（源站未著录）；1908；来源：National Museum of American History（美国国家历史博物馆）。页面只使用这条记录与可观察的形式，不补写未核生平。
 
 **背景**
 
