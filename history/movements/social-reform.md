@@ -159,33 +159,28 @@ updated: '2026-12-01'
 
 
 ## English
-
-Child labour, slums, tenant farmers, relief queues: such pictures supplied evidence for reports, hearings and editorials. Photographers worked for committees, magazines or government agencies, deciding what had to be proved before deciding whom and how to photograph. Photography became part of an argument.
+Child labour, slums, sharecroppers, dole queues: these photographs supplied evidence for inquiry reports, legislative hearings and editorial pages. Photographers were hired by commissions, magazines or government offices; before shooting they decided what was to be proved, then decided whom to photograph and how. Photography thus became part of an argument. The summit of social reform photography was the 1900s to the 1940s: American Progressive-era reform journalists and institutions, such as the National Child Labour Committee and the FSA, treated photographs as evidence for reform. Jacob Riis's How the Other Half Lives of 1890 was the starting point, and Lewis Hine's photographs of child labour pushed legislation directly.
 
 ### The form of evidence
 
-A row of children at a factory gate with a height scale on the wall; a tenant farmer at a tent flap with a child on the shoulder. These are not fakes but arrangements that put checkable facts into the frame: age, height, dwelling, numbers.
+A row of children at a factory gate, a height ruler on the wall; a sharecropper sitting at the tent door, a child on his shoulder. These arrangements are not staged forgery but the placing of verifiable information into the picture: age, height, dwelling, number of people. Rulers, numbers and place captions let the photograph be cited as testimony; the picture therefore carries an archival feel.
 
-### What captions do
+### The work of the caption
 
-The same picture captioned child labour is a concern is commentary; captioned John Smith, ten years old, twelve hours a day, six cents an hour it is evidence. The force of reform photography comes mostly from the second. Words pin the image to a person and a number.
+The same photograph, captioned child labour is worrying, is commentary; captioned John Smith, age ten, works twelve hours a day at six cents an hour, is evidence. The force of reform photography mostly comes from the latter. Text pins the picture to specific people and numbers; photograph and text together form a unit of argument, half as strong without either half.
 
-### Where the sitter stands
+### The sitter's position
 
-The people in these pictures often look straight at the lens, tired and composed. That gaze is a collaboration: the photographer asked for it because a face looking back reads as a witness. It also means the sitter knew what the picture was meant to prove.
+The people in the photographs often look straight at the lens, expressions tired but restrained. This direct gaze is the result of cooperation: the photographer wanted them to look at the lens, because only one who looks at the lens seems like a witness. But it also means that the sitter knows what he or she is being used to prove. The witness feeling of the direct gaze is the visual signature of social reform photography, and it also indicates the negotiated relation between sitter and photographer.
 
-{{figure:auto-d206584b}}
+### Key facts
 
-{{figure:auto-e9e6f688}}
+In 1890 Jacob Riis's How the Other Half Lives opened New York reform with photographs and text. In 1908 Lewis Hine was commissioned by the National Child Labour Committee to photograph child labour; his photographs became key testimony for state child-labour laws around 1919. From 1935 to 1943 the FSA project institutionalised reform photography and left about eighty thousand negatives. In the later twentieth century social reform photography merged with documentary film and investigative reporting, becoming part of visual sociology.
 
-{{figure:auto-0f736617}}
+### Misconceptions
 
-{{figure:auto-dd3553cd}}
+First, reform photography is not photojournalism: it is hired by a reform goal, decides in advance what is to be proved, and is a tool of argument. Second, staging does not equal forgery: verifiability of information, height and dwelling, took priority over the natural moment; this was the evidence ethics of the time. Third, the photographed are not props: they know they are being used; the direct gaze is both cooperation and a trace of resistance.
 
-{{figure:auto-83ff94f5}}
+### Influence and legacy
 
-{{figure:auto-98ea22d5}}
-
-{{figure:auto-45d8b80e}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Social reform photography established the institution of the photograph as legislative evidence, and left ethical questions: who is chosen, who is spoken for, who profits from visibility. Today's human-rights imagery, investigative reporting and visual sociology still deal with the same relation of evidence, sympathy and power.

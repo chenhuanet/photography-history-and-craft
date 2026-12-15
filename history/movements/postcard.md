@@ -152,33 +152,28 @@ updated: '2026-12-01'
 
 
 ## English
-
-From the 1890s cheaper printing, lower postage and the Universal Postal Union made postcards the first globally circulating photographic medium. Cities, monuments, colonies and disasters were compressed into a 9 by 14 centimetre card; a few lines on the back and a stamp sent it anywhere.
+From the 1890s, advances in printing technology, falling postal rates and the Universal Postal Union's opening of cross-border delivery made the postcard the first image medium to circulate globally. Cities, landmarks, colonies and disasters were compressed into a card of 9 by 14 centimetres; a few lines on the back, a stamp, and away it went. The institutional preconditions of the postcard are specific: the Universal Postal Union set the rules of international mutual exchange in 1869; postal rates fell across countries from the 1870s through the 1890s; Germany issued the first official postcards in the 1890s, followed by the other powers and their colonies. On the printing side, photogravure and lithography compressed images into cards that could be printed in huge runs.
 
 ### The power of format
 
-The same negative enlarged is an exhibition print; reduced to a card it is a souvenir. Size decides viewing distance and therefore content: a postcard must read at a glance, so compositions face front, subjects fill the frame and titles are printed on the image.
+The same negative enlarged is an exhibition print; shrunk into a postcard it is a souvenir. Size determines the viewing distance and also the content: a postcard must be legible at a glance, so its composition is more frontal, its subject larger, its title printed directly on the picture. Format shaped photography in return: many real-view postcards were designed from the start for reduction, frontal, close, high-contrast, and the parting of ways with gallery photography began here.
 
-### Real-photo postcards
+### Real-view postcards
 
-Around 1900 small cameras and printing papers spread, and local studios began making real-photo postcards: a customer posed against a backdrop and the studio printed the card. For the first time ordinary people could post themselves.
+Around 1900, with the spread of small cameras and photographic paper, local studios began to take commissions for real-view postcards: the customer was photographed in front of a backdrop and the studio printed the card directly. For the first time ordinary people could send themselves away. Real-view postcards were early mass self-portraiture: no filters, no algorithms, only a face sent away and a line of handwriting.
 
-### Disaster and curiosity
+### Disaster and spectacle
 
-Fires, floods, executions and funerals sold well. Faster than newspaper illustration and cheap, postcards became the main channel for disaster imagery. Disaster history often fills its gaps from these cards.
+Fires, floods, executions and funerals were all bestsellers. Postcards travelled faster than newspaper illustrations and cost less, and so became the main circulation channel for images of disaster. Today the study of disaster history often relies on these cards to fill gaps. Postcards of events such as the San Francisco earthquake of 1906 and the Halifax harbour explosion of 1917 are first-hand material for studying the circulation of disaster.
 
-{{figure:auto-06fb6b4c}}
+### Key facts
 
-{{figure:auto-09600962}}
+The Universal Postal Union set the rules of international mutual exchange in 1869. Austria and Germany experimented with official postcards in the 1870s, and Germany formally issued them in the 1890s. Real-view postcards flourished around 1900, with local studios as the main suppliers. During the First World War, trench postcards and front views circulated in vast numbers, key material for studying the everydayisation of war. In today's collecting market postcards are classified by period, printer and postmark, a standard entry point into the history of mass images.
 
-{{figure:auto-0b0252e5}}
+### Misconceptions
 
-{{figure:auto-13bd4cec}}
+First, the postcard is not a low-quality photograph: the format is design, not defect, frontal composition, high contrast and printed titles all serve reduction and quick reading. Second, real-view postcards are not private images: they pass through the studio's set and printing process; they are the individual, produced. Third, disaster postcards do not equal sympathy: motives of spectacle and of sales often coexist; reading the pictures must distinguish record from consumption.
 
-{{figure:auto-1f9392dc}}
+### Influence and legacy
 
-{{figure:auto-24cd0200}}
-
-{{figure:auto-515427d2}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+The postcard turned images into sendable everyday objects and established the mass model of image circulation. Its format logic, frontal, large subject, titling, rehearsed today's thumbnails and social-media headers. The ethics of circulating disaster images was already being debated from the postcard era.

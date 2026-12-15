@@ -161,33 +161,28 @@ updated: '2026-12-01'
 
 
 ## English
+Two lenses, two viewpoints, one diptych photograph to be viewed against a hand-held or standing viewer, and the picture gains depth. From the 1850s stereographs became the everyday entertainment of middle-class households and the earliest large-scale image publishing industry. The invention of the stereoscope preceded photography itself: in 1838 Charles Wheatstone invented the reflective stereoscope, proving that binocular parallax produces the sense of depth. Photographic stereoscopes appeared in the 1850s, and twin-lens cameras, as in the New York Brewster type, pressed the left and right photographs onto one card; the viewer turned from an optical toy into a home cinema.
 
-Two lenses, two viewpoints and a double image viewed through a hand or floor stereoscope produced depth. From the 1850s stereographs became parlour entertainment for the middle class and the first mass publishing industry for photographs.
+### Why there is depth
 
-### Why depth appears
+The two photographs are taken about an eye's distance apart; the viewer lets each eye see one, and the brain combines the difference into depth. The principle is simple and the effect strong, which made it better than a single photograph for selling the feeling of having been there. Depth is synthesized: each eye sees half, the brain completes it. What the stereograph sells is not the image but the neural experience of being there.
 
-The two exposures are separated by roughly the distance between the eyes; the viewer shows one to each eye and the brain fuses the difference into depth. The principle is simple and the effect strong, which made it better than a single print at selling the feeling of having been there.
+### Sold in series
 
-### Sold in sets
+Stereographs were issued in series: one country per set, one city per group, several views per scene. Buyers collected geography, and also identity. Catalogues, numbers and boxes gave images the form of a product series for the first time. During the American Civil War of the 1860s stereographs were bestsellers; production peaked from the 1880s to the 1910s, with global output counted in millions of cards a year.
 
-Stereographs were issued in series: a country, a city, a site in several views. Buyers collected geography and status at once. Catalogues, numbers and boxes gave photographs the form of a product line for the first time.
+### Spectacle and bias
 
-### Spectacle and prejudice
+Exotic customs, funerals, battlefields and disasters were hot-selling subjects. The viewer sat in the living room and safely watched other people's danger. This distance is part of the product, and it is also the question that later documentary photography has always had to handle. The mode of safe viewing of the stereograph, remote, risk-free, collectable, rehearsed the way the screen age watches disaster.
 
-Foreign customs, funerals, battlefields and disasters sold best. The viewer sat in a parlour, safely watching other people's danger. That distance was part of the product and remains a problem for documentary photography.
+### Key facts
 
-{{figure:auto-ea976872}}
+Wheatstone's reflective stereoscope of 1838 established the principle of binocular parallax; stereographs were commercialised in the 1850s, with twin-lens cameras and viewers spreading. During the American Civil War of the 1860s and the Russo-Japanese War of the 1900s, battlefield stereographs were issued in large numbers. The 1880s to the 1910s were the golden age; the main publishers included Underwood & Underwood of the United States and Negretti & Zambra of Britain. Stereographs remain a collecting category today, and the viewer and the cards are standard objects for the study of mass image history.
 
-{{figure:auto-34c11ee6}}
+### Misconceptions
 
-{{figure:auto-20213275}}
+First, the stereograph is not a three-dimensional photograph: depth is synthesized by the brain; the card itself is still a flat image. Second, the stereograph is not a product of artistic elite: it is a mass commodity, sold in series and collected by catalogue, a business model close to today's subscriptions. Third, battlefield stereographs are not records of the scene: most were arranged or restaged after the event; the sense of presence is product packaging.
 
-{{figure:auto-a592f788}}
+### Influence and legacy
 
-{{figure:auto-e333129e}}
-
-{{figure:auto-768d5a68}}
-
-{{figure:auto-8946f96e}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+The stereograph was the first large-scale image publishing industry and established the model of the image as commodity: series, catalogue, collecting. Its logic of safe viewing and remote experience leads directly to later cinema, television and the screen age. Today's VR and 3D imaging are technological upgrades of the same principle.

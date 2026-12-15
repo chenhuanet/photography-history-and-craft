@@ -154,35 +154,30 @@ updated: '2026-12-01'
 
 
 ## English
+The megaliths and temples of Egypt, Palestine and the Nile valley were among the earliest large subjects of paper-based photography. Photographers travelled with tents, chemicals and large cameras, developing negatives one by one, and after returning home printed albums. These albums were both archaeological material and catalogues of imperial knowledge. The position of paper-based photography as an early large subject coincided with the spread of albumen printing in the 1850s: before glass dry plates, wet-plate photographers had to carry a darkroom with the expedition, so the expedition became a mobile laboratory, and temples and megaliths became the most photogenic and also the most administratively valuable subjects.
 
-Egypt, Palestine and the monuments along the Nile were among the first mass subjects of paper photography. Photographers travelled with tents, chemicals and large cameras, developed plates on the road and printed albums at home. Those albums were archaeology and an imperial catalogue of knowledge at the same time.
+The last 1 plate is a period reference image, not a work by the subject of this page.
 
-The last 1 plates are period reference images, not works by the subject.
+### The portable darkroom
 
-### A darkroom that travels
+The wet plate had to be developed immediately after exposure, so the photographer had to carry tents, water, silver nitrate and glass plates. The calotype used paper bases and could wait until returning home to develop, with far less weight and risk. The technical choice directly decided how far one could go. The standard equipment of an expedition darkroom included tent, water bag, chemicals and glass plate boxes; the photographer doubled as chemist and porter.
 
-Wet plates had to be developed on the spot, so the photographer carried a tent, water, silver nitrate and glass. The calotype's paper negative could wait until home, saving weight and risk. Technique decided how far one could travel.
+### Scale and place names
 
-### Scale and place
-
-Temple photographs often include a figure at the wall or a measuring rod. This is survey practice rather than composition: the reader must be able to estimate height. Names, places and dates sit in the caption so the image can be cited and checked.
+Temple photographs often show a person standing at the foot of a wall, or a ruler placed in the scene. This is not a compositional habit but a survey requirement: the reader must be able to calculate how high the stones are. Names, places and dates written in the captions let the photograph be cited and checked. The figure-at-the-wall proportion reference is the signature grammar of survey photography.
 
 ### The order of the album
 
-Back home the plates were arranged into albums ordered by route, with notes and indexes. Readers saw not single pictures but a route that could be walked again. Travel guides and geography textbooks inherited that arrangement.
+Expedition photographs were compiled into albums after returning home, arranged by route with commentary and a place-name index. What the reader sees is not single photographs but a route that can be walked again. This mode of arrangement was later inherited by travel guides and geography textbooks. The order of the album is the order of knowledge: bound by route, by type and by date, the photographs become searchable imperial knowledge.
 
-{{figure:cle-7cde50d0}}
+### Key facts
 
-{{figure:cle-ede88dcd}}
+In the mid-to-late nineteenth century, expedition photography in Egypt and the Near East was mostly done by officers, archaeologists and accompanying photographers; albumen printing, from the 1850s to the 1890s, was the main process. Important albums include the illustrated catalogues of Flinders Petrie's excavation teams and the publications of survey offices of various countries. These albums are core material for studying the production of imperial knowledge today and for the history of Near Eastern archaeology; most are now open for searching in digital libraries.
 
-{{figure:cle-3aefe8fa}}
+### Misconceptions
 
-{{figure:cle-bc8144b6}}
+First, survey photographs are not art photography: proportion references, numbers and place names serve survey and administration; aesthetics is a by-product. Second, expedition photographers are not explorers: they are technicians and recorders; contracts and equipment decide the way they work. Third, the album is not a collection of single sheets: arrangement and index define the route; read the album as an album, not sheet by sheet.
 
-{{figure:cle-d7f53ee6}}
+### Influence and legacy
 
-{{figure:auto-59f4dc25}}
-
-{{figure:ingres-antiochus-stratonice-1838}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Survey photography established the model of the image as knowledge infrastructure: numbering, captions, albums and indexes. It directly influenced archaeological reports, geography textbooks and travel publishing; today's digital maps and remote-sensing archives are extensions of the same logic.

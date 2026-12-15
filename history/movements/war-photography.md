@@ -155,33 +155,28 @@ updated: '2026-12-01'
 
 
 ## English
-
-From Fenton in the Crimea and Brady in the American Civil War to Capa at Normandy, war photography has handled distance: letting the home front see the front without turning violence into consumable spectacle. Technology, censorship and risk decide which images reach the public.
+From Fenton in the Crimea to Brady in the American Civil War and Capa in Normandy, war photography has always dealt with distance: letting the home front see the front, yet not letting violence become a consumable spectacle. Technology, censorship and risk together decide which pictures reach the public. The technical history of war photography runs parallel to the history of war itself: the Crimean War of 1853 to 1856 was the first war in which photographers systematically accompanied the army, and Fenton used the wet plate to photograph the sites after action. The American Civil War of 1861 to 1865 left Brady's team about three thousand negatives. During the two world wars the system of war correspondents matured, and photographs became the main trunk of public memory.
 
 ### Distance
 
-Early photographers hauled equipment by wagon and needed long exposures, so they photographed aftermaths. Technical limits made war images closer to still life than firefight.
+Early photographers had to haul equipment by horse-drawn wagons, with long exposures, so they could only photograph sites after the fighting. Technical limits made war photographs look more like still lifes than engagements. Fenton's Crimean pictures are mostly battlefield arrangements and stagings; the sense of presence was an afterthought added later. Only with the spread of small cameras and fast shutters were moments of fire genuinely recorded.
 
 ### Censorship
 
-The military decides who enters, what can be shot and when it can be published. War photographs are never freely circulating windows but licensed views.
+The military decides who may enter, what may be photographed and when it may be published. War photographs have never been a freely circulating window but a licensed view. The censorship system included the grouping of correspondents, the system of inspectors and wartime news control; the embedded reporter system of the Gulf War of 1991 is a modern variant of it.
 
 ### Trauma
 
-Photographs show the home front corpses and ruins and can turn death into a distant image. The ethical question is not whether it is real but who sees the real, and at what cost.
+Photographs let the home front see bodies and ruins, and may also turn death into a distant image. The ethical question of war photography is not whether it is true but for whom, and at what cost, the truth is seen. The safe distance of viewing is a structural question of war imagery: the audience watches death at the front from the living room while the photographer bears the risk on site.
 
-{{figure:auto-9373ce7f}}
+### Key facts
 
-{{figure:cle-35c7b966}}
+Fenton's Crimean photographs of 1855 are the earliest systematic battlefield imagery. Brady's photographic corps of the 1860s left about three thousand negatives of the American Civil War. During the Spanish Civil War and the Second World War of 1936 to 1945, war photography became institutionalised, as in the battlefield imagery of Robert Capa and Robert Capa... as in the work of Robert Capa and others. Vietnam War photographs of the 1960s, as with Nick Ut's pictures, provoked the television war debate; the embedded system was established in the Gulf War of 1991. The censorship and risk systems of battlefield photography are still evolving today.
 
-{{figure:auto-04e368e3}}
+### Misconceptions
 
-{{figure:auto-4bd19dbc}}
+First, battlefield photographs are not live broadcast: early ones were mostly arranged after the event; censorship and risk decide the boundaries of the picture. Second, censorship does not equal the whole truth: censorship and the photographer's active choices, what to shoot and how, together shape the picture. Third, impact is not an ethical standard: the most shattering photograph may be the least reliable; viewing war imagery requires asking both how it was taken and why it is shown to me.
 
-{{figure:auto-1dc35f40}}
+### Influence and legacy
 
-{{figure:auto-874e13e3}}
-
-{{figure:auto-ccac2df7}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+War photography built the image system of war as public memory, an influence running from Fenton to today's war correspondents and drone imagery. The core question it leaves is the ethics of viewing: who is qualified to look, who is looked at, and who bears the risk.

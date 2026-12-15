@@ -163,35 +163,30 @@ updated: '2026-12-01'
 
 
 ## English
+In 1972 Landsat 1 began to photograph the Earth continuously, and satellite imagery moved from military reconnaissance into civilian environmental monitoring. Multispectral sensors see bands invisible to the naked eye; maps no longer draw only boundaries but also temperature, humidity and change in vegetation. The forerunners of Landsat were the experimental and meteorological satellites of the 1960s; the first Landsat, originally named ERTS-1, entered orbit in 1972, opening continuous observation of the Earth. From the 1970s through the 1980s, military reconnaissance imagery, as in the Corona programme, and civilian remote sensing developed in parallel, and satellite imagery for the first time covered the whole globe.
 
-Landsat 1 began continuous Earth imaging in 1972, and satellite imagery moved from military reconnaissance into civilian environmental monitoring. Multispectral sensors see bands invisible to the eye; maps now show temperature, moisture and vegetation change as well as borders.
-
-The last 6 plates are period references, not works by the subject of this page.
+The last 6 plates are period reference images, not works by the subject of this page.
 
 ### Scale
 
-One satellite image can cover a country, compressing detail into pixels. Scale changes the question: floods, deforestation and sprawl become visible only at large extent.
+One satellite image can cover a whole country, with detail compressed into pixels. Scale changes the question: floods, deforestation and urban expansion can be seen only over large areas. Ground photography cannot see a forest and a tree at the same time; the satellite puts both scales into one picture and forces new ways of analysis, from seeing landscape to reading data.
 
 ### Bands
 
-Multispectral imaging splits light into channels, separating vegetation, water and bare soil. Colour is a code, not what the eye sees.
+Multispectral splits light into several channels; vegetation, water and bare soil separate in different bands. Colour is encoding, not what the eye sees. Vegetation reflects strongly in near infrared and water absorbs strongly; these differences are mapped into colour. A colour satellite image is often the composite of three or four band channels.
 
 ### Governance
 
-Satellite images are used for climate agreements, disaster response and border monitoring. They make environments measurable and make measurement itself a tool of governance.
+Satellite images are used for climate agreements, disaster response and border surveillance. They make the environment measurable, and make measurement itself a tool of governance. Who holds the imagery, who interprets it and who cites it decides who defines environmental facts; satellite imagery is therefore also a question of sovereignty and data.
 
-{{figure:auto-d4c0bef5}}
+### Key facts
 
-{{figure:auto-f83edb0e}}
+Landsat 1 (ERTS-1) entered orbit in 1972, the starting point of continuous Earth observation. Before the 1980s, high-resolution imagery came mainly from military reconnaissance, Corona of the 1960s and the Keyhole series; commercial high-resolution imagery opened after the 1990s, as with SPOT and the later commercial constellations. Since 2000, Landsat data has been free and open, making global monitoring of forest and urban change possible. Today satellite imagery, drones and ground sensors together form the system of Earth observation.
 
-{{figure:auto-6bea2f0e}}
+### Misconceptions
 
-{{figure:auto-6eddacc9}}
+First, satellite imagery is not aerial photography: satellite imagery is mostly multispectral compositing and orthorectification, with a logic of perspective different from ground-based aerial photography. Second, colour does not equal truth: false-colour composites are analytical tools, not a restoration of naked-eye seeing. Third, free data does not equal neutrality: open data changes who can do analysis, but interpretation and citation still carry structures of power.
 
-{{figure:auto-42a5b765}}
+### Influence and legacy
 
-{{figure:sat-bands}}
-
-{{figure:sat-pixel}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Satellite remote sensing turned the Earth into a measurable object; environmental science, disaster response and urban planning all rest on sequences of images. The governance questions it leaves are image sovereignty and data justice: who is qualified to see, and who is seen.

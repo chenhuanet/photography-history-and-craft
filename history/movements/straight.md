@@ -157,35 +157,30 @@ updated: '2026-12-01'
 
 
 ## English
+Straight photography emphasises sharp focus, the complete picture and the properties of the medium itself, and does not imitate painting. The direct line usually runs through Paul Strand: around 1900 shot streets and still lifes in a naturalistic manner against pictorial manipulation; in the 1920s he proposed pure photography, holding that photography should be faithful to the lens and the print itself. Straight photography's manifesto is usually traced to the f/64 Group of 1932 and to the earlier Strand.
 
-Straight photography emphasized sharp focus, the full frame and photography's own medium, without imitating painting. Strand, Weston and Adams made ordinary objects, cities and landscape into strong form; it became the mainstream language of modernist photography.
-
-The last 8 plates are period references, not works by the subject of this page.
+The last 8 plates are period reference images, not works by the subject of this page.
 
 ### Sharpness
 
-Sharpness is not objectivity but a choice: take the object out of narrative and decoration so shape, structure and light occupy the frame.
+Sharpness is not objectivity but a choice: it takes the object out of narrative and decoration and lets its shape, structure and light occupy the picture directly. Sharpness is ethics as well as aesthetics: it refuses the poetry of blur and requires the viewer to face the object directly.
 
-### Ordinary
+### The everyday
 
-Strand photographed bowls, machines and streets; Weston peppers and shells. Ordinary things are enlarged to monument scale, and looking becomes strange.
+Strand photographed bowls, machines and streets; Weston photographed peppers and shells. Everyday objects are enlarged to monumental scale, and seeing therefore becomes strange. Making the everyday into a monument is the core operation of straight photography: size, angle and light together turn the familiar into an event of seeing.
 
 ### Medium
 
-Straight photography does not pretend to be painting; it admits the photograph is made of lens, aperture, shutter and print. The medium's limits become language rather than defects to hide.
+Straight photography does not pretend to be painting; it admits that the photograph is made of lens, aperture, shutter and print. The limits of the medium are treated as language, not as defects to be concealed. The concept of the straight print was established here: the complete process from negative to paper, without collage or excessive manipulation; the process itself is expression.
 
-{{figure:today-11-01-img2}}
+### Key facts
 
-{{figure:today-11-01-img3}}
+From the 1900s to the 1930s Paul Strand practised pure photography in New York and Europe, with works such as The White Fence and Lower New York. In the 1930s Edward Weston and Ansel Adams pushed straight photography to the extremes of form and landscape. The f/64 Group was founded in 1932, manifesto-ising the straight print. From the 1940s to the 1960s straight photography became the modernist orthodoxy of American photography, an influence that continues in today's New Topographics and gallery photography.
 
-{{figure:today-11-01-img4}}
+### Misconceptions
 
-{{figure:auto-13ff8082}}
+First, straight photography is not snapshot: it emphasises selection and print control, utterly different from casual shooting. Second, sharpness does not equal objectivity: the choice of shape and structure is itself a position of seeing; the objectivity of straight photography is an ethics of the medium, not factual neutrality. Third, straight photography is not simply the reverse of pictorialism: it inherited the pictorialist campaign for photography as art, only changing the source of legitimacy.
 
-{{figure:auto-1c8b5c60}}
+### Influence and legacy
 
-{{figure:auto-62bc4676}}
-
-{{figure:auto-c448c198}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Straight photography established the modernist orthodoxy that photography itself is language, entering photographic education and the gallery system. Its ethics of the straight print and its sensitivity to form remain the foundation of today's gallery photography and typological photography.

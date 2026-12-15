@@ -151,33 +151,28 @@ updated: '2026-12-01'
 
 
 ## English
+Nineteenth-century portrait studios offered costumes, backdrops, props and retouching, giving middle-class and upper-class clients a respectable version of themselves. The carte de visite made portraits exchangeable and collectable; the pose in front of the camera thus became a performance of social identity. Studio photography between 1840 and 1900 was the only regular channel for middle-class portraiture: the daguerreotype, wet collodion and dry plate processes all required a fixed site and equipment, so the portrait became a service. What the client paid for was not only the photograph but a whole performance of identity composed of set, pose and retouching.
 
-Nineteenth-century portrait studios supplied clothes, backdrops, props and retouching so bourgeois and elite clients could own a respectable version of themselves. Cartes de visite made portraits exchangeable and collectable; posing before the camera became a performance of social identity.
+### The set
 
-### Backdrop
-
-False windows, columns, curtains and carpets turned the studio into a temporary parlour. The more respectable the backdrop, the more the sitter seemed to belong to that class.
+Painted windows, columns, curtains and carpets turned the studio into a temporary drawing room. The more respectable the backdrop, the more the sitter seemed to belong to that class. Backdrop cloths and props were fixed assets of the studio; photographs from the same studio often shared one set of backdrops. The respectability the client bought was in part rented.
 
 ### Pose
 
-Where the hand rests, how far the head turns, whether the eyes meet the lens or the distance: all had templates. Pose was not personal expression but readable social grammar.
+Where to place the hands, how far to tilt the head, whether to look at the lens or into the distance, all had templates. Pose was not personal expression but a readable social grammar. The pose templates came from the tradition of painting: the three-quarter turn, the hand at the breast, the gaze slightly away, were all transplants of class symbols.
 
 ### Retouching
 
-Spots, wrinkles and flaws could be scraped away or painted in on the negative. The portrait is therefore not a record but a negotiation: the photographer retouched the person the client wanted to be.
+Spots, wrinkles and blemishes on the negative could be scraped away or filled in. The portrait was therefore not a record but a negotiation: the studio retouched the person the client wanted to become. Retouching was standard practice in the wet and dry plate eras; the scratches and repairs on negatives are important physical evidence for the study of portrait history.
 
-{{figure:cle-aaf6defc}}
+### Key facts
 
-{{figure:cle-efdf1086}}
+The carte de visite, popularised by the French photographer Disdéri in 1854, made the portrait batch-exchangeable for the first time, sweeping Europe and America in the 1860s. Studio photography was the mainstream of middle-class portraiture in the later nineteenth century; backdrop cloths, pose templates and retouching formed the standard service. In the mid-twentieth century, with the spread of commercial studios and personal cameras, the studio portrait turned to identity photographs and commercial portraiture.
 
-{{figure:cle-2a244329}}
+### Misconceptions
 
-{{figure:cle-cdf6856d}}
+First, the studio portrait is not an objective record: set, pose and retouching are all results of a negotiated identity; the photograph is the self one wants to become. Second, retouching is not forgery: it was the standard service of the time; read the picture as a social norm rather than a deception. Third, the carte de visite did not belong only to the upper class: its batch nature allowed the middle and urban classes to own exchangeable portraits as well.
 
-{{figure:cle-b1cb925e}}
+### Influence and legacy
 
-{{figure:cle-16358f89}}
-
-{{figure:cle-275ae049}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+The studio portrait founded the tradition of the portrait as performance of identity. From the carte de visite of the nineteenth century to the avatar and social persona of today, the logic of pose, set and retouching runs through; it also left the early question of image ethics: who decides what a decent self looks like.

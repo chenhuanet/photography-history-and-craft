@@ -152,33 +152,28 @@ updated: '2026-12-01'
 
 
 ## English
-
-Archer published the collodion wet-plate process in 1851: coating, sensitizing, exposure and development had to be finished within minutes. Photographers travelled with tents, chemicals and darkrooms; sharpness and reproducibility let it quickly replace the daguerreotype for portraits, landscape and war.
+In 1851 Archer published the collodion wet plate process: coating glass, sensitising, exposing and developing all had to be completed within a dozen minutes or so. Photographers went out carrying tents, chemicals and a darkroom; clarity and reproducibility made it rapidly replace the daguerreotype for portraits, landscape and war. The inventor of the wet collodion process was the Englishman Frederick Scott Archer; after its publication in 1851 it spread rapidly. A glass plate was coated with a mixture of collodion and iodide, exposed and developed while the light-sensitive layer was still wet, yielding glass negatives of high clarity from which one negative could print many positives. From the 1850s to the 1880s it was the mainstream photographic process.
 
 ### Speed
 
-Wet plate is not slow composition but a race with chemistry. Coating, sensitizing, loading, exposure and development must follow without pause; any delay ruins the image.
+The wet plate was not slow composition but a race with chemistry. Coating, sensitising, loading, exposing and developing had to be done continuously; any pause would ruin the image. The wet in wet plate means that the light-sensitive layer completes exposure in a moist state: from coating to developing usually no more than ten minutes, with temperature and dust both affecting the result, so the photographer had to move the darkroom to the site.
 
-### Site
+### On site
 
-Photographers moved the darkroom to battlefields, mines and railways. The sense of site comes from where the whole apparatus travelled, not from the camera alone.
+Photographers moved the darkroom to the battlefield, the mine and the railway side. The sense of presence of the photographs comes from where the whole set of equipment was moved, not from the camera itself. The standard equipment of a wet-plate expedition was the tent darkroom: Roger Fenton's Crimean battlefield darkroom and the travelling tents of outdoor landscape photographers were both mobile laboratories.
 
 ### Glass
 
-Glass negatives are sharper than paper and yield multiple prints, but they are heavy, fragile and hard to transport; behind every successful picture lies a pile of shards.
+Glass negatives are sharper than paper negatives and yield multiple prints. But they are heavy, fragile and need careful transport; behind every successful photograph lies a pile of shards. The weight and fragility of glass plates decided the cost of expedition transport, and also explain why the dry plate, invented by Maddox in 1871, eventually replaced the wet plate.
 
-{{figure:cle-e38612bb}}
+### Key facts
 
-{{figure:cle-38ffb70e}}
+Archer published the collodion wet plate process in 1851. From the 1850s to the 1880s the wet plate was the mainstream photographic process, widely used for portraits, landscape, war and colonial survey. The Crimean War of 1855 to 1856 was the earliest systematic wet-plate battlefield record. In 1871 Richard Maddox invented the gelatin dry plate, and the wet plate gradually withdrew. Today the wet plate revives in hand-craft photographic circles, and racing against chemistry has become its cultural label.
 
-{{figure:cle-89fa48fb}}
+### Misconceptions
 
-{{figure:cle-e045b1b9}}
+First, the wet plate is not a synonym for blur: the clarity of the glass negative was the key to its defeating the daguerreotype and paper-based processes. Second, the wet-plate expedition is not romantic adventure: it is heavy equipment, heavy chemicals and high-risk physical labour; the daily life of the tent darkroom was harsher than the photographs suggest. Third, the dry plate did not replace the wet plate overnight: the transition lasted twenty years, and the wet plate survived longer in remote areas and special processes.
 
-{{figure:auto-6d276dd1}}
+### Influence and legacy
 
-{{figure:cle-0399160d}}
-
-{{figure:cle-1210bfd8}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+The wet plate established the workflow of glass negative and multiple prints, the technical foundation of photographic industrialisation. Its reproducibility let photographs enter books, archives and homes at scale for the first time. The revival of the wet plate process today is a rediscovery of the materiality of photography.

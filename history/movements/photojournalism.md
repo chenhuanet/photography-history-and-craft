@@ -159,33 +159,28 @@ updated: '2026-12-01'
 
 
 ## English
+The small camera, fast film and the picture magazines made photojournalism in the 1920s and 1930s. The reporter had to be on site and to send a readable picture before deadline. Photographs later became the core product of magazines, newspapers and wire services, and the public memory of war and disaster. The technical conditions that made this possible arrived in the 1920s with the appearance of the 35 mm cameras such as the Leica: quiet, hand-held and portable. For the first time a reporter could stand at a scene like a spectator, instead of arranging the scene like a set designer.
 
-Small cameras, fast film and picture magazines shaped photojournalism in the 1920s–30s. Reporters had to be on scene and file a readable image before deadline; photographs became core products of magazines, newspapers and agencies, and public memory of war and disaster.
+### On site
 
-### On scene
+The reporter cannot wait for the event to end; the judgment must be made amid confusion about where the picture is. A sense of presence comes from the body's position and also from risk. The war reporter's choice of position is itself an editorial decision: which angle to take, how close to the event, whether to shoot people first or things first, all decide the narrative of the photograph.
 
-Reporters cannot wait for the event to end and must judge the picture inside chaos. Presence comes from where the body stands and from risk.
+### Editing
 
-### Edit
-
-A photograph passes through selection, cropping, captioning and headline before the page. What readers see as fact is the result of an editorial chain, not only the shutter.
+A single photograph must pass selection, cropping, caption and headline before it reaches the page. The fact that readers see is the result of the whole editorial chain, not of the shutter alone. Cropping changes composition, captions change meaning, layout changes priority; the truthfulness of photojournalism is guaranteed by process, not by a single frame.
 
 ### Ethics
 
-Photographing victims, intervening, staging and compositing are recurring boundaries in photojournalism. The more powerful the image, the more it needs an account of how it was made.
+Photographing the suffering, interfering in the event, staging and compositing are all boundaries that photojournalism argues over repeatedly. The more impact a photograph has, the more it needs to explain how it was taken. Classic cases include the staged battlefield pictures of Roger Fenton, the controversies over Vietnam War combat photographs, and the new boundaries brought by AI-generated images today.
 
-{{figure:auto-1ee48dde}}
+### Key facts
 
-{{figure:commons-1936-migrant}}
+From the 1920s to the 1930s, the forerunners of agencies such as Magnum together with picture magazines such as Life and Vu established the visual standards of photojournalism. Cartier-Bresson's decisive moment of 1936 and the war photography of the 1940s, with Robert Capa among others, pushed photojournalism to the centre of public memory. Magnum was founded in 1947, and photographers began to hold byline and copyright. Since the 2010s social media and drones have changed the ways of collection, and the ethical framework of photojournalism, byline, disclosure of cropping, limits of staging, is still evolving.
 
-{{figure:auto-66e78ded}}
+### Misconceptions
 
-{{figure:auto-13ff8082}}
+First, a news photograph is not unprocessed fact: every step from scene to page is editing; the truthfulness of photojournalism is a promise of process. Second, staging is not all fraud: most battlefield photographs of Fenton's era were arranged after the action, the standards of truth then differed from today's, and reading history must return to context. Third, impact is unrelated to truthfulness: the most striking photograph is not necessarily the most credible; the editorial chain and the caption are the grounds for judgment.
 
-{{figure:auto-0dcc1a55}}
+### Influence and legacy
 
-{{figure:auto-874e13e3}}
-
-{{figure:auto-1dc35f40}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Photojournalism built the modern institution of the image as public evidence: wire services, picture magazines, picture editing and copyright. It also left an ethical legacy: who has the right to be photographed, for whom the photograph serves, how impact can be abused. Today's investigative reporting and war imagery still deal with the same set of questions.

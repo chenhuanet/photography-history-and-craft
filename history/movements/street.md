@@ -160,35 +160,30 @@ updated: '2026-12-01'
 
 
 ## English
+The small camera let the photographer merge into the street, without staging and without invitation, catching strangers through walking and waiting. The pictures are often tilted, cropped and out of focus, yet they keep the accidental rhythm of the city; the ethical questions follow: did the person photographed agree to become part of the composition? The technical starting point of street photography was the 35 mm cameras of the 1920s, such as the Leica: quiet, hand-held and portable. For the first time the photographer could be in the street rather than for the street. Cartier-Bresson's decisive moment and the rough street shooting of the Japanese Provoke magazine in the 1950s are two classic routes; today phone photography has made street photography a behaviour of everyone.
 
-Small cameras let photographers disappear into the street, not staging or inviting but walking and waiting to catch strangers. Frames tilt, crop and blur yet keep the city's accidental rhythm; ethical questions follow: did the photographed agree to become part of a composition?
+The last 8 plates are period reference images, not works by the subject of this page.
 
-The last 8 plates are period references, not works by the subject of this page.
+### The moment
 
-### Instant
+Cartier-Bresson's decisive moment aligns action, composition and meaning in the same second. But most street photographs rely on continuous shooting and after-the-fact selection; the moment too is edited out. The decisive moment was Cartier-Bresson's self-description; street photography in practice is closer to premeditated waiting: scout the location first, stake it out next, then shoot in sequence.
 
-Bresson's 'decisive moment' aligns gesture, composition and meaning in one second. But most street photographs rely on bursts and later selection; the instant is also edited.
+### The city
 
-### City
-
-Streets, windows, advertisements, cars and pedestrians form a changing backdrop. Photographers shoot not architecture but the way people and city brush past each other.
+Streets, shop windows, advertisements, cars and pedestrians form a constantly changing background. The photographer does not shoot buildings but the way people and city brush past each other. The city is the third protagonist of street photography: geometry, light and chance together form the grammar of the street.
 
 ### Ethics
 
-Strangers are photographed, enlarged and exhibited, perhaps without consent. Street photography's freedom conflicts with the privacy of the photographed; phones and surveillance sharpen the conflict today.
+Strangers are photographed, enlarged and exhibited, possibly never having consented. The freedom of street photography and the privacy of the photographed are in continuous conflict; today phones and surveillance make this conflict sharper. Legally, the rights to shoot and to exhibit in public space differ from country to country; ethically, recognisability is a common standard of judgment.
 
-{{figure:cle-05f027bb}}
+### Key facts
 
-{{figure:cle-2fc7fb34}}
+The Leica camera appeared in the 1920s, giving street photography its technical basis. Cartier-Bresson's The Decisive Moment was published in the 1950s, establishing the classic grammar. In the 1960s the Japanese magazine Provoke, with Takuma Nakahira and Koji Taki among others, rebelled against established aesthetics with rough-grained, out-of-focus street shooting. After the 1970s street photography entered galleries and textbooks while provoking privacy debates. Today phones and social platforms amplify the everydayisation and the controversy of street photography at once.
 
-{{figure:cle-62a7a7c2}}
+### Misconceptions
 
-{{figure:auto-d0a84352}}
+First, street photography is not a defence of secret filming: its claim to freedom has boundaries; public space does not equal unlimited rights to shoot. Second, the moment is not magic: most decisive moments are products of waiting and continuous shooting; editing is part of the work. Third, street photography is not equal to city photography: it shoots the interaction of people and city; buildings are only the backdrop.
 
-{{figure:cle-93c7b623}}
+### Influence and legacy
 
-{{figure:auto-84795fb0}}
-
-{{figure:auto-0dcc1a55}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Street photography defined the modern experience of the city as a site of images, an influence running from Cartier-Bresson to today's phone street shooting and social sharing. The core question it leaves is the general question of photographic ethics: how the freedom to look and the dignity of others can coexist.

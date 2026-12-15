@@ -163,35 +163,30 @@ updated: '2026-12-01'
 
 
 ## English
+In 1902 Alfred Stieglitz organised exhibitions in New York and went on to found the magazine Camera Work and the gallery 291. He placed European and American pictorialist photography, and later straight photography, into one system of display: exhibition, magazine, sales and criticism. Photography acquired institutions of its own. Stieglitz was a painter by training: he arranged the exhibition of the Camera Club of New York in 1902, founded the quarterly Camera Work in 1903, leased No. 291 Fifth Avenue as a gallery and office in 1905, and promoted European modern art at the same time.
 
-In 1902 Stieglitz organised an exhibition in New York, then founded Camera Work and the 291 gallery. He put European and American pictorialism and later straight photography into one system of exhibition, magazine, sales and criticism. Photography acquired institutions of its own.
-
-The last 6 plates are period reference images, not works by the subject.
+The last 6 plates are period reference images, not works by the subject of this page.
 
 ### 291
 
-The gallery at 291 Fifth Avenue showed photography first, then Cézanne, Picasso and Matisse. Photographs and modern European painting shared one address, forcing viewers to accept them side by side. The space itself was the argument.
+The gallery at No. 291 Fifth Avenue showed photography first and then Cézanne, Picasso and Matisse. Photography and European modern painting shared one address, forcing the audience to acknowledge that the two could stand side by side. The space itself was the argument: photography was no longer the servant of painting but one language of art contemporary with it. The 291 gallery also showed African sculpture and Asian art, and was one of the most radical modern-art spaces of its time.
 
 ### The magazine
 
-Camera Work used photogravure on heavy paper, a few hundred copies an issue. It turned photographs from reproductions into publications that could be priced, subscribed and collected. Original issues in libraries remain primary material for the period.
+Camera Work was printed in photogravure on heavy paper, with only a few hundred copies per issue. It turned the photograph from a reproduction into a publication that could be priced, subscribed to and collected. Original issues in libraries today remain first-hand material for studying this period. Camera Work ran for 50 issues in total, from 1903 to 1917, carrying works and criticism by Stieglitz himself, White, Strand and others; it was the flagship publication of pictorialism.
 
 ### Secession and split
 
-The group later split between those who kept soft focus and hand printing and those who turned to sharp, direct modern images. The magazine closed in 1917 and the gallery shut. But its system of judgement, exhibition, criticism and collecting, was inherited intact by later museums.
+The Secession later broke apart inside: one wing continued soft focus and hand printing, another turned to sharp, direct modern images. The magazine ceased publication in 1917 and the gallery closed. But the system of evaluation it built, exhibition, criticism and collecting, was inherited intact by later museums. The signature event of the split was the turn of Strand, Moholy-Nagy and others to straight photography in the 1910s, parting ways with the pictorialist line.
 
-{{figure:auto-d8931f93}}
+### Key facts
 
-{{figure:1908-boy}}
+Alfred Stieglitz (1864–1946) is the father of American photographic modernism: he organised the forerunner of the Photo-Secession in 1893, held the Camera Club of New York exhibition in 1902, published the fifty issues of Camera Work from 1903 to 1917, opened the 291 gallery in 1905, and after 1925 turned to New York urban scenes, the Equivalents series. He also introduced Cézanne, Rodin, Matisse and others into the American display system, a central figure at the crossing of photography and modern art.
 
-{{figure:auto-1ee48dde}}
+### Misconceptions
 
-{{figure:auto-2870401a}}
+First, the Secession was not against photography: what it opposed was photography being treated as a lower medium, and it claimed that photography should enter the system of art. Second, the 291 gallery did not show only photography: it promoted European modern painting and sculpture at the same time, with photography an equal member rather than the protagonist. Third, the opposition of pictorialism and straight photography was not personal feud: it reflected two routes of photographic modernity, borrowing painting for legitimacy and establishing the self-sufficiency of the medium.
 
-{{figure:auto-28c47b2e}}
+### Influence and legacy
 
-{{figure:auto-3a4d3b45}}
-
-{{figure:auto-3e367596}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+The Secession built the institutional system of photography, exhibition, magazine, criticism, collecting; every later photography museum and biennial is an enlarged version of this mechanism. Stieglitz's theory of the Equivalents opened the expressionist route of photography and directly influenced twentieth-century gallery photography.

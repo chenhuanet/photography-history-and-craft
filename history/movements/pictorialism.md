@@ -155,33 +155,28 @@ updated: '2026-12-01'
 
 
 ## English
+Pictorialist photographers used soft focus, platinum printing, hand coating and collage to give photographs the texture and mood of painting. They organised salons, published magazines and fought for museum collections; but looking like painting also kept them under long suspicion: why should photography borrow the standards of painting? Pictorialism dominated the international salons from the 1880s to the 1910s. Its representative figures include Henry Peach Robinson of the British Linkaway and Edward Steichen of the United States, as well as early members of the Photo-Secession. They held that photography is art and must win recognition through the language of painting.
 
-Pictorialists used soft focus, platinum printing, hand coating and collage to give photographs painterly texture and mood. They organized salons, published magazines and sought museum collection; but looking like painting left them open to the question: why should photography borrow painting's standards?
+### Soft
 
-### Softness
+Soft focus lets outlines dissolve; the photograph no longer looks like evidence but like memory. Blur is a form of rhetoric: it gives everyday scenes emotion and distance. Soft focus was not a technical defect but a deliberate choice: the crispness of evidence was replaced by the haze of poetry.
 
-Soft focus dissolves contour until the photograph resembles memory rather than evidence. Blur is rhetoric: it gives ordinary scenes mood and distance.
+### Handwork
 
-### Hand
+Coating, printing and mounting all left the trace of the hand, and the photographer therefore more closely resembled a painter. Reproducibility was lowered, the sense of a unique work raised. Hand coating, such as gum dichromate and the oil process, made every print a work rather than a batch copy.
 
-Coating, printing and mounting leave traces of the hand, making the photographer more like a painter. Reproducibility is suppressed and the unique artwork is elevated.
+### The dispute
 
-### Quarrel
+Pictorialism won the museums, but it also pushed photography into the old hierarchy in which painting was higher. Later straight photography defined itself precisely against this hierarchy. In the early twentieth century, Strand, Weston and others counterattacked with the manifesto of straight photography, holding that photography should be faithful to the medium itself rather than imitate painting.
 
-Pictorialism won museum space but pushed photography into the old hierarchy of whether painting is higher. Straight photography later defined itself against that hierarchy.
+### Key facts
 
-{{figure:cle-99d2a31a}}
+The golden age of pictorialism was the 1880s to the 1910s: between 1889 and 1910, international photo salons were held frequently across Europe and America and pictorial works dominated. Stieglitz's Secession exhibition of 1902 and the magazine Camera Work were the institutional fulcrum of pictorialism. After the 1910s, straight photography rose and pictorialism gradually moved to the margins. From the 1960s to the 1980s pictorialism was re-evaluated; the legitimacy of photography as art was founded by it.
 
-{{figure:cle-41548604}}
+### Misconceptions
 
-{{figure:cle-54d5662f}}
+First, pictorialism was not technologically backward: soft focus and hand coating were deliberate artistic choices, not an inability to shoot sharply. Second, pictorialism does not equal decline: it established photography's artistic position within the salon and publishing system; straight photography rebelled standing on its shoulders. Third, pictorialism was not only about looking like painting: its self-understanding of the medium, that photography is expression rather than record, influenced the later expressionist photography.
 
-{{figure:cle-229c7f87}}
+### Influence and legacy
 
-{{figure:cle-f9ffbdab}}
-
-{{figure:auto-948a1c7e}}
-
-{{figure:auto-d8931f93}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Pictorialism won for photography artistic status and an institutional system, salons, magazines, collections. Its proposition that photography is expression leads directly to later gallery photography and the expressionist tradition; the today's acceptance of photography as art has its source in this dispute.

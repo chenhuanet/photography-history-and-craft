@@ -159,33 +159,28 @@ updated: '2026-12-01'
 
 
 ## English
-
-From Cairo markets to Kyoto geishas, nineteenth-century studios turned the exotic into a reproducible commodity. Backdrops, costumes and poses followed what buyers expected, and local people were hired to play themselves. The same negatives served tourism, colonial administration and anthropological classification at once.
+From the markets of Cairo to the geisha of Kyoto, nineteenth-century studios turned the exotic into a reproducible commodity. Backdrops, costumes and poses were arranged to match buyer expectations, and local people were hired to play themselves. These images served tourism, colonial administration and anthropological classification at once, drawing on the same batch of negatives. Photography travelled to the Middle East, North Africa and East Asia with colonial expansion in the mid-to-late nineteenth century; studios and real-view postcards made the East a living-room collection for European families, and into the early twentieth century such images remained the material base of Orientalist imagination.
 
 ### Who frames
 
-Backdrops, carpets, hookahs and fake windows were studio props. Sitters stood still through exposures of tens of seconds, often in clothes that were not their own. The local life in the picture is first of all the photographer's set design.
+Backdrops, carpets, hookahs and painted windows were all studio props. Sitters stood motionless through exposures lasting tens of seconds, wearing clothes that were often not their own. The local life in the picture is first a decision of the photographer's set design. The painted window and the backdrop were studio standards; the local was a stage that had been built.
 
 ### The urge to classify
 
-Besides views and streets, a whole genre showed types: Arabs, Indian dancers, Japanese musicians, one to a plate, numbered and located. Such pictures turned living people into entries, convenient for distant readers and for administrators counting them.
+Besides landscape and streets, another major genre was types: an Arab, an Indian dancer, a Japanese musician, one per plate, numbered and captioned with a place. These photographs turned living people into entries, convenient for distant readers consulting them and for administrators counting them. The numbering system of typological photographs shared one logic with the colonial archive: comparability outranks individuality.
 
 ### Reading against the grain
 
-These negatives can be read against the grain: expressions, gestures and glances at the lens often exceed what the set demanded. Look first for the places where the sitter does not comply; there the sitter's own time begins.
+These negatives can also be read against the grain: a sitter's expression, gesture or a stolen glance at the lens often overflows the demands of the set. When looking at Orientalist images, find first the moments of non-compliance; there begins the sitter's own time. Reading against the grain is not a denial of the colonial context; it recovers the traces of the individual pressed down by the set.
 
-{{figure:cle-0d92f1c7}}
+### Key facts
 
-{{figure:cle-10acabe2}}
+In the mid-to-late nineteenth century the main production sites of Orientalist photography included the studios of Cairo, Istanbul, Bombay, Shanghai and Kyoto; the buyers were European tourists, colonial officials and scholars. In the early twentieth century such images circulated at scale through postcards, lantern slides and illustrated guides. In the later twentieth century Edward Said's Orientalism (1978) provided the critical framework for asking who imagines the East, and many museums today have relabelled the production contexts of these photographs.
 
-{{figure:cle-1233d2c3}}
+### Misconceptions
 
-{{figure:cle-1d5901cf}}
+First, Orientalist photographs are not local documentary: backdrops, costumes and poses were mostly arranged to buyer expectations; they are an East that was produced. Second, local photographers took part in the production: many studios were run by local people who knew the market's expectations and earned a living through images; responsibility cannot be pushed entirely onto European visitors. Third, reading against the grain is not decolonisation: recovering individual traces is only the first step; rebuilding the historical context is the goal.
 
-{{figure:cle-26411205}}
+### Influence and legacy
 
-{{figure:cle-29a4f29c}}
-
-{{figure:cle-2e4f1ddc}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Orientalist photography shaped the Western visual imagination of the East, an influence that continues in Hollywood film, tourism promotion and museum display today. Its critical studies, in the Said tradition, remind us that images do not only reflect reality; they also help manufacture the Other.

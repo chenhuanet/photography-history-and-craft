@@ -156,33 +156,28 @@ updated: '2026-12-01'
 
 
 ## English
-
-From rocket cameras in 1946 to Mercury and Apollo in the 1960s, then Hubble and Webb, space imaging kept turning the unseen into photographs. It is both scientific data and public spectacle; the blue Earth, the lunar footprint and nebula images became global pictures.
+From the rocket camera of 1946 to Mercury and Apollo in the 1960s, and on to Hubble and Webb, space imaging has kept turning the invisible into photographs. It is both scientific data and public spectacle; the blue Earth, the footprints on the Moon and the maps of nebulae have all become global images. The start of space imaging lies earlier than public memory: in October 1946 the first American V-2 rocket carried a camera that photographed the edge of space; after Sputnik in 1957 and Gagarin in 1961, space imagery entered public view; the Apollo programme, with the lunar landings of 1969 to 1972, turned the panorama of Earth into an image shared worldwide.
 
 ### Distance
 
-Space imaging shrinks Earth to a sphere and brings planets close to the screen. Technology compresses distance, and viewers gain a position outside themselves.
+Space imaging shrinks the Earth into a ball and brings the planets close to the screen. Distance is compressed by technology, and the viewer gains a position from which to see the self from outside. The view of Earth from space, such as Earthrise taken by Apollo 8 in 1968, reshaped the imagination of the environmental movement.
 
 ### Data
 
-Many space images are not simply taken but assembled from sensor data through band mapping. Colour may translate invisible wavelengths; spectacle rests on encoding.
+Many space images are not taken but computed: sensor data mapped through bands and composited. Colour may be a translation of invisible bands; behind the spectacle lies a system of coding. The colour nebula images of Hubble and Webb are mostly composites of multiple grayscale band images: infrared, ultraviolet and visible channels each correspond to one colour; the colour is translation, not restoration.
 
 ### Spectacle
 
-Blue Earth and nebula images entered posters, advertising and classrooms, and scientific images became popular culture. Spectacle wins budgets and compresses complex data into a good-looking picture.
+The blue Earth and the nebula images enter posters, advertising and classrooms, and scientific images become mass culture. Spectacle wins budgets for projects, and it also compresses complex data into one good-looking picture. The double identity of space imagery, data and spectacle, has always been the central tension of science communication: data is compressed for circulation, and circulation may lose information.
 
-{{figure:auto-6fb5ef3d}}
+### Key facts
 
-{{figure:auto-ff97f9c4}}
+The V-2 rocket camera took the first photograph from the edge of space in 1946; Sputnik of 1957 and Gagarin of 1961 opened crewed space imagery. Apollo 11 landed on the Moon in 1969, and lunar imagery became globally broadcast images. Hubble entered orbit in 1990 and Webb was launched in 2021, bringing deep-space imagery into a multi-band era. Today space imagery is produced jointly by NASA, ESA and commercial spaceflight; much data is opened through public archives, a medium shared by science and the public.
 
-{{figure:auto-9faed094}}
+### Misconceptions
 
-{{figure:auto-e51085cd}}
+First, space imaging is not a simple extension of the photograph: multispectral compositing and data mapping make it first of all scientific data, and an image only second. Second, colour is not true colour: the translation of invisible bands needs annotation, or coding will be taken for restoration. Third, spectacle does not equal anti-science: budgets and public interest depend on spectacle; the question is what is lost when data is compressed.
 
-{{figure:auto-8d1f51a9}}
+### Influence and legacy
 
-{{figure:auto-2c18eb8a}}
-
-{{figure:auto-3d26286d}}
-
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+Space imaging reshaped the human self-image: the wholeness of Earth, the fragility of the planet and the scale of the cosmos all entered public consciousness through it. Its logic of data compositing also leads on to later remote sensing, medical imaging and computational imaging.
