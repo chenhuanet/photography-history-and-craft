@@ -43,7 +43,7 @@ evidence:
   catalog_id: '2026.69'
   reference_url: https://www.clevelandart.org/art/2026.69
   checked_at: '2026-11-09'
-  status: verified
+  status: 已核对源站著录
 audit:
   run_id: review-20261109-124008
   reviewer: AI 自动审核 v0.1（无人工复核）
