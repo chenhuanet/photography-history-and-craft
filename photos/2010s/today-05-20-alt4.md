@@ -21,6 +21,8 @@ source_short: Commons
 source_url: https://commons.wikimedia.org/wiki/File:Oklahoma_Gov._Mary_Fallin,_second_from_right,_stands_with_a_family_that_survived_the_May_20,_2013,_tornado_in_Moore,_Okla.,_May_28,_2013_130528-Z-VF620-4765.jpg
 page_url: https://commons.wikimedia.org/wiki/File:Oklahoma_Gov._Mary_Fallin,_second_from_right,_stands_with_a_family_that_survived_the_May_20,_2013,_tornado_in_Moore,_Okla.,_May_28,_2013_130528-Z-VF620-4765.jpg
 license: Public domain
+license_url: https://commons.wikimedia.org/wiki/Commons:Licensing
+fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true

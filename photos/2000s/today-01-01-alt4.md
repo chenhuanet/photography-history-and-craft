@@ -21,6 +21,8 @@ source_short: Commons
 source_url: https://commons.wikimedia.org/wiki/File:23-3-06,_Boeing_737-400,_Adam_Air,_CGK_PK-KKW.jpg
 page_url: https://commons.wikimedia.org/wiki/File:23-3-06,_Boeing_737-400,_Adam_Air,_CGK_PK-KKW.jpg
 license: CC BY 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+fetched_at: '2026-11-16'
 tier: L1
 rights_status: CC 授权
 commercial_ok: true

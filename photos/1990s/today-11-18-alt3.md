@@ -21,6 +21,8 @@ source_short: Commons
 source_url: https://commons.wikimedia.org/wiki/File:Khalid_A._Al_Falih_-_World_Economic_Forum_Annual_Meeting_2012.jpg
 page_url: https://commons.wikimedia.org/wiki/File:Khalid_A._Al_Falih_-_World_Economic_Forum_Annual_Meeting_2012.jpg
 license: CC BY-SA 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+fetched_at: '2026-11-16'
 tier: L1
 rights_status: CC 授权
 commercial_ok: true

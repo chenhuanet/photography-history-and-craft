@@ -21,6 +21,8 @@ source_short: Commons
 source_url: https://commons.wikimedia.org/wiki/File:Shown_here_May_22,_2013,_is_an_aerial_view_of_homes_destroyed_by_a_tornado_in_Moore,_Okla_130522-F-IE715-379.jpg
 page_url: https://commons.wikimedia.org/wiki/File:Shown_here_May_22,_2013,_is_an_aerial_view_of_homes_destroyed_by_a_tornado_in_Moore,_Okla_130522-F-IE715-379.jpg
 license: Public domain
+license_url: https://commons.wikimedia.org/wiki/Commons:Licensing
+fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true

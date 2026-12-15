@@ -21,6 +21,8 @@ source_short: Commons
 source_url: https://commons.wikimedia.org/wiki/File:May_20,_2013_Moore,_Oklahoma_tornado_search_and_rescue.jpg
 page_url: https://commons.wikimedia.org/wiki/File:May_20,_2013_Moore,_Oklahoma_tornado_search_and_rescue.jpg
 license: Public domain
+license_url: https://commons.wikimedia.org/wiki/Commons:Licensing
+fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true

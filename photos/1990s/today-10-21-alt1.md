@@ -21,6 +21,8 @@ source_short: Commons
 source_url: https://commons.wikimedia.org/wiki/File:Dancers_in_Green_and_Yellow_by_Edgar_Degas,_c._1903.jpg
 page_url: https://commons.wikimedia.org/wiki/File:Dancers_in_Green_and_Yellow_by_Edgar_Degas,_c._1903.jpg
 license: Public domain
+license_url: https://commons.wikimedia.org/wiki/Commons:Licensing
+fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true

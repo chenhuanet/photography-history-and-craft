@@ -21,6 +21,8 @@ source_short: Commons
 source_url: https://commons.wikimedia.org/wiki/File:The_storm-ravaged_Moore_Medical_Center,_part_of_the_Norman_Regional_Health_System,_stands_in_Moore,_Okla.,_May_21,_2013,_a_day_after_an_EF5_tornado_with_winds_exceeding_200_miles_per_hour_tore_through_130521-F-QW604-902.jpg
 page_url: https://commons.wikimedia.org/wiki/File:The_storm-ravaged_Moore_Medical_Center,_part_of_the_Norman_Regional_Health_System,_stands_in_Moore,_Okla.,_May_21,_2013,_a_day_after_an_EF5_tornado_with_winds_exceeding_200_miles_per_hour_tore_through_130521-F-QW604-902.jpg
 license: Public domain
+license_url: https://commons.wikimedia.org/wiki/Commons:Licensing
+fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true

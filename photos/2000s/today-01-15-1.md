@@ -21,6 +21,8 @@ source_short: Commons
 source_url: https://commons.wikimedia.org/wiki/File:US_Air_Flight_1549_rescue_efforts.jpg
 page_url: https://commons.wikimedia.org/wiki/File:US_Air_Flight_1549_rescue_efforts.jpg
 license: Public domain
+license_url: https://commons.wikimedia.org/wiki/Commons:Licensing
+fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true

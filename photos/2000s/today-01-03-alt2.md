@@ -21,6 +21,8 @@ source_short: Commons
 source_url: https://commons.wikimedia.org/wiki/File:145fm_-_Flash_Airlines_Boeing_737-3Q8,_SU-ZCF@CDG,11.08.2001_-_Flickr_-_Aero_Icarus.jpg
 page_url: https://commons.wikimedia.org/wiki/File:145fm_-_Flash_Airlines_Boeing_737-3Q8,_SU-ZCF@CDG,11.08.2001_-_Flickr_-_Aero_Icarus.jpg
 license: CC BY-SA 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+fetched_at: '2026-11-16'
 tier: L1
 rights_status: CC 授权
 commercial_ok: true

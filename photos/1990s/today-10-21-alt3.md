@@ -21,6 +21,8 @@ source_short: Commons
 source_url: https://commons.wikimedia.org/wiki/File:Claude_Monet._The_Palazzo_Ducale,_Seen_from_San_Giorgio_Maggiore_(Le_Palais_Ducal_vu_de_Saint-Georges_Majeur),_1908_(48813686101).jpg
 page_url: https://commons.wikimedia.org/wiki/File:Claude_Monet._The_Palazzo_Ducale,_Seen_from_San_Giorgio_Maggiore_(Le_Palais_Ducal_vu_de_Saint-Georges_Majeur),_1908_(48813686101).jpg
 license: Public domain
+license_url: https://commons.wikimedia.org/wiki/Commons:Licensing
+fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true

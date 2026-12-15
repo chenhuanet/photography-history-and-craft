@@ -21,6 +21,8 @@ source_short: Commons
 source_url: https://commons.wikimedia.org/wiki/File:Disposizione_Detriti_Volo_Adam_Air_574.PNG
 page_url: https://commons.wikimedia.org/wiki/File:Disposizione_Detriti_Volo_Adam_Air_574.PNG
 license: CC BY-SA 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+fetched_at: '2026-11-16'
 tier: L1
 rights_status: CC 授权
 commercial_ok: true

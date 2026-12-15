@@ -21,6 +21,8 @@ source_short: Commons
 source_url: https://commons.wikimedia.org/wiki/File:Fernand_Léger,_1911-1912,_Les_Fumeurs_(The_Smokers),_oil_on_canvas,_129.2_x_96.5_cm,_Solomon_R._Guggenheim_Museum,_New_York..jpg
 page_url: https://commons.wikimedia.org/wiki/File:Fernand_Léger,_1911-1912,_Les_Fumeurs_(The_Smokers),_oil_on_canvas,_129.2_x_96.5_cm,_Solomon_R._Guggenheim_Museum,_New_York..jpg
 license: Public domain
+license_url: https://commons.wikimedia.org/wiki/Commons:Licensing
+fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true

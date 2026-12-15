@@ -21,6 +21,8 @@ source_short: Commons
 source_url: https://commons.wikimedia.org/wiki/File:Boats_left_nearby_the_'costanera'_for_safety_in_Pichilemu,_March_11,_2011.jpg
 page_url: https://commons.wikimedia.org/wiki/File:Boats_left_nearby_the_'costanera'_for_safety_in_Pichilemu,_March_11,_2011.jpg
 license: CC BY-SA 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+fetched_at: '2026-11-16'
 tier: L1
 rights_status: CC 授权
 commercial_ok: true

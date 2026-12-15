@@ -21,6 +21,8 @@ source_short: Commons
 source_url: https://commons.wikimedia.org/wiki/File:Anti_nuclear_rally_in_Tokyo_on_Sunday_27_March_2011.JPG
 page_url: https://commons.wikimedia.org/wiki/File:Anti_nuclear_rally_in_Tokyo_on_Sunday_27_March_2011.JPG
 license: Public domain
+license_url: https://commons.wikimedia.org/wiki/Commons:Licensing
+fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true
