@@ -1,0 +1,80 @@
+{
+  "title_zh": "摄影通史",
+  "title_en": "A General History of Photography",
+  "intro_zh": "9 卷 72 讲，从暗箱前史到数字与人工智能时代。",
+  "intro_en": "Nine volumes and 72 lectures, from the camera obscura to the digital and AI era.",
+  "stages": [
+    {
+      "n": 1,
+      "title_zh": "摄影的发明（前史—1860）",
+      "title_en": "The Invention of Photography (Prehistory to 1860)",
+      "goal_zh": "按卷顺序理解摄影媒介、图像与社会的关系。",
+      "goal_en": "Understand the relation between photographic media, images and society in chronological order.",
+      "lessons": 8
+    },
+    {
+      "n": 2,
+      "title_zh": "摄影的扩张（1860—1880）",
+      "title_en": "Expansion of Photography (1860-1880)",
+      "goal_zh": "按卷顺序理解摄影媒介、图像与社会的关系。",
+      "goal_en": "Understand the relation between photographic media, images and society in chronological order.",
+      "lessons": 8
+    },
+    {
+      "n": 3,
+      "title_zh": "作为艺术的摄影（1880—1914）",
+      "title_en": "Photography as Art (1880-1914)",
+      "goal_zh": "按卷顺序理解摄影媒介、图像与社会的关系。",
+      "goal_en": "Understand the relation between photographic media, images and society in chronological order.",
+      "lessons": 8
+    },
+    {
+      "n": 4,
+      "title_zh": "现代主义与大众媒介（1914—1945）",
+      "title_en": "Modernism and Mass Media (1914-1945)",
+      "goal_zh": "按卷顺序理解摄影媒介、图像与社会的关系。",
+      "goal_en": "Understand the relation between photographic media, images and society in chronological order.",
+      "lessons": 8
+    },
+    {
+      "n": 5,
+      "title_zh": "战后摄影与主观纪实（1945—1970）",
+      "title_en": "Postwar Photography and Subjective Documentary (1945-1970)",
+      "goal_zh": "按卷顺序理解摄影媒介、图像与社会的关系。",
+      "goal_en": "Understand the relation between photographic media, images and society in chronological order.",
+      "lessons": 8
+    },
+    {
+      "n": 6,
+      "title_zh": "观念、彩色与新地形（1970—1990）",
+      "title_en": "Conceptual, Colour and New Topographics (1970-1990)",
+      "goal_zh": "按卷顺序理解摄影媒介、图像与社会的关系。",
+      "goal_en": "Understand the relation between photographic media, images and society in chronological order.",
+      "lessons": 8
+    },
+    {
+      "n": 7,
+      "title_zh": "数字转向（1990—2010）",
+      "title_en": "The Digital Turn (1990-2010)",
+      "goal_zh": "按卷顺序理解摄影媒介、图像与社会的关系。",
+      "goal_en": "Understand the relation between photographic media, images and society in chronological order.",
+      "lessons": 8
+    },
+    {
+      "n": 8,
+      "title_zh": "当代摄影与全球视野（2010—至今）",
+      "title_en": "Contemporary Photography and Global Perspectives (2010-today)",
+      "goal_zh": "按卷顺序理解摄影媒介、图像与社会的关系。",
+      "goal_en": "Understand the relation between photographic media, images and society in chronological order.",
+      "lessons": 8
+    },
+    {
+      "n": 9,
+      "title_zh": "跨卷专题：媒介、社会与身份",
+      "title_en": "Cross-volume Themes: Medium, Society and Identity",
+      "goal_zh": "按卷顺序理解摄影媒介、图像与社会的关系。",
+      "goal_en": "Understand the relation between photographic media, images and society in chronological order.",
+      "lessons": 8
+    }
+  ]
+}

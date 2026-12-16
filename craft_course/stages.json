@@ -1,0 +1,88 @@
+{
+  "title_zh": "摄影全科课程",
+  "title_en": "Photography Foundation Course",
+  "intro_zh": "10 个阶段、117 课：从拿起相机到独立交付一组完整作品。",
+  "intro_en": "Ten stages and 117 lessons: from holding a camera to delivering a complete body of work.",
+  "stages": [
+    {
+      "n": 1,
+      "title_zh": "认识摄影与第一张照片",
+      "title_en": "Meet Photography and Your First Photo",
+      "goal_zh": "建立能力地图，完成第一张可控的照片。",
+      "goal_en": "Stage goal: Meet Photography and Your First Photo",
+      "lessons": 5
+    },
+    {
+      "n": 2,
+      "title_zh": "曝光与测光",
+      "title_en": "Exposure and Metering",
+      "goal_zh": "理解曝光三要素，学会测光与曝光补偿。",
+      "goal_en": "Stage goal: Exposure and Metering",
+      "lessons": 12
+    },
+    {
+      "n": 3,
+      "title_zh": "对焦、景深与清晰",
+      "title_en": "Focus, Depth of Field and Sharpness",
+      "goal_zh": "把焦点放在该放的位置，理解景深与清晰度链。",
+      "goal_en": "Stage goal: Focus, Depth of Field and Sharpness",
+      "lessons": 10
+    },
+    {
+      "n": 4,
+      "title_zh": "镜头与视角",
+      "title_en": "Lenses and Perspective",
+      "goal_zh": "按视角与透视选择镜头，而不是按参数表。",
+      "goal_en": "Stage goal: Lenses and Perspective",
+      "lessons": 10
+    },
+    {
+      "n": 5,
+      "title_zh": "构图与角度",
+      "title_en": "Composition and Point of View",
+      "goal_zh": "用取景、线条、框架与留白组织画面。",
+      "goal_en": "Stage goal: Composition and Point of View",
+      "lessons": 13
+    },
+    {
+      "n": 6,
+      "title_zh": "光线与用光",
+      "title_en": "Light and Lighting",
+      "goal_zh": "辨认光位与光质，完成自然光与人工光布光。",
+      "goal_en": "Stage goal: Light and Lighting",
+      "lessons": 12
+    },
+    {
+      "n": 7,
+      "title_zh": "色彩与影调",
+      "title_en": "Colour and Tone",
+      "goal_zh": "管理白平衡、色彩空间与黑白影调。",
+      "goal_en": "Stage goal: Colour and Tone",
+      "lessons": 10
+    },
+    {
+      "n": 8,
+      "title_zh": "题材实战",
+      "title_en": "Genre Practice",
+      "goal_zh": "人像/风光/街拍/纪实/静物/建筑等题材的可执行流程。",
+      "goal_en": "Stage goal: Genre Practice",
+      "lessons": 19
+    },
+    {
+      "n": 9,
+      "title_zh": "胶片与暗房",
+      "title_en": "Film and Darkroom",
+      "goal_zh": "从装卷、测光到冲洗、扫描与传统工艺。",
+      "goal_en": "Stage goal: Film and Darkroom",
+      "lessons": 12
+    },
+    {
+      "n": 10,
+      "title_zh": "后期、输出与呈现",
+      "title_en": "Post-processing, Output and Presentation",
+      "goal_zh": "完成后期、打印、编辑与一组可交付的结业作品。",
+      "goal_en": "Stage goal: Post-processing, Output and Presentation",
+      "lessons": 14
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Photography lesson frontmatter",
+  "type": "object",
+  "required": [
+    "id",
+    "kind",
+    "stage",
+    "order",
+    "title_zh",
+    "title_en",
+    "objectives_zh",
+    "objectives_en",
+    "practice_zh",
+    "practice_en",
+    "checklist_zh",
+    "checklist_en",
+    "entries"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "kind": {
+      "const": "lesson"
+    },
+    "stage": {
+      "type": "integer"
+    },
+    "order": {
+      "type": "integer"
+    },
+    "entries": {
+      "type": "array"
+    }
+  }
+}
