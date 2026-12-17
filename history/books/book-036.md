@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 《《良友》》是 1926—1945 年前后的摄影文献。
-  en: '"The Young Companion" is a photographic text dated around 1926—1945.'
+- zh: 《《良友》》：民国都市文化与图像现代性。
+  en: '"The Young Companion": a photographic text; see the entry body for its content and publishing context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -25,6 +25,7 @@ group: 期刊画报
 year: 1926—1945
 object_type: 摄影文献
 ---
+
 
 
 ## 中文

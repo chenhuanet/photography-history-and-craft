@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 《迈耶罗维茨《开普莱特》》是 1978 年前后的摄影文献。
-  en: '"Joel Meyerowitz, Cape Light" is a photographic text dated around 1978.'
+- zh: 《迈耶罗维茨《开普莱特》》：彩色风景与光色艺术的转折。
+  en: '"Joel Meyerowitz, Cape Light": a photographic text; see the entry body for its content and publishing context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -25,6 +25,7 @@ group: 摄影书
 year: '1978'
 object_type: 摄影文献
 ---
+
 
 
 ## 中文

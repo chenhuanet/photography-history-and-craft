@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: Photoshop 与数字暗房是摄影技术器材条目。
-  en: Photoshop and Digital Darkroom is an entry on photographic technology or equipment.
+- zh: Photoshop 与数字暗房：图层、选区与合成重塑后期与真实性。
+  en: 'Photoshop and Digital Darkroom: a photographic technology or equipment; see the entry body for its principle and impact.'
 - zh: 其原理、迭代与使用影响见正文。
   en: Its principle, development and impact are described in the entry body.
 - zh: 技术改变拍摄、流通与观看的可能，应放回制度与使用语境理解。
@@ -25,6 +25,7 @@ group: F 数字与软件
 era: 1990 年
 object_type: 摄影技术器材
 ---
+
 
 
 ## 中文

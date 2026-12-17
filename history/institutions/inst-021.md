@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 1989 The Art of Fixing a Shadow是 1989 年前后的摄影机构、展览或市场条目。
-  en: The Art of Fixing a Shadow is a photography institution, exhibition or market entry dated around 1989.
+- zh: 1989 The Art of Fixing a Shadow：国家美术馆与芝加哥艺术学院摄影史大展。
+  en: 'The Art of Fixing a Shadow: a photography institution, exhibition or market entry; see the entry body for its history and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -25,6 +25,7 @@ group: 里程碑展览
 year: '1989'
 object_type: 摄影机构展览市场
 ---
+
 
 
 ## 中文

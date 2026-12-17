@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 《《Regards》》是 1932 年以后 年前后的摄影文献。
-  en: '"Regards" is a photographic text dated around 1932  .'
+- zh: 《《Regards》》：法国左翼画报与新闻摄影。
+  en: '"Regards": a photographic text; see the entry body for its content and publishing context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -25,6 +25,7 @@ group: 期刊画报
 year: 1932 年以后
 object_type: 摄影文献
 ---
+
 
 
 ## 中文

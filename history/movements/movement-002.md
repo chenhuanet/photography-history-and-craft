@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 抽象摄影是摄影史上的流派、媒介或实践条目。
-  en: Abstract Photography is an entry on a photographic movement, tendency, medium or practice.
+- zh: 抽象摄影：去除具体物象，以光、形、肌理与暗房/数字操作探索纯粹视觉。
+  en: 'Abstract Photography: a photographic movement or practice; see the entry body for its claims and context.'
 - zh: 其核心特征与历史语境见正文。
   en: Its core traits and historical context are described in the entry body.
 - zh: 应把它作为流派/实践参照，结合作品与制度证据阅读。
@@ -26,6 +26,7 @@ period: 20 世纪初至今
 region: 全球
 object_type: 摄影流派与实践
 ---
+
 
 
 ## 中文

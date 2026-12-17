@@ -11,8 +11,9 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 《塞库拉《摄影意义的发明》》是 1975 年前后的摄影文献。
-  en: '"Allan Sekula, The Invention of Photographic Meaning" is a photographic text dated around 1975.'
+- zh: 《塞库拉《摄影意义的发明》》：语境、框架与档案如何生产照片意义。
+  en: '"Allan Sekula, The Invention of Photographic Meaning": a photographic text; see the entry body for its content and publishing
+    context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -25,6 +26,7 @@ group: 理论文本
 year: '1975'
 object_type: 摄影文献
 ---
+
 
 
 ## 中文

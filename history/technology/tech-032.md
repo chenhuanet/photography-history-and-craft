@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 卤化银感光是摄影技术器材条目。
-  en: Silver Halide Sensitivity is an entry on photographic technology or equipment.
+- zh: 卤化银感光：银盐见光分解，是摄影化学的基础。
+  en: 'Silver Halide Sensitivity: a photographic technology or equipment; see the entry body for its principle and impact.'
 - zh: 其原理、迭代与使用影响见正文。
   en: Its principle, development and impact are described in the entry body.
 - zh: 技术改变拍摄、流通与观看的可能，应放回制度与使用语境理解。
@@ -25,6 +25,7 @@ group: C 胶片与化学
 era: 1727 年起
 object_type: 摄影技术器材
 ---
+
 
 
 ## 中文

@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 哈苏基金会是 1979 年 年前后的摄影机构、展览或市场条目。
-  en: Hasselblad Foundation is a photography institution, exhibition or market entry dated around 1979  .
+- zh: 哈苏基金会：哈苏摄影奖与哥德堡展览研究。
+  en: 'Hasselblad Foundation: a photography institution, exhibition or market entry; see the entry body for its history and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -25,6 +25,7 @@ group: 奖项节展市场
 year: 1979 年
 object_type: 摄影机构展览市场
 ---
+
 
 
 ## 中文

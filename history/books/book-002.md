@@ -11,8 +11,9 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 《本雅明《机械复制时代的艺术作品》》是 1935/1936 年前后的摄影文献。
-  en: '"Walter Benjamin, The Work of Art in the Age of Mechanical Reproduction" is a photographic text dated around 1935/1936.'
+- zh: 《本雅明《机械复制时代的艺术作品》》：机械复制削弱原作灵光，改变艺术政治。
+  en: '"Walter Benjamin, The Work of Art in the Age of Mechanical Reproduction": a photographic text; see the entry body for its content
+    and publishing context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -25,6 +26,7 @@ group: 理论文本
 year: 1935/1936
 object_type: 摄影文献
 ---
+
 
 
 ## 中文

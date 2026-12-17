@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 《肖尔《不寻常之地》》是 1982 年前后的摄影文献。
-  en: '"Stephen Shore, Uncommon Places" is a photographic text dated around 1982.'
+- zh: 《肖尔《不寻常之地》》：大画幅彩色公路与日常景观。
+  en: '"Stephen Shore, Uncommon Places": a photographic text; see the entry body for its content and publishing context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -25,6 +25,7 @@ group: 摄影书
 year: '1982'
 object_type: 摄影文献
 ---
+
 
 
 ## 中文

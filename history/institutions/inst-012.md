@@ -11,8 +11,9 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 圣保罗影像与声音博物馆（MIS）是 1970 年 年前后的摄影机构、展览或市场条目。
-  en: Museu da Imagem e do Som, São Paulo is a photography institution, exhibition or market entry dated around 1970  .
+- zh: 圣保罗影像与声音博物馆（MIS）：巴西影像、声音与摄影档案。
+  en: 'Museu da Imagem e do Som, São Paulo: a photography institution, exhibition or market entry; see the entry body for its history
+    and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -25,6 +26,7 @@ group: 博物馆与机构
 year: 1970 年
 object_type: 摄影机构展览市场
 ---
+
 
 
 ## 中文

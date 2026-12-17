@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 《米歇尔《图像理论》》是 1994 年前后的摄影文献。
-  en: '"W. J. T. Mitchell, Picture Theory" is a photographic text dated around 1994.'
+- zh: 《米歇尔《图像理论》》：图像转向、元图像与图文关系。
+  en: '"W. J. T. Mitchell, Picture Theory": a photographic text; see the entry body for its content and publishing context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -25,6 +25,7 @@ group: 理论文本
 year: '1994'
 object_type: 摄影文献
 ---
+
 
 
 ## 中文

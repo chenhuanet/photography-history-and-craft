@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 无反相机是摄影技术器材条目。
-  en: Mirrorless Camera is an entry on photographic technology or equipment.
+- zh: 无反相机：取消反光镜，短片幅与电子取景成为主流。
+  en: 'Mirrorless Camera: a photographic technology or equipment; see the entry body for its principle and impact.'
 - zh: 其原理、迭代与使用影响见正文。
   en: Its principle, development and impact are described in the entry body.
 - zh: 技术改变拍摄、流通与观看的可能，应放回制度与使用语境理解。
@@ -25,6 +25,7 @@ group: A 相机与机身
 era: 2008 年以后
 object_type: 摄影技术器材
 ---
+
 
 
 ## 中文

@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 1967 New Documents是 1967 年前后的摄影机构、展览或市场条目。
-  en: New Documents is a photography institution, exhibition or market entry dated around 1967.
+- zh: 1967 New Documents：阿勃丝、弗兰克、温诺格兰德重新定义纪实。
+  en: 'New Documents: a photography institution, exhibition or market entry; see the entry body for its history and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -25,6 +25,7 @@ group: 里程碑展览
 year: '1967'
 object_type: 摄影机构展览市场
 ---
+
 
 
 ## 中文

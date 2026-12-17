@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 后摄影是摄影史上的流派、媒介或实践条目。
-  en: Post-Photography is an entry on a photographic movement, tendency, medium or practice.
+- zh: 后摄影：在数字泛滥与图像饱和中重新思考摄影的本体与作者。
+  en: 'Post-Photography: a photographic movement or practice; see the entry body for its claims and context.'
 - zh: 其核心特征与历史语境见正文。
   en: Its core traits and historical context are described in the entry body.
 - zh: 应把它作为流派/实践参照，结合作品与制度证据阅读。
@@ -26,6 +26,7 @@ period: 1990 年代以后
 region: 全球
 object_type: 摄影流派与实践
 ---
+
 
 
 ## 中文

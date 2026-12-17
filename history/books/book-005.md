@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 《伯格《观看之道》》是 1972 年前后的摄影文献。
-  en: '"John Berger, Ways of Seeing" is a photographic text dated around 1972.'
+- zh: 《伯格《观看之道》》：图像复制、凝视、广告与性别政治。
+  en: '"John Berger, Ways of Seeing": a photographic text; see the entry body for its content and publishing context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -25,6 +25,7 @@ group: 理论文本
 year: '1972'
 object_type: 摄影文献
 ---
+
 
 
 ## 中文

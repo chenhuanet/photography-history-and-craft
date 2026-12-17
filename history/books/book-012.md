@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 《德波《景观社会》》是 1967 年前后的摄影文献。
-  en: '"Guy Debord, The Society of the Spectacle" is a photographic text dated around 1967.'
+- zh: 《德波《景观社会》》：景观、商品与图像对社会生活的支配。
+  en: '"Guy Debord, The Society of the Spectacle": a photographic text; see the entry body for its content and publishing context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -25,6 +25,7 @@ group: 理论文本
 year: '1967'
 object_type: 摄影文献
 ---
+
 
 
 ## 中文

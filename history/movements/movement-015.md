@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 杜塞尔多夫学派是摄影史上的流派、媒介或实践条目。
-  en: Düsseldorf School is an entry on a photographic movement, tendency, medium or practice.
+- zh: 杜塞尔多夫学派：贝歇夫妇的类型学训练，大画幅、网格与冷静客观。
+  en: 'Düsseldorf School: a photographic movement or practice; see the entry body for its claims and context.'
 - zh: 其核心特征与历史语境见正文。
   en: Its core traits and historical context are described in the entry body.
 - zh: 应把它作为流派/实践参照，结合作品与制度证据阅读。
@@ -26,6 +26,7 @@ period: 1970—2000 年代
 region: 德国
 object_type: 摄影流派与实践
 ---
+
 
 
 ## 中文

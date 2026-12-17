@@ -11,8 +11,9 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 《傅拉瑟《迈向摄影哲学》》是 1983 年前后的摄影文献。
-  en: '"Vilém Flusser, Towards a Philosophy of Photography" is a photographic text dated around 1983.'
+- zh: 《傅拉瑟《迈向摄影哲学》》：把摄影视为装置、程序与姿势的技术图像。
+  en: '"Vilém Flusser, Towards a Philosophy of Photography": a photographic text; see the entry body for its content and publishing
+    context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -25,6 +26,7 @@ group: 理论文本
 year: '1983'
 object_type: 摄影文献
 ---
+
 
 
 ## 中文

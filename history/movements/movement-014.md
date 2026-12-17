@@ -11,8 +11,8 @@ license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
-- zh: 社会风景是摄影史上的流派、媒介或实践条目。
-  en: Social Landscape is an entry on a photographic movement, tendency, medium or practice.
+- zh: 社会风景：把道路、广告牌、商店与郊区作为社会结构与消费文化的风景。
+  en: 'Social Landscape: a photographic movement or practice; see the entry body for its claims and context.'
 - zh: 其核心特征与历史语境见正文。
   en: Its core traits and historical context are described in the entry body.
 - zh: 应把它作为流派/实践参照，结合作品与制度证据阅读。
@@ -26,6 +26,7 @@ period: 1960—1970 年代
 region: 美国
 object_type: 摄影流派与实践
 ---
+
 
 
 ## 中文
