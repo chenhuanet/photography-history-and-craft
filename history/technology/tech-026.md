@@ -1,17 +1,72 @@
 ---
 id: tech-026
-title_zh: 技术器材 026
-title_en: Tech 026
-dek_zh: 摄影史 技术器材 资料库条目。
-dek_en: Photography history tech reference entry.
-date: '2026-12-16'
+collection: technology
+site: photo
+title_zh: 非球面镜片
+title_en: Aspherical Lens
+dek_zh: 非球面镜片：B 镜头与光学，20 世纪后期。
+dek_en: 'Aspherical Lens: a photographic technology or equipment entry.'
+date: '2026-12-17'
 license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
+key_facts:
+- zh: 非球面镜片是摄影技术器材条目。
+  en: Aspherical Lens is an entry on photographic technology or equipment.
+- zh: 其原理、迭代与使用影响见正文。
+  en: Its principle, development and impact are described in the entry body.
+- zh: 技术改变拍摄、流通与观看的可能，应放回制度与使用语境理解。
+  en: Technology reshapes making, circulation and viewing within institutions.
+sources:
+- title: 摄影史站编写组，《摄影史站全史内容体系升级计划（2026-12-15）》第 4.4 节
+- title: Michael R. Peres (ed.), The Focal Encyclopedia of Photography, 4th ed., 2007
+- title: George Eastman Museum, technology collection records
+group: B 镜头与光学
+era: 20 世纪后期
+object_type: 摄影技术器材
 ---
+
 
 ## 中文
 
-本条为摄影史技术器材资料库条目，记录相关人物、作品、技术、文献或机构的基本信息、年代、来源与关联条目。
+非球面镜片（Aspherical Lens）属于B 镜头与光学，出现或流行于20 世纪后期。一句话概括：校正球差，减少镜片与提高大光圈画质。技术条目不是器材说明书，而是理解摄影如何可能的基础：它改变曝光、携带、取景、复制与观看方式，进而影响摄影师能拍什么、怎么拍以及照片如何流通。
+
+原理与历史：非球面镜片之所以出现，是为了解决特定的物理、化学或操作问题。它在校正球差，减少镜片与提高大光圈画质方面的能力，来自材料、光学、机械或电子结构的配合。早期实验往往由科学家、工匠与摄影师共同完成，改进过程伴随失败、专利争议与商业竞争；后来逐渐标准化，成为行业与业余摄影的常规配置。
+
+迭代节点：围绕非球面镜片的发展，可以列出若干关键阶段——从实验室原型到商品化、从专业工具到大众普及、从机械结构到电子与软件控制。每次改进都伴随新的限制，例如成本、体积、画质、能耗、兼容性或学习门槛；这些限制决定它首先被谁采用，以及它如何进入新闻、商业、家庭或艺术实践。
+
+对拍摄方式的影响：非球面镜片改变了拍摄者的身体姿势、速度与判断。曝光时间、机身重量、取景方式与操作步骤，决定摄影师能否抓拍、是否需要三脚架、能否在弱光或运动中工作。工具的方便程度还会改变题材：当成本下降、操作简化，原本由专业人士垄断的拍摄进入普通人的生活。
+
+谁在使用与代表案例：非球面镜片常与特定职业、机构或摄影类型相关，例如新闻、肖像、风景、纪实、时尚、科学或家庭摄影。不同地区的采用速度并不相同，价格、进口、培训与基础设施会影响普及。通过广告、说明书、刊物与展览，技术也被赋予现代、专业或民主的想象。
+
+后来怎样：随着新技术出现，非球面镜片可能被取代、被专业圈保留，或转化为复古/艺术选择。但旧技术并未消失，它仍在特定创作、修复与教学中使用，并帮助研究者判断老照片的年代、工艺与制作方式。技术史因此是叠加而非单线替代。
+
+阅读提示：评价非球面镜片应避免“越新越好”的进步叙事。它在当时解决了什么、带来了什么新问题、谁承担了成本，比单看参数更有意义；涉及发明人、年份或专利时，应核对博物馆与行业档案，注明争议。
+
+进一步说，非球面镜片并非只属于工程师或器材爱好者，它也深刻影响照片的美学与伦理。技术让某些瞬间可见，也让另一些经验被排除；它扩大拍摄者范围的同时，可能削弱传统技艺、改变劳动分工，并带来隐私、监控与环境资源的新问题。把技术放回社会史，才能理解其后果。
+
+保存与修复同样依赖对非球面镜片的理解。博物馆在鉴定早期照片时，会观察其载体、涂层、网纹、色调与化学残留；摄影书与档案则记录广告、价格与使用说明。数字时代还需要保存原始文件、色彩配置与元数据，否则图像可能在迁移中失去可读性。技术史因此连接着材料、制度与记忆。
+
+阅读本页时，建议把非球面镜片与通史讲次、代表作和流派页互相参照，并区分原理、发明叙事与商业宣传。许多“第一”或“发明者”说法带有民族与专利竞争色彩，学界往往有不同结论；标明争议与证据来源，比给出单一英雄叙事更接近历史。
 
 ## English
 
-A reference entry in the photography history tech library, recording basic facts, dates, sources and related entries.
+Aspherical Lens is a photographic technology or piece of equipment whose history explains how certain kinds of images became possible. A technical entry is not a product manual but an account of materials, optics, mechanics or electronics in use.
+
+The device or process answered a physical, chemical or operational problem, developed by scientists, craftspeople and photographers amid failure, patents and commercial competition before standardisation.
+
+Key stages run from prototype to product, from professional tool to mass use, and from mechanical to electronic or software control. Each advance brought limits of cost, size, image quality, energy or complexity, deciding who adopted it first.
+
+Technical change reshapes the body, speed and judgement of the photographer. Exposure time, weight, viewing and procedure determine whether snapping, tripods, low light or motion are possible; lower cost and simpler operation widen who can photograph.
+
+Use is tied to professions and genres such as news, portrait, landscape, science or family photography. Adoption varies by region, price and infrastructure, while advertising and manuals attach ideas of modernity, expertise or democracy.
+
+Later technology may replace it, preserve it in specialist circles or turn it into a deliberate aesthetic choice. Old processes survive in art, repair and teaching, and help researchers date and analyse earlier photographs.
+
+Avoid a simple progress narrative. Ask what problem it solved, what new problems it created and who bore the costs. Check museum and industry archives for inventors, dates and disputes.
+
+Technology also shapes aesthetics and ethics. It makes some moments visible while excluding others, widens who can photograph, may displace craft and division of labour, and raises questions of privacy, surveillance and environmental cost. Put it back into social history to understand its consequences.
+
+Preservation depends on understanding the process: museums examine support, coating, screen pattern, tone and chemical residues when dating early photographs; manuals and archives record prices and use. Digital age adds file formats, colour profiles and metadata, without which images lose readability in migration.
+
+Read this page alongside lectures, representative works and movements, separating principle, invention story and advertising. Claims to be “first” or to name the sole inventor often reflect national and patent rivalries; mark disputes and sources rather than repeat a single heroic narrative.
