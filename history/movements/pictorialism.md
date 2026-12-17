@@ -55,18 +55,18 @@ figures:
 - id: auto-948a1c7e
   kind: record
   record: auto-948a1c7e
-  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
-    Gallery - NPG-S-NPG 95 393 (cropped)”，1920，维基共享资源。
-  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
-    Gallery - NPG-S-NPG 95 393 (cropped), 1920, Wikimedia Commons.
+  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
+    - NPG-S-NPG 95 393 (cropped)”，1920，维基共享资源。
+  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
+    - NPG-S-NPG 95 393 (cropped), 1920, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-d8931f93
   kind: record
   record: auto-d8931f93
-  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
-    Gallery - NPG-S-NPG 95 393”，1920，维基共享资源。
-  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
-    Gallery - NPG-S-NPG 95 393, 1920, Wikimedia Commons.
+  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
+    - NPG-S-NPG 95 393”，1920，维基共享资源。
+  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
+    - NPG-S-NPG 95 393, 1920, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 柔焦、铂金印相、手工涂布
@@ -105,9 +105,13 @@ related:
   title: 社会改良摄影
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 流派
 ---
 
+
 ## 中文
+
+（本条目为摄影流派条目，属于「流派与实践」集合中的艺术流派，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 画意摄影师用柔焦、铂金印相、手工涂布和拼贴，让照片有绘画的肌理和情绪。他们组织沙龙、出版杂志、争取美术馆收藏；但“像画”也让他们长期被质疑：摄影为什么要借绘画的标准？画意摄影（Pictorialism）在 1880 至 1910 年代主导国际沙龙，代表人物包括英国「连环社」的鲁滨逊（Henry Peach Robinson）、美国斯泰肯（Edward Steichen）与「摄影分离派」早期成员。他们主张摄影是艺术，必须借绘画的语言获得承认。
 
@@ -154,7 +158,22 @@ updated: '2026-12-01'
 读一个流派，先别急着记年份：看它解决了什么技术问题，又得罪了谁。风格往往只是这些争论留在画面上的痕迹。
 
 
+### 进一步说明
+
+围绕「画意摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。流派条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「画意摄影」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「流派」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「画意摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 流派; read it together with photographer, work and technology entries.)
+
 Pictorialist photographers used soft focus, platinum printing, hand coating and collage to give photographs the texture and mood of painting. They organised salons, published magazines and fought for museum collections; but looking like painting also kept them under long suspicion: why should photography borrow the standards of painting? Pictorialism dominated the international salons from the 1880s to the 1910s. Its representative figures include Henry Peach Robinson of the British Linkaway and Edward Steichen of the United States, as well as early members of the Photo-Secession. They held that photography is art and must win recognition through the language of painting.
 
 ### Soft
@@ -180,3 +199,10 @@ First, pictorialism was not technologically backward: soft focus and hand coatin
 ### Influence and legacy
 
 Pictorialism won for photography artistic status and an institutional system, salons, magazines, collections. Its proposition that photography is expression leads directly to later gallery photography and the expressionist tradition; the today's acceptance of photography as art has its source in this dispute.
+
+
+For the classification of Pictorialism, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Pictorialism depended on, who promoted it, how it changed across regions, and what the label 流派 includes or hides. Ground general claims in specific works and documents.
+
+The name of Pictorialism may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

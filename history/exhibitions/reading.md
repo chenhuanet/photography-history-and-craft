@@ -80,8 +80,9 @@ related:
   id: theatre
   title: 剧院与舞台
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -115,6 +116,14 @@ updated: '2026-12-01'
 
 照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
+### 策展概念
+
+「阅读与书信」是摄影史站策划的“主题策展”条目，时间范围标注为 1850–1950。它不是历史展览档案，而是围绕一个主题组织的图像与文字路径：阅读照拍的不是书，是“这个人有时间读书”。 阅读时把它当作策展提纲，关注主题如何被问题化、作品之间如何形成对照，以及哪些材料被纳入或排除。
+
+### 图像线索
+
+围绕「阅读与书信」，可以沿三条线索观看：图像如何建构主题对象，摄影师采取什么距离与立场，照片在出版、展览或网络中的排列如何改变意义。把不同的摄影家、流派、代表作与相关技术条目放在一起比较，比孤立地评价单张照片更能看出策展论点。
+
 ## English
 
 Studies, newsstands, libraries and letters in a trench: reading and writing were stock poses in nineteenth-century portraiture, implying literacy, leisure and class. The hand on the book, the angle of the paper and the position of the letter are all legible details.
@@ -144,3 +153,13 @@ The readers in photographs are mostly middle-class and urban, since being photog
 {{figure:auto-46800749}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Curatorial concept
+
+Reading and Letters is a thematic curated essay covering 1850–1950, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
+
+### Visual clues
+
+Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
+
+
+<!-- guide-expanded-20261217 -->

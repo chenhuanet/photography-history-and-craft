@@ -6,8 +6,7 @@ tier: S
 title_zh: 城市与街道
 title_en: City and Street
 dek_zh: 街道是摄影最容易进入、也最难拍好的地方：它同时属于所有人，又不属于任何人。
-dek_en: 'The street is the easiest place for photography to enter and the hardest to do well: it belongs to everyone and to
-  no one.'
+dek_en: 'The street is the easiest place for photography to enter and the hardest to do well: it belongs to everyone and to no one.'
 years_zh: 1839–2000
 years_en: 1839–2000
 difficulty: 进阶
@@ -81,8 +80,8 @@ figures:
   kind: record
   record: auto-a7fceace
   caption_zh: Rijksmuseum，“Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal”，1850，维基共享资源。
-  caption_en: Rijksmuseum, Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal, 1850,
-    Wikimedia Commons.
+  caption_en: Rijksmuseum, Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal, 1850, Wikimedia
+    Commons.
   credit: 维基共享资源 · CC0
 - id: auto-aa9dbaeb
   kind: record
@@ -130,8 +129,9 @@ related:
   id: labour
   title: 劳动与工业
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -179,6 +179,30 @@ updated: '2026-12-01'
 
 这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
+### 本卷定位
+
+「城市与街道」是摄影史章节系列中的专题切片，时间范围标注为 1839–2000。它的核心问题是：街道是摄影最容易进入、也最难拍好的地方：它同时属于所有人，又不属于任何人。 章节不同于按年代排列的通史，它从一个持续存在的主题出发，跨越不同卷次与地域，追踪摄影如何参与知识、制度与日常生活的组织。阅读时应把本页与相关通史讲次、摄影家、名作与流派条目互相参照。
+
+### 核心问题
+
+围绕「城市与街道」，可以提出三组问题：第一，摄影在这个主题中记录了什么、生产了什么；第二，摄影师、被摄者、编辑与观众之间的权力关系如何影响画面；第三，照片在出版、展览、档案与网络中的再流通如何改变其意义。把这些问题具体化到一张照片，比记住抽象定义更能接近章节的核心。
+
+### 图像与制度
+
+从图像与制度看，城市与街道相关实践依赖特定的拍摄条件、组织方式与传播渠道：新闻与画报、博物馆与档案、科学观察、商业广告、家庭相册或社交平台各有不同的图像规范。摄影师在其中的身份也随之变化——记录者、调查者、艺术家、雇员或合作者。分析这些位置，可以理解为什么同一主题会产生差别很大的视觉语言。
+
+### 争议与延伸
+
+「城市与街道」涉及的主题往往伴随伦理与政治争议：谁有权拍摄、谁被观看、照片服务于谁的利益，以及图像的删改、摆拍与断章取义如何影响公共记忆。后续研究常从女性主义、后殖民、视觉文化、媒介考古与全球摄影史角度重审这些材料。读者可选取本页列出的作品与人物，沿着争议线索继续追查，而不是把章节结论当作定论。
+
+### 进一步阅读（1）
+
+围绕「城市与街道」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
+### 进一步阅读（2）
+
+围绕「城市与街道」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
 ## English
 
 Urban renewal, gas and electric light, carriages and trams, demolition and rebuilding all left traces in photographs after 1839. Anyone photographing a street faced the same problems: too many people, too much conflicting light, too much change. Their solutions in turn defined what a city looks like in pictures.
@@ -222,3 +246,29 @@ Crowding in street photographs is often read as vitality, yet it also records re
 {{figure:auto-aa9dbaeb}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Chapter position
+
+City and Street is a thematic chapter covering 1839–2000. It asks how photography participates in knowledge, institutions and everyday life across periods and regions, and is best read alongside the course lectures and the six reference libraries.
+
+### Core questions
+
+Three questions organise the chapter: what photography records and produces around this theme; how photographers, subjects, editors and viewers hold unequal power; and how publication, archives and networks reshape meaning after the shutter is released.
+
+### Images and institutions
+
+Practice in City and Street depends on specific conditions of shooting, funding and circulation—press, museums, science, commerce, family or platforms. Photographers may act as recorders, investigators, artists, employees or collaborators, and their position shapes the visual language.
+
+### Debate and further reading
+
+The theme involves ethics and politics: who may photograph, who is watched, whose interests images serve, and how cropping or staging shapes public memory. Feminist, postcolonial, visual-culture and global perspectives reopen these materials.
+
+### Further reading (1)
+
+For City and Street, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
+
+### Further reading (2)
+
+For City and Street, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
+
+
+<!-- guide-expanded-20261217 -->

@@ -32,8 +32,7 @@ figures:
   kind: record
   record: cle-08d1f669
   caption_zh: Felice A. Beato，“View of the Gardens and Bhuddist [sic] Temple of Pekin”，October 29, 1860，克利夫兰艺术博物馆。
-  caption_en: Felice A. Beato, View of the Gardens and Bhuddist [sic] Temple of Pekin, October 29, 1860, Cleveland Museum
-    of Art.
+  caption_en: Felice A. Beato, View of the Gardens and Bhuddist [sic] Temple of Pekin, October 29, 1860, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-26411205
   kind: record
@@ -81,8 +80,9 @@ related:
   id: horses
   title: 马与车马
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -112,6 +112,18 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+### 策展概念
+
+「花园与公园」是摄影史站策划的“主题策展”条目，时间范围标注为 1840–1950。它不是历史展览档案，而是围绕一个主题组织的图像与文字路径：花园是被设计过的自然，摄影要拍的是设计，不是自然。 阅读时把它当作策展提纲，关注主题如何被问题化、作品之间如何形成对照，以及哪些材料被纳入或排除。
+
+### 图像线索
+
+围绕「花园与公园」，可以沿三条线索观看：图像如何建构主题对象，摄影师采取什么距离与立场，照片在出版、展览或网络中的排列如何改变意义。把不同的摄影家、流派、代表作与相关技术条目放在一起比较，比孤立地评价单张照片更能看出策展论点。
+
+### 争议与延伸
+
+主题策展不等于定论。「花园与公园」所选取的作品和叙事可能忽略某些地区、群体或反例；读者应追问谁被观看、谁拥有解释权、图像是否强化刻板印象。把本页与摄影家库、名作库、流派库及研究文献互读，能够形成更完整、也更具批判性的理解。
+
 ## English
 
 From English estates to Japanese gardens, garden photographs record order: paths, pruning, borrowed scenery, season. They were among the first private spaces photographed at scale, because owners wanted proof of having possessed such a view.
@@ -137,3 +149,17 @@ Nineteenth-century garden pictures served private property and rarely showed the
 {{figure:cle-4a06c04e}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Curatorial concept
+
+Gardens and Parks is a thematic curated essay covering 1840–1950, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
+
+### Visual clues
+
+Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
+
+### Debate
+
+A thematic essay is not a verdict. Ask who is shown, who interprets and what the selection omits; read the page with the photographer, work, movement libraries and further scholarship.
+
+
+<!-- guide-expanded-20261217 -->

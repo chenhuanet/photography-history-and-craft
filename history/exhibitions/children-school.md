@@ -11,27 +11,27 @@ years_zh: 1855–1882
 years_en: 1855–1882
 difficulty: 入门
 hero: cle-05ef7aa3
-hero_caption_zh: Raja Deen Dayal，“Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at
-  Bishop Cotton School, Shimla (verso)”，c. 1882–87，克利夫兰艺术博物馆。
-hero_caption_en: Raja Deen Dayal, Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at
-  Bishop Cotton School, Shimla (verso), c. 1882–87, Cleveland Museum of Art.
+hero_caption_zh: Raja Deen Dayal，“Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at Bishop Cotton
+  School, Shimla (verso)”，c. 1882–87，克利夫兰艺术博物馆。
+hero_caption_en: Raja Deen Dayal, Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at Bishop Cotton
+  School, Shimla (verso), c. 1882–87, Cleveland Museum of Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/children-school.json
 figures:
 - id: cle-05ef7aa3
   kind: record
   record: cle-05ef7aa3
-  caption_zh: Raja Deen Dayal，“Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at Bishop
-    Cotton School, Shimla (verso)”，c. 1882–87，克利夫兰艺术博物馆。
-  caption_en: Raja Deen Dayal, Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at Bishop
-    Cotton School, Shimla (verso), c. 1882–87, Cleveland Museum of Art.
+  caption_zh: Raja Deen Dayal，“Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at Bishop Cotton
+    School, Shimla (verso)”，c. 1882–87，克利夫兰艺术博物馆。
+  caption_en: Raja Deen Dayal, Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at Bishop Cotton
+    School, Shimla (verso), c. 1882–87, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-35693fc1
   kind: record
   record: cle-35693fc1
   caption_zh: Raja Deen Dayal，“Principal and Teachers of Bishop Cotton School, Shimla (recto); Middle”，c. 1882–87，克利夫兰艺术博物馆。
-  caption_en: Raja Deen Dayal, Principal and Teachers of Bishop Cotton School, Shimla (recto); Middle, c. 1882–87, Cleveland
-    Museum of Art.
+  caption_en: Raja Deen Dayal, Principal and Teachers of Bishop Cotton School, Shimla (recto); Middle, c. 1882–87, Cleveland Museum
+    of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-5e703484
   kind: record
@@ -43,15 +43,15 @@ figures:
   kind: record
   record: cle-79c5a0d4
   caption_zh: Raja Deen Dayal，“Middle Class Students and Staff, Bishop Cotton School, Shimla (verso)”，c. 1882–87，克利夫兰艺术博物馆。
-  caption_en: Raja Deen Dayal, Middle Class Students and Staff, Bishop Cotton School, Shimla (verso), c. 1882–87, Cleveland
-    Museum of Art.
+  caption_en: Raja Deen Dayal, Middle Class Students and Staff, Bishop Cotton School, Shimla (verso), c. 1882–87, Cleveland Museum of
+    Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-fbd9e0a8
   kind: record
   record: cle-fbd9e0a8
   caption_zh: Raja Deen Dayal，“High Class Students and Teachers at Bishop Cotton School, Shimla (verso)”，c. 1882–87，克利夫兰艺术博物馆。
-  caption_en: Raja Deen Dayal, High Class Students and Teachers at Bishop Cotton School, Shimla (verso), c. 1882–87, Cleveland
-    Museum of Art.
+  caption_en: Raja Deen Dayal, High Class Students and Teachers at Bishop Cotton School, Shimla (verso), c. 1882–87, Cleveland Museum
+    of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 key_facts:
 - zh: 1882 年印度西姆拉 Bishop Cotton School 留下成套班级合影
@@ -87,8 +87,9 @@ related:
   id: horses
   title: 马与车马
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -118,6 +119,14 @@ updated: '2026-12-01'
 
 照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
+### 策展概念
+
+「儿童与学校」是摄影史站策划的“主题策展”条目，时间范围标注为 1855–1882。它不是历史展览档案，而是围绕一个主题组织的图像与文字路径：课堂、操场、童工与家庭：儿童照片总在纯真与规训之间摆动。 阅读时把它当作策展提纲，关注主题如何被问题化、作品之间如何形成对照，以及哪些材料被纳入或排除。
+
+### 图像线索
+
+围绕「儿童与学校」，可以沿三条线索观看：图像如何建构主题对象，摄影师采取什么距离与立场，照片在出版、展览或网络中的排列如何改变意义。把不同的摄影家、流派、代表作与相关技术条目放在一起比较，比孤立地评价单张照片更能看出策展论点。
+
 ## English
 
 Children are rarely photographed 'naturally', because they are always being arranged: sit straight, look at the lens, put hands on knees. Nineteenth-century school groups make this plain: rows of students ordered by height, class and race, teachers at the back, the picture functioning as an archiveable register.
@@ -143,3 +152,13 @@ The group portrait includes only those who could attend. Child labourers, girls 
 {{figure:cle-fbd9e0a8}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Curatorial concept
+
+Children and School is a thematic curated essay covering 1855–1882, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
+
+### Visual clues
+
+Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
+
+
+<!-- guide-expanded-20261217 -->

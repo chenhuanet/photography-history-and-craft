@@ -12,53 +12,52 @@ years_en: 1972–2026
 difficulty: 进阶
 hero: auto-2c18eb8a
 hero_caption_zh: NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew).，“The Blue Marble 4463x4163”，1972，维基共享资源。
-hero_caption_en: NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew)., The Blue Marble 4463x4163,
-  1972, Wikimedia Commons.
+hero_caption_en: NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew)., The Blue Marble 4463x4163, 1972,
+  Wikimedia Commons.
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/photo/satellite.json
 figures:
 - id: auto-2c18eb8a
   kind: record
   record: auto-2c18eb8a
-  caption_zh: 同期图版（非作者作品）：NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew).，“The Blue Marble
-    4463x4163”，1972，维基共享资源。
-  caption_en: 'Period reference (not by the subject): NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo
-    17 crew)., The Blue Marble 4463x4163, 1972, Wikimedia Commons.'
+  caption_zh: 同期图版（非作者作品）：NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew).，“The Blue Marble 4463x4163”，1972，维基共享资源。
+  caption_en: 'Period reference (not by the subject): NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew).,
+    The Blue Marble 4463x4163, 1972, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-d4c0bef5
   kind: record
   record: auto-d4c0bef5
   caption_zh: 同期图版（非作者作品）：NASA，“Apollo 17 Blue Marble original orientation (AS17-148-22727)”，1972，维基共享资源。
-  caption_en: 'Period reference (not by the subject): NASA, Apollo 17 Blue Marble original orientation (AS17-148-22727), 1972,
-    Wikimedia Commons.'
+  caption_en: 'Period reference (not by the subject): NASA, Apollo 17 Blue Marble original orientation (AS17-148-22727), 1972, Wikimedia
+    Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-f83edb0e
   kind: record
   record: auto-f83edb0e
-  caption_zh: '同期图版（非作者作品）：NASA’s Terra satellite for the MODIS imageries, combined by Meow . Credit: NASA Goddard Space Flight
-    Center Image by Ret，“Blue Marble 2002”，2002，维基共享资源。'
-  caption_en: 'Period reference (not by the subject): NASA’s Terra satellite for the MODIS imageries, combined by Meow . Credit:
-    NASA Goddard Space Flight Center Image by Ret, Blue Marble 2002, 2002, Wikimedia Commons.'
+  caption_zh: '同期图版（非作者作品）：NASA’s Terra satellite for the MODIS imageries, combined by Meow . Credit: NASA Goddard Space Flight Center
+    Image by Ret，“Blue Marble 2002”，2002，维基共享资源。'
+  caption_en: 'Period reference (not by the subject): NASA’s Terra satellite for the MODIS imageries, combined by Meow . Credit: NASA
+    Goddard Space Flight Center Image by Ret, Blue Marble 2002, 2002, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-6bea2f0e
   kind: record
   record: auto-6bea2f0e
   caption_zh: 同期图版（非作者作品）：NASA images by Reto Stöckli, based on data from NASA and NOAA，“Blue Marble Eastern Hemisphere”，2007，维基共享资源。
-  caption_en: 'Period reference (not by the subject): NASA images by Reto Stöckli, based on data from NASA and NOAA, Blue
-    Marble Eastern Hemisphere, 2007, Wikimedia Commons.'
+  caption_en: 'Period reference (not by the subject): NASA images by Reto Stöckli, based on data from NASA and NOAA, Blue Marble Eastern
+    Hemisphere, 2007, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-6eddacc9
   kind: record
   record: auto-6eddacc9
   caption_zh: 同期图版（非作者作品）：NASA/Scott Kelly，“ISS-44 Night Earth Observation of an Aurora Australis”，2015，维基共享资源。
-  caption_en: 'Period reference (not by the subject): NASA/Scott Kelly, ISS-44 Night Earth Observation of an Aurora Australis,
-    2015, Wikimedia Commons.'
+  caption_en: 'Period reference (not by the subject): NASA/Scott Kelly, ISS-44 Night Earth Observation of an Aurora Australis, 2015,
+    Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-42a5b765
   kind: record
   record: auto-42a5b765
-  caption_zh: 同期图版（非作者作品）：Astronaut photographs ISS006-E-47517 and ISS006-E-51691, and those comprising the movie were taken
-    with a Kodak DCS760 d，“Photographs of Auroras from Space (4106 - 47517 lrg)”，2004，维基共享资源。
+  caption_zh: 同期图版（非作者作品）：Astronaut photographs ISS006-E-47517 and ISS006-E-51691, and those comprising the movie were taken with a
+    Kodak DCS760 d，“Photographs of Auroras from Space (4106 - 47517 lrg)”，2004，维基共享资源。
   caption_en: 'Period reference (not by the subject): Astronaut photographs ISS006-E-47517 and ISS006-E-51691, and those comprising
     the movie were taken with a Kodak DCS760 d, Photographs of Auroras from Space (4106 - 47517 lrg), 2004, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
@@ -111,9 +110,13 @@ related:
   title: 彩色摄影
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 媒介
 ---
 
+
 ## 中文
+
+（本条目为摄影媒介条目，属于「流派与实践」集合中的媒介实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 1972 年 Landsat 1 开始持续拍摄地球，卫星影像从军事侦察进入民用环境监测。多光谱传感器能看见肉眼看不到的波段；地图不再只画边界，也画温度、湿度和植被变化。Landsat 的前身是 1960 年代的试验卫星与气象卫星，1972 年首颗 Landsat（原名 ERTS-1）入轨，开启连续对地观测；1970 至 1980 年代，军事侦察影像（如 Corona 计划）与民用遥感并行发展，卫星影像第一次覆盖全球。
 
@@ -162,7 +165,22 @@ updated: '2026-12-01'
 流派不是统一风格，而是一群人在某个时刻共享的敌人。看页面时不妨问：他们反对的是什么？谁被排除在这个名字之外？
 
 
+### 进一步说明
+
+围绕「卫星遥感」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。媒介条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「卫星遥感」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「媒介」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「卫星遥感」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 媒介; read it together with photographer, work and technology entries.)
+
 In 1972 Landsat 1 began to photograph the Earth continuously, and satellite imagery moved from military reconnaissance into civilian environmental monitoring. Multispectral sensors see bands invisible to the naked eye; maps no longer draw only boundaries but also temperature, humidity and change in vegetation. The forerunners of Landsat were the experimental and meteorological satellites of the 1960s; the first Landsat, originally named ERTS-1, entered orbit in 1972, opening continuous observation of the Earth. From the 1970s through the 1980s, military reconnaissance imagery, as in the Corona programme, and civilian remote sensing developed in parallel, and satellite imagery for the first time covered the whole globe.
 
 The last 6 plates are period reference images, not works by the subject of this page.
@@ -190,3 +208,10 @@ First, satellite imagery is not aerial photography: satellite imagery is mostly 
 ### Influence and legacy
 
 Satellite remote sensing turned the Earth into a measurable object; environmental science, disaster response and urban planning all rest on sequences of images. The governance questions it leaves are image sovereignty and data justice: who is qualified to see, and who is seen.
+
+
+For the classification of Satellite Remote Sensing, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Satellite Remote Sensing depended on, who promoted it, how it changed across regions, and what the label 媒介 includes or hides. Ground general claims in specific works and documents.
+
+The name of Satellite Remote Sensing may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

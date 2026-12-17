@@ -80,8 +80,9 @@ related:
   id: theatre
   title: 剧院与舞台
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -115,6 +116,18 @@ updated: '2026-12-01'
 
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
+### 策展概念
+
+「老人」是摄影史站策划的“主题策展”条目，时间范围标注为 1850–1950。它不是历史展览档案，而是围绕一个主题组织的图像与文字路径：老人是早期肖像摄影最理想的被摄者：他们坐得住。 阅读时把它当作策展提纲，关注主题如何被问题化、作品之间如何形成对照，以及哪些材料被纳入或排除。
+
+### 图像线索
+
+围绕「老人」，可以沿三条线索观看：图像如何建构主题对象，摄影师采取什么距离与立场，照片在出版、展览或网络中的排列如何改变意义。把不同的摄影家、流派、代表作与相关技术条目放在一起比较，比孤立地评价单张照片更能看出策展论点。
+
+### 争议与延伸
+
+主题策展不等于定论。「老人」所选取的作品和叙事可能忽略某些地区、群体或反例；读者应追问谁被观看、谁拥有解释权、图像是否强化刻板印象。把本页与摄影家库、名作库、流派库及研究文献互读，能够形成更完整、也更具批判性的理解。
+
 ## English
 
 Long exposures demanded stillness, so the old, the ill and the dead were among the first to be photographed in numbers. Elder portraits are often read as wisdom or endurance, meanings usually added later.
@@ -144,3 +157,17 @@ Many families keep a single photograph of a grandparent, and that one image must
 {{figure:cle-84339412}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Curatorial concept
+
+Elders is a thematic curated essay covering 1850–1950, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
+
+### Visual clues
+
+Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
+
+### Debate
+
+A thematic essay is not a verdict. Ask who is shown, who interprets and what the selection omits; read the page with the photographer, work, movement libraries and further scholarship.
+
+
+<!-- guide-expanded-20261217 -->

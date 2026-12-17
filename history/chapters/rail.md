@@ -6,8 +6,8 @@ tier: S
 title_zh: 工程与铁路
 title_en: Engineering and Rail
 dek_zh: 铁路是 19 世纪最大的工程，也是摄影最好的客户：它需要证明、宣传和记录。
-dek_en: 'The railway was the nineteenth century''s largest engineering work and photography''s best client: it needed proof,
-  publicity and record.'
+dek_en: 'The railway was the nineteenth century''s largest engineering work and photography''s best client: it needed proof, publicity
+  and record.'
 years_zh: 1840–1945
 years_en: 1840–1945
 difficulty: 进阶
@@ -27,16 +27,15 @@ figures:
   kind: record
   record: auto-103d1c49
   caption_zh: 作者不详，“Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA - 513341”，1869，维基共享资源。
-  caption_en: 作者不详, Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA - 513341,
-    1869, Wikimedia Commons.
+  caption_en: 作者不详, Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA - 513341, 1869,
+    Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-d7ba2ffe
   kind: record
   record: auto-d7ba2ffe
-  caption_zh: Andrew J. Russell / Adam Cuerden，“East and West Shaking hands at the laying of last rail Union Pacific Railroad
-    - Restoration”，1869，维基共享资源。
-  caption_en: Andrew J. Russell / Adam Cuerden, East and West Shaking hands at the laying of last rail Union Pacific Railroad
-    - Restoration, 1869, Wikimedia Commons.
+  caption_zh: Andrew J. Russell / Adam Cuerden，“East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration”，1869，维基共享资源。
+  caption_en: Andrew J. Russell / Adam Cuerden, East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration,
+    1869, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-7b607fbc
   kind: record
@@ -48,8 +47,7 @@ figures:
   kind: record
   record: auto-cbe05d5a
   caption_zh: Unknown author Unknown author，“Decauville railway on the construction site of the Eiffel Tower”，1888，维基共享资源。
-  caption_en: Unknown author Unknown author, Decauville railway on the construction site of the Eiffel Tower, 1888, Wikimedia
-    Commons.
+  caption_en: Unknown author Unknown author, Decauville railway on the construction site of the Eiffel Tower, 1888, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-18c038d1
   kind: record
@@ -72,10 +70,9 @@ figures:
 - id: auto-21d2b671
   kind: record
   record: auto-21d2b671
-  caption_zh: Adam Cuerden，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925 (MIT Museum)
-    - Restoration”，1925，维基共享资源。
-  caption_en: Adam Cuerden, Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925 (MIT Museum)
-    - Restoration, 1925, Wikimedia Commons.
+  caption_zh: Adam Cuerden，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925 (MIT Museum) - Restoration”，1925，维基共享资源。
+  caption_en: Adam Cuerden, Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925 (MIT Museum) - Restoration,
+    1925, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-2264ae53
   kind: record
@@ -93,8 +90,8 @@ figures:
   kind: record
   record: auto-768d5a68
   caption_zh: Underwood & Underwood，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925”，1925，维基共享资源。
-  caption_en: Underwood & Underwood, Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925,
-    1925, Wikimedia Commons.
+  caption_en: Underwood & Underwood, Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925, 1925,
+    Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 铁路公司是最早系统性使用摄影的企业之一
@@ -136,8 +133,9 @@ related:
   id: science
   title: 科学与太空
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -185,6 +183,30 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+### 本卷定位
+
+「工程与铁路」是摄影史章节系列中的专题切片，时间范围标注为 1840–1945。它的核心问题是：铁路是 19 世纪最大的工程，也是摄影最好的客户：它需要证明、宣传和记录。 章节不同于按年代排列的通史，它从一个持续存在的主题出发，跨越不同卷次与地域，追踪摄影如何参与知识、制度与日常生活的组织。阅读时应把本页与相关通史讲次、摄影家、名作与流派条目互相参照。
+
+### 核心问题
+
+围绕「工程与铁路」，可以提出三组问题：第一，摄影在这个主题中记录了什么、生产了什么；第二，摄影师、被摄者、编辑与观众之间的权力关系如何影响画面；第三，照片在出版、展览、档案与网络中的再流通如何改变其意义。把这些问题具体化到一张照片，比记住抽象定义更能接近章节的核心。
+
+### 图像与制度
+
+从图像与制度看，工程与铁路相关实践依赖特定的拍摄条件、组织方式与传播渠道：新闻与画报、博物馆与档案、科学观察、商业广告、家庭相册或社交平台各有不同的图像规范。摄影师在其中的身份也随之变化——记录者、调查者、艺术家、雇员或合作者。分析这些位置，可以理解为什么同一主题会产生差别很大的视觉语言。
+
+### 争议与延伸
+
+「工程与铁路」涉及的主题往往伴随伦理与政治争议：谁有权拍摄、谁被观看、照片服务于谁的利益，以及图像的删改、摆拍与断章取义如何影响公共记忆。后续研究常从女性主义、后殖民、视觉文化、媒介考古与全球摄影史角度重审这些材料。读者可选取本页列出的作品与人物，沿着争议线索继续追查，而不是把章节结论当作定论。
+
+### 进一步阅读（1）
+
+围绕「工程与铁路」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
+### 进一步阅读（2）
+
+围绕「工程与铁路」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
 ## English
 
 Building a railway meant acquiring land, blasting rock, spanning valleys and boring tunnels, and every stage had to be reported to shareholders and governments. Photography supplied progress. After opening, companies kept using photographs as advertising: speed, comfort, scenery. Engineering photography became a steady business.
@@ -228,3 +250,29 @@ Railway companies discovered that scenery sold tickets. Photographers were sent 
 {{figure:auto-768d5a68}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Chapter position
+
+Engineering and Rail is a thematic chapter covering 1840–1945. It asks how photography participates in knowledge, institutions and everyday life across periods and regions, and is best read alongside the course lectures and the six reference libraries.
+
+### Core questions
+
+Three questions organise the chapter: what photography records and produces around this theme; how photographers, subjects, editors and viewers hold unequal power; and how publication, archives and networks reshape meaning after the shutter is released.
+
+### Images and institutions
+
+Practice in Engineering and Rail depends on specific conditions of shooting, funding and circulation—press, museums, science, commerce, family or platforms. Photographers may act as recorders, investigators, artists, employees or collaborators, and their position shapes the visual language.
+
+### Debate and further reading
+
+The theme involves ethics and politics: who may photograph, who is watched, whose interests images serve, and how cropping or staging shapes public memory. Feminist, postcolonial, visual-culture and global perspectives reopen these materials.
+
+### Further reading (1)
+
+For Engineering and Rail, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
+
+### Further reading (2)
+
+For Engineering and Rail, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
+
+
+<!-- guide-expanded-20261217 -->

@@ -12,8 +12,7 @@ years_en: 1990–2026
 difficulty: 进阶
 hero: auto-38fb58fe
 hero_caption_zh: NASA，“Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout”，1990-04-25，维基共享资源。
-hero_caption_en: NASA, Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout, 1990-04-25, Wikimedia
-  Commons.
+hero_caption_en: NASA, Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout, 1990-04-25, Wikimedia Commons.
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/photo/digital.json
 figures:
@@ -21,8 +20,7 @@ figures:
   kind: record
   record: auto-38fb58fe
   caption_zh: NASA，“Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout”，1990-04-25，维基共享资源。
-  caption_en: NASA, Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout, 1990-04-25, Wikimedia
-    Commons.
+  caption_en: NASA, Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout, 1990-04-25, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-413b012e
   kind: record
@@ -33,10 +31,10 @@ figures:
 - id: auto-762fbabc
   kind: record
   record: auto-762fbabc
-  caption_zh: John Caldwell, Institute for Space and Terrestrial Science, and York University; and NASA/ESA，“NASA Hubble Space
-    Telescope Photographs Jupiter Aurora (1992-13-62)”，1992，维基共享资源。
-  caption_en: John Caldwell, Institute for Space and Terrestrial Science, and York University; and NASA/ESA, NASA Hubble Space
-    Telescope Photographs Jupiter Aurora (1992-13-62), 1992, Wikimedia Commons.
+  caption_zh: John Caldwell, Institute for Space and Terrestrial Science, and York University; and NASA/ESA，“NASA Hubble Space Telescope
+    Photographs Jupiter Aurora (1992-13-62)”，1992，维基共享资源。
+  caption_en: John Caldwell, Institute for Space and Terrestrial Science, and York University; and NASA/ESA, NASA Hubble Space Telescope
+    Photographs Jupiter Aurora (1992-13-62), 1992, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-9faed094
   kind: record
@@ -60,8 +58,7 @@ figures:
   kind: record
   record: auto-3d26286d
   caption_zh: NASA / JPL-Caltech / SSI / Cornell，“Top view of the rings of Saturn by Cassini - October 10, 2013”，2013，维基共享资源。
-  caption_en: NASA / JPL-Caltech / SSI / Cornell, Top view of the rings of Saturn by Cassini - October 10, 2013, 2013, Wikimedia
-    Commons.
+  caption_en: NASA / JPL-Caltech / SSI / Cornell, Top view of the rings of Saturn by Cassini - October 10, 2013, 2013, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-938fd1ad
   kind: record
@@ -106,9 +103,13 @@ related:
   title: 彩色摄影
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 媒介
 ---
 
+
 ## 中文
+
+（本条目为摄影媒介条目，属于「流派与实践」集合中的媒介实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 1990 年代数码相机进入新闻和商业，传感器取代胶片，文件取代负片。拍摄、传输、编辑和发布被压进同一条链路；每张照片都有元数据，也都可以被无痕修改。关键的节点是 1975 年柯达工程师赛尚（Steven Sasson）造出第一台数码相机原型（约一万像素），1990 年代尼康、柯达推出商用机型，2000 年后传感器成本下降，数码相机全面接管新闻、体育与家庭影像。
 
@@ -155,7 +156,22 @@ updated: '2026-12-01'
 把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
 
 
+### 进一步说明
+
+围绕「数字摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。媒介条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「数字摄影」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「媒介」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「数字摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 媒介; read it together with photographer, work and technology entries.)
+
 In the 1990s digital cameras entered news and commerce: sensors replaced film and files replaced negatives. Shooting, transmission, editing and publication were compressed into one chain; every photograph carries metadata, and every one can be altered without trace. The key node was 1975, when Kodak engineer Steven Sasson built the first digital camera prototype, about ten thousand pixels; in the 1990s Nikon and Kodak brought commercial models, and after 2000 sensor costs fell and digital fully took over news, sport and family pictures.
 
 ### File
@@ -181,3 +197,10 @@ First, digital is not real: sensor readings pass through interpolation, noise re
 ### Influence and legacy
 
 Digital photography turned photography from a scarce craft into a daily act; the number of photographs exploded and circulation became instant, amplifying the ethical and archival questions of forgery, deletion and storage. It also rewrote photographic education: the darkroom is no longer a necessary passage, and reading images and building chains have become the new basic skills.
+
+
+For the classification of Digital Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Digital Photography depended on, who promoted it, how it changed across regions, and what the label 媒介 includes or hides. Ground general claims in specific works and documents.
+
+The name of Digital Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

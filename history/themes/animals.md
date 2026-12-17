@@ -43,10 +43,9 @@ figures:
 - id: cle-117289d5
   kind: record
   record: cle-117289d5
-  caption_zh: Lai Fong (Afong Studio)，“Untitled (Hong Kong, St. John’s Cathedral, from the Parade Ground, H.M. Regiment on
-    Parade)”，1866–73，克利夫兰艺术博物馆。
-  caption_en: Lai Fong (Afong Studio), Untitled (Hong Kong, St. John’s Cathedral, from the Parade Ground, H.M. Regiment on
-    Parade), 1866–73, Cleveland Museum of Art.
+  caption_zh: Lai Fong (Afong Studio)，“Untitled (Hong Kong, St. John’s Cathedral, from the Parade Ground, H.M. Regiment on Parade)”，1866–73，克利夫兰艺术博物馆。
+  caption_en: Lai Fong (Afong Studio), Untitled (Hong Kong, St. John’s Cathedral, from the Parade Ground, H.M. Regiment on Parade),
+    1866–73, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 key_facts:
 - zh: 动物摄影长期受曝光时间限制
@@ -82,8 +81,9 @@ related:
   id: empire
   title: 帝国
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -113,6 +113,22 @@ updated: '2026-12-01'
 
 这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
+### 主题界定
+
+「动物」是摄影史主题索引中的一个入口，时间跨度标注为 1840–2000。它关心的不是单一风格，而是照片如何持续处理同一类经验、关系或问题：动物不会配合曝光：拍它们，先要解决“怎么让它别动”。 主题可能跨越多个时代与地域，其意义随技术、制度与观看习惯而变。
+
+### 代表线索
+
+读「动物」时，可把摄影家、名作、流派与通史讲次联系起来：先找两三位代表摄影家，比较他们处理该主题的方式；再看作品如何被发表、展出或编入画册；最后追问哪些人、地区与经验被排除在主流图像之外。主题页的功能是索引和提问，而不是给出唯一答案。
+
+### 争议与延伸
+
+围绕「动物」的摄影实践常触及再现伦理、隐私、身份与权力问题：拍摄者与被摄者的距离、照片的用途、观众的期待都会改变图像的含义。把主题放回具体历史语境，并对照女性主义、后殖民或媒介研究等不同视角，可以看见同一图像为何会被反复争论。
+
+### 进一步阅读（1）
+
+围绕「动物」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
 ## English
 
 Horses, camels, dogs and birds appear in nineteenth-century photographs as transport, property and markers of status. Animals were harder than people: they did not follow instructions, moved fast and their coats blurred easily. Muybridge solved motion with sequence shooting; others used stands, food and patience.
@@ -138,3 +154,21 @@ Another kind is the opposite: a dog on a chair, a cat in someone's arms, a membe
 {{figure:cle-117289d5}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Theme
+
+Animals is an index entry for a recurring photographic theme spanning 1840–2000. It concerns how photographs handle a lasting experience, relation or problem across styles and regions, and how technology and institutions change its meaning.
+
+### Lines of inquiry
+
+Link Animals to photographers, works, movements and lectures: compare two or three practitioners, examine publication and display, and ask which people and experiences are excluded from dominant images.
+
+### Debate
+
+Photographic treatments of Animals raise questions of representation, privacy, identity and power. Restore each image to its historical context and compare feminist, postcolonial and media perspectives.
+
+### Further reading (1)
+
+For Animals, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
+
+
+<!-- guide-expanded-20261217 -->

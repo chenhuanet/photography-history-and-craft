@@ -12,8 +12,7 @@ years_en: 1850–2026
 difficulty: 进阶
 hero: cle-09ea3bc0
 hero_caption_zh: Samuel Bourne，“Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle”，1863–70，克利夫兰艺术博物馆。
-hero_caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum
-  of Art.
+hero_caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/institutional.json
 figures:
@@ -21,8 +20,7 @@ figures:
   kind: record
   record: cle-09ea3bc0
   caption_zh: Samuel Bourne，“Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of
-    Art.
+  caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-0d92f1c7
   kind: record
@@ -34,8 +32,8 @@ figures:
   kind: record
   record: cle-1233d2c3
   caption_zh: Samuel Bourne，“The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House, 1863–70,
-    Cleveland Museum of Art.
+  caption_en: Samuel Bourne, The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House, 1863–70, Cleveland
+    Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-1d5901cf
   kind: record
@@ -53,8 +51,7 @@ figures:
   kind: record
   record: cle-43af4872
   caption_zh: Louis-Théophile Marie Rousselet，“An Indigo Factory, Allahabad”，1865–68, published 1869–70，克利夫兰艺术博物馆。
-  caption_en: Louis-Théophile Marie Rousselet, An Indigo Factory, Allahabad, 1865–68, published 1869–70, Cleveland Museum
-    of Art.
+  caption_en: Louis-Théophile Marie Rousselet, An Indigo Factory, Allahabad, 1865–68, published 1869–70, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-7cbe18f0
   kind: record
@@ -105,9 +102,13 @@ related:
   title: 战争摄影
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 类型
 ---
 
+
 ## 中文
+
+（本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 殖民政府、博物馆、铁路公司和调查机构雇佣摄影师，按清单拍摄领土、古迹、种族类型和资源。照片被编号、分类、装订，成为可检索的证据；它们既记录对象，也生产“可被管理”的对象。这类影像的规模在 19 世纪后半叶达到顶点：英属印度测量局、各国铁路公司、博物馆民族志部门与地理学会都是主要雇主，摄影师按项目清单工作，照片回国后进入档案系统。
 
@@ -154,7 +155,22 @@ updated: '2026-12-01'
 读一个流派，先别急着记年份：看它解决了什么技术问题，又得罪了谁。风格往往只是这些争论留在画面上的痕迹。
 
 
+### 进一步说明
+
+围绕「机构与档案摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。类型条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「机构与档案摄影」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「类型」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「机构与档案摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+
 Colonial governments, museums, railway companies and survey offices hired photographers to record territory, monuments, racial types and resources according to lists. Images were numbered, classified and bound into retrievable evidence; they recorded objects and produced objects that could be managed. The scale of such imagery peaked in the second half of the nineteenth century: the Great Trigonometrical Survey of British India, railway companies, museum ethnography departments and geographical societies were the main employers; photographers worked from project lists, and photographs entered archive systems when they came home.
 
 ### List
@@ -180,3 +196,10 @@ First, institutional photography is not neutral recording: lists, numbering and 
 ### Influence and legacy
 
 Institutional and archival photography laid the modern system of the image as evidence of governance and left the fundamental questions of archive study: who produces archives, who owns the right of search, and who is excluded from the catalogue. Today's archive fever, stock-photo licensing and image-provenance research all answer the same question: how is the power of the archive balanced?
+
+
+For the classification of Institutional and Archive Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Institutional and Archive Photography depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+
+The name of Institutional and Archive Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

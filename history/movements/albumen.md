@@ -12,8 +12,7 @@ years_en: 1850–1900
 difficulty: 进阶
 hero: cle-09ea3bc0
 hero_caption_zh: Samuel Bourne，“Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle”，1863–70，克利夫兰艺术博物馆。
-hero_caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum
-  of Art.
+hero_caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/albumen.json
 figures:
@@ -21,8 +20,7 @@ figures:
   kind: record
   record: cle-09ea3bc0
   caption_zh: Samuel Bourne，“Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of
-    Art.
+  caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-0d92f1c7
   kind: record
@@ -40,8 +38,7 @@ figures:
   kind: record
   record: cle-30d7dd5e
   caption_zh: Samuel Bourne，“Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi, 1863–70, Cleveland Museum of
-    Art.
+  caption_en: Samuel Bourne, Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi, 1863–70, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-39b9b5da
   kind: record
@@ -53,8 +50,7 @@ figures:
   kind: record
   record: cle-43af4872
   caption_zh: Louis-Théophile Marie Rousselet，“An Indigo Factory, Allahabad”，1865–68, published 1869–70，克利夫兰艺术博物馆。
-  caption_en: Louis-Théophile Marie Rousselet, An Indigo Factory, Allahabad, 1865–68, published 1869–70, Cleveland Museum
-    of Art.
+  caption_en: Louis-Théophile Marie Rousselet, An Indigo Factory, Allahabad, 1865–68, published 1869–70, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-7cbe18f0
   kind: record
@@ -66,8 +62,8 @@ figures:
   kind: record
   record: cle-1233d2c3
   caption_zh: Samuel Bourne，“The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House, 1863–70,
-    Cleveland Museum of Art.
+  caption_en: Samuel Bourne, The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House, 1863–70, Cleveland
+    Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 key_facts:
 - zh: 1850 年前后成为商业主流
@@ -106,9 +102,13 @@ related:
   title: 战争摄影
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 工艺
 ---
 
+
 ## 中文
+
+（本条目为摄影工艺条目，属于「流派与实践」集合中的工艺实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 蛋白印相用蛋清把感光盐固定在纸上，再夹在玻璃负片下曝光。它比银版便宜、可复制，成为十九世纪旅行、建筑和殖民调查最常用的正片工艺；但纸基会泛黄，细节也不如铂金或银盐稳定。它的标准流程在 1850 年代定型：蛋清与氯化钠、碘化钾调成涂层，干燥后在玻璃干版负片下接触曝光，再用硫代硫酸盐定影、水洗去除多余盐分。一张印相的寿命大半取决于水洗是否彻底——残留物是日后泛黄的主因。
 
@@ -155,7 +155,22 @@ Bourne、Burke 和 Baldus 的相机跟着贸易、铁路和军队移动。画面
 把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
 
 
+### 进一步说明
+
+围绕「蛋白印相」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。工艺条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「蛋白印相」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「工艺」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「蛋白印相」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 工艺; read it together with photographer, work and technology entries.)
+
 Albumen prints used egg white to bind light-sensitive salts to paper, then exposed the sheet under a glass negative. Cheaper and reproducible than the daguerreotype, they became the most common positive process of the nineteenth century for travel, architecture and colonial survey; the paper base yellows, and detail is less stable than in platinum or silver-gelatin prints. The standard process was fixed in the 1850s: egg white with sodium chloride and potassium iodide was mixed into a coating, dried, and contact-exposed under a glass dry-plate negative; hyposulphite fixed the image and washing removed the surplus salts. The life of a print depended more than anything on thorough washing, since residues are the main cause of later yellowing.
 
 ### Paper base
@@ -181,3 +196,10 @@ First, the albumen print is not a paper photograph: its image is metallic silver
 ### Influence and legacy
 
 The albumen print turned the photograph from a laboratory product into a commodity and a publication, paving the way for mass image publishing; its coating logic, light-sensitive agents bound to paper fibres, leads directly to later photographic papers. The albumen process has revived today among hand-workers, regarded as the classic carrier that looks most like painting, and as a living specimen for studying the materiality of images.
+
+
+For the classification of Albumen Print, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Albumen Print depended on, who promoted it, how it changed across regions, and what the label 工艺 includes or hides. Ground general claims in specific works and documents.
+
+The name of Albumen Print may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

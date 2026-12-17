@@ -11,28 +11,27 @@ years_zh: 1860–1950
 years_en: 1860–1950
 difficulty: 入门
 hero: auto-b54fe954
-hero_caption_zh: Item is held by John Oxley Library, State Library of Queensland.，“StateLibQld 1 97292 Winton District Hospital,
-  ca. 1900”，1900，维基共享资源。
-hero_caption_en: Item is held by John Oxley Library, State Library of Queensland., StateLibQld 1 97292 Winton District Hospital,
-  ca. 1900, 1900, Wikimedia Commons.
+hero_caption_zh: Item is held by John Oxley Library, State Library of Queensland.，“StateLibQld 1 97292 Winton District Hospital, ca.
+  1900”，1900，维基共享资源。
+hero_caption_en: Item is held by John Oxley Library, State Library of Queensland., StateLibQld 1 97292 Winton District Hospital, ca.
+  1900, 1900, Wikimedia Commons.
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/photo/medicine.json
 figures:
 - id: auto-b54fe954
   kind: record
   record: auto-b54fe954
-  caption_zh: Item is held by John Oxley Library, State Library of Queensland.，“StateLibQld 1 97292 Winton District Hospital,
-    ca. 1900”，1900，维基共享资源。
-  caption_en: Item is held by John Oxley Library, State Library of Queensland., StateLibQld 1 97292 Winton District Hospital,
-    ca. 1900, 1900, Wikimedia Commons.
+  caption_zh: Item is held by John Oxley Library, State Library of Queensland.，“StateLibQld 1 97292 Winton District Hospital, ca. 1900”，1900，维基共享资源。
+  caption_en: Item is held by John Oxley Library, State Library of Queensland., StateLibQld 1 97292 Winton District Hospital, ca. 1900,
+    1900, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-5a0de0be
   kind: record
   record: auto-5a0de0be
-  caption_zh: This image is available from the National Library of Wales You can view this image in its original context on
-    the NLW Ca，“Seamen's Hospital, Mens Ward, Cardiff”，1905，维基共享资源。
-  caption_en: This image is available from the National Library of Wales You can view this image in its original context on
-    the NLW Ca, Seamen's Hospital, Mens Ward, Cardiff, 1905, Wikimedia Commons.
+  caption_zh: This image is available from the National Library of Wales You can view this image in its original context on the NLW
+    Ca，“Seamen's Hospital, Mens Ward, Cardiff”，1905，维基共享资源。
+  caption_en: This image is available from the National Library of Wales You can view this image in its original context on the NLW
+    Ca, Seamen's Hospital, Mens Ward, Cardiff, 1905, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-f43f90ff
   kind: record
@@ -43,20 +42,19 @@ figures:
 - id: auto-178e8282
   kind: record
   record: auto-178e8282
-  caption_zh: 作者不详，“American Red Cross - Ambulances - American Red Cross ambulance at the front. Rear view showing the interior
-    - NARA - 20803462”，1917，维基共享资源。
-  caption_en: 作者不详, American Red Cross - Ambulances - American Red Cross ambulance at the front. Rear view showing the interior
-    - NARA - 20803462, 1917, Wikimedia Commons.
+  caption_zh: 作者不详，“American Red Cross - Ambulances - American Red Cross ambulance at the front. Rear view showing the interior - NARA
+    - 20803462”，1917，维基共享资源。
+  caption_en: 作者不详, American Red Cross - Ambulances - American Red Cross ambulance at the front. Rear view showing the interior - NARA
+    - 20803462, 1917, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-71335f90
   kind: record
   record: auto-71335f90
-  caption_zh: 作者不详，“American Red Cross - Ambulances - American Ambulance drivers in Italy. Hundreds of American Red Cross
-    ambulances helped to transport the wounded on the Italian front early in 1918. The photograph taken in front o(...) -
-    NARA - 20803442”，1917，维基共享资源。
-  caption_en: 作者不详, American Red Cross - Ambulances - American Ambulance drivers in Italy. Hundreds of American Red Cross
-    ambulances helped to transport the wounded on the Italian front early in 1918. The photograph taken in front o(...) -
-    NARA - 20803442, 1917, Wikimedia Commons.
+  caption_zh: 作者不详，“American Red Cross - Ambulances - American Ambulance drivers in Italy. Hundreds of American Red Cross ambulances
+    helped to transport the wounded on the Italian front early in 1918. The photograph taken in front o(...) - NARA - 20803442”，1917，维基共享资源。
+  caption_en: 作者不详, American Red Cross - Ambulances - American Ambulance drivers in Italy. Hundreds of American Red Cross ambulances
+    helped to transport the wounded on the Italian front early in 1918. The photograph taken in front o(...) - NARA - 20803442, 1917,
+    Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 医学摄影兼作教学档案与募捐宣传
@@ -92,8 +90,9 @@ related:
   id: pilgrims
   title: 朝圣与庙会
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -123,6 +122,18 @@ updated: '2026-12-01'
 
 照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
+### 策展概念
+
+「医院与医学」是摄影史站策划的“主题策展”条目，时间范围标注为 1860–1950。它不是历史展览档案，而是围绕一个主题组织的图像与文字路径：医学摄影在“记录”与“展示”之间摇摆：病床边的照片，既是档案，也是宣传。 阅读时把它当作策展提纲，关注主题如何被问题化、作品之间如何形成对照，以及哪些材料被纳入或排除。
+
+### 图像线索
+
+围绕「医院与医学」，可以沿三条线索观看：图像如何建构主题对象，摄影师采取什么距离与立场，照片在出版、展览或网络中的排列如何改变意义。把不同的摄影家、流派、代表作与相关技术条目放在一起比较，比孤立地评价单张照片更能看出策展论点。
+
+### 争议与延伸
+
+主题策展不等于定论。「医院与医学」所选取的作品和叙事可能忽略某些地区、群体或反例；读者应追问谁被观看、谁拥有解释权、图像是否强化刻板印象。把本页与摄影家库、名作库、流派库及研究文献互读，能够形成更完整、也更具批判性的理解。
+
 ## English
 
 Wards, operations, nurses and ambulances multiply from the late nineteenth century with modern hospitals. Such images served teaching, fundraising, colonial medical reports and war propaganda. The sitters were often ill, which makes consent and dignity especially sharp questions.
@@ -148,3 +159,17 @@ Beds in rows, windows on one side, a nurse in the middle: hospital pictures draw
 {{figure:auto-71335f90}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Curatorial concept
+
+Hospitals and Medicine is a thematic curated essay covering 1860–1950, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
+
+### Visual clues
+
+Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
+
+### Debate
+
+A thematic essay is not a verdict. Ask who is shown, who interprets and what the selection omits; read the page with the photographer, work, movement libraries and further scholarship.
+
+
+<!-- guide-expanded-20261217 -->

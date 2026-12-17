@@ -74,6 +74,8 @@ key_facts:
 sources:
 - title: 馆藏对象页：Curiosity rover selfie at Namib Dune Sol 1128
   url: https://commons.wikimedia.org/wiki/File:Curiosity_rover_selfie_at_Namib_Dune_Sol_1128_(53678107023).jpg
+- title: 摄影史站编写组，《摄影史站全史内容体系升级计划（2026-12-15）》第 4.3 节
+- title: Michel Frizot (ed.), A New History of Photography, 1998
 related:
 - type: movements
   id: digital
@@ -95,9 +97,13 @@ related:
   title: 彩色摄影
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 媒介
 ---
 
+
 ## 中文
+
+（本条目为摄影媒介条目，属于「流派与实践」集合中的媒介实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 2000 年代手机摄像头普及，拍摄、编辑、发送和发布被压进同一块屏幕。照片不再需要专门的设备或仪式，数量爆炸，观看变成滑动；同时，位置、时间和社交关系被写进每张图。本页只有一张记录图版（火星车自拍），它不是手机照片；放在这里，是为了对照“自拍”如何从人的手势变成机器臂的合成。2000 年夏普 J-SH04 常被视为第一款拍照手机，此后传感器像素、成像算法与社交平台的三重升级，让手机从「附属相机」变成「主要相机」——2010 年代中期起，多数照片已先被手机拍下。
 
@@ -144,7 +150,22 @@ updated: '2026-12-01'
 把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
 
 
+### 进一步说明
+
+围绕「手机摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。媒介条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「手机摄影」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「媒介」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「手机摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 媒介; read it together with photographer, work and technology entries.)
+
 Phone cameras spread in the 2000s, compressing shooting, editing, sending and publishing into one screen. Photographs no longer need a dedicated device or ritual; quantity explodes and viewing becomes swiping, while location, time and social relations are written into every image. The only plate here is a rover selfie, not a phone photograph; it is included to contrast how the selfie shifts from a human gesture to a robot arm's composite. The Sharp J-SH04 of 2000 is often regarded as the first camera phone; since then a triple upgrade in sensor pixels, imaging algorithms and social platforms turned the phone from an accessory camera into the main camera, so that from the mid-2010s most photographs were taken first by phones.
 
 ### Vertical
@@ -170,3 +191,10 @@ First, phone photography is not a byword for poor quality: computational photogr
 ### Influence and legacy
 
 Phone photography turned photography from event recording into daily behaviour; the number of images exploded and circulation became instant, rewriting how public memory forms. It also turned photographic ability from professional training into a universal default skill, forcing professional photography toward video, in-depth features and an irreplaceable sense of presence.
+
+
+For the classification of Mobile Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Mobile Photography depended on, who promoted it, how it changed across regions, and what the label 媒介 includes or hides. Ground general claims in specific works and documents.
+
+The name of Mobile Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

@@ -101,9 +101,13 @@ related:
   title: 蛋白印相
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 媒介
 ---
 
+
 ## 中文
+
+（本条目为摄影媒介条目，属于「流派与实践」集合中的媒介实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 为了回答“马奔跑时四蹄是否同时离地”，迈布里奇在跑道边排开一排相机，用绊线依次触发快门。结果不只是答案，而是一种新图像：同一动作的连续切片。它后来同时通向电影和运动研究。这场实验始于 1872 年加州牧场，干版技术与快门的进步让毫秒级的时间切分第一次成为可能；1878 年的「奔马」系列之后，他又拍了人、狗、拳击与跳栏，把同一套方法用遍所有运动。
 
@@ -152,7 +156,22 @@ updated: '2026-12-01'
 照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
 
+### 进一步说明
+
+围绕「连续摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。媒介条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「连续摄影」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「媒介」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「连续摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 媒介; read it together with photographer, work and technology entries.)
+
 To answer whether a galloping horse ever has all four hooves off the ground, Muybridge set a row of cameras along a track, each fired by a trip wire. The result was not only an answer but a new kind of image: successive slices of one action. It led both to cinema and to the study of motion. The experiment began at a California ranch in 1872; dry-plate technique and progress in shutters made millisecond slicing of time possible for the first time. After the Horse in Motion series of 1878 he photographed people, dogs, boxing and hurdles, applying the same method to every sport.
 
 The last 6 plates are period reference images, not works by the subject.
@@ -180,3 +199,10 @@ First, Muybridge was not the inventor of cinema: he was a pioneer of successive 
 ### Influence and legacy
 
 Chronophotography turned time into a measurable image dimension, leading directly to the projectors of Le Prince and the Lumiere brothers, to Marey's timed photography, and to today's motion-analysis software. Its real legacy is a way of asking: any question that can be answered by slicing deserves a first try with a camera.
+
+
+For the classification of Chronophotography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Chronophotography depended on, who promoted it, how it changed across regions, and what the label 媒介 includes or hides. Ground general claims in specific works and documents.
+
+The name of Chronophotography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

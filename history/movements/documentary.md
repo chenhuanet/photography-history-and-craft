@@ -11,20 +11,20 @@ years_zh: 1890–2026
 years_en: 1890–2026
 difficulty: 进阶
 hero: auto-0f736617
-hero_caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta,
-  Ga, January 1909”，1909，维基共享资源。
-hero_caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta,
-  Ga, January 1909, 1909, Wikimedia Commons.
+hero_caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
+  1909”，1909，维基共享资源。
+hero_caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
+  1909, 1909, Wikimedia Commons.
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/photo/documentary.json
 figures:
 - id: auto-0f736617
   kind: record
   record: auto-0f736617
-  caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga,
-    January 1909”，1909，维基共享资源。
-  caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga,
-    January 1909, 1909, Wikimedia Commons.
+  caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
+    1909”，1909，维基共享资源。
+  caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
+    1909, 1909, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-1ee48dde
   kind: record
@@ -38,8 +38,8 @@ figures:
   kind: record
   record: auto-28c47b2e
   caption_zh: Hine, Lewis Wickes; National Child Labor Committee Collection，“One of the doffers Vivian Cotton Mills”，1908，维基共享资源。
-  caption_en: Hine, Lewis Wickes; National Child Labor Committee Collection, One of the doffers Vivian Cotton Mills, 1908,
-    Wikimedia Commons.
+  caption_en: Hine, Lewis Wickes; National Child Labor Committee Collection, One of the doffers Vivian Cotton Mills, 1908, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-3e367596
   kind: record
@@ -50,17 +50,17 @@ figures:
 - id: auto-61da3366
   kind: record
   record: auto-61da3366
-  caption_zh: Hine, Lewis Wickes; National Child Labor Committee Collection，“Carolina cotton mill worker and his family all
-    are working. LOC nclc.01488”，1908，维基共享资源。
-  caption_en: Hine, Lewis Wickes; National Child Labor Committee Collection, Carolina cotton mill worker and his family all
-    are working. LOC nclc.01488, 1908, Wikimedia Commons.
+  caption_zh: Hine, Lewis Wickes; National Child Labor Committee Collection，“Carolina cotton mill worker and his family all are working.
+    LOC nclc.01488”，1908，维基共享资源。
+  caption_en: Hine, Lewis Wickes; National Child Labor Committee Collection, Carolina cotton mill worker and his family all are working.
+    LOC nclc.01488, 1908, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-6d48cac4
   kind: record
   record: auto-6d48cac4
   caption_zh: Lewis W. Hine , American, 1874–1940，“Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908”，1908，维基共享资源。
-  caption_en: Lewis W. Hine , American, 1874–1940, Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908,
-    1908, Wikimedia Commons.
+  caption_en: Lewis W. Hine , American, 1874–1940, Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908, 1908, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-dd3553cd
   kind: record
@@ -111,9 +111,13 @@ related:
   title: 社会改良摄影
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 类型
 ---
 
+
 ## 中文
+
+（本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 社会纪实把镜头对准劳动、贫困、住房和迁徙，常与改革运动、政府项目和画报合作。它既生产同情，也生产政策；被拍的人得到可见性，却不一定得到权力。它的美国谱系很清楚：1905 年刘易斯·海因拍童工，推动州立法；1935 至 1943 年，农业安全局（FSA）雇沃克·埃文斯、多罗西娅·兰格等人为新政档案拍照；1940 年代《生活》画报把纪实图像送进千万家庭。
 
@@ -160,7 +164,22 @@ Hine 拍童工，Lange 拍迁徙母亲，Evans 拍佃农。照片让远方的观
 流派不是统一风格，而是一群人在某个时刻共享的敌人。看页面时不妨问：他们反对的是什么？谁被排除在这个名字之外？
 
 
+### 进一步说明
+
+围绕「社会纪实」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。类型条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「社会纪实」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「类型」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「社会纪实」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+
 Social documentary turned its lens to labour, poverty, housing and migration, often working with reform movements, government projects and picture magazines. It produced sympathy and also policy; the photographed gained visibility but not necessarily power. Its American genealogy is clear: in 1905 Lewis Hine photographed child labour and pushed state legislation; from 1935 to 1943 the Farm Security Administration employed Walker Evans, Dorothea Lange and others for the New Deal archive; in the 1940s Life magazine sent documentary images into tens of millions of homes.
 
 ### Evidence
@@ -186,3 +205,10 @@ First, documentary is not objective: from framing to cropping every step is edit
 ### Influence and legacy
 
 Social documentary laid the modern system of the photograph as public evidence and also left ethical arguments: who has the right to shoot, for whom, and for whom to show. Today's project documentary, long-term features and investigative reporting still work in this grammar; its lesson is that visibility is a starting point, not an end.
+
+
+For the classification of Social Documentary, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Social Documentary depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+
+The name of Social Documentary may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

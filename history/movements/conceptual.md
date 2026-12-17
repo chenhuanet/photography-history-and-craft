@@ -20,8 +20,7 @@ figures:
   kind: record
   record: auto-18bef42e
   caption_zh: 同期图版（非作者作品）：Syracuse University，“Von Ranke Library Interiors circa 1900”，1900，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Syracuse University, Von Ranke Library Interiors circa 1900, 1900, Wikimedia
-    Commons.'
+  caption_en: 'Period reference (not by the subject): Syracuse University, Von Ranke Library Interiors circa 1900, 1900, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-46800749
   kind: record
@@ -33,45 +32,43 @@ figures:
 - id: auto-ad1dd333
   kind: record
   record: auto-ad1dd333
-  caption_zh: 同期图版（非作者作品）：African American Photographs Assembled for 1900 Paris Exposition，“Fisk University, Nashville, Tenn.,
-    1900 - library interior LCCN2001705788”，1900，维基共享资源。
-  caption_en: 'Period reference (not by the subject): African American Photographs Assembled for 1900 Paris Exposition, Fisk
-    University, Nashville, Tenn., 1900 - library interior LCCN2001705788, 1900, Wikimedia Commons.'
+  caption_zh: 同期图版（非作者作品）：African American Photographs Assembled for 1900 Paris Exposition，“Fisk University, Nashville, Tenn., 1900
+    - library interior LCCN2001705788”，1900，维基共享资源。
+  caption_en: 'Period reference (not by the subject): African American Photographs Assembled for 1900 Paris Exposition, Fisk University,
+    Nashville, Tenn., 1900 - library interior LCCN2001705788, 1900, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-9565ffef
   kind: record
   record: auto-9565ffef
   caption_zh: 同期图版（非作者作品）：Eugène Atget，“Eugène Atget, Staircase, Hôtel de Brinvilliers, rue Charles V - Getty Museum”，1900，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Eugène Atget, Eugène Atget, Staircase, Hôtel de Brinvilliers, rue Charles
-    V - Getty Museum, 1900, Wikimedia Commons.'
+  caption_en: 'Period reference (not by the subject): Eugène Atget, Eugène Atget, Staircase, Hôtel de Brinvilliers, rue Charles V -
+    Getty Museum, 1900, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-ec30368b
   kind: record
   record: auto-ec30368b
   caption_zh: 同期图版（非作者作品）：作者不详，“Seattle Daily Times newspaper office, ca. 1896”，1896，维基共享资源。
-  caption_en: 'Period reference (not by the subject): 作者不详, Seattle Daily Times newspaper office, ca. 1896, 1896, Wikimedia
-    Commons.'
+  caption_en: 'Period reference (not by the subject): 作者不详, Seattle Daily Times newspaper office, ca. 1896, 1896, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-29488e99
   kind: record
   record: auto-29488e99
   caption_zh: 同期图版（非作者作品）：作者不详，“Seattle Daily Star newspaper office, circa 1900 - P17061coll21 15488 full (cropped)”，1900，维基共享资源。
-  caption_en: 'Period reference (not by the subject): 作者不详, Seattle Daily Star newspaper office, circa 1900 - P17061coll21
-    15488 full (cropped), 1900, Wikimedia Commons.'
+  caption_en: 'Period reference (not by the subject): 作者不详, Seattle Daily Star newspaper office, circa 1900 - P17061coll21 15488 full
+    (cropped), 1900, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-84795fb0
   kind: record
   record: auto-84795fb0
   caption_zh: 同期图版（非作者作品）：Detroit Publishing Co.，“Newspaper Row, New York City, 1900”，1900，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Detroit Publishing Co., Newspaper Row, New York City, 1900, 1900, Wikimedia
-    Commons.'
+  caption_en: 'Period reference (not by the subject): Detroit Publishing Co., Newspaper Row, New York City, 1900, 1900, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: cle-a04e11d2
   kind: record
   record: cle-a04e11d2
   caption_zh: 同期图版（非作者作品）：Giorgio Sommer，“Farnese Hercules, Museum of Naples, Italy”，c. 1860s，克利夫兰艺术博物馆。
-  caption_en: 'Period reference (not by the subject): Giorgio Sommer, Farnese Hercules, Museum of Naples, Italy, c. 1860s,
-    Cleveland Museum of Art.'
+  caption_en: 'Period reference (not by the subject): Giorgio Sommer, Farnese Hercules, Museum of Naples, Italy, c. 1860s, Cleveland
+    Museum of Art.'
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 key_facts:
 - zh: 1960 年代随观念艺术兴起
@@ -110,9 +107,13 @@ related:
   title: 数字摄影
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 流派
 ---
 
+
 ## 中文
+
+（本条目为摄影流派条目，属于「流派与实践」集合中的艺术流派，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 1960 年代以后，艺术家开始用照片记录行为、文字、指令和档案，而不是追求一张好照片。照片可以是证据、备忘录、广告或拒绝图像本身；观念优先，手艺退后，摄影因此进入画廊和艺术学院。它的背景是观念艺术（Conceptual Art）的兴起：1966 年后，索尔·勒维特、约瑟夫·科苏斯、劳伦斯·维纳等人主张艺术的核心是观念而非物件，摄影恰好是记录观念最便宜的工具。
 
@@ -161,7 +162,22 @@ updated: '2026-12-01'
 把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
 
 
+### 进一步说明
+
+围绕「观念摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。流派条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「观念摄影」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「流派」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「观念摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 流派; read it together with photographer, work and technology entries.)
+
 After the 1960s artists began to use photographs to record actions, texts, instructions and archives, instead of pursuing a good photograph. A photograph could be evidence, a memorandum, an advertisement or a refusal of images themselves; concept first, craft behind, photography thereby entered galleries and art schools. The background was the rise of Conceptual Art: after 1966 Sol LeWitt, Joseph Kosuth, Lawrence Weiner and others held that the core of art is the idea rather than the object, and photography was precisely the cheapest tool for recording ideas.
 
 The last 8 plates are period references, not works by the subject of this page.
@@ -189,3 +205,10 @@ First, conceptual photography is not indifferent to technique: craft behind is a
 ### Influence and legacy
 
 Conceptual photography extended photography from the art of seeing to the art of language, and directly shaped today's image-text studies, archive art and image production in the social-media age; its institutional critique also wrote the script in advance. When algorithmic platforms become the new galleries, the conceptual question, who defines value, has only changed its stage.
+
+
+For the classification of Conceptual Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Conceptual Photography depended on, who promoted it, how it changed across regions, and what the label 流派 includes or hides. Ground general claims in specific works and documents.
+
+The name of Conceptual Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

@@ -32,8 +32,7 @@ figures:
   kind: record
   record: cle-ede88dcd
   caption_zh: Maxime Du Camp，“Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie”，1850，克利夫兰艺术博物馆。
-  caption_en: Maxime Du Camp, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie, 1850, Cleveland Museum of
-    Art.
+  caption_en: Maxime Du Camp, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie, 1850, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-3aefe8fa
   kind: record
@@ -102,9 +101,13 @@ related:
   title: 工作室肖像
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 类型
 ---
 
+
 ## 中文
+
+（本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 埃及、巴勒斯坦、尼罗河沿岸的巨石与神庙，是纸基摄影最早的大宗题材。摄影师带着帐篷、化学药品和大型相机上路，把底片一张张冲洗出来，回国后印成图册。这些图册既是考古资料，也是帝国知识的目录。纸基摄影的「早期大宗题材」地位，与 1850 年代蛋白印相的普及同步：玻璃干版之前，湿版摄影师必须随队携带暗房，远征因此成为「移动的实验室」，神庙与巨石成为最上镜、也最有行政价值的对象。
 
@@ -153,7 +156,22 @@ updated: '2026-12-01'
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 
+### 进一步说明
+
+围绕「地形测绘摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。类型条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「地形测绘摄影」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「类型」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「地形测绘摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+
 The megaliths and temples of Egypt, Palestine and the Nile valley were among the earliest large subjects of paper-based photography. Photographers travelled with tents, chemicals and large cameras, developing negatives one by one, and after returning home printed albums. These albums were both archaeological material and catalogues of imperial knowledge. The position of paper-based photography as an early large subject coincided with the spread of albumen printing in the 1850s: before glass dry plates, wet-plate photographers had to carry a darkroom with the expedition, so the expedition became a mobile laboratory, and temples and megaliths became the most photogenic and also the most administratively valuable subjects.
 
 The last 1 plate is a period reference image, not a work by the subject of this page.
@@ -181,3 +199,10 @@ First, survey photographs are not art photography: proportion references, number
 ### Influence and legacy
 
 Survey photography established the model of the image as knowledge infrastructure: numbering, captions, albums and indexes. It directly influenced archaeological reports, geography textbooks and travel publishing; today's digital maps and remote-sensing archives are extensions of the same logic.
+
+
+For the classification of Topographic Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Topographic Photography depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+
+The name of Topographic Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

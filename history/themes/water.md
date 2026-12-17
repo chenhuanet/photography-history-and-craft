@@ -80,8 +80,9 @@ related:
   id: empire
   title: 帝国
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -111,6 +112,22 @@ updated: '2026-12-01'
 
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
+### 主题界定
+
+「水与河海」是摄影史主题索引中的一个入口，时间跨度标注为 1840–2000。它关心的不是单一风格，而是照片如何持续处理同一类经验、关系或问题：水是摄影最难拍的东西：它会动、会反光、会把曝光计算全部打乱。 主题可能跨越多个时代与地域，其意义随技术、制度与观看习惯而变。
+
+### 代表线索
+
+读「水与河海」时，可把摄影家、名作、流派与通史讲次联系起来：先找两三位代表摄影家，比较他们处理该主题的方式；再看作品如何被发表、展出或编入画册；最后追问哪些人、地区与经验被排除在主流图像之外。主题页的功能是索引和提问，而不是给出唯一答案。
+
+### 争议与延伸
+
+围绕「水与河海」的摄影实践常触及再现伦理、隐私、身份与权力问题：拍摄者与被摄者的距离、照片的用途、观众的期待都会改变图像的含义。把主题放回具体历史语境，并对照女性主义、后殖民或媒介研究等不同视角，可以看见同一图像为何会被反复争论。
+
+### 进一步阅读（1）
+
+围绕「水与河海」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
 ## English
 
 Rivers, harbours, lakes and seas were unavoidable in nineteenth-century photography: cities stood on water, trade moved on it, and every landscape seemed to need a river. The difficulties were contrast and movement; the solutions were long exposure, a foreground and a windless morning. Those solutions became the fixed grammar of waterscapes.
@@ -136,3 +153,21 @@ Water also destroys. In flood photographs streets become rivers and people stand
 {{figure:cle-4103fc40}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Theme
+
+Water, Rivers and Seas is an index entry for a recurring photographic theme spanning 1840–2000. It concerns how photographs handle a lasting experience, relation or problem across styles and regions, and how technology and institutions change its meaning.
+
+### Lines of inquiry
+
+Link Water, Rivers and Seas to photographers, works, movements and lectures: compare two or three practitioners, examine publication and display, and ask which people and experiences are excluded from dominant images.
+
+### Debate
+
+Photographic treatments of Water, Rivers and Seas raise questions of representation, privacy, identity and power. Restore each image to its historical context and compare feminist, postcolonial and media perspectives.
+
+### Further reading (1)
+
+For Water, Rivers and Seas, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
+
+
+<!-- guide-expanded-20261217 -->

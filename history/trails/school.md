@@ -11,27 +11,27 @@ years_zh: 1860–1950
 years_en: 1860–1950
 difficulty: 进阶
 hero: cle-05ef7aa3
-hero_caption_zh: Raja Deen Dayal，“Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at
-  Bishop Cotton School, Shimla (verso)”，c. 1882–87，克利夫兰艺术博物馆。
-hero_caption_en: Raja Deen Dayal, Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at
-  Bishop Cotton School, Shimla (verso), c. 1882–87, Cleveland Museum of Art.
+hero_caption_zh: Raja Deen Dayal，“Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at Bishop Cotton
+  School, Shimla (verso)”，c. 1882–87，克利夫兰艺术博物馆。
+hero_caption_en: Raja Deen Dayal, Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at Bishop Cotton
+  School, Shimla (verso), c. 1882–87, Cleveland Museum of Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/school.json
 figures:
 - id: cle-05ef7aa3
   kind: record
   record: cle-05ef7aa3
-  caption_zh: Raja Deen Dayal，“Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at Bishop
-    Cotton School, Shimla (verso)”，c. 1882–87，克利夫兰艺术博物馆。
-  caption_en: Raja Deen Dayal, Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at Bishop
-    Cotton School, Shimla (verso), c. 1882–87, Cleveland Museum of Art.
+  caption_zh: Raja Deen Dayal，“Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at Bishop Cotton
+    School, Shimla (verso)”，c. 1882–87，克利夫兰艺术博物馆。
+  caption_en: Raja Deen Dayal, Primary Class Bishop Cotton School, Shimla (recto); High Class Students and Teachers at Bishop Cotton
+    School, Shimla (verso), c. 1882–87, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-35693fc1
   kind: record
   record: cle-35693fc1
   caption_zh: Raja Deen Dayal，“Principal and Teachers of Bishop Cotton School, Shimla (recto); Middle”，c. 1882–87，克利夫兰艺术博物馆。
-  caption_en: Raja Deen Dayal, Principal and Teachers of Bishop Cotton School, Shimla (recto); Middle, c. 1882–87, Cleveland
-    Museum of Art.
+  caption_en: Raja Deen Dayal, Principal and Teachers of Bishop Cotton School, Shimla (recto); Middle, c. 1882–87, Cleveland Museum
+    of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-5e703484
   kind: record
@@ -43,15 +43,15 @@ figures:
   kind: record
   record: cle-79c5a0d4
   caption_zh: Raja Deen Dayal，“Middle Class Students and Staff, Bishop Cotton School, Shimla (verso)”，c. 1882–87，克利夫兰艺术博物馆。
-  caption_en: Raja Deen Dayal, Middle Class Students and Staff, Bishop Cotton School, Shimla (verso), c. 1882–87, Cleveland
-    Museum of Art.
+  caption_en: Raja Deen Dayal, Middle Class Students and Staff, Bishop Cotton School, Shimla (verso), c. 1882–87, Cleveland Museum of
+    Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-fbd9e0a8
   kind: record
   record: cle-fbd9e0a8
   caption_zh: Raja Deen Dayal，“High Class Students and Teachers at Bishop Cotton School, Shimla (verso)”，c. 1882–87，克利夫兰艺术博物馆。
-  caption_en: Raja Deen Dayal, High Class Students and Teachers at Bishop Cotton School, Shimla (verso), c. 1882–87, Cleveland
-    Museum of Art.
+  caption_en: Raja Deen Dayal, High Class Students and Teachers at Bishop Cotton School, Shimla (verso), c. 1882–87, Cleveland Museum
+    of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-421f9f9b
   kind: record
@@ -107,8 +107,9 @@ related:
   id: family
   title: 家庭六景
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -144,6 +145,30 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+### 导言
+
+这是一条围绕「教室与操场」组织的观看路线，时间范围标注为 1860–1950。它不走完整通史，而是用一组相互关联的作品训练观看：先看画面，再追问拍摄条件、发表渠道与历史语境，最后比较不同摄影家的处理方式。路线中的作品与摄影家条目可交叉参照。
+
+### 逐张观看
+
+阅读「教室与操场」路线时，建议为每张作品做三步笔记：第一步只描述可见细节，包括主体、空间、光线、色彩或影调与裁切；第二步列出拍摄年代、摄影师、工艺、发表或收藏信息；第三步提出一个关于意图、伦理或传播的问题。把描述与解释分开，能避免把后世评价误当成拍摄者的原意。
+
+### 观看线索
+
+路线「教室与操场」可以沿三条线索展开：其一是形式线索，比较构图、视角、景深与瞬间选择；其二是制度线索，看照片出现在画报、展览、画册还是网络；其三是权力线索，追踪谁被拍摄、谁拥有照片、谁有解释权。不同线索会导向不同结论，并置它们比单一叙述更可靠。
+
+### 延伸与争议
+
+继续追查「教室与操场」时，可把相关作品与本页所列摄影家、流派、技术及时代条目互读，并注意版本、裁切、标题与说明文字的差异。若涉及战争、苦难、身体或隐私图像，应讨论拍摄伦理与传播后果，而不是只谈美学。来源与馆藏记录应一并核对。
+
+### 进一步阅读（1）
+
+围绕「教室与操场」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
+### 进一步阅读（2）
+
+围绕「教室与操场」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
 ## English
 
 The standard school picture is a horizontal row: teacher at the edge, pupils in the middle, blackboard or map behind. It records not only education but discipline, class and the standardisation of posture. Playground groups reveal something else: children are hard to line up.
@@ -175,3 +200,29 @@ Playground pictures are looser than classroom ones: ragged lines, someone blinki
 {{figure:auto-64741525}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Introduction
+
+This trail follows Schools across the span 1860–1950. It trains looking through related works: describe the image, then examine shooting conditions, circulation and context, and compare different photographers.
+
+### Looking sequence
+
+For each work along Schools, keep three notes: visible detail; date, maker, process and collection; and one question about intention, ethics or reception. Separating description from interpretation avoids projecting later judgements onto the maker.
+
+### Clues
+
+Three clues structure the route: form (framing, light, depth, timing); institution (press, exhibition, book or network); and power (who is shown, who owns the image, who interprets). Compare conclusions drawn from each.
+
+### Further debate
+
+Read Schools together with linked photographers, movements, technologies and periods, noting versions, crops and captions. Images of war, suffering, body or privacy also demand discussion of ethics and consequences.
+
+### Further reading (1)
+
+For Schools, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
+
+### Further reading (2)
+
+For Schools, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
+
+
+<!-- guide-expanded-20261217 -->

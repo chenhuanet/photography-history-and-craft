@@ -6,15 +6,13 @@ tier: S
 title_zh: 宗教与仪式
 title_en: Religion and Ritual
 dek_zh: 仪式最怕被打断，相机却总要人停下来：宗教摄影一开始就带着这个矛盾。
-dek_en: 'Ritual fears interruption, yet the camera asks people to stop: religious photography carries that contradiction from
-  the start.'
+dek_en: 'Ritual fears interruption, yet the camera asks people to stop: religious photography carries that contradiction from the start.'
 years_zh: 1840–2000
 years_en: 1840–2000
 difficulty: 进阶
 hero: cle-7cde50d0
 hero_caption_zh: Maxime Du Camp，“Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel”，1850，克利夫兰艺术博物馆。
-hero_caption_en: Maxime Du Camp, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel, 1850, Cleveland Museum of
-  Art.
+hero_caption_en: Maxime Du Camp, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel, 1850, Cleveland Museum of Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/religion.json
 figures:
@@ -28,8 +26,7 @@ figures:
   kind: record
   record: cle-ede88dcd
   caption_zh: Maxime Du Camp，“Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie”，1850，克利夫兰艺术博物馆。
-  caption_en: Maxime Du Camp, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie, 1850, Cleveland Museum of
-    Art.
+  caption_en: Maxime Du Camp, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie, 1850, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-97b59178
   kind: record
@@ -41,8 +38,7 @@ figures:
   kind: record
   record: cle-4492d36e
   caption_zh: Richard Banner Oakeley，“Hoyshaleshvara Temple Sculpture, Halebidu (Halebeedu)”，1856–57，克利夫兰艺术博物馆。
-  caption_en: Richard Banner Oakeley, Hoyshaleshvara Temple Sculpture, Halebidu (Halebeedu), 1856–57, Cleveland Museum of
-    Art.
+  caption_en: Richard Banner Oakeley, Hoyshaleshvara Temple Sculpture, Halebidu (Halebeedu), 1856–57, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-0b3c133d
   kind: record
@@ -65,10 +61,10 @@ figures:
 - id: cle-81ae2334
   kind: record
   record: cle-81ae2334
-  caption_zh: 'Captain Linnaeus Tripe，“Great Pagoda, Great Bull, Front View, Tanjore, India (Rajarajeshvara Temple), plate
-    12 from Photographic Views of Tanjore and Trivady (Madras: Madras Presidency)”，1857，克利夫兰艺术博物馆。'
-  caption_en: 'Captain Linnaeus Tripe, Great Pagoda, Great Bull, Front View, Tanjore, India (Rajarajeshvara Temple), plate
-    12 from Photographic Views of Tanjore and Trivady (Madras: Madras Presidency), 1857, Cleveland Museum of Art.'
+  caption_zh: 'Captain Linnaeus Tripe，“Great Pagoda, Great Bull, Front View, Tanjore, India (Rajarajeshvara Temple), plate 12 from Photographic
+    Views of Tanjore and Trivady (Madras: Madras Presidency)”，1857，克利夫兰艺术博物馆。'
+  caption_en: 'Captain Linnaeus Tripe, Great Pagoda, Great Bull, Front View, Tanjore, India (Rajarajeshvara Temple), plate 12 from Photographic
+    Views of Tanjore and Trivady (Madras: Madras Presidency), 1857, Cleveland Museum of Art.'
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-1b4794c0
   kind: record
@@ -86,8 +82,8 @@ figures:
   kind: record
   record: cle-d197bba4
   caption_zh: Captain Linnaeus Tripe，“West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara)”，1858，克利夫兰艺术博物馆。
-  caption_en: Captain Linnaeus Tripe, West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara), 1858, Cleveland
-    Museum of Art.
+  caption_en: Captain Linnaeus Tripe, West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara), 1858, Cleveland Museum
+    of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-d37e61b1
   kind: record
@@ -135,8 +131,9 @@ related:
   id: science
   title: 科学与太空
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -184,6 +181,30 @@ updated: '2026-12-01'
 
 这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
+### 本卷定位
+
+「宗教与仪式」是摄影史章节系列中的专题切片，时间范围标注为 1840–2000。它的核心问题是：仪式最怕被打断，相机却总要人停下来：宗教摄影一开始就带着这个矛盾。 章节不同于按年代排列的通史，它从一个持续存在的主题出发，跨越不同卷次与地域，追踪摄影如何参与知识、制度与日常生活的组织。阅读时应把本页与相关通史讲次、摄影家、名作与流派条目互相参照。
+
+### 核心问题
+
+围绕「宗教与仪式」，可以提出三组问题：第一，摄影在这个主题中记录了什么、生产了什么；第二，摄影师、被摄者、编辑与观众之间的权力关系如何影响画面；第三，照片在出版、展览、档案与网络中的再流通如何改变其意义。把这些问题具体化到一张照片，比记住抽象定义更能接近章节的核心。
+
+### 图像与制度
+
+从图像与制度看，宗教与仪式相关实践依赖特定的拍摄条件、组织方式与传播渠道：新闻与画报、博物馆与档案、科学观察、商业广告、家庭相册或社交平台各有不同的图像规范。摄影师在其中的身份也随之变化——记录者、调查者、艺术家、雇员或合作者。分析这些位置，可以理解为什么同一主题会产生差别很大的视觉语言。
+
+### 争议与延伸
+
+「宗教与仪式」涉及的主题往往伴随伦理与政治争议：谁有权拍摄、谁被观看、照片服务于谁的利益，以及图像的删改、摆拍与断章取义如何影响公共记忆。后续研究常从女性主义、后殖民、视觉文化、媒介考古与全球摄影史角度重审这些材料。读者可选取本页列出的作品与人物，沿着争议线索继续追查，而不是把章节结论当作定论。
+
+### 进一步阅读（1）
+
+围绕「宗教与仪式」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
+### 进一步阅读（2）
+
+围绕「宗教与仪式」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
 ## English
 
 Churches, temples, mosques, monasteries and pilgrimage sites were favourite subjects in the nineteenth century because they were tall, stable and worth travelling to. Ritual itself was harder: dim light, long duration, no movement allowed. Religious images therefore fall into two kinds: grand empty buildings and carefully arranged ceremonies.
@@ -227,3 +248,29 @@ In the twentieth century religious bodies used photography themselves: charity w
 {{figure:cle-d37e61b1}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Chapter position
+
+Religion and Ritual is a thematic chapter covering 1840–2000. It asks how photography participates in knowledge, institutions and everyday life across periods and regions, and is best read alongside the course lectures and the six reference libraries.
+
+### Core questions
+
+Three questions organise the chapter: what photography records and produces around this theme; how photographers, subjects, editors and viewers hold unequal power; and how publication, archives and networks reshape meaning after the shutter is released.
+
+### Images and institutions
+
+Practice in Religion and Ritual depends on specific conditions of shooting, funding and circulation—press, museums, science, commerce, family or platforms. Photographers may act as recorders, investigators, artists, employees or collaborators, and their position shapes the visual language.
+
+### Debate and further reading
+
+The theme involves ethics and politics: who may photograph, who is watched, whose interests images serve, and how cropping or staging shapes public memory. Feminist, postcolonial, visual-culture and global perspectives reopen these materials.
+
+### Further reading (1)
+
+For Religion and Ritual, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
+
+### Further reading (2)
+
+For Religion and Ritual, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
+
+
+<!-- guide-expanded-20261217 -->

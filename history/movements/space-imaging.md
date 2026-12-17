@@ -32,8 +32,7 @@ figures:
   kind: record
   record: auto-ff97f9c4
   caption_zh: NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans，“The Earth seen from Apollo 17”，1972，维基共享资源。
-  caption_en: NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans, The Earth seen from Apollo 17, 1972, Wikimedia
-    Commons.
+  caption_en: NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans, The Earth seen from Apollo 17, 1972, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-9faed094
   kind: record
@@ -50,24 +49,22 @@ figures:
 - id: auto-8d1f51a9
   kind: record
   record: auto-8d1f51a9
-  caption_zh: NASA's James Webb Space Telescope. Image processing by Judy Schmidt.，“Jupiter Showcases Auroras, Hazes (NIRCam
-    Closeup)”，2022，维基共享资源。
-  caption_en: NASA's James Webb Space Telescope. Image processing by Judy Schmidt., Jupiter Showcases Auroras, Hazes (NIRCam
-    Closeup), 2022, Wikimedia Commons.
+  caption_zh: NASA's James Webb Space Telescope. Image processing by Judy Schmidt.，“Jupiter Showcases Auroras, Hazes (NIRCam Closeup)”，2022，维基共享资源。
+  caption_en: NASA's James Webb Space Telescope. Image processing by Judy Schmidt., Jupiter Showcases Auroras, Hazes (NIRCam Closeup),
+    2022, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-2c18eb8a
   kind: record
   record: auto-2c18eb8a
   caption_zh: NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew).，“The Blue Marble 4463x4163”，1972，维基共享资源。
-  caption_en: NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew)., The Blue Marble 4463x4163,
-    1972, Wikimedia Commons.
+  caption_en: NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew)., The Blue Marble 4463x4163, 1972, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-3d26286d
   kind: record
   record: auto-3d26286d
   caption_zh: NASA / JPL-Caltech / SSI / Cornell，“Top view of the rings of Saturn by Cassini - October 10, 2013”，2013，维基共享资源。
-  caption_en: NASA / JPL-Caltech / SSI / Cornell, Top view of the rings of Saturn by Cassini - October 10, 2013, 2013, Wikimedia
-    Commons.
+  caption_en: NASA / JPL-Caltech / SSI / Cornell, Top view of the rings of Saturn by Cassini - October 10, 2013, 2013, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 1946 年火箭相机开始高空拍摄
@@ -106,9 +103,13 @@ related:
   title: 数字摄影
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 媒介
 ---
 
+
 ## 中文
+
+（本条目为摄影媒介条目，属于「流派与实践」集合中的媒介实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 从 1946 年的火箭相机到 1960 年代的水星、阿波罗，再到哈勃和韦布，太空影像不断把“看不见”变成照片。它既是科学数据，也是公共奇观；蓝色地球、月面脚印和星云图都成为全球图像。太空影像的起点比公众记忆更早：1946 年 10 月，美国第一枚 V-2 火箭搭载相机拍到地球边缘；1957 年斯普特尼克与 1961 年加加林之后，太空影像进入公共视野；阿波罗计划（1969 至 1972 年登月）把「地球全景」变成全球共享的图像。
 
@@ -155,7 +156,22 @@ updated: '2026-12-01'
 把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
 
 
+### 进一步说明
+
+围绕「太空影像」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。媒介条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「太空影像」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「媒介」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「太空影像」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 媒介; read it together with photographer, work and technology entries.)
+
 From the rocket camera of 1946 to Mercury and Apollo in the 1960s, and on to Hubble and Webb, space imaging has kept turning the invisible into photographs. It is both scientific data and public spectacle; the blue Earth, the footprints on the Moon and the maps of nebulae have all become global images. The start of space imaging lies earlier than public memory: in October 1946 the first American V-2 rocket carried a camera that photographed the edge of space; after Sputnik in 1957 and Gagarin in 1961, space imagery entered public view; the Apollo programme, with the lunar landings of 1969 to 1972, turned the panorama of Earth into an image shared worldwide.
 
 ### Distance
@@ -181,3 +197,10 @@ First, space imaging is not a simple extension of the photograph: multispectral 
 ### Influence and legacy
 
 Space imaging reshaped the human self-image: the wholeness of Earth, the fragility of the planet and the scale of the cosmos all entered public consciousness through it. Its logic of data compositing also leads on to later remote sensing, medical imaging and computational imaging.
+
+
+For the classification of Space Imaging, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Space Imaging depended on, who promoted it, how it changed across regions, and what the label 媒介 includes or hides. Ground general claims in specific works and documents.
+
+The name of Space Imaging may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

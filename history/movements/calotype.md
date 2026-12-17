@@ -101,9 +101,13 @@ related:
   title: 机构与档案摄影
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 工艺
 ---
 
+
 ## 中文
+
+（本条目为摄影工艺条目，属于「流派与实践」集合中的工艺实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 卡罗法用碘化银纸曝光，得到纸负片，再以盐纸正片接触印相。纸纤维让边缘发软、细节含糊，却很适合肖像和地貌；塔尔博特的专利限制了它在英国的传播，希尔与亚当森的苏格兰肖像让它留下最动人的一批作品。它与达盖尔银版几乎同期发明：塔尔博特从 1835 年起试验，1841 年在英国取得专利，并把流程写成《摄影的笔艺》（The Pencil of Nature，1844 至 1846 年分册出版）——这是第一本以照片插图的出版书籍。
 
@@ -150,7 +154,22 @@ updated: '2026-12-01'
 流派不是统一风格，而是一群人在某个时刻共享的敌人。看页面时不妨问：他们反对的是什么？谁被排除在这个名字之外？
 
 
+### 进一步说明
+
+围绕「盐纸/卡罗法」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。工艺条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「盐纸/卡罗法」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「工艺」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「盐纸/卡罗法」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 工艺; read it together with photographer, work and technology entries.)
+
 The calotype exposed iodized silver paper to make a paper negative, then contact-printed it onto salt paper. Paper fibres soften edges and blur detail, yet suit portraits and terrain; Talbot's patent limited its spread in Britain, while Hill and Adamson's Scottish portraits left its most moving body of work. It was invented almost at the same time as the daguerreotype: Talbot experimented from 1835, took out a British patent in 1841, and wrote the process up in The Pencil of Nature, published in fascicles from 1844 to 1846, the first book published with photographic illustrations.
 
 ### Soft paper
@@ -176,3 +195,10 @@ First, the calotype is not a blurred daguerreotype: the two are different chemic
 ### Influence and legacy
 
 The calotype established the negative-to-positive workflow, the basic logic of all photographic industry since; the paper-based road leads directly to today's photographic papers and inkjet media. The practice of Hill and Adamson proves that softness and restraint can also carry human dignity, and the moral position of the documentary portrait begins to grow from these sheets of paper.
+
+
+For the classification of Calotype / Salt Print, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Calotype / Salt Print depended on, who promoted it, how it changed across regions, and what the label 工艺 includes or hides. Ground general claims in specific works and documents.
+
+The name of Calotype / Salt Print may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

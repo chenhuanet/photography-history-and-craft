@@ -11,49 +11,49 @@ years_zh: 1840–2000
 years_en: 1840–2000
 difficulty: 入门
 hero: cle-29a4f29c
-hero_caption_zh: Samuel Bourne，“The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458
-  above the Level of the Sea”，1863–70，克利夫兰艺术博物馆。
-hero_caption_en: Samuel Bourne, The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458
-  above the Level of the Sea, 1863–70, Cleveland Museum of Art.
+hero_caption_zh: Samuel Bourne，“The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above the
+  Level of the Sea”，1863–70，克利夫兰艺术博物馆。
+hero_caption_en: Samuel Bourne, The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above the
+  Level of the Sea, 1863–70, Cleveland Museum of Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/mountains.json
 figures:
 - id: cle-29a4f29c
   kind: record
   record: cle-29a4f29c
-  caption_zh: Samuel Bourne，“The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above
-    the Level of the Sea”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above
-    the Level of the Sea, 1863–70, Cleveland Museum of Art.
+  caption_zh: Samuel Bourne，“The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above the Level
+    of the Sea”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above the Level
+    of the Sea, 1863–70, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-46ccd36c
   kind: record
   record: cle-46ccd36c
   caption_zh: Samuel Bourne，“The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground, 1863–70, Cleveland
-    Museum of Art.
+  caption_en: Samuel Bourne, The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground, 1863–70, Cleveland Museum
+    of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-677bec28
   kind: record
   record: cle-677bec28
   caption_zh: Samuel Bourne，“The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Peaks in the Distance”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Peaks in the Distance, 1863–70,
-    Cleveland Museum of Art.
+  caption_en: Samuel Bourne, The Upper Himmalayahs. View of Valley from Fallaldasa with Srikanta Peaks in the Distance, 1863–70, Cleveland
+    Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-8a1e2b00
   kind: record
   record: cle-8a1e2b00
-  caption_zh: Samuel Bourne，“The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy
-    Peaks of China in the Distance”，1863 or 1866，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy
-    Peaks of China in the Distance, 1863 or 1866, Cleveland Museum of Art.
+  caption_zh: Samuel Bourne，“The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy Peaks of
+    China in the Distance”，1863 or 1866，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy Peaks of
+    China in the Distance, 1863 or 1866, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-16860e61
   kind: record
   record: cle-16860e61
   caption_zh: Louis-Théophile Marie Rousselet，“Fortified Peak, Near the Tank, Ulwur”，1865–68, published 1869–70，克利夫兰艺术博物馆。
-  caption_en: Louis-Théophile Marie Rousselet, Fortified Peak, Near the Tank, Ulwur, 1865–68, published 1869–70, Cleveland
-    Museum of Art.
+  caption_en: Louis-Théophile Marie Rousselet, Fortified Peak, Near the Tank, Ulwur, 1865–68, published 1869–70, Cleveland Museum of
+    Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 key_facts:
 - zh: 山岳摄影以登山与地质调查为先行
@@ -89,8 +89,9 @@ related:
   id: horses
   title: 马与车马
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -120,6 +121,18 @@ updated: '2026-12-01'
 
 照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
+### 策展概念
+
+「山岳」是摄影史站策划的“主题策展”条目，时间范围标注为 1840–2000。它不是历史展览档案，而是围绕一个主题组织的图像与文字路径：山是最早被摄影“征服”的风景：它不动，却要求人先爬上去。 阅读时把它当作策展提纲，关注主题如何被问题化、作品之间如何形成对照，以及哪些材料被纳入或排除。
+
+### 图像线索
+
+围绕「山岳」，可以沿三条线索观看：图像如何建构主题对象，摄影师采取什么距离与立场，照片在出版、展览或网络中的排列如何改变意义。把不同的摄影家、流派、代表作与相关技术条目放在一起比较，比孤立地评价单张照片更能看出策展论点。
+
+### 争议与延伸
+
+主题策展不等于定论。「山岳」所选取的作品和叙事可能忽略某些地区、群体或反例；读者应追问谁被观看、谁拥有解释权、图像是否强化刻板印象。把本页与摄影家库、名作库、流派库及研究文献互读，能够形成更完整、也更具批判性的理解。
+
 ## English
 
 The Alps, the Himalaya and Mount Fuji: nineteenth-century photographers carried glass plates and tripods uphill and turned mountains into portable proof. Mountain photographs served climbing history, geological survey and tourism at once, often from the same negatives.
@@ -145,3 +158,17 @@ Climbers photograph the summit, geologists the fault line, tourist boards the su
 {{figure:cle-16860e61}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Curatorial concept
+
+Mountains is a thematic curated essay covering 1840–2000, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
+
+### Visual clues
+
+Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
+
+### Debate
+
+A thematic essay is not a verdict. Ask who is shown, who interprets and what the selection omits; read the page with the photographer, work, movement libraries and further scholarship.
+
+
+<!-- guide-expanded-20261217 -->

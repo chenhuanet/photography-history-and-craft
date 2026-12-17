@@ -20,8 +20,8 @@ figures:
   kind: record
   record: cle-e95e47a1
   caption_zh: 同期图版（非作者作品）：Auguste Salzmann，“Street in the Arab Quarter, Jerusalem”，1854，克利夫兰艺术博物馆。
-  caption_en: 'Period reference (not by the subject): Auguste Salzmann, Street in the Arab Quarter, Jerusalem, 1854, Cleveland
-    Museum of Art.'
+  caption_en: 'Period reference (not by the subject): Auguste Salzmann, Street in the Arab Quarter, Jerusalem, 1854, Cleveland Museum
+    of Art.'
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-05f027bb
   kind: record
@@ -33,43 +33,42 @@ figures:
   kind: record
   record: cle-2fc7fb34
   caption_zh: 同期图版（非作者作品）：Felice A. Beato，“Streets and Shops in the Tartar city of Pekin”，October 1860，克利夫兰艺术博物馆。
-  caption_en: 'Period reference (not by the subject): Felice A. Beato, Streets and Shops in the Tartar city of Pekin, October
-    1860, Cleveland Museum of Art.'
+  caption_en: 'Period reference (not by the subject): Felice A. Beato, Streets and Shops in the Tartar city of Pekin, October 1860,
+    Cleveland Museum of Art.'
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-62a7a7c2
   kind: record
   record: cle-62a7a7c2
   caption_zh: 同期图版（非作者作品）：Lai Fong (Afong Studio)，“Commercial Street, Canton (recto)”，c. 1860s，克利夫兰艺术博物馆。
-  caption_en: 'Period reference (not by the subject): Lai Fong (Afong Studio), Commercial Street, Canton (recto), c. 1860s,
-    Cleveland Museum of Art.'
+  caption_en: 'Period reference (not by the subject): Lai Fong (Afong Studio), Commercial Street, Canton (recto), c. 1860s, Cleveland
+    Museum of Art.'
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: auto-d0a84352
   kind: record
   record: auto-d0a84352
   caption_zh: 同期图版（非作者作品）：Frank and Frances Carpenter Collection，“Street scene, Nairobi, Kenya LCCN93516”，1900，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Frank and Frances Carpenter Collection, Street scene, Nairobi, Kenya
-    LCCN93516, 1900, Wikimedia Commons.'
+  caption_en: 'Period reference (not by the subject): Frank and Frances Carpenter Collection, Street scene, Nairobi, Kenya LCCN93516,
+    1900, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: cle-93c7b623
   kind: record
   record: cle-93c7b623
   caption_zh: 同期图版（非作者作品）：Lai Fong (Afong Studio)，“A Commercial Street in Guangzhou”，c. 1880，克利夫兰艺术博物馆。
-  caption_en: 'Period reference (not by the subject): Lai Fong (Afong Studio), A Commercial Street in Guangzhou, c. 1880,
-    Cleveland Museum of Art.'
+  caption_en: 'Period reference (not by the subject): Lai Fong (Afong Studio), A Commercial Street in Guangzhou, c. 1880, Cleveland
+    Museum of Art.'
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: auto-84795fb0
   kind: record
   record: auto-84795fb0
   caption_zh: 同期图版（非作者作品）：Detroit Publishing Co.，“Newspaper Row, New York City, 1900”，1900，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Detroit Publishing Co., Newspaper Row, New York City, 1900, 1900, Wikimedia
-    Commons.'
+  caption_en: 'Period reference (not by the subject): Detroit Publishing Co., Newspaper Row, New York City, 1900, 1900, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-0dcc1a55
   kind: record
   record: auto-0dcc1a55
   caption_zh: 同期图版（非作者作品）：Associated Press，“Crowds gathering outside New York Stock Exchange”，1929，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Associated Press, Crowds gathering outside New York Stock Exchange,
-    1929, Wikimedia Commons.'
+  caption_en: 'Period reference (not by the subject): Associated Press, Crowds gathering outside New York Stock Exchange, 1929, Wikimedia
+    Commons.'
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 小型相机让摄影师混入人群
@@ -108,9 +107,13 @@ related:
   title: 明信片与大众影像
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 类型
 ---
 
+
 ## 中文
+
+（本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 小型相机让摄影师混入街道，不摆布、不邀请，靠走动和等待捕捉陌生人。画面常倾斜、裁切、失焦，却保留城市的偶然节奏；伦理问题也随之而来：被拍的人是否同意成为构图的一部分？街头摄影的技术起点是 1920 年代徕卡等 35 毫米小型相机：安静、手持、便携，摄影师第一次可以「在街上」而不是「为街上」。布列松的「决定性瞬间」与 1950 年代日本「Provoke」杂志的粗糙街拍，是两条经典路线；今天手机摄影把街头摄影变成全民行为。
 
@@ -159,7 +162,22 @@ updated: '2026-12-01'
 读一个流派，先别急着记年份：看它解决了什么技术问题，又得罪了谁。风格往往只是这些争论留在画面上的痕迹。
 
 
+### 进一步说明
+
+围绕「街头摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。类型条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「街头摄影」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「类型」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「街头摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+
 The small camera let the photographer merge into the street, without staging and without invitation, catching strangers through walking and waiting. The pictures are often tilted, cropped and out of focus, yet they keep the accidental rhythm of the city; the ethical questions follow: did the person photographed agree to become part of the composition? The technical starting point of street photography was the 35 mm cameras of the 1920s, such as the Leica: quiet, hand-held and portable. For the first time the photographer could be in the street rather than for the street. Cartier-Bresson's decisive moment and the rough street shooting of the Japanese Provoke magazine in the 1950s are two classic routes; today phone photography has made street photography a behaviour of everyone.
 
 The last 8 plates are period reference images, not works by the subject of this page.
@@ -187,3 +205,10 @@ First, street photography is not a defence of secret filming: its claim to freed
 ### Influence and legacy
 
 Street photography defined the modern experience of the city as a site of images, an influence running from Cartier-Bresson to today's phone street shooting and social sharing. The core question it leaves is the general question of photographic ethics: how the freedom to look and the dignity of others can coexist.
+
+
+For the classification of Street Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Street Photography depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+
+The name of Street Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

@@ -26,8 +26,7 @@ figures:
   kind: record
   record: auto-06fb6b4c
   caption_zh: Photochrom Print Collection，“Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland”，1890，维基共享资源。
-  caption_en: Photochrom Print Collection, Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland, 1890, Wikimedia
-    Commons.
+  caption_en: Photochrom Print Collection, Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland, 1890, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-09600962
   kind: record
@@ -102,9 +101,13 @@ related:
   title: 街头摄影
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 媒介
 ---
 
+
 ## 中文
+
+（本条目为摄影媒介条目，属于「流派与实践」集合中的媒介实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 1890 年代起，印刷技术进步、邮资下调、万国邮政联盟打通了跨国寄递，明信片成为第一种全球流通的影像媒介。城市、名胜、殖民地、灾难都被压进 9×14 厘米的卡片，背面写几行字，贴上邮票就能走。明信片的制度前提很具体：1869 年万国邮政联盟（UPU）确立跨国互寄规则，1870 至 1890 年代各国邮资下调，1890 年代德国率先发行官方明信片，随后列强与殖民地跟进；印刷端则由照相凹版与石印把影像压缩成可大批量印刷的卡片。
 
@@ -151,7 +154,22 @@ updated: '2026-12-01'
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 
+### 进一步说明
+
+围绕「明信片与大众影像」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。媒介条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「明信片与大众影像」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「媒介」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「明信片与大众影像」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 媒介; read it together with photographer, work and technology entries.)
+
 From the 1890s, advances in printing technology, falling postal rates and the Universal Postal Union's opening of cross-border delivery made the postcard the first image medium to circulate globally. Cities, landmarks, colonies and disasters were compressed into a card of 9 by 14 centimetres; a few lines on the back, a stamp, and away it went. The institutional preconditions of the postcard are specific: the Universal Postal Union set the rules of international mutual exchange in 1869; postal rates fell across countries from the 1870s through the 1890s; Germany issued the first official postcards in the 1890s, followed by the other powers and their colonies. On the printing side, photogravure and lithography compressed images into cards that could be printed in huge runs.
 
 ### The power of format
@@ -177,3 +195,10 @@ First, the postcard is not a low-quality photograph: the format is design, not d
 ### Influence and legacy
 
 The postcard turned images into sendable everyday objects and established the mass model of image circulation. Its format logic, frontal, large subject, titling, rehearsed today's thumbnails and social-media headers. The ethics of circulating disaster images was already being debated from the postcard era.
+
+
+For the classification of Postcards and Mass Imagery, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Postcards and Mass Imagery depended on, who promoted it, how it changed across regions, and what the label 媒介 includes or hides. Ground general claims in specific works and documents.
+
+The name of Postcards and Mass Imagery may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

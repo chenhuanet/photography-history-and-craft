@@ -101,9 +101,13 @@ related:
   title: 社会改良摄影
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 流派
 ---
 
+
 ## 中文
+
+（本条目为摄影流派条目，属于「流派与实践」集合中的艺术流派，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 埃默森在 1889 年出版《自然主义摄影》，主张用现有光线、真实环境和选择性焦点拍摄农民与风景，反对画意摄影的拼贴和修饰。他后来部分撤回自己的理论，但“忠于自然”的口号影响了直接摄影。埃默森是英国牧师兼摄影师，1880 年代起在英格兰乡村与湖区拍摄，作品多以即景、未完成感与「快照」姿态出现，与当时主流的画意沙龙风格针锋相对。
 
@@ -150,7 +154,22 @@ updated: '2026-12-01'
 把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
 
 
+### 进一步说明
+
+围绕「自然主义摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。流派条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「自然主义摄影」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「流派」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「自然主义摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 流派; read it together with photographer, work and technology entries.)
+
 Emerson published Naturalistic Photography in 1889, arguing for available light, real settings and selective focus in pictures of peasants and landscape, against pictorial collage and retouching. He later partly withdrew his theory, but the call to nature influenced straight photography. Emerson was a British clergyman and photographer who from the 1880s photographed in the English countryside and the Lake District; his works often appeared as instant scenes, unfinished and in the posture of a snapshot, squarely against the pictorial salon style of the day.
 
 ### Available light
@@ -176,3 +195,10 @@ First, naturalism is not realism: it stresses the medium's own way of seeing, no
 ### Influence and legacy
 
 Naturalism pulled photography out of the standards of pictorial painting and posed the question of fidelity to the medium; its available light and unfinished feel rehearsed the snapshot aesthetics and street photography of the twentieth century. Today's discussions of natural-light photography and documentary ethics can still hear Emerson's echo.
+
+
+For the classification of Naturalistic Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Naturalistic Photography depended on, who promoted it, how it changed across regions, and what the label 流派 includes or hides. Ground general claims in specific works and documents.
+
+The name of Naturalistic Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

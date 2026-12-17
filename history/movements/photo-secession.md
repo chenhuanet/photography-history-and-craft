@@ -11,28 +11,28 @@ years_zh: 1902–1917
 years_en: 1902–1917
 difficulty: 进阶
 hero: auto-948a1c7e
-hero_caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National
-  Portrait Gallery - NPG-S-NPG 95 393 (cropped)”，1920，维基共享资源。
-hero_caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National
-  Portrait Gallery - NPG-S-NPG 95 393 (cropped), 1920, Wikimedia Commons.
+hero_caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+  Gallery - NPG-S-NPG 95 393 (cropped)”，1920，维基共享资源。
+hero_caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+  Gallery - NPG-S-NPG 95 393 (cropped), 1920, Wikimedia Commons.
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/photo/photo-secession.json
 figures:
 - id: auto-948a1c7e
   kind: record
   record: auto-948a1c7e
-  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
-    Gallery - NPG-S-NPG 95 393 (cropped)”，1920，维基共享资源。
-  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
-    Gallery - NPG-S-NPG 95 393 (cropped), 1920, Wikimedia Commons.
+  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
+    - NPG-S-NPG 95 393 (cropped)”，1920，维基共享资源。
+  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
+    - NPG-S-NPG 95 393 (cropped), 1920, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-d8931f93
   kind: record
   record: auto-d8931f93
-  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
-    Gallery - NPG-S-NPG 95 393”，1920，维基共享资源。
-  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
-    Gallery - NPG-S-NPG 95 393, 1920, Wikimedia Commons.
+  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
+    - NPG-S-NPG 95 393”，1920，维基共享资源。
+  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
+    - NPG-S-NPG 95 393, 1920, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: 1908-boy
   kind: record
@@ -58,15 +58,14 @@ figures:
   kind: record
   record: auto-28c47b2e
   caption_zh: Hine, Lewis Wickes; National Child Labor Committee Collection，“One of the doffers Vivian Cotton Mills”，1908，维基共享资源。
-  caption_en: Hine, Lewis Wickes; National Child Labor Committee Collection, One of the doffers Vivian Cotton Mills, 1908,
-    Wikimedia Commons.
+  caption_en: Hine, Lewis Wickes; National Child Labor Committee Collection, One of the doffers Vivian Cotton Mills, 1908, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-3a4d3b45
   kind: record
   record: auto-3a4d3b45
   caption_zh: Kolb Bros., copyright claimant，“Arizona. Grand Canyon, photographer suspended on climber's rope”，1908，维基共享资源。
-  caption_en: Kolb Bros., copyright claimant, Arizona. Grand Canyon, photographer suspended on climber's rope, 1908, Wikimedia
-    Commons.
+  caption_en: Kolb Bros., copyright claimant, Arizona. Grand Canyon, photographer suspended on climber's rope, 1908, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-3e367596
   kind: record
@@ -111,9 +110,13 @@ related:
   title: 画意摄影
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 流派
 ---
 
+
 ## 中文
+
+（本条目为摄影流派条目，属于「流派与实践」集合中的艺术流派，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 1902 年，斯蒂格利茨在纽约组织展览，随后创办《摄影作品》杂志和“291”画廊。他把欧洲与美国的画意摄影、后来的直接摄影都放进同一个展示系统：展览、杂志、销售、评论。摄影第一次有了自己的机构。斯蒂格利茨原是画家，1902 年在纽约安排「美国画意摄影俱乐部」展览，1903 年创办 Camera Work 季刊，1905 年在第五大道租下 291 号作为画廊与办公室，同时推广欧洲现代艺术。
 
@@ -162,7 +165,22 @@ updated: '2026-12-01'
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 
+### 进一步说明
+
+围绕「摄影分离派」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。流派条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「摄影分离派」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「流派」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「摄影分离派」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 流派; read it together with photographer, work and technology entries.)
+
 In 1902 Alfred Stieglitz organised exhibitions in New York and went on to found the magazine Camera Work and the gallery 291. He placed European and American pictorialist photography, and later straight photography, into one system of display: exhibition, magazine, sales and criticism. Photography acquired institutions of its own. Stieglitz was a painter by training: he arranged the exhibition of the Camera Club of New York in 1902, founded the quarterly Camera Work in 1903, leased No. 291 Fifth Avenue as a gallery and office in 1905, and promoted European modern art at the same time.
 
 The last 6 plates are period reference images, not works by the subject of this page.
@@ -190,3 +208,10 @@ First, the Secession was not against photography: what it opposed was photograph
 ### Influence and legacy
 
 The Secession built the institutional system of photography, exhibition, magazine, criticism, collecting; every later photography museum and biennial is an enlarged version of this mechanism. Stieglitz's theory of the Equivalents opened the expressionist route of photography and directly influenced twentieth-century gallery photography.
+
+
+For the classification of Photo-Secession, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Photo-Secession depended on, who promoted it, how it changed across regions, and what the label 流派 includes or hides. Ground general claims in specific works and documents.
+
+The name of Photo-Secession may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

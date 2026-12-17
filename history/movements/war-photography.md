@@ -50,23 +50,21 @@ figures:
   kind: record
   record: auto-1dc35f40
   caption_zh: No 5 Army Film & Photographic Unit, Hewitt，“Ruins of the Reichstag in Berlin, 3 June 1945. BU8573”，1945，维基共享资源。
-  caption_en: No 5 Army Film & Photographic Unit, Hewitt, Ruins of the Reichstag in Berlin, 3 June 1945. BU8573, 1945, Wikimedia
-    Commons.
+  caption_en: No 5 Army Film & Photographic Unit, Hewitt, Ruins of the Reichstag in Berlin, 3 June 1945. BU8573, 1945, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-874e13e3
   kind: record
   record: auto-874e13e3
   caption_zh: Christie (Sgt), No 5 Army Film & Photographic Unit，“The British Army in Normandy 1944 B5198”，1944，维基共享资源。
-  caption_en: Christie (Sgt), No 5 Army Film & Photographic Unit, The British Army in Normandy 1944 B5198, 1944, Wikimedia
-    Commons.
+  caption_en: Christie (Sgt), No 5 Army Film & Photographic Unit, The British Army in Normandy 1944 B5198, 1944, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-ccac2df7
   kind: record
   record: auto-ccac2df7
-  caption_zh: 'Hewitt (Sergeant), No 5 Army Film & Photographic Unit Post-Work: User:W.wolny，“Graffiti inside the ruins of
-    the German Reichstag building”，1945，维基共享资源。'
-  caption_en: 'Hewitt (Sergeant), No 5 Army Film & Photographic Unit Post-Work: User:W.wolny, Graffiti inside the ruins of
-    the German Reichstag building, 1945, Wikimedia Commons.'
+  caption_zh: 'Hewitt (Sergeant), No 5 Army Film & Photographic Unit Post-Work: User:W.wolny，“Graffiti inside the ruins of the German
+    Reichstag building”，1945，维基共享资源。'
+  caption_en: 'Hewitt (Sergeant), No 5 Army Film & Photographic Unit Post-Work: User:W.wolny, Graffiti inside the ruins of the German
+    Reichstag building, 1945, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 1855 年芬顿拍摄克里米亚战争
@@ -105,9 +103,13 @@ related:
   title: 工作室肖像
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 类型
 ---
 
+
 ## 中文
+
+（本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 从芬顿的克里米亚、布雷迪的美国内战，到卡帕的诺曼底，战争摄影一直在处理距离：让后方看见前线，又不让暴力变成可消费的奇观。技术、审查和风险共同决定哪些画面能到达公众。战争摄影的技术史与战争史同步：克里米亚战争（1853 至 1856 年）是第一次有摄影师系统随军的战争，芬顿用湿版拍摄战后现场；美国内战（1861 至 1865 年）布雷迪团队留下约三千张底片；两次世界大战期间，战地记者制度成熟，照片成为公共记忆的主干。
 
@@ -154,7 +156,22 @@ updated: '2026-12-01'
 把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
 
 
+### 进一步说明
+
+围绕「战争摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。类型条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「战争摄影」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「类型」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「战争摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+
 From Fenton in the Crimea to Brady in the American Civil War and Capa in Normandy, war photography has always dealt with distance: letting the home front see the front, yet not letting violence become a consumable spectacle. Technology, censorship and risk together decide which pictures reach the public. The technical history of war photography runs parallel to the history of war itself: the Crimean War of 1853 to 1856 was the first war in which photographers systematically accompanied the army, and Fenton used the wet plate to photograph the sites after action. The American Civil War of 1861 to 1865 left Brady's team about three thousand negatives. During the two world wars the system of war correspondents matured, and photographs became the main trunk of public memory.
 
 ### Distance
@@ -180,3 +197,10 @@ First, battlefield photographs are not live broadcast: early ones were mostly ar
 ### Influence and legacy
 
 War photography built the image system of war as public memory, an influence running from Fenton to today's war correspondents and drone imagery. The core question it leaves is the ethics of viewing: who is qualified to look, who is looked at, and who bears the risk.
+
+
+For the classification of War Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions War Photography depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+
+The name of War Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

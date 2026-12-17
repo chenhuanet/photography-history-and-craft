@@ -44,8 +44,7 @@ figures:
   kind: record
   record: cle-43af4872
   caption_zh: Louis-Théophile Marie Rousselet，“An Indigo Factory, Allahabad”，1865–68, published 1869–70，克利夫兰艺术博物馆。
-  caption_en: Louis-Théophile Marie Rousselet, An Indigo Factory, Allahabad, 1865–68, published 1869–70, Cleveland Museum
-    of Art.
+  caption_en: Louis-Théophile Marie Rousselet, An Indigo Factory, Allahabad, 1865–68, published 1869–70, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 key_facts:
 - zh: 工业摄影的委托方是厂主与工程界
@@ -81,8 +80,9 @@ related:
   id: pilgrims
   title: 朝圣与庙会
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -116,6 +116,14 @@ updated: '2026-12-01'
 
 照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
+### 策展概念
+
+「工厂与矿业」是摄影史站策划的“主题策展”条目，时间范围标注为 1860–1960。它不是历史展览档案，而是围绕一个主题组织的图像与文字路径：工厂照总是拍机器比拍人多：机器是资本，人是成本。 阅读时把它当作策展提纲，关注主题如何被问题化、作品之间如何形成对照，以及哪些材料被纳入或排除。
+
+### 图像线索
+
+围绕「工厂与矿业」，可以沿三条线索观看：图像如何建构主题对象，摄影师采取什么距离与立场，照片在出版、展览或网络中的排列如何改变意义。把不同的摄影家、流派、代表作与相关技术条目放在一起比较，比孤立地评价单张照片更能看出策展论点。
+
 ## English
 
 Textile mills, steelworks, mines and shipyards: industrial photography grew from the mid-nineteenth century, commissioned by owners, engineers and trade publications. The pictures stress scale, order and new machinery, with workers appearing as scale.
@@ -145,3 +153,13 @@ Women and children, often the majority in textiles, tobacco and match works, are
 {{figure:cle-43af4872}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Curatorial concept
+
+Factories and Mines is a thematic curated essay covering 1860–1960, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
+
+### Visual clues
+
+Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
+
+
+<!-- guide-expanded-20261217 -->

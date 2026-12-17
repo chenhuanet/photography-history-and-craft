@@ -44,8 +44,7 @@ figures:
   kind: record
   record: auto-63faa2a2
   caption_zh: 作者不详，“Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850”，1850，维基共享资源。
-  caption_en: 作者不详, Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850, 1850, Wikimedia
-    Commons.
+  caption_en: 作者不详, Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850, 1850, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-6d0ec663
   kind: record
@@ -102,9 +101,13 @@ related:
   title: 机构与档案摄影
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 工艺
 ---
 
+
 ## 中文
+
+（本条目为摄影工艺条目，属于「流派与实践」集合中的工艺实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 1839 年达盖尔公布银版法：铜板镀银、碘化、曝光、汞显影。每张都是唯一正像，细节极细，但无法复制、曝光长、价格高。它先用于肖像，也被用来记录城市、战争和远方。1839 年 8 月 19 日，法国科学院在「Compte rendu」上公布达盖尔与尼埃普斯继承人达格伦（Isène Daguerre）的合作成果，摄影术从此进入公共时间；美国同年由伊顿与莫尔斯引入，银版迅速全球化。
 
@@ -151,7 +154,22 @@ updated: '2026-12-01'
 流派不是统一风格，而是一群人在某个时刻共享的敌人。看页面时不妨问：他们反对的是什么？谁被排除在这个名字之外？
 
 
+### 进一步说明
+
+围绕「银版摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。工艺条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「银版摄影」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「工艺」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「银版摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 工艺; read it together with photographer, work and technology entries.)
+
 In 1839 Daguerre announced the daguerreotype: a copper plate silvered, iodized, exposed and developed with mercury vapour. Every image was a unique positive, extremely fine in detail, but unrepeatable, slow to expose and expensive. It was used first for portraits and also to record cities, wars and distant places. On 19 August 1839 the French Academy of Sciences published, in its Comptes rendus, the joint result of Daguerre and Niepce's heir Isene Daguerre; photography thus entered public time. That same year it was brought to America by Eaton and Morse, and the daguerreotype quickly globalized.
 
 ### Unique
@@ -177,3 +195,10 @@ First, a daguerreotype is not a photograph: it is a latent image developed on a 
 ### Influence and legacy
 
 The daguerreotype established the first generation of photographic visual language: frontal portraits, static dignity and physical uniqueness. Its unrepeatable character is revalued today, since in the digital age the daguerreotype has become the symbol of the original. In the collecting market, well-preserved daguerreotype portraits remain a high-end field of the image arts.
+
+
+For the classification of Daguerreotype, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Daguerreotype depended on, who promoted it, how it changed across regions, and what the label 工艺 includes or hides. Ground general claims in specific works and documents.
+
+The name of Daguerreotype may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

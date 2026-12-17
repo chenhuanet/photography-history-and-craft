@@ -12,8 +12,7 @@ years_en: 1860–1950
 difficulty: 入门
 hero: cle-7cde50d0
 hero_caption_zh: Maxime Du Camp，“Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel”，1850，克利夫兰艺术博物馆。
-hero_caption_en: Maxime Du Camp, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel, 1850, Cleveland Museum of
-  Art.
+hero_caption_en: Maxime Du Camp, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel, 1850, Cleveland Museum of Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/fashion.json
 figures:
@@ -39,8 +38,8 @@ figures:
   kind: record
   record: cle-6f6b304c
   caption_zh: Félix Bonfils，“Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Donkey)”，c. 1880s，克利夫兰艺术博物馆。
-  caption_en: Félix Bonfils, Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Donkey), c. 1880s, Cleveland
-    Museum of Art.
+  caption_en: Félix Bonfils, Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Man on a Donkey), c. 1880s, Cleveland Museum
+    of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: auto-fcd6c171
   kind: record
@@ -82,8 +81,9 @@ related:
   id: pilgrims
   title: 朝圣与庙会
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -113,6 +113,18 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+### 策展概念
+
+「服饰与时尚」是摄影史站策划的“主题策展”条目，时间范围标注为 1860–1950。它不是历史展览档案，而是围绕一个主题组织的图像与文字路径：衣服在照片里从不是背景：它决定了谁被当作什么人。 阅读时把它当作策展提纲，关注主题如何被问题化、作品之间如何形成对照，以及哪些材料被纳入或排除。
+
+### 图像线索
+
+围绕「服饰与时尚」，可以沿三条线索观看：图像如何建构主题对象，摄影师采取什么距离与立场，照片在出版、展览或网络中的排列如何改变意义。把不同的摄影家、流派、代表作与相关技术条目放在一起比较，比孤立地评价单张照片更能看出策展论点。
+
+### 争议与延伸
+
+主题策展不等于定论。「服饰与时尚」所选取的作品和叙事可能忽略某些地区、群体或反例；读者应追问谁被观看、谁拥有解释权、图像是否强化刻板印象。把本页与摄影家库、名作库、流派库及研究文献互读，能够形成更完整、也更具批判性的理解。
+
 ## English
 
 Formal dress, uniform, work clothes and national costume: the nineteenth-century studio used clothing to assign identity. Fashion photography later became its own genre, with model, lighting and pose serving the garment. Early on the two were one trade.
@@ -138,3 +150,17 @@ In the early twentieth century fashion photography adopted professional models, 
 {{figure:auto-fcd6c171}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Curatorial concept
+
+Dress and Fashion is a thematic curated essay covering 1860–1950, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
+
+### Visual clues
+
+Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
+
+### Debate
+
+A thematic essay is not a verdict. Ask who is shown, who interprets and what the selection omits; read the page with the photographer, work, movement libraries and further scholarship.
+
+
+<!-- guide-expanded-20261217 -->

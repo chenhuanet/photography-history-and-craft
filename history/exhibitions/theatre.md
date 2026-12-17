@@ -12,8 +12,8 @@ years_en: 1850–1950
 difficulty: 入门
 hero: cle-c1b2f953
 hero_caption_zh: Jean-Baptiste Émile (Eugène) Colliau，“Portrait of the Actor Pierre Bocage and Friend”，c. 1860，克利夫兰艺术博物馆。
-hero_caption_en: Jean-Baptiste Émile (Eugène) Colliau, Portrait of the Actor Pierre Bocage and Friend, c. 1860, Cleveland
-  Museum of Art.
+hero_caption_en: Jean-Baptiste Émile (Eugène) Colliau, Portrait of the Actor Pierre Bocage and Friend, c. 1860, Cleveland Museum of
+  Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/theatre.json
 figures:
@@ -21,8 +21,7 @@ figures:
   kind: record
   record: cle-c1b2f953
   caption_zh: Jean-Baptiste Émile (Eugène) Colliau，“Portrait of the Actor Pierre Bocage and Friend”，c. 1860，克利夫兰艺术博物馆。
-  caption_en: Jean-Baptiste Émile (Eugène) Colliau, Portrait of the Actor Pierre Bocage and Friend, c. 1860, Cleveland Museum
-    of Art.
+  caption_en: Jean-Baptiste Émile (Eugène) Colliau, Portrait of the Actor Pierre Bocage and Friend, c. 1860, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: auto-515427d2
   kind: record
@@ -39,17 +38,17 @@ figures:
 - id: auto-310f603a
   kind: record
   record: auto-310f603a
-  caption_zh: 作者不详，“A full house, seen from the rear of the stage, at the Metropolitan Opera House for a concert by pianist
-    Josef Hofmann, 1 - NARA - 541890”，1937，维基共享资源。
-  caption_en: 作者不详, A full house, seen from the rear of the stage, at the Metropolitan Opera House for a concert by pianist
-    Josef Hofmann, 1 - NARA - 541890, 1937, Wikimedia Commons.
+  caption_zh: 作者不详，“A full house, seen from the rear of the stage, at the Metropolitan Opera House for a concert by pianist Josef Hofmann,
+    1 - NARA - 541890”，1937，维基共享资源。
+  caption_en: 作者不详, A full house, seen from the rear of the stage, at the Metropolitan Opera House for a concert by pianist Josef Hofmann,
+    1 - NARA - 541890, 1937, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-a9cd905e
   kind: record
   record: auto-a9cd905e
   caption_zh: Hampton J A (Lt), Royal Navy official photographer，“Landing craft for Operation OVERLORD at Southampton”，1944，维基共享资源。
-  caption_en: Hampton J A (Lt), Royal Navy official photographer, Landing craft for Operation OVERLORD at Southampton, 1944,
-    Wikimedia Commons.
+  caption_en: Hampton J A (Lt), Royal Navy official photographer, Landing craft for Operation OVERLORD at Southampton, 1944, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 舞台照需要演员为曝光定格
@@ -85,8 +84,9 @@ related:
   id: ships
   title: 船与港口
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -116,6 +116,18 @@ updated: '2026-12-01'
 
 这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
+### 策展概念
+
+「剧院与舞台」是摄影史站策划的“主题策展”条目，时间范围标注为 1850–1950。它不是历史展览档案，而是围绕一个主题组织的图像与文字路径：舞台照要解决一个矛盾：舞台是给远处看的，相机却要凑近。 阅读时把它当作策展提纲，关注主题如何被问题化、作品之间如何形成对照，以及哪些材料被纳入或排除。
+
+### 图像线索
+
+围绕「剧院与舞台」，可以沿三条线索观看：图像如何建构主题对象，摄影师采取什么距离与立场，照片在出版、展览或网络中的排列如何改变意义。把不同的摄影家、流派、代表作与相关技术条目放在一起比较，比孤立地评价单张照片更能看出策展论点。
+
+### 争议与延伸
+
+主题策展不等于定论。「剧院与舞台」所选取的作品和叙事可能忽略某些地区、群体或反例；读者应追问谁被观看、谁拥有解释权、图像是否强化刻板印象。把本页与摄影家库、名作库、流派库及研究文献互读，能够形成更完整、也更具批判性的理解。
+
 ## English
 
 Actors, sets and lighting: nineteenth-century theatre photographs served publicity and archive, pasted on posters or filed in the theatre's own collection. Long exposures froze the actors and weak light forced supplementary illumination. Stage pictures are therefore always tidier than the performance.
@@ -141,3 +153,17 @@ Theatres kept production photographs so that later revivals could restore blocki
 {{figure:auto-a9cd905e}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Curatorial concept
+
+Theatre and Stage is a thematic curated essay covering 1850–1950, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
+
+### Visual clues
+
+Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
+
+### Debate
+
+A thematic essay is not a verdict. Ask who is shown, who interprets and what the selection omits; read the page with the photographer, work, movement libraries and further scholarship.
+
+
+<!-- guide-expanded-20261217 -->

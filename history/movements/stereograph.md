@@ -12,8 +12,7 @@ years_en: 1850–1930
 difficulty: 进阶
 hero: auto-e4e1a39e
 hero_caption_zh: Underwood & Underwood，“Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707”，1900，维基共享资源。
-hero_caption_en: Underwood & Underwood, Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707, 1900, Wikimedia
-  Commons.
+hero_caption_en: Underwood & Underwood, Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707, 1900, Wikimedia Commons.
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/photo/stereograph.json
 figures:
@@ -27,52 +26,49 @@ figures:
   kind: record
   record: auto-ea976872
   caption_zh: Underwood & Underwood，“Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707.II”，1900，维基共享资源。
-  caption_en: Underwood & Underwood, Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707.II, 1900, Wikimedia
-    Commons.
+  caption_en: Underwood & Underwood, Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707.II, 1900, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-34c11ee6
   kind: record
   record: auto-34c11ee6
   caption_zh: Underwood & Underwood.，“View of interior of grocery store, from outside, Guayaquil, Ecuador”，1907，维基共享资源。
-  caption_en: Underwood & Underwood., View of interior of grocery store, from outside, Guayaquil, Ecuador, 1907, Wikimedia
-    Commons.
+  caption_en: Underwood & Underwood., View of interior of grocery store, from outside, Guayaquil, Ecuador, 1907, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-20213275
   kind: record
   record: auto-20213275
   caption_zh: Underwood & Underwood, copyright claimant，“Shackleton's expedition to the Antarctic a titanic upheaval.”，1916，维基共享资源。
-  caption_en: Underwood & Underwood, copyright claimant, Shackleton's expedition to the Antarctic a titanic upheaval., 1916,
-    Wikimedia Commons.
+  caption_en: Underwood & Underwood, copyright claimant, Shackleton's expedition to the Antarctic a titanic upheaval., 1916, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-a592f788
   kind: record
   record: auto-a592f788
   caption_zh: Underwood & Underwood, copyright claimant，“Shackleton's expedition to the Antarctic terrors of the Weddell Sea.”，1916，维基共享资源。
-  caption_en: Underwood & Underwood, copyright claimant, Shackleton's expedition to the Antarctic terrors of the Weddell Sea.,
-    1916, Wikimedia Commons.
+  caption_en: Underwood & Underwood, copyright claimant, Shackleton's expedition to the Antarctic terrors of the Weddell Sea., 1916,
+    Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-e333129e
   kind: record
   record: auto-e333129e
-  caption_zh: Underwood & Underwood, copyright claimant，“Shackleton's expedition to the Antarctic Endurance squeezed between
-    an ice jam.”，1916，维基共享资源。
-  caption_en: Underwood & Underwood, copyright claimant, Shackleton's expedition to the Antarctic Endurance squeezed between
-    an ice jam., 1916, Wikimedia Commons.
+  caption_zh: Underwood & Underwood, copyright claimant，“Shackleton's expedition to the Antarctic Endurance squeezed between an ice
+    jam.”，1916，维基共享资源。
+  caption_en: Underwood & Underwood, copyright claimant, Shackleton's expedition to the Antarctic Endurance squeezed between an ice
+    jam., 1916, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-768d5a68
   kind: record
   record: auto-768d5a68
   caption_zh: Underwood & Underwood，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925”，1925，维基共享资源。
-  caption_en: Underwood & Underwood, Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925,
-    1925, Wikimedia Commons.
+  caption_en: Underwood & Underwood, Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925, 1925,
+    Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-8946f96e
   kind: record
   record: auto-8946f96e
-  caption_zh: Underwood & Underwood，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925
-    (MIT Museum)”，1925，维基共享资源。
-  caption_en: Underwood & Underwood, Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925
-    (MIT Museum), 1925, Wikimedia Commons.
+  caption_zh: Underwood & Underwood，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925 (MIT Museum)”，1925，维基共享资源。
+  caption_en: Underwood & Underwood, Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925 (MIT Museum),
+    1925, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 立体照片依靠双镜头视差产生深度
@@ -111,9 +107,13 @@ related:
   title: 战争摄影
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 媒介
 ---
 
+
 ## 中文
+
+（本条目为摄影媒介条目，属于「流派与实践」集合中的媒介实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 两台镜头、两个视角、一张可以对着看的双联照片，配上手持或立式观片器，画面就有了深度。1850 年代起，立体照片成为中产家庭的日常娱乐，也是最早的大规模影像出版业。立体照片的发明早于摄影术本身：1838 年惠斯通（Charles Wheatstone）发明反射立体镜，证明双目视差产生深度感；1850 年代摄影版立体镜出现，双镜头相机（如纽约的 Brewster 式）把左右两张照片压在同一张卡片上，观片器从「光学玩具」变成「家庭影院」。
 
@@ -160,7 +160,22 @@ updated: '2026-12-01'
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
 
+### 进一步说明
+
+围绕「立体照片」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。媒介条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「立体照片」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「媒介」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「立体照片」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 媒介; read it together with photographer, work and technology entries.)
+
 Two lenses, two viewpoints, one diptych photograph to be viewed against a hand-held or standing viewer, and the picture gains depth. From the 1850s stereographs became the everyday entertainment of middle-class households and the earliest large-scale image publishing industry. The invention of the stereoscope preceded photography itself: in 1838 Charles Wheatstone invented the reflective stereoscope, proving that binocular parallax produces the sense of depth. Photographic stereoscopes appeared in the 1850s, and twin-lens cameras, as in the New York Brewster type, pressed the left and right photographs onto one card; the viewer turned from an optical toy into a home cinema.
 
 ### Why there is depth
@@ -186,3 +201,10 @@ First, the stereograph is not a three-dimensional photograph: depth is synthesiz
 ### Influence and legacy
 
 The stereograph was the first large-scale image publishing industry and established the model of the image as commodity: series, catalogue, collecting. Its logic of safe viewing and remote experience leads directly to later cinema, television and the screen age. Today's VR and 3D imaging are technological upgrades of the same principle.
+
+
+For the classification of Stereographs, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Stereographs depended on, who promoted it, how it changed across regions, and what the label 媒介 includes or hides. Ground general claims in specific works and documents.
+
+The name of Stereographs may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

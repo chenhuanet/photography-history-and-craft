@@ -6,8 +6,7 @@ tier: B
 title_zh: 风景与领土
 title_en: Land and Claim
 dek_zh: 山、河、森林、边界和铁路：风景照片从来不只是风景，它也是领土主张。
-dek_en: 'Mountain, river, forest, border and railway: a landscape photograph is never only landscape; it is also a territorial
-  claim.'
+dek_en: 'Mountain, river, forest, border and railway: a landscape photograph is never only landscape; it is also a territorial claim.'
 years_zh: 1849–1868
 years_en: 1849–1868
 difficulty: 入门
@@ -26,17 +25,17 @@ figures:
 - id: cle-29a4f29c
   kind: record
   record: cle-29a4f29c
-  caption_zh: Samuel Bourne，“The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above
-    the Level of the Sea”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above
-    the Level of the Sea, 1863–70, Cleveland Museum of Art.
+  caption_zh: Samuel Bourne，“The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above the Level
+    of the Sea”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above the Level
+    of the Sea, 1863–70, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-46ccd36c
   kind: record
   record: cle-46ccd36c
   caption_zh: Samuel Bourne，“The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground, 1863–70, Cleveland
-    Museum of Art.
+  caption_en: Samuel Bourne, The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground, 1863–70, Cleveland Museum
+    of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-1cc45b11
   kind: record
@@ -84,8 +83,9 @@ related:
   id: ships
   title: 船与港口
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -115,6 +115,14 @@ updated: '2026-12-01'
 
 照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
+### 策展概念
+
+「风景与领土」是摄影史站策划的“主题策展”条目，时间范围标注为 1849–1868。它不是历史展览档案，而是围绕一个主题组织的图像与文字路径：山、河、森林、边界和铁路：风景照片从来不只是风景，它也是领土主张。 阅读时把它当作策展提纲，关注主题如何被问题化、作品之间如何形成对照，以及哪些材料被纳入或排除。
+
+### 图像线索
+
+围绕「风景与领土」，可以沿三条线索观看：图像如何建构主题对象，摄影师采取什么距离与立场，照片在出版、展览或网络中的排列如何改变意义。把不同的摄影家、流派、代表作与相关技术条目放在一起比较，比孤立地评价单张照片更能看出策展论点。
+
 ## English
 
 Nineteenth-century landscape photography often worked with survey, railways and settlement. The photographer chose a high point and gathered valley, river and distant peaks into one frame; the frame looks natural, yet decides whose land is seen and whose is hidden.
@@ -140,3 +148,13 @@ Landscape pictures often exclude Indigenous people, herders and miners, or place
 {{figure:cle-8e2890bd}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Curatorial concept
+
+Land and Claim is a thematic curated essay covering 1849–1868, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
+
+### Visual clues
+
+Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
+
+
+<!-- guide-expanded-20261217 -->

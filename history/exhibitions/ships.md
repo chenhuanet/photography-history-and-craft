@@ -26,16 +26,15 @@ figures:
   kind: record
   record: cle-69c9b11c
   caption_zh: Samuel Bourne，“Calcutta. The Custom House Landing Place. Shipping in the River Hoogly”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, Calcutta. The Custom House Landing Place. Shipping in the River Hoogly, 1863–70, Cleveland Museum
-    of Art.
+  caption_en: Samuel Bourne, Calcutta. The Custom House Landing Place. Shipping in the River Hoogly, 1863–70, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: auto-30eab1a7
   kind: record
   record: auto-30eab1a7
-  caption_zh: Rijksmuseum，“Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard Menam River from
-    the Royal Dock Yard, B(..)ok”，1870，维基共享资源。
-  caption_en: Rijksmuseum, Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard Menam River from
-    the Royal Dock Yard, B(..)ok, 1870, Wikimedia Commons.
+  caption_zh: Rijksmuseum，“Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard Menam River from the Royal
+    Dock Yard, B(..)ok”，1870，维基共享资源。
+  caption_en: Rijksmuseum, Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard Menam River from the Royal
+    Dock Yard, B(..)ok, 1870, Wikimedia Commons.
   credit: 维基共享资源 · CC0
 - id: auto-db5ba509
   kind: record
@@ -83,8 +82,9 @@ related:
   id: theatre
   title: 剧院与舞台
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -118,6 +118,18 @@ updated: '2026-12-01'
 
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
+### 策展概念
+
+「船与港口」是摄影史站策划的“主题策展”条目，时间范围标注为 1850–1950。它不是历史展览档案，而是围绕一个主题组织的图像与文字路径：船照最难的是尺度：一条船有多大，只有旁边的小船知道。 阅读时把它当作策展提纲，关注主题如何被问题化、作品之间如何形成对照，以及哪些材料被纳入或排除。
+
+### 图像线索
+
+围绕「船与港口」，可以沿三条线索观看：图像如何建构主题对象，摄影师采取什么距离与立场，照片在出版、展览或网络中的排列如何改变意义。把不同的摄影家、流派、代表作与相关技术条目放在一起比较，比孤立地评价单张照片更能看出策展论点。
+
+### 争议与延伸
+
+主题策展不等于定论。「船与港口」所选取的作品和叙事可能忽略某些地区、群体或反例；读者应追问谁被观看、谁拥有解释权、图像是否强化刻板印象。把本页与摄影家库、名作库、流派库及研究文献互读，能够形成更完整、也更具批判性的理解。
+
 ## English
 
 Sailing ships, steamers, liners and warships were photographed for yards, shipping lines and navies. The picture had to show tonnage, funnels, masts and name, so it was usually taken in dock or harbour with tugs and dockers for reference.
@@ -147,3 +159,17 @@ Liner publicity favours first-class dining rooms and decks; emigrant ships are p
 {{figure:cle-65febf73}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Curatorial concept
+
+Ships and Harbours is a thematic curated essay covering 1850–1950, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
+
+### Visual clues
+
+Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
+
+### Debate
+
+A thematic essay is not a verdict. Ask who is shown, who interprets and what the selection omits; read the page with the photographer, work, movement libraries and further scholarship.
+
+
+<!-- guide-expanded-20261217 -->

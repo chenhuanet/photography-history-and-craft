@@ -6,8 +6,7 @@ tier: B
 title_zh: 食物与市集
 title_en: Food and Markets
 dek_zh: 食物照今天满屏都是，19 世纪却很少：它不耐放，也不值得留影。
-dek_en: 'Food photographs are everywhere today and rare in the nineteenth century: it does not keep and seemed unworthy of
-  a picture.'
+dek_en: 'Food photographs are everywhere today and rare in the nineteenth century: it does not keep and seemed unworthy of a picture.'
 years_zh: 1860–2000
 years_en: 1860–2000
 difficulty: 入门
@@ -38,18 +37,17 @@ figures:
 - id: auto-1d7aa97f
   kind: record
   record: auto-1d7aa97f
-  caption_zh: Item is held by John Oxley Library, State Library of Queensland.，“StateLibQld 1 47452 William Ross' Butcher
-    Shop in Ipswich Road, Woolloongabba, 1900”，1900，维基共享资源。
-  caption_en: Item is held by John Oxley Library, State Library of Queensland., StateLibQld 1 47452 William Ross' Butcher
-    Shop in Ipswich Road, Woolloongabba, 1900, 1900, Wikimedia Commons.
+  caption_zh: Item is held by John Oxley Library, State Library of Queensland.，“StateLibQld 1 47452 William Ross' Butcher Shop in Ipswich
+    Road, Woolloongabba, 1900”，1900，维基共享资源。
+  caption_en: Item is held by John Oxley Library, State Library of Queensland., StateLibQld 1 47452 William Ross' Butcher Shop in Ipswich
+    Road, Woolloongabba, 1900, 1900, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-9e10c4c7
   kind: record
   record: auto-9e10c4c7
-  caption_zh: File URL IIIF manifest Catalog record，“Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA
-    - aa32d418c7bcecb3896536232a5e6c86”，1900，维基共享资源。
-  caption_en: File URL IIIF manifest Catalog record, Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA
-    - aa32d418c7bcecb3896536232a5e6c86, 1900, Wikimedia Commons.
+  caption_zh: File URL IIIF manifest Catalog record，“Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86”，1900，维基共享资源。
+  caption_en: File URL IIIF manifest Catalog record, Stevens Blacksmith Shop, Grand Rapids, Ohio (approximately 1900) - DPLA - aa32d418c7bcecb3896536232a5e6c86,
+    1900, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 早期食物影像多为市集与厨房场景
@@ -85,8 +83,9 @@ related:
   id: empire
   title: 帝国
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -116,6 +115,22 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+### 主题界定
+
+「食物与市集」是摄影史主题索引中的一个入口，时间跨度标注为 1860–2000。它关心的不是单一风格，而是照片如何持续处理同一类经验、关系或问题：食物照今天满屏都是，19 世纪却很少：它不耐放，也不值得留影。 主题可能跨越多个时代与地域，其意义随技术、制度与观看习惯而变。
+
+### 代表线索
+
+读「食物与市集」时，可把摄影家、名作、流派与通史讲次联系起来：先找两三位代表摄影家，比较他们处理该主题的方式；再看作品如何被发表、展出或编入画册；最后追问哪些人、地区与经验被排除在主流图像之外。主题页的功能是索引和提问，而不是给出唯一答案。
+
+### 争议与延伸
+
+围绕「食物与市集」的摄影实践常触及再现伦理、隐私、身份与权力问题：拍摄者与被摄者的距离、照片的用途、观众的期待都会改变图像的含义。把主题放回具体历史语境，并对照女性主义、后殖民或媒介研究等不同视角，可以看见同一图像为何会被反复争论。
+
+### 进一步阅读（1）
+
+围绕「食物与市集」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
 ## English
 
 Early photography rarely showed food itself but the places of food: markets, kitchens, bakeries, fish on the quay. Such pictures record a supply system — who grows, sells and cooks. Food as an aesthetic subject waited for colour printing and advertising.
@@ -141,3 +156,21 @@ Once colour printing spread, food was arranged, lit and photographed to look goo
 {{figure:auto-9e10c4c7}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Theme
+
+Food and Markets is an index entry for a recurring photographic theme spanning 1860–2000. It concerns how photographs handle a lasting experience, relation or problem across styles and regions, and how technology and institutions change its meaning.
+
+### Lines of inquiry
+
+Link Food and Markets to photographers, works, movements and lectures: compare two or three practitioners, examine publication and display, and ask which people and experiences are excluded from dominant images.
+
+### Debate
+
+Photographic treatments of Food and Markets raise questions of representation, privacy, identity and power. Restore each image to its historical context and compare feminist, postcolonial and media perspectives.
+
+### Further reading (1)
+
+For Food and Markets, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
+
+
+<!-- guide-expanded-20261217 -->

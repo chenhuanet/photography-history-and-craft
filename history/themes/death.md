@@ -25,10 +25,10 @@ figures:
 - id: cle-dcf9dc74
   kind: record
   record: cle-dcf9dc74
-  caption_zh: Raja Deen Dayal，“Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (recto, left);
-    Indian Lady 250 BC (verso, right)”，c. 1882–87，克利夫兰艺术博物馆。
-  caption_en: Raja Deen Dayal, Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (recto, left);
-    Indian Lady 250 BC (verso, right), c. 1882–87, Cleveland Museum of Art.
+  caption_zh: Raja Deen Dayal，“Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (recto, left); Indian Lady
+    250 BC (verso, right)”，c. 1882–87，克利夫兰艺术博物馆。
+  caption_en: Raja Deen Dayal, Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (recto, left); Indian Lady
+    250 BC (verso, right), c. 1882–87, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-e5adc921
   kind: record
@@ -46,8 +46,8 @@ figures:
   kind: record
   record: auto-69c119ae
   caption_zh: Thresher, George P.，“Funeral procession of Vicente Arce, Mission San Juan Capistrano, California, 1900 (CHS-957)”，1900，维基共享资源。
-  caption_en: Thresher, George P., Funeral procession of Vicente Arce, Mission San Juan Capistrano, California, 1900 (CHS-957),
-    1900, Wikimedia Commons.
+  caption_en: Thresher, George P., Funeral procession of Vicente Arce, Mission San Juan Capistrano, California, 1900 (CHS-957), 1900,
+    Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 遗照是 19 世纪常见的哀悼实践
@@ -83,8 +83,9 @@ related:
   id: empire
   title: 帝国
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -114,6 +115,22 @@ updated: '2026-12-01'
 
 照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
+### 主题界定
+
+「死亡与悼念」是摄影史主题索引中的一个入口，时间跨度标注为 1840–2000。它关心的不是单一风格，而是照片如何持续处理同一类经验、关系或问题：摄影最早的用途之一，是让死者再被看一眼。 主题可能跨越多个时代与地域，其意义随技术、制度与观看习惯而变。
+
+### 代表线索
+
+读「死亡与悼念」时，可把摄影家、名作、流派与通史讲次联系起来：先找两三位代表摄影家，比较他们处理该主题的方式；再看作品如何被发表、展出或编入画册；最后追问哪些人、地区与经验被排除在主流图像之外。主题页的功能是索引和提问，而不是给出唯一答案。
+
+### 争议与延伸
+
+围绕「死亡与悼念」的摄影实践常触及再现伦理、隐私、身份与权力问题：拍摄者与被摄者的距离、照片的用途、观众的期待都会改变图像的含义。把主题放回具体历史语境，并对照女性主义、后殖民或媒介研究等不同视角，可以看见同一图像为何会被反复争论。
+
+### 进一步阅读（1）
+
+围绕「死亡与悼念」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
 ## English
 
 In the nineteenth century families commissioned photographs of the dead, especially children, sometimes posed to look asleep. The pictures feel heavy now but were an ordinary form of mourning. War photography later brought death to the public, and mourning moved from the household to the collective.
@@ -139,3 +156,21 @@ Twentieth-century memorials, broadcast funerals and commemorations made mourning
 {{figure:auto-69c119ae}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Theme
+
+Death and Mourning is an index entry for a recurring photographic theme spanning 1840–2000. It concerns how photographs handle a lasting experience, relation or problem across styles and regions, and how technology and institutions change its meaning.
+
+### Lines of inquiry
+
+Link Death and Mourning to photographers, works, movements and lectures: compare two or three practitioners, examine publication and display, and ask which people and experiences are excluded from dominant images.
+
+### Debate
+
+Photographic treatments of Death and Mourning raise questions of representation, privacy, identity and power. Restore each image to its historical context and compare feminist, postcolonial and media perspectives.
+
+### Further reading (1)
+
+For Death and Mourning, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
+
+
+<!-- guide-expanded-20261217 -->

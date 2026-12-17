@@ -32,8 +32,7 @@ figures:
   kind: record
   record: cle-43af4872
   caption_zh: Louis-Théophile Marie Rousselet，“An Indigo Factory, Allahabad”，1865–68, published 1869–70，克利夫兰艺术博物馆。
-  caption_en: Louis-Théophile Marie Rousselet, An Indigo Factory, Allahabad, 1865–68, published 1869–70, Cleveland Museum
-    of Art.
+  caption_en: Louis-Théophile Marie Rousselet, An Indigo Factory, Allahabad, 1865–68, published 1869–70, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-808e6c5f
   kind: record
@@ -81,8 +80,9 @@ related:
   id: ships
   title: 船与港口
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -112,6 +112,14 @@ updated: '2026-12-01'
 
 看这类作者页，可以按三步：先扫图注里的年代与馆藏，判断照片当时的用途；再读正文，看设备与曝光条件怎样限制画面；最后对照同栏目其他作者，比较同一时期不同的取景习惯。走完三步，单张照片才会落回具体的工作现场，而不只是“一张老照片”。
 
+### 策展概念
+
+「工人的手」是摄影史站策划的“主题策展”条目，时间范围标注为 1851–1877。它不是历史展览档案，而是围绕一个主题组织的图像与文字路径：厂房、矿井、船坞和田野：劳动摄影让身体被看见，也让它被组织成进步的图像。 阅读时把它当作策展提纲，关注主题如何被问题化、作品之间如何形成对照，以及哪些材料被纳入或排除。
+
+### 图像线索
+
+围绕「工人的手」，可以沿三条线索观看：图像如何建构主题对象，摄影师采取什么距离与立场，照片在出版、展览或网络中的排列如何改变意义。把不同的摄影家、流派、代表作与相关技术条目放在一起比较，比孤立地评价单张照片更能看出策展论点。
+
 ## English
 
 Labour photography rarely shows rest; it shows production: machines turning, people beside them, raw material piled high. Nineteenth-century factory pictures were often commissioned by owners to display scale, hygiene and efficiency; workers' bodies are therefore both evidence and ornament.
@@ -137,3 +145,13 @@ Field and market labour is less orderly than the factory: light shifts, people m
 {{figure:cle-15d67eef}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Curatorial concept
+
+Workers' Hands is a thematic curated essay covering 1851–1877, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
+
+### Visual clues
+
+Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
+
+
+<!-- guide-expanded-20261217 -->

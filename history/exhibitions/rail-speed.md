@@ -11,10 +11,9 @@ years_zh: 1869–1878
 years_en: 1869–1878
 difficulty: 入门
 hero: auto-103d1c49
-hero_caption_zh: 作者不详，“Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA -
-  513341”，1869，维基共享资源。
-hero_caption_en: 作者不详, Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA -
-  513341, 1869, Wikimedia Commons.
+hero_caption_zh: 作者不详，“Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA - 513341”，1869，维基共享资源。
+hero_caption_en: 作者不详, Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA - 513341, 1869,
+  Wikimedia Commons.
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/photo/rail-speed.json
 figures:
@@ -22,8 +21,8 @@ figures:
   kind: record
   record: auto-103d1c49
   caption_zh: 作者不详，“Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA - 513341”，1869，维基共享资源。
-  caption_en: 作者不详, Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA - 513341,
-    1869, Wikimedia Commons.
+  caption_en: 作者不详, Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA - 513341, 1869,
+    Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-6d276dd1
   kind: record
@@ -34,10 +33,9 @@ figures:
 - id: auto-d7ba2ffe
   kind: record
   record: auto-d7ba2ffe
-  caption_zh: Andrew J. Russell / Adam Cuerden，“East and West Shaking hands at the laying of last rail Union Pacific Railroad
-    - Restoration”，1869，维基共享资源。
-  caption_en: Andrew J. Russell / Adam Cuerden, East and West Shaking hands at the laying of last rail Union Pacific Railroad
-    - Restoration, 1869, Wikimedia Commons.
+  caption_zh: Andrew J. Russell / Adam Cuerden，“East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration”，1869，维基共享资源。
+  caption_en: Andrew J. Russell / Adam Cuerden, East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration,
+    1869, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-7b607fbc
   kind: record
@@ -49,8 +47,8 @@ figures:
   kind: record
   record: auto-9e41a7ee
   caption_zh: 佚名，“Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views”，约 1870s，维基共享资源。
-  caption_en: 佚名, Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views, 约 1870s,
-    Wikimedia Commons.
+  caption_en: 佚名, Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views, 约 1870s, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 1869 年美国横贯大陆铁路在普罗蒙特里合龙
@@ -86,8 +84,9 @@ related:
   id: medicine
   title: 医院与医学
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -117,6 +116,14 @@ updated: '2026-12-01'
 
 照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
+### 策展概念
+
+「铁路与速度」是摄影史站策划的“主题策展”条目，时间范围标注为 1869–1878。它不是历史展览档案，而是围绕一个主题组织的图像与文字路径：桥、隧道、车站和蒸汽：铁路摄影把距离压成时间表，也把土地切成工程。 阅读时把它当作策展提纲，关注主题如何被问题化、作品之间如何形成对照，以及哪些材料被纳入或排除。
+
+### 图像线索
+
+围绕「铁路与速度」，可以沿三条线索观看：图像如何建构主题对象，摄影师采取什么距离与立场，照片在出版、展览或网络中的排列如何改变意义。把不同的摄影家、流派、代表作与相关技术条目放在一起比较，比孤立地评价单张照片更能看出策展论点。
+
 ## English
 
 The railway was the nineteenth century's most photogenic engineering: a clear line, bridges, stations and the promise of arrival on time. Photographers followed the line to record completion, opening, bridges and stations, turning 'speed' into something viewable; yet the photograph is still, and speed exists only in captions and timetables.
@@ -142,3 +149,13 @@ Railways had to cut through terrain, making bridges and tunnels central to engin
 {{figure:auto-9e41a7ee}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Plates are described as catalogued: unless marked as a period reference, a plate is a record relevant to the subject, not necessarily an autograph work by the same author. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Curatorial concept
+
+Rail and Speed is a thematic curated essay covering 1869–1878, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
+
+### Visual clues
+
+Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
+
+
+<!-- guide-expanded-20261217 -->

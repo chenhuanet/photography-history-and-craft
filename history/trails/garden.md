@@ -44,8 +44,7 @@ figures:
   kind: record
   record: cle-08d1f669
   caption_zh: Felice A. Beato，“View of the Gardens and Bhuddist [sic] Temple of Pekin”，October 29, 1860，克利夫兰艺术博物馆。
-  caption_en: Felice A. Beato, View of the Gardens and Bhuddist [sic] Temple of Pekin, October 29, 1860, Cleveland Museum
-    of Art.
+  caption_en: Felice A. Beato, View of the Gardens and Bhuddist [sic] Temple of Pekin, October 29, 1860, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-26411205
   kind: record
@@ -63,8 +62,8 @@ figures:
   kind: record
   record: cle-680ea947
   caption_zh: Louis-Théophile Marie Rousselet，“Monumental Entrance of the Gardens, Secundra”，1865–68, published 1869–70，克利夫兰艺术博物馆。
-  caption_en: Louis-Théophile Marie Rousselet, Monumental Entrance of the Gardens, Secundra, 1865–68, published 1869–70, Cleveland
-    Museum of Art.
+  caption_en: Louis-Théophile Marie Rousselet, Monumental Entrance of the Gardens, Secundra, 1865–68, published 1869–70, Cleveland Museum
+    of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 key_facts:
 - zh: 园林照常用树框或拱门做前景
@@ -102,8 +101,9 @@ related:
   id: family
   title: 家庭六景
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -139,6 +139,30 @@ updated: '2026-12-01'
 
 这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
+### 导言
+
+这是一条围绕「园林与公园」组织的观看路线，时间范围标注为 1860–1950。它不走完整通史，而是用一组相互关联的作品训练观看：先看画面，再追问拍摄条件、发表渠道与历史语境，最后比较不同摄影家的处理方式。路线中的作品与摄影家条目可交叉参照。
+
+### 逐张观看
+
+阅读「园林与公园」路线时，建议为每张作品做三步笔记：第一步只描述可见细节，包括主体、空间、光线、色彩或影调与裁切；第二步列出拍摄年代、摄影师、工艺、发表或收藏信息；第三步提出一个关于意图、伦理或传播的问题。把描述与解释分开，能避免把后世评价误当成拍摄者的原意。
+
+### 观看线索
+
+路线「园林与公园」可以沿三条线索展开：其一是形式线索，比较构图、视角、景深与瞬间选择；其二是制度线索，看照片出现在画报、展览、画册还是网络；其三是权力线索，追踪谁被拍摄、谁拥有照片、谁有解释权。不同线索会导向不同结论，并置它们比单一叙述更可靠。
+
+### 延伸与争议
+
+继续追查「园林与公园」时，可把相关作品与本页所列摄影家、流派、技术及时代条目互读，并注意版本、裁切、标题与说明文字的差异。若涉及战争、苦难、身体或隐私图像，应讨论拍摄伦理与传播后果，而不是只谈美学。来源与馆藏记录应一并核对。
+
+### 进一步阅读（1）
+
+围绕「园林与公园」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
+### 进一步阅读（2）
+
+围绕「园林与公园」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
 ## English
 
 Private gardens, public parks, botanic gardens, fountains and flower beds: gardens were the most composition-conscious subject of nineteenth-century photography. They demanded waiting for light, choosing an angle, excluding clutter. The more refined the picture, the higher the social threshold behind it.
@@ -170,3 +194,29 @@ Flower-bed pictures must wait for the season: tulips, roses and chrysanthemums k
 {{figure:cle-680ea947}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Introduction
+
+This trail follows Gardens across the span 1860–1950. It trains looking through related works: describe the image, then examine shooting conditions, circulation and context, and compare different photographers.
+
+### Looking sequence
+
+For each work along Gardens, keep three notes: visible detail; date, maker, process and collection; and one question about intention, ethics or reception. Separating description from interpretation avoids projecting later judgements onto the maker.
+
+### Clues
+
+Three clues structure the route: form (framing, light, depth, timing); institution (press, exhibition, book or network); and power (who is shown, who owns the image, who interprets). Compare conclusions drawn from each.
+
+### Further debate
+
+Read Gardens together with linked photographers, movements, technologies and periods, noting versions, crops and captions. Images of war, suffering, body or privacy also demand discussion of ethics and consequences.
+
+### Further reading (1)
+
+For Gardens, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
+
+### Further reading (2)
+
+For Gardens, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
+
+
+<!-- guide-expanded-20261217 -->

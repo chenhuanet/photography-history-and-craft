@@ -6,8 +6,8 @@ tier: A
 title_zh: 极地与探险摄影
 title_en: Polar and Expedition Photography
 dek_zh: 在极地，相机不是记录工具，而是队伍的一部分：它要抗冻、要省电、还要替没去的人证明。
-dek_en: 'In polar regions the camera was part of the crew: it had to survive cold, save power and prove the journey to those
-  who stayed home.'
+dek_en: 'In polar regions the camera was part of the crew: it had to survive cold, save power and prove the journey to those who stayed
+  home.'
 years_zh: 1890–1930
 years_en: 1890–1930
 difficulty: 进阶
@@ -50,10 +50,10 @@ figures:
 - id: auto-5d99d3fc
   kind: record
   record: auto-5d99d3fc
-  caption_zh: Miscellaneous Items in High Demand, PPOC, Library of Congress，“View of E Street, S.W., North side, looking East
-    from Delaware Avenue, showing a grocery store on the corner”，1901，维基共享资源。
-  caption_en: Miscellaneous Items in High Demand, PPOC, Library of Congress, View of E Street, S.W., North side, looking East
-    from Delaware Avenue, showing a grocery store on the corner, 1901, Wikimedia Commons.
+  caption_zh: Miscellaneous Items in High Demand, PPOC, Library of Congress，“View of E Street, S.W., North side, looking East from Delaware
+    Avenue, showing a grocery store on the corner”，1901，维基共享资源。
+  caption_en: Miscellaneous Items in High Demand, PPOC, Library of Congress, View of E Street, S.W., North side, looking East from Delaware
+    Avenue, showing a grocery store on the corner, 1901, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-82efe2ec
   kind: record
@@ -64,10 +64,10 @@ figures:
 - id: auto-8a92fc6e
   kind: record
   record: auto-8a92fc6e
-  caption_zh: Jardim Botânico do Rio de Janeiro; Rodrigues, J. Barbosa (João Barbosa), 1842-1909，“Contributions du Jardin
-    botanique de Rio de Janeiro (1901)”，1901，维基共享资源。
-  caption_en: Jardim Botânico do Rio de Janeiro; Rodrigues, J. Barbosa (João Barbosa), 1842-1909, Contributions du Jardin
-    botanique de Rio de Janeiro (1901), 1901, Wikimedia Commons.
+  caption_zh: Jardim Botânico do Rio de Janeiro; Rodrigues, J. Barbosa (João Barbosa), 1842-1909，“Contributions du Jardin botanique
+    de Rio de Janeiro (1901)”，1901，维基共享资源。
+  caption_en: Jardim Botânico do Rio de Janeiro; Rodrigues, J. Barbosa (João Barbosa), 1842-1909, Contributions du Jardin botanique
+    de Rio de Janeiro (1901), 1901, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 极地摄影受低温与供电限制
@@ -106,9 +106,13 @@ related:
   title: 街头摄影
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 类型
 ---
 
+
 ## 中文
+
+（本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 南极探险队携带相机、暗房和玻璃干版，拍摄冰墙、雪橇、队员与动物。照片回国后用于演讲、募捐和报纸连载，是探险经济的一环。底片在低温下脆裂，冲洗用水要融化冰雪，摄影在这里是一项体力活。探险摄影的黄金期是 1890 至 1920 年代：斯科特 1910 年南极之行的随队摄影师赫利（Herbert Ponting）留下整套影像，沙克尔顿 1914 至 1916 年「坚忍号」被困事件的照片则由队内摄影师与队员轮换拍摄，成为探险影像伦理的样板。
 
@@ -157,7 +161,22 @@ updated: '2026-12-01'
 这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
 
+### 进一步说明
+
+围绕「极地与探险摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。类型条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「极地与探险摄影」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「类型」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「极地与探险摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+
 Antarctic expeditions carried cameras, darkrooms and glass plates, photographing ice walls, sledges, men and animals. The pictures were used for lectures, fundraising and newspaper serials, part of the economy of exploration. Plates cracked in the cold and water for processing had to be melted from ice; photography here was physical labour. The golden age of expedition photography was the 1890s to the 1920s: the accompanying photographer Herbert Ponting left a complete image set for Scott's 1910 Antarctic journey, and the photographs of the Endurance entrapment of 1914 to 1916 were taken in rotation by the party's photographers and members, becoming a model of expedition-image ethics.
 
 The last 4 plates are period reference images, not works by the subject.
@@ -185,3 +204,10 @@ First, expedition photographs are not geographic records: their compositions ser
 ### Influence and legacy
 
 Expedition photography established the commercial and narrative model of the distant image, from lantern lectures to documentaries to today's extreme-sport footage; it also reminds us that image-making in extreme environments is the sum of labour, equipment and institutions, and behind the personal hero narrative stands always a whole logistics.
+
+
+For the classification of Polar and Expedition Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Polar and Expedition Photography depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+
+The name of Polar and Expedition Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

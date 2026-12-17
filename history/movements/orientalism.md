@@ -6,15 +6,13 @@ tier: A
 title_zh: 东方主义摄影
 title_en: Orientalist Photography
 dek_zh: 东方主义不是一种风格，而是一套供货关系：欧洲读者想看“东方”，摄影师就生产东方。
-dek_en: 'Orientalism was less a style than a supply chain: European readers wanted the East, and photographers manufactured
-  it.'
+dek_en: 'Orientalism was less a style than a supply chain: European readers wanted the East, and photographers manufactured it.'
 years_zh: 1840–1900
 years_en: 1840–1900
 difficulty: 进阶
 hero: cle-09ea3bc0
 hero_caption_zh: Samuel Bourne，“Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle”，1863–70，克利夫兰艺术博物馆。
-hero_caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum
-  of Art.
+hero_caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/orientalism.json
 figures:
@@ -22,8 +20,7 @@ figures:
   kind: record
   record: cle-09ea3bc0
   caption_zh: Samuel Bourne，“Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of
-    Art.
+  caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-0d92f1c7
   kind: record
@@ -35,15 +32,15 @@ figures:
   kind: record
   record: cle-10acabe2
   caption_zh: Samuel Bourne，“Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter, 1863–70,
-    Cleveland Museum of Art.
+  caption_en: Samuel Bourne, Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter, 1863–70, Cleveland
+    Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-1233d2c3
   kind: record
   record: cle-1233d2c3
   caption_zh: Samuel Bourne，“The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House, 1863–70,
-    Cleveland Museum of Art.
+  caption_en: Samuel Bourne, The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House, 1863–70, Cleveland
+    Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-1d5901cf
   kind: record
@@ -60,17 +57,17 @@ figures:
 - id: cle-29a4f29c
   kind: record
   record: cle-29a4f29c
-  caption_zh: Samuel Bourne，“The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above
-    the Level of the Sea”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above
-    the Level of the Sea, 1863–70, Cleveland Museum of Art.
+  caption_zh: Samuel Bourne，“The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above the Level
+    of the Sea”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above the Level
+    of the Sea, 1863–70, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-2e4f1ddc
   kind: record
   record: cle-2e4f1ddc
   caption_zh: Samuel Bourne，“Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse,
-    1863–70, Cleveland Museum of Art.
+  caption_en: Samuel Bourne, Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse, 1863–70,
+    Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 key_facts:
 - zh: 东方主义影像与殖民行政共用一套图像
@@ -109,9 +106,13 @@ related:
   title: 工作室肖像
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 类型
 ---
 
+
 ## 中文
+
+（本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 从开罗的街市到京都的艺伎，19 世纪的摄影棚把“异国”做成了可复制的商品。布景、服装、姿势都按买家期待安排，本地人则被请来扮演自己。这套影像同时服务于旅游、殖民行政和人类学分类，三者共用同一批底片。19 世纪中后期，摄影术随殖民扩张进入中东、北非与东亚，摄影棚与「实景明信片」把「东方」变成欧洲家庭的客厅藏品；20 世纪初，这类影像仍是东方主义想象的物质基础。
 
@@ -158,7 +159,22 @@ updated: '2026-12-01'
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
 
+### 进一步说明
+
+围绕「东方主义摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。类型条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「东方主义摄影」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「类型」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「东方主义摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+
 From the markets of Cairo to the geisha of Kyoto, nineteenth-century studios turned the exotic into a reproducible commodity. Backdrops, costumes and poses were arranged to match buyer expectations, and local people were hired to play themselves. These images served tourism, colonial administration and anthropological classification at once, drawing on the same batch of negatives. Photography travelled to the Middle East, North Africa and East Asia with colonial expansion in the mid-to-late nineteenth century; studios and real-view postcards made the East a living-room collection for European families, and into the early twentieth century such images remained the material base of Orientalist imagination.
 
 ### Who frames
@@ -184,3 +200,10 @@ First, Orientalist photographs are not local documentary: backdrops, costumes an
 ### Influence and legacy
 
 Orientalist photography shaped the Western visual imagination of the East, an influence that continues in Hollywood film, tourism promotion and museum display today. Its critical studies, in the Said tradition, remind us that images do not only reflect reality; they also help manufacture the Other.
+
+
+For the classification of Orientalist Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Orientalist Photography depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+
+The name of Orientalist Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

@@ -12,8 +12,8 @@ years_en: 1840–2000
 difficulty: 入门
 hero: cle-ec870056
 hero_caption_zh: Captain Linnaeus Tripe，“Western Gateway (Gopuram) of the Minakshi Sundareshvara Temple, Madurai”，1858，克利夫兰艺术博物馆。
-hero_caption_en: Captain Linnaeus Tripe, Western Gateway (Gopuram) of the Minakshi Sundareshvara Temple, Madurai, 1858, Cleveland
-  Museum of Art.
+hero_caption_en: Captain Linnaeus Tripe, Western Gateway (Gopuram) of the Minakshi Sundareshvara Temple, Madurai, 1858, Cleveland Museum
+  of Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/borders.json
 figures:
@@ -21,16 +21,15 @@ figures:
   kind: record
   record: cle-ec870056
   caption_zh: Captain Linnaeus Tripe，“Western Gateway (Gopuram) of the Minakshi Sundareshvara Temple, Madurai”，1858，克利夫兰艺术博物馆。
-  caption_en: Captain Linnaeus Tripe, Western Gateway (Gopuram) of the Minakshi Sundareshvara Temple, Madurai, 1858, Cleveland
-    Museum of Art.
+  caption_en: Captain Linnaeus Tripe, Western Gateway (Gopuram) of the Minakshi Sundareshvara Temple, Madurai, 1858, Cleveland Museum
+    of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-fb1963e9
   kind: record
   record: cle-fb1963e9
-  caption_zh: Felice A. Beato，“Top of the Wall from Anting Gate, Pekin, taken possession by English and French Troops, October
-    21”，1860，克利夫兰艺术博物馆。
-  caption_en: Felice A. Beato, Top of the Wall from Anting Gate, Pekin, taken possession by English and French Troops, October
-    21, 1860, Cleveland Museum of Art.
+  caption_zh: Felice A. Beato，“Top of the Wall from Anting Gate, Pekin, taken possession by English and French Troops, October 21”，1860，克利夫兰艺术博物馆。
+  caption_en: Felice A. Beato, Top of the Wall from Anting Gate, Pekin, taken possession by English and French Troops, October 21, 1860,
+    Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-1d5901cf
   kind: record
@@ -42,8 +41,7 @@ figures:
   kind: record
   record: cle-3997b704
   caption_zh: Samuel Bourne，“Delhi. The Kashmire Gate. The Scene of Some Very Hard Fighting in 1857”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, Delhi. The Kashmire Gate. The Scene of Some Very Hard Fighting in 1857, 1863–70, Cleveland Museum
-    of Art.
+  caption_en: Samuel Bourne, Delhi. The Kashmire Gate. The Scene of Some Very Hard Fighting in 1857, 1863–70, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-4a06c04e
   kind: record
@@ -85,8 +83,9 @@ related:
   id: empire
   title: 帝国
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -116,6 +115,22 @@ updated: '2026-12-01'
 
 这些图版不是作品的“精选”，而是站内记录目前能支持的全部。看的时候不妨留意重复：一个人反复拍同一类对象，往往说明那是他的生计所在，而不是偶然的兴趣；相反，题材忽然散开，常常是委托变了。
 
+### 主题界定
+
+「边界」是摄影史主题索引中的一个入口，时间跨度标注为 1840–2000。它关心的不是单一风格，而是照片如何持续处理同一类经验、关系或问题：边界很难拍：它是一条线，照片里却只能看到门、墙、河或者一块牌子。 主题可能跨越多个时代与地域，其意义随技术、制度与观看习惯而变。
+
+### 代表线索
+
+读「边界」时，可把摄影家、名作、流派与通史讲次联系起来：先找两三位代表摄影家，比较他们处理该主题的方式；再看作品如何被发表、展出或编入画册；最后追问哪些人、地区与经验被排除在主流图像之外。主题页的功能是索引和提问，而不是给出唯一答案。
+
+### 争议与延伸
+
+围绕「边界」的摄影实践常触及再现伦理、隐私、身份与权力问题：拍摄者与被摄者的距离、照片的用途、观众的期待都会改变图像的含义。把主题放回具体历史语境，并对照女性主义、后殖民或媒介研究等不同视角，可以看见同一图像为何会被反复争论。
+
+### 进一步阅读（1）
+
+围绕「边界」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
 ## English
 
 Frontiers, mountain passes, city gates and checkpoints always appear as objects. Nineteenth-century border photography served survey, the military and customs; after the twentieth century it appears mostly in news and documentary, showing waiting, inspection and separation. Both kinds address one question: who may pass.
@@ -141,3 +156,21 @@ Natural borders are often photographed as scenery: a pass, a valley, a marker st
 {{figure:cle-4a06c04e}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they are works by the subject. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Theme
+
+Borders is an index entry for a recurring photographic theme spanning 1840–2000. It concerns how photographs handle a lasting experience, relation or problem across styles and regions, and how technology and institutions change its meaning.
+
+### Lines of inquiry
+
+Link Borders to photographers, works, movements and lectures: compare two or three practitioners, examine publication and display, and ask which people and experiences are excluded from dominant images.
+
+### Debate
+
+Photographic treatments of Borders raise questions of representation, privacy, identity and power. Restore each image to its historical context and compare feminist, postcolonial and media perspectives.
+
+### Further reading (1)
+
+For Borders, return to the linked images, figures and institutions and compare them with the photographer, work, movement and course entries.
+
+
+<!-- guide-expanded-20261217 -->

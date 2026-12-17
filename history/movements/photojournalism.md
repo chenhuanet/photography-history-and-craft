@@ -11,20 +11,20 @@ years_zh: 1920–2026
 years_en: 1920–2026
 difficulty: 进阶
 hero: auto-0f736617
-hero_caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta,
-  Ga, January 1909”，1909，维基共享资源。
-hero_caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta,
-  Ga, January 1909, 1909, Wikimedia Commons.
+hero_caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
+  1909”，1909，维基共享资源。
+hero_caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
+  1909, 1909, Wikimedia Commons.
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/photo/photojournalism.json
 figures:
 - id: auto-0f736617
   kind: record
   record: auto-0f736617
-  caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga,
-    January 1909”，1909，维基共享资源。
-  caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga,
-    January 1909, 1909, Wikimedia Commons.
+  caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
+    1909”，1909，维基共享资源。
+  caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
+    1909, 1909, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-1ee48dde
   kind: record
@@ -62,15 +62,13 @@ figures:
   kind: record
   record: auto-874e13e3
   caption_zh: Christie (Sgt), No 5 Army Film & Photographic Unit，“The British Army in Normandy 1944 B5198”，1944，维基共享资源。
-  caption_en: Christie (Sgt), No 5 Army Film & Photographic Unit, The British Army in Normandy 1944 B5198, 1944, Wikimedia
-    Commons.
+  caption_en: Christie (Sgt), No 5 Army Film & Photographic Unit, The British Army in Normandy 1944 B5198, 1944, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-1dc35f40
   kind: record
   record: auto-1dc35f40
   caption_zh: No 5 Army Film & Photographic Unit, Hewitt，“Ruins of the Reichstag in Berlin, 3 June 1945. BU8573”，1945，维基共享资源。
-  caption_en: No 5 Army Film & Photographic Unit, Hewitt, Ruins of the Reichstag in Berlin, 3 June 1945. BU8573, 1945, Wikimedia
-    Commons.
+  caption_en: No 5 Army Film & Photographic Unit, Hewitt, Ruins of the Reichstag in Berlin, 3 June 1945. BU8573, 1945, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 小型相机与画报推动其成型
@@ -109,9 +107,13 @@ related:
   title: 社会纪实
 review_status: ai_pre_review
 updated: '2026-12-01'
+class: 类型
 ---
 
+
 ## 中文
+
+（本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
 
 小型相机、快速胶片和画报让新闻摄影在 1920–30 年代成型。记者必须在现场、在截止时间前发出可读的图；照片后来成为杂志、报纸和通讯社的核心产品，也成为战争与灾难的公共记忆。成型的技术条件是 1920 年代徕卡等 35 毫米小型相机上市：安静、手持、便携，记者第一次可以像观众一样站在现场，而不是像布景师一样安排现场。
 
@@ -158,7 +160,22 @@ updated: '2026-12-01'
 把图版当作证据之前，先看它们的用途：委托、展览、杂志还是 family album。用途不同，同一时代也会长出完全不同的照片。
 
 
+### 进一步说明
+
+围绕「新闻摄影」的分类与代表实践，读者应注意：摄影史的集合名称常把艺术流派、工艺、媒介与题材类型放在一起，但它们的形成机制并不相同。类型条目关注的是方法、材料、传播形式或使用场景，而不是统一的艺术纲领；把它与同时代的摄影家、名作、技术器材和通史讲次并读，可以避免把复杂的历史实践压缩成单一标签。
+
+### 进一步说明
+
+在阅读「新闻摄影」时，可进一步追问：它依赖哪些技术条件与制度渠道？哪些摄影师、编辑、机构或市场推动了它的形成与传播？它在不同地区被接受时发生了怎样的变化？后世摄影史为何把它归入「类型」，这种归类遮蔽了什么？把这些问题落实到具体作品和文献，条目才能成为研究的入口。
+
+### 进一步说明
+
+此外，「新闻摄影」的命名本身也值得考察：名称可能来自当时的评论、展览、广告或后世教科书，参与者未必认同。引用本页时应区分原始材料、当时评论与后世研究，并核对相关年代、人物与作品归属；如遇不同说法，保留来源与差异比给出单一结论更为可靠。
+
 ## English
+
+(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+
 The small camera, fast film and the picture magazines made photojournalism in the 1920s and 1930s. The reporter had to be on site and to send a readable picture before deadline. Photographs later became the core product of magazines, newspapers and wire services, and the public memory of war and disaster. The technical conditions that made this possible arrived in the 1920s with the appearance of the 35 mm cameras such as the Leica: quiet, hand-held and portable. For the first time a reporter could stand at a scene like a spectator, instead of arranging the scene like a set designer.
 
 ### On site
@@ -184,3 +201,10 @@ First, a news photograph is not unprocessed fact: every step from scene to page 
 ### Influence and legacy
 
 Photojournalism built the modern institution of the image as public evidence: wire services, picture magazines, picture editing and copyright. It also left an ethical legacy: who has the right to be photographed, for whom the photograph serves, how impact can be abused. Today's investigative reporting and war imagery still deal with the same set of questions.
+
+
+For the classification of Photojournalism, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
+
+Ask what technical and institutional conditions Photojournalism depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+
+The name of Photojournalism may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

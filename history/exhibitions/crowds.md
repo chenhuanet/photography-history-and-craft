@@ -25,10 +25,9 @@ figures:
 - id: cle-117289d5
   kind: record
   record: cle-117289d5
-  caption_zh: Lai Fong (Afong Studio)，“Untitled (Hong Kong, St. John’s Cathedral, from the Parade Ground, H.M. Regiment on
-    Parade)”，1866–73，克利夫兰艺术博物馆。
-  caption_en: Lai Fong (Afong Studio), Untitled (Hong Kong, St. John’s Cathedral, from the Parade Ground, H.M. Regiment on
-    Parade), 1866–73, Cleveland Museum of Art.
+  caption_zh: Lai Fong (Afong Studio)，“Untitled (Hong Kong, St. John’s Cathedral, from the Parade Ground, H.M. Regiment on Parade)”，1866–73，克利夫兰艺术博物馆。
+  caption_en: Lai Fong (Afong Studio), Untitled (Hong Kong, St. John’s Cathedral, from the Parade Ground, H.M. Regiment on Parade),
+    1866–73, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: auto-0c0f0c4d
   kind: record
@@ -39,10 +38,9 @@ figures:
 - id: cle-505378d0
   kind: record
   record: cle-505378d0
-  caption_zh: John Burke，“The Amir Yakub Khan. The First Meeting with Major Cavagnari and Mr. Jenkins, 7 Miles from Safed
-    Sang”，1878–80，克利夫兰艺术博物馆。
-  caption_en: John Burke, The Amir Yakub Khan. The First Meeting with Major Cavagnari and Mr. Jenkins, 7 Miles from Safed
-    Sang, 1878–80, Cleveland Museum of Art.
+  caption_zh: John Burke，“The Amir Yakub Khan. The First Meeting with Major Cavagnari and Mr. Jenkins, 7 Miles from Safed Sang”，1878–80，克利夫兰艺术博物馆。
+  caption_en: John Burke, The Amir Yakub Khan. The First Meeting with Major Cavagnari and Mr. Jenkins, 7 Miles from Safed Sang, 1878–80,
+    Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: auto-9dceed6b
   kind: record
@@ -84,8 +82,9 @@ related:
   id: pilgrims
   title: 朝圣与庙会
 review_status: ai_pre_review
-updated: '2026-12-01'
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -119,6 +118,18 @@ updated: '2026-12-01'
 
 照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
 
+### 策展概念
+
+「人群与游行」是摄影史站策划的“主题策展”条目，时间范围标注为 1860–1950。它不是历史展览档案，而是围绕一个主题组织的图像与文字路径：人群照最难的不是拍清楚，而是决定谁算“人群”。 阅读时把它当作策展提纲，关注主题如何被问题化、作品之间如何形成对照，以及哪些材料被纳入或排除。
+
+### 图像线索
+
+围绕「人群与游行」，可以沿三条线索观看：图像如何建构主题对象，摄影师采取什么距离与立场，照片在出版、展览或网络中的排列如何改变意义。把不同的摄影家、流派、代表作与相关技术条目放在一起比较，比孤立地评价单张照片更能看出策展论点。
+
+### 争议与延伸
+
+主题策展不等于定论。「人群与游行」所选取的作品和叙事可能忽略某些地区、群体或反例；读者应追问谁被观看、谁拥有解释权、图像是否强化刻板印象。把本页与摄影家库、名作库、流派库及研究文献互读，能够形成更完整、也更具批判性的理解。
+
 ## English
 
 Rallies, strikes, coronations, funerals and matches: crowd pictures multiplied with city populations and the press. A high viewpoint was standard: it turned people into countable pattern and flattened individuals.
@@ -148,3 +159,17 @@ Crowd pictures seldom show the dispersal: litter, dropped flags, trampled beds. 
 {{figure:auto-9dceed6b}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+### Curatorial concept
+
+Crowds and Processions is a thematic curated essay covering 1860–1950, not a historical exhibition record. Read it as a curatorial outline: how is the theme framed, how do works contrast, and what is included or excluded?
+
+### Visual clues
+
+Follow three lines: how images construct the theme, what distance and position the photographer takes, and how sequence or publication changes meaning. Compare photographers, movements, works and technologies.
+
+### Debate
+
+A thematic essay is not a verdict. Ask who is shown, who interprets and what the selection omits; read the page with the photographer, work, movement libraries and further scholarship.
+
+
+<!-- guide-expanded-20261217 -->

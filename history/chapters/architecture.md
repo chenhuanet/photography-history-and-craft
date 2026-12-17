@@ -26,110 +26,127 @@ hero_caption_en: Édouard Baldus, Louvre, Façade rue de Rivoli, Paris, 1855, al
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/architecture.json
 figures:
-  - id: cle-6dfde0ae
-    kind: record
-    record: cle-6dfde0ae
-    caption_zh: 大卫·奥克塔维厄斯·希尔与罗伯特·亚当森《爱丁堡城堡前的苏格兰卫兵》，1846。人物站定，城堡变成背景，但比例关系已经说明一切。
-    caption_en: David Octavius Hill and Robert Adamson, Scots Guards at Edinburgh Castle, 1846. The men hold still; the castle becomes a backdrop, but the scale already tells the story.
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-  - id: cle-7cde50d0
-    kind: record
-    record: cle-7cde50d0
-    caption_zh: 马克西姆·杜·康《阿布辛贝哈托尔神庙南侧》，1850。摄影随远征队进入埃及，遗址第一次变成可运输的图像。
-    caption_en: Maxime Du Camp, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel, 1850. Photography travelled with the expedition; the ruin became a portable image.
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-  - id: cle-81ae2334
-    kind: record
-    record: cle-81ae2334
-    caption_zh: 林奈乌斯·特里普《坦贾武尔大塔与公牛》，1857。殖民地的测量式摄影：正面、对称、可编号。
-    caption_en: "Linnaeus Tripe, Great Pagoda, Great Bull, Tanjore, 1857. Survey photography in the colony: frontal, symmetrical, ready to be numbered."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-  - id: cle-09ea3bc0
-    kind: record
-    record: cle-09ea3bc0
-    caption_zh: 塞缪尔·伯恩《阿格拉珍珠清真寺》，1863–70。拱廊的重复把空间推向深处，人只有站进去才知道尺度。
-    caption_en: Samuel Bourne, Pearl Mosque at Agra, 1863–70. Repeating arches push the space inward; scale only becomes clear when a body enters.
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-  - id: cle-fd3e8dd1
-    kind: record
-    record: cle-fd3e8dd1
-    caption_zh: 爱德华·巴尔杜《卢浮宫里沃利街立面》，1855。国家委托的“正面像”：对称、干净、没有偶然。
-    caption_en: "Édouard Baldus, Louvre, Façade rue de Rivoli, 1855. A state commission in frontal view: symmetrical, clean, without accident."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-  - id: cle-28468245
-    kind: record
-    record: cle-28468245
-    caption_zh: 莱昂·热拉尔《从科尔索弗朗切斯科看米兰大教堂》，1857。街道、店铺和行人把教堂拉回城市。
-    caption_en: Léon Gérard, Cathedral from Corso Francesco, Milan, 1857. Street, shops and pedestrians pull the cathedral back into the city.
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-  - id: cle-117289d5
-    kind: record
-    record: cle-117289d5
-    caption_zh: 赖阿芳《香港圣约翰座堂与英军操练》，1866–73。教堂、操场和军队在同一个画面里，殖民空间被一次曝光说清。
-    caption_en: "Lai Fong, St John's Cathedral, Hong Kong, with H.M. Regiment on Parade, 1866–73. Church, parade ground and troops in one exposure: colonial space in a single frame."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-  - id: cle-35c7b966
-    kind: record
-    record: cle-35c7b966
-    caption_zh: 大卫·伍德伯里《奇卡霍米尼河上的军用桥》，1862，蛋白印相，克利夫兰艺术博物馆。木桥架在水面上，士兵站在桥中间，倒影比桥身还清楚。
-    caption_en: "David B. Woodbury, Military Bridge across the Chickahominy, Virginia, 1862, albumen print, Cleveland Museum of Art. A timber bridge over still water, soldiers along its span, reflections sharper than the structure."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-  - id: auto-f5c4b578
-    kind: record
-    record: auto-f5c4b578
-    caption_zh: 《建设中的布鲁克林大桥》，1878。桥还没合龙，钢铁的骨架先成了主角。
-    caption_en: Brooklyn Bridge Under Construction, 1878. The bridge is not yet joined; the steel skeleton is already the subject.
-    credit: 维基共享资源 · Public domain
-  - id: auto-12c0c20c
-    kind: record
-    record: auto-12c0c20c
-    caption_zh: 泰奥菲勒·费奥《埃菲尔铁塔施工》，1888-04-10。塔身每升高一层，城市就多一个观看它的位置。
-    caption_en: Théophile Féau, Eiffel Tower under construction, 10 April 1888. With every new level, the city gains another place from which to look at it.
-    credit: 维基共享资源 · Public domain
-  - id: auto-c2096111
-    kind: record
-    record: auto-c2096111
-    caption_zh: 《斯库塔里清真寺与街道》，1890，彩色石印。建筑照片也可以是一张城市日常：人、摊子、树和墙一起入镜。
-    caption_en: "Mosque and Street, Scutari, Constantinople, 1890, photochrom. An architectural photograph can also be ordinary city life: people, stalls, trees and walls in one frame."
-    credit: 维基共享资源 · Public domain
-  - id: architecture-viewpoint
-    kind: diagram
-    src: /assets/diagrams/architecture-viewpoint.svg
-    caption_zh: 示意图：同一栋建筑在正面、斜角、仰拍三种视点下的不同读法。非历史照片，用于说明视点与透视的关系。
-    caption_en: "Diagram: the same building read frontally, obliquely and from below. Not a historical photograph; it explains how viewpoint and perspective work."
-    credit: 本站绘制 · 示意图
+- id: cle-6dfde0ae
+  kind: record
+  record: cle-6dfde0ae
+  caption_zh: 大卫·奥克塔维厄斯·希尔与罗伯特·亚当森《爱丁堡城堡前的苏格兰卫兵》，1846。人物站定，城堡变成背景，但比例关系已经说明一切。
+  caption_en: David Octavius Hill and Robert Adamson, Scots Guards at Edinburgh Castle, 1846. The men hold still; the castle becomes
+    a backdrop, but the scale already tells the story.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-7cde50d0
+  kind: record
+  record: cle-7cde50d0
+  caption_zh: 马克西姆·杜·康《阿布辛贝哈托尔神庙南侧》，1850。摄影随远征队进入埃及，遗址第一次变成可运输的图像。
+  caption_en: Maxime Du Camp, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel, 1850. Photography travelled with the expedition;
+    the ruin became a portable image.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-81ae2334
+  kind: record
+  record: cle-81ae2334
+  caption_zh: 林奈乌斯·特里普《坦贾武尔大塔与公牛》，1857。殖民地的测量式摄影：正面、对称、可编号。
+  caption_en: 'Linnaeus Tripe, Great Pagoda, Great Bull, Tanjore, 1857. Survey photography in the colony: frontal, symmetrical, ready
+    to be numbered.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-09ea3bc0
+  kind: record
+  record: cle-09ea3bc0
+  caption_zh: 塞缪尔·伯恩《阿格拉珍珠清真寺》，1863–70。拱廊的重复把空间推向深处，人只有站进去才知道尺度。
+  caption_en: Samuel Bourne, Pearl Mosque at Agra, 1863–70. Repeating arches push the space inward; scale only becomes clear when a
+    body enters.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-fd3e8dd1
+  kind: record
+  record: cle-fd3e8dd1
+  caption_zh: 爱德华·巴尔杜《卢浮宫里沃利街立面》，1855。国家委托的“正面像”：对称、干净、没有偶然。
+  caption_en: 'Édouard Baldus, Louvre, Façade rue de Rivoli, 1855. A state commission in frontal view: symmetrical, clean, without accident.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-28468245
+  kind: record
+  record: cle-28468245
+  caption_zh: 莱昂·热拉尔《从科尔索弗朗切斯科看米兰大教堂》，1857。街道、店铺和行人把教堂拉回城市。
+  caption_en: Léon Gérard, Cathedral from Corso Francesco, Milan, 1857. Street, shops and pedestrians pull the cathedral back into the
+    city.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-117289d5
+  kind: record
+  record: cle-117289d5
+  caption_zh: 赖阿芳《香港圣约翰座堂与英军操练》，1866–73。教堂、操场和军队在同一个画面里，殖民空间被一次曝光说清。
+  caption_en: 'Lai Fong, St John''s Cathedral, Hong Kong, with H.M. Regiment on Parade, 1866–73. Church, parade ground and troops in
+    one exposure: colonial space in a single frame.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-35c7b966
+  kind: record
+  record: cle-35c7b966
+  caption_zh: 大卫·伍德伯里《奇卡霍米尼河上的军用桥》，1862，蛋白印相，克利夫兰艺术博物馆。木桥架在水面上，士兵站在桥中间，倒影比桥身还清楚。
+  caption_en: David B. Woodbury, Military Bridge across the Chickahominy, Virginia, 1862, albumen print, Cleveland Museum of Art. A
+    timber bridge over still water, soldiers along its span, reflections sharper than the structure.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: auto-f5c4b578
+  kind: record
+  record: auto-f5c4b578
+  caption_zh: 《建设中的布鲁克林大桥》，1878。桥还没合龙，钢铁的骨架先成了主角。
+  caption_en: Brooklyn Bridge Under Construction, 1878. The bridge is not yet joined; the steel skeleton is already the subject.
+  credit: 维基共享资源 · Public domain
+- id: auto-12c0c20c
+  kind: record
+  record: auto-12c0c20c
+  caption_zh: 泰奥菲勒·费奥《埃菲尔铁塔施工》，1888-04-10。塔身每升高一层，城市就多一个观看它的位置。
+  caption_en: Théophile Féau, Eiffel Tower under construction, 10 April 1888. With every new level, the city gains another place from
+    which to look at it.
+  credit: 维基共享资源 · Public domain
+- id: auto-c2096111
+  kind: record
+  record: auto-c2096111
+  caption_zh: 《斯库塔里清真寺与街道》，1890，彩色石印。建筑照片也可以是一张城市日常：人、摊子、树和墙一起入镜。
+  caption_en: 'Mosque and Street, Scutari, Constantinople, 1890, photochrom. An architectural photograph can also be ordinary city life:
+    people, stalls, trees and walls in one frame.'
+  credit: 维基共享资源 · Public domain
+- id: architecture-viewpoint
+  kind: diagram
+  src: /assets/diagrams/architecture-viewpoint.svg
+  caption_zh: 示意图：同一栋建筑在正面、斜角、仰拍三种视点下的不同读法。非历史照片，用于说明视点与透视的关系。
+  caption_en: 'Diagram: the same building read frontally, obliquely and from below. Not a historical photograph; it explains how viewpoint
+    and perspective work.'
+  credit: 本站绘制 · 示意图
 key_facts:
-  - zh: 建筑摄影不是“拍立面”，而是决定视点、透视、光线和人的尺度。
-    en: Architectural photography is not façade recording; it decides viewpoint, perspective, light and human scale.
-  - zh: 19 世纪的远征、测量和国家委托，把建筑照片变成可运输、可编号、可比较的知识。
-    en: In the nineteenth century, expeditions, surveys and state commissions turned architectural photographs into portable, numbered, comparable knowledge.
-  - zh: 同一栋建筑，正面拍是纪念碑，斜着拍是街道，抬高了拍是权力。
-    en: The same building is a monument from the front, a street from an angle, and power from below.
-  - zh: 工程摄影把“还没完成”变成主题：桥、塔、脚手架比成品更能说明现代性。
-    en: "Engineering photography makes 'not yet finished' its subject: bridges, towers and scaffolding explain modernity better than the finished object."
+- zh: 建筑摄影不是“拍立面”，而是决定视点、透视、光线和人的尺度。
+  en: Architectural photography is not façade recording; it decides viewpoint, perspective, light and human scale.
+- zh: 19 世纪的远征、测量和国家委托，把建筑照片变成可运输、可编号、可比较的知识。
+  en: In the nineteenth century, expeditions, surveys and state commissions turned architectural photographs into portable, numbered,
+    comparable knowledge.
+- zh: 同一栋建筑，正面拍是纪念碑，斜着拍是街道，抬高了拍是权力。
+  en: The same building is a monument from the front, a street from an angle, and power from below.
+- zh: 工程摄影把“还没完成”变成主题：桥、塔、脚手架比成品更能说明现代性。
+  en: 'Engineering photography makes ''not yet finished'' its subject: bridges, towers and scaffolding explain modernity better than
+    the finished object.'
 sources:
+- title: 摄影史站编写组，《摄影史站全史内容体系升级计划（2026-12-15）》第 5.2 节
+- title: 'Mary Warner Marien, Photography: A Cultural History, 4th ed., 2014'
+- title: The Oxford Companion to the Photograph, ed. Robin Lenman, 2005
+- title: Beaumont Newhall, The History of Photography, 5th ed., 1982
 related:
-  - type: movements
-    id: new-topography
-    title: 新地形摄影
-  - type: photographers
-    id: samuel-bourne
-    title: 塞缪尔·伯恩
-  - type: chapters
-    id: empire
-    title: 帝国与殖民
-  - type: themes
-    id: engineering
-    title: 工程
-  - type: themes
-    id: city
-    title: 城市
-  - type: trails
-    id: architecture
-    title: 建筑七眼
+- type: movements
+  id: new-topography
+  title: 新地形摄影
+- type: photographers
+  id: samuel-bourne
+  title: 塞缪尔·伯恩
+- type: chapters
+  id: empire
+  title: 帝国与殖民
+- type: themes
+  id: engineering
+  title: 工程
+- type: themes
+  id: city
+  title: 城市
+- type: trails
+  id: architecture
+  title: 建筑七眼
 review_status: ai_pre_review
-updated: 2026-11-28
+updated: '2026-12-17'
 ---
+
 
 ## 中文
 
@@ -298,3 +315,5 @@ Second, where does scale come from? A photograph without people is hard to measu
 Third, which side is the light on? Even light records, side light builds volume, backlight draws contour.
 
 Fourth, who is excluded from the frame? A clean frontal view often removes the street, the vendors, the residents and the accident.
+
+<!-- guide-expanded-20261217 -->
