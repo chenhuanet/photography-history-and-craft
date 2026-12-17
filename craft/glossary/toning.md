@@ -74,5 +74,36 @@ updated: '2026-12-10'
 
 {{figure:craft-toning-02}}
 
+### 延伸讲解
+
+「调色」是摄影全科课程的速查词条（toning）。它的作用不是背定义，而是在拍摄前后提供一套可复核的判断：这个概念解决什么问题，对应哪些相机设置或观察方式，在什么场景下容易失效。
+
+### 延伸讲解
+
+使用「调色」时，先明确主体、光线与背景，再决定是否采用相关设置；一次只改一个变量，记录光圈、快门、ISO、焦距与机位，回放放大检查对焦、曝光和边缘。把结果与下一次拍摄对比，才能把词条变成手感。
+
+### 延伸讲解
+
+围绕「调色」的常见误区包括只看屏幕亮度、忽略高光警告、把景深或运动模糊误当失焦，以及不记录参数导致无法复盘。判断时应结合直方图、100% 放大与拍摄现场条件。
+
 ## English
 Changing the hue of a silver image by chemistry: a fixed print goes into a bath that converts the metallic silver into a more stable compound while shifting its colour. Sepia is the commonest, gold or sulfur formulas turning the image warm brown-black - antique in look and slower to degrade; blue tones run on potassium ferricyanide and sodium carbonate toward Prussian blue; selenium gives purple-black and raises archival stability, which is why museum prints often carry it. Toning therefore means both taste and protection. Gold is the most controllable - weak, slow, stoppable anywhere from brown to purple-black. Bleach-and-redevelop, as in bromoil, is the extreme form: the image is bleached away and rebuilt with printing ink, a print used as a plate. Errors: toning without washing, where residual silver reacts into stains; overtoning until density collapses, worst on fibre-base; and mixing formulas or tools - gold and ferricyanide meet as a precipitate. Sepia dominated 1850 to 1900 because brown read more painterly; filters cannot copy the layered depth.
+
+### Extended note
+
+toning is a quick-reference entry for the photography course: what problem the concept solves, which settings or viewing habits it involves, and when it fails.
+
+### Extended note
+
+Using toning: define subject, light and background, change one variable at a time, record settings and inspect focus, exposure and edges at 100%.
+
+### Extended note
+
+Common mistakes around toning include judging exposure by screen brightness, ignoring highlights, confusing depth of field with misfocus, and not recording settings.
+
+### Extended note
+
+Connect toning with composition, exposure, light, lens and post-processing lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

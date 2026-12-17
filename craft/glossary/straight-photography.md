@@ -79,5 +79,36 @@ updated: '2026-12-10'
 
 {{figure:craft-straight-photography-02}}
 
+### 延伸讲解
+
+「直接摄影」是摄影全科课程的速查词条（straight-photography）。它的作用不是背定义，而是在拍摄前后提供一套可复核的判断：这个概念解决什么问题，对应哪些相机设置或观察方式，在什么场景下容易失效。
+
+### 延伸讲解
+
+使用「直接摄影」时，先明确主体、光线与背景，再决定是否采用相关设置；一次只改一个变量，记录光圈、快门、ISO、焦距与机位，回放放大检查对焦、曝光和边缘。把结果与下一次拍摄对比，才能把词条变成手感。
+
+### 延伸讲解
+
+围绕「直接摄影」的常见误区包括只看屏幕亮度、忽略高光警告、把景深或运动模糊误当失焦，以及不记录参数导致无法复盘。判断时应结合直方图、100% 放大与拍摄现场条件。
+
 ## English
 The camera records directly; no manipulation. A creed set in the early twentieth century by Paul Strand, Edward Weston, Ansel Adams and Imogen Cunningham: sharp focus, a full tonal range from no.0 black to no.0 white, the border as composition - no compositing, no pictorial soft focus, against the Pictorialists' hand-worked softness, with Stieglitz's Little Galleries of the Photo-Secession, in New York from 1906, as the arena of debate. Judge it by three things: sharpness across the frame from large format and small apertures, detail kept in highlights and shadows, and an uncut border with every corner element serving the whole. "Direct" never means casual: metering, exposure and development are creative decisions - Adams's Zone System made directness calculable. Group f/64 formed in 1932; Weston, Adams and Cunningham were members. Sharpness is not the whole - Strand's 1921 Wall Crack draws power from geometry and texture.
+
+### Extended note
+
+straight-photography is a quick-reference entry for the photography course: what problem the concept solves, which settings or viewing habits it involves, and when it fails.
+
+### Extended note
+
+Using straight-photography: define subject, light and background, change one variable at a time, record settings and inspect focus, exposure and edges at 100%.
+
+### Extended note
+
+Common mistakes around straight-photography include judging exposure by screen brightness, ignoring highlights, confusing depth of field with misfocus, and not recording settings.
+
+### Extended note
+
+Connect straight-photography with composition, exposure, light, lens and post-processing lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

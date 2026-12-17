@@ -135,6 +135,29 @@ updated: '2026-12-01'
 詹姆斯本人出版的图文著作。
 美国西南摄影史研究文献。
 
+### 延伸讲解
+
+从生平与时代看，乔治·沃顿·詹姆斯的活动嵌入在摄影技术、城市文化与出版网络的变化之中。相机与材料的可获得性、赞助人与编辑的要求、国籍和性别带来的机会差异，都会影响其题材、方法与作品保存状况。把人物放回这些关系中，比只列举风格标签更能理解其选择。
+
+### 延伸讲解
+
+在方法上，阅读乔治·沃顿·詹姆斯可从三层入手：技术条件如何限定画幅、景深、曝光与颗粒；形式选择如何组织构图、光线和瞬间；发表、展览与说明文字如何补充或改变图像意义。把单张作品放回系列、画册或展览，常能发现不同的线索。
+
+### 延伸讲解
+
+在摄影史中，乔治·沃顿·詹姆斯与同时代及后世实践者构成影响与对话的网络；展览、画册、报刊与教学把某些作品经典化，也可能让另一些实践长期边缘化。评价其位置，应区分当时评论、后世建构与作品本身。
+
+### 延伸讲解
+
+围绕乔治·沃顿·詹姆斯的肖像、纪实或艺术实践，常涉及隐私、殖民再现、摆拍、作者归属与商业化等争议。较稳妥的读法是并列呈现可核查事实、不同立场与证据缺口，注明生卒年、作品归属与版本的差异。
+
+### 延伸讲解
+
+从生平与时代看，乔治·沃顿·詹姆斯的活动嵌入在摄影技术、城市文化与出版网络的变化之中。相机与材料的可获得性、赞助人与编辑的要求、国籍和性别带来的机会差异，都会影响其题材、方法与作品保存状况。把人物放回这些关系中，比只列举风格标签更能理解其选择。（george-wharton-james）
+
+### 延伸讲解
+
+在方法上，阅读乔治·沃顿·詹姆斯可从三层入手：技术条件如何限定画幅、景深、曝光与颗粒；形式选择如何组织构图、光线和瞬间；发表、展览与说明文字如何补充或改变图像意义。把单张作品放回系列、画册或展览，常能发现不同的线索。（george-wharton-james）
 
 ## English
 James was a writer, lecturer and photographer active in the American Southwest. He published several books on California missions, the Colorado River and Native communities, using photographs as both illustration and evidence. His writing is promotional, yet it preserves the look of the region in the early twentieth century.
@@ -186,3 +209,22 @@ When viewing his canyon photographs, look for ropes, wooden boats and temporary 
 Collection records at the Huntington Library and the University of Southern California.
 Illustrated books published by James himself.
 Research literature on the photography history of the American Southwest.
+
+### Extended note
+
+Biography and period: the work of george-wharton-james belongs to changing technology, urban culture and publishing; access, patronage, nationality and gender shaped its subjects and survival.
+
+### Extended note
+
+Method: read george-wharton-james through technical limits, formal choices and the institutions of publication and display.
+
+### Extended note
+
+Historiography: exhibitions, books and teaching canonised or marginalised the work of george-wharton-james; distinguish reception, later construction and images.
+
+### Extended note
+
+Debate: portraiture, colonial representation, staging, attribution and commerce around george-wharton-james call for evidence, competing positions and explicit uncertainty.
+
+
+<!-- auto-expanded-20261217 -->

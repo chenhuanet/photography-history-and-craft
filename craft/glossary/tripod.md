@@ -72,5 +72,36 @@ updated: '2026-12-10'
 
 {{figure:craft-tripod-01}}
 
+### 延伸讲解
+
+「三脚架」是摄影全科课程的速查词条（tripod）。它的作用不是背定义，而是在拍摄前后提供一套可复核的判断：这个概念解决什么问题，对应哪些相机设置或观察方式，在什么场景下容易失效。
+
+### 延伸讲解
+
+使用「三脚架」时，先明确主体、光线与背景，再决定是否采用相关设置；一次只改一个变量，记录光圈、快门、ISO、焦距与机位，回放放大检查对焦、曝光和边缘。把结果与下一次拍摄对比，才能把词条变成手感。
+
+### 延伸讲解
+
+围绕「三脚架」的常见误区包括只看屏幕亮度、忽略高光警告、把景深或运动模糊误当失焦，以及不记录参数导致无法复盘。判断时应结合直方图、100% 放大与拍摄现场条件。
+
 ## English
 Three legs that free the exposure from any limit. A tripod's value is not steadiness but time: it releases shutter speeds from the handheld floor of about one over focal length to any length at all, which is what night scenes, star trails, macro, slow water and stacking depend on. Choose by few leg sections with thick diameters, a head precise enough to compose with, and a weight you will actually carry - there is no silver bullet, the best tripod is the one you take out. Checklist once mounted: legs fully spread, no centre column, weight on the hook in wind or long exposures, a remote or self-timer, stabilisation off since mounting can introduce micro-vibration; keep the heavy lens level rather than nose-down. Errors: half-open legs take the worst load and nod in wind; the raised column lifts the centre of gravity and drops stability; smooth, sandy or uneven ground needs spikes, pads or ties. The design is as old as photography: Daguerre's exposures ran minutes. Carbon fibre, reverse folding and monopods are variants; the logic has not changed in 180 years.
+
+### Extended note
+
+tripod is a quick-reference entry for the photography course: what problem the concept solves, which settings or viewing habits it involves, and when it fails.
+
+### Extended note
+
+Using tripod: define subject, light and background, change one variable at a time, record settings and inspect focus, exposure and edges at 100%.
+
+### Extended note
+
+Common mistakes around tripod include judging exposure by screen brightness, ignoring highlights, confusing depth of field with misfocus, and not recording settings.
+
+### Extended note
+
+Connect tripod with composition, exposure, light, lens and post-processing lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

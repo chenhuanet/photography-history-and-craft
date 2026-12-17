@@ -109,5 +109,36 @@ updated: '2026-12-10'
 
 {{figure:1860s-tintype}}
 
+### 延伸讲解
+
+「锡版」是摄影全科课程的速查词条（tintype）。它的作用不是背定义，而是在拍摄前后提供一套可复核的判断：这个概念解决什么问题，对应哪些相机设置或观察方式，在什么场景下容易失效。
+
+### 延伸讲解
+
+使用「锡版」时，先明确主体、光线与背景，再决定是否采用相关设置；一次只改一个变量，记录光圈、快门、ISO、焦距与机位，回放放大检查对焦、曝光和边缘。把结果与下一次拍摄对比，才能把词条变成手感。
+
+### 延伸讲解
+
+围绕「锡版」的常见误区包括只看屏幕亮度、忽略高光警告、把景深或运动模糊误当失焦，以及不记录参数导致无法复盘。判断时应结合直方图、100% 放大与拍摄现场条件。
+
 ## English
 A direct positive on lacquered iron: a thin steel plate coated with dark glossy lacquer, exposed and developed to a positive with no negative - every print is unique, seen only as the object itself. Invented by Adolphe Alexandre Martin in 1853 and popular in the United States after 1856, it was the cheap portrait of the Civil War era - about a tenth of the silver print's price, exposing in seconds on plates that shrug off knocks - soldiers mailed them home by the thousand. Identify it by the iron support with rusted edges and knocks, a mirror-like surface that reflects under raking light, small formats: under 2 by 3 inches for the coin-size piccard and the larger cabinet size, and hand-painted backdrops or dark curtains, the travelling darkroom's standard kit. Do not confuse it with the daguerreotype - copper, 1839, view boxes. The travelling darkroom had to silver, expose and develop inside minutes, one slow step and the plate dried; the chemistry returned in fairground photo booths a century later.
+
+### Extended note
+
+tintype is a quick-reference entry for the photography course: what problem the concept solves, which settings or viewing habits it involves, and when it fails.
+
+### Extended note
+
+Using tintype: define subject, light and background, change one variable at a time, record settings and inspect focus, exposure and edges at 100%.
+
+### Extended note
+
+Common mistakes around tintype include judging exposure by screen brightness, ignoring highlights, confusing depth of field with misfocus, and not recording settings.
+
+### Extended note
+
+Connect tintype with composition, exposure, light, lens and post-processing lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

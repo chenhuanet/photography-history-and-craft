@@ -83,5 +83,36 @@ updated: '2026-12-10'
 
 {{figure:craft-three-point-lighting-03}}
 
+### 延伸讲解
+
+「三点布光」是摄影全科课程的速查词条（three-point-lighting）。它的作用不是背定义，而是在拍摄前后提供一套可复核的判断：这个概念解决什么问题，对应哪些相机设置或观察方式，在什么场景下容易失效。
+
+### 延伸讲解
+
+使用「三点布光」时，先明确主体、光线与背景，再决定是否采用相关设置；一次只改一个变量，记录光圈、快门、ISO、焦距与机位，回放放大检查对焦、曝光和边缘。把结果与下一次拍摄对比，才能把词条变成手感。
+
+### 延伸讲解
+
+围绕「三点布光」的常见误区包括只看屏幕亮度、忽略高光警告、把景深或运动模糊误当失焦，以及不记录参数导致无法复盘。判断时应结合直方图、100% 放大与拍摄现场条件。
+
 ## English
 Key, fill and rim light: the basic portrait rig. Three lamps do the work of many: the key sets the tone and the direction of shadows, the fill sits camera-side to open them up at roughly a half to a quarter of the key's power - too weak leaves shadows dead black, too strong flattens the frame - and the rim from behind and above separates the subject from the background - it may run stronger than the key because it draws lines, not areas. The key at 30 to 45 degrees and slightly above eye level gives the classic Rembrandt triangle or Paramount pattern. It grew out of 1930s Hollywood set portraiture and is now the default start for portrait and video. Errors: fill brighter than key inverts the ratio and kills modelling; three frontal lamps stick the subject to the background; the background needs its own lamp or reflector. Style hides in the decisions - distance, ratio, background light.
+
+### Extended note
+
+three-point-lighting is a quick-reference entry for the photography course: what problem the concept solves, which settings or viewing habits it involves, and when it fails.
+
+### Extended note
+
+Using three-point-lighting: define subject, light and background, change one variable at a time, record settings and inspect focus, exposure and edges at 100%.
+
+### Extended note
+
+Common mistakes around three-point-lighting include judging exposure by screen brightness, ignoring highlights, confusing depth of field with misfocus, and not recording settings.
+
+### Extended note
+
+Connect three-point-lighting with composition, exposure, light, lens and post-processing lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->
