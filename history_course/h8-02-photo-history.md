@@ -4,35 +4,37 @@ kind: lesson
 stage: 8
 order: 2
 title_zh: 社交平台：Instagram、滤镜与图像经济
-title_en: 'Lecture 8-2: Contemporary Photography and Global Perspectives (2010-today)'
-dek_zh: 当代摄影与全球视野（2010—至今） · 第 2 讲：社交平台：Instagram、滤镜与图像经济
-dek_en: 'Volume 8, lecture 2: key events, images and arguments.'
+title_en: 'Lecture 8-2: Social Platforms: Instagram, Filters and the Image Economy'
+dek_zh: 第 8 卷 移动、平台与算法（2010—2026）· 第 2 讲：社交平台：Instagram、滤镜与图像经济
+dek_en: 'Volume 8, Mobile, Platforms and Algorithms (2010–2026), lecture 2: Social Platforms: Instagram, Filters and the Image Economy'
 objectives_zh:
-- 说出本讲讨论的核心事件、人物或媒介变化
-- 把本讲放入所属卷的时间线与主题脉络
-- 能够指出至少一件代表作品或一个关键文献
+- 说清「社交平台：Instagram、滤镜与图像经济」的核心问题、时代条件与关键变化。
+- 解释本讲要点：2010 Instagram；方画幅与滤镜美学；网红与图像经济。
+- 举出「机构/平台：Instagram；主题：平台」中的至少两个对象并说明其关系。
+- 把本讲放回第 8 卷“移动、平台与算法”的时间线与主题脉络。
 objectives_en:
-- Describe the core event, figure or media shift of this lecture
-- Place the lecture in its volume timeline
-- Name at least one representative work or key text
+- 'Explain the central problem, historical conditions and key changes of "Social Platforms: Instagram, Filters and the Image Economy".'
+- Discuss the main issues of the lecture and their causal links.
+- Identify at least two related objects and explain how they connect.
+- Place the lecture in the timeline and themes of Volume 8.
 practice_zh:
-- 用 150 字写出本讲的核心问题，并列出两件可查证的作品或文献。
+- 围绕「社交平台：Instagram、滤镜与图像经济」写一篇 300 字小分析：选一件可查证的影像、器材或出版物，说明其年代、制作者、工艺与来源，并解释它如何体现本讲的核心论点。
 practice_en:
-- Write a 150-word summary of the lecture's central question and cite two verifiable
-  works or texts.
+- 'Write a 300-word analysis of one verifiable photograph, apparatus or publication related to "Social Platforms: Instagram, Filters and the Image
+  Economy": give its date, maker, process and source, and explain how it illustrates the lecture.'
 checklist_zh:
-- 能说清时间、地点、人物与媒介条件
-- 能区分史实、解释与争议
-- 已记录两条来源
+- 能说清本讲的时间、地点、人物与媒介条件。
+- 能区分史实、解释与争议，并注明至少两条来源。
+- 能用一个具体作品或技术案例说明本讲论点。
 checklist_en:
-- Can state time, place, figures and media conditions
-- Can separate fact, interpretation and debate
-- Recorded at least two sources
+- Can state the lecture's time, place, figures and media conditions.
+- Can separate fact, interpretation and debate and cite at least two sources.
+- Can use a specific work or technical case to support the argument.
 entries:
 - pictorialism
 prereq:
 - h8-01-photo-history
-date: '2026-12-16'
+date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
@@ -40,56 +42,46 @@ commercial_ok: true
 
 ## 中文
 
-### 本讲目标
-- 说出「社交平台：Instagram、滤镜与图像经济」的核心事件、人物与媒介条件。
-- 将其放回第 8 卷的时间线与主题脉络。
+本讲「社交平台：Instagram、滤镜与图像经济」是第 8 卷“移动、平台与算法”（2010—2026）的第 2 讲。它要回答的核心问题是：2010 Instagram；方画幅与滤镜美学；网红与图像经济。这里的关键不是记住孤立的人名或年份，而是把技术条件、社会制度与观看方式放在同一条因果链上：新的材料或设备为何在此时出现，谁能够使用它，照片又通过什么渠道进入公众的视野。
 
-### 核心讲解
-本讲围绕「社交平台：Instagram、滤镜与图像经济」展开，先交代历史背景与媒介条件，再分析代表作品、关键人物与后世影响。阅读时把技术变化、社会制度与观看方式放在同一条因果链上，避免只用「进步」或「风格」解释历史。
+（第 8 卷第 2 讲）先看第一条线索：2010 Instagram。在2010—2026的历史语境中，这项变化并不是孤立的发明或趣味转向。它依赖光学、化学、机械制造、出版业与城市生活的配合，也依赖摄影师、工匠、科学家、编辑与赞助人之间的分工。理解它的出现，需要同时追问：当时的人想解决什么问题？旧方法在哪里失效？新技术又有哪些限制？
 
-### 上手步骤 / 示例
-1. 在时间线上标出本讲年代与前后相邻事件。
-2. 列出两件代表作品或文献，写清作者、年代、收藏或出版信息。
-3. 用三句话概括：发生了什么、为什么重要、存在哪些争议。
+（第 8 卷第 2 讲）第二条线索是：方画幅与滤镜美学。把这层变化放回摄影史，可以看到技术从来不是中性的工具。曝光时间、底片尺寸、印刷方式与携带成本，会决定哪些对象能被拍、哪些时刻能被抓住，以及照片以何种尺寸和清晰度被观看。风格上的“自然”“直接”或“观念”，往往建立在具体设备与工序的可能性之上，而不是纯粹的个人选择。
 
-### 常见错误与判断
-- 把后世标签直接套到当时人物身上。
-- 只记作品名，不记年代、媒介与制度背景。
-- 把争议写成定论；有分歧时并列注明。
+（第 8 卷第 2 讲）第三条线索是：网红与图像经济。这一部分把讨论从“怎么拍”推进到“为何这样拍、为谁而拍”。照片的意义在生产、编辑、展览与流通中不断改变：同一张影像配上不同标题、进入不同画报或展墙，可能产生完全不同的叙事。历史研究因此要把图像内部的形式分析与外部的制度、市场和权力关系结合起来。
 
-### 练习任务
-用 150 字写出本讲核心问题，并附两件可查证的作品或文献。
+（第 8 卷第 2 讲）本讲涉及的条目包括：机构/平台：Instagram；主题：平台。这些对象不是供背诵的名词清单，而是彼此关联的证据节点：技术条目说明材料与设备的条件，人物条目呈现实践者的选择，作品、文献与机构条目则显示照片如何被保存、发表和评价。阅读时可先查本页互链，再回到艺术家的代表作与当时的报刊、展览或专利文献，建立可核查的关系网。
 
-### 自检与小结
-- 能说清时间、地点、人物与媒介条件。
-- 能区分史实、解释与争议。
+（第 8 卷第 2 讲）从方法论看，本讲建议用三层提问来组织材料。第一层是描述：画面里有什么，采用何种视角、光线、景别与构图，媒介痕迹如何呈现。第二层是解释：它为何在此刻出现，回应了什么技术、政治或审美问题，制作者与观众是谁。第三层是反思：后来的人如何命名、展览和讲述它，哪些声音被遗漏，哪些争议至今没有定论。
+
+（第 8 卷第 2 讲）还要注意，摄影史中的“转折”往往被后世叙事放大。新技术的普及通常需要数年甚至数十年，旧工艺在商业肖像、科学记录和艺术创作中仍长期存在；所谓“新摄影”也常与旧制度、旧市场和旧趣味纠缠。把本讲与前后几讲、同卷其他地区的实践并读，可以避免把复杂历史写成单线进步的故事。
+
+（第 8 卷第 2 讲）学完本讲，应能用自己的话解释：社交平台：Instagram、滤镜与图像经济为何在摄影史中占据这个位置；它能举出至少两个涉及对象并说明其相互关系；也能指出一种常见误解。建议围绕本讲主题选一张可查证的影像或一件器材，写下它的年代、制作者、工艺、收藏或出版信息，再分析它如何体现本讲的核心论点；如果材料存在争议，应并列呈现不同说法及其来源。
 
 ### 来源
-- 本讲依据：尘画摄影史编写组，《摄影通史》第 8 卷讲义（A 级，站内教研稿）。
-- 馆藏与研究参考：博物馆摄影收藏目录与摄影史通论（A/B 级，综合参考）。
+- 摄影史站编写组，《摄影史站全史内容体系升级计划（2026-12-15）》第 3 卷讲纲与对应资料库条目（站内教研文献）。
+- Beaumont Newhall, *The History of Photography*（纽约现代艺术博物馆，1982 年第 5 版）。
+- Michel Frizot 主编，*A New History of Photography*（Könemann，1998）；Mary Warner Marien, *Photography: A Cultural History*（第 4 版，2014）。
 
 ## English
 
-### What you will learn
-- Describe the core event, figure and media conditions of this lecture.
-- Place it in the timeline and themes of Volume 8.
+Lecture 8-2, "Social Platforms: Instagram, Filters and the Image Economy", belongs to Volume 8, Mobile, Platforms and Algorithms (2010–2026). It asks how a specific technical, social or visual shift became possible, who had access to it, and how photographs moved from the darkroom into public circulation. The aim is not to memorise isolated names and dates but to connect materials, institutions and ways of seeing.
 
-### Core explanation
-This lecture examines **Lecture 8-2: Contemporary Photography and Global Perspectives (2010-today)** through historical context, media conditions, representative works and later influence. Read technical change, institutions and ways of seeing as one connected story rather than a single line of progress.
+(Lecture 8-2) The first line of inquiry is the relationship between new capacities and older constraints. Photography's changes depended on optics, chemistry, manufacturing, publishing and urban life, and on divisions of labour among photographers, craftsmen, scientists, editors and patrons. Ask what problem practitioners faced, where earlier methods failed, and what limits still remained after the new approach appeared.
 
-### Steps / example
-1. Mark the period and neighbouring events on a timeline.
-2. List two representative works or texts with author, date and collection or publication details. (h8-02-photo-history)
-3. Summarise in three sentences: what happened, why it matters, and where historians disagree. (h8-02-photo-history)
+(Lecture 8-2) The second line concerns how technical conditions shape visibility. Exposure time, negative size, printing process and carrying cost decide which subjects can be photographed, which moments can be caught, and at what scale and sharpness an image is seen. Styles described as natural, direct or conceptual rest on specific equipment and procedures as much as on individual taste.
 
-### Common mistakes and how to tell
-- Projecting later labels onto earlier practitioners.
-- Remembering titles without dates, media or institutions.
-- Stating a contested interpretation as settled fact.
+(Lecture 8-2) The third line moves from making to meaning. Photographs change as they are edited, captioned, exhibited and circulated: the same image can produce different narratives in a different magazine or on a different wall. Historical analysis therefore joins formal attention to the picture with study of institutions, markets and power.
 
-### Practice
-Write a 150-word summary of the central question and cite two verifiable works or texts. (h8-02-photo-history)
+(Lecture 8-2) The lecture connects a set of related entries: technical objects, practitioners, works, texts and institutions. Treat them as linked evidence rather than a list of terms. Follow the cross-links, then return to a representative work and to period reviews, catalogues or patent records to build a checkable network of relationships.
 
-### Self-check and summary
-- Can state time, place, figures and media conditions.
-- Can separate fact, interpretation and debate.
+(Lecture 8-2) Methodologically, read with three questions. Describe what is in the frame, the viewpoint, light, scale and composition, and the visible traces of the medium. Explain why it appeared at this moment, what problems it answered and who made and saw it. Reflect on how later writers named and exhibited it, who was omitted, and which debates remain open.
+
+(Lecture 8-2) Finally, remember that historical turning points are often enlarged by later narratives. New processes took years to spread, while older ones survived in portrait studios, scientific records and art practice. Read this lecture alongside neighbouring lectures and parallel practices elsewhere to avoid writing a single line of progress.
+
+(Lecture 8-2) After studying the lecture, you should be able to explain its central problem, cite at least two related objects and discuss one common misunderstanding. Choose one verifiable photograph, apparatus or publication, record its date, maker, process and source, and analyse how it supports or complicates the lecture's argument. Where evidence is disputed, present the competing accounts with their sources.
+
+### Sources
+- Beaumont Newhall, The History of Photography (5th ed., MoMA, 1982).
+- Michel Frizot (ed.), A New History of Photography (Könemann, 1998).
+- Mary Warner Marien, Photography: A Cultural History (4th ed., Laurence King, 2014).
