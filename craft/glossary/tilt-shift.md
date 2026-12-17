@@ -96,34 +96,15 @@ updated: '2026-12-10'
 
 ### 延伸讲解
 
-「移轴」是摄影全科课程的速查词条（tilt-shift）。它的作用不是背定义，而是在拍摄前后提供一套可复核的判断：这个概念解决什么问题，对应哪些相机设置或观察方式，在什么场景下容易失效。
+「移轴」（tilt-shift）是摄影全科课程的速查词条。它的核心不是背一句定义：在拍摄前用它明确要解决的问题、需要观察的线索和可调整的设置；在拍摄后用同一个概念解释结果，判断哪些地方达到了预期，哪些地方仍需重拍。
 
-### 延伸讲解
+使用「移轴」时先明确主体、光线与背景，再决定是否采用相关设置；一次只改一个变量，记录光圈、快门、ISO、焦距与机位，回放放大检查对焦、曝光和边缘。把结果与下一次拍摄对比，才能把词条变成手感。
 
-使用「移轴」时，先明确主体、光线与背景，再决定是否采用相关设置；一次只改一个变量，记录光圈、快门、ISO、焦距与机位，回放放大检查对焦、曝光和边缘。把结果与下一次拍摄对比，才能把词条变成手感。
-
-### 延伸讲解
-
-围绕「移轴」的常见误区包括只看屏幕亮度、忽略高光警告、把景深或运动模糊误当失焦，以及不记录参数导致无法复盘。判断时应结合直方图、100% 放大与拍摄现场条件。
+围绕「移轴」的常见误区包括只看屏幕亮度、忽略高光警告、把景深或运动模糊误当失焦，以及不记录参数导致无法复盘。判断时应结合直方图、百分之百放大与拍摄现场条件，必要时补拍对照图而不是争论名词。
 
 ## English
+
+
 Movements that keep verticals and steer the focal plane. Shift moves the lens parallel to the film: keep the camera level and do not tilt the head, shift upward, and verticals stop converging - the way architectural elevations stay plumb. Tilt angles the lens plane relative to the film; by the Scheimpflug principle the plane of focus tips with it, so a tabletop can be sharp from near to far - depth of field that stopping down cannot buy, often f/8 is enough. Rotating mounts such as the Hartblei Super-Rotator turn both axes ninety degrees; most modern TS-E lenses travel about 10 to 12 mm of shift, enough for normal correction, not for stitching tall verticals. Shift uses the edge of the image circle, so stop down a notch; forced travel runs into black corners. Tilted portraits with noses sharp and ears blurred read as odd - the strangeness is the grammar.
-
-### Extended note
-
-tilt-shift is a quick-reference entry for the photography course: what problem the concept solves, which settings or viewing habits it involves, and when it fails.
-
-### Extended note
-
-Using tilt-shift: define subject, light and background, change one variable at a time, record settings and inspect focus, exposure and edges at 100%.
-
-### Extended note
-
-Common mistakes around tilt-shift include judging exposure by screen brightness, ignoring highlights, confusing depth of field with misfocus, and not recording settings.
-
-### Extended note
-
-Connect tilt-shift with composition, exposure, light, lens and post-processing lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

@@ -1,0 +1,2006 @@
+{
+  "site": "photo",
+  "count": 200,
+  "events": [
+    {
+      "year": 1826,
+      "year_label": "1826/1827",
+      "title_zh": "勒格拉的窗外",
+      "title_en": "View from the Window at Le Gras",
+      "event_zh": "1826 年，勒格拉的窗外（1826/1827）。",
+      "event_en": "1826: View from the Window at Le Gras (1826/1827).",
+      "photographer": "尼塞福尔·涅普斯",
+      "link": "/history/works/work-001.html"
+    },
+    {
+      "year": 1835,
+      "year_label": "1835",
+      "title_zh": "拉科克修道院的格子窗",
+      "title_en": "The Latticed Window at Lacock Abbey",
+      "event_zh": "1835 年，拉科克修道院的格子窗（1835）。",
+      "event_en": "1835: The Latticed Window at Lacock Abbey (1835).",
+      "photographer": "威廉·亨利·福克斯·塔尔博特",
+      "link": "/history/works/work-002.html"
+    },
+    {
+      "year": 1840,
+      "year_label": "1840",
+      "title_zh": "溺水者自画像",
+      "title_en": "Self-Portrait as a Drowned Man",
+      "event_zh": "1840 年，溺水者自画像（1840）。",
+      "event_en": "1840: Self-Portrait as a Drowned Man (1840).",
+      "photographer": "伊波利特·巴耶尔",
+      "link": "/history/works/work-003.html"
+    },
+    {
+      "year": 1843,
+      "year_label": "1843",
+      "title_zh": "不列颠藻类：蓝晒图集",
+      "title_en": "Photographs of British Algae: Cyanotype Impressions",
+      "event_zh": "1843 年，不列颠藻类：蓝晒图集（1843）。",
+      "event_en": "1843: Photographs of British Algae: Cyanotype Impressions (1843).",
+      "photographer": "安娜·阿特金斯",
+      "link": "/history/works/work-004.html"
+    },
+    {
+      "year": 1843,
+      "year_label": "1843",
+      "title_zh": "蓝晒植物标本：跨卷",
+      "title_en": "Cyanotype Botanical Specimen: Across Volumes",
+      "event_zh": "1843 年，蓝晒植物标本：跨卷（1843）。",
+      "event_en": "1843: Cyanotype Botanical Specimen: Across Volumes (1843).",
+      "photographer": "安娜·阿特金斯",
+      "link": "/history/works/work-226.html"
+    },
+    {
+      "year": 1845,
+      "year_label": "1845",
+      "title_zh": "新港渔妇",
+      "title_en": "Newhaven Fishwives",
+      "event_zh": "1845 年，新港渔妇（1845）。",
+      "event_en": "1845: Newhaven Fishwives (1845).",
+      "photographer": "希尔与亚当森",
+      "link": "/history/works/work-008.html"
+    },
+    {
+      "year": 1850,
+      "year_label": "1850 年代",
+      "title_zh": "水晶宫",
+      "title_en": "The Crystal Palace",
+      "event_zh": "1850 年，水晶宫（1850 年代）。",
+      "event_en": "1850: The Crystal Palace (1850 年代).",
+      "photographer": "内格雷蒂与赞布拉",
+      "link": "/history/works/work-019.html"
+    },
+    {
+      "year": 1850,
+      "year_label": "1850 年代",
+      "title_zh": "圣安德鲁斯渔村",
+      "title_en": "St Andrews Fishermen",
+      "event_zh": "1850 年，圣安德鲁斯渔村（1850 年代）。",
+      "event_en": "1850: St Andrews Fishermen (1850 年代).",
+      "photographer": "托马斯·基思",
+      "link": "/history/works/work-044.html"
+    },
+    {
+      "year": 1850,
+      "year_label": "1850 年代",
+      "title_zh": "火车站的马",
+      "title_en": "Horses at the Gare",
+      "event_zh": "1850 年，火车站的马（1850 年代）。",
+      "event_en": "1850: Horses at the Gare (1850 年代).",
+      "photographer": "古斯塔夫·勒·格雷",
+      "link": "/history/works/work-062.html"
+    },
+    {
+      "year": 1855,
+      "year_label": "1855",
+      "title_zh": "阴影之谷",
+      "title_en": "Valley of the Shadow of Death",
+      "event_zh": "1855 年，阴影之谷（1855）。",
+      "event_en": "1855: Valley of the Shadow of Death (1855).",
+      "photographer": "罗杰·芬顿",
+      "link": "/history/works/work-029.html"
+    },
+    {
+      "year": 1855,
+      "year_label": "1855",
+      "title_zh": "巴拉克拉瓦港",
+      "title_en": "Harbour of Balaklava",
+      "event_zh": "1855 年，巴拉克拉瓦港（1855）。",
+      "event_en": "1855: Harbour of Balaklava (1855).",
+      "photographer": "罗杰·芬顿",
+      "link": "/history/works/work-030.html"
+    },
+    {
+      "year": 1855,
+      "year_label": "1855",
+      "title_zh": "克里米亚火炮",
+      "title_en": "Crimean Cannon",
+      "event_zh": "1855 年，克里米亚火炮（1855）。",
+      "event_en": "1855: Crimean Cannon (1855).",
+      "photographer": "罗杰·芬顿",
+      "link": "/history/works/work-043.html"
+    },
+    {
+      "year": 1857,
+      "year_label": "1857",
+      "title_zh": "两种人生",
+      "title_en": "The Two Ways of Life",
+      "event_zh": "1857 年，两种人生（1857）。",
+      "event_en": "1857: The Two Ways of Life (1857).",
+      "photographer": "奥斯卡·古斯塔夫·雷兰德",
+      "link": "/history/works/work-005.html"
+    },
+    {
+      "year": 1857,
+      "year_label": "1857",
+      "title_zh": "塞特的大浪",
+      "title_en": "The Great Wave, Sète",
+      "event_zh": "1857 年，塞特的大浪（1857）。",
+      "event_en": "1857: The Great Wave, Sète (1857).",
+      "photographer": "古斯塔夫·勒·格雷",
+      "link": "/history/works/work-007.html"
+    },
+    {
+      "year": 1857,
+      "year_label": "1857",
+      "title_zh": "阿布辛贝神庙",
+      "title_en": "Abu Simbel",
+      "event_zh": "1857 年，阿布辛贝神庙（1857）。",
+      "event_en": "1857: Abu Simbel (1857).",
+      "photographer": "弗朗西斯·弗里斯",
+      "link": "/history/works/work-037.html"
+    },
+    {
+      "year": 1858,
+      "year_label": "1858",
+      "title_zh": "弥留",
+      "title_en": "Fading Away",
+      "event_zh": "1858 年，弥留（1858）。",
+      "event_en": "1858: Fading Away (1858).",
+      "photographer": "亨利·皮奇·罗宾逊",
+      "link": "/history/works/work-006.html"
+    },
+    {
+      "year": 1858,
+      "year_label": "1858",
+      "title_zh": "大金字塔与狮身人面像",
+      "title_en": "Pyramids of Giza and the Sphinx",
+      "event_zh": "1858 年，大金字塔与狮身人面像（1858）。",
+      "event_en": "1858: Pyramids of Giza and the Sphinx (1858).",
+      "photographer": "弗朗西斯·弗里斯",
+      "link": "/history/works/work-016.html"
+    },
+    {
+      "year": 1860,
+      "year_label": "1860 年代",
+      "title_zh": "巴黎歌剧院",
+      "title_en": "Paris Opera",
+      "event_zh": "1860 年，巴黎歌剧院（1860 年代）。",
+      "event_en": "1860: Paris Opera (1860 年代).",
+      "photographer": "爱德华·巴尔杜",
+      "link": "/history/works/work-015.html"
+    },
+    {
+      "year": 1860,
+      "year_label": "1860 年代",
+      "title_zh": "伦敦暗渠",
+      "title_en": "London Sewer",
+      "event_zh": "1860 年，伦敦暗渠（1860 年代）。",
+      "event_en": "1860: London Sewer (1860 年代).",
+      "photographer": "托马斯·安南",
+      "link": "/history/works/work-020.html"
+    },
+    {
+      "year": 1860,
+      "year_label": "1860 年代",
+      "title_zh": "泰姬陵",
+      "title_en": "Taj Mahal",
+      "event_zh": "1860 年，泰姬陵（1860 年代）。",
+      "event_en": "1860: Taj Mahal (1860 年代).",
+      "photographer": "塞缪尔·伯恩",
+      "link": "/history/works/work-023.html"
+    },
+    {
+      "year": 1860,
+      "year_label": "1860 年代",
+      "title_zh": "艺伎肖像",
+      "title_en": "Portrait of a Geisha",
+      "event_zh": "1860 年，艺伎肖像（1860 年代）。",
+      "event_en": "1860: Portrait of a Geisha (1860 年代).",
+      "photographer": "费利切·贝亚托",
+      "link": "/history/works/work-026.html"
+    },
+    {
+      "year": 1860,
+      "year_label": "1860",
+      "title_zh": "圆明园废墟",
+      "title_en": "Ruins of the Summer Palace",
+      "event_zh": "1860 年，圆明园废墟（1860）。",
+      "event_en": "1860: Ruins of the Summer Palace (1860).",
+      "photographer": "费利切·贝亚托",
+      "link": "/history/works/work-028.html"
+    },
+    {
+      "year": 1860,
+      "year_label": "1860 年代",
+      "title_zh": "克什米尔风光",
+      "title_en": "Kashmir Landscape",
+      "event_zh": "1860 年，克什米尔风光（1860 年代）。",
+      "event_en": "1860: Kashmir Landscape (1860 年代).",
+      "photographer": "塞缪尔·伯恩",
+      "link": "/history/works/work-032.html"
+    },
+    {
+      "year": 1860,
+      "year_label": "1860 年代",
+      "title_zh": "德里街景",
+      "title_en": "Delhi Street",
+      "event_zh": "1860 年，德里街景（1860 年代）。",
+      "event_en": "1860: Delhi Street (1860 年代).",
+      "photographer": "塞缪尔·伯恩",
+      "link": "/history/works/work-036.html"
+    },
+    {
+      "year": 1860,
+      "year_label": "1860 年代",
+      "title_zh": "尼亚加拉瀑布",
+      "title_en": "Niagara Falls",
+      "event_zh": "1860 年，尼亚加拉瀑布（1860 年代）。",
+      "event_en": "1860: Niagara Falls (1860 年代).",
+      "photographer": "威廉·诺特曼",
+      "link": "/history/works/work-039.html"
+    },
+    {
+      "year": 1860,
+      "year_label": "1860 年代",
+      "title_zh": "罗马圣彼得大教堂",
+      "title_en": "St Peter's Basilica",
+      "event_zh": "1860 年，罗马圣彼得大教堂（1860 年代）。",
+      "event_en": "1860: St Peter's Basilica (1860 年代).",
+      "photographer": "罗伯特·麦克弗森",
+      "link": "/history/works/work-040.html"
+    },
+    {
+      "year": 1860,
+      "year_label": "1860 年代",
+      "title_zh": "雅典卫城",
+      "title_en": "The Acropolis",
+      "event_zh": "1860 年，雅典卫城（1860 年代）。",
+      "event_en": "1860: The Acropolis (1860 年代).",
+      "photographer": "安东尼奥·贝亚托",
+      "link": "/history/works/work-041.html"
+    },
+    {
+      "year": 1860,
+      "year_label": "1860 年代",
+      "title_zh": "科隆大教堂",
+      "title_en": "Cologne Cathedral",
+      "event_zh": "1860 年，科隆大教堂（1860 年代）。",
+      "event_en": "1860: Cologne Cathedral (1860 年代).",
+      "photographer": "费利切·贝亚托？/未知",
+      "link": "/history/works/work-057.html"
+    },
+    {
+      "year": 1860,
+      "year_label": "1860 年代",
+      "title_zh": "蛋白印相建筑细部",
+      "title_en": "Albumen Print Architectural Detail",
+      "event_zh": "1860 年，蛋白印相建筑细部（1860 年代）。",
+      "event_en": "1860: Albumen Print Architectural Detail (1860 年代).",
+      "photographer": "未知摄影家",
+      "link": "/history/works/work-227.html"
+    },
+    {
+      "year": 1860,
+      "year_label": "1860 年代",
+      "title_zh": "立体照片：双影像风景",
+      "title_en": "Stereograph: Double Landscape",
+      "event_zh": "1860 年，立体照片：双影像风景（1860 年代）。",
+      "event_en": "1860: Stereograph: Double Landscape (1860 年代).",
+      "photographer": "立体摄影实践",
+      "link": "/history/works/work-228.html"
+    },
+    {
+      "year": 1860,
+      "year_label": "1860 年代",
+      "title_zh": "名片照相册页",
+      "title_en": "Carte-de-Visite Album Page",
+      "event_zh": "1860 年，名片照相册页（1860 年代）。",
+      "event_en": "1860: Carte-de-Visite Album Page (1860 年代).",
+      "photographer": "安德烈·迪斯德里",
+      "link": "/history/works/work-229.html"
+    },
+    {
+      "year": 1861,
+      "year_label": "1861",
+      "title_zh": "约塞米蒂瀑布",
+      "title_en": "Yosemite Falls",
+      "event_zh": "1861 年，约塞米蒂瀑布（1861）。",
+      "event_en": "1861: Yosemite Falls (1861).",
+      "photographer": "卡尔顿·沃特金斯",
+      "link": "/history/works/work-011.html"
+    },
+    {
+      "year": 1865,
+      "year_label": "1865",
+      "title_zh": "死神收获",
+      "title_en": "A Harvest of Death",
+      "event_zh": "1865 年，死神收获（1865）。",
+      "event_en": "1865: A Harvest of Death (1865).",
+      "photographer": "蒂莫西·奥沙利文",
+      "link": "/history/works/work-012.html"
+    },
+    {
+      "year": 1865,
+      "year_label": "1865",
+      "title_zh": "死去的南方士兵",
+      "title_en": "Dead Confederate Soldier",
+      "event_zh": "1865 年，死去的南方士兵（1865）。",
+      "event_en": "1865: Dead Confederate Soldier (1865).",
+      "photographer": "蒂莫西·奥沙利文",
+      "link": "/history/works/work-021.html"
+    },
+    {
+      "year": 1865,
+      "year_label": "1865",
+      "title_zh": "亚伯拉罕·林肯肖像",
+      "title_en": "Portrait of Abraham Lincoln",
+      "event_zh": "1865 年，亚伯拉罕·林肯肖像（1865）。",
+      "event_en": "1865: Portrait of Abraham Lincoln (1865).",
+      "photographer": "亚历山大·加德纳",
+      "link": "/history/works/work-022.html"
+    },
+    {
+      "year": 1865,
+      "year_label": "1865",
+      "title_zh": "吴哥窟",
+      "title_en": "Angkor Wat",
+      "event_zh": "1865 年，吴哥窟（1865）。",
+      "event_en": "1865: Angkor Wat (1865).",
+      "photographer": "约翰·汤姆逊",
+      "link": "/history/works/work-024.html"
+    },
+    {
+      "year": 1865,
+      "year_label": "1865",
+      "title_zh": "邦联俘虏",
+      "title_en": "Confederate Prisoners",
+      "event_zh": "1865 年，邦联俘虏（1865）。",
+      "event_en": "1865: Confederate Prisoners (1865).",
+      "photographer": "亚历山大·加德纳",
+      "link": "/history/works/work-031.html"
+    },
+    {
+      "year": 1865,
+      "year_label": "1865",
+      "title_zh": "优胜美地山谷",
+      "title_en": "Yosemite Valley",
+      "event_zh": "1865 年，优胜美地山谷（1865）。",
+      "event_en": "1865: Yosemite Valley (1865).",
+      "photographer": "卡尔顿·沃特金斯",
+      "link": "/history/works/work-034.html"
+    },
+    {
+      "year": 1867,
+      "year_label": "1867",
+      "title_zh": "托马斯·卡莱尔肖像",
+      "title_en": "Portrait of Thomas Carlyle",
+      "event_zh": "1867 年，托马斯·卡莱尔肖像（1867）。",
+      "event_en": "1867: Portrait of Thomas Carlyle (1867).",
+      "photographer": "朱莉娅·玛格丽特·卡梅伦",
+      "link": "/history/works/work-009.html"
+    },
+    {
+      "year": 1867,
+      "year_label": "1867",
+      "title_zh": "约翰·赫歇尔爵士肖像",
+      "title_en": "Portrait of Sir John Herschel",
+      "event_zh": "1867 年，约翰·赫歇尔爵士肖像（1867）。",
+      "event_en": "1867: Portrait of Sir John Herschel (1867).",
+      "photographer": "朱莉娅·玛格丽特·卡梅伦",
+      "link": "/history/works/work-010.html"
+    },
+    {
+      "year": 1868,
+      "year_label": "1868",
+      "title_zh": "日本武士",
+      "title_en": "Samurai",
+      "event_zh": "1868 年，日本武士（1868）。",
+      "event_en": "1868: Samurai (1868).",
+      "photographer": "费利切·贝亚托",
+      "link": "/history/works/work-018.html"
+    },
+    {
+      "year": 1870,
+      "year_label": "1870 年代",
+      "title_zh": "开罗街景",
+      "title_en": "Street in Cairo",
+      "event_zh": "1870 年，开罗街景（1870 年代）。",
+      "event_en": "1870: Street in Cairo (1870 年代).",
+      "photographer": "费利克斯·邦菲斯",
+      "link": "/history/works/work-017.html"
+    },
+    {
+      "year": 1870,
+      "year_label": "1870 年代",
+      "title_zh": "上海街景",
+      "title_en": "Shanghai Street Scene",
+      "event_zh": "1870 年，上海街景（1870 年代）。",
+      "event_en": "1870: Shanghai Street Scene (1870 年代).",
+      "photographer": "赖阿芳",
+      "link": "/history/works/work-027.html"
+    },
+    {
+      "year": 1870,
+      "year_label": "1870 年代",
+      "title_zh": "苏族人营地",
+      "title_en": "Sioux Camp",
+      "event_zh": "1870 年，苏族人营地（1870 年代）。",
+      "event_en": "1870: Sioux Camp (1870 年代).",
+      "photographer": "威廉·亨利·杰克逊",
+      "link": "/history/works/work-033.html"
+    },
+    {
+      "year": 1870,
+      "year_label": "1870 年代",
+      "title_zh": "维多利亚瀑布",
+      "title_en": "Victoria Falls",
+      "event_zh": "1870 年，维多利亚瀑布（1870 年代）。",
+      "event_en": "1870: Victoria Falls (1870 年代).",
+      "photographer": "乔治·华盛顿·威尔逊",
+      "link": "/history/works/work-038.html"
+    },
+    {
+      "year": 1870,
+      "year_label": "1870 年代",
+      "title_zh": "奥斯曼士兵",
+      "title_en": "Ottoman Soldier",
+      "event_zh": "1870 年，奥斯曼士兵（1870 年代）。",
+      "event_en": "1870: Ottoman Soldier (1870 年代).",
+      "photographer": "帕斯卡·塞巴",
+      "link": "/history/works/work-042.html"
+    },
+    {
+      "year": 1870,
+      "year_label": "1870 年代",
+      "title_zh": "利物浦码头",
+      "title_en": "Liverpool Docks",
+      "event_zh": "1870 年，利物浦码头（1870 年代）。",
+      "event_en": "1870: Liverpool Docks (1870 年代).",
+      "photographer": "詹姆斯·瓦伦丁",
+      "link": "/history/works/work-045.html"
+    },
+    {
+      "year": 1870,
+      "year_label": "1870 年代",
+      "title_zh": "中国照相馆布景",
+      "title_en": "Chinese Studio Backdrop",
+      "event_zh": "1870 年，中国照相馆布景（1870 年代）。",
+      "event_en": "1870: Chinese Studio Backdrop (1870 年代).",
+      "photographer": "赖阿芳",
+      "link": "/history/works/work-235.html"
+    },
+    {
+      "year": 1873,
+      "year_label": "1873",
+      "title_zh": "中国与中国人影像",
+      "title_en": "Illustrations of China and Its People",
+      "event_zh": "1873 年，中国与中国人影像（1873）。",
+      "event_en": "1873: Illustrations of China and Its People (1873).",
+      "photographer": "约翰·汤姆逊",
+      "link": "/history/works/work-025.html"
+    },
+    {
+      "year": 1875,
+      "year_label": "1875",
+      "title_zh": "魔鬼塔",
+      "title_en": "Devils Tower",
+      "event_zh": "1875 年，魔鬼塔（1875）。",
+      "event_en": "1875: Devils Tower (1875).",
+      "photographer": "威廉·亨利·杰克逊",
+      "link": "/history/works/work-013.html"
+    },
+    {
+      "year": 1880,
+      "year_label": "1880 年代",
+      "title_zh": "日本手绘照片",
+      "title_en": "Hand-Coloured Photograph of Japan",
+      "event_zh": "1880 年，日本手绘照片（1880 年代）。",
+      "event_en": "1880: Hand-Coloured Photograph of Japan (1880 年代).",
+      "photographer": "日下部金兵卫",
+      "link": "/history/works/work-035.html"
+    },
+    {
+      "year": 1886,
+      "year_label": "1886",
+      "title_zh": "露水草地",
+      "title_en": "The Dew-Drenched Grass",
+      "event_zh": "1886 年，露水草地（1886）。",
+      "event_en": "1886: The Dew-Drenched Grass (1886).",
+      "photographer": "彼得·亨利·埃默森",
+      "link": "/history/works/work-052.html"
+    },
+    {
+      "year": 1888,
+      "year_label": "1888",
+      "title_zh": "纽约下东区",
+      "title_en": "Lower East Side",
+      "event_zh": "1888 年，纽约下东区（1888）。",
+      "event_en": "1888: Lower East Side (1888).",
+      "photographer": "雅各布·里斯",
+      "link": "/history/works/work-058.html"
+    },
+    {
+      "year": 1890,
+      "year_label": "1890",
+      "title_zh": "小意大利",
+      "title_en": "Little Italy",
+      "event_zh": "1890 年，小意大利（1890）。",
+      "event_en": "1890: Little Italy (1890).",
+      "photographer": "雅各布·里斯",
+      "link": "/history/works/work-060.html"
+    },
+    {
+      "year": 1893,
+      "year_label": "1893",
+      "title_zh": "终点站",
+      "title_en": "Terminal",
+      "event_zh": "1893 年，终点站（1893）。",
+      "event_en": "1893: Terminal (1893).",
+      "photographer": "阿尔弗雷德·施蒂格利茨",
+      "link": "/history/works/work-047.html"
+    },
+    {
+      "year": 1893,
+      "year_label": "1893",
+      "title_zh": "冬季第五大道",
+      "title_en": "Fifth Avenue in Winter",
+      "event_zh": "1893 年，冬季第五大道（1893）。",
+      "event_en": "1893: Fifth Avenue in Winter (1893).",
+      "photographer": "阿尔弗雷德·施蒂格利茨",
+      "link": "/history/works/work-048.html"
+    },
+    {
+      "year": 1899,
+      "year_label": "1899",
+      "title_zh": "春霜",
+      "title_en": "Spring Frost",
+      "event_zh": "1899 年，春霜（1899）。",
+      "event_en": "1899: Spring Frost (1899).",
+      "photographer": "彼得·亨利·埃默森",
+      "link": "/history/works/work-051.html"
+    },
+    {
+      "year": 1900,
+      "year_label": "1900 年代",
+      "title_zh": "巴黎街头",
+      "title_en": "Paris Street",
+      "event_zh": "1900 年，巴黎街头（1900 年代）。",
+      "event_en": "1900: Paris Street (1900 年代).",
+      "photographer": "欧仁·阿杰",
+      "link": "/history/works/work-055.html"
+    },
+    {
+      "year": 1900,
+      "year_label": "1900 年代",
+      "title_zh": "巴黎圣克卢城门",
+      "title_en": "Porte de Saint-Cloud",
+      "event_zh": "1900 年，巴黎圣克卢城门（1900 年代）。",
+      "event_en": "1900: Porte de Saint-Cloud (1900 年代).",
+      "photographer": "欧仁·阿杰",
+      "link": "/history/works/work-056.html"
+    },
+    {
+      "year": 1900,
+      "year_label": "1900 年代",
+      "title_zh": "女性摄影家自拍",
+      "title_en": "Woman Photographer's Self-Portrait",
+      "event_zh": "1900 年，女性摄影家自拍（1900 年代）。",
+      "event_en": "1900: Woman Photographer's Self-Portrait (1900 年代).",
+      "photographer": "未知女性摄影家",
+      "link": "/history/works/work-236.html"
+    },
+    {
+      "year": 1903,
+      "year_label": "1903",
+      "title_zh": "画意肖像",
+      "title_en": "Pictorial Portrait",
+      "event_zh": "1903 年，画意肖像（1903）。",
+      "event_en": "1903: Pictorial Portrait (1903).",
+      "photographer": "格特鲁德·卡塞比尔",
+      "link": "/history/works/work-067.html"
+    },
+    {
+      "year": 1904,
+      "year_label": "1904",
+      "title_zh": "消逝的种族",
+      "title_en": "The Vanishing Race",
+      "event_zh": "1904 年，消逝的种族（1904）。",
+      "event_en": "1904: The Vanishing Race (1904).",
+      "photographer": "爱德华·S·柯蒂斯",
+      "link": "/history/works/work-014.html"
+    },
+    {
+      "year": 1904,
+      "year_label": "1904",
+      "title_zh": "水仙花",
+      "title_en": "The Water Lilies",
+      "event_zh": "1904 年，水仙花（1904）。",
+      "event_en": "1904: The Water Lilies (1904).",
+      "photographer": "格特鲁德·卡塞比尔",
+      "link": "/history/works/work-053.html"
+    },
+    {
+      "year": 1904,
+      "year_label": "1904",
+      "title_zh": "纽约宾州车站",
+      "title_en": "Pennsylvania Station",
+      "event_zh": "1904 年，纽约宾州车站（1904）。",
+      "event_en": "1904: Pennsylvania Station (1904).",
+      "photographer": "阿尔弗雷德·施蒂格利茨",
+      "link": "/history/works/work-069.html"
+    },
+    {
+      "year": 1905,
+      "year_label": "1905",
+      "title_zh": "小提琴手",
+      "title_en": "The Violinist",
+      "event_zh": "1905 年，小提琴手（1905）。",
+      "event_en": "1905: The Violinist (1905).",
+      "photographer": "克拉伦斯·H·怀特",
+      "link": "/history/works/work-049.html"
+    },
+    {
+      "year": 1905,
+      "year_label": "1905",
+      "title_zh": "伦敦码头",
+      "title_en": "London Docks",
+      "event_zh": "1905 年，伦敦码头（1905）。",
+      "event_en": "1905: London Docks (1905).",
+      "photographer": "阿尔文·兰登·科伯恩",
+      "link": "/history/works/work-065.html"
+    },
+    {
+      "year": 1905,
+      "year_label": "1905",
+      "title_zh": "第 291 号画廊",
+      "title_en": "291 Gallery",
+      "event_zh": "1905 年，第 291 号画廊（1905）。",
+      "event_en": "1905: 291 Gallery (1905).",
+      "photographer": "阿尔弗雷德·施蒂格利茨",
+      "link": "/history/works/work-066.html"
+    },
+    {
+      "year": 1907,
+      "year_label": "1907",
+      "title_zh": "三等舱",
+      "title_en": "Steerage",
+      "event_zh": "1907 年，三等舱（1907）。",
+      "event_en": "1907: Steerage (1907).",
+      "photographer": "阿尔弗雷德·施蒂格利茨",
+      "link": "/history/works/work-046.html"
+    },
+    {
+      "year": 1907,
+      "year_label": "1907",
+      "title_zh": "奥托克罗姆彩色试样",
+      "title_en": "Autochrome Colour Test",
+      "event_zh": "1907 年，奥托克罗姆彩色试样（1907）。",
+      "event_en": "1907: Autochrome Colour Test (1907).",
+      "photographer": "卢米埃尔兄弟",
+      "link": "/history/works/work-232.html"
+    },
+    {
+      "year": 1908,
+      "year_label": "1908",
+      "title_zh": "唐人街",
+      "title_en": "Chinatown",
+      "event_zh": "1908 年，唐人街（1908）。",
+      "event_en": "1908: Chinatown (1908).",
+      "photographer": "阿诺德·根特",
+      "link": "/history/works/work-061.html"
+    },
+    {
+      "year": 1909,
+      "year_label": "1909",
+      "title_zh": "儿童纺纱工",
+      "title_en": "Child Spinner",
+      "event_zh": "1909 年，儿童纺纱工（1909）。",
+      "event_en": "1909: Child Spinner (1909).",
+      "photographer": "刘易斯·海因",
+      "link": "/history/works/work-059.html"
+    },
+    {
+      "year": 1910,
+      "year_label": "1910",
+      "title_zh": "蜘蛛网",
+      "title_en": "Spiderwebs",
+      "event_zh": "1910 年，蜘蛛网（1910）。",
+      "event_en": "1910: Spiderwebs (1910).",
+      "photographer": "阿尔文·兰登·科伯恩",
+      "link": "/history/works/work-050.html"
+    },
+    {
+      "year": 1910,
+      "year_label": "1910 年代",
+      "title_zh": "布拉格街景",
+      "title_en": "Prague Street",
+      "event_zh": "1910 年，布拉格街景（1910 年代）。",
+      "event_en": "1910: Prague Street (1910 年代).",
+      "photographer": "安德烈·柯特兹？/未知",
+      "link": "/history/works/work-063.html"
+    },
+    {
+      "year": 1910,
+      "year_label": "1910",
+      "title_zh": "军官与妇女",
+      "title_en": "Officer and Woman",
+      "event_zh": "1910 年，军官与妇女（1910）。",
+      "event_en": "1910: Officer and Woman (1910).",
+      "photographer": "阿尔文·兰登·科伯恩",
+      "link": "/history/works/work-064.html"
+    },
+    {
+      "year": 1910,
+      "year_label": "1910 年代",
+      "title_zh": "科尼岛",
+      "title_en": "Coney Island",
+      "event_zh": "1910 年，科尼岛（1910 年代）。",
+      "event_en": "1910: Coney Island (1910 年代).",
+      "photographer": "尤金·阿杰？/未知",
+      "link": "/history/works/work-068.html"
+    },
+    {
+      "year": 1910,
+      "year_label": "1910",
+      "title_zh": "摄影师自拍",
+      "title_en": "Self-Portrait with Camera",
+      "event_zh": "1910 年，摄影师自拍（1910）。",
+      "event_en": "1910: Self-Portrait with Camera (1910).",
+      "photographer": "伊莫金·坎宁安",
+      "link": "/history/works/work-070.html"
+    },
+    {
+      "year": 1913,
+      "year_label": "1913",
+      "title_zh": "福特 T 型车流水线",
+      "title_en": "Ford Assembly Line",
+      "event_zh": "1913 年，福特 T 型车流水线（1913）。",
+      "event_en": "1913: Ford Assembly Line (1913).",
+      "photographer": "福特摄影部",
+      "link": "/history/works/work-054.html"
+    },
+    {
+      "year": 1915,
+      "year_label": "1915",
+      "title_zh": "华尔街",
+      "title_en": "Wall Street",
+      "event_zh": "1915 年，华尔街（1915）。",
+      "event_en": "1915: Wall Street (1915).",
+      "photographer": "保罗·斯特兰德",
+      "link": "/history/works/work-077.html"
+    },
+    {
+      "year": 1915,
+      "year_label": "1915",
+      "title_zh": "纽约港口",
+      "title_en": "New York Harbour",
+      "event_zh": "1915 年，纽约港口（1915）。",
+      "event_en": "1915: New York Harbour (1915).",
+      "photographer": "保罗·斯特兰德",
+      "link": "/history/works/work-078.html"
+    },
+    {
+      "year": 1916,
+      "year_label": "1916",
+      "title_zh": "盲妇",
+      "title_en": "Blind Woman",
+      "event_zh": "1916 年，盲妇（1916）。",
+      "event_en": "1916: Blind Woman (1916).",
+      "photographer": "保罗·斯特兰德",
+      "link": "/history/works/work-076.html"
+    },
+    {
+      "year": 1920,
+      "year_label": "1920",
+      "title_zh": "旧金山的马格努斯",
+      "title_en": "Magnus, San Francisco",
+      "event_zh": "1920 年，旧金山的马格努斯（1920）。",
+      "event_en": "1920: Magnus, San Francisco (1920).",
+      "photographer": "伊莫金·坎宁安",
+      "link": "/history/works/work-072.html"
+    },
+    {
+      "year": 1920,
+      "year_label": "1920 年代",
+      "title_zh": "白人阴影",
+      "title_en": "White Shadows",
+      "event_zh": "1920 年，白人阴影（1920 年代）。",
+      "event_en": "1920: White Shadows (1920 年代).",
+      "photographer": "保罗·斯特兰德",
+      "link": "/history/works/work-079.html"
+    },
+    {
+      "year": 1920,
+      "year_label": "1920 年代",
+      "title_zh": "无题（柏林）",
+      "title_en": "Untitled (Berlin)",
+      "event_zh": "1920 年，无题（柏林）（1920 年代）。",
+      "event_en": "1920: Untitled (Berlin) (1920 年代).",
+      "photographer": "安德烈·柯特兹？/未知",
+      "link": "/history/works/work-105.html"
+    },
+    {
+      "year": 1921,
+      "year_label": "1921",
+      "title_zh": "小提琴手的手",
+      "title_en": "Violinist's Hands",
+      "event_zh": "1921 年，小提琴手的手（1921）。",
+      "event_en": "1921: Violinist's Hands (1921).",
+      "photographer": "阿尔弗雷德·施蒂格利茨",
+      "link": "/history/works/work-073.html"
+    },
+    {
+      "year": 1922,
+      "year_label": "1922",
+      "title_zh": "乔治湖",
+      "title_en": "Lake George",
+      "event_zh": "1922 年，乔治湖（1922）。",
+      "event_en": "1922: Lake George (1922).",
+      "photographer": "阿尔弗雷德·施蒂格利茨",
+      "link": "/history/works/work-074.html"
+    },
+    {
+      "year": 1923,
+      "year_label": "1923—1934",
+      "title_zh": "等价系列",
+      "title_en": "Equivalents",
+      "event_zh": "1923 年，等价系列（1923—1934）。",
+      "event_en": "1923: Equivalents (1923—1934).",
+      "photographer": "阿尔弗雷德·施蒂格利茨",
+      "link": "/history/works/work-075.html"
+    },
+    {
+      "year": 1925,
+      "year_label": "1925",
+      "title_zh": "裸体",
+      "title_en": "Nude",
+      "event_zh": "1925 年，裸体（1925）。",
+      "event_en": "1925: Nude (1925).",
+      "photographer": "爱德华·韦斯顿",
+      "link": "/history/works/work-084.html"
+    },
+    {
+      "year": 1927,
+      "year_label": "1927",
+      "title_zh": "梨与碗",
+      "title_en": "Pears and Bowls",
+      "event_zh": "1927 年，梨与碗（1927）。",
+      "event_en": "1927: Pears and Bowls (1927).",
+      "photographer": "爱德华·韦斯顿",
+      "link": "/history/works/work-080.html"
+    },
+    {
+      "year": 1927,
+      "year_label": "1927",
+      "title_zh": "贝壳",
+      "title_en": "Shells",
+      "event_zh": "1927 年，贝壳（1927）。",
+      "event_en": "1927: Shells (1927).",
+      "photographer": "爱德华·韦斯顿",
+      "link": "/history/works/work-082.html"
+    },
+    {
+      "year": 1928,
+      "year_label": "1928",
+      "title_zh": "叉子",
+      "title_en": "Fork",
+      "event_zh": "1928 年，叉子（1928）。",
+      "event_en": "1928: Fork (1928).",
+      "photographer": "安德烈·柯特兹",
+      "link": "/history/works/work-090.html"
+    },
+    {
+      "year": 1930,
+      "year_label": "1930",
+      "title_zh": "帝国大厦施工",
+      "title_en": "Empire State Building Construction",
+      "event_zh": "1930 年，帝国大厦施工（1930）。",
+      "event_en": "1930: Empire State Building Construction (1930).",
+      "photographer": "刘易斯·海因",
+      "link": "/history/works/work-071.html"
+    },
+    {
+      "year": 1930,
+      "year_label": "1930",
+      "title_zh": "青椒",
+      "title_en": "Pepper",
+      "event_zh": "1930 年，青椒（1930）。",
+      "event_en": "1930: Pepper (1930).",
+      "photographer": "爱德华·韦斯顿",
+      "link": "/history/works/work-081.html"
+    },
+    {
+      "year": 1930,
+      "year_label": "1930 年代",
+      "title_zh": "荆棘",
+      "title_en": "Thorns",
+      "event_zh": "1930 年，荆棘（1930 年代）。",
+      "event_en": "1930: Thorns (1930 年代).",
+      "photographer": "安塞尔·亚当斯",
+      "link": "/history/works/work-088.html"
+    },
+    {
+      "year": 1930,
+      "year_label": "1930",
+      "title_zh": "阿尔比",
+      "title_en": "Albi",
+      "event_zh": "1930 年，阿尔比（1930）。",
+      "event_en": "1930: Albi (1930).",
+      "photographer": "安德烈·柯特兹",
+      "link": "/history/works/work-089.html"
+    },
+    {
+      "year": 1930,
+      "year_label": "1930 年代",
+      "title_zh": "无题（广告）",
+      "title_en": "Untitled (Advertising)",
+      "event_zh": "1930 年，无题（广告）（1930 年代）。",
+      "event_en": "1930: Untitled (Advertising) (1930 年代).",
+      "photographer": "保罗·奥特布里奇",
+      "link": "/history/works/work-097.html"
+    },
+    {
+      "year": 1930,
+      "year_label": "1930 年代",
+      "title_zh": "无题（静物）",
+      "title_en": "Untitled (Still Life)",
+      "event_zh": "1930 年，无题（静物）（1930 年代）。",
+      "event_en": "1930: Untitled (Still Life) (1930 年代).",
+      "photographer": "保罗·奥特布里奇",
+      "link": "/history/works/work-098.html"
+    },
+    {
+      "year": 1930,
+      "year_label": "1930 年代",
+      "title_zh": "无题（意第绪世界）",
+      "title_en": "Untitled (Yiddish World)",
+      "event_zh": "1930 年，无题（意第绪世界）（1930 年代）。",
+      "event_en": "1930: Untitled (Yiddish World) (1930 年代).",
+      "photographer": "罗曼·维什尼亚克",
+      "link": "/history/works/work-103.html"
+    },
+    {
+      "year": 1930,
+      "year_label": "1930 年代",
+      "title_zh": "无题（华沙）",
+      "title_en": "Untitled (Warsaw)",
+      "event_zh": "1930 年，无题（华沙）（1930 年代）。",
+      "event_en": "1930: Untitled (Warsaw) (1930 年代).",
+      "photographer": "罗曼·维什尼亚克",
+      "link": "/history/works/work-104.html"
+    },
+    {
+      "year": 1930,
+      "year_label": "1930 年代",
+      "title_zh": "冬日森林",
+      "title_en": "Winter Forest",
+      "event_zh": "1930 年，冬日森林（1930 年代）。",
+      "event_en": "1930: Winter Forest (1930 年代).",
+      "photographer": "安塞尔·亚当斯",
+      "link": "/history/works/work-107.html"
+    },
+    {
+      "year": 1930,
+      "year_label": "1930 年代",
+      "title_zh": "画报跨页排版：新闻与广告",
+      "title_en": "Picture Magazine Spread",
+      "event_zh": "1930 年，画报跨页排版：新闻与广告（1930 年代）。",
+      "event_en": "1930: Picture Magazine Spread (1930 年代).",
+      "photographer": "图片编辑实践",
+      "link": "/history/works/work-230.html"
+    },
+    {
+      "year": 1932,
+      "year_label": "1932",
+      "title_zh": "夜行",
+      "title_en": "Night Walk",
+      "event_zh": "1932 年，夜行（1932）。",
+      "event_en": "1932: Night Walk (1932).",
+      "photographer": "布拉塞",
+      "link": "/history/works/work-092.html"
+    },
+    {
+      "year": 1932,
+      "year_label": "1932",
+      "title_zh": "圣拉扎尔车站",
+      "title_en": "Behind the Gare Saint-Lazare",
+      "event_zh": "1932 年，圣拉扎尔车站（1932）。",
+      "event_en": "1932: Behind the Gare Saint-Lazare (1932).",
+      "photographer": "亨利·卡蒂埃-布列松",
+      "link": "/history/works/work-093.html"
+    },
+    {
+      "year": 1933,
+      "year_label": "1933",
+      "title_zh": "巴黎夜景",
+      "title_en": "Paris by Night",
+      "event_zh": "1933 年，巴黎夜景（1933）。",
+      "event_en": "1933: Paris by Night (1933).",
+      "photographer": "布拉塞",
+      "link": "/history/works/work-091.html"
+    },
+    {
+      "year": 1933,
+      "year_label": "1933",
+      "title_zh": "墨西哥妇女",
+      "title_en": "Mexican Woman",
+      "event_zh": "1933 年，墨西哥妇女（1933）。",
+      "event_en": "1933: Mexican Woman (1933).",
+      "photographer": "保罗·斯特兰德",
+      "link": "/history/works/work-108.html"
+    },
+    {
+      "year": 1936,
+      "year_label": "1936",
+      "title_zh": "沙丘",
+      "title_en": "Dunes",
+      "event_zh": "1936 年，沙丘（1936）。",
+      "event_en": "1936: Dunes (1936).",
+      "photographer": "爱德华·韦斯顿",
+      "link": "/history/works/work-083.html"
+    },
+    {
+      "year": 1936,
+      "year_label": "1936",
+      "title_zh": "西班牙内战士兵之死",
+      "title_en": "Death of a Loyalist Soldier",
+      "event_zh": "1936 年，西班牙内战士兵之死（1936）。",
+      "event_en": "1936: Death of a Loyalist Soldier (1936).",
+      "photographer": "罗伯特·卡帕",
+      "link": "/history/works/work-094.html"
+    },
+    {
+      "year": 1937,
+      "year_label": "1937",
+      "title_zh": "迷失的云",
+      "title_en": "The Lost Cloud",
+      "event_zh": "1937 年，迷失的云（1937）。",
+      "event_en": "1937: The Lost Cloud (1937).",
+      "photographer": "安德烈·柯特兹",
+      "link": "/history/works/work-109.html"
+    },
+    {
+      "year": 1940,
+      "year_label": "1940 年代",
+      "title_zh": "无题（建筑）",
+      "title_en": "Untitled (Architecture)",
+      "event_zh": "1940 年，无题（建筑）（1940 年代）。",
+      "event_en": "1940: Untitled (Architecture) (1940 年代).",
+      "photographer": "安德烈亚斯·费宁格",
+      "link": "/history/works/work-099.html"
+    },
+    {
+      "year": 1940,
+      "year_label": "1940 年代",
+      "title_zh": "无题（纽约）",
+      "title_en": "Untitled (New York)",
+      "event_zh": "1940 年，无题（纽约）（1940 年代）。",
+      "event_en": "1940: Untitled (New York) (1940 年代).",
+      "photographer": "安德烈亚斯·费宁格",
+      "link": "/history/works/work-100.html"
+    },
+    {
+      "year": 1940,
+      "year_label": "1940 年代",
+      "title_zh": "无题（街头）",
+      "title_en": "Untitled (Street)",
+      "event_zh": "1940 年，无题（街头）（1940 年代）。",
+      "event_en": "1940: Untitled (Street) (1940 年代).",
+      "photographer": "贝尔特·哈迪",
+      "link": "/history/works/work-101.html"
+    },
+    {
+      "year": 1940,
+      "year_label": "1940 年代",
+      "title_zh": "无题（伦敦）",
+      "title_en": "Untitled (London)",
+      "event_zh": "1940 年，无题（伦敦）（1940 年代）。",
+      "event_en": "1940: Untitled (London) (1940 年代).",
+      "photographer": "贝尔特·哈迪",
+      "link": "/history/works/work-102.html"
+    },
+    {
+      "year": 1940,
+      "year_label": "1940 年代",
+      "title_zh": "无题（儿童）",
+      "title_en": "Untitled (Children)",
+      "event_zh": "1940 年，无题（儿童）（1940 年代）。",
+      "event_en": "1940: Untitled (Children) (1940 年代).",
+      "photographer": "海伦·莱维特",
+      "link": "/history/works/work-133.html"
+    },
+    {
+      "year": 1940,
+      "year_label": "1940 年代",
+      "title_zh": "无题（纽约街头）",
+      "title_en": "Untitled (New York Street)",
+      "event_zh": "1940 年，无题（纽约街头）（1940 年代）。",
+      "event_en": "1940: Untitled (New York Street) (1940 年代).",
+      "photographer": "海伦·莱维特",
+      "link": "/history/works/work-134.html"
+    },
+    {
+      "year": 1940,
+      "year_label": "1940 年代",
+      "title_zh": "无题（纽约）",
+      "title_en": "Untitled (New York)",
+      "event_zh": "1940 年，无题（纽约）（1940 年代）。",
+      "event_en": "1940: Untitled (New York) (1940 年代).",
+      "photographer": "艾丝特·布巴利",
+      "link": "/history/works/work-135.html"
+    },
+    {
+      "year": 1940,
+      "year_label": "1940 年代",
+      "title_zh": "无题（公交）",
+      "title_en": "Untitled (Bus)",
+      "event_zh": "1940 年，无题（公交）（1940 年代）。",
+      "event_en": "1940: Untitled (Bus) (1940 年代).",
+      "photographer": "艾丝特·布巴利",
+      "link": "/history/works/work-136.html"
+    },
+    {
+      "year": 1940,
+      "year_label": "1940 年代",
+      "title_zh": "无题（北京）",
+      "title_en": "Untitled (Beijing)",
+      "event_zh": "1940 年，无题（北京）（1940 年代）。",
+      "event_en": "1940: Untitled (Beijing) (1940 年代).",
+      "photographer": "沙飞",
+      "link": "/history/works/work-144.html"
+    },
+    {
+      "year": 1940,
+      "year_label": "1940 年代",
+      "title_zh": "无题（延安）",
+      "title_en": "Untitled (Yan'an)",
+      "event_zh": "1940 年，无题（延安）（1940 年代）。",
+      "event_en": "1940: Untitled (Yan'an) (1940 年代).",
+      "photographer": "吴印咸",
+      "link": "/history/works/work-145.html"
+    },
+    {
+      "year": 1941,
+      "year_label": "1941",
+      "title_zh": "月升",
+      "title_en": "Moonrise",
+      "event_zh": "1941 年，月升（1941）。",
+      "event_en": "1941: Moonrise (1941).",
+      "photographer": "安塞尔·亚当斯",
+      "link": "/history/works/work-085.html"
+    },
+    {
+      "year": 1944,
+      "year_label": "1944",
+      "title_zh": "威廉森山",
+      "title_en": "Mount Williamson",
+      "event_zh": "1944 年，威廉森山（1944）。",
+      "event_en": "1944: Mount Williamson (1944).",
+      "photographer": "安塞尔·亚当斯",
+      "link": "/history/works/work-087.html"
+    },
+    {
+      "year": 1944,
+      "year_label": "1944",
+      "title_zh": "诺曼底登陆",
+      "title_en": "D-Day Landings",
+      "event_zh": "1944 年，诺曼底登陆（1944）。",
+      "event_en": "1944: D-Day Landings (1944).",
+      "photographer": "罗伯特·卡帕",
+      "link": "/history/works/work-095.html"
+    },
+    {
+      "year": 1944,
+      "year_label": "1944",
+      "title_zh": "马赛",
+      "title_en": "Marseille",
+      "event_zh": "1944 年，马赛（1944）。",
+      "event_en": "1944: Marseille (1944).",
+      "photographer": "罗伯特·卡帕",
+      "link": "/history/works/work-096.html"
+    },
+    {
+      "year": 1944,
+      "year_label": "1944",
+      "title_zh": "战争画报封面",
+      "title_en": "War Illustrated Magazine Cover",
+      "event_zh": "1944 年，战争画报封面（1944）。",
+      "event_en": "1944: War Illustrated Magazine Cover (1944).",
+      "photographer": "图片编辑实践",
+      "link": "/history/works/work-238.html"
+    },
+    {
+      "year": 1945,
+      "year_label": "1945",
+      "title_zh": "无题（长崎）",
+      "title_en": "Untitled (Nagasaki)",
+      "event_zh": "1945 年，无题（长崎）（1945）。",
+      "event_en": "1945: Untitled (Nagasaki) (1945).",
+      "photographer": "山端祥介",
+      "link": "/history/works/work-140.html"
+    },
+    {
+      "year": 1947,
+      "year_label": "1947",
+      "title_zh": "威廉·福克纳",
+      "title_en": "William Faulkner",
+      "event_zh": "1947 年，威廉·福克纳（1947）。",
+      "event_en": "1947: William Faulkner (1947).",
+      "photographer": "亨利·卡蒂埃-布列松",
+      "link": "/history/works/work-112.html"
+    },
+    {
+      "year": 1948,
+      "year_label": "1948",
+      "title_zh": "乡村医生",
+      "title_en": "Country Doctor",
+      "event_zh": "1948 年，乡村医生（1948）。",
+      "event_en": "1948: Country Doctor (1948).",
+      "photographer": "尤金·史密斯",
+      "link": "/history/works/work-111.html"
+    },
+    {
+      "year": 1949,
+      "year_label": "1949—1950",
+      "title_zh": "无题（裸体）",
+      "title_en": "Untitled (Nude)",
+      "event_zh": "1949 年，无题（裸体）（1949—1950）。",
+      "event_en": "1949: Untitled (Nude) (1949—1950).",
+      "photographer": "欧文·佩恩",
+      "link": "/history/works/work-132.html"
+    },
+    {
+      "year": 1950,
+      "year_label": "1950 年代",
+      "title_zh": "巴黎星期天",
+      "title_en": "Sunday in Paris",
+      "event_zh": "1950 年，巴黎星期天（1950 年代）。",
+      "event_en": "1950: Sunday in Paris (1950 年代).",
+      "photographer": "亨利·卡蒂埃-布列松",
+      "link": "/history/works/work-113.html"
+    },
+    {
+      "year": 1950,
+      "year_label": "1950 年代",
+      "title_zh": "佩特拉",
+      "title_en": "Petra",
+      "event_zh": "1950 年，佩特拉（1950 年代）。",
+      "event_en": "1950: Petra (1950 年代).",
+      "photographer": "哈里·卡拉汉？/未知",
+      "link": "/history/works/work-114.html"
+    },
+    {
+      "year": 1950,
+      "year_label": "1950 年代",
+      "title_zh": "纽约时装",
+      "title_en": "New York Fashion",
+      "event_zh": "1950 年，纽约时装（1950 年代）。",
+      "event_en": "1950: New York Fashion (1950 年代).",
+      "photographer": "理查德·阿维顿",
+      "link": "/history/works/work-128.html"
+    },
+    {
+      "year": 1950,
+      "year_label": "1950 年代",
+      "title_zh": "无题（时尚）",
+      "title_en": "Untitled (Fashion)",
+      "event_zh": "1950 年，无题（时尚）（1950 年代）。",
+      "event_en": "1950: Untitled (Fashion) (1950 年代).",
+      "photographer": "欧文·佩恩",
+      "link": "/history/works/work-130.html"
+    },
+    {
+      "year": 1950,
+      "year_label": "1950 年代",
+      "title_zh": "香烟与嘴唇",
+      "title_en": "Cigarette and Lips",
+      "event_zh": "1950 年，香烟与嘴唇（1950 年代）。",
+      "event_en": "1950: Cigarette and Lips (1950 年代).",
+      "photographer": "欧文·佩恩",
+      "link": "/history/works/work-131.html"
+    },
+    {
+      "year": 1950,
+      "year_label": "1950 年代",
+      "title_zh": "无题（东京）",
+      "title_en": "Untitled (Tokyo)",
+      "event_zh": "1950 年，无题（东京）（1950 年代）。",
+      "event_en": "1950: Untitled (Tokyo) (1950 年代).",
+      "photographer": "木村伊兵卫",
+      "link": "/history/works/work-137.html"
+    },
+    {
+      "year": 1950,
+      "year_label": "1950 年代",
+      "title_zh": "无题（秋田）",
+      "title_en": "Untitled (Akita)",
+      "event_zh": "1950 年，无题（秋田）（1950 年代）。",
+      "event_en": "1950: Untitled (Akita) (1950 年代).",
+      "photographer": "土门拳",
+      "link": "/history/works/work-138.html"
+    },
+    {
+      "year": 1950,
+      "year_label": "1950 年代",
+      "title_zh": "无题（日本）",
+      "title_en": "Untitled (Japan)",
+      "event_zh": "1950 年，无题（日本）（1950 年代）。",
+      "event_en": "1950: Untitled (Japan) (1950 年代).",
+      "photographer": "植田正治",
+      "link": "/history/works/work-141.html"
+    },
+    {
+      "year": 1950,
+      "year_label": "1950 年代",
+      "title_zh": "无题（香港）",
+      "title_en": "Untitled (Hong Kong)",
+      "event_zh": "1950 年，无题（香港）（1950 年代）。",
+      "event_en": "1950: Untitled (Hong Kong) (1950 年代).",
+      "photographer": "何藩",
+      "link": "/history/works/work-142.html"
+    },
+    {
+      "year": 1950,
+      "year_label": "1950 年代",
+      "title_zh": "非洲工作室背景布",
+      "title_en": "African Studio Backdrop",
+      "event_zh": "1950 年，非洲工作室背景布（1950 年代）。",
+      "event_en": "1950: African Studio Backdrop (1950 年代).",
+      "photographer": "塞杜·凯塔",
+      "link": "/history/works/work-237.html"
+    },
+    {
+      "year": 1951,
+      "year_label": "1951",
+      "title_zh": "西班牙村庄",
+      "title_en": "Spanish Village",
+      "event_zh": "1951 年，西班牙村庄（1951）。",
+      "event_en": "1951: Spanish Village (1951).",
+      "photographer": "尤金·史密斯",
+      "link": "/history/works/work-110.html"
+    },
+    {
+      "year": 1954,
+      "year_label": "1954—1955",
+      "title_zh": "纽约",
+      "title_en": "New York",
+      "event_zh": "1954 年，纽约（1954—1955）。",
+      "event_en": "1954: New York (1954—1955).",
+      "photographer": "威廉·克莱因",
+      "link": "/history/works/work-115.html"
+    },
+    {
+      "year": 1955,
+      "year_label": "1955",
+      "title_zh": "人民之家",
+      "title_en": "The Family of Man",
+      "event_zh": "1955 年，人民之家（1955）。",
+      "event_en": "1955: The Family of Man (1955).",
+      "photographer": "爱德华·斯泰肯",
+      "link": "/history/works/work-106.html"
+    },
+    {
+      "year": 1955,
+      "year_label": "1955",
+      "title_zh": "枪",
+      "title_en": "Gun",
+      "event_zh": "1955 年，枪（1955）。",
+      "event_en": "1955: Gun (1955).",
+      "photographer": "威廉·克莱因",
+      "link": "/history/works/work-116.html"
+    },
+    {
+      "year": 1955,
+      "year_label": "1955",
+      "title_zh": "美国人：新奥尔良",
+      "title_en": "The Americans: New Orleans",
+      "event_zh": "1955 年，美国人：新奥尔良（1955）。",
+      "event_en": "1955: The Americans: New Orleans (1955).",
+      "photographer": "罗伯特·弗兰克",
+      "link": "/history/works/work-118.html"
+    },
+    {
+      "year": 1955,
+      "year_label": "1955",
+      "title_zh": "美国人：蒙大拿",
+      "title_en": "The Americans: Montana",
+      "event_zh": "1955 年，美国人：蒙大拿（1955）。",
+      "event_en": "1955: The Americans: Montana (1955).",
+      "photographer": "罗伯特·弗兰克",
+      "link": "/history/works/work-120.html"
+    },
+    {
+      "year": 1955,
+      "year_label": "1955",
+      "title_zh": "多夫·阿维顿",
+      "title_en": "Dovima with Elephants",
+      "event_zh": "1955 年，多夫·阿维顿（1955）。",
+      "event_en": "1955: Dovima with Elephants (1955).",
+      "photographer": "理查德·阿维顿",
+      "link": "/history/works/work-129.html"
+    },
+    {
+      "year": 1956,
+      "year_label": "1956",
+      "title_zh": "美国人：旧金山",
+      "title_en": "The Americans: San Francisco",
+      "event_zh": "1956 年，美国人：旧金山（1956）。",
+      "event_en": "1956: The Americans: San Francisco (1956).",
+      "photographer": "罗伯特·弗兰克",
+      "link": "/history/works/work-119.html"
+    },
+    {
+      "year": 1958,
+      "year_label": "1958",
+      "title_zh": "罗马",
+      "title_en": "Rome",
+      "event_zh": "1958 年，罗马（1958）。",
+      "event_en": "1958: Rome (1958).",
+      "photographer": "威廉·克莱因",
+      "link": "/history/works/work-117.html"
+    },
+    {
+      "year": 1958,
+      "year_label": "1958",
+      "title_zh": "摄影书跨页：美国人",
+      "title_en": "Photobook Spread: The Americans",
+      "event_zh": "1958 年，摄影书跨页：美国人（1958）。",
+      "event_en": "1958: Photobook Spread: The Americans (1958).",
+      "photographer": "罗伯特·弗兰克",
+      "link": "/history/works/work-231.html"
+    },
+    {
+      "year": 1959,
+      "year_label": "1959",
+      "title_zh": "布鲁克林帮派",
+      "title_en": "Brooklyn Gang",
+      "event_zh": "1959 年，布鲁克林帮派（1959）。",
+      "event_en": "1959: Brooklyn Gang (1959).",
+      "photographer": "布鲁斯·戴维森",
+      "link": "/history/works/work-124.html"
+    },
+    {
+      "year": 1960,
+      "year_label": "1960",
+      "title_zh": "沙丘与月光",
+      "title_en": "Moon and Half Dome",
+      "event_zh": "1960 年，沙丘与月光（1960）。",
+      "event_en": "1960: Moon and Half Dome (1960).",
+      "photographer": "安塞尔·亚当斯",
+      "link": "/history/works/work-086.html"
+    },
+    {
+      "year": 1960,
+      "year_label": "1960 年代",
+      "title_zh": "纽约街道",
+      "title_en": "New York Street",
+      "event_zh": "1960 年，纽约街道（1960 年代）。",
+      "event_en": "1960: New York Street (1960 年代).",
+      "photographer": "盖里·温诺格兰德",
+      "link": "/history/works/work-121.html"
+    },
+    {
+      "year": 1960,
+      "year_label": "1960 年代",
+      "title_zh": "纽约街景",
+      "title_en": "New York Street",
+      "event_zh": "1960 年，纽约街景（1960 年代）。",
+      "event_en": "1960: New York Street (1960 年代).",
+      "photographer": "李·弗里德兰德",
+      "link": "/history/works/work-123.html"
+    },
+    {
+      "year": 1960,
+      "year_label": "1960 年代",
+      "title_zh": "纽约证交所",
+      "title_en": "New York Stock Exchange",
+      "event_zh": "1960 年，纽约证交所（1960 年代）。",
+      "event_en": "1960: New York Stock Exchange (1960 年代).",
+      "photographer": "加里·维诺格兰德？/未知",
+      "link": "/history/works/work-127.html"
+    },
+    {
+      "year": 1960,
+      "year_label": "1960 年代",
+      "title_zh": "无题（广岛）",
+      "title_en": "Untitled (Hiroshima)",
+      "event_zh": "1960 年，无题（广岛）（1960 年代）。",
+      "event_en": "1960: Untitled (Hiroshima) (1960 年代).",
+      "photographer": "东松照明",
+      "link": "/history/works/work-139.html"
+    },
+    {
+      "year": 1960,
+      "year_label": "1960 年代",
+      "title_zh": "无题（台湾）",
+      "title_en": "Untitled (Taiwan)",
+      "event_zh": "1960 年，无题（台湾）（1960 年代）。",
+      "event_en": "1960: Untitled (Taiwan) (1960 年代).",
+      "photographer": "张照堂",
+      "link": "/history/works/work-143.html"
+    },
+    {
+      "year": 1964,
+      "year_label": "1964",
+      "title_zh": "世界博览会",
+      "title_en": "World's Fair",
+      "event_zh": "1964 年，世界博览会（1964）。",
+      "event_en": "1964: World's Fair (1964).",
+      "photographer": "盖里·温诺格兰德",
+      "link": "/history/works/work-122.html"
+    },
+    {
+      "year": 1965,
+      "year_label": "1965",
+      "title_zh": "洛杉矶高层公寓",
+      "title_en": "Los Angeles Apartments",
+      "event_zh": "1965 年，洛杉矶高层公寓（1965）。",
+      "event_en": "1965: Los Angeles Apartments (1965).",
+      "photographer": "刘易斯·巴尔茨",
+      "link": "/history/works/work-161.html"
+    },
+    {
+      "year": 1967,
+      "year_label": "1967",
+      "title_zh": "同卵双胞胎",
+      "title_en": "Identical Twins",
+      "event_zh": "1967 年，同卵双胞胎（1967）。",
+      "event_en": "1967: Identical Twins (1967).",
+      "photographer": "黛安·阿勃丝",
+      "link": "/history/works/work-125.html"
+    },
+    {
+      "year": 1968,
+      "year_label": "1968",
+      "title_zh": "波多黎各新娘",
+      "title_en": "Puerto Rican Bride",
+      "event_zh": "1968 年，波多黎各新娘（1968）。",
+      "event_en": "1968: Puerto Rican Bride (1968).",
+      "photographer": "黛安·阿勃丝",
+      "link": "/history/works/work-126.html"
+    },
+    {
+      "year": 1970,
+      "year_label": "1970",
+      "title_zh": "自画像",
+      "title_en": "Self-Portrait",
+      "event_zh": "1970 年，自画像（1970）。",
+      "event_en": "1970: Self-Portrait (1970).",
+      "photographer": "李·弗里德兰德",
+      "link": "/history/works/work-148.html"
+    },
+    {
+      "year": 1970,
+      "year_label": "1970 年代",
+      "title_zh": "美国纪念碑",
+      "title_en": "American Monuments",
+      "event_zh": "1970 年，美国纪念碑（1970 年代）。",
+      "event_en": "1970: American Monuments (1970 年代).",
+      "photographer": "李·弗里德兰德",
+      "link": "/history/works/work-149.html"
+    },
+    {
+      "year": 1970,
+      "year_label": "1970",
+      "title_zh": "新墨西哥州",
+      "title_en": "New Mexico",
+      "event_zh": "1970 年，新墨西哥州（1970）。",
+      "event_en": "1970: New Mexico (1970).",
+      "photographer": "李·弗里德兰德",
+      "link": "/history/works/work-150.html"
+    },
+    {
+      "year": 1970,
+      "year_label": "1970",
+      "title_zh": "东 100 街",
+      "title_en": "East 100th Street",
+      "event_zh": "1970 年，东 100 街（1970）。",
+      "event_en": "1970: East 100th Street (1970).",
+      "photographer": "布鲁斯·戴维森",
+      "link": "/history/works/work-152.html"
+    },
+    {
+      "year": 1970,
+      "year_label": "1970—1971",
+      "title_zh": "无题",
+      "title_en": "Untitled",
+      "event_zh": "1970 年，无题（1970—1971）。",
+      "event_en": "1970: Untitled (1970—1971).",
+      "photographer": "黛安·阿勃丝",
+      "link": "/history/works/work-158.html"
+    },
+    {
+      "year": 1970,
+      "year_label": "1970",
+      "title_zh": "犹太巨人",
+      "title_en": "Jewish Giant",
+      "event_zh": "1970 年，犹太巨人（1970）。",
+      "event_en": "1970: Jewish Giant (1970).",
+      "photographer": "黛安·阿勃丝",
+      "link": "/history/works/work-159.html"
+    },
+    {
+      "year": 1970,
+      "year_label": "1970 年代",
+      "title_zh": "密西西比河",
+      "title_en": "Mississippi River",
+      "event_zh": "1970 年，密西西比河（1970 年代）。",
+      "event_en": "1970: Mississippi River (1970 年代).",
+      "photographer": "威廉·埃格尔斯顿",
+      "link": "/history/works/work-168.html"
+    },
+    {
+      "year": 1970,
+      "year_label": "1970 年代",
+      "title_zh": "水塔",
+      "title_en": "Water Towers",
+      "event_zh": "1970 年，水塔（1970 年代）。",
+      "event_en": "1970: Water Towers (1970 年代).",
+      "photographer": "贝歇夫妇",
+      "link": "/history/works/work-171.html"
+    },
+    {
+      "year": 1970,
+      "year_label": "1970 年代",
+      "title_zh": "高炉",
+      "title_en": "Blast Furnaces",
+      "event_zh": "1970 年，高炉（1970 年代）。",
+      "event_en": "1970: Blast Furnaces (1970 年代).",
+      "photographer": "贝歇夫妇",
+      "link": "/history/works/work-172.html"
+    },
+    {
+      "year": 1970,
+      "year_label": "1970 年代",
+      "title_zh": "工业立面",
+      "title_en": "Industrial Façades",
+      "event_zh": "1970 年，工业立面（1970 年代）。",
+      "event_en": "1970: Industrial Façades (1970 年代).",
+      "photographer": "贝歇夫妇",
+      "link": "/history/works/work-173.html"
+    },
+    {
+      "year": 1971,
+      "year_label": "1971—1975",
+      "title_zh": "水俣",
+      "title_en": "Minamata",
+      "event_zh": "1971 年，水俣（1971—1975）。",
+      "event_en": "1971: Minamata (1971—1975).",
+      "photographer": "尤金·史密斯",
+      "link": "/history/works/work-146.html"
+    },
+    {
+      "year": 1971,
+      "year_label": "1971",
+      "title_zh": "无题（辛辛那提）",
+      "title_en": "Untitled (Cincinnati)",
+      "event_zh": "1971 年，无题（辛辛那提）（1971）。",
+      "event_en": "1971: Untitled (Cincinnati) (1971).",
+      "photographer": "威廉·埃格尔斯顿",
+      "link": "/history/works/work-166.html"
+    },
+    {
+      "year": 1972,
+      "year_label": "1972",
+      "title_zh": "堪萨斯城",
+      "title_en": "Kansas City",
+      "event_zh": "1972 年，堪萨斯城（1972）。",
+      "event_en": "1972: Kansas City (1972).",
+      "photographer": "斯蒂芬·肖尔",
+      "link": "/history/works/work-164.html"
+    },
+    {
+      "year": 1973,
+      "year_label": "1973",
+      "title_zh": "美国汽车旅馆",
+      "title_en": "American Motel",
+      "event_zh": "1973 年，美国汽车旅馆（1973）。",
+      "event_en": "1973: American Motel (1973).",
+      "photographer": "斯蒂芬·肖尔",
+      "link": "/history/works/work-163.html"
+    },
+    {
+      "year": 1973,
+      "year_label": "1973",
+      "title_zh": "红色天花板",
+      "title_en": "Red Ceiling",
+      "event_zh": "1973 年，红色天花板（1973）。",
+      "event_en": "1973: Red Ceiling (1973).",
+      "photographer": "威廉·埃格尔斯顿",
+      "link": "/history/works/work-167.html"
+    },
+    {
+      "year": 1974,
+      "year_label": "1974",
+      "title_zh": "纽约街道",
+      "title_en": "New York Street",
+      "event_zh": "1974 年，纽约街道（1974）。",
+      "event_en": "1974: New York Street (1974).",
+      "photographer": "乔尔·迈耶罗维茨",
+      "link": "/history/works/work-170.html"
+    },
+    {
+      "year": 1975,
+      "year_label": "1975",
+      "title_zh": "女人是美丽的",
+      "title_en": "Women are Beautiful",
+      "event_zh": "1975 年，女人是美丽的（1975）。",
+      "event_en": "1975: Women are Beautiful (1975).",
+      "photographer": "盖里·温诺格兰德",
+      "link": "/history/works/work-147.html"
+    },
+    {
+      "year": 1975,
+      "year_label": "1975",
+      "title_zh": "新地形学：无题组",
+      "title_en": "New Topographics",
+      "event_zh": "1975 年，新地形学：无题组（1975）。",
+      "event_en": "1975: New Topographics (1975).",
+      "photographer": "刘易斯·巴尔茨等",
+      "link": "/history/works/work-160.html"
+    },
+    {
+      "year": 1975,
+      "year_label": "1975",
+      "title_zh": "太浩湖",
+      "title_en": "Lake Tahoe",
+      "event_zh": "1975 年，太浩湖（1975）。",
+      "event_en": "1975: Lake Tahoe (1975).",
+      "photographer": "刘易斯·巴尔茨",
+      "link": "/history/works/work-162.html"
+    },
+    {
+      "year": 1975,
+      "year_label": "1975",
+      "title_zh": "贝弗利大道",
+      "title_en": "Beverly Boulevard",
+      "event_zh": "1975 年，贝弗利大道（1975）。",
+      "event_en": "1975: Beverly Boulevard (1975).",
+      "photographer": "斯蒂芬·肖尔",
+      "link": "/history/works/work-165.html"
+    },
+    {
+      "year": 1975,
+      "year_label": "1975",
+      "title_zh": "摄影展墙与观看者",
+      "title_en": "Gallery Wall with Photographs",
+      "event_zh": "1975 年，摄影展墙与观看者（1975）。",
+      "event_en": "1975: Gallery Wall with Photographs (1975).",
+      "photographer": "策展实践",
+      "link": "/history/works/work-233.html"
+    },
+    {
+      "year": 1978,
+      "year_label": "1978",
+      "title_zh": "无题电影剧照：第 21 号",
+      "title_en": "Untitled Film Still #21",
+      "event_zh": "1978 年，无题电影剧照：第 21 号（1978）。",
+      "event_en": "1978: Untitled Film Still #21 (1978).",
+      "photographer": "辛迪·舍曼",
+      "link": "/history/works/work-153.html"
+    },
+    {
+      "year": 1978,
+      "year_label": "1978",
+      "title_zh": "开普莱特",
+      "title_en": "Cape Light",
+      "event_zh": "1978 年，开普莱特（1978）。",
+      "event_en": "1978: Cape Light (1978).",
+      "photographer": "乔尔·迈耶罗维茨",
+      "link": "/history/works/work-169.html"
+    },
+    {
+      "year": 1979,
+      "year_label": "1979",
+      "title_zh": "无题电影剧照：第 48 号",
+      "title_en": "Untitled Film Still #48",
+      "event_zh": "1979 年，无题电影剧照：第 48 号（1979）。",
+      "event_en": "1979: Untitled Film Still #48 (1979).",
+      "photographer": "辛迪·舍曼",
+      "link": "/history/works/work-154.html"
+    },
+    {
+      "year": 1980,
+      "year_label": "1980",
+      "title_zh": "地铁",
+      "title_en": "Subway",
+      "event_zh": "1980 年，地铁（1980）。",
+      "event_en": "1980: Subway (1980).",
+      "photographer": "布鲁斯·戴维森",
+      "link": "/history/works/work-151.html"
+    },
+    {
+      "year": 1980,
+      "year_label": "1980 年代",
+      "title_zh": "双重自我",
+      "title_en": "Untitled (Double Self)",
+      "event_zh": "1980 年，双重自我（1980 年代）。",
+      "event_en": "1980: Untitled (Double Self) (1980 年代).",
+      "photographer": "南·戈尔丁",
+      "link": "/history/works/work-156.html"
+    },
+    {
+      "year": 1980,
+      "year_label": "1980 年代",
+      "title_zh": "斯特拉斯堡",
+      "title_en": "Strasbourg",
+      "event_zh": "1980 年，斯特拉斯堡（1980 年代）。",
+      "event_en": "1980: Strasbourg (1980 年代).",
+      "photographer": "托马斯·斯特鲁斯",
+      "link": "/history/works/work-175.html"
+    },
+    {
+      "year": 1980,
+      "year_label": "1980 年代",
+      "title_zh": "无题（暗房）",
+      "title_en": "Untitled (Darkroom)",
+      "event_zh": "1980 年，无题（暗房）（1980 年代）。",
+      "event_en": "1980: Untitled (Darkroom) (1980 年代).",
+      "photographer": "杰夫·沃尔",
+      "link": "/history/works/work-181.html"
+    },
+    {
+      "year": 1980,
+      "year_label": "1980 年代",
+      "title_zh": "无题（绿色连衣裙）",
+      "title_en": "Untitled (Green Dress)",
+      "event_zh": "1980 年，无题（绿色连衣裙）（1980 年代）。",
+      "event_en": "1980: Untitled (Green Dress) (1980 年代).",
+      "photographer": "芭芭拉·克鲁格",
+      "link": "/history/works/work-183.html"
+    },
+    {
+      "year": 1980,
+      "year_label": "1980 年代",
+      "title_zh": "无题（你会爱我吗）",
+      "title_en": "Untitled (Will You Love Me)",
+      "event_zh": "1980 年，无题（你会爱我吗）（1980 年代）。",
+      "event_en": "1980: Untitled (Will You Love Me) (1980 年代).",
+      "photographer": "芭芭拉·克鲁格",
+      "link": "/history/works/work-185.html"
+    },
+    {
+      "year": 1980,
+      "year_label": "1980 年代",
+      "title_zh": "无题（家庭）",
+      "title_en": "Untitled (Family)",
+      "event_zh": "1980 年，无题（家庭）（1980 年代）。",
+      "event_en": "1980: Untitled (Family) (1980 年代).",
+      "photographer": "莎莉·曼",
+      "link": "/history/works/work-201.html"
+    },
+    {
+      "year": 1980,
+      "year_label": "1980",
+      "title_zh": "《明室》书页与批注",
+      "title_en": "Page from Camera Lucida with Notes",
+      "event_zh": "1980 年，《明室》书页与批注（1980）。",
+      "event_en": "1980: Page from Camera Lucida with Notes (1980).",
+      "photographer": "罗兰·巴特",
+      "link": "/history/works/work-234.html"
+    },
+    {
+      "year": 1981,
+      "year_label": "1981",
+      "title_zh": "你的凝视打在我的侧脸",
+      "title_en": "Your Gaze Hits the Side of My Face",
+      "event_zh": "1981 年，你的凝视打在我的侧脸（1981）。",
+      "event_en": "1981: Your Gaze Hits the Side of My Face (1981).",
+      "photographer": "芭芭拉·克鲁格",
+      "link": "/history/works/work-184.html"
+    },
+    {
+      "year": 1984,
+      "year_label": "1984",
+      "title_zh": "像牛奶一样死去",
+      "title_en": "Milk",
+      "event_zh": "1984 年，像牛奶一样死去（1984）。",
+      "event_en": "1984: Milk (1984).",
+      "photographer": "杰夫·沃尔",
+      "link": "/history/works/work-182.html"
+    },
+    {
+      "year": 1986,
+      "year_label": "1986",
+      "title_zh": "性依赖的叙事曲",
+      "title_en": "The Ballad of Sexual Dependency",
+      "event_zh": "1986 年，性依赖的叙事曲（1986）。",
+      "event_en": "1986: The Ballad of Sexual Dependency (1986).",
+      "photographer": "南·戈尔丁",
+      "link": "/history/works/work-157.html"
+    },
+    {
+      "year": 1989,
+      "year_label": "1989—1990",
+      "title_zh": "历史肖像系列",
+      "title_en": "History Portraits",
+      "event_zh": "1989 年，历史肖像系列（1989—1990）。",
+      "event_en": "1989: History Portraits (1989—1990).",
+      "photographer": "辛迪·舍曼",
+      "link": "/history/works/work-155.html"
+    },
+    {
+      "year": 1990,
+      "year_label": "1990",
+      "title_zh": "巴黎蒙帕纳斯",
+      "title_en": "Montparnasse",
+      "event_zh": "1990 年，巴黎蒙帕纳斯（1990）。",
+      "event_en": "1990: Montparnasse (1990).",
+      "photographer": "托马斯·斯特鲁斯",
+      "link": "/history/works/work-174.html"
+    },
+    {
+      "year": 1990,
+      "year_label": "1990 年代",
+      "title_zh": "肖像（报纸）",
+      "title_en": "Portrait (Newspaper)",
+      "event_zh": "1990 年，肖像（报纸）（1990 年代）。",
+      "event_en": "1990: Portrait (Newspaper) (1990 年代).",
+      "photographer": "托马斯·鲁夫",
+      "link": "/history/works/work-180.html"
+    },
+    {
+      "year": 1990,
+      "year_label": "1990 年代",
+      "title_zh": "亲密伴侣",
+      "title_en": "Intimate Companion",
+      "event_zh": "1990 年，亲密伴侣（1990 年代）。",
+      "event_en": "1990: Intimate Companion (1990 年代).",
+      "photographer": "南·戈尔丁",
+      "link": "/history/works/work-186.html"
+    },
+    {
+      "year": 1990,
+      "year_label": "1990 年代",
+      "title_zh": "圣彼得堡",
+      "title_en": "St Petersburg",
+      "event_zh": "1990 年，圣彼得堡（1990 年代）。",
+      "event_en": "1990: St Petersburg (1990 年代).",
+      "photographer": "托马斯·斯特鲁斯",
+      "link": "/history/works/work-187.html"
+    },
+    {
+      "year": 1990,
+      "year_label": "1990 年代",
+      "title_zh": "巴特澡堂",
+      "title_en": "Baths",
+      "event_zh": "1990 年，巴特澡堂（1990 年代）。",
+      "event_en": "1990: Baths (1990 年代).",
+      "photographer": "坎迪达·霍弗",
+      "link": "/history/works/work-188.html"
+    },
+    {
+      "year": 1990,
+      "year_label": "1990 年代",
+      "title_zh": "无题（灰烬）",
+      "title_en": "Untitled (Ashes)",
+      "event_zh": "1990 年，无题（灰烬）（1990 年代）。",
+      "event_en": "1990: Untitled (Ashes) (1990 年代).",
+      "photographer": "菲利普-洛卡·迪科西亚",
+      "link": "/history/works/work-193.html"
+    },
+    {
+      "year": 1990,
+      "year_label": "1990 年代",
+      "title_zh": "街头行人",
+      "title_en": "Streetwalkers",
+      "event_zh": "1990 年，街头行人（1990 年代）。",
+      "event_en": "1990: Streetwalkers (1990 年代).",
+      "photographer": "菲利普-洛卡·迪科西亚",
+      "link": "/history/works/work-194.html"
+    }
+  ]
+}

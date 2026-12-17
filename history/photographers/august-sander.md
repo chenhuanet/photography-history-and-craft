@@ -132,37 +132,29 @@ updated: '2026-12-01'
 
 ### 延伸讲解
 
-从生平与时代看，奥古斯特·桑德的活动嵌入在摄影技术、城市文化与出版网络的变化之中。相机与材料的可获得性、赞助人与编辑的要求、国籍和性别带来的机会差异，都会影响其题材、方法与作品保存状况。把人物放回这些关系中，比只列举风格标签更能理解其选择。
+从技术条件看，奥古斯特·桑德的拍摄受相机画幅、镜头、胶片或传感器、曝光时间与印刷复制方式制约。理解这些物质条件，能解释为什么某些题材、构图和颗粒质感在其作品中反复出现，也能避免把技术限制误读为个人风格。
 
-### 延伸讲解
+从城市与出版网络看，奥古斯特·桑德的作品进入报刊、画册、展览与广告等不同渠道，编辑、赞助人和代理商塑造了选题与呈现方式。研究其发表史，需要比较原始底片、接触印样、杂志版面与后期画册之间的差异，而不是只看单张名作。
 
-在方法上，阅读奥古斯特·桑德可从三层入手：技术条件如何限定画幅、景深、曝光与颗粒；形式选择如何组织构图、光线和瞬间；发表、展览与说明文字如何补充或改变图像意义。把单张作品放回系列、画册或展览，常能发现不同的线索。
+从形式分析看，阅读奥古斯特·桑德应具体描述画幅、视角、景深、光线方向、明暗层次与瞬间选择，再讨论这些形式如何组织意义。把构图和影调说清，比泛泛使用“经典”“震撼”等评价更能建立可检验的视觉判断。
 
-### 延伸讲解
+从系列与画册看，奥古斯特·桑德的单张作品常需放回长期项目理解：重复地点、人物、季节或社会议题如何在序列中累积意义。画册的编排顺序、开本、裁切与文字说明本身也是一种叙事，会改变读者对作品的感受。
 
-在摄影史中，奥古斯特·桑德与同时代及后世实践者构成影响与对话的网络；展览、画册、报刊与教学把某些作品经典化，也可能让另一些实践长期边缘化。评价其位置，应区分当时评论、后世建构与作品本身。
+从展览与经典化看，奥古斯特·桑德的声誉由博物馆收藏、回顾展、评论文章与摄影史写作共同建构；不同年代的评价可能强调纪实价值、形式创新或社会批判。阅读时应区分当时评论、后世总结与作品证据，注意二手叙述中的选择和遗漏。
 
-### 延伸讲解
+从影响与教学看，奥古斯特·桑德的图像语言被后来的摄影家、编辑和广告创作者引用、戏仿或反驳，进入教材后又被提炼成若干“风格标签”。研究影响应给出具体作品之间的比较，说明借鉴了什么、改变了什么，而不是只列名字。
 
-围绕奥古斯特·桑德的肖像、纪实或艺术实践，常涉及隐私、殖民再现、摆拍、作者归属与商业化等争议。较稳妥的读法是并列呈现可核查事实、不同立场与证据缺口，注明生卒年、作品归属与版本的差异。
+从档案与保存看，奥古斯特·桑德的作品涉及底片、印样、接触印相、出版物与原版照片等不同载体，保存状况、冲印时间与后期授权都会影响观看。引用图像时应核对收藏机构、版本、尺寸与制作年代，必要时注明不确定性。
 
-### 延伸讲解
+从比较研究看，把奥古斯特·桑德与同时代不同国籍、性别或媒介的实践者并置，可以更清楚看出其选择。比较维度包括题材、工作方式、发表渠道、形式语言与伦理立场，结论应建立在并排阅读具体作品与文献之上。
 
-从生平与时代看，奥古斯特·桑德的活动嵌入在摄影技术、城市文化与出版网络的变化之中。相机与材料的可获得性、赞助人与编辑的要求、国籍和性别带来的机会差异，都会影响其题材、方法与作品保存状况。把人物放回这些关系中，比只列举风格标签更能理解其选择。（august-sander）
-
-### 延伸讲解
-
-在方法上，阅读奥古斯特·桑德可从三层入手：技术条件如何限定画幅、景深、曝光与颗粒；形式选择如何组织构图、光线和瞬间；发表、展览与说明文字如何补充或改变图像意义。把单张作品放回系列、画册或展览，常能发现不同的线索。（august-sander）
-
-### 延伸讲解
-
-在摄影史中，奥古斯特·桑德与同时代及后世实践者构成影响与对话的网络；展览、画册、报刊与教学把某些作品经典化，也可能让另一些实践长期边缘化。评价其位置，应区分当时评论、后世建构与作品本身。（august-sander）
-
-### 延伸讲解
-
-围绕奥古斯特·桑德的肖像、纪实或艺术实践，常涉及隐私、殖民再现、摆拍、作者归属与商业化等争议。较稳妥的读法是并列呈现可核查事实、不同立场与证据缺口，注明生卒年、作品归属与版本的差异。（august-sander）
+从争议与伦理看，奥古斯特·桑德涉及的肖像权、隐私、摆拍、殖民再现、战争暴力或商业化问题，需要并列呈现可核查事实、当事人立场与证据缺口。承认史料限制和解释分歧，比把复杂经历压缩成单一英雄或反面叙事更可靠。
 
 ## English
+
+
+
+
 Sander kept a portrait studio in Cologne and in the 1920s began People of the 20th Century: farmers, workers, clerks, artists and the unemployed placed side by side by type. The Nazis blocked the project and some negatives were lost in the war.
 
 The last 1 plates are period reference images, not works by the subject.
@@ -206,22 +198,5 @@ Sander kept a portrait studio in Cologne and began the People of the 20th Centur
 - People of the 20th Century publication archives and holdings
 - Sander biography and research literature
 - General histories of German photography
-
-### Extended note
-
-Biography and period: the work of august-sander belongs to changing technology, urban culture and publishing; access, patronage, nationality and gender shaped its subjects and survival.
-
-### Extended note
-
-Method: read august-sander through technical limits, formal choices and the institutions of publication and display.
-
-### Extended note
-
-Historiography: exhibitions, books and teaching canonised or marginalised the work of august-sander; distinguish reception, later construction and images.
-
-### Extended note
-
-Debate: portraiture, colonial representation, staging, attribution and commerce around august-sander call for evidence, competing positions and explicit uncertainty.
-
 
 <!-- auto-expanded-20261217 -->

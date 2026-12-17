@@ -25,39 +25,18 @@ title_en: Microphotography
 
 ### 延伸讲解
 
-「显微摄影」是摄影全科课程的速查词条（microphotography）。它的作用不是背定义，而是在拍摄前后提供一套可复核的判断：这个概念解决什么问题，对应哪些相机设置或观察方式，在什么场景下容易失效。
+「显微摄影」（microphotography）是摄影全科课程的速查词条。它的核心不是背一句定义：在拍摄前用它明确要解决的问题、需要观察的线索和可调整的设置；在拍摄后用同一个概念解释结果，判断哪些地方达到了预期，哪些地方仍需重拍。
 
-### 延伸讲解
+使用「显微摄影」时先明确主体、光线与背景，再决定是否采用相关设置；一次只改一个变量，记录光圈、快门、ISO、焦距与机位，回放放大检查对焦、曝光和边缘。把结果与下一次拍摄对比，才能把词条变成手感。
 
-使用「显微摄影」时，先明确主体、光线与背景，再决定是否采用相关设置；一次只改一个变量，记录光圈、快门、ISO、焦距与机位，回放放大检查对焦、曝光和边缘。把结果与下一次拍摄对比，才能把词条变成手感。
+围绕「显微摄影」的常见误区包括只看屏幕亮度、忽略高光警告、把景深或运动模糊误当失焦，以及不记录参数导致无法复盘。判断时应结合直方图、百分之百放大与拍摄现场条件，必要时补拍对照图而不是争论名词。
 
-### 延伸讲解
-
-围绕「显微摄影」的常见误区包括只看屏幕亮度、忽略高光警告、把景深或运动模糊误当失焦，以及不记录参数导致无法复盘。判断时应结合直方图、100% 放大与拍摄现场条件。
-
-### 延伸讲解
-
-「显微摄影」与其他摄影概念相互关联：构图决定视觉重心，曝光与光线决定影调，镜头与画幅影响透视和景深，后期则有限度地修正前期选择。建议与相关课程讲次、术语和练习交叉阅读。
+「显微摄影」与其他摄影概念相互关联：构图决定视觉重心，曝光与光线决定影调，镜头与画幅影响透视和景深，后期则有限度地修正前期选择。建议与相关课程讲次、术语和练习交叉阅读，形成完整的知识网络。
 
 ## English
 
+
+
 Microscopy photographs tiny objects through a microscope or microscopic optics, spanning science, medicine, materials and art. Magnification runs from a few times to over a thousand, far beyond macro work. Illumination decides success: transmitted, darkfield, polarized and fluorescence each suit different samples. Preparation matters more than the camera, and depth of field is extremely shallow, so stacking is standard. Scales and magnification must appear in captions. Clean slides and avoid bubbles under the coverslip; living samples need temperature and oxygen control. Match the microscope's image circle to the sensor, since small sensors crop; use electronic shutters to reduce vibration and align stacked frames. Research images must not be over-processed, and original files should always be preserved for later verification.
-
-### Extended note
-
-microphotography is a quick-reference entry for the photography course: what problem the concept solves, which settings or viewing habits it involves, and when it fails.
-
-### Extended note
-
-Using microphotography: define subject, light and background, change one variable at a time, record settings and inspect focus, exposure and edges at 100%.
-
-### Extended note
-
-Common mistakes around microphotography include judging exposure by screen brightness, ignoring highlights, confusing depth of field with misfocus, and not recording settings.
-
-### Extended note
-
-Connect microphotography with composition, exposure, light, lens and post-processing lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

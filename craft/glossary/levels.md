@@ -23,43 +23,18 @@ title_en: Levels
 
 ### 延伸讲解
 
-「色阶」是摄影全科课程的速查词条（levels）。它的作用不是背定义，而是在拍摄前后提供一套可复核的判断：这个概念解决什么问题，对应哪些相机设置或观察方式，在什么场景下容易失效。
+「色阶」（levels）是摄影全科课程的速查词条。它的核心不是背一句定义：在拍摄前用它明确要解决的问题、需要观察的线索和可调整的设置；在拍摄后用同一个概念解释结果，判断哪些地方达到了预期，哪些地方仍需重拍。
 
-### 延伸讲解
+使用「色阶」时先明确主体、光线与背景，再决定是否采用相关设置；一次只改一个变量，记录光圈、快门、ISO、焦距与机位，回放放大检查对焦、曝光和边缘。把结果与下一次拍摄对比，才能把词条变成手感。
 
-使用「色阶」时，先明确主体、光线与背景，再决定是否采用相关设置；一次只改一个变量，记录光圈、快门、ISO、焦距与机位，回放放大检查对焦、曝光和边缘。把结果与下一次拍摄对比，才能把词条变成手感。
+围绕「色阶」的常见误区包括只看屏幕亮度、忽略高光警告、把景深或运动模糊误当失焦，以及不记录参数导致无法复盘。判断时应结合直方图、百分之百放大与拍摄现场条件，必要时补拍对照图而不是争论名词。
 
-### 延伸讲解
-
-围绕「色阶」的常见误区包括只看屏幕亮度、忽略高光警告、把景深或运动模糊误当失焦，以及不记录参数导致无法复盘。判断时应结合直方图、100% 放大与拍摄现场条件。
-
-### 延伸讲解
-
-「色阶」与其他摄影概念相互关联：构图决定视觉重心，曝光与光线决定影调，镜头与画幅影响透视和景深，后期则有限度地修正前期选择。建议与相关课程讲次、术语和练习交叉阅读。
-
-### 延伸讲解
-
-「色阶」是摄影全科课程的速查词条（levels）。它的作用不是背定义，而是在拍摄前后提供一套可复核的判断：这个概念解决什么问题，对应哪些相机设置或观察方式，在什么场景下容易失效。（levels）
+「色阶」与其他摄影概念相互关联：构图决定视觉重心，曝光与光线决定影调，镜头与画幅影响透视和景深，后期则有限度地修正前期选择。建议与相关课程讲次、术语和练习交叉阅读，形成完整的知识网络。
 
 ## English
 
+
+
 The levels tool remaps brightness with three sliders: black point, grey point and white point. Push the black slider to the start of the histogram and the white slider to its end, then use the midpoint for gamma. It is simpler than curves but easy to overdo, producing tonal breaks, so duplicate the layer first and use the eyedropper to set points. Check highlight and shadow detail rather than trusting the screen alone. Scans benefit from a levels pass to remove grey fog before colour correction, but do not substitute levels for curves when local adjustments are needed. Sixteen-bit files tolerate stronger moves; JPEG re-edits band. Decide first whether a frame suffers from exposure or contrast, because pulling up underexposure only amplifies noise, and fix lighting before grading.
-
-### Extended note
-
-levels is a quick-reference entry for the photography course: what problem the concept solves, which settings or viewing habits it involves, and when it fails.
-
-### Extended note
-
-Using levels: define subject, light and background, change one variable at a time, record settings and inspect focus, exposure and edges at 100%.
-
-### Extended note
-
-Common mistakes around levels include judging exposure by screen brightness, ignoring highlights, confusing depth of field with misfocus, and not recording settings.
-
-### Extended note
-
-Connect levels with composition, exposure, light, lens and post-processing lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

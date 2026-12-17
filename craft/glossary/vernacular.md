@@ -78,30 +78,13 @@ updated: '2026-12-10'
 
 ### 延伸讲解
 
-「民间影像」是摄影全科课程的速查词条（vernacular）。它的作用不是背定义，而是在拍摄前后提供一套可复核的判断：这个概念解决什么问题，对应哪些相机设置或观察方式，在什么场景下容易失效。
+「民间影像」（vernacular）是摄影全科课程的速查词条。它的核心不是背一句定义：在拍摄前用它明确要解决的问题、需要观察的线索和可调整的设置；在拍摄后用同一个概念解释结果，判断哪些地方达到了预期，哪些地方仍需重拍。
 
-### 延伸讲解
-
-使用「民间影像」时，先明确主体、光线与背景，再决定是否采用相关设置；一次只改一个变量，记录光圈、快门、ISO、焦距与机位，回放放大检查对焦、曝光和边缘。把结果与下一次拍摄对比，才能把词条变成手感。
+使用「民间影像」时先明确主体、光线与背景，再决定是否采用相关设置；一次只改一个变量，记录光圈、快门、ISO、焦距与机位，回放放大检查对焦、曝光和边缘。把结果与下一次拍摄对比，才能把词条变成手感。
 
 ## English
+
+
 Photos made for record, not for art: family snapshots, ID portraits, postcards, tourist shots, surveillance stills. Their value lies in information rather than composition - clothing, poses, rooms, streets, what hangs in the car - first-hand evidence of daily life decades later. Walker Evans collected roadside snapshots and postcards from the 1930s, one of the first to see vernacular work as art, and 1990s American Snapshot shows secured the category's museum place. Three marks: subjects look straight at the lens - look here, not at life - composition is centred and casual because the photographer does not know or care about composition, and the background is home, car, street, private space made public. The grammar is record before expression. Errors: calling it unskilled - the technique is often poor but the information density is extreme; treating it as free material, since shooter and owner are often different people and rights chains are complex before commercial use; and overreading - one photograph speaks only of the moment it caught.
-
-### Extended note
-
-vernacular is a quick-reference entry for the photography course: what problem the concept solves, which settings or viewing habits it involves, and when it fails.
-
-### Extended note
-
-Using vernacular: define subject, light and background, change one variable at a time, record settings and inspect focus, exposure and edges at 100%.
-
-### Extended note
-
-Common mistakes around vernacular include judging exposure by screen brightness, ignoring highlights, confusing depth of field with misfocus, and not recording settings.
-
-### Extended note
-
-Connect vernacular with composition, exposure, light, lens and post-processing lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

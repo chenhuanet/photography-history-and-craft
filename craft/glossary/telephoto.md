@@ -84,30 +84,13 @@ updated: '2026-12-10'
 
 ### 延伸讲解
 
-「长焦」是摄影全科课程的速查词条（telephoto）。它的作用不是背定义，而是在拍摄前后提供一套可复核的判断：这个概念解决什么问题，对应哪些相机设置或观察方式，在什么场景下容易失效。
+「长焦」（telephoto）是摄影全科课程的速查词条。它的核心不是背一句定义：在拍摄前用它明确要解决的问题、需要观察的线索和可调整的设置；在拍摄后用同一个概念解释结果，判断哪些地方达到了预期，哪些地方仍需重拍。
 
-### 延伸讲解
-
-使用「长焦」时，先明确主体、光线与背景，再决定是否采用相关设置；一次只改一个变量，记录光圈、快门、ISO、焦距与机位，回放放大检查对焦、曝光和边缘。把结果与下一次拍摄对比，才能把词条变成手感。
+使用「长焦」时先明确主体、光线与背景，再决定是否采用相关设置；一次只改一个变量，记录光圈、快门、ISO、焦距与机位，回放放大检查对焦、曝光和边缘。把结果与下一次拍摄对比，才能把词条变成手感。
 
 ## English
+
+
 A lens longer than normal that narrows the view: anything well past the roughly 50 mm standard of 135 format - telephoto from about 70 mm, super-telephoto past 135 mm. It does two things: a narrow angle of view magnifies distant subjects, and shallow depth of field peels them from the background, which is why sport, wildlife and stage rely on it. It is not a telescope add-on: it does not change the real distance relationships; it enlarges subject and background together and pulls them nearer, which is what the sense of compression means. Handhold at no slower than one over focal length - 1/125 second at 135 mm, 1/250 or more in practice - and stabilisation buys three or four stops that cannot save a moving subject. Wide-open depth of field on a long lens may be only centimetres; stop down for motion. Weight matters: half an hour handheld with a super-tele is already shaky.
-
-### Extended note
-
-telephoto is a quick-reference entry for the photography course: what problem the concept solves, which settings or viewing habits it involves, and when it fails.
-
-### Extended note
-
-Using telephoto: define subject, light and background, change one variable at a time, record settings and inspect focus, exposure and edges at 100%.
-
-### Extended note
-
-Common mistakes around telephoto include judging exposure by screen brightness, ignoring highlights, confusing depth of field with misfocus, and not recording settings.
-
-### Extended note
-
-Connect telephoto with composition, exposure, light, lens and post-processing lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->
