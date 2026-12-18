@@ -12,7 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 《本雅明《摄影小史》》：以灵光、复制与早期肖像讨论摄影如何改变艺术。
-  en: '"Walter Benjamin, A Short History of Photography": a photographic text; see the entry body for its content and publishing context.'
+  en: '"Walter Benjamin, A Short History of Photography": a photographic text; see the entry body for its content and publishing
+    context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -24,9 +25,33 @@ sources:
 group: 理论文本
 year: '1931'
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-001
+- work-004
+related_movements:
+- albumen
+related_photographers:
+- adolphe-braun
+related_lessons:
+- h1-01-photo-history
+- h1-02-photo-history
+related:
+- type: works
+  id: work-001
+  title: 勒格拉的窗外
+- type: works
+  id: work-004
+  title: 不列颠藻类：蓝晒图集
+- type: movements
+  id: albumen
+  title: 蛋白印相
+- type: photographers
+  id: adolphe-braun
+  title: 阿道夫·布劳恩
 ---
-
-
 
 ## 中文
 

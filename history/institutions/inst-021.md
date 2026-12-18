@@ -12,7 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 1989 The Art of Fixing a Shadow：国家美术馆与芝加哥艺术学院摄影史大展。
-  en: 'The Art of Fixing a Shadow: a photography institution, exhibition or market entry; see the entry body for its history and impact.'
+  en: 'The Art of Fixing a Shadow: a photography institution, exhibition or market entry; see the entry body for its history
+    and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -24,9 +25,30 @@ sources:
 group: 里程碑展览
 year: '1989'
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-121
+related_movements:
+- expedition
+related_photographers:
+- photog-018
+- photog-019
+related_lessons:
+- h6-01-photo-history
+related:
+- type: works
+  id: work-121
+  title: 纽约街道
+- type: movements
+  id: expedition
+  title: 极地与探险摄影
+- type: photographers
+  id: photog-018
+  title: 索斯沃斯与霍斯
+- type: photographers
+  id: photog-019
+  title: 亚历山大·加德纳
 ---
-
-
 
 ## 中文
 

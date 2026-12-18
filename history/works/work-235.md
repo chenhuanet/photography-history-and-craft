@@ -25,8 +25,25 @@ year: 1870 年代
 photographer: 赖阿芳
 era: cross
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 赖阿芳的《中国照相馆布景》（1870 年代）。
+related:
+- type: works
+  id: work-236
+  title: 女性摄影家自拍
+- type: works
+  id: work-237
+  title: 非洲工作室背景布
+- type: movements
+  id: digital
+  title: 数字摄影
 ---
-
 
 ## 中文
 

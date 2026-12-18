@@ -24,9 +24,35 @@ sources:
 group: F 数字与软件
 era: 1990 年
 object_type: 摄影技术器材
+diagram: 以「Photoshop 与数字暗房」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: C
+related_works:
+- work-061
+- work-068
+related_movements:
+- portrait-studio
+- stereograph
+related_lessons:
+- h8-05-photo-history
+- h8-06-photo-history
+- h8-07-photo-history
+related:
+- type: works
+  id: work-061
+  title: 唐人街
+- type: works
+  id: work-068
+  title: 科尼岛
+- type: movements
+  id: portrait-studio
+  title: 工作室肖像
+- type: movements
+  id: stereograph
+  title: 立体照片
 ---
-
-
 
 ## 中文
 

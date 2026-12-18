@@ -25,8 +25,25 @@ year: '1875'
 photographer: 威廉·亨利·杰克逊
 era: v1
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 威廉·亨利·杰克逊的《魔鬼塔》（1875）。
+related:
+- type: works
+  id: work-014
+  title: 消逝的种族
+- type: works
+  id: work-015
+  title: 巴黎歌剧院
+- type: movements
+  id: chronophotography
+  title: 连续摄影
 ---
-
 
 ## 中文
 

@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 2008 年以后
 object_type: 摄影技术器材
+diagram: 以「无反相机」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-018
+- work-025
+related_movements:
+- movement-005
+- movement-010
+related_lessons:
+- h3-02-photo-history
+- h3-03-photo-history
+- h3-04-photo-history
+related:
+- type: works
+  id: work-018
+  title: 日本武士
+- type: works
+  id: work-025
+  title: 中国与中国人影像
+- type: movements
+  id: movement-005
+  title: 包豪斯摄影
+- type: movements
+  id: movement-010
+  title: 社会主义现实主义摄影
 ---
-
-
 
 ## 中文
 

@@ -25,8 +25,13 @@ years_zh: 20 世纪上半叶
 years_en: early 20th century
 region: 欧洲、北美与拉美
 object_type: 摄影家
+grade: B
+representative_works:
+- work-235
+- work-236
+image_status: needs_hero
+era: 1880-1914
 ---
-
 
 ## 中文
 

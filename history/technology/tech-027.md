@@ -24,9 +24,35 @@ sources:
 group: B 镜头与光学
 era: 1930—1950 年代
 object_type: 摄影技术器材
+diagram: 以「镜头镀膜」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-027
+- work-034
+related_movements:
+- movement-014
+- movement-019
+related_lessons:
+- h4-03-photo-history
+- h4-04-photo-history
+- h4-05-photo-history
+related:
+- type: works
+  id: work-027
+  title: 上海街景
+- type: works
+  id: work-034
+  title: 优胜美地山谷
+- type: movements
+  id: movement-014
+  title: 社会风景
+- type: movements
+  id: movement-019
+  title: 摆拍与剧场摄影
 ---
-
-
 
 ## 中文
 

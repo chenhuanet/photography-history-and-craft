@@ -25,8 +25,25 @@ year: '1999'
 photographer: 安德烈亚斯·古尔斯基
 era: v6
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 安德烈亚斯·古尔斯基的《莱茵河 II》（1999）。
+related:
+- type: works
+  id: work-179
+  title: 芝加哥交易所
+- type: works
+  id: work-180
+  title: 肖像（报纸）
+- type: movements
+  id: portrait-studio
+  title: 工作室肖像
 ---
-
 
 ## 中文
 

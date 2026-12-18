@@ -3,7 +3,7 @@ id: photo-term-044
 collection: craft
 title_zh: 胶片宽容度
 title_en: Film Latitude
-dek_zh: 胶片宽容度：定义、操作要点、常见误区与关联课程。
+dek_zh: 胶片记录过曝与欠曝区域细节的能力；负片通常较宽，反转片较窄。
 dek_en: 'Film Latitude: definition, practical points, common mistakes and related
   lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+胶片记录过曝与欠曝区域细节的能力；负片通常较宽，反转片较窄。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

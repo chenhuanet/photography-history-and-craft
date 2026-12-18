@@ -25,8 +25,25 @@ year: 1930 年代
 photographer: 图片编辑实践
 era: cross
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 图片编辑实践的《画报跨页排版：新闻与广告》（1930 年代）。
+related:
+- type: works
+  id: work-231
+  title: 摄影书跨页：美国人
+- type: works
+  id: work-232
+  title: 奥托克罗姆彩色试样
+- type: movements
+  id: movement-012
+  title: 新彩色摄影
 ---
-
 
 ## 中文
 

@@ -12,7 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 《柯蒂斯《北美印第安人》》：20 卷民族志摄影与殖民再现的经典。
-  en: '"Edward S. Curtis, The North American Indian": a photographic text; see the entry body for its content and publishing context.'
+  en: '"Edward S. Curtis, The North American Indian": a photographic text; see the entry body for its content and publishing
+    context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -24,9 +25,33 @@ sources:
 group: 摄影书
 year: 1907—1930
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-066
+- work-069
+related_movements:
+- movement-027
+related_photographers:
+- photog-009
+related_lessons:
+- h4-03-photo-history
+- h4-04-photo-history
+related:
+- type: works
+  id: work-066
+  title: 第 291 号画廊
+- type: works
+  id: work-069
+  title: 纽约宾州车站
+- type: movements
+  id: movement-027
+  title: 政治宣传摄影
+- type: photographers
+  id: photog-009
+  title: 奥斯卡·古斯塔夫·雷兰德
 ---
-
-
 
 ## 中文
 

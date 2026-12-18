@@ -12,8 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 《巴赞《摄影影像的本体论》》：影像与现实的索引关系及木乃伊情结。
-  en: '"André Bazin, The Ontology of the Photographic Image": a photographic text; see the entry body for its content and publishing
-    context.'
+  en: '"André Bazin, The Ontology of the Photographic Image": a photographic text; see the entry body for its content and
+    publishing context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -25,9 +25,33 @@ sources:
 group: 理论文本
 year: '1945'
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-031
+- work-034
+related_movements:
+- movement-006
+related_photographers:
+- garry-winogrand
+related_lessons:
+- h2-05-photo-history
+- h2-06-photo-history
+related:
+- type: works
+  id: work-031
+  title: 邦联俘虏
+- type: works
+  id: work-034
+  title: 优胜美地山谷
+- type: movements
+  id: movement-006
+  title: 达达主义摄影
+- type: photographers
+  id: garry-winogrand
+  title: 盖里·温诺格兰德
 ---
-
-
 
 ## 中文
 

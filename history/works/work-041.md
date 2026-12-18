@@ -25,8 +25,25 @@ year: 1860 年代
 photographer: 安东尼奥·贝亚托
 era: v2
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 安东尼奥·贝亚托的《雅典卫城》（1860 年代）。
+related:
+- type: works
+  id: work-042
+  title: 奥斯曼士兵
+- type: works
+  id: work-043
+  title: 克里米亚火炮
+- type: movements
+  id: photojournalism
+  title: 新闻摄影
 ---
-
 
 ## 中文
 

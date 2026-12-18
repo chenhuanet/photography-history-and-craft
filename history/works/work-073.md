@@ -25,8 +25,25 @@ year: '1921'
 photographer: 阿尔弗雷德·施蒂格利茨
 era: v4
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 阿尔弗雷德·施蒂格利茨的《小提琴手的手》（1921）。
+related:
+- type: works
+  id: work-074
+  title: 乔治湖
+- type: works
+  id: work-075
+  title: 等价系列
+- type: movements
+  id: photojournalism
+  title: 新闻摄影
 ---
-
 
 ## 中文
 

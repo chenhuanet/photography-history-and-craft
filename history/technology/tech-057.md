@@ -24,9 +24,35 @@ sources:
 group: F 数字与软件
 era: 1969/1990 年代
 object_type: 摄影技术器材
+diagram: 以「CCD」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: C
+related_works:
+- work-057
+- work-064
+related_movements:
+- orientalism
+- postcard
+related_lessons:
+- h8-01-photo-history
+- h8-02-photo-history
+- h8-03-photo-history
+related:
+- type: works
+  id: work-057
+  title: 科隆大教堂
+- type: works
+  id: work-064
+  title: 军官与妇女
+- type: movements
+  id: orientalism
+  title: 东方主义摄影
+- type: movements
+  id: postcard
+  title: 明信片与大众影像
 ---
-
-
 
 ## 中文
 

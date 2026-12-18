@@ -24,9 +24,33 @@ sources:
 group: 摄影书
 year: '1982'
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-106
+- work-109
+related_movements:
+- social-reform
+related_photographers:
+- photog-065
+related_lessons:
+- h6-03-photo-history
+- h6-04-photo-history
+related:
+- type: works
+  id: work-106
+  title: 人民之家
+- type: works
+  id: work-109
+  title: 迷失的云
+- type: movements
+  id: social-reform
+  title: 社会改良摄影
+- type: photographers
+  id: photog-065
+  title: 安东·朱利奥·布拉加利亚
 ---
-
-
 
 ## 中文
 

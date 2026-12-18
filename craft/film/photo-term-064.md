@@ -3,7 +3,7 @@ id: photo-term-064
 collection: craft
 title_zh: 放大机
 title_en: Enlarger
-dek_zh: 放大机：定义、操作要点、常见误区与关联课程。
+dek_zh: 把底片投射到相纸上，并控制尺寸、对焦与曝光的暗房设备，可做局部加减光。
 dek_en: 'Enlarger: definition, practical points, common mistakes and related lessons.'
 date: '2026-12-16'
 ---
@@ -12,6 +12,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+把底片投射到相纸上，并控制尺寸、对焦与曝光的暗房设备，可做局部加减光。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

@@ -25,8 +25,25 @@ year: '1893'
 photographer: 阿尔弗雷德·施蒂格利茨
 era: v3
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 阿尔弗雷德·施蒂格利茨的《终点站》（1893）。
+related:
+- type: works
+  id: work-048
+  title: 冬季第五大道
+- type: works
+  id: work-049
+  title: 小提琴手
+- type: movements
+  id: naturalism
+  title: 自然主义摄影
 ---
-
 
 ## 中文
 

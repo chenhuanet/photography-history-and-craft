@@ -88,6 +88,12 @@ related:
   title: 赫伯特·庞廷
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-227
+- work-228
+image_status: hero_ready
+era: 1860-1880
 ---
 
 ## 中文

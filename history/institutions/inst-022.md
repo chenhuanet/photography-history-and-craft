@@ -12,7 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 2010s MoMA New Photography：MoMA 年度新摄影系列。
-  en: 'MoMA New Photography: a photography institution, exhibition or market entry; see the entry body for its history and impact.'
+  en: 'MoMA New Photography: a photography institution, exhibition or market entry; see the entry body for its history and
+    impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -24,9 +25,30 @@ sources:
 group: 里程碑展览
 year: 1980 年代以后
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-127
+related_movements:
+- movement-001
+related_photographers:
+- photog-023
+- photog-024
+related_lessons:
+- h6-03-photo-history
+related:
+- type: works
+  id: work-127
+  title: 纽约证交所
+- type: movements
+  id: movement-001
+  title: 高艺术摄影
+- type: photographers
+  id: photog-023
+  title: 卡米耶·西尔维
+- type: photographers
+  id: photog-024
+  title: 比松兄弟
 ---
-
-
 
 ## 中文
 

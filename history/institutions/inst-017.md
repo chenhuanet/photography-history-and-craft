@@ -24,9 +24,30 @@ sources:
 group: 里程碑展览
 year: '1967'
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-097
+related_movements:
+- space-imaging
+related_photographers:
+- paul-strand
+- pete-souza
+related_lessons:
+- h5-01-photo-history
+related:
+- type: works
+  id: work-097
+  title: 无题（广告）
+- type: movements
+  id: space-imaging
+  title: 太空影像
+- type: photographers
+  id: paul-strand
+  title: 保罗·斯特兰德
+- type: photographers
+  id: pete-souza
+  title: 皮特·索萨
 ---
-
-
 
 ## 中文
 

@@ -24,9 +24,30 @@ sources:
 group: 奖项节展市场
 year: 1955 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-133
+related_movements:
+- movement-005
+related_photographers:
+- photog-028
+- photog-029
+related_lessons:
+- h6-05-photo-history
+related:
+- type: works
+  id: work-133
+  title: 无题（儿童）
+- type: movements
+  id: movement-005
+  title: 包豪斯摄影
+- type: photographers
+  id: photog-028
+  title: 克莱门蒂娜·黑瓦德
+- type: photographers
+  id: photog-029
+  title: 詹姆斯·瓦伦丁
 ---
-
-
 
 ## 中文
 

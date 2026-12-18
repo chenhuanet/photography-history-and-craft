@@ -24,9 +24,35 @@ sources:
 group: B 镜头与光学
 era: 1930 年代
 object_type: 摄影技术器材
+diagram: 以「松纳镜头」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-024
+- work-031
+related_movements:
+- movement-011
+- movement-016
+related_lessons:
+- h3-08-photo-history
+- h4-01-photo-history
+- h4-02-photo-history
+related:
+- type: works
+  id: work-024
+  title: 吴哥窟
+- type: works
+  id: work-031
+  title: 邦联俘虏
+- type: movements
+  id: movement-011
+  title: 人道主义摄影
+- type: movements
+  id: movement-016
+  title: 温哥华学派
 ---
-
-
 
 ## 中文
 

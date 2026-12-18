@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 1900 年
 object_type: 摄影技术器材
+diagram: 以「布朗尼」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-008
+- work-015
+related_movements:
+- digital
+- mobile
+related_lessons:
+- h1-08-photo-history
+- h2-01-photo-history
+- h2-02-photo-history
+related:
+- type: works
+  id: work-008
+  title: 新港渔妇
+- type: works
+  id: work-015
+  title: 巴黎歌剧院
+- type: movements
+  id: digital
+  title: 数字摄影
+- type: movements
+  id: mobile
+  title: 手机摄影
 ---
-
-
 
 ## 中文
 

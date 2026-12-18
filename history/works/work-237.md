@@ -25,8 +25,25 @@ year: 1950 年代
 photographer: 塞杜·凯塔
 era: cross
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 塞杜·凯塔的《非洲工作室背景布》（1950 年代）。
+related:
+- type: works
+  id: work-238
+  title: 战争画报封面
+- type: works
+  id: work-239
+  title: 屏幕上的老照片
+- type: movements
+  id: movement-022
+  title: 挑衅派
 ---
-
 
 ## 中文
 

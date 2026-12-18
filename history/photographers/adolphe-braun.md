@@ -101,6 +101,12 @@ related:
   title: 朱莉娅·玛格丽特·卡梅伦
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-046
+- work-047
+image_status: hero_ready
+era: 1800-1860
 ---
 
 ## 中文

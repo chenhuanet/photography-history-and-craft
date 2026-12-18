@@ -24,9 +24,33 @@ sources:
 group: 摄影书
 year: '1986'
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-126
+- work-129
+related_movements:
+- colour
+related_photographers:
+- photog-093
+related_lessons:
+- h7-03-photo-history
+- h7-04-photo-history
+related:
+- type: works
+  id: work-126
+  title: 波多黎各新娘
+- type: works
+  id: work-129
+  title: 多夫·阿维顿
+- type: movements
+  id: colour
+  title: 彩色摄影
+- type: photographers
+  id: photog-093
+  title: 恩斯特·哈斯
 ---
-
-
 
 ## 中文
 

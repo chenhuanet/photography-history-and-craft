@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 1835 年
 object_type: 摄影技术器材
+diagram: 以「塔尔博特「捕鼠夹」相机」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-005
+- work-012
+related_movements:
+- colour
+- expedition
+related_lessons:
+- h1-05-photo-history
+- h1-06-photo-history
+- h1-07-photo-history
+related:
+- type: works
+  id: work-005
+  title: 两种人生
+- type: works
+  id: work-012
+  title: 死神收获
+- type: movements
+  id: colour
+  title: 彩色摄影
+- type: movements
+  id: expedition
+  title: 极地与探险摄影
 ---
-
-
 
 ## 中文
 

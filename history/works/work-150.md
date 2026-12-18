@@ -25,8 +25,25 @@ year: '1970'
 photographer: 李·弗里德兰德
 era: v6
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 李·弗里德兰德的《新墨西哥州》（1970）。
+related:
+- type: works
+  id: work-151
+  title: 地铁
+- type: works
+  id: work-152
+  title: 东 100 街
+- type: movements
+  id: movement-007
+  title: 超现实主义摄影
 ---
-
 
 ## 中文
 

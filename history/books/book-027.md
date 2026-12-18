@@ -24,9 +24,33 @@ sources:
 group: 摄影书
 year: '1972'
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-131
+- work-134
+related_movements:
+- digital
+related_photographers:
+- photog-100
+related_lessons:
+- h7-05-photo-history
+- h7-06-photo-history
+related:
+- type: works
+  id: work-131
+  title: 香烟与嘴唇
+- type: works
+  id: work-134
+  title: 无题（纽约街头）
+- type: movements
+  id: digital
+  title: 数字摄影
+- type: photographers
+  id: photog-100
+  title: 大卫·特恩利
 ---
-
-
 
 ## 中文
 

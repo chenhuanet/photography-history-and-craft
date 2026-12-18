@@ -24,9 +24,35 @@ sources:
 group: D 光与测光
 era: 1880 年代
 object_type: 摄影技术器材
+diagram: 以「镁粉闪光」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-041
+- work-048
+related_movements:
+- movement-028
+- movement-033
+related_lessons:
+- h6-01-photo-history
+- h6-02-photo-history
+- h6-03-photo-history
+related:
+- type: works
+  id: work-041
+  title: 雅典卫城
+- type: works
+  id: work-048
+  title: 冬季第五大道
+- type: movements
+  id: movement-028
+  title: 时尚摄影
+- type: movements
+  id: movement-033
+  title: 南亚社会纪实摄影
 ---
-
-
 
 ## 中文
 

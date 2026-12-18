@@ -3,7 +3,7 @@ id: photo-term-101
 collection: craft
 title_zh: 奇数原则
 title_en: Rule of Odds
-dek_zh: 奇数原则：定义、操作要点、常见误区与关联课程。
+dek_zh: 成组主体取 3、5、7 等奇数时更易形成自然的主陪关系与节奏，避免偶数平均分裂注意力。
 dek_en: 'Rule of Odds: definition, practical points, common mistakes and related lessons.'
 date: '2026-12-16'
 ---
@@ -12,6 +12,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+成组主体取 3、5、7 等奇数时更易形成自然的主陪关系与节奏，避免偶数平均分裂注意力。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

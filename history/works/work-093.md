@@ -25,8 +25,25 @@ year: '1932'
 photographer: 亨利·卡蒂埃-布列松
 era: v4
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 亨利·卡蒂埃-布列松的《圣拉扎尔车站》（1932）。
+related:
+- type: works
+  id: work-094
+  title: 西班牙内战士兵之死
+- type: works
+  id: work-095
+  title: 诺曼底登陆
+- type: movements
+  id: space-imaging
+  title: 太空影像
 ---
-
 
 ## 中文
 

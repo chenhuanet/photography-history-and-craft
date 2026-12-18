@@ -86,6 +86,14 @@ related:
   title: 多萝西娅·兰格
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-125
+- work-126
+- work-158
+- work-159
+image_status: hero_ready
+era: 1914-1945
 ---
 
 ## 中文

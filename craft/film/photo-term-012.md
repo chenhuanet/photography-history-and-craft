@@ -3,7 +3,7 @@ id: photo-term-012
 collection: craft
 title_zh: 大画幅页片
 title_en: Sheet Film
-dek_zh: 大画幅页片：定义、操作要点、常见误区与关联课程。
+dek_zh: 单张 4×5 英寸或更大尺寸的胶片，可做移轴与接触印相，细节丰富但操作缓慢。
 dek_en: 'Sheet Film: definition, practical points, common mistakes and related lessons.'
 date: '2026-12-16'
 ---
@@ -12,6 +12,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+单张 4×5 英寸或更大尺寸的胶片，可做移轴与接触印相，细节丰富但操作缓慢。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

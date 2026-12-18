@@ -24,9 +24,33 @@ sources:
 group: 摄影书
 year: '1976'
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-101
+- work-104
+related_movements:
+- portrait-studio
+related_photographers:
+- photog-058
+related_lessons:
+- h6-01-photo-history
+- h6-02-photo-history
+related:
+- type: works
+  id: work-101
+  title: 无题（街头）
+- type: works
+  id: work-104
+  title: 无题（华沙）
+- type: movements
+  id: portrait-studio
+  title: 工作室肖像
+- type: photographers
+  id: photog-058
+  title: 多拉·玛尔
 ---
-
-
 
 ## 中文
 

@@ -81,6 +81,12 @@ related:
   title: 爱德华·蒙克
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-148
+- work-149
+image_status: hero_ready
+era: 1860-1880
 ---
 
 ## 中文

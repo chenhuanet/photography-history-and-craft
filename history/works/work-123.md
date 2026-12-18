@@ -25,8 +25,25 @@ year: 1960 年代
 photographer: 李·弗里德兰德
 era: v5
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 李·弗里德兰德的《纽约街景》（1960 年代）。
+related:
+- type: works
+  id: work-124
+  title: 布鲁克林帮派
+- type: works
+  id: work-125
+  title: 同卵双胞胎
+- type: movements
+  id: colonial-survey
+  title: 殖民测绘与档案
 ---
-
 
 ## 中文
 

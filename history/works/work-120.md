@@ -25,8 +25,25 @@ year: '1955'
 photographer: 罗伯特·弗兰克
 era: v5
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 罗伯特·弗兰克的《美国人：蒙大拿》（1955）。
+related:
+- type: works
+  id: work-121
+  title: 纽约街道
+- type: works
+  id: work-122
+  title: 世界博览会
+- type: movements
+  id: movement-002
+  title: 抽象摄影
 ---
-
 
 ## 中文
 

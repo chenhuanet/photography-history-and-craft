@@ -25,8 +25,25 @@ year: 1990 年代
 photographer: 拉里·苏丹
 era: v7
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 拉里·苏丹的《无题（山谷）》（1990 年代）。
+related:
+- type: works
+  id: work-196
+  title: 密西西比河畔
+- type: works
+  id: work-197
+  title: 睡眠中的女孩
+- type: movements
+  id: social-reform
+  title: 社会改良摄影
 ---
-
 
 ## 中文
 

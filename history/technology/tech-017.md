@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 1991—2000 年代
 object_type: 摄影技术器材
+diagram: 以「数码单反」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-017
+- work-024
+related_movements:
+- movement-004
+- movement-009
+related_lessons:
+- h3-01-photo-history
+- h3-02-photo-history
+- h3-03-photo-history
+related:
+- type: works
+  id: work-017
+  title: 开罗街景
+- type: works
+  id: work-024
+  title: 吴哥窟
+- type: movements
+  id: movement-004
+  title: 构成主义摄影
+- type: movements
+  id: movement-009
+  title: 精确主义
 ---
-
-
 
 ## 中文
 

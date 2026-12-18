@@ -24,9 +24,33 @@ sources:
 group: 期刊画报
 year: 1952 年以后
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-181
+- work-184
+related_movements:
+- movement-025
+related_photographers:
+- photog-170
+related_lessons:
+- h1-01-photo-history
+- h1-02-photo-history
+related:
+- type: works
+  id: work-181
+  title: 无题（暗房）
+- type: works
+  id: work-184
+  title: 你的凝视打在我的侧脸
+- type: movements
+  id: movement-025
+  title: 后摄影
+- type: photographers
+  id: photog-170
+  title: 具本昌
 ---
-
-
 
 ## 中文
 

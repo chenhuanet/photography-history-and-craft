@@ -24,9 +24,35 @@ sources:
 group: F 数字与软件
 era: 1992 年
 object_type: 摄影技术器材
+diagram: 以「JPEG」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: C
+related_works:
+- work-060
+- work-067
+related_movements:
+- pictorialism
+- space-imaging
+related_lessons:
+- h8-04-photo-history
+- h8-05-photo-history
+- h8-06-photo-history
+related:
+- type: works
+  id: work-060
+  title: 小意大利
+- type: works
+  id: work-067
+  title: 画意肖像
+- type: movements
+  id: pictorialism
+  title: 画意摄影
+- type: movements
+  id: space-imaging
+  title: 太空影像
 ---
-
-
 
 ## 中文
 

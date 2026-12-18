@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 1820 年代
 object_type: 摄影技术器材
+diagram: 以「涅普斯日光刻蚀法」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-003
+- work-010
+related_movements:
+- chronophotography
+- digital
+related_lessons:
+- h1-03-photo-history
+- h1-04-photo-history
+- h1-05-photo-history
+related:
+- type: works
+  id: work-003
+  title: 溺水者自画像
+- type: works
+  id: work-010
+  title: 约翰·赫歇尔爵士肖像
+- type: movements
+  id: chronophotography
+  title: 连续摄影
+- type: movements
+  id: digital
+  title: 数字摄影
 ---
-
-
 
 ## 中文
 

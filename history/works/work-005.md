@@ -25,8 +25,25 @@ year: '1857'
 photographer: 奥斯卡·古斯塔夫·雷兰德
 era: v1
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 奥斯卡·古斯塔夫·雷兰德的《两种人生》（1857）。
+related:
+- type: works
+  id: work-006
+  title: 弥留
+- type: works
+  id: work-007
+  title: 塞特的大浪
+- type: movements
+  id: social-reform
+  title: 社会改良摄影
 ---
-
 
 ## 中文
 

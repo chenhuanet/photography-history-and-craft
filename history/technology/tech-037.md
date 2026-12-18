@@ -24,9 +24,35 @@ sources:
 group: C 胶片与化学
 era: 1935 年
 object_type: 摄影技术器材
+diagram: 以「柯达克罗姆」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-037
+- work-044
+related_movements:
+- movement-024
+- movement-029
+related_lessons:
+- h5-05-photo-history
+- h5-06-photo-history
+- h5-07-photo-history
+related:
+- type: works
+  id: work-037
+  title: 阿布辛贝神庙
+- type: works
+  id: work-044
+  title: 圣安德鲁斯渔村
+- type: movements
+  id: movement-024
+  title: 新纪实
+- type: movements
+  id: movement-029
+  title: 广告摄影
 ---
-
-
 
 ## 中文
 

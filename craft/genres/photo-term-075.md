@@ -3,7 +3,7 @@ id: photo-term-075
 collection: craft
 title_zh: 水下摄影
 title_en: Underwater Photography
-dek_zh: 水下摄影：定义、操作要点、常见误区与关联课程。
+dek_zh: 在防水壳或潜水装备辅助下拍摄水下生态与场景，需处理色偏、能见度和浮力。
 dek_en: 'Underwater Photography: definition, practical points, common mistakes and
   related lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+在防水壳或潜水装备辅助下拍摄水下生态与场景，需处理色偏、能见度和浮力。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

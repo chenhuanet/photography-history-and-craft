@@ -24,9 +24,35 @@ sources:
 group: B 镜头与光学
 era: 19 世纪末—20 世纪
 object_type: 摄影技术器材
+diagram: 以「普拉纳/双高斯」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-023
+- work-030
+related_movements:
+- movement-010
+- movement-015
+related_lessons:
+- h3-07-photo-history
+- h3-08-photo-history
+- h4-01-photo-history
+related:
+- type: works
+  id: work-023
+  title: 泰姬陵
+- type: works
+  id: work-030
+  title: 巴拉克拉瓦港
+- type: movements
+  id: movement-010
+  title: 社会主义现实主义摄影
+- type: movements
+  id: movement-015
+  title: 杜塞尔多夫学派
 ---
-
-
 
 ## 中文
 

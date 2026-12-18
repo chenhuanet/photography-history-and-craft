@@ -25,8 +25,13 @@ years_zh: 19 世纪以后
 years_en: 19th century onward
 region: 全球
 object_type: 摄影家
+grade: B
+representative_works:
+- work-158
+- work-159
+image_status: needs_hero
+era: 1880-1914
 ---
-
 
 ## 中文
 

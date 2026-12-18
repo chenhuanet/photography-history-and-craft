@@ -25,8 +25,25 @@ year: '1975'
 photographer: 刘易斯·巴尔茨等
 era: v6
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 刘易斯·巴尔茨等的《新地形学：无题组》（1975）。
+related:
+- type: works
+  id: work-161
+  title: 洛杉矶高层公寓
+- type: works
+  id: work-162
+  title: 太浩湖
+- type: movements
+  id: movement-027
+  title: 政治宣传摄影
 ---
-
 
 ## 中文
 

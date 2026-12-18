@@ -25,8 +25,25 @@ year: '1904'
 photographer: 爱德华·S·柯蒂斯
 era: v1
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 爱德华·S·柯蒂斯的《消逝的种族》（1904）。
+related:
+- type: works
+  id: work-015
+  title: 巴黎歌剧院
+- type: works
+  id: work-016
+  title: 大金字塔与狮身人面像
+- type: movements
+  id: movement-034
+  title: 东南亚当代摄影
 ---
-
 
 ## 中文
 

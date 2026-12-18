@@ -3,7 +3,7 @@ id: photo-term-055
 collection: craft
 title_zh: 婚礼摄影
 title_en: Wedding Photography
-dek_zh: 婚礼摄影：定义、操作要点、常见误区与关联课程。
+dek_zh: 全天候记录仪式、人物关系与情绪细节，强调沟通、流程规划与稳定交付。
 dek_en: 'Wedding Photography: definition, practical points, common mistakes and related
   lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+全天候记录仪式、人物关系与情绪细节，强调沟通、流程规划与稳定交付。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

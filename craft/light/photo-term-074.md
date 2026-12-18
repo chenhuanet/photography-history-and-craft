@@ -3,7 +3,7 @@ id: photo-term-074
 collection: craft
 title_zh: 硬阴影
 title_en: Hard Shadow
-dek_zh: 硬阴影：定义、操作要点、常见误区与关联课程。
+dek_zh: 光源面积小或距离远时形成的边界锐利阴影，可用来构图、引导视线或增加戏剧性。
 dek_en: 'Hard Shadow: definition, practical points, common mistakes and related lessons.'
 date: '2026-12-16'
 ---
@@ -12,6 +12,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+光源面积小或距离远时形成的边界锐利阴影，可用来构图、引导视线或增加戏剧性。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

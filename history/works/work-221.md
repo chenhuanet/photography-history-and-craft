@@ -25,8 +25,25 @@ year: 2010 年代
 photographer: 档案摄影
 era: v8
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 现代摄影印相
+process: 银盐或彩色/数字输出（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 档案摄影的《无题（档案）》（2010 年代）。
+related:
+- type: works
+  id: work-222
+  title: 无题（生态）
+- type: works
+  id: work-223
+  title: 无题（疫情）
+- type: movements
+  id: postcard
+  title: 明信片与大众影像
 ---
-
 
 ## 中文
 

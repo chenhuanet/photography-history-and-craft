@@ -100,6 +100,12 @@ related:
   title: 托马斯·奇尔德
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-024
+- work-025
+image_status: hero_ready
+era: 1800-1860
 ---
 
 ## 中文

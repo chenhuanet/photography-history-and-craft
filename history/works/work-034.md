@@ -25,8 +25,25 @@ year: '1865'
 photographer: 卡尔顿·沃特金斯
 era: v2
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 卡尔顿·沃特金斯的《优胜美地山谷》（1865）。
+related:
+- type: works
+  id: work-035
+  title: 日本手绘照片
+- type: works
+  id: work-036
+  title: 德里街景
+- type: movements
+  id: orientalism
+  title: 东方主义摄影
 ---
-
 
 ## 中文
 

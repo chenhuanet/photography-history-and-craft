@@ -12,8 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 国际摄影中心（ICP）：纽约摄影博物馆、学校与档案。
-  en: 'International Center of Photography: a photography institution, exhibition or market entry; see the entry body for its history
-    and impact.'
+  en: 'International Center of Photography: a photography institution, exhibition or market entry; see the entry body for
+    its history and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -25,9 +25,30 @@ sources:
 group: 博物馆与机构
 year: 1974 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-043
+related_movements:
+- movement-016
+related_photographers:
+- etienne-carjat
+- eugene-atget
+related_lessons:
+- h2-07-photo-history
+related:
+- type: works
+  id: work-043
+  title: 克里米亚火炮
+- type: movements
+  id: movement-016
+  title: 温哥华学派
+- type: photographers
+  id: etienne-carjat
+  title: 艾蒂安·卡尔雅
+- type: photographers
+  id: eugene-atget
+  title: 欧仁·阿杰
 ---
-
-
 
 ## 中文
 

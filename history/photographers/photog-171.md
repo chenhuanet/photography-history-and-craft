@@ -5,8 +5,8 @@ site: photo
 title_zh: 侯登科
 title_en: Hou Dengke
 dek_zh: 侯登科：非洲、拉美、中东、南亚与东南亚20 世纪以后的摄影实践者。
-dek_en: 'Hou Dengke: a photographer in Africa, Latin America, the Middle East, South and Southeast Asia during the period described
-  above.'
+dek_en: 'Hou Dengke: a photographer in Africa, Latin America, the Middle East, South and Southeast Asia during the period
+  described above.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
@@ -26,8 +26,13 @@ years_zh: 20 世纪以后
 years_en: the period described above
 region: 非洲、拉美、中东、南亚与东南亚
 object_type: 摄影家
+grade: B
+representative_works:
+- work-096
+- work-097
+image_status: needs_hero
+era: 1880-1914
 ---
-
 
 ## 中文
 

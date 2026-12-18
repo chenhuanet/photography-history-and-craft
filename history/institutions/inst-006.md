@@ -24,9 +24,30 @@ sources:
 group: 博物馆与机构
 year: 1977 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-031
+related_movements:
+- movement-008
+related_photographers:
+- diane-arbus
+- disderi
+related_lessons:
+- h2-03-photo-history
+related:
+- type: works
+  id: work-031
+  title: 邦联俘虏
+- type: movements
+  id: movement-008
+  title: 新客观主义
+- type: photographers
+  id: diane-arbus
+  title: 黛安·阿勃丝
+- type: photographers
+  id: disderi
+  title: 安德烈·迪斯德里
 ---
-
-
 
 ## 中文
 

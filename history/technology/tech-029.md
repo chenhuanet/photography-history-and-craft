@@ -24,9 +24,35 @@ sources:
 group: B 镜头与光学
 era: 1960 年代以后
 object_type: 摄影技术器材
+diagram: 以「移轴镜头」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-029
+- work-036
+related_movements:
+- movement-016
+- movement-021
+related_lessons:
+- h4-05-photo-history
+- h4-06-photo-history
+- h4-07-photo-history
+related:
+- type: works
+  id: work-029
+  title: 阴影之谷
+- type: works
+  id: work-036
+  title: 德里街景
+- type: movements
+  id: movement-016
+  title: 温哥华学派
+- type: movements
+  id: movement-021
+  title: 私摄影（日本私写真）
 ---
-
-
 
 ## 中文
 

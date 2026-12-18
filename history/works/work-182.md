@@ -25,8 +25,25 @@ year: '1984'
 photographer: 杰夫·沃尔
 era: v6
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 杰夫·沃尔的《像牛奶一样死去》（1984）。
+related:
+- type: works
+  id: work-183
+  title: 无题（绿色连衣裙）
+- type: works
+  id: work-184
+  title: 你的凝视打在我的侧脸
+- type: movements
+  id: f64
+  title: f/64 小组
 ---
-
 
 ## 中文
 

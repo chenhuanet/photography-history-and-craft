@@ -24,9 +24,33 @@ sources:
 group: 期刊画报
 year: 1932 年以后
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-161
+- work-164
+related_movements:
+- movement-013
+related_photographers:
+- photog-142
+related_lessons:
+- h9-01-photo-history
+- h9-02-photo-history
+related:
+- type: works
+  id: work-161
+  title: 洛杉矶高层公寓
+- type: works
+  id: work-164
+  title: 堪萨斯城
+- type: movements
+  id: movement-013
+  title: 快照美学
+- type: photographers
+  id: photog-142
+  title: 王庆松
 ---
-
-
 
 ## 中文
 

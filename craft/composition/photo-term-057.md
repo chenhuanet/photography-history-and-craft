@@ -3,7 +3,7 @@ id: photo-term-057
 collection: craft
 title_zh: 图案与重复
 title_en: Pattern and Repetition
-dek_zh: 图案与重复：定义、操作要点、常见误区与关联课程。
+dek_zh: 利用相似形状、纹理或节奏的重复形成秩序，再以一处破例作为视觉停顿和焦点。
 dek_en: 'Pattern and Repetition: definition, practical points, common mistakes and
   related lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+利用相似形状、纹理或节奏的重复形成秩序，再以一处破例作为视觉停顿和焦点。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

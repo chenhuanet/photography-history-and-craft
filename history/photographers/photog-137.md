@@ -25,8 +25,13 @@ years_zh: 20 世纪
 years_en: 20th century
 region: 日本
 object_type: 摄影家
+grade: B
+representative_works:
+- work-021
+- work-022
+image_status: needs_hero
+era: 1880-1914
 ---
-
 
 ## 中文
 

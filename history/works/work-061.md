@@ -25,8 +25,25 @@ year: '1908'
 photographer: 阿诺德·根特
 era: v3
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 阿诺德·根特的《唐人街》（1908）。
+related:
+- type: works
+  id: work-062
+  title: 火车站的马
+- type: works
+  id: work-063
+  title: 布拉格街景
+- type: movements
+  id: digital
+  title: 数字摄影
 ---
-
 
 ## 中文
 

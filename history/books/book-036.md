@@ -24,9 +24,33 @@ sources:
 group: 期刊画报
 year: 1926—1945
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-176
+- work-179
+related_movements:
+- movement-022
+related_photographers:
+- photog-163
+related_lessons:
+- h9-07-photo-history
+- h9-08-photo-history
+related:
+- type: works
+  id: work-176
+  title: 莱茵河
+- type: works
+  id: work-179
+  title: 芝加哥交易所
+- type: movements
+  id: movement-022
+  title: 挑衅派
+- type: photographers
+  id: photog-163
+  title: 拉蒂夫·阿尔·阿尼
 ---
-
-
 
 ## 中文
 

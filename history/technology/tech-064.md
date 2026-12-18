@@ -24,9 +24,35 @@ sources:
 group: F 数字与软件
 era: 2014 年以后
 object_type: 摄影技术器材
+diagram: 以「生成式 AI 影像」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: C
+related_works:
+- work-064
+- work-071
+related_movements:
+- social-reform
+- topographic
+related_lessons:
+- h8-08-photo-history
+- h9-01-photo-history
+- h9-02-photo-history
+related:
+- type: works
+  id: work-064
+  title: 军官与妇女
+- type: works
+  id: work-071
+  title: 帝国大厦施工
+- type: movements
+  id: social-reform
+  title: 社会改良摄影
+- type: movements
+  id: topographic
+  title: 地形测绘摄影
 ---
-
-
 
 ## 中文
 

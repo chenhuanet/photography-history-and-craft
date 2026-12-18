@@ -3,7 +3,7 @@ id: photo-term-088
 collection: craft
 title_zh: 卤化银
 title_en: Silver Halide
-dek_zh: 卤化银：定义、操作要点、常见误区与关联课程。
+dek_zh: 银与卤素形成的感光化合物，受光后形成潜影，是传统摄影成像的核心材料。
 dek_en: 'Silver Halide: definition, practical points, common mistakes and related
   lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+银与卤素形成的感光化合物，受光后形成潜影，是传统摄影成像的核心材料。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

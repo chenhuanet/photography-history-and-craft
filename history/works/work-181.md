@@ -25,8 +25,25 @@ year: 1980 年代
 photographer: 杰夫·沃尔
 era: v6
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 杰夫·沃尔的《无题（暗房）》（1980 年代）。
+related:
+- type: works
+  id: work-182
+  title: 像牛奶一样死去
+- type: works
+  id: work-183
+  title: 无题（绿色连衣裙）
+- type: movements
+  id: movement-028
+  title: 时尚摄影
 ---
-
 
 ## 中文
 

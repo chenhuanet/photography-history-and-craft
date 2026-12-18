@@ -24,9 +24,35 @@ sources:
 group: C 胶片与化学
 era: 19 世纪至今
 object_type: 摄影技术器材
+diagram: 以「黑白负片」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-040
+- work-047
+related_movements:
+- movement-027
+- movement-032
+related_lessons:
+- h5-08-photo-history
+- h6-01-photo-history
+- h6-02-photo-history
+related:
+- type: works
+  id: work-040
+  title: 罗马圣彼得大教堂
+- type: works
+  id: work-047
+  title: 终点站
+- type: movements
+  id: movement-027
+  title: 政治宣传摄影
+- type: movements
+  id: movement-032
+  title: 中东当代摄影
 ---
-
-
 
 ## 中文
 

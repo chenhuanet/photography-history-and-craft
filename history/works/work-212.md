@@ -25,8 +25,25 @@ year: 2010 年代
 photographer: 智能手机自拍
 era: v8
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 现代摄影印相
+process: 银盐或彩色/数字输出（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 智能手机自拍的《无题（自拍）》（2010 年代）。
+related:
+- type: works
+  id: work-213
+  title: 无题（平台）
+- type: works
+  id: work-214
+  title: 无题（无人机）
+- type: movements
+  id: movement-034
+  title: 东南亚当代摄影
 ---
-
 
 ## 中文
 

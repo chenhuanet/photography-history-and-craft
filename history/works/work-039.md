@@ -25,8 +25,25 @@ year: 1860 年代
 photographer: 威廉·诺特曼
 era: v2
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 威廉·诺特曼的《尼亚加拉瀑布》（1860 年代）。
+related:
+- type: works
+  id: work-040
+  title: 罗马圣彼得大教堂
+- type: works
+  id: work-041
+  title: 雅典卫城
+- type: movements
+  id: photo-secession
+  title: 摄影分离派
 ---
-
 
 ## 中文
 

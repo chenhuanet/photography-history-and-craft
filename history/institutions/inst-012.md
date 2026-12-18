@@ -12,8 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 圣保罗影像与声音博物馆（MIS）：巴西影像、声音与摄影档案。
-  en: 'Museu da Imagem e do Som, São Paulo: a photography institution, exhibition or market entry; see the entry body for its history
-    and impact.'
+  en: 'Museu da Imagem e do Som, São Paulo: a photography institution, exhibition or market entry; see the entry body for
+    its history and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -25,9 +25,30 @@ sources:
 group: 博物馆与机构
 year: 1970 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-067
+related_movements:
+- movement-032
+related_photographers:
+- john-burke
+- john-murray
+related_lessons:
+- h3-07-photo-history
+related:
+- type: works
+  id: work-067
+  title: 画意肖像
+- type: movements
+  id: movement-032
+  title: 中东当代摄影
+- type: photographers
+  id: john-burke
+  title: 约翰·伯克
+- type: photographers
+  id: john-murray
+  title: 约翰·默里
 ---
-
-
 
 ## 中文
 

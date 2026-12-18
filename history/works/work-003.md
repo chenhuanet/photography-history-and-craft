@@ -25,8 +25,25 @@ year: '1840'
 photographer: 伊波利特·巴耶尔
 era: v1
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 伊波利特·巴耶尔的《溺水者自画像》（1840）。
+related:
+- type: works
+  id: work-004
+  title: 不列颠藻类：蓝晒图集
+- type: works
+  id: work-005
+  title: 两种人生
+- type: movements
+  id: movement-020
+  title: 女性主义摄影
 ---
-
 
 ## 中文
 

@@ -81,6 +81,12 @@ related:
   title: C.C. 皮尔斯
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-016
+- work-017
+image_status: hero_ready
+era: 1880-1914
 ---
 
 ## 中文

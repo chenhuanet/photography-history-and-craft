@@ -24,9 +24,33 @@ sources:
 group: 期刊画报
 year: 1903—1917
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-141
+- work-144
+related_movements:
+- movement-001
+related_photographers:
+- photog-114
+related_lessons:
+- h8-01-photo-history
+- h8-02-photo-history
+related:
+- type: works
+  id: work-141
+  title: 无题（日本）
+- type: works
+  id: work-144
+  title: 无题（北京）
+- type: movements
+  id: movement-001
+  title: 高艺术摄影
+- type: photographers
+  id: photog-114
+  title: 杰夫·沃尔
 ---
-
-
 
 ## 中文
 

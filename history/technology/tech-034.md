@@ -24,9 +24,35 @@ sources:
 group: C 胶片与化学
 era: 1871/1878 年
 object_type: 摄影技术器材
+diagram: 以「明胶干版」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-034
+- work-041
+related_movements:
+- movement-021
+- movement-026
+related_lessons:
+- h5-02-photo-history
+- h5-03-photo-history
+- h5-04-photo-history
+related:
+- type: works
+  id: work-034
+  title: 优胜美地山谷
+- type: works
+  id: work-041
+  title: 雅典卫城
+- type: movements
+  id: movement-021
+  title: 私摄影（日本私写真）
+- type: movements
+  id: movement-026
+  title: 机构批判
 ---
-
-
 
 ## 中文
 

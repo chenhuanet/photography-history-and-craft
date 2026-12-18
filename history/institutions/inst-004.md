@@ -12,7 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: V&A：装饰艺术与摄影收藏，早期国家收藏。
-  en: 'Victoria and Albert Museum: a photography institution, exhibition or market entry; see the entry body for its history and impact.'
+  en: 'Victoria and Albert Museum: a photography institution, exhibition or market entry; see the entry body for its history
+    and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -24,9 +25,30 @@ sources:
 group: 博物馆与机构
 year: 1852 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-019
+related_movements:
+- mobile
+related_photographers:
+- carl-van-vechten
+- carlo-naya
+related_lessons:
+- h1-07-photo-history
+related:
+- type: works
+  id: work-019
+  title: 水晶宫
+- type: movements
+  id: mobile
+  title: 手机摄影
+- type: photographers
+  id: carl-van-vechten
+  title: 卡尔·范·韦克滕
+- type: photographers
+  id: carlo-naya
+  title: 卡洛·纳亚
 ---
-
-
 
 ## 中文
 

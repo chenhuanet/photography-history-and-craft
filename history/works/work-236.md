@@ -25,8 +25,25 @@ year: 1900 年代
 photographer: 未知女性摄影家
 era: cross
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 未知女性摄影家的《女性摄影家自拍》（1900 年代）。
+related:
+- type: works
+  id: work-237
+  title: 非洲工作室背景布
+- type: works
+  id: work-238
+  title: 战争画报封面
+- type: movements
+  id: documentary
+  title: 社会纪实
 ---
-
 
 ## 中文
 

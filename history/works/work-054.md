@@ -25,8 +25,25 @@ year: '1913'
 photographer: 福特摄影部
 era: v3
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 福特摄影部的《福特 T 型车流水线》（1913）。
+related:
+- type: works
+  id: work-055
+  title: 巴黎街头
+- type: works
+  id: work-056
+  title: 巴黎圣克卢城门
+- type: movements
+  id: space-imaging
+  title: 太空影像
 ---
-
 
 ## 中文
 

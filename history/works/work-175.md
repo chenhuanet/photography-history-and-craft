@@ -25,8 +25,25 @@ year: 1980 年代
 photographer: 托马斯·斯特鲁斯
 era: v6
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 托马斯·斯特鲁斯的《斯特拉斯堡》（1980 年代）。
+related:
+- type: works
+  id: work-176
+  title: 莱茵河
+- type: works
+  id: work-177
+  title: 99 美分
+- type: movements
+  id: wet-plate
+  title: 湿版摄影
 ---
-
 
 ## 中文
 

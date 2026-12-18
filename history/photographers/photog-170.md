@@ -5,15 +5,16 @@ site: photo
 title_zh: 具本昌
 title_en: Koo Bohnchang
 dek_zh: 具本昌：非洲、拉美、中东、南亚与东南亚20 世纪以后的摄影实践者。
-dek_en: 'Koo Bohnchang: a photographer in Africa, Latin America, the Middle East, South and Southeast Asia during the period described
-  above.'
+dek_en: 'Koo Bohnchang: a photographer in Africa, Latin America, the Middle East, South and Southeast Asia during the period
+  described above.'
 date: '2026-12-17'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 具本昌活跃于非洲、拉美、中东、南亚与东南亚20 世纪以后。
-  en: Koo Bohnchang worked in Africa, Latin America, the Middle East, South and Southeast Asia during the period described above.
+  en: Koo Bohnchang worked in Africa, Latin America, the Middle East, South and Southeast Asia during the period described
+    above.
 - zh: 其创作语境：非洲、拉美、中东、南亚与东南亚20 世纪以后的摄影制度、技术与出版网络。
   en: The historical context includes technology, institutions and publishing networks.
 - zh: 阅读时应结合技术、形式、制度与后世建构。
@@ -26,8 +27,13 @@ years_zh: 20 世纪以后
 years_en: the period described above
 region: 非洲、拉美、中东、南亚与东南亚
 object_type: 摄影家
+grade: B
+representative_works:
+- work-230
+- work-231
+image_status: needs_hero
+era: 1880-1914
 ---
-
 
 ## 中文
 

@@ -25,8 +25,25 @@ year: '1947'
 photographer: 亨利·卡蒂埃-布列松
 era: v5
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 亨利·卡蒂埃-布列松的《威廉·福克纳》（1947）。
+related:
+- type: works
+  id: work-113
+  title: 巴黎星期天
+- type: works
+  id: work-114
+  title: 佩特拉
+- type: movements
+  id: movement-005
+  title: 包豪斯摄影
 ---
-
 
 ## 中文
 

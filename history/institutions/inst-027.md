@@ -24,9 +24,30 @@ sources:
 group: 奖项节展市场
 year: 1997 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-157
+related_movements:
+- movement-021
+related_photographers:
+- photog-048
+- photog-049
+related_lessons:
+- h7-05-photo-history
+related:
+- type: works
+  id: work-157
+  title: 性依赖的叙事曲
+- type: movements
+  id: movement-021
+  title: 私摄影（日本私写真）
+- type: photographers
+  id: photog-048
+  title: 贝雷妮丝·阿博特
+- type: photographers
+  id: photog-049
+  title: 蒂娜·莫多蒂
 ---
-
-
 
 ## 中文
 

@@ -3,7 +3,7 @@ id: photo-term-083
 collection: craft
 title_zh: 艺术摄影
 title_en: Fine Art Photography
-dek_zh: 艺术摄影：定义、操作要点、常见误区与关联课程。
+dek_zh: 以作者观念和形式探索为目的的创作，不以新闻报道或商业用途为首要目标。
 dek_en: 'Fine Art Photography: definition, practical points, common mistakes and related
   lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+以作者观念和形式探索为目的的创作，不以新闻报道或商业用途为首要目标。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

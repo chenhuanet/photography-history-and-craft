@@ -25,8 +25,25 @@ year: '1865'
 photographer: 约翰·汤姆逊
 era: v2
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 约翰·汤姆逊的《吴哥窟》（1865）。
+related:
+- type: works
+  id: work-025
+  title: 中国与中国人影像
+- type: works
+  id: work-026
+  title: 艺伎肖像
+- type: movements
+  id: photo-secession
+  title: 摄影分离派
 ---
-
 
 ## 中文
 

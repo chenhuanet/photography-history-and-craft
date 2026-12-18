@@ -25,8 +25,25 @@ year: 2000 年代
 photographer: 托马斯·鲁夫
 era: v7
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 现代摄影印相
+process: 银盐或彩色/数字输出（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 托马斯·鲁夫的《jpeg 系列》（2000 年代）。
+related:
+- type: works
+  id: work-191
+  title: 透明图像
+- type: works
+  id: work-192
+  title: 夜间行人
+- type: movements
+  id: movement-006
+  title: 达达主义摄影
 ---
-
 
 ## 中文
 

@@ -24,9 +24,35 @@ sources:
 group: D 光与测光
 era: 1960—1970 年代
 object_type: 摄影技术器材
+diagram: 以「TTL 测光与自动曝光」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-046
+- work-053
+related_movements:
+- movement-033
+- movement-038
+related_lessons:
+- h6-06-photo-history
+- h6-07-photo-history
+- h6-08-photo-history
+related:
+- type: works
+  id: work-046
+  title: 三等舱
+- type: works
+  id: work-053
+  title: 水仙花
+- type: movements
+  id: movement-033
+  title: 南亚社会纪实摄影
+- type: movements
+  id: movement-038
+  title: 加勒比与流散摄影
 ---
-
-
 
 ## 中文
 

@@ -25,8 +25,13 @@ years_zh: 1945 年以后
 years_en: after 1945
 region: 北美、欧洲与全球
 object_type: 摄影家
+grade: B
+representative_works:
+- work-018
+- work-019
+image_status: needs_hero
+era: 1945-1970
 ---
-
 
 ## 中文
 

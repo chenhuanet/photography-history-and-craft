@@ -24,9 +24,35 @@ sources:
 group: C 胶片与化学
 era: 1851 年
 object_type: 摄影技术器材
+diagram: 以「火棉胶湿版」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-033
+- work-040
+related_movements:
+- movement-020
+- movement-025
+related_lessons:
+- h5-01-photo-history
+- h5-02-photo-history
+- h5-03-photo-history
+related:
+- type: works
+  id: work-033
+  title: 苏族人营地
+- type: works
+  id: work-040
+  title: 罗马圣彼得大教堂
+- type: movements
+  id: movement-020
+  title: 女性主义摄影
+- type: movements
+  id: movement-025
+  title: 后摄影
 ---
-
-
 
 ## 中文
 

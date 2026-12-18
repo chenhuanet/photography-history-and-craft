@@ -12,7 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 休斯顿美术馆：摄影收藏与拉丁美洲摄影研究。
-  en: 'Museum of Fine Arts, Houston: a photography institution, exhibition or market entry; see the entry body for its history and impact.'
+  en: 'Museum of Fine Arts, Houston: a photography institution, exhibition or market entry; see the entry body for its history
+    and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -24,9 +25,30 @@ sources:
 group: 博物馆与机构
 year: 1900 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-055
+related_movements:
+- movement-024
+related_photographers:
+- gustave-le-gray
+- henri-cartier-bresson
+related_lessons:
+- h3-03-photo-history
+related:
+- type: works
+  id: work-055
+  title: 巴黎街头
+- type: movements
+  id: movement-024
+  title: 新纪实
+- type: photographers
+  id: gustave-le-gray
+  title: 古斯塔夫·勒·格雷
+- type: photographers
+  id: henri-cartier-bresson
+  title: 亨利·卡蒂埃-布列松
 ---
-
-
 
 ## 中文
 

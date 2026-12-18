@@ -108,6 +108,12 @@ related:
   title: 赖阿芳（阿芳照相馆）
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-181
+- work-182
+image_status: hero_ready
+era: 1800-1860
 ---
 
 ## 中文

@@ -24,9 +24,33 @@ sources:
 group: 期刊画报
 year: 2001 年以后
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-196
+- work-199
+related_movements:
+- movement-034
+related_photographers:
+- photog-191
+related_lessons:
+- h1-07-photo-history
+- h1-08-photo-history
+related:
+- type: works
+  id: work-196
+  title: 密西西比河畔
+- type: works
+  id: work-199
+  title: 无题（电影剧照）
+- type: movements
+  id: movement-034
+  title: 东南亚当代摄影
+- type: photographers
+  id: photog-191
+  title: 卡尔·斯特拉斯
 ---
-
-
 
 ## 中文
 

@@ -25,8 +25,25 @@ year: '2003'
 photographer: 沃尔夫冈·提尔曼斯
 era: v7
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 现代摄影印相
+process: 银盐或彩色/数字输出（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 沃尔夫冈·提尔曼斯的《无题（自由）》（2003）。
+related:
+- type: works
+  id: work-211
+  title: 无题（监控）
+- type: works
+  id: work-212
+  title: 无题（自拍）
+- type: movements
+  id: movement-032
+  title: 中东当代摄影
 ---
-
 
 ## 中文
 

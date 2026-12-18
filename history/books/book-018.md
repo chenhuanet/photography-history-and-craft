@@ -24,9 +24,33 @@ sources:
 group: 摄影书
 year: 1954/1955
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-086
+- work-089
+related_movements:
+- movement-039
+related_photographers:
+- photog-037
+related_lessons:
+- h5-03-photo-history
+- h5-04-photo-history
+related:
+- type: works
+  id: work-086
+  title: 沙丘与月光
+- type: works
+  id: work-089
+  title: 阿尔比
+- type: movements
+  id: movement-039
+  title: 极地与环北极摄影
+- type: photographers
+  id: photog-037
+  title: 威廉·诺特曼
 ---
-
-
 
 ## 中文
 

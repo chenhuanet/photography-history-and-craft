@@ -25,8 +25,25 @@ year: '1995'
 photographer: 杰夫·沃尔
 era: v7
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 杰夫·沃尔的《夜间行人》（1995）。
+related:
+- type: works
+  id: work-193
+  title: 无题（灰烬）
+- type: works
+  id: work-194
+  title: 街头行人
+- type: movements
+  id: movement-019
+  title: 摆拍与剧场摄影
 ---
-
 
 ## 中文
 

@@ -84,6 +84,12 @@ related:
   title: 安德烈·迪斯德里
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-021
+- work-022
+image_status: hero_ready
+era: 1800-1860
 ---
 
 ## 中文

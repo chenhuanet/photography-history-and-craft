@@ -12,7 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 《德波《景观社会》》：景观、商品与图像对社会生活的支配。
-  en: '"Guy Debord, The Society of the Spectacle": a photographic text; see the entry body for its content and publishing context.'
+  en: '"Guy Debord, The Society of the Spectacle": a photographic text; see the entry body for its content and publishing
+    context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -24,9 +25,33 @@ sources:
 group: 理论文本
 year: '1967'
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-056
+- work-059
+related_movements:
+- movement-021
+related_photographers:
+- nan-goldin
+related_lessons:
+- h3-07-photo-history
+- h3-08-photo-history
+related:
+- type: works
+  id: work-056
+  title: 巴黎圣克卢城门
+- type: works
+  id: work-059
+  title: 儿童纺纱工
+- type: movements
+  id: movement-021
+  title: 私摄影（日本私写真）
+- type: photographers
+  id: nan-goldin
+  title: 南·戈尔丁
 ---
-
-
 
 ## 中文
 

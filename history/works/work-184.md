@@ -25,8 +25,25 @@ year: '1981'
 photographer: 芭芭拉·克鲁格
 era: v6
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 芭芭拉·克鲁格的《你的凝视打在我的侧脸》（1981）。
+related:
+- type: works
+  id: work-185
+  title: 无题（你会爱我吗）
+- type: works
+  id: work-186
+  title: 亲密伴侣
+- type: movements
+  id: movement-009
+  title: 精确主义
 ---
-
 
 ## 中文
 

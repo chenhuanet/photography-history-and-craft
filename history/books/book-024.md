@@ -24,9 +24,33 @@ sources:
 group: 摄影书
 year: 1977—1980
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-116
+- work-119
+related_movements:
+- war-photography
+related_photographers:
+- photog-079
+related_lessons:
+- h6-07-photo-history
+- h6-08-photo-history
+related:
+- type: works
+  id: work-116
+  title: 枪
+- type: works
+  id: work-119
+  title: 美国人：旧金山
+- type: movements
+  id: war-photography
+  title: 战争摄影
+- type: photographers
+  id: photog-079
+  title: 苏珊·梅塞拉斯
 ---
-
-
 
 ## 中文
 

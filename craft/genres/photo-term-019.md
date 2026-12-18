@@ -3,7 +3,7 @@ id: photo-term-019
 collection: craft
 title_zh: 新闻摄影
 title_en: Photojournalism
-dek_zh: 新闻摄影：定义、操作要点、常见误区与关联课程。
+dek_zh: 为公共传播快速记录事件现场，强调时效、信息清晰、真实性核验与图说准确。
 dek_en: 'Photojournalism: definition, practical points, common mistakes and related
   lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+为公共传播快速记录事件现场，强调时效、信息清晰、真实性核验与图说准确。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

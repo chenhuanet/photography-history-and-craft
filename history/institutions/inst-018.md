@@ -24,9 +24,30 @@ sources:
 group: 里程碑展览
 year: '1975'
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-103
+related_movements:
+- topographic
+related_photographers:
+- photog-003
+- photog-004
+related_lessons:
+- h5-03-photo-history
+related:
+- type: works
+  id: work-103
+  title: 无题（意第绪世界）
+- type: movements
+  id: topographic
+  title: 地形测绘摄影
+- type: photographers
+  id: photog-003
+  title: 威廉·亨利·福克斯·塔尔博特
+- type: photographers
+  id: photog-004
+  title: 伊波利特·巴耶尔
 ---
-
-
 
 ## 中文
 

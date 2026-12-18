@@ -3,7 +3,7 @@ id: photo-term-092
 collection: craft
 title_zh: 装片
 title_en: Loading Film
-dek_zh: 装片：定义、操作要点、常见误区与关联课程。
+dek_zh: 把 120 胶卷或页片装入相机片芯、片夹的过程，需注意正反面、方向与防漏光。
 dek_en: 'Loading Film: definition, practical points, common mistakes and related lessons.'
 date: '2026-12-16'
 ---
@@ -12,6 +12,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+把 120 胶卷或页片装入相机片芯、片夹的过程，需注意正反面、方向与防漏光。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

@@ -25,8 +25,25 @@ year: 1971—1975
 photographer: 尤金·史密斯
 era: v6
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 尤金·史密斯的《水俣》（1971—1975）。
+related:
+- type: works
+  id: work-147
+  title: 女人是美丽的
+- type: works
+  id: work-148
+  title: 自画像
+- type: movements
+  id: orientalism
+  title: 东方主义摄影
 ---
-
 
 ## 中文
 

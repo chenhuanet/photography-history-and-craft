@@ -25,8 +25,25 @@ year: '1933'
 photographer: 保罗·斯特兰德
 era: v5
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 保罗·斯特兰德的《墨西哥妇女》（1933）。
+related:
+- type: works
+  id: work-109
+  title: 迷失的云
+- type: works
+  id: work-110
+  title: 西班牙村庄
+- type: movements
+  id: movement-010
+  title: 社会主义现实主义摄影
 ---
-
 
 ## 中文
 

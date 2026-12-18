@@ -24,9 +24,35 @@ sources:
 group: E 印相与输出
 era: 1850 年
 object_type: 摄影技术器材
+diagram: 以「蛋白纸」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: C
+related_works:
+- work-049
+- work-056
+related_movements:
+- movement-036
+- movement-041
+related_lessons:
+- h7-01-photo-history
+- h7-02-photo-history
+- h7-03-photo-history
+related:
+- type: works
+  id: work-049
+  title: 小提琴手
+- type: works
+  id: work-056
+  title: 巴黎圣克卢城门
+- type: movements
+  id: movement-036
+  title: 日本战后纪实摄影
+- type: movements
+  id: movement-041
+  title: 医学摄影
 ---
-
-
 
 ## 中文
 

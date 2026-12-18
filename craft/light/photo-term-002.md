@@ -3,7 +3,7 @@ id: photo-term-002
 collection: craft
 title_zh: 硬光
 title_en: Hard Light
-dek_zh: 硬光：定义、操作要点、常见误区与关联课程。
+dek_zh: 点状小光源或远距离直射光形成明暗边界清晰的照明，阴影浓重、质感突出。
 dek_en: 'Hard Light: definition, practical points, common mistakes and related lessons.'
 date: '2026-12-16'
 ---
@@ -12,6 +12,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+点状小光源或远距离直射光形成明暗边界清晰的照明，阴影浓重、质感突出。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

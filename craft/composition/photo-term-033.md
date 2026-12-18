@@ -3,7 +3,7 @@ id: photo-term-033
 collection: craft
 title_zh: 视觉重量
 title_en: Visual Weight
-dek_zh: 视觉重量：定义、操作要点、常见误区与关联课程。
+dek_zh: 元素因大小、对比、色彩饱和度、位置与细节密度而吸引注意的程度，决定画面重心落在哪里。
 dek_en: 'Visual Weight: definition, practical points, common mistakes and related
   lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+元素因大小、对比、色彩饱和度、位置与细节密度而吸引注意的程度，决定画面重心落在哪里。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

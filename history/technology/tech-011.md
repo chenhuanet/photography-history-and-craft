@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 1929 年起
 object_type: 摄影技术器材
+diagram: 以「双反（Rolleiflex）」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-011
+- work-018
+related_movements:
+- f64
+- movement-003
+related_lessons:
+- h2-03-photo-history
+- h2-04-photo-history
+- h2-05-photo-history
+related:
+- type: works
+  id: work-011
+  title: 约塞米蒂瀑布
+- type: works
+  id: work-018
+  title: 日本武士
+- type: movements
+  id: f64
+  title: f/64 小组
+- type: movements
+  id: movement-003
+  title: 新视觉
 ---
-
-
 
 ## 中文
 

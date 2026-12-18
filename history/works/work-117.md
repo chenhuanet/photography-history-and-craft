@@ -25,8 +25,25 @@ year: '1958'
 photographer: 威廉·克莱因
 era: v5
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 威廉·克莱因的《罗马》（1958）。
+related:
+- type: works
+  id: work-118
+  title: 美国人：新奥尔良
+- type: works
+  id: work-119
+  title: 美国人：旧金山
+- type: movements
+  id: movement-019
+  title: 摆拍与剧场摄影
 ---
-
 
 ## 中文
 

@@ -24,9 +24,30 @@ sources:
 group: 里程碑展览
 year: '1929'
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-079
+related_movements:
+- movement-040
+related_photographers:
+- laszlo-moholy-nagy
+- lee-friedlander
+related_lessons:
+- h4-03-photo-history
+related:
+- type: works
+  id: work-079
+  title: 白人阴影
+- type: movements
+  id: movement-040
+  title: 科学摄影
+- type: photographers
+  id: laszlo-moholy-nagy
+  title: 拉斯洛·莫霍利-纳吉
+- type: photographers
+  id: lee-friedlander
+  title: 李·弗里德兰德
 ---
-
-
 
 ## 中文
 

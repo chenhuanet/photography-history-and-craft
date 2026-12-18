@@ -12,8 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 1910 摄影分离派国际展：阿尔布莱特美术馆，摄影作为艺术进入博物馆。
-  en: 'Photo-Secession International Exhibition: a photography institution, exhibition or market entry; see the entry body for its history
-    and impact.'
+  en: 'Photo-Secession International Exhibition: a photography institution, exhibition or market entry; see the entry body
+    for its history and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -25,9 +25,30 @@ sources:
 group: 里程碑展览
 year: '1910'
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-073
+related_movements:
+- movement-036
+related_photographers:
+- karl-blossfeldt
+- karl-bulla
+related_lessons:
+- h4-01-photo-history
+related:
+- type: works
+  id: work-073
+  title: 小提琴手的手
+- type: movements
+  id: movement-036
+  title: 日本战后纪实摄影
+- type: photographers
+  id: karl-blossfeldt
+  title: 卡尔·布洛斯费尔特
+- type: photographers
+  id: karl-bulla
+  title: 卡尔·布拉
 ---
-
-
 
 ## 中文
 

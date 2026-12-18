@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 1839 年
 object_type: 摄影技术器材
+diagram: 以「吉鲁达盖尔式相机」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-004
+- work-011
+related_movements:
+- colonial-survey
+- documentary
+related_lessons:
+- h1-04-photo-history
+- h1-05-photo-history
+- h1-06-photo-history
+related:
+- type: works
+  id: work-004
+  title: 不列颠藻类：蓝晒图集
+- type: works
+  id: work-011
+  title: 约塞米蒂瀑布
+- type: movements
+  id: colonial-survey
+  title: 殖民测绘与档案
+- type: movements
+  id: documentary
+  title: 社会纪实
 ---
-
-
 
 ## 中文
 

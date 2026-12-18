@@ -24,9 +24,35 @@ sources:
 group: D 光与测光
 era: 1930—1950 年代
 object_type: 摄影技术器材
+diagram: 以「电子闪光灯」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-043
+- work-050
+related_movements:
+- movement-030
+- movement-035
+related_lessons:
+- h6-03-photo-history
+- h6-04-photo-history
+- h6-05-photo-history
+related:
+- type: works
+  id: work-043
+  title: 克里米亚火炮
+- type: works
+  id: work-050
+  title: 蜘蛛网
+- type: movements
+  id: movement-030
+  title: 非洲工作室摄影
+- type: movements
+  id: movement-035
+  title: 中国当代摄影
 ---
-
-
 
 ## 中文
 

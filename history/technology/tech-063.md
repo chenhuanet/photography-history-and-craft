@@ -24,9 +24,35 @@ sources:
 group: F 数字与软件
 era: 2000 年代以后
 object_type: 摄影技术器材
+diagram: 以「计算摄影」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: C
+related_works:
+- work-063
+- work-070
+related_movements:
+- satellite
+- street
+related_lessons:
+- h8-07-photo-history
+- h8-08-photo-history
+- h9-01-photo-history
+related:
+- type: works
+  id: work-063
+  title: 布拉格街景
+- type: works
+  id: work-070
+  title: 摄影师自拍
+- type: movements
+  id: satellite
+  title: 卫星遥感
+- type: movements
+  id: street
+  title: 街头摄影
 ---
-
-
 
 ## 中文
 

@@ -25,8 +25,25 @@ year: '1978'
 photographer: 辛迪·舍曼
 era: v6
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 辛迪·舍曼的《无题电影剧照：第 21 号》（1978）。
+related:
+- type: works
+  id: work-154
+  title: 无题电影剧照：第 48 号
+- type: works
+  id: work-155
+  title: 历史肖像系列
+- type: movements
+  id: colonial-survey
+  title: 殖民测绘与档案
 ---
-
 
 ## 中文
 

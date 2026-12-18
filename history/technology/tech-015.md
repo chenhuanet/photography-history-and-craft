@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 1948 年起
 object_type: 摄影技术器材
+diagram: 以「宝丽来即时成像相机」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-015
+- work-022
+related_movements:
+- movement-002
+- movement-007
+related_lessons:
+- h2-07-photo-history
+- h2-08-photo-history
+- h3-01-photo-history
+related:
+- type: works
+  id: work-015
+  title: 巴黎歌剧院
+- type: works
+  id: work-022
+  title: 亚伯拉罕·林肯肖像
+- type: movements
+  id: movement-002
+  title: 抽象摄影
+- type: movements
+  id: movement-007
+  title: 超现实主义摄影
 ---
-
-
 
 ## 中文
 

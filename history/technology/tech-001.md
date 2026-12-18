@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 前 5 世纪—19 世纪
 object_type: 摄影技术器材
+diagram: 以「暗箱」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-001
+- work-008
+related_movements:
+- albumen
+- conceptual
+related_lessons:
+- h1-01-photo-history
+- h1-02-photo-history
+- h1-03-photo-history
+related:
+- type: works
+  id: work-001
+  title: 勒格拉的窗外
+- type: works
+  id: work-008
+  title: 新港渔妇
+- type: movements
+  id: albumen
+  title: 蛋白印相
+- type: movements
+  id: conceptual
+  title: 观念摄影
 ---
-
-
 
 ## 中文
 

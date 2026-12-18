@@ -86,6 +86,14 @@ related:
   title: 安塞尔·亚当斯
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-176
+- work-177
+- work-178
+- work-179
+image_status: hero_ready
+era: 1945-1970
 ---
 
 ## 中文

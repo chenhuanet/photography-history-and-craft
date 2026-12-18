@@ -24,9 +24,35 @@ sources:
 group: B 镜头与光学
 era: 20 世纪后期
 object_type: 摄影技术器材
+diagram: 以「非球面镜片」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-026
+- work-033
+related_movements:
+- movement-013
+- movement-018
+related_lessons:
+- h4-02-photo-history
+- h4-03-photo-history
+- h4-04-photo-history
+related:
+- type: works
+  id: work-026
+  title: 艺伎肖像
+- type: works
+  id: work-033
+  title: 苏族人营地
+- type: movements
+  id: movement-013
+  title: 快照美学
+- type: movements
+  id: movement-018
+  title: 挪用摄影
 ---
-
-
 
 ## 中文
 

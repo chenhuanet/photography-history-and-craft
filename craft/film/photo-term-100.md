@@ -3,7 +3,7 @@ id: photo-term-100
 collection: craft
 title_zh: 片基
 title_en: Film Base
-dek_zh: 片基：定义、操作要点、常见误区与关联课程。
+dek_zh: 承载感光乳剂的透明薄膜，早期用硝酸或醋酸纤维素，现代常用聚酯。
 dek_en: 'Film Base: definition, practical points, common mistakes and related lessons.'
 date: '2026-12-16'
 ---
@@ -12,6 +12,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+承载感光乳剂的透明薄膜，早期用硝酸或醋酸纤维素，现代常用聚酯。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

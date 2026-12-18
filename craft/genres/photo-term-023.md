@@ -3,7 +3,7 @@ id: photo-term-023
 collection: craft
 title_zh: 静物摄影
 title_en: Still Life Photography
-dek_zh: 静物摄影：定义、操作要点、常见误区与关联课程。
+dek_zh: 在可控环境中安排物品的形态、材质与光线，用于审美、广告或观念表达。
 dek_en: 'Still Life Photography: definition, practical points, common mistakes and
   related lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+在可控环境中安排物品的形态、材质与光线，用于审美、广告或观念表达。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

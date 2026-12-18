@@ -24,9 +24,35 @@ sources:
 group: D 光与测光
 era: 20 世纪
 object_type: 摄影技术器材
+diagram: 以「偏振镜」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-047
+- work-054
+related_movements:
+- movement-034
+- movement-039
+related_lessons:
+- h6-07-photo-history
+- h6-08-photo-history
+- h7-01-photo-history
+related:
+- type: works
+  id: work-047
+  title: 终点站
+- type: works
+  id: work-054
+  title: 福特 T 型车流水线
+- type: movements
+  id: movement-034
+  title: 东南亚当代摄影
+- type: movements
+  id: movement-039
+  title: 极地与环北极摄影
 ---
-
-
 
 ## 中文
 

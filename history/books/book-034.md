@@ -24,9 +24,33 @@ sources:
 group: 期刊画报
 year: 1930—1941
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-166
+- work-169
+related_movements:
+- movement-016
+related_photographers:
+- photog-149
+related_lessons:
+- h9-03-photo-history
+- h9-04-photo-history
+related:
+- type: works
+  id: work-166
+  title: 无题（辛辛那提）
+- type: works
+  id: work-169
+  title: 开普莱特
+- type: movements
+  id: movement-016
+  title: 温哥华学派
+- type: photographers
+  id: photog-149
+  title: 庄学本
 ---
-
-
 
 ## 中文
 

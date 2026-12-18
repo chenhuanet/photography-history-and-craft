@@ -25,8 +25,25 @@ year: '1904'
 photographer: 格特鲁德·卡塞比尔
 era: v3
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 格特鲁德·卡塞比尔的《水仙花》（1904）。
+related:
+- type: works
+  id: work-054
+  title: 福特 T 型车流水线
+- type: works
+  id: work-055
+  title: 巴黎街头
+- type: movements
+  id: movement-025
+  title: 后摄影
 ---
-
 
 ## 中文
 

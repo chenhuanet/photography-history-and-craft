@@ -24,9 +24,35 @@ sources:
 group: C 胶片与化学
 era: 1901 年
 object_type: 摄影技术器材
+diagram: 以「120 胶卷」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-036
+- work-043
+related_movements:
+- movement-023
+- movement-028
+related_lessons:
+- h5-04-photo-history
+- h5-05-photo-history
+- h5-06-photo-history
+related:
+- type: works
+  id: work-036
+  title: 德里街景
+- type: works
+  id: work-043
+  title: 克里米亚火炮
+- type: movements
+  id: movement-023
+  title: 后现代主义摄影
+- type: movements
+  id: movement-028
+  title: 时尚摄影
 ---
-
-
 
 ## 中文
 

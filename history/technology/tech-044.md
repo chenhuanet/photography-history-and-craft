@@ -24,9 +24,35 @@ sources:
 group: D 光与测光
 era: 1980 年代以后
 object_type: 摄影技术器材
+diagram: 以「高速同步」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-044
+- work-051
+related_movements:
+- movement-031
+- movement-036
+related_lessons:
+- h6-04-photo-history
+- h6-05-photo-history
+- h6-06-photo-history
+related:
+- type: works
+  id: work-044
+  title: 圣安德鲁斯渔村
+- type: works
+  id: work-051
+  title: 春霜
+- type: movements
+  id: movement-031
+  title: 拉美现代主义摄影
+- type: movements
+  id: movement-036
+  title: 日本战后纪实摄影
 ---
-
-
 
 ## 中文
 

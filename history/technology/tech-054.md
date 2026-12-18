@@ -24,9 +24,35 @@ sources:
 group: E 印相与输出
 era: 1870 年代
 object_type: 摄影技术器材
+diagram: 以「珂罗版」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: C
+related_works:
+- work-054
+- work-061
+related_movements:
+- movement-041
+- photojournalism
+related_lessons:
+- h7-06-photo-history
+- h7-07-photo-history
+- h7-08-photo-history
+related:
+- type: works
+  id: work-054
+  title: 福特 T 型车流水线
+- type: works
+  id: work-061
+  title: 唐人街
+- type: movements
+  id: movement-041
+  title: 医学摄影
+- type: movements
+  id: photojournalism
+  title: 新闻摄影
 ---
-
-
 
 ## 中文
 

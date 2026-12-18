@@ -24,9 +24,33 @@ sources:
 group: 期刊画报
 year: 1928—1940
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-151
+- work-154
+related_movements:
+- movement-007
+related_photographers:
+- photog-128
+related_lessons:
+- h8-05-photo-history
+- h8-06-photo-history
+related:
+- type: works
+  id: work-151
+  title: 地铁
+- type: works
+  id: work-154
+  title: 无题电影剧照：第 48 号
+- type: movements
+  id: movement-007
+  title: 超现实主义摄影
+- type: photographers
+  id: photog-128
+  title: 拉里·苏丹
 ---
-
-
 
 ## 中文
 

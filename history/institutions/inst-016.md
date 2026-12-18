@@ -24,9 +24,30 @@ sources:
 group: 里程碑展览
 year: '1955'
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-091
+related_movements:
+- portrait-studio
+related_photographers:
+- minor-white
+- nadar
+related_lessons:
+- h4-07-photo-history
+related:
+- type: works
+  id: work-091
+  title: 巴黎夜景
+- type: movements
+  id: portrait-studio
+  title: 工作室肖像
+- type: photographers
+  id: minor-white
+  title: 迈纳·怀特
+- type: photographers
+  id: nadar
+  title: 纳达尔
 ---
-
-
 
 ## 中文
 

@@ -25,8 +25,25 @@ year: '1975'
 photographer: 斯蒂芬·肖尔
 era: v6
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 斯蒂芬·肖尔的《贝弗利大道》（1975）。
+related:
+- type: works
+  id: work-166
+  title: 无题（辛辛那提）
+- type: works
+  id: work-167
+  title: 红色天花板
+- type: movements
+  id: photo-secession
+  title: 摄影分离派
 ---
-
 
 ## 中文
 

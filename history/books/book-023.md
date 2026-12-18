@@ -12,8 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 《《新地形学》展览图录》：人改造风景与冷面类型学。
-  en: '"New Topographics: Photographs of a Man-Altered Landscape": a photographic text; see the entry body for its content and publishing
-    context.'
+  en: '"New Topographics: Photographs of a Man-Altered Landscape": a photographic text; see the entry body for its content
+    and publishing context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -25,9 +25,33 @@ sources:
 group: 摄影书
 year: '1975'
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-111
+- work-114
+related_movements:
+- straight
+related_photographers:
+- photog-072
+related_lessons:
+- h6-05-photo-history
+- h6-06-photo-history
+related:
+- type: works
+  id: work-111
+  title: 乡村医生
+- type: works
+  id: work-114
+  title: 佩特拉
+- type: movements
+  id: straight
+  title: 直接摄影
+- type: photographers
+  id: photog-072
+  title: 布鲁诺·巴贝
 ---
-
-
 
 ## 中文
 

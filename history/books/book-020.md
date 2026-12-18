@@ -24,9 +24,33 @@ sources:
 group: 摄影书
 year: '1978'
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-096
+- work-099
+related_movements:
+- photo-secession
+related_photographers:
+- photog-051
+related_lessons:
+- h5-07-photo-history
+- h5-08-photo-history
+related:
+- type: works
+  id: work-096
+  title: 马赛
+- type: works
+  id: work-099
+  title: 无题（建筑）
+- type: movements
+  id: photo-secession
+  title: 摄影分离派
+- type: photographers
+  id: photog-051
+  title: 马丁·查姆比
 ---
-
-
 
 ## 中文
 

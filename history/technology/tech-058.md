@@ -12,7 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: CMOS：低功耗高集成感光元件，主导现代相机。
-  en: 'Complementary Metal-Oxide-Semiconductor: a photographic technology or equipment; see the entry body for its principle and impact.'
+  en: 'Complementary Metal-Oxide-Semiconductor: a photographic technology or equipment; see the entry body for its principle
+    and impact.'
 - zh: 其原理、迭代与使用影响见正文。
   en: Its principle, development and impact are described in the entry body.
 - zh: 技术改变拍摄、流通与观看的可能，应放回制度与使用语境理解。
@@ -24,9 +25,35 @@ sources:
 group: F 数字与软件
 era: 1990 年代以后
 object_type: 摄影技术器材
+diagram: 以「CMOS」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: C
+related_works:
+- work-058
+- work-065
+related_movements:
+- photo-secession
+- satellite
+related_lessons:
+- h8-02-photo-history
+- h8-03-photo-history
+- h8-04-photo-history
+related:
+- type: works
+  id: work-058
+  title: 纽约下东区
+- type: works
+  id: work-065
+  title: 伦敦码头
+- type: movements
+  id: photo-secession
+  title: 摄影分离派
+- type: movements
+  id: satellite
+  title: 卫星遥感
 ---
-
-
 
 ## 中文
 

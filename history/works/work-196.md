@@ -25,8 +25,25 @@ year: 2000 年代
 photographer: 亚历克·索斯
 era: v7
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 现代摄影印相
+process: 银盐或彩色/数字输出（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 亚历克·索斯的《密西西比河畔》（2000 年代）。
+related:
+- type: works
+  id: work-197
+  title: 睡眠中的女孩
+- type: works
+  id: work-198
+  title: 无题（郊区）
+- type: movements
+  id: movement-030
+  title: 非洲工作室摄影
 ---
-
 
 ## 中文
 

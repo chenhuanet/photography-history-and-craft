@@ -24,9 +24,33 @@ sources:
 group: 理论文本
 year: '1927'
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-046
+- work-049
+related_movements:
+- movement-015
+related_photographers:
+- lai-fong
+related_lessons:
+- h3-03-photo-history
+- h3-04-photo-history
+related:
+- type: works
+  id: work-046
+  title: 三等舱
+- type: works
+  id: work-049
+  title: 小提琴手
+- type: movements
+  id: movement-015
+  title: 杜塞尔多夫学派
+- type: photographers
+  id: lai-fong
+  title: 赖阿芳（阿芳照相馆）
 ---
-
-
 
 ## 中文
 

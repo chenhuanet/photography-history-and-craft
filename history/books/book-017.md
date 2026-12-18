@@ -24,9 +24,33 @@ sources:
 group: 摄影书
 year: 1958/1959
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-081
+- work-084
+related_movements:
+- movement-036
+related_photographers:
+- photog-030
+related_lessons:
+- h5-01-photo-history
+- h5-02-photo-history
+related:
+- type: works
+  id: work-081
+  title: 青椒
+- type: works
+  id: work-084
+  title: 裸体
+- type: movements
+  id: movement-036
+  title: 日本战后纪实摄影
+- type: photographers
+  id: photog-030
+  title: 费利克斯·邦菲斯
 ---
-
-
 
 ## 中文
 

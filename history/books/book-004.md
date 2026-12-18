@@ -24,9 +24,33 @@ sources:
 group: 理论文本
 year: '1977'
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-016
+- work-019
+related_movements:
+- expedition
+related_photographers:
+- clarence-h-white
+related_lessons:
+- h1-07-photo-history
+- h1-08-photo-history
+related:
+- type: works
+  id: work-016
+  title: 大金字塔与狮身人面像
+- type: works
+  id: work-019
+  title: 水晶宫
+- type: movements
+  id: expedition
+  title: 极地与探险摄影
+- type: photographers
+  id: clarence-h-white
+  title: 克拉伦斯·H·怀特
 ---
-
-
 
 ## 中文
 

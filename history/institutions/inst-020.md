@@ -12,7 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 1978 Mirrors and Windows：MoMA 美国摄影的法镜与窗。
-  en: 'Mirrors and Windows: a photography institution, exhibition or market entry; see the entry body for its history and impact.'
+  en: 'Mirrors and Windows: a photography institution, exhibition or market entry; see the entry body for its history and
+    impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -24,9 +25,30 @@ sources:
 group: 里程碑展览
 year: '1978'
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-115
+related_movements:
+- conceptual
+related_photographers:
+- photog-013
+- photog-014
+related_lessons:
+- h5-07-photo-history
+related:
+- type: works
+  id: work-115
+  title: 纽约
+- type: movements
+  id: conceptual
+  title: 观念摄影
+- type: photographers
+  id: photog-013
+  title: 威廉·亨利·杰克逊
+- type: photographers
+  id: photog-014
+  title: 爱德华·S·柯蒂斯
 ---
-
-
 
 ## 中文
 

@@ -25,8 +25,25 @@ year: '1910'
 photographer: 伊莫金·坎宁安
 era: v3
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 伊莫金·坎宁安的《摄影师自拍》（1910）。
+related:
+- type: works
+  id: work-071
+  title: 帝国大厦施工
+- type: works
+  id: work-072
+  title: 旧金山的马格努斯
+- type: movements
+  id: movement-041
+  title: 医学摄影
 ---
-
 
 ## 中文
 

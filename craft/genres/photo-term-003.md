@@ -3,7 +3,7 @@ id: photo-term-003
 collection: craft
 title_zh: 人像摄影
 title_en: Portrait Photography
-dek_zh: 人像摄影：定义、操作要点、常见误区与关联课程。
+dek_zh: 以人的外貌、神态、身份或关系为核心的摄影类型，依赖光线、姿态、镜头选择与信任建立。
 dek_en: 'Portrait Photography: definition, practical points, common mistakes and related
   lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+以人的外貌、神态、身份或关系为核心的摄影类型，依赖光线、姿态、镜头选择与信任建立。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

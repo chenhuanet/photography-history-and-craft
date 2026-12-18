@@ -3,7 +3,7 @@ id: photo-term-098
 collection: craft
 title_zh: 光线衰减
 title_en: Light Falloff
-dek_zh: 光线衰减：定义、操作要点、常见误区与关联课程。
+dek_zh: 光强随距离增加而下降，以及由亮到暗的过渡速度；近距离柔光衰减更快、塑形更强。
 dek_en: 'Light Falloff: definition, practical points, common mistakes and related
   lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+光强随距离增加而下降，以及由亮到暗的过渡速度；近距离柔光衰减更快、塑形更强。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

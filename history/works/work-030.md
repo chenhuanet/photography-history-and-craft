@@ -25,8 +25,25 @@ year: '1855'
 photographer: 罗杰·芬顿
 era: v2
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 罗杰·芬顿的《巴拉克拉瓦港》（1855）。
+related:
+- type: works
+  id: work-031
+  title: 邦联俘虏
+- type: works
+  id: work-032
+  title: 克什米尔风光
+- type: movements
+  id: stereograph
+  title: 立体照片
 ---
-
 
 ## 中文
 

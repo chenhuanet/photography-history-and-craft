@@ -24,9 +24,35 @@ sources:
 group: B 镜头与光学
 era: 1902 年
 object_type: 摄影技术器材
+diagram: 以「天塞镜头」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-022
+- work-029
+related_movements:
+- movement-009
+- movement-014
+related_lessons:
+- h3-06-photo-history
+- h3-07-photo-history
+- h3-08-photo-history
+related:
+- type: works
+  id: work-022
+  title: 亚伯拉罕·林肯肖像
+- type: works
+  id: work-029
+  title: 阴影之谷
+- type: movements
+  id: movement-009
+  title: 精确主义
+- type: movements
+  id: movement-014
+  title: 社会风景
 ---
-
-
 
 ## 中文
 

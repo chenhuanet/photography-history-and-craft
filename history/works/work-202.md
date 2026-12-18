@@ -25,8 +25,25 @@ year: 1990 年代
 photographer: 莎莉·曼
 era: v7
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 莎莉·曼的《无题（儿童）》（1990 年代）。
+related:
+- type: works
+  id: work-203
+  title: 无题（风景）
+- type: works
+  id: work-204
+  title: 无题（海滩）
+- type: movements
+  id: movement-005
+  title: 包豪斯摄影
 ---
-
 
 ## 中文
 

@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 2000 年代以后
 object_type: 摄影技术器材
+diagram: 以「无人机与运动相机」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-020
+- work-027
+related_movements:
+- movement-007
+- movement-012
+related_lessons:
+- h3-04-photo-history
+- h3-05-photo-history
+- h3-06-photo-history
+related:
+- type: works
+  id: work-020
+  title: 伦敦暗渠
+- type: works
+  id: work-027
+  title: 上海街景
+- type: movements
+  id: movement-007
+  title: 超现实主义摄影
+- type: movements
+  id: movement-012
+  title: 新彩色摄影
 ---
-
-
 
 ## 中文
 

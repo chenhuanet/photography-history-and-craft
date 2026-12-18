@@ -24,9 +24,33 @@ sources:
 group: 期刊画报
 year: 1950 年以后
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-171
+- work-174
+related_movements:
+- movement-019
+related_photographers:
+- photog-156
+related_lessons:
+- h9-05-photo-history
+- h9-06-photo-history
+related:
+- type: works
+  id: work-171
+  title: 水塔
+- type: works
+  id: work-174
+  title: 巴黎蒙帕纳斯
+- type: movements
+  id: movement-019
+  title: 摆拍与剧场摄影
+- type: photographers
+  id: photog-156
+  title: 塞杜·凯塔
 ---
-
-
 
 ## 中文
 

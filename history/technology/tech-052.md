@@ -24,9 +24,35 @@ sources:
 group: E 印相与输出
 era: 1850—1880 年代
 object_type: 摄影技术器材
+diagram: 以「放大机」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: C
+related_works:
+- work-052
+- work-059
+related_movements:
+- movement-039
+- orientalism
+related_lessons:
+- h7-04-photo-history
+- h7-05-photo-history
+- h7-06-photo-history
+related:
+- type: works
+  id: work-052
+  title: 露水草地
+- type: works
+  id: work-059
+  title: 儿童纺纱工
+- type: movements
+  id: movement-039
+  title: 极地与环北极摄影
+- type: movements
+  id: orientalism
+  title: 东方主义摄影
 ---
-
-
 
 ## 中文
 

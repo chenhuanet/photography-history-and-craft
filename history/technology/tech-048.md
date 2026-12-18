@@ -24,9 +24,35 @@ sources:
 group: D 光与测光
 era: 20 世纪以后
 object_type: 摄影技术器材
+diagram: 以「中灰滤镜（ND/GND）」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-048
+- work-055
+related_movements:
+- movement-035
+- movement-040
+related_lessons:
+- h6-08-photo-history
+- h7-01-photo-history
+- h7-02-photo-history
+related:
+- type: works
+  id: work-048
+  title: 冬季第五大道
+- type: works
+  id: work-055
+  title: 巴黎街头
+- type: movements
+  id: movement-035
+  title: 中国当代摄影
+- type: movements
+  id: movement-040
+  title: 科学摄影
 ---
-
-
 
 ## 中文
 

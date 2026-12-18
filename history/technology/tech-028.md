@@ -24,9 +24,35 @@ sources:
 group: B 镜头与光学
 era: 1990 年代以后
 object_type: 摄影技术器材
+diagram: 以「图像防抖」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-028
+- work-035
+related_movements:
+- movement-015
+- movement-020
+related_lessons:
+- h4-04-photo-history
+- h4-05-photo-history
+- h4-06-photo-history
+related:
+- type: works
+  id: work-028
+  title: 圆明园废墟
+- type: works
+  id: work-035
+  title: 日本手绘照片
+- type: movements
+  id: movement-015
+  title: 杜塞尔多夫学派
+- type: movements
+  id: movement-020
+  title: 女性主义摄影
 ---
-
-
 
 ## 中文
 

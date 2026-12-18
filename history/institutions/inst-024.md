@@ -12,8 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 普利策摄影奖：美国新闻摄影最高奖项之一。
-  en: 'Pulitzer Prize for Photography: a photography institution, exhibition or market entry; see the entry body for its history and
-    impact.'
+  en: 'Pulitzer Prize for Photography: a photography institution, exhibition or market entry; see the entry body for its history
+    and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -25,9 +25,30 @@ sources:
 group: 奖项节展市场
 year: 1942/1968 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-139
+related_movements:
+- movement-009
+related_photographers:
+- photog-033
+- photog-034
+related_lessons:
+- h6-07-photo-history
+related:
+- type: works
+  id: work-139
+  title: 无题（广岛）
+- type: movements
+  id: movement-009
+  title: 精确主义
+- type: photographers
+  id: photog-033
+  title: 乔治·华盛顿·威尔逊
+- type: photographers
+  id: photog-034
+  title: 罗伯特·麦克弗森
 ---
-
-
 
 ## 中文
 

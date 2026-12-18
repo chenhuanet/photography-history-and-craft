@@ -25,8 +25,25 @@ year: '1860'
 photographer: 费利切·贝亚托
 era: v2
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 费利切·贝亚托的《圆明园废墟》（1860）。
+related:
+- type: works
+  id: work-029
+  title: 阴影之谷
+- type: works
+  id: work-030
+  title: 巴拉克拉瓦港
+- type: movements
+  id: movement-008
+  title: 新客观主义
 ---
-
 
 ## 中文
 

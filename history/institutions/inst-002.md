@@ -12,8 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 大都会艺术博物馆摄影部：大都会博物馆摄影收藏与展览体系。
-  en: 'Met Department of Photographs: a photography institution, exhibition or market entry; see the entry body for its history and
-    impact.'
+  en: 'Met Department of Photographs: a photography institution, exhibition or market entry; see the entry body for its history
+    and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -25,9 +25,30 @@ sources:
 group: 博物馆与机构
 year: 1992 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-007
+related_movements:
+- colour
+related_photographers:
+- andreas-gursky
+- ansel-adams
+related_lessons:
+- h1-03-photo-history
+related:
+- type: works
+  id: work-007
+  title: 塞特的大浪
+- type: movements
+  id: colour
+  title: 彩色摄影
+- type: photographers
+  id: andreas-gursky
+  title: 安德烈亚斯·古尔斯基
+- type: photographers
+  id: ansel-adams
+  title: 安塞尔·亚当斯
 ---
-
-
 
 ## 中文
 

@@ -25,8 +25,25 @@ year: 1870 年代
 photographer: 乔治·华盛顿·威尔逊
 era: v2
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 乔治·华盛顿·威尔逊的《维多利亚瀑布》（1870 年代）。
+related:
+- type: works
+  id: work-039
+  title: 尼亚加拉瀑布
+- type: works
+  id: work-040
+  title: 罗马圣彼得大教堂
+- type: movements
+  id: movement-006
+  title: 达达主义摄影
 ---
-
 
 ## 中文
 

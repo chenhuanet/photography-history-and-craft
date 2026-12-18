@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 19 世纪至今
 object_type: 摄影技术器材
+diagram: 以「大画幅座机」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-014
+- work-021
+related_movements:
+- movement-001
+- movement-006
+related_lessons:
+- h2-06-photo-history
+- h2-07-photo-history
+- h2-08-photo-history
+related:
+- type: works
+  id: work-014
+  title: 消逝的种族
+- type: works
+  id: work-021
+  title: 死去的南方士兵
+- type: movements
+  id: movement-001
+  title: 高艺术摄影
+- type: movements
+  id: movement-006
+  title: 达达主义摄影
 ---
-
-
 
 ## 中文
 

@@ -12,8 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 索尼世界摄影奖：全球摄影比赛与伦敦展览。
-  en: 'Sony World Photography Awards: a photography institution, exhibition or market entry; see the entry body for its history and
-    impact.'
+  en: 'Sony World Photography Awards: a photography institution, exhibition or market entry; see the entry body for its history
+    and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -25,9 +25,30 @@ sources:
 group: 奖项节展市场
 year: 2007 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-175
+related_movements:
+- movement-033
+related_photographers:
+- photog-063
+- photog-064
+related_lessons:
+- h8-03-photo-history
+related:
+- type: works
+  id: work-175
+  title: 斯特拉斯堡
+- type: movements
+  id: movement-033
+  title: 南亚社会纪实摄影
+- type: photographers
+  id: photog-063
+  title: 伊尔塞·宾
+- type: photographers
+  id: photog-064
+  title: 翁贝托·博乔尼
 ---
-
-
 
 ## 中文
 

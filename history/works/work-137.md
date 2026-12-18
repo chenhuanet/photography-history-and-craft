@@ -25,8 +25,25 @@ year: 1950 年代
 photographer: 木村伊兵卫
 era: v5
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 木村伊兵卫的《无题（东京）》（1950 年代）。
+related:
+- type: works
+  id: work-138
+  title: 无题（秋田）
+- type: works
+  id: work-139
+  title: 无题（广岛）
+- type: movements
+  id: movement-031
+  title: 拉美现代主义摄影
 ---
-
 
 ## 中文
 

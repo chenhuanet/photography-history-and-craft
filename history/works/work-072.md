@@ -25,8 +25,25 @@ year: '1920'
 photographer: 伊莫金·坎宁安
 era: v4
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 伊莫金·坎宁安的《旧金山的马格努斯》（1920）。
+related:
+- type: works
+  id: work-073
+  title: 小提琴手的手
+- type: works
+  id: work-074
+  title: 乔治湖
+- type: movements
+  id: straight
+  title: 直接摄影
 ---
-
 
 ## 中文
 

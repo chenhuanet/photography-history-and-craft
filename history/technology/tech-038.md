@@ -24,9 +24,35 @@ sources:
 group: C 胶片与化学
 era: 1946/1970 年代
 object_type: 摄影技术器材
+diagram: 以「埃克塔克罗姆（E-6）」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-038
+- work-045
+related_movements:
+- movement-025
+- movement-030
+related_lessons:
+- h5-06-photo-history
+- h5-07-photo-history
+- h5-08-photo-history
+related:
+- type: works
+  id: work-038
+  title: 维多利亚瀑布
+- type: works
+  id: work-045
+  title: 利物浦码头
+- type: movements
+  id: movement-025
+  title: 后摄影
+- type: movements
+  id: movement-030
+  title: 非洲工作室摄影
 ---
-
-
 
 ## 中文
 

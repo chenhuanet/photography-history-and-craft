@@ -25,8 +25,25 @@ year: '1928'
 photographer: 安德烈·柯特兹
 era: v4
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 安德烈·柯特兹的《叉子》（1928）。
+related:
+- type: works
+  id: work-091
+  title: 巴黎夜景
+- type: works
+  id: work-092
+  title: 夜行
+- type: movements
+  id: movement-028
+  title: 时尚摄影
 ---
-
 
 ## 中文
 

@@ -12,7 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 芝加哥艺术学院：摄影与东亚艺术收藏、学院体系。
-  en: 'Art Institute of Chicago: a photography institution, exhibition or market entry; see the entry body for its history and impact.'
+  en: 'Art Institute of Chicago: a photography institution, exhibition or market entry; see the entry body for its history
+    and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -24,9 +25,30 @@ sources:
 group: 博物馆与机构
 year: 1879 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-061
+related_movements:
+- movement-028
+related_photographers:
+- hiroshi-sugimoto
+- horace-nicholls
+related_lessons:
+- h3-05-photo-history
+related:
+- type: works
+  id: work-061
+  title: 唐人街
+- type: movements
+  id: movement-028
+  title: 时尚摄影
+- type: photographers
+  id: hiroshi-sugimoto
+  title: 杉本博司
+- type: photographers
+  id: horace-nicholls
+  title: 霍勒斯·尼科尔斯
 ---
-
-
 
 ## 中文
 

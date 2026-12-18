@@ -3,7 +3,7 @@ id: photo-term-104
 collection: craft
 title_zh: 齿孔
 title_en: Sprocket Holes
-dek_zh: 齿孔：定义、操作要点、常见误区与关联课程。
+dek_zh: 135 与 16mm 胶片边缘用于输片定位的孔洞，间距与尺寸影响相机兼容性。
 dek_en: 'Sprocket Holes: definition, practical points, common mistakes and related
   lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+135 与 16mm 胶片边缘用于输片定位的孔洞，间距与尺寸影响相机兼容性。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

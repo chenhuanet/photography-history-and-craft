@@ -25,8 +25,25 @@ year: 2020 年代
 photographer: 虚拟摄影
 era: v8
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 现代摄影印相
+process: 银盐或彩色/数字输出（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 虚拟摄影的《无题（虚拟）》（2020 年代）。
+related:
+- type: works
+  id: work-226
+  title: 蓝晒植物标本：跨卷
+- type: works
+  id: work-227
+  title: 蛋白印相建筑细部
+- type: movements
+  id: movement-022
+  title: 挑衅派
 ---
-
 
 ## 中文
 

@@ -3,7 +3,7 @@ id: photo-term-069
 collection: craft
 title_zh: 拍摄视角
 title_en: Viewpoint
-dek_zh: 拍摄视角：定义、操作要点、常见误区与关联课程。
+dek_zh: 相机相对被摄体的高度与距离（平视、俯视、仰视等），直接改变权力关系、透视和背景。
 dek_en: 'Viewpoint: definition, practical points, common mistakes and related lessons.'
 date: '2026-12-16'
 ---
@@ -12,6 +12,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+相机相对被摄体的高度与距离（平视、俯视、仰视等），直接改变权力关系、透视和背景。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

@@ -24,9 +24,35 @@ sources:
 group: E 印相与输出
 era: 1990 年代以后
 object_type: 摄影技术器材
+diagram: 以「艺术微喷」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: C
+related_works:
+- work-056
+- work-063
+related_movements:
+- new-topography
+- portrait-studio
+related_lessons:
+- h7-08-photo-history
+- h8-01-photo-history
+- h8-02-photo-history
+related:
+- type: works
+  id: work-056
+  title: 巴黎圣克卢城门
+- type: works
+  id: work-063
+  title: 布拉格街景
+- type: movements
+  id: new-topography
+  title: 新地形摄影
+- type: movements
+  id: portrait-studio
+  title: 工作室肖像
 ---
-
-
 
 ## 中文
 

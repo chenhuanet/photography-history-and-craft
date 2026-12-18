@@ -25,8 +25,25 @@ year: '1865'
 photographer: 亚历山大·加德纳
 era: v2
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 亚历山大·加德纳的《邦联俘虏》（1865）。
+related:
+- type: works
+  id: work-032
+  title: 克什米尔风光
+- type: works
+  id: work-033
+  title: 苏族人营地
+- type: movements
+  id: movement-013
+  title: 快照美学
 ---
-
 
 ## 中文
 

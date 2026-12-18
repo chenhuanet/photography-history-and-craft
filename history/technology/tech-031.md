@@ -24,9 +24,35 @@ sources:
 group: C 胶片与化学
 era: 1839 年
 object_type: 摄影技术器材
+diagram: 以「达盖尔银版」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-031
+- work-038
+related_movements:
+- movement-018
+- movement-023
+related_lessons:
+- h4-07-photo-history
+- h4-08-photo-history
+- h5-01-photo-history
+related:
+- type: works
+  id: work-031
+  title: 邦联俘虏
+- type: works
+  id: work-038
+  title: 维多利亚瀑布
+- type: movements
+  id: movement-018
+  title: 挪用摄影
+- type: movements
+  id: movement-023
+  title: 后现代主义摄影
 ---
-
-
 
 ## 中文
 

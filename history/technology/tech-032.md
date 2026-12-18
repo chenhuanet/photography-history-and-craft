@@ -24,9 +24,35 @@ sources:
 group: C 胶片与化学
 era: 1727 年起
 object_type: 摄影技术器材
+diagram: 以「卤化银感光」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-032
+- work-039
+related_movements:
+- movement-019
+- movement-024
+related_lessons:
+- h4-08-photo-history
+- h5-01-photo-history
+- h5-02-photo-history
+related:
+- type: works
+  id: work-032
+  title: 克什米尔风光
+- type: works
+  id: work-039
+  title: 尼亚加拉瀑布
+- type: movements
+  id: movement-019
+  title: 摆拍与剧场摄影
+- type: movements
+  id: movement-024
+  title: 新纪实
 ---
-
-
 
 ## 中文
 

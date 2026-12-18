@@ -25,8 +25,25 @@ year: '1905'
 photographer: 阿尔弗雷德·施蒂格利茨
 era: v3
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 阿尔弗雷德·施蒂格利茨的《第 291 号画廊》（1905）。
+related:
+- type: works
+  id: work-067
+  title: 画意肖像
+- type: works
+  id: work-068
+  title: 科尼岛
+- type: movements
+  id: movement-028
+  title: 时尚摄影
 ---
-
 
 ## 中文
 

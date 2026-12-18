@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 1932 年起
 object_type: 摄影技术器材
+diagram: 以「康泰克斯」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-010
+- work-017
+related_movements:
+- expedition
+- movement-002
+related_lessons:
+- h2-02-photo-history
+- h2-03-photo-history
+- h2-04-photo-history
+related:
+- type: works
+  id: work-010
+  title: 约翰·赫歇尔爵士肖像
+- type: works
+  id: work-017
+  title: 开罗街景
+- type: movements
+  id: expedition
+  title: 极地与探险摄影
+- type: movements
+  id: movement-002
+  title: 抽象摄影
 ---
-
-
 
 ## 中文
 

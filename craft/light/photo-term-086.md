@@ -3,7 +3,7 @@ id: photo-term-086
 collection: craft
 title_zh: 白平衡
 title_en: White Balance
-dek_zh: 白平衡：定义、操作要点、常见误区与关联课程。
+dek_zh: 让白色物体在照片中还原为中性白的设置，决定整体色彩倾向，也可主动偏离制造冷暖。
 dek_en: 'White Balance: definition, practical points, common mistakes and related
   lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+让白色物体在照片中还原为中性白的设置，决定整体色彩倾向，也可主动偏离制造冷暖。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

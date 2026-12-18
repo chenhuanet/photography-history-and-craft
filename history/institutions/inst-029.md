@@ -12,8 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 平遥国际摄影大展：山西平遥大型摄影节。
-  en: 'Pingyao International Photography Festival: a photography institution, exhibition or market entry; see the entry body for its
-    history and impact.'
+  en: 'Pingyao International Photography Festival: a photography institution, exhibition or market entry; see the entry body
+    for its history and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -25,9 +25,30 @@ sources:
 group: 奖项节展市场
 year: 2001 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-169
+related_movements:
+- movement-029
+related_photographers:
+- photog-058
+- photog-059
+related_lessons:
+- h8-01-photo-history
+related:
+- type: works
+  id: work-169
+  title: 开普莱特
+- type: movements
+  id: movement-029
+  title: 广告摄影
+- type: photographers
+  id: photog-058
+  title: 多拉·玛尔
+- type: photographers
+  id: photog-059
+  title: 埃里希·萨尔omon
 ---
-
-
 
 ## 中文
 

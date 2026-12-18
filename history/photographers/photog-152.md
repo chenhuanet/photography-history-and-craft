@@ -25,8 +25,13 @@ years_zh: 20 世纪以来
 years_en: 20th century onward
 region: 中国
 object_type: 摄影家
+grade: B
+representative_works:
+- work-118
+- work-119
+image_status: needs_hero
+era: 1880-1914
 ---
-
 
 ## 中文
 

@@ -3,7 +3,7 @@ id: photo-term-006
 collection: craft
 title_zh: 柔光
 title_en: Soft Light
-dek_zh: 柔光：定义、操作要点、常见误区与关联课程。
+dek_zh: 大面积或经散射的光源使明暗过渡平缓、阴影边缘模糊，常用于人像与高调画面。
 dek_en: 'Soft Light: definition, practical points, common mistakes and related lessons.'
 date: '2026-12-16'
 ---
@@ -12,6 +12,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+大面积或经散射的光源使明暗过渡平缓、阴影边缘模糊，常用于人像与高调画面。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

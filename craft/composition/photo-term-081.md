@@ -3,7 +3,7 @@ id: photo-term-081
 collection: craft
 title_zh: 放射式构图
 title_en: Radial Composition
-dek_zh: 放射式构图：定义、操作要点、常见误区与关联课程。
+dek_zh: 线条或元素从中心向外扩散或向中心汇聚，形成爆发力、方向感和强烈聚焦。
 dek_en: 'Radial Composition: definition, practical points, common mistakes and related
   lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+线条或元素从中心向外扩散或向中心汇聚，形成爆发力、方向感和强烈聚焦。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

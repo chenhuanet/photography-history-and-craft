@@ -24,9 +24,35 @@ sources:
 group: D 光与测光
 era: 1929 年以后
 object_type: 摄影技术器材
+diagram: 以「闪光灯泡」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-042
+- work-049
+related_movements:
+- movement-029
+- movement-034
+related_lessons:
+- h6-02-photo-history
+- h6-03-photo-history
+- h6-04-photo-history
+related:
+- type: works
+  id: work-042
+  title: 奥斯曼士兵
+- type: works
+  id: work-049
+  title: 小提琴手
+- type: movements
+  id: movement-029
+  title: 广告摄影
+- type: movements
+  id: movement-034
+  title: 东南亚当代摄影
 ---
-
-
 
 ## 中文
 

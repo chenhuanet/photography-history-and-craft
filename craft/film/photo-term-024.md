@@ -3,7 +3,7 @@ id: photo-term-024
 collection: craft
 title_zh: 反转片
 title_en: Slide Film
-dek_zh: 反转片：定义、操作要点、常见误区与关联课程。
+dek_zh: 经 E-6 等工艺直接得到彩色正像的胶片，反差高、色彩浓，对曝光准确度要求严格。
 dek_en: 'Slide Film: definition, practical points, common mistakes and related lessons.'
 date: '2026-12-16'
 ---
@@ -12,6 +12,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+经 E-6 等工艺直接得到彩色正像的胶片，反差高、色彩浓，对曝光准确度要求严格。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

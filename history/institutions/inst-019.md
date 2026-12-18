@@ -24,9 +24,30 @@ sources:
 group: 里程碑展览
 year: '1977'
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-109
+related_movements:
+- calotype
+related_photographers:
+- photog-008
+- photog-009
+related_lessons:
+- h5-05-photo-history
+related:
+- type: works
+  id: work-109
+  title: 迷失的云
+- type: movements
+  id: calotype
+  title: 盐纸/卡罗法
+- type: photographers
+  id: photog-008
+  title: 刘易斯·卡罗尔
+- type: photographers
+  id: photog-009
+  title: 奥斯卡·古斯塔夫·雷兰德
 ---
-
-
 
 ## 中文
 

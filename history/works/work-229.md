@@ -25,8 +25,25 @@ year: 1860 年代
 photographer: 安德烈·迪斯德里
 era: cross
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 安德烈·迪斯德里的《名片照相册页》（1860 年代）。
+related:
+- type: works
+  id: work-230
+  title: 画报跨页排版：新闻与广告
+- type: works
+  id: work-231
+  title: 摄影书跨页：美国人
+- type: movements
+  id: movement-002
+  title: 抽象摄影
 ---
-
 
 ## 中文
 

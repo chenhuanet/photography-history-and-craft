@@ -24,9 +24,35 @@ sources:
 group: F 数字与软件
 era: 1976 年以后
 object_type: 摄影技术器材
+diagram: 以「拜耳阵列与 RAW」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: C
+related_works:
+- work-059
+- work-066
+related_movements:
+- photojournalism
+- social-reform
+related_lessons:
+- h8-03-photo-history
+- h8-04-photo-history
+- h8-05-photo-history
+related:
+- type: works
+  id: work-059
+  title: 儿童纺纱工
+- type: works
+  id: work-066
+  title: 第 291 号画廊
+- type: movements
+  id: photojournalism
+  title: 新闻摄影
+- type: movements
+  id: social-reform
+  title: 社会改良摄影
 ---
-
-
 
 ## 中文
 

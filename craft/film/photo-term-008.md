@@ -3,7 +3,7 @@ id: photo-term-008
 collection: craft
 title_zh: 120 胶片
 title_en: 120 Film
-dek_zh: 120 胶片：定义、操作要点、常见误区与关联课程。
+dek_zh: 宽约 61.5mm 的中画幅卷片，按相机后背可拍 6×4.5、6×6、6×7 等不同画幅。
 dek_en: '120 Film: definition, practical points, common mistakes and related lessons.'
 date: '2026-12-16'
 ---
@@ -12,6 +12,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+宽约 61.5mm 的中画幅卷片，按相机后背可拍 6×4.5、6×6、6×7 等不同画幅。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

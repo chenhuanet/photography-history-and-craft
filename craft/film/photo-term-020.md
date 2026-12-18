@@ -3,7 +3,7 @@ id: photo-term-020
 collection: craft
 title_zh: 彩色负片
 title_en: Colour Negative Film
-dek_zh: 彩色负片：定义、操作要点、常见误区与关联课程。
+dek_zh: 以 C-41 等工艺冲洗的彩色负像胶片，宽容度高、适合扩印，色罩需在扫描时校正。
 dek_en: 'Colour Negative Film: definition, practical points, common mistakes and related
   lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+以 C-41 等工艺冲洗的彩色负像胶片，宽容度高、适合扩印，色罩需在扫描时校正。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

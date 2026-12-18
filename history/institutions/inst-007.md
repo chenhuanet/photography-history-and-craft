@@ -12,8 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 东京都写真美术馆：日本摄影收藏、展览与档案。
-  en: 'Tokyo Metropolitan Museum of Photography: a photography institution, exhibition or market entry; see the entry body for its history
-    and impact.'
+  en: 'Tokyo Metropolitan Museum of Photography: a photography institution, exhibition or market entry; see the entry body
+    for its history and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -25,9 +25,30 @@ sources:
 group: 博物馆与机构
 year: 1990/1995 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-037
+related_movements:
+- movement-012
+related_photographers:
+- edouard-baldus
+- edvard-munch
+related_lessons:
+- h2-05-photo-history
+related:
+- type: works
+  id: work-037
+  title: 阿布辛贝神庙
+- type: movements
+  id: movement-012
+  title: 新彩色摄影
+- type: photographers
+  id: edouard-baldus
+  title: 爱德华·巴尔杜
+- type: photographers
+  id: edvard-munch
+  title: 爱德华·蒙克
 ---
-
-
 
 ## 中文
 

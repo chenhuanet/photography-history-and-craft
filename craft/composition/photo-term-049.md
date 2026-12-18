@@ -3,7 +3,7 @@ id: photo-term-049
 collection: craft
 title_zh: 地平线
 title_en: Horizon Line
-dek_zh: 地平线：定义、操作要点、常见误区与关联课程。
+dek_zh: 天地或空间的分界线；水平放置显安稳，倾斜可制造动势，其高低还改变天空与地面的面积比重。
 dek_en: 'Horizon Line: definition, practical points, common mistakes and related lessons.'
 date: '2026-12-16'
 ---
@@ -12,6 +12,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+天地或空间的分界线；水平放置显安稳，倾斜可制造动势，其高低还改变天空与地面的面积比重。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

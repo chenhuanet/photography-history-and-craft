@@ -83,6 +83,12 @@ related:
   title: 纳达尔
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-149
+- work-150
+image_status: hero_ready
+era: 1800-1860
 ---
 
 ## 中文

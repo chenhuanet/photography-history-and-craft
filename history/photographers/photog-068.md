@@ -25,8 +25,14 @@ years_zh: 20 世纪中后期
 years_en: mid-to-late 20th century
 region: 全球
 object_type: 摄影家
+grade: B
+representative_works:
+- work-110
+- work-111
+- work-146
+image_status: needs_hero
+era: 1880-1914
 ---
-
 
 ## 中文
 

@@ -12,7 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 1937 Photography 1839–1937：MoMA 第一部大型摄影史展览。
-  en: 'Photography 1839–1937: a photography institution, exhibition or market entry; see the entry body for its history and impact.'
+  en: 'Photography 1839–1937: a photography institution, exhibition or market entry; see the entry body for its history and
+    impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -24,9 +25,30 @@ sources:
 group: 里程碑展览
 year: '1937'
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-085
+related_movements:
+- orientalism
+related_photographers:
+- louis-rousselet
+- man-ray
+related_lessons:
+- h4-05-photo-history
+related:
+- type: works
+  id: work-085
+  title: 月升
+- type: movements
+  id: orientalism
+  title: 东方主义摄影
+- type: photographers
+  id: louis-rousselet
+  title: 路易·鲁斯莱
+- type: photographers
+  id: man-ray
+  title: 曼·雷
 ---
-
-
 
 ## 中文
 

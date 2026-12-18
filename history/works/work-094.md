@@ -25,8 +25,25 @@ year: '1936'
 photographer: 罗伯特·卡帕
 era: v4
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 罗伯特·卡帕的《西班牙内战士兵之死》（1936）。
+related:
+- type: works
+  id: work-095
+  title: 诺曼底登陆
+- type: works
+  id: work-096
+  title: 马赛
+- type: movements
+  id: movement-008
+  title: 新客观主义
 ---
-
 
 ## 中文
 

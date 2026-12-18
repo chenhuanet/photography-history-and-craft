@@ -24,9 +24,35 @@ sources:
 group: E 印相与输出
 era: 1880 年代
 object_type: 摄影技术器材
+diagram: 以「半色调网版印刷」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: C
+related_works:
+- work-053
+- work-060
+related_movements:
+- movement-040
+- photo-secession
+related_lessons:
+- h7-05-photo-history
+- h7-06-photo-history
+- h7-07-photo-history
+related:
+- type: works
+  id: work-053
+  title: 水仙花
+- type: works
+  id: work-060
+  title: 小意大利
+- type: movements
+  id: movement-040
+  title: 科学摄影
+- type: movements
+  id: photo-secession
+  title: 摄影分离派
 ---
-
-
 
 ## 中文
 

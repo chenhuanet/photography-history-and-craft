@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 1925 年起
 object_type: 摄影技术器材
+diagram: 以「徕卡 I/II/III（135 旁轴）」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-009
+- work-016
+related_movements:
+- documentary
+- movement-001
+related_lessons:
+- h2-01-photo-history
+- h2-02-photo-history
+- h2-03-photo-history
+related:
+- type: works
+  id: work-009
+  title: 托马斯·卡莱尔肖像
+- type: works
+  id: work-016
+  title: 大金字塔与狮身人面像
+- type: movements
+  id: documentary
+  title: 社会纪实
+- type: movements
+  id: movement-001
+  title: 高艺术摄影
 ---
-
-
 
 ## 中文
 

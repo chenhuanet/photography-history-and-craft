@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 1807 年
 object_type: 摄影技术器材
+diagram: 以「投影描绘器」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-002
+- work-009
+related_movements:
+- calotype
+- daguerreotype
+related_lessons:
+- h1-02-photo-history
+- h1-03-photo-history
+- h1-04-photo-history
+related:
+- type: works
+  id: work-002
+  title: 拉科克修道院的格子窗
+- type: works
+  id: work-009
+  title: 托马斯·卡莱尔肖像
+- type: movements
+  id: calotype
+  title: 盐纸/卡罗法
+- type: movements
+  id: daguerreotype
+  title: 银版摄影
 ---
-
-
 
 ## 中文
 

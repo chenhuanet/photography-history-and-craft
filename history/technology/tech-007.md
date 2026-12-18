@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 1888 年
 object_type: 摄影技术器材
+diagram: 以「柯达 1 号」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-007
+- work-014
+related_movements:
+- daguerreotype
+- institutional
+related_lessons:
+- h1-07-photo-history
+- h1-08-photo-history
+- h2-01-photo-history
+related:
+- type: works
+  id: work-007
+  title: 塞特的大浪
+- type: works
+  id: work-014
+  title: 消逝的种族
+- type: movements
+  id: daguerreotype
+  title: 银版摄影
+- type: movements
+  id: institutional
+  title: 机构与档案摄影
 ---
-
-
 
 ## 中文
 

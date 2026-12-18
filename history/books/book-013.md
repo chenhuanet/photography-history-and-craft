@@ -12,7 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 《塔尔博特《自然之笔》》：第一本附真实照片的出版物，展示摄影用途。
-  en: '"William Henry Fox Talbot, The Pencil of Nature": a photographic text; see the entry body for its content and publishing context.'
+  en: '"William Henry Fox Talbot, The Pencil of Nature": a photographic text; see the entry body for its content and publishing
+    context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -24,9 +25,33 @@ sources:
 group: 摄影书
 year: 1844—1846
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-061
+- work-064
+related_movements:
+- movement-024
+related_photographers:
+- photog-002
+related_lessons:
+- h4-01-photo-history
+- h4-02-photo-history
+related:
+- type: works
+  id: work-061
+  title: 唐人街
+- type: works
+  id: work-064
+  title: 军官与妇女
+- type: movements
+  id: movement-024
+  title: 新纪实
+- type: photographers
+  id: photog-002
+  title: 路易·达盖尔
 ---
-
-
 
 ## 中文
 

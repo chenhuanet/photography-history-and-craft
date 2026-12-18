@@ -24,9 +24,33 @@ sources:
 group: 摄影书
 year: '1938'
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-076
+- work-079
+related_movements:
+- movement-033
+related_photographers:
+- photog-023
+related_lessons:
+- h4-07-photo-history
+- h4-08-photo-history
+related:
+- type: works
+  id: work-076
+  title: 盲妇
+- type: works
+  id: work-079
+  title: 白人阴影
+- type: movements
+  id: movement-033
+  title: 南亚社会纪实摄影
+- type: photographers
+  id: photog-023
+  title: 卡米耶·西尔维
 ---
-
-
 
 ## 中文
 

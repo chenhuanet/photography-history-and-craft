@@ -3,7 +3,7 @@ id: photo-term-022
 collection: craft
 title_zh: 逆光
 title_en: Backlight
-dek_zh: 逆光：定义、操作要点、常见误区与关联课程。
+dek_zh: 光源位于主体后方朝镜头照射，可形成剪影、轮廓光与透亮质感，曝光需兼顾高光。
 dek_en: 'Backlight: definition, practical points, common mistakes and related lessons.'
 date: '2026-12-16'
 ---
@@ -12,6 +12,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+光源位于主体后方朝镜头照射，可形成剪影、轮廓光与透亮质感，曝光需兼顾高光。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

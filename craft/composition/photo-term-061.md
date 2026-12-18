@@ -3,7 +3,7 @@ id: photo-term-061
 collection: craft
 title_zh: 明暗对比
 title_en: Contrast
-dek_zh: 明暗对比：定义、操作要点、常见误区与关联课程。
+dek_zh: 通过亮部与暗部的面积、边缘和强度差建立层次，是黑白与彩色画面共同的结构手段。
 dek_en: 'Contrast: definition, practical points, common mistakes and related lessons.'
 date: '2026-12-16'
 ---
@@ -12,6 +12,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+通过亮部与暗部的面积、边缘和强度差建立层次，是黑白与彩色画面共同的结构手段。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

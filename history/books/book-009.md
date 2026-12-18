@@ -12,8 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 《塞库拉《摄影意义的发明》》：语境、框架与档案如何生产照片意义。
-  en: '"Allan Sekula, The Invention of Photographic Meaning": a photographic text; see the entry body for its content and publishing
-    context.'
+  en: '"Allan Sekula, The Invention of Photographic Meaning": a photographic text; see the entry body for its content and
+    publishing context.'
 - zh: 其核心内容与出版语境见正文。
   en: Its content and publishing context are described in the entry body.
 - zh: 应把文本放回出版、阅读与引用它的制度中理解。
@@ -25,9 +25,33 @@ sources:
 group: 理论文本
 year: '1975'
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-041
+- work-044
+related_movements:
+- movement-012
+related_photographers:
+- john-murray
+related_lessons:
+- h3-01-photo-history
+- h3-02-photo-history
+related:
+- type: works
+  id: work-041
+  title: 雅典卫城
+- type: works
+  id: work-044
+  title: 圣安德鲁斯渔村
+- type: movements
+  id: movement-012
+  title: 新彩色摄影
+- type: photographers
+  id: john-murray
+  title: 约翰·默里
 ---
-
-
 
 ## 中文
 

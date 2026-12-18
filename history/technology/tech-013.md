@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 20 世纪中后期
 object_type: 摄影技术器材
+diagram: 以「中画幅模块相机」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-013
+- work-020
+related_movements:
+- mobile
+- movement-005
+related_lessons:
+- h2-05-photo-history
+- h2-06-photo-history
+- h2-07-photo-history
+related:
+- type: works
+  id: work-013
+  title: 魔鬼塔
+- type: works
+  id: work-020
+  title: 伦敦暗渠
+- type: movements
+  id: mobile
+  title: 手机摄影
+- type: movements
+  id: movement-005
+  title: 包豪斯摄影
 ---
-
-
 
 ## 中文
 

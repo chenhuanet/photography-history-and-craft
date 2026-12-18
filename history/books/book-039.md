@@ -24,9 +24,33 @@ sources:
 group: 期刊画报
 year: 1957 年以后
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-191
+- work-194
+related_movements:
+- movement-031
+related_photographers:
+- photog-184
+related_lessons:
+- h1-05-photo-history
+- h1-06-photo-history
+related:
+- type: works
+  id: work-191
+  title: 透明图像
+- type: works
+  id: work-194
+  title: 街头行人
+- type: movements
+  id: movement-031
+  title: 拉美现代主义摄影
+- type: photographers
+  id: photog-184
+  title: 詹姆斯·韦林
 ---
-
-
 
 ## 中文
 

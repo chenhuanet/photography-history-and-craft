@@ -3,7 +3,7 @@ id: photo-term-041
 collection: craft
 title_zh: 画面纵深
 title_en: Depth in the Frame
-dek_zh: 画面纵深：定义、操作要点、常见误区与关联课程。
+dek_zh: 由前景、中景、背景、光线衰减与焦外层次共同形成的空间延伸感。
 dek_en: 'Depth in the Frame: definition, practical points, common mistakes and related
   lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+由前景、中景、背景、光线衰减与焦外层次共同形成的空间延伸感。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

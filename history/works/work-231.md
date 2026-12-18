@@ -25,8 +25,25 @@ year: '1958'
 photographer: 罗伯特·弗兰克
 era: cross
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 罗伯特·弗兰克的《摄影书跨页：美国人》（1958）。
+related:
+- type: works
+  id: work-232
+  title: 奥托克罗姆彩色试样
+- type: works
+  id: work-233
+  title: 摄影展墙与观看者
+- type: movements
+  id: topographic
+  title: 地形测绘摄影
 ---
-
 
 ## 中文
 

@@ -25,8 +25,13 @@ years_zh: 19 世纪
 years_en: 19th century
 region: 欧洲与北美
 object_type: 摄影家
+grade: B
+representative_works:
+- work-137
+- work-138
+image_status: needs_hero
+era: 1880-1914
 ---
-
 
 ## 中文
 

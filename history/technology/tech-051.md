@@ -24,9 +24,35 @@ sources:
 group: E 印相与输出
 era: 1830 年代以后
 object_type: 摄影技术器材
+diagram: 以「接触印相」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: C
+related_works:
+- work-051
+- work-058
+related_movements:
+- movement-038
+- new-topography
+related_lessons:
+- h7-03-photo-history
+- h7-04-photo-history
+- h7-05-photo-history
+related:
+- type: works
+  id: work-051
+  title: 春霜
+- type: works
+  id: work-058
+  title: 纽约下东区
+- type: movements
+  id: movement-038
+  title: 加勒比与流散摄影
+- type: movements
+  id: new-topography
+  title: 新地形摄影
 ---
-
-
 
 ## 中文
 

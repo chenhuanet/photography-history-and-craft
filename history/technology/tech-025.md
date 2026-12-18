@@ -24,9 +24,35 @@ sources:
 group: B 镜头与光学
 era: 20 世纪中后期
 object_type: 摄影技术器材
+diagram: 以「变焦镜头」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-025
+- work-032
+related_movements:
+- movement-012
+- movement-017
+related_lessons:
+- h4-01-photo-history
+- h4-02-photo-history
+- h4-03-photo-history
+related:
+- type: works
+  id: work-025
+  title: 中国与中国人影像
+- type: works
+  id: work-032
+  title: 克什米尔风光
+- type: movements
+  id: movement-012
+  title: 新彩色摄影
+- type: movements
+  id: movement-017
+  title: 图像的一代
 ---
-
-
 
 ## 中文
 

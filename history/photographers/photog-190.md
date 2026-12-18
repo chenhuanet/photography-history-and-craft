@@ -25,8 +25,13 @@ years_zh: 1980 年代以后
 years_en: after 1980
 region: 全球
 object_type: 摄影家
+grade: B
+representative_works:
+- work-113
+- work-114
+image_status: needs_hero
+era: 1970-1990
 ---
-
 
 ## 中文
 

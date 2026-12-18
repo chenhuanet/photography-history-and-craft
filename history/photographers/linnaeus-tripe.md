@@ -107,6 +107,12 @@ related:
   title: 古斯塔夫·勒·格雷
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-123
+- work-124
+image_status: hero_ready
+era: 1800-1860
 ---
 
 ## 中文

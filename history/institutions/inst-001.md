@@ -12,8 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: MoMA 摄影部：纽约现代艺术博物馆，策展与经典化的核心机构。
-  en: 'MoMA Department of Photography: a photography institution, exhibition or market entry; see the entry body for its history and
-    impact.'
+  en: 'MoMA Department of Photography: a photography institution, exhibition or market entry; see the entry body for its history
+    and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -25,9 +25,30 @@ sources:
 group: 博物馆与机构
 year: 1940 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-001
+related_movements:
+- albumen
+related_photographers:
+- adolphe-braun
+- albert-renger-patzsch
+related_lessons:
+- h1-01-photo-history
+related:
+- type: works
+  id: work-001
+  title: 勒格拉的窗外
+- type: movements
+  id: albumen
+  title: 蛋白印相
+- type: photographers
+  id: adolphe-braun
+  title: 阿道夫·布劳恩
+- type: photographers
+  id: albert-renger-patzsch
+  title: 阿尔伯特·伦格-帕奇
 ---
-
-
 
 ## 中文
 

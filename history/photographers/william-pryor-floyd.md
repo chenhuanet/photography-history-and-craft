@@ -84,6 +84,12 @@ related:
   title: 埃德沃德·迈布里奇
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-035
+- work-036
+image_status: hero_ready
+era: 1800-1860
 ---
 
 ## 中文

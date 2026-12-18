@@ -81,6 +81,11 @@ related:
   title: 霍勒斯·尼科尔斯
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-049
+image_status: hero_ready
+era: 1860-1880
 ---
 
 ## 中文

@@ -12,7 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 阿尔勒摄影节：法国阿尔勒国际摄影节。
-  en: 'Rencontres d''Arles: a photography institution, exhibition or market entry; see the entry body for its history and impact.'
+  en: 'Rencontres d''Arles: a photography institution, exhibition or market entry; see the entry body for its history and
+    impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -24,9 +25,30 @@ sources:
 group: 奖项节展市场
 year: 1970 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-151
+related_movements:
+- movement-017
+related_photographers:
+- photog-043
+- photog-044
+related_lessons:
+- h7-03-photo-history
+related:
+- type: works
+  id: work-151
+  title: 地铁
+- type: movements
+  id: movement-017
+  title: 图像的一代
+- type: photographers
+  id: photog-043
+  title: 亚历山大·罗德琴科
+- type: photographers
+  id: photog-044
+  title: 埃尔·利西茨基
 ---
-
-
 
 ## 中文
 

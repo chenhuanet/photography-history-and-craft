@@ -25,8 +25,25 @@ year: '1868'
 photographer: 费利切·贝亚托
 era: v1
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 费利切·贝亚托的《日本武士》（1868）。
+related:
+- type: works
+  id: work-019
+  title: 水晶宫
+- type: works
+  id: work-020
+  title: 伦敦暗渠
+- type: movements
+  id: movement-025
+  title: 后摄影
 ---
-
 
 ## 中文
 

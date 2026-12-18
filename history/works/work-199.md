@@ -25,8 +25,25 @@ year: 2000 年代
 photographer: 格雷戈里·克鲁德森
 era: v7
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 现代摄影印相
+process: 银盐或彩色/数字输出（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 格雷戈里·克鲁德森的《无题（电影剧照）》（2000 年代）。
+related:
+- type: works
+  id: work-200
+  title: 无题（郊区住宅）
+- type: works
+  id: work-201
+  title: 无题（家庭）
+- type: movements
+  id: street
+  title: 街头摄影
 ---
-
 
 ## 中文
 

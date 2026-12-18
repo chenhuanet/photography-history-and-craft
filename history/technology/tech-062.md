@@ -12,8 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 互联网图库与社交平台：图库、Flickr 与社交网络改变流通与观看。
-  en: 'Online Stock Libraries and Social Platforms: a photographic technology or equipment; see the entry body for its principle and
-    impact.'
+  en: 'Online Stock Libraries and Social Platforms: a photographic technology or equipment; see the entry body for its principle
+    and impact.'
 - zh: 其原理、迭代与使用影响见正文。
   en: Its principle, development and impact are described in the entry body.
 - zh: 技术改变拍摄、流通与观看的可能，应放回制度与使用语境理解。
@@ -25,9 +25,35 @@ sources:
 group: F 数字与软件
 era: 1990 年代以后
 object_type: 摄影技术器材
+diagram: 以「互联网图库与社交平台」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: C
+related_works:
+- work-062
+- work-069
+related_movements:
+- postcard
+- straight
+related_lessons:
+- h8-06-photo-history
+- h8-07-photo-history
+- h8-08-photo-history
+related:
+- type: works
+  id: work-062
+  title: 火车站的马
+- type: works
+  id: work-069
+  title: 纽约宾州车站
+- type: movements
+  id: postcard
+  title: 明信片与大众影像
+- type: movements
+  id: straight
+  title: 直接摄影
 ---
-
-
 
 ## 中文
 

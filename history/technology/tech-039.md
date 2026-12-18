@@ -24,9 +24,35 @@ sources:
 group: C 胶片与化学
 era: 1972 年
 object_type: 摄影技术器材
+diagram: 以「彩色负片（C-41）」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-039
+- work-046
+related_movements:
+- movement-026
+- movement-031
+related_lessons:
+- h5-07-photo-history
+- h5-08-photo-history
+- h6-01-photo-history
+related:
+- type: works
+  id: work-039
+  title: 尼亚加拉瀑布
+- type: works
+  id: work-046
+  title: 三等舱
+- type: movements
+  id: movement-026
+  title: 机构批判
+- type: movements
+  id: movement-031
+  title: 拉美现代主义摄影
 ---
-
-
 
 ## 中文
 

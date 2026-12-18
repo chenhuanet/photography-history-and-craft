@@ -3,7 +3,7 @@ id: photo-term-014
 collection: craft
 title_zh: 辅光
 title_en: Fill Light
-dek_zh: 辅光：定义、操作要点、常见误区与关联课程。
+dek_zh: 用来提亮主光留下的暗部、控制光比并保留细节的次要光源，强度通常低于主光。
 dek_en: 'Fill Light: definition, practical points, common mistakes and related lessons.'
 date: '2026-12-16'
 ---
@@ -12,6 +12,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+用来提亮主光留下的暗部、控制光比并保留细节的次要光源，强度通常低于主光。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

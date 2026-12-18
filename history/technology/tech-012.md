@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 1950—1990 年代
 object_type: 摄影技术器材
+diagram: 以「35mm 单反」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-012
+- work-019
+related_movements:
+- institutional
+- movement-004
+related_lessons:
+- h2-04-photo-history
+- h2-05-photo-history
+- h2-06-photo-history
+related:
+- type: works
+  id: work-012
+  title: 死神收获
+- type: works
+  id: work-019
+  title: 水晶宫
+- type: movements
+  id: institutional
+  title: 机构与档案摄影
+- type: movements
+  id: movement-004
+  title: 构成主义摄影
 ---
-
-
 
 ## 中文
 

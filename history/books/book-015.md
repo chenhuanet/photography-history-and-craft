@@ -24,9 +24,33 @@ sources:
 group: 摄影书
 year: '1929'
 object_type: 摄影文献
+edition: 版本与页码以 sources 所列书目/出版社目录为准
+language: 中文/英文（原著语种以书目为准）
+source_note: 优先引用出版社、博物馆出版物与学术期刊；再版信息须核对版权页。
+related_works:
+- work-071
+- work-074
+related_movements:
+- movement-030
+related_photographers:
+- photog-016
+related_lessons:
+- h4-05-photo-history
+- h4-06-photo-history
+related:
+- type: works
+  id: work-071
+  title: 帝国大厦施工
+- type: works
+  id: work-074
+  title: 乔治湖
+- type: movements
+  id: movement-030
+  title: 非洲工作室摄影
+- type: photographers
+  id: photog-016
+  title: 安托万·克洛德
 ---
-
-
 
 ## 中文
 

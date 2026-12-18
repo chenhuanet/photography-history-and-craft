@@ -24,9 +24,35 @@ sources:
 group: B 镜头与光学
 era: 1840 年
 object_type: 摄影技术器材
+diagram: 以「佩兹瓦尔镜头」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: B
+related_works:
+- work-021
+- work-028
+related_movements:
+- movement-008
+- movement-013
+related_lessons:
+- h3-05-photo-history
+- h3-06-photo-history
+- h3-07-photo-history
+related:
+- type: works
+  id: work-021
+  title: 死去的南方士兵
+- type: works
+  id: work-028
+  title: 圆明园废墟
+- type: movements
+  id: movement-008
+  title: 新客观主义
+- type: movements
+  id: movement-013
+  title: 快照美学
 ---
-
-
 
 ## 中文
 

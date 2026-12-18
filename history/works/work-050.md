@@ -25,8 +25,25 @@ year: '1910'
 photographer: 阿尔文·兰登·科伯恩
 era: v3
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 阿尔文·兰登·科伯恩的《蜘蛛网》（1910）。
+related:
+- type: works
+  id: work-051
+  title: 春霜
+- type: works
+  id: work-052
+  title: 露水草地
+- type: movements
+  id: movement-001
+  title: 高艺术摄影
 ---
-
 
 ## 中文
 

@@ -100,6 +100,12 @@ related:
   title: 威廉·普赖尔·弗洛伊德
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-227
+- work-228
+image_status: hero_ready
+era: 1800-1860
 ---
 
 ## 中文

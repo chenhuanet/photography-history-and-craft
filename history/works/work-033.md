@@ -25,8 +25,25 @@ year: 1870 年代
 photographer: 威廉·亨利·杰克逊
 era: v2
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 威廉·亨利·杰克逊的《苏族人营地》（1870 年代）。
+related:
+- type: works
+  id: work-034
+  title: 优胜美地山谷
+- type: works
+  id: work-035
+  title: 日本手绘照片
+- type: movements
+  id: conceptual
+  title: 观念摄影
 ---
-
 
 ## 中文
 

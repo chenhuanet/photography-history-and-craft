@@ -25,8 +25,25 @@ year: 1826/1827
 photographer: 尼塞福尔·涅普斯
 era: v1
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 尼塞福尔·涅普斯的《勒格拉的窗外》（1826/1827）。
+related:
+- type: works
+  id: work-002
+  title: 拉科克修道院的格子窗
+- type: works
+  id: work-003
+  title: 溺水者自画像
+- type: movements
+  id: movement-011
+  title: 人道主义摄影
 ---
-
 
 ## 中文
 

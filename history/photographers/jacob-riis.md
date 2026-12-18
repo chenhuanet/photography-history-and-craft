@@ -83,6 +83,12 @@ related:
   title: 彼得·亨利·埃默森
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-058
+- work-060
+image_status: hero_ready
+era: 1800-1860
 ---
 
 ## 中文

@@ -3,7 +3,7 @@ id: photo-term-060
 collection: craft
 title_zh: 暗房
 title_en: Darkroom
-dek_zh: 暗房：定义、操作要点、常见误区与关联课程。
+dek_zh: 通过安全灯、放大机与药液完成胶片冲洗和照片放大的遮光操作空间。
 dek_en: 'Darkroom: definition, practical points, common mistakes and related lessons.'
 date: '2026-12-16'
 ---
@@ -12,6 +12,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+通过安全灯、放大机与药液完成胶片冲洗和照片放大的遮光操作空间。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

@@ -24,9 +24,35 @@ sources:
 group: A 相机与机身
 era: 1970—1990 年代
 object_type: 摄影技术器材
+diagram: 以「傻瓜相机」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: A
+related_works:
+- work-016
+- work-023
+related_movements:
+- movement-003
+- movement-008
+related_lessons:
+- h2-08-photo-history
+- h3-01-photo-history
+- h3-02-photo-history
+related:
+- type: works
+  id: work-016
+  title: 大金字塔与狮身人面像
+- type: works
+  id: work-023
+  title: 泰姬陵
+- type: movements
+  id: movement-003
+  title: 新视觉
+- type: movements
+  id: movement-008
+  title: 新客观主义
 ---
-
-
 
 ## 中文
 

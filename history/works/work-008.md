@@ -25,8 +25,25 @@ year: '1845'
 photographer: 希尔与亚当森
 era: v1
 object_type: 摄影名作
+reading_level: A
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 早期摄影印相
+process: 银版/纸基印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 希尔与亚当森的《新港渔妇》（1845）。
+related:
+- type: works
+  id: work-009
+  title: 托马斯·卡莱尔肖像
+- type: works
+  id: work-010
+  title: 约翰·赫歇尔爵士肖像
+- type: movements
+  id: movement-016
+  title: 温哥华学派
 ---
-
 
 ## 中文
 

@@ -3,7 +3,7 @@ id: photo-term-084
 collection: craft
 title_zh: 感光乳剂
 title_en: Photographic Emulsion
-dek_zh: 感光乳剂：定义、操作要点、常见误区与关联课程。
+dek_zh: 涂布在片基上的卤化银晶体与明胶层，决定胶片感光度、颗粒与光谱响应。
 dek_en: 'Photographic Emulsion: definition, practical points, common mistakes and
   related lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+涂布在片基上的卤化银晶体与明胶层，决定胶片感光度、颗粒与光谱响应。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

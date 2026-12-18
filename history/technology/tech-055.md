@@ -24,9 +24,35 @@ sources:
 group: E 印相与输出
 era: 1890—1910 年代
 object_type: 摄影技术器材
+diagram: 以「明信片」的剖面、光路或结构示意为第一配图，附 3—5 个部件标注
+diagram_spec: 示意图优先：标明关键部件、工作流程与时间节点；实物图仅用公版或 CC 授权图。
+image_policy: schematic_first
+region: 跨地域
+grade: C
+related_works:
+- work-055
+- work-062
+related_movements:
+- naturalism
+- pictorialism
+related_lessons:
+- h7-07-photo-history
+- h7-08-photo-history
+- h8-01-photo-history
+related:
+- type: works
+  id: work-055
+  title: 巴黎街头
+- type: works
+  id: work-062
+  title: 火车站的马
+- type: movements
+  id: naturalism
+  title: 自然主义摄影
+- type: movements
+  id: pictorialism
+  title: 画意摄影
 ---
-
-
 
 ## 中文
 

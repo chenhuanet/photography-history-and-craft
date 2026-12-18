@@ -3,7 +3,7 @@ id: photo-term-043
 collection: craft
 title_zh: 时尚摄影
 title_en: Fashion Photography
-dek_zh: 时尚摄影：定义、操作要点、常见误区与关联课程。
+dek_zh: 为服装、造型与品牌塑造视觉形象，强调概念、造型、灯光控制与后期协作。
 dek_en: 'Fashion Photography: definition, practical points, common mistakes and related
   lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+为服装、造型与品牌塑造视觉形象，强调概念、造型、灯光控制与后期协作。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

@@ -25,8 +25,25 @@ year: '1975'
 photographer: 策展实践
 era: cross
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 策展实践的《摄影展墙与观看者》（1975）。
+related:
+- type: works
+  id: work-234
+  title: 《明室》书页与批注
+- type: works
+  id: work-235
+  title: 中国照相馆布景
+- type: movements
+  id: chronophotography
+  title: 连续摄影
 ---
-
 
 ## 中文
 

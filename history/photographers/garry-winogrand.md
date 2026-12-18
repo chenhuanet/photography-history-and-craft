@@ -85,6 +85,13 @@ related:
   title: 皮特·索萨
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-121
+- work-122
+- work-147
+image_status: hero_ready
+era: 1914-1945
 ---
 
 ## 中文

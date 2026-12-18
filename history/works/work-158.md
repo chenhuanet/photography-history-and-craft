@@ -25,8 +25,25 @@ year: 1970—1971
 photographer: 黛安·阿勃丝
 era: v6
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 黛安·阿勃丝的《无题》（1970—1971）。
+related:
+- type: works
+  id: work-159
+  title: 犹太巨人
+- type: works
+  id: work-160
+  title: 新地形学：无题组
+- type: movements
+  id: movement-004
+  title: 构成主义摄影
 ---
-
 
 ## 中文
 

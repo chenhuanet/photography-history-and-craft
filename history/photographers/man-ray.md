@@ -81,6 +81,12 @@ related:
   title: 卡尔·范·韦克滕
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-073
+- work-074
+image_status: hero_ready
+era: 1880-1914
 ---
 
 ## 中文

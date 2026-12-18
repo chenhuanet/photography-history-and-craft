@@ -25,8 +25,25 @@ year: '1910'
 photographer: 阿尔文·兰登·科伯恩
 era: v3
 object_type: 摄影名作
+reading_level: B
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 阿尔文·兰登·科伯恩的《军官与妇女》（1910）。
+related:
+- type: works
+  id: work-065
+  title: 伦敦码头
+- type: works
+  id: work-066
+  title: 第 291 号画廊
+- type: movements
+  id: movement-028
+  title: 时尚摄影
 ---
-
 
 ## 中文
 

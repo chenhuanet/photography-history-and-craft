@@ -12,8 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 盖蒂博物馆/研究所：摄影收藏、保护与艺术史研究。
-  en: 'Getty Museum and Research Institute: a photography institution, exhibition or market entry; see the entry body for its history
-    and impact.'
+  en: 'Getty Museum and Research Institute: a photography institution, exhibition or market entry; see the entry body for
+    its history and impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -25,9 +25,30 @@ sources:
 group: 博物馆与机构
 year: 1953/1982 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-025
+related_movements:
+- movement-004
+related_photographers:
+- cindy-sherman
+- clarence-h-white
+related_lessons:
+- h2-01-photo-history
+related:
+- type: works
+  id: work-025
+  title: 中国与中国人影像
+- type: movements
+  id: movement-004
+  title: 构成主义摄影
+- type: photographers
+  id: cindy-sherman
+  title: 辛迪·舍曼
+- type: photographers
+  id: clarence-h-white
+  title: 克拉伦斯·H·怀特
 ---
-
-
 
 ## 中文
 

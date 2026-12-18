@@ -25,8 +25,25 @@ year: '1971'
 photographer: 威廉·埃格尔斯顿
 era: v6
 object_type: 摄影名作
+reading_level: C
+holding_institution: 馆藏与著录以 sources 所列馆藏记录为准
+medium: 银盐照片
+process: 银盐印相（具体工艺以馆藏著录为准）
+dimensions: 以馆藏著录为准
+record: ''
+image_policy: link_only
+why: 威廉·埃格尔斯顿的《无题（辛辛那提）》（1971）。
+related:
+- type: works
+  id: work-167
+  title: 红色天花板
+- type: works
+  id: work-168
+  title: 密西西比河
+- type: movements
+  id: f64
+  title: f/64 小组
 ---
-
 
 ## 中文
 

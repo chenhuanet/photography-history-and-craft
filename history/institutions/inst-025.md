@@ -12,7 +12,8 @@ license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 key_facts:
 - zh: 哈苏基金会：哈苏摄影奖与哥德堡展览研究。
-  en: 'Hasselblad Foundation: a photography institution, exhibition or market entry; see the entry body for its history and impact.'
+  en: 'Hasselblad Foundation: a photography institution, exhibition or market entry; see the entry body for its history and
+    impact.'
 - zh: 其沿革与影响见正文。
   en: Its history and impact are described in the entry body.
 - zh: 机构通过收藏、展览与评价塑造摄影经典与公众认知。
@@ -24,9 +25,30 @@ sources:
 group: 奖项节展市场
 year: 1979 年
 object_type: 摄影机构展览市场
+source_note: 机构沿革、展览与收藏信息优先采用官网档案、年度报告与馆藏数据库。
+related_works:
+- work-145
+related_movements:
+- movement-013
+related_photographers:
+- photog-038
+- photog-039
+related_lessons:
+- h7-01-photo-history
+related:
+- type: works
+  id: work-145
+  title: 无题（延安）
+- type: movements
+  id: movement-013
+  title: 快照美学
+- type: photographers
+  id: photog-038
+  title: 詹姆斯·华莱士·布莱克
+- type: photographers
+  id: photog-039
+  title: 阿尔弗雷德·哈特
 ---
-
-
 
 ## 中文
 

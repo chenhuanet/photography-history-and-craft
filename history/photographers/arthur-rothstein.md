@@ -100,6 +100,12 @@ related:
   title: 弗兰克·赫尔利
 review_status: ai_pre_review
 updated: '2026-12-01'
+grade: B
+representative_works:
+- work-149
+- work-150
+image_status: hero_ready
+era: 1914-1945
 ---
 
 ## 中文

@@ -3,7 +3,7 @@ id: photo-term-051
 collection: craft
 title_zh: 活动摄影
 title_en: Event Photography
-dek_zh: 活动摄影：定义、操作要点、常见误区与关联课程。
+dek_zh: 记录会议、婚礼或演出的流程与关键瞬间，需要熟悉环节、快速反应与低干扰。
 dek_en: 'Event Photography: definition, practical points, common mistakes and related
   lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+记录会议、婚礼或演出的流程与关键瞬间，需要熟悉环节、快速反应与低干扰。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 

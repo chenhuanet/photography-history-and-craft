@@ -3,7 +3,7 @@ id: photo-term-087
 collection: craft
 title_zh: 观念摄影
 title_en: Conceptual Photography
-dek_zh: 观念摄影：定义、操作要点、常见误区与关联课程。
+dek_zh: 以预先构思的概念为核心，通过摆拍、编排、文字或系列结构传递思想。
 dek_en: 'Conceptual Photography: definition, practical points, common mistakes and
   related lessons.'
 date: '2026-12-16'
@@ -13,6 +13,10 @@ date: '2026-12-16'
 
 
 ## 中文
+
+**词条定义**
+
+以预先构思的概念为核心，通过摆拍、编排、文字或系列结构传递思想。
 
 摄影全科课程配套词条，用于速查概念、操作要点与常见误区。
 
