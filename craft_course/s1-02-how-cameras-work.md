@@ -29,13 +29,23 @@ checklist_en:
 entries:
 - digital-sensor
 - camera-types
+- photo-term-005
+- ball-head
+- salt-print
+- reading-cle-1148e103
 prereq:
 - s1-01-what-is-photography
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
+
+
 
 ## 中文
 
@@ -141,10 +151,10 @@ This lesson covers **How a Camera Forms an Image: Body, Lens, Sensor and Light P
 
 ### Extended note
 
-Practice for "相机怎么成像：机身、镜头、传感器与光路": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
+Practice for "How a Camera Forms an Image: Body, Lens, Sensor and Light Path": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
 
 ### Extended note
 
-Common problems in "相机怎么成像：机身、镜头、传感器与光路": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
+Common problems in "How a Camera Forms an Image: Body, Lens, Sensor and Light Path": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
 
 <!-- auto-expanded-20261217 -->

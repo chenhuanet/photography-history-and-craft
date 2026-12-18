@@ -11,20 +11,20 @@ years_zh: 1840–2000
 years_en: 1840–2000
 difficulty: 入门
 hero: cle-8a1e2b00
-hero_caption_zh: Samuel Bourne，“The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy Peaks
-  of China in the Distance”，1863 or 1866，克利夫兰艺术博物馆。
-hero_caption_en: Samuel Bourne, The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy Peaks
-  of China in the Distance, 1863 or 1866, Cleveland Museum of Art.
+hero_caption_zh: Samuel Bourne，“The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy
+  Peaks of China in the Distance”，1863 or 1866，克利夫兰艺术博物馆。
+hero_caption_en: Samuel Bourne, The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy
+  Peaks of China in the Distance, 1863 or 1866, Cleveland Museum of Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/weather.json
 figures:
 - id: cle-8a1e2b00
   kind: record
   record: cle-8a1e2b00
-  caption_zh: Samuel Bourne，“The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy Peaks of
-    China in the Distance”，1863 or 1866，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy Peaks of
-    China in the Distance, 1863 or 1866, Cleveland Museum of Art.
+  caption_zh: Samuel Bourne，“The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy
+    Peaks of China in the Distance”，1863 or 1866，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, The Upper Himmalayahs. View on the New Road between India and China. Mt. Pangi with the Snowy
+    Peaks of China in the Distance, 1863 or 1866, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-c694d5c2
   kind: record
@@ -88,6 +88,8 @@ updated: '2026-12-17'
 ---
 
 
+
+
 ## 中文
 
 雪、雾、雨、暴风，在照片里既是气氛，也是障碍。早期摄影师要等天气，现代摄影师会追天气。同样的街道，晴天和雪天是两张完全不同的照片，而这种差别往往比构图更能说明地方。
@@ -132,6 +134,14 @@ updated: '2026-12-17'
 
 围绕「天气」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
 
+这一条目把「天气」放回摄影史的具体语境中考察。理解它需要同时关注技术条件、图像的流通方式、拍摄者与被摄者的关系，以及不同地区对同一主题的接受差异。摄影史不是名家与名作的简单串列，而是关于谁能够拍、谁被看见、图像如何被保存和解释的历史；因此分析时应把画面形式与制度、市场和日常生活联系起来。
+
+在图像阅读上，建议先确认拍摄年代、地点、媒介与用途，再观察构图、光线、景深和后期痕迹，最后追问它被刊登、收藏或传播的渠道。同一张照片在展览墙上、报纸版面和社交平台上会获得不同意义，版本、裁切与说明文字都可能改变结论。把「天气」与相邻主题比较，能够看清连续性，也能避免把复杂的地区经验压缩成单一标签。
+
+对创作者与学习者而言，这个主题提供了可操作的观察入口：先做小规模视觉笔记，记录场景、光线与人物关系，再寻找相关摄影书、档案或口述材料进行互证。研究时优先查阅博物馆与图书馆的一手记录，区分事实、推断与评价；引用照片要核对作者、年代、版权与说明来源。若涉及战争、灾难、身体或弱势群体，应遵守同意、最小伤害与文化尊重原则。
+
+最后，评估相关案例时要留出反面证据：哪些照片没有被收入经典、哪些地区的声音依赖翻译与外部策展、技术变化是否改变了拍摄门槛。把这些疑问写进研究笔记，比给出笼统结论更有价值；也能帮助读者在面对新图像时保持方法自觉，而不是被单一叙事带走。
+
 ## English
 
 Snow, fog, rain and storm are atmosphere and obstacle at once. Early photographers waited for weather; modern ones chase it. The same street in sun and in snow yields two entirely different pictures, and that difference often says more about a place than composition does.
@@ -175,3 +185,5 @@ For Weather, return to the linked images, figures and institutions and compare t
 
 
 <!-- guide-expanded-20261217 -->
+
+This topic places Weather within the concrete conditions of photographic history: technology, circulation, the relation between photographer and subject, and regional differences in reception. Reading images requires checking date, place, medium and use, then examining composition, light, depth and processing alongside the channels of publication, exhibition and archiving. Compare it with neighbouring themes to see continuities without reducing regional experience to a label; for research, consult museum and library records and handle sensitive subjects with consent and care.

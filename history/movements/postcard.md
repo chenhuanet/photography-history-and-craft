@@ -26,7 +26,8 @@ figures:
   kind: record
   record: auto-06fb6b4c
   caption_zh: Photochrom Print Collection，“Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland”，1890，维基共享资源。
-  caption_en: Photochrom Print Collection, Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland, 1890, Wikimedia Commons.
+  caption_en: Photochrom Print Collection, Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland, 1890, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-09600962
   kind: record
@@ -105,6 +106,8 @@ class: 媒介
 ---
 
 
+
+
 ## 中文
 
 （本条目为摄影媒介条目，属于「流派与实践」集合中的媒介实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
@@ -168,7 +171,7 @@ class: 媒介
 
 ## English
 
-(This entry is classified as 媒介; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 From the 1890s, advances in printing technology, falling postal rates and the Universal Postal Union's opening of cross-border delivery made the postcard the first image medium to circulate globally. Cities, landmarks, colonies and disasters were compressed into a card of 9 by 14 centimetres; a few lines on the back, a stamp, and away it went. The institutional preconditions of the postcard are specific: the Universal Postal Union set the rules of international mutual exchange in 1869; postal rates fell across countries from the 1870s through the 1890s; Germany issued the first official postcards in the 1890s, followed by the other powers and their colonies. On the printing side, photogravure and lithography compressed images into cards that could be printed in huge runs.
 
@@ -199,6 +202,6 @@ The postcard turned images into sendable everyday objects and established the ma
 
 For the classification of Postcards and Mass Imagery, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Postcards and Mass Imagery depended on, who promoted it, how it changed across regions, and what the label 媒介 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Postcards and Mass Imagery depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Postcards and Mass Imagery may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

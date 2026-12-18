@@ -3,7 +3,12 @@ id: reading-auto-67f9ec22
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-67f9ec22
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 伦敦轰炸如何被拍成可读的废墟？
 

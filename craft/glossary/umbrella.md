@@ -29,6 +29,7 @@ key_facts:
 sources:
 - title: 馆藏对象页：伞灯影室设置
   url: https://commons.wikimedia.org/wiki/File:Photographic_studio_setup.jpg
+- title: The Oxford Companion to the Photograph, 2005
 related:
 - type: glossary
   id: softbox
@@ -45,6 +46,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-10'
 ---
+
+
 
 ## 中文
 

@@ -30,13 +30,24 @@ entries:
 - lens-choice
 - bags
 - backup-body
+- ex-p22
+- dynamic-range
+- photo-term-050
 prereq:
 - s4-08-photo-lesson
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
+
+
+
+
 
 ## 中文
 
@@ -142,10 +153,10 @@ This lesson covers **Lesson 4-9: Lenses and Perspective**. Focus on the decision
 
 ### Extended note
 
-Practice for "镜头配置：一机一镜、定焦组与旅行配置": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
+Practice for "Lesson 4-9: Lenses and Perspective": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
 
 ### Extended note
 
-Common problems in "镜头配置：一机一镜、定焦组与旅行配置": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
+Common problems in "Lesson 4-9: Lenses and Perspective": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
 
 <!-- auto-expanded-20261217 -->

@@ -4,7 +4,12 @@ collection: glossary
 site: photo
 title_zh: 白平衡
 title_en: White Balance
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 
 ## 中文
 

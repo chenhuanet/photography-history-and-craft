@@ -16,9 +16,9 @@ figures:
 - id: craft-white-balance-01
   kind: record
   record: craft-white-balance-01
-  caption_zh: 'MrDerrik，《X-Rite ColorChecker Passport》，2014，维基共享资源。'
-  caption_en: 'MrDerrik, X-rite ColorChecker Passport.jpg, 2014, Wikimedia Commons.'
-  credit: 'MrDerrik · CC BY-SA 4.0 · 维基共享资源'
+  caption_zh: MrDerrik，《X-Rite ColorChecker Passport》，2014，维基共享资源。
+  caption_en: MrDerrik, X-rite ColorChecker Passport.jpg, 2014, Wikimedia Commons.
+  credit: MrDerrik · CC BY-SA 4.0 · 维基共享资源
 key_facts:
 - zh: 白平衡不是修正而是选择：每种光源下“白”的位置不同
   en: 'White balance is choice, not correction: white sits differently under each light'
@@ -29,6 +29,7 @@ key_facts:
 sources:
 - title: Wikimedia Commons：X-rite ColorChecker Passport.jpg
   url: https://commons.wikimedia.org/wiki/File:X-rite_ColorChecker_Passport.jpg
+- title: The Photography Book, Phaidon, 1997
 related:
 - type: color
   id: color-checker
@@ -42,6 +43,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-10'
 ---
+
+
 
 ## 中文
 

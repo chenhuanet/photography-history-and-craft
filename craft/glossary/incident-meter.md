@@ -4,7 +4,12 @@ collection: glossary
 site: photo
 title_zh: 入射式测光
 title_en: Incident Meter
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 
 ## 中文
 

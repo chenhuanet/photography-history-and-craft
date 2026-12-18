@@ -4,7 +4,12 @@ collection: glossary
 site: photo
 title_zh: 互补金属氧化物半导体
 title_en: CMOS
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 
 ## 中文
 

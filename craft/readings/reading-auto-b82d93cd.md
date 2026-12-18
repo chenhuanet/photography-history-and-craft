@@ -3,7 +3,12 @@ id: reading-auto-b82d93cd
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-b82d93cd
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 婴儿纪念照的仪式性从哪里来？
 

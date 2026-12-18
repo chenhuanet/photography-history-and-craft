@@ -4,9 +4,31 @@ collection: craft
 title_zh: 对称构图
 title_en: Symmetry
 dek_zh: 以中轴或中心为基准安排等量形状，产生稳定与仪式感；轻微的不对称可给画面留出自然感。
-dek_en: 'Symmetry: definition, practical points, common mistakes and related lessons.'
+dek_en: 'Symmetry: definition, practical use, common mistakes and related lessons.'
 date: '2026-12-16'
+sources:
+- title: John Szarkowski, The Photographer's Eye, MoMA, 1964
+- title: Michael Freeman, The Photographer's Eye, 2007
+key_facts:
+- zh: 以中轴或中心为基准安排等量形状，产生稳定与仪式感；轻微的不对称可给画面留出自然感。
+  en: 'Symmetry: core definition and scope for field practice.'
+- zh: 练习「对称构图」时固定场景、一次只改一个变量，并记录曝光参数、机位与结果。
+  en: Practise Symmetry with a fixed scene, changing one variable at a time and logging settings and results.
+related:
+- type: glossary
+  id: photo-term-013
+  title: 框架构图
+- type: glossary
+  id: photo-term-017
+  title: 负空间
+- type: glossary
+  id: photo-term-025
+  title: 非对称构图
 ---
+
+
+
+
 
 
 
@@ -41,8 +63,4 @@ date: '2026-12-16'
 
 ## English
 
-
-
-A companion reference entry for quick lookup of concepts, procedures and common mistakes.
-
-<!-- auto-expanded-20261217 -->
+Symmetry is a photography concept used to make deliberate decisions before and after the shutter is pressed. Its core idea is this:  apply it to clarify the subject, the light and the background rather than as a rule to obey mechanically. In practice, test Symmetry in a fixed scene by changing one variable at a time and comparing the results at 100 percent. Record focal length, aperture, shutter speed, ISO and camera position so that success can be repeated. Common mistakes include judging exposure only on the rear screen, overlooking the highlights, confusing shallow depth of field with missed focus, and failing to keep notes. Use it with related composition, lighting and post-processing lessons to build a reliable working method.

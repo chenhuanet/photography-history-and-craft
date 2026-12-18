@@ -3,7 +3,12 @@ id: reading-auto-69831bb8
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-69831bb8
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 火星车如何把另一颗行星变成现场？
 

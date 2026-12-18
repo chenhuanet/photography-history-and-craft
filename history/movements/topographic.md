@@ -32,7 +32,8 @@ figures:
   kind: record
   record: cle-ede88dcd
   caption_zh: Maxime Du Camp，“Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie”，1850，克利夫兰艺术博物馆。
-  caption_en: Maxime Du Camp, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie, 1850, Cleveland Museum of Art.
+  caption_en: Maxime Du Camp, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie, 1850, Cleveland Museum of
+    Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-3aefe8fa
   kind: record
@@ -105,6 +106,8 @@ class: 类型
 ---
 
 
+
+
 ## 中文
 
 （本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
@@ -170,7 +173,7 @@ class: 类型
 
 ## English
 
-(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 The megaliths and temples of Egypt, Palestine and the Nile valley were among the earliest large subjects of paper-based photography. Photographers travelled with tents, chemicals and large cameras, developing negatives one by one, and after returning home printed albums. These albums were both archaeological material and catalogues of imperial knowledge. The position of paper-based photography as an early large subject coincided with the spread of albumen printing in the 1850s: before glass dry plates, wet-plate photographers had to carry a darkroom with the expedition, so the expedition became a mobile laboratory, and temples and megaliths became the most photogenic and also the most administratively valuable subjects.
 
@@ -203,6 +206,6 @@ Survey photography established the model of the image as knowledge infrastructur
 
 For the classification of Topographic Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Topographic Photography depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Topographic Photography depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Topographic Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

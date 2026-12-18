@@ -28,13 +28,23 @@ checklist_en:
 - Noted one change for next time
 entries:
 - camera-types
+- photo-term-017
+- bokeh
+- sepia
+- reading-cle-37a2583b
 prereq:
 - s1-04-first-photo
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
+
+
 ## 中文
 
 ### 本课目标
@@ -145,10 +155,10 @@ This lesson covers **How to Study This Course: Map, Practice and Review**. Focus
 
 ### Extended note
 
-Practice for "这门课怎么学：地图、练习与复盘": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
+Practice for "How to Study This Course: Map, Practice and Review": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
 
 ### Extended note
 
-Common problems in "这门课怎么学：地图、练习与复盘": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
+Common problems in "How to Study This Course: Map, Practice and Review": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
 
 <!-- auto-expanded-20261217 -->

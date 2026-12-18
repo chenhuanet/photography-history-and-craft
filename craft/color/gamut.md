@@ -16,9 +16,9 @@ figures:
 - id: craft-gamut-01
   kind: record
   record: craft-gamut-01
-  caption_zh: 'Unknown author，《潘通色卡样本册》，2005，维基共享资源。'
-  caption_en: 'Unknown author, Nuancier Pantone 2.jpg, 2005, Wikimedia Commons.'
-  credit: 'Unknown author · CC BY-SA 3.0 · 维基共享资源'
+  caption_zh: Unknown author，《潘通色卡样本册》，2005，维基共享资源。
+  caption_en: Unknown author, Nuancier Pantone 2.jpg, 2005, Wikimedia Commons.
+  credit: Unknown author · CC BY-SA 3.0 · 维基共享资源
 key_facts:
 - zh: 色域是子集关系：sRGB ⊂ Adobe RGB ⊂ ProRGB
   en: 'Gamuts nest: sRGB inside Adobe RGB inside ProRGB'
@@ -29,6 +29,7 @@ key_facts:
 sources:
 - title: Wikimedia Commons：Nuancier Pantone 2.jpg
   url: https://commons.wikimedia.org/wiki/File:Nuancier_Pantone_2.jpg
+- title: The Photography Book, Phaidon, 1997
 related:
 - type: color
   id: srgb-adobe
@@ -42,6 +43,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-10'
 ---
+
+
 
 ## 中文
 

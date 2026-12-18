@@ -44,7 +44,8 @@ figures:
   kind: record
   record: auto-63faa2a2
   caption_zh: 作者不详，“Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850”，1850，维基共享资源。
-  caption_en: 作者不详, Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850, 1850, Wikimedia Commons.
+  caption_en: 作者不详, Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850, 1850, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-6d0ec663
   kind: record
@@ -103,6 +104,8 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 class: 工艺
 ---
+
+
 
 
 ## 中文
@@ -168,7 +171,7 @@ class: 工艺
 
 ## English
 
-(This entry is classified as 工艺; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 In 1839 Daguerre announced the daguerreotype: a copper plate silvered, iodized, exposed and developed with mercury vapour. Every image was a unique positive, extremely fine in detail, but unrepeatable, slow to expose and expensive. It was used first for portraits and also to record cities, wars and distant places. On 19 August 1839 the French Academy of Sciences published, in its Comptes rendus, the joint result of Daguerre and Niepce's heir Isene Daguerre; photography thus entered public time. That same year it was brought to America by Eaton and Morse, and the daguerreotype quickly globalized.
 
@@ -199,6 +202,6 @@ The daguerreotype established the first generation of photographic visual langua
 
 For the classification of Daguerreotype, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Daguerreotype depended on, who promoted it, how it changed across regions, and what the label 工艺 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Daguerreotype depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Daguerreotype may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

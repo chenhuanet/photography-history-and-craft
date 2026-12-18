@@ -4,10 +4,31 @@ collection: craft
 title_zh: 人像摄影
 title_en: Portrait Photography
 dek_zh: 以人的外貌、神态、身份或关系为核心的摄影类型，依赖光线、姿态、镜头选择与信任建立。
-dek_en: 'Portrait Photography: definition, practical points, common mistakes and related
-  lessons.'
+dek_en: 'Portrait Photography: definition, practical use, common mistakes and related lessons.'
 date: '2026-12-16'
+sources:
+- title: 'Photography: The Whole Story, Thames & Hudson, 2011'
+- title: The Oxford Companion to the Photograph, 2005
+key_facts:
+- zh: 以人的外貌、神态、身份或关系为核心的摄影类型，依赖光线、姿态、镜头选择与信任建立。
+  en: 'Portrait Photography: core definition and scope for field practice.'
+- zh: 练习「人像摄影」时固定场景、一次只改一个变量，并记录曝光参数、机位与结果。
+  en: Practise Portrait Photography with a fixed scene, changing one variable at a time and logging settings and results.
+related:
+- type: glossary
+  id: photo-term-099
+  title: 演出摄影
+- type: glossary
+  id: photo-term-103
+  title: 战争摄影
+- type: glossary
+  id: photo-term-007
+  title: 风光摄影
 ---
+
+
+
+
 
 
 
@@ -42,8 +63,4 @@ date: '2026-12-16'
 
 ## English
 
-
-
-A companion reference entry for quick lookup of concepts, procedures and common mistakes.
-
-<!-- auto-expanded-20261217 -->
+Portrait Photography is a photography concept used to make deliberate decisions before and after the shutter is pressed. Its core idea is this:  apply it to clarify the subject, the light and the background rather than as a rule to obey mechanically. In practice, test Portrait Photography in a fixed scene by changing one variable at a time and comparing the results at 100 percent. Record focal length, aperture, shutter speed, ISO and camera position so that success can be repeated. Common mistakes include judging exposure only on the rear screen, overlooking the highlights, confusing shallow depth of field with missed focus, and failing to keep notes. Use it with related composition, lighting and post-processing lessons to build a reliable working method.

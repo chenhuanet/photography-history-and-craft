@@ -28,13 +28,23 @@ checklist_en:
 - Noted one change for next time
 entries:
 - camera-types
+- file-naming
+- color-temperature
+- underwater-photography
+- reading-cle-fd3e8dd1
 prereq:
 - s2-08-photo-lesson
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
+
+
 
 ## 中文
 
@@ -144,10 +154,10 @@ This lesson covers **Lesson 2-9: Exposure and Metering**. Focus on the decision 
 
 ### Extended note
 
-Practice for "曝光模式：P/A/S/M 与场景模式": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
+Practice for "Lesson 2-9: Exposure and Metering": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
 
 ### Extended note
 
-Common problems in "曝光模式：P/A/S/M 与场景模式": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
+Common problems in "Lesson 2-9: Exposure and Metering": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
 
 <!-- auto-expanded-20261217 -->

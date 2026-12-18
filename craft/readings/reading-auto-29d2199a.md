@@ -3,7 +3,12 @@ id: reading-auto-29d2199a
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-29d2199a
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 船舶照片记录的是吨位还是时代？
 

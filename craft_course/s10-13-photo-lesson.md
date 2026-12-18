@@ -29,13 +29,23 @@ checklist_en:
 entries:
 - proofing
 - licensing
+- photo-term-069
+- ccd
+- telephoto
+- reading-cle-9f6e13af
 prereq:
 - s10-12-photo-lesson
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
+
+
 
 ## 中文
 
@@ -146,10 +156,10 @@ This lesson covers **Lesson 10-13: Post-processing, Output and Presentation**. F
 
 ### Extended note
 
-Practice for "作品集、图片书与线上呈现": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
+Practice for "Lesson 10-13: Post-processing, Output and Presentation": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
 
 ### Extended note
 
-Common problems in "作品集、图片书与线上呈现": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
+Common problems in "Lesson 10-13: Post-processing, Output and Presentation": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
 
 <!-- auto-expanded-20261217 -->

@@ -4,7 +4,12 @@ collection: glossary
 site: photo
 title_zh: 奥托克罗姆
 title_en: Autochrome
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 
 ## 中文
 

@@ -11,10 +11,10 @@ years_zh: 1880–1940
 years_en: 1880–1940
 difficulty: 进阶
 hero: auto-1ee48dde
-hero_caption_zh: Lewis Hine，“Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^ Cherryville,
-  N.C. - NARA - 523111”，1908，维基共享资源。
-hero_caption_en: Lewis Hine, Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^ Cherryville,
-  N.C. - NARA - 523111, 1908, Wikimedia Commons.
+hero_caption_zh: Lewis Hine，“Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^
+  Cherryville, N.C. - NARA - 523111”，1908，维基共享资源。
+hero_caption_en: Lewis Hine, Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 years^
+  Cherryville, N.C. - NARA - 523111, 1908, Wikimedia Commons.
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/photo/social-reform.json
 figures:
@@ -36,16 +36,16 @@ figures:
   kind: record
   record: auto-e9e6f688
   caption_zh: Lewis Hine，“Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 523143”，1908，维基共享资源。
-  caption_en: Lewis Hine, Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 523143, 1908, Wikimedia
-    Commons.
+  caption_en: Lewis Hine, Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 523143,
+    1908, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-0f736617
   kind: record
   record: auto-0f736617
-  caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
-    1909”，1909，维基共享资源。
-  caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
-    1909, 1909, Wikimedia Commons.
+  caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga,
+    January 1909”，1909，维基共享资源。
+  caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga,
+    January 1909, 1909, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-dd3553cd
   kind: record
@@ -63,8 +63,8 @@ figures:
   kind: record
   record: auto-98ea22d5
   caption_zh: Lewis Hine，“"Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From Daylight) by Lewis Hine”，1910，维基共享资源。
-  caption_en: Lewis Hine, "Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From Daylight) by Lewis Hine, 1910, Wikimedia
-    Commons.
+  caption_en: Lewis Hine, "Follow The Gleam", (Welsh Miner In Pennsylvania Coal Mine A Mile From Daylight) by Lewis Hine,
+    1910, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-45d8b80e
   kind: record
@@ -111,6 +111,8 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 class: 类型
 ---
+
+
 
 
 ## 中文
@@ -176,7 +178,7 @@ class: 类型
 
 ## English
 
-(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Child labour, slums, sharecroppers, dole queues: these photographs supplied evidence for inquiry reports, legislative hearings and editorial pages. Photographers were hired by commissions, magazines or government offices; before shooting they decided what was to be proved, then decided whom to photograph and how. Photography thus became part of an argument. The summit of social reform photography was the 1900s to the 1940s: American Progressive-era reform journalists and institutions, such as the National Child Labour Committee and the FSA, treated photographs as evidence for reform. Jacob Riis's How the Other Half Lives of 1890 was the starting point, and Lewis Hine's photographs of child labour pushed legislation directly.
 
@@ -207,6 +209,6 @@ Social reform photography established the institution of the photograph as legis
 
 For the classification of Social Reform Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Social Reform Photography depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Social Reform Photography depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Social Reform Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

@@ -4,7 +4,12 @@ collection: glossary
 site: photo
 title_zh: 树胶重铬酸盐
 title_en: Gum Bichromate
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 
 ## 中文
 

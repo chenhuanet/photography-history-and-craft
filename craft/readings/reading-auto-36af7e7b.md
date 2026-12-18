@@ -3,7 +3,12 @@ id: reading-auto-36af7e7b
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-36af7e7b
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 返回舱如何被拍成一次海上抵达？
 

@@ -28,12 +28,22 @@ checklist_en:
 - Noted one change for next time
 entries:
 - camera-types
+- photo-term-001
+- backup
+- safelight
+- reading-cle-0d6f61d4
 prereq: []
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
+
+
 
 ## 中文
 
@@ -139,10 +149,10 @@ This lesson covers **What Photography Is: A Map of Skills and Genres**. Focus on
 
 ### Extended note
 
-Practice for "摄影是什么：能力地图与常见门类": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
+Practice for "What Photography Is: A Map of Skills and Genres": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
 
 ### Extended note
 
-Common problems in "摄影是什么：能力地图与常见门类": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
+Common problems in "What Photography Is: A Map of Skills and Genres": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
 
 <!-- auto-expanded-20261217 -->

@@ -3,7 +3,12 @@ id: reading-auto-d7e731c9
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-d7e731c9
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 占领者的镜头如何拍被占领者？
 

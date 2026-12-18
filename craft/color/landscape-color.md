@@ -6,21 +6,21 @@ tier: A
 title_zh: 风景色彩
 title_en: Landscape Colour
 dek_zh: 风景色彩的关键不在饱和，而在时刻：日出日落半小时决定色盘。
-dek_en: 'Landscape colour depends less on saturation than on the moment: the half-hour around sunrise
-  decides the palette.'
+dek_en: 'Landscape colour depends less on saturation than on the moment: the half-hour around sunrise decides the palette.'
 difficulty: 入门
 hero: craft-landscape-color-01
 hero_caption_zh: Basile Morin，《琅勃拉邦喀斯特日出》，2020，维基共享资源。
-hero_caption_en: Basile Morin, Karst mountains colorful clouds and mist at sunrise from the top of Mount
-  Nam Xay Vang Vieng Laos.jpg, 2020, Wikimedia Commons.
+hero_caption_en: Basile Morin, Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vieng
+  Laos.jpg, 2020, Wikimedia Commons.
 hero_credit: Basile Morin · CC BY-SA 4.0 · 维基共享资源
 figures:
 - id: craft-landscape-color-01
   kind: record
   record: craft-landscape-color-01
-  caption_zh: 'Basile Morin，《琅勃拉邦喀斯特日出》，2020，维基共享资源。'
-  caption_en: 'Basile Morin, Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vieng Laos.jpg, 2020, Wikimedia Commons.'
-  credit: 'Basile Morin · CC BY-SA 4.0 · 维基共享资源'
+  caption_zh: Basile Morin，《琅勃拉邦喀斯特日出》，2020，维基共享资源。
+  caption_en: Basile Morin, Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vieng Laos.jpg,
+    2020, Wikimedia Commons.
+  credit: Basile Morin · CC BY-SA 4.0 · 维基共享资源
 key_facts:
 - zh: 黄金时刻的色温最低，风景最暖
   en: Golden hour carries the lowest colour temperature — the warmest palette
@@ -29,9 +29,9 @@ key_facts:
 - zh: 白平衡决定风景的“真”与“美”：自动不是答案
   en: White balance decides whether a landscape is true or beautiful; auto is not the answer
 sources:
-- title: Wikimedia Commons：Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam
-    Xay Vang Vieng Laos.jpg
+- title: Wikimedia Commons：Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vieng Laos.jpg
   url: https://commons.wikimedia.org/wiki/File:Karst_mountains_colorful_clouds_and_mist_at_sunrise_from_the_top_of_Mount_Nam_Xay_Vang_Vieng_Laos.jpg
+- title: The Photography Book, Phaidon, 1997
 related:
 - type: color
   id: white-balance
@@ -45,6 +45,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-10'
 ---
+
+
 
 ## 中文
 

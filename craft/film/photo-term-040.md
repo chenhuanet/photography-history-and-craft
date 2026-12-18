@@ -4,9 +4,31 @@ collection: craft
 title_zh: 胶片颗粒
 title_en: Film Grain
 dek_zh: 卤化银颗粒在显影后形成的细小明暗结构，影响质感与清晰度，高感或增感更明显。
-dek_en: 'Film Grain: definition, practical points, common mistakes and related lessons.'
+dek_en: 'Film Grain: definition, practical use, common mistakes and related lessons.'
 date: '2026-12-16'
+sources:
+- title: David Anchell & Bill Troop, The Film Developing Cookbook
+- title: 'Photography: The Whole Story, Thames & Hudson, 2011'
+key_facts:
+- zh: 卤化银颗粒在显影后形成的细小明暗结构，影响质感与清晰度，高感或增感更明显。
+  en: 'Film Grain: core definition and scope for field practice.'
+- zh: 练习「胶片颗粒」时固定场景、一次只改一个变量，并记录曝光参数、机位与结果。
+  en: Practise Film Grain with a fixed scene, changing one variable at a time and logging settings and results.
+related:
+- type: glossary
+  id: photo-term-032
+  title: 电影胶片
+- type: glossary
+  id: photo-term-036
+  title: 胶片感光度
+- type: glossary
+  id: photo-term-044
+  title: 胶片宽容度
 ---
+
+
+
+
 
 
 
@@ -41,8 +63,4 @@ date: '2026-12-16'
 
 ## English
 
-
-
-A companion reference entry for quick lookup of concepts, procedures and common mistakes.
-
-<!-- auto-expanded-20261217 -->
+Film Grain is a photography concept used to make deliberate decisions before and after the shutter is pressed. Its core idea is this:  apply it to clarify the subject, the light and the background rather than as a rule to obey mechanically. In practice, test Film Grain in a fixed scene by changing one variable at a time and comparing the results at 100 percent. Record focal length, aperture, shutter speed, ISO and camera position so that success can be repeated. Common mistakes include judging exposure only on the rear screen, overlooking the highlights, confusing shallow depth of field with missed focus, and failing to keep notes. Use it with related composition, lighting and post-processing lessons to build a reliable working method.

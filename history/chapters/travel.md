@@ -59,49 +59,49 @@ figures:
 - id: auto-31ad0720
   kind: record
   record: auto-31ad0720
-  caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“Tractors from US) - (Marshall Plan Financed
-    Tractors Arrive in France - DPLA - 43e1ae20c441005a708ff110e5537e8d”，1948，维基共享资源。
-  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, Tractors from US) - (Marshall Plan Financed
-    Tractors Arrive in France - DPLA - 43e1ae20c441005a708ff110e5537e8d, 1948, Wikimedia Commons.
+  caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“Tractors from US) - (Marshall Plan
+    Financed Tractors Arrive in France - DPLA - 43e1ae20c441005a708ff110e5537e8d”，1948，维基共享资源。
+  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, Tractors from US) - (Marshall Plan
+    Financed Tractors Arrive in France - DPLA - 43e1ae20c441005a708ff110e5537e8d, 1948, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-450b3d58
   kind: record
   record: auto-450b3d58
-  caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“Marshall Plan Aid to French Tourism Shown at
-    Paris Exhibition - DPLA - 0095045da669c5fb355ee8c9cc768991”，1948，维基共享资源。
-  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, Marshall Plan Aid to French Tourism Shown at
-    Paris Exhibition - DPLA - 0095045da669c5fb355ee8c9cc768991, 1948, Wikimedia Commons.
+  caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“Marshall Plan Aid to French Tourism
+    Shown at Paris Exhibition - DPLA - 0095045da669c5fb355ee8c9cc768991”，1948，维基共享资源。
+  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, Marshall Plan Aid to French Tourism
+    Shown at Paris Exhibition - DPLA - 0095045da669c5fb355ee8c9cc768991, 1948, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-711f3631
   kind: record
   record: auto-711f3631
-  caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“Tractor) - (Marshall Plan Financed Tractors
-    Arrive in France - DPLA - 97fd8543c33a076050221e2496e3377f”，1948，维基共享资源。
-  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, Tractor) - (Marshall Plan Financed Tractors
-    Arrive in France - DPLA - 97fd8543c33a076050221e2496e3377f, 1948, Wikimedia Commons.
+  caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“Tractor) - (Marshall Plan Financed
+    Tractors Arrive in France - DPLA - 97fd8543c33a076050221e2496e3377f”，1948，维基共享资源。
+  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, Tractor) - (Marshall Plan Financed
+    Tractors Arrive in France - DPLA - 97fd8543c33a076050221e2496e3377f, 1948, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-87aad6ae
   kind: record
   record: auto-87aad6ae
-  caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“Life of a Marshall plan Secretary in Paris
-    - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d”，1948，维基共享资源。
-  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, Life of a Marshall plan Secretary in Paris
-    - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d, 1948, Wikimedia Commons.
+  caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“Life of a Marshall plan Secretary
+    in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d”，1948，维基共享资源。
+  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, Life of a Marshall plan Secretary
+    in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d, 1948, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-91185cfe
   kind: record
   record: auto-91185cfe
   caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“Dunkirk) - (Marshall Plan Helps Revive”，1948，维基共享资源。
-  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, Dunkirk) - (Marshall Plan Helps Revive, 1948,
-    Wikimedia Commons.
+  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, Dunkirk) - (Marshall Plan Helps Revive,
+    1948, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-91c1dd15
   kind: record
   record: auto-91c1dd15
-  caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“U. S. Farmers in Europe) - (American Farmers
-    Visit Marshall Plan Countries - DPLA - f0fa78457e1dd580df0a08be0addd5cd”，1948，维基共享资源。
-  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, U. S. Farmers in Europe) - (American Farmers
-    Visit Marshall Plan Countries - DPLA - f0fa78457e1dd580df0a08be0addd5cd, 1948, Wikimedia Commons.
+  caption_zh: Department of State. Agency for International Development. 1961-10/1/1979，“U. S. Farmers in Europe) - (American
+    Farmers Visit Marshall Plan Countries - DPLA - f0fa78457e1dd580df0a08be0addd5cd”，1948，维基共享资源。
+  caption_en: Department of State. Agency for International Development. 1961-10/1/1979, U. S. Farmers in Europe) - (American
+    Farmers Visit Marshall Plan Countries - DPLA - f0fa78457e1dd580df0a08be0addd5cd, 1948, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 旅行摄影与交通、休假制度的扩张同步
@@ -145,6 +145,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-17'
 ---
+
+
 
 
 ## 中文
@@ -216,6 +218,12 @@ updated: '2026-12-17'
 ### 进一步阅读（2）
 
 围绕「旅游与休闲」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
+把「旅游与休闲」放回摄影史的时间线，需要同时考察技术条件、机构网络与观看制度。感光材料与相机更替改变了拍摄速度和成本，报刊、展览与博物馆决定了图像的尺寸、观众和保存方式。讨论具体案例时应注明年代、地点、媒介与用途，区分可核实的事实、当时的说法和后人的解释，避免用今天的设备条件反推过去，也避免把不同地区的经验压成一条单线。
+
+研究「旅游与休闲」时可以并列三类材料：反复被引用的经典作品、当时流行却后来被忽略的商业或业余影像、以及来自边缘群体的档案与口述。三类材料并置常会暴露记忆与档案之间的缝隙：谁被拍进历史，谁只留下背影，谁的照片被误标说明。把这些材料和相邻主题比较，能看清拍摄选择如何与时代观念互相塑造，也能发现跨地区传播中的翻译与误读。
+
+阅读图像时应区分画面、过程与用途。构图、光线、色彩、景深属于画面；委托、授权、现场关系和后期属于过程；展览、新闻、广告、纪念和教育属于用途。三者并不重合：记录照片多年后可能进入艺术史，商业图也可能成为时代证据。对「旅游与休闲」的分析要说明这些转换如何发生，照片从来不是透明窗口，而是被制作、编辑、命名并在特定制度中被使用。
 
 ## English
 

@@ -3,7 +3,12 @@ id: reading-auto-514faacd
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-514faacd
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 港口照片里的货物说明了什么？
 

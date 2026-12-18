@@ -3,7 +3,12 @@ id: reading-auto-df397330
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-df397330
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 极光如何被拍成从轨道看见的地球？
 

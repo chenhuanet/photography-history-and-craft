@@ -4,10 +4,31 @@ collection: craft
 title_zh: 三分法
 title_en: Rule of Thirds
 dek_zh: 把画面横竖各三等分，将主体或关键线条放在三分线及四个交点附近，以建立主次与张力；它是构图启发式，不是必须遵守的铁律。
-dek_en: 'Rule of Thirds: definition, practical points, common mistakes and related
-  lessons.'
+dek_en: 'Rule of Thirds: definition, practical use, common mistakes and related lessons.'
 date: '2026-12-16'
+sources:
+- title: John Szarkowski, The Photographer's Eye, MoMA, 1964
+- title: Michael Freeman, The Photographer's Eye, 2007
+key_facts:
+- zh: 把画面横竖各三等分，将主体或关键线条放在三分线及四个交点附近，以建立主次与张力；它是构图启发式，不是必须遵守的铁律。
+  en: 'Rule of Thirds: core definition and scope for field practice.'
+- zh: 练习「三分法」时固定场景、一次只改一个变量，并记录曝光参数、机位与结果。
+  en: Practise Rule of Thirds with a fixed scene, changing one variable at a time and logging settings and results.
+related:
+- type: glossary
+  id: photo-term-101
+  title: 奇数原则
+- type: glossary
+  id: photo-term-105
+  title: 荷兰角
+- type: glossary
+  id: photo-term-005
+  title: 黄金比例
 ---
+
+
+
+
 
 
 
@@ -42,8 +63,4 @@ date: '2026-12-16'
 
 ## English
 
-
-
-A companion reference entry for quick lookup of concepts, procedures and common mistakes.
-
-<!-- auto-expanded-20261217 -->
+Rule of Thirds is a photography concept used to make deliberate decisions before and after the shutter is pressed. Its core idea is this:  apply it to clarify the subject, the light and the background rather than as a rule to obey mechanically. In practice, test Rule of Thirds in a fixed scene by changing one variable at a time and comparing the results at 100 percent. Record focal length, aperture, shutter speed, ISO and camera position so that success can be repeated. Common mistakes include judging exposure only on the rear screen, overlooking the highlights, confusing shallow depth of field with missed focus, and failing to keep notes. Use it with related composition, lighting and post-processing lessons to build a reliable working method.

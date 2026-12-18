@@ -105,6 +105,8 @@ class: 工艺
 ---
 
 
+
+
 ## 中文
 
 （本条目为摄影工艺条目，属于「流派与实践」集合中的工艺实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
@@ -168,7 +170,7 @@ class: 工艺
 
 ## English
 
-(This entry is classified as 工艺; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 The calotype exposed iodized silver paper to make a paper negative, then contact-printed it onto salt paper. Paper fibres soften edges and blur detail, yet suit portraits and terrain; Talbot's patent limited its spread in Britain, while Hill and Adamson's Scottish portraits left its most moving body of work. It was invented almost at the same time as the daguerreotype: Talbot experimented from 1835, took out a British patent in 1841, and wrote the process up in The Pencil of Nature, published in fascicles from 1844 to 1846, the first book published with photographic illustrations.
 
@@ -199,6 +201,6 @@ The calotype established the negative-to-positive workflow, the basic logic of a
 
 For the classification of Calotype / Salt Print, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Calotype / Salt Print depended on, who promoted it, how it changed across regions, and what the label 工艺 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Calotype / Salt Print depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Calotype / Salt Print may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

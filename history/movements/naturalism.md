@@ -105,6 +105,8 @@ class: 流派
 ---
 
 
+
+
 ## 中文
 
 （本条目为摄影流派条目，属于「流派与实践」集合中的艺术流派，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
@@ -168,7 +170,7 @@ class: 流派
 
 ## English
 
-(This entry is classified as 流派; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Emerson published Naturalistic Photography in 1889, arguing for available light, real settings and selective focus in pictures of peasants and landscape, against pictorial collage and retouching. He later partly withdrew his theory, but the call to nature influenced straight photography. Emerson was a British clergyman and photographer who from the 1880s photographed in the English countryside and the Lake District; his works often appeared as instant scenes, unfinished and in the posture of a snapshot, squarely against the pictorial salon style of the day.
 
@@ -199,6 +201,6 @@ Naturalism pulled photography out of the standards of pictorial painting and pos
 
 For the classification of Naturalistic Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Naturalistic Photography depended on, who promoted it, how it changed across regions, and what the label 流派 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Naturalistic Photography depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Naturalistic Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

@@ -30,13 +30,23 @@ entries:
 - batteries
 - memory-cards
 - tripod-support
+- photo-term-009
+- bellows
+- selenium-toning
+- reading-cle-2a244329
 prereq:
 - s1-02-how-cameras-work
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
+
+
 
 ## 中文
 
@@ -147,10 +157,10 @@ This lesson covers **Holding the Camera: Grip, Viewfinder and Shutter Release**.
 
 ### Extended note
 
-Practice for "拿起相机：握持、取景与按快门": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
+Practice for "Holding the Camera: Grip, Viewfinder and Shutter Release": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
 
 ### Extended note
 
-Common problems in "拿起相机：握持、取景与按快门": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
+Common problems in "Holding the Camera: Grip, Viewfinder and Shutter Release": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
 
 <!-- auto-expanded-20261217 -->

@@ -3,7 +3,12 @@ id: reading-auto-e4a9ef1d
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-e4a9ef1d
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 一张庆祝照片如何把战争结束变成集体情绪？
 

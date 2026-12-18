@@ -4,7 +4,12 @@ collection: glossary
 site: photo
 title_zh: 放大压板
 title_en: Enlarging Easel
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 
 ## 中文
 

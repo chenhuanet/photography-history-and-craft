@@ -28,13 +28,24 @@ checklist_en:
 - Noted one change for next time
 entries:
 - camera-types
+- ex-p17
+- dng
+- photo-term-030
 prereq:
 - s4-03-photo-lesson
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
+
+
+
+
 ## 中文
 
 ### 本课目标
@@ -139,10 +150,10 @@ This lesson covers **Lesson 4-4: Lenses and Perspective**. Focus on the decision
 
 ### Extended note
 
-Practice for "成像质量：锐度、色差、暗角、畸变、眩光": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
+Practice for "Lesson 4-4: Lenses and Perspective": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
 
 ### Extended note
 
-Common problems in "成像质量：锐度、色差、暗角、畸变、眩光": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
+Common problems in "Lesson 4-4: Lenses and Perspective": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
 
 <!-- auto-expanded-20261217 -->

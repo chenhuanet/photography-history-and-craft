@@ -29,13 +29,23 @@ checklist_en:
 entries:
 - exposure-basics
 - common-errors
+- photo-term-013
+- bit-depth
+- sensor
+- reading-cle-30f13fe4
 prereq:
 - s1-03-hold-and-shoot
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
+
+
 
 ## 中文
 
@@ -146,10 +156,10 @@ This lesson covers **Your First Photograph: Making AUTO Work for You**. Focus on
 
 ### Extended note
 
-Practice for "第一张照片：全自动也能拍好": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
+Practice for "Your First Photograph: Making AUTO Work for You": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
 
 ### Extended note
 
-Common problems in "第一张照片：全自动也能拍好": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
+Common problems in "Your First Photograph: Making AUTO Work for You": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
 
 <!-- auto-expanded-20261217 -->

@@ -19,7 +19,12 @@ figures:
   credit: Apollo 8 crewmember Bill Anders · Public domain · 维基共享资源
 review_status: ai_pre_review
 updated: '2026-12-11'
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 
 ### 问题

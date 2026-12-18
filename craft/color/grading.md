@@ -16,9 +16,9 @@ figures:
 - id: craft-grading-01
   kind: record
   record: craft-grading-01
-  caption_zh: 'ProtoplasmaKid，《影像编辑工作坊》，2016，维基共享资源。'
-  caption_en: 'ProtoplasmaKid, Editatona Mujeres en el cine - 8.jpg, 2016, Wikimedia Commons.'
-  credit: 'ProtoplasmaKid · CC BY-SA 4.0 · 维基共享资源'
+  caption_zh: ProtoplasmaKid，《影像编辑工作坊》，2016，维基共享资源。
+  caption_en: ProtoplasmaKid, Editatona Mujeres en el cine - 8.jpg, 2016, Wikimedia Commons.
+  credit: ProtoplasmaKid · CC BY-SA 4.0 · 维基共享资源
 key_facts:
 - zh: 先校正再创作：白平衡与曝光对了，调色才有地基
   en: 'Correct first, create second: grading needs a clean foundation'
@@ -29,6 +29,7 @@ key_facts:
 sources:
 - title: Wikimedia Commons：Editatona Mujeres en el cine - 8.jpg
   url: https://commons.wikimedia.org/wiki/File:Editatona_Mujeres_en_el_cine_-_8.jpg
+- title: The Photography Book, Phaidon, 1997
 related:
 - type: color
   id: split-toning
@@ -42,6 +43,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-10'
 ---
+
+
 
 ## 中文
 

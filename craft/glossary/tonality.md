@@ -13,8 +13,7 @@ figures:
   kind: diagram
   src: /assets/diagrams/zone-system.svg
   caption_zh: 示意图：区域系统把影调分成 0–10 级，从纯黑到纯白。非历史照片，用于说明概念。
-  caption_en: 'Diagram: the Zone System divides tone into steps 0–10, from black to white. Not a historical
-    photograph.'
+  caption_en: 'Diagram: the Zone System divides tone into steps 0–10, from black to white. Not a historical photograph.'
   credit: 本站绘制 · 示意图
 key_facts:
 - zh: 区域系统把影调分成 0（纯黑）到 X（纯白）共 11 级
@@ -23,7 +22,9 @@ key_facts:
   en: 'Squint at a black-and-white photo: the remaining shapes are its tonal structure'
 - zh: 影调平坦适合安静题材，级差大冲击力强但细节少
   en: Flat tonality suits quiet subjects; high contrast hits harder but holds less detail
-sources: []
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 related:
 - type: glossary
   id: histogram
@@ -40,6 +41,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-10'
 ---
+
+
 
 ## 中文
 

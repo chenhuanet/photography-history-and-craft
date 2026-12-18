@@ -10,16 +10,16 @@ dek_en: sRGB is the web's common tongue, Adobe RGB print's dialect; pick wrong a
 difficulty: 入门
 hero: craft-srgb-adobe-01
 hero_caption_zh: 'Unknown Unknown origial uploader: Céréales Killer derivative work: MagentaGreen，《潘通色卡裁切样本》，2015，维基共享资源。'
-hero_caption_en: 'Unknown Unknown origial uploader: Céréales Killer derivative work: MagentaGreen, Nuancier
-  Pantone 2 (Cut out).jpg, 2015, Wikimedia Commons.'
-hero_credit: 'Unknown Unknown origial uploader: Céréales Killer derivative work: MagentaGreen · CC BY-SA
-  3.0 · 维基共享资源'
+hero_caption_en: 'Unknown Unknown origial uploader: Céréales Killer derivative work: MagentaGreen, Nuancier Pantone 2 (Cut
+  out).jpg, 2015, Wikimedia Commons.'
+hero_credit: 'Unknown Unknown origial uploader: Céréales Killer derivative work: MagentaGreen · CC BY-SA 3.0 · 维基共享资源'
 figures:
 - id: craft-srgb-adobe-01
   kind: record
   record: craft-srgb-adobe-01
   caption_zh: 'Unknown Unknown origial uploader: Céréales Killer derivative work: MagentaGreen，《潘通色卡裁切样本》，2015，维基共享资源。'
-  caption_en: 'Unknown Unknown origial uploader: Céréales Killer derivative work: MagentaGreen, Nuancier Pantone 2 (Cut out).jpg, 2015, Wikimedia Commons.'
+  caption_en: 'Unknown Unknown origial uploader: Céréales Killer derivative work: MagentaGreen, Nuancier Pantone 2 (Cut out).jpg,
+    2015, Wikimedia Commons.'
   credit: 'Unknown Unknown origial uploader: Céréales Killer derivative work: MagentaGreen · CC BY-SA 3.0 · 维基共享资源'
 key_facts:
 - zh: sRGB 色域窄但通用：所有浏览器与设备默认认它
@@ -31,6 +31,7 @@ key_facts:
 sources:
 - title: Wikimedia Commons：Nuancier Pantone 2 (Cut out).jpg
   url: https://commons.wikimedia.org/wiki/File:Nuancier_Pantone_2_(Cut_out).jpg
+- title: The Photography Book, Phaidon, 1997
 related:
 - type: color
   id: gamut
@@ -44,6 +45,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-10'
 ---
+
+
 
 ## 中文
 

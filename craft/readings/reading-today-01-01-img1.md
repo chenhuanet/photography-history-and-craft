@@ -9,8 +9,7 @@ dek_zh: 一颗几乎只有几个像素的天体，靠记录字段才被看见。
 dek_en: An object of barely a few pixels, made visible by its record fields.
 hero: today-01-01-img1
 hero_caption_zh: 新视野号巡航期间拍摄的柯伊伯带天体，维基共享资源。
-hero_caption_en: A Kuiper Belt object imaged by NASA's New Horizons during its cruise phase, Wikimedia
-  Commons.
+hero_caption_en: A Kuiper Belt object imaged by NASA's New Horizons during its cruise phase, Wikimedia Commons.
 hero_credit: NASA · Public domain · 维基共享资源
 figures:
 - id: today-01-01-img1
@@ -20,7 +19,12 @@ figures:
   credit: NASA · Public domain · 维基共享资源
 review_status: ai_pre_review
 updated: '2026-12-11'
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 
 ### 问题

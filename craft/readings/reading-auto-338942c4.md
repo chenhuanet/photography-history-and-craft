@@ -3,7 +3,12 @@ id: reading-auto-338942c4
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-338942c4
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 通商口岸的照片是给谁看的？
 

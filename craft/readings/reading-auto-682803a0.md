@@ -3,7 +3,12 @@ id: reading-auto-682803a0
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-682803a0
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 一场工会大会如何被拍成集体身体？
 

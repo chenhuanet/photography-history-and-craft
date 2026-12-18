@@ -3,7 +3,12 @@ id: reading-auto-7e476a56
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-7e476a56
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 殖民地建筑如何在照片里被分类？
 

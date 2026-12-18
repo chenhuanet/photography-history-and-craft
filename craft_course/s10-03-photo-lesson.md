@@ -29,13 +29,23 @@ checklist_en:
 entries:
 - bw-conversion
 - srgb-adobe
+- photo-term-029
+- burning
+- shutter
+- reading-cle-5221dbd5
 prereq:
 - s10-02-photo-lesson
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
+
+
 
 ## 中文
 
@@ -150,10 +160,10 @@ This lesson covers **Lesson 10-3: Post-processing, Output and Presentation**. Fo
 
 ### Extended note
 
-Practice for "曲线与色阶": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
+Practice for "Lesson 10-3: Post-processing, Output and Presentation": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
 
 ### Extended note
 
-Common problems in "曲线与色阶": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
+Common problems in "Lesson 10-3: Post-processing, Output and Presentation": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
 
 <!-- auto-expanded-20261217 -->

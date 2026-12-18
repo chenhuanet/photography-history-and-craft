@@ -4,10 +4,31 @@ collection: craft
 title_zh: 放射式构图
 title_en: Radial Composition
 dek_zh: 线条或元素从中心向外扩散或向中心汇聚，形成爆发力、方向感和强烈聚焦。
-dek_en: 'Radial Composition: definition, practical points, common mistakes and related
-  lessons.'
+dek_en: 'Radial Composition: definition, practical use, common mistakes and related lessons.'
 date: '2026-12-16'
+sources:
+- title: John Szarkowski, The Photographer's Eye, MoMA, 1964
+- title: Michael Freeman, The Photographer's Eye, 2007
+key_facts:
+- zh: 线条或元素从中心向外扩散或向中心汇聚，形成爆发力、方向感和强烈聚焦。
+  en: 'Radial Composition: core definition and scope for field practice.'
+- zh: 练习「放射式构图」时固定场景、一次只改一个变量，并记录曝光参数、机位与结果。
+  en: Practise Radial Composition with a fixed scene, changing one variable at a time and logging settings and results.
+related:
+- type: glossary
+  id: photo-term-073
+  title: 裁切
+- type: glossary
+  id: photo-term-077
+  title: 中心构图
+- type: glossary
+  id: photo-term-085
+  title: S 形曲线
 ---
+
+
+
+
 
 
 
@@ -42,8 +63,4 @@ date: '2026-12-16'
 
 ## English
 
-
-
-A companion reference entry for quick lookup of concepts, procedures and common mistakes.
-
-<!-- auto-expanded-20261217 -->
+Radial Composition is a photography concept used to make deliberate decisions before and after the shutter is pressed. Its core idea is this:  apply it to clarify the subject, the light and the background rather than as a rule to obey mechanically. In practice, test Radial Composition in a fixed scene by changing one variable at a time and comparing the results at 100 percent. Record focal length, aperture, shutter speed, ISO and camera position so that success can be repeated. Common mistakes include judging exposure only on the rear screen, overlooking the highlights, confusing shallow depth of field with missed focus, and failing to keep notes. Use it with related composition, lighting and post-processing lessons to build a reliable working method.

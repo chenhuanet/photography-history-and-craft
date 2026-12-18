@@ -12,7 +12,8 @@ years_en: 1850–2026
 difficulty: 进阶
 hero: cle-09ea3bc0
 hero_caption_zh: Samuel Bourne，“Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle”，1863–70，克利夫兰艺术博物馆。
-hero_caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of Art.
+hero_caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum
+  of Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/institutional.json
 figures:
@@ -20,7 +21,8 @@ figures:
   kind: record
   record: cle-09ea3bc0
   caption_zh: Samuel Bourne，“Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of Art.
+  caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of
+    Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-0d92f1c7
   kind: record
@@ -32,8 +34,8 @@ figures:
   kind: record
   record: cle-1233d2c3
   caption_zh: Samuel Bourne，“The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House, 1863–70, Cleveland
-    Museum of Art.
+  caption_en: Samuel Bourne, The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House, 1863–70,
+    Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-1d5901cf
   kind: record
@@ -51,7 +53,8 @@ figures:
   kind: record
   record: cle-43af4872
   caption_zh: Louis-Théophile Marie Rousselet，“An Indigo Factory, Allahabad”，1865–68, published 1869–70，克利夫兰艺术博物馆。
-  caption_en: Louis-Théophile Marie Rousselet, An Indigo Factory, Allahabad, 1865–68, published 1869–70, Cleveland Museum of Art.
+  caption_en: Louis-Théophile Marie Rousselet, An Indigo Factory, Allahabad, 1865–68, published 1869–70, Cleveland Museum
+    of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-7cbe18f0
   kind: record
@@ -104,6 +107,8 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 class: 类型
 ---
+
+
 
 
 ## 中文
@@ -169,7 +174,7 @@ class: 类型
 
 ## English
 
-(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Colonial governments, museums, railway companies and survey offices hired photographers to record territory, monuments, racial types and resources according to lists. Images were numbered, classified and bound into retrievable evidence; they recorded objects and produced objects that could be managed. The scale of such imagery peaked in the second half of the nineteenth century: the Great Trigonometrical Survey of British India, railway companies, museum ethnography departments and geographical societies were the main employers; photographers worked from project lists, and photographs entered archive systems when they came home.
 
@@ -200,6 +205,6 @@ Institutional and archival photography laid the modern system of the image as ev
 
 For the classification of Institutional and Archive Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Institutional and Archive Photography depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Institutional and Archive Photography depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Institutional and Archive Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

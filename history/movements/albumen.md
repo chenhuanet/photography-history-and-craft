@@ -12,7 +12,8 @@ years_en: 1850–1900
 difficulty: 进阶
 hero: cle-09ea3bc0
 hero_caption_zh: Samuel Bourne，“Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle”，1863–70，克利夫兰艺术博物馆。
-hero_caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of Art.
+hero_caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum
+  of Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/albumen.json
 figures:
@@ -20,7 +21,8 @@ figures:
   kind: record
   record: cle-09ea3bc0
   caption_zh: Samuel Bourne，“Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of Art.
+  caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of
+    Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-0d92f1c7
   kind: record
@@ -38,7 +40,8 @@ figures:
   kind: record
   record: cle-30d7dd5e
   caption_zh: Samuel Bourne，“Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi, 1863–70, Cleveland Museum of Art.
+  caption_en: Samuel Bourne, Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi, 1863–70, Cleveland Museum of
+    Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-39b9b5da
   kind: record
@@ -50,7 +53,8 @@ figures:
   kind: record
   record: cle-43af4872
   caption_zh: Louis-Théophile Marie Rousselet，“An Indigo Factory, Allahabad”，1865–68, published 1869–70，克利夫兰艺术博物馆。
-  caption_en: Louis-Théophile Marie Rousselet, An Indigo Factory, Allahabad, 1865–68, published 1869–70, Cleveland Museum of Art.
+  caption_en: Louis-Théophile Marie Rousselet, An Indigo Factory, Allahabad, 1865–68, published 1869–70, Cleveland Museum
+    of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-7cbe18f0
   kind: record
@@ -62,8 +66,8 @@ figures:
   kind: record
   record: cle-1233d2c3
   caption_zh: Samuel Bourne，“The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House, 1863–70, Cleveland
-    Museum of Art.
+  caption_en: Samuel Bourne, The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House, 1863–70,
+    Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 key_facts:
 - zh: 1850 年前后成为商业主流
@@ -104,6 +108,8 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 class: 工艺
 ---
+
+
 
 
 ## 中文
@@ -169,7 +175,7 @@ Bourne、Burke 和 Baldus 的相机跟着贸易、铁路和军队移动。画面
 
 ## English
 
-(This entry is classified as 工艺; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Albumen prints used egg white to bind light-sensitive salts to paper, then exposed the sheet under a glass negative. Cheaper and reproducible than the daguerreotype, they became the most common positive process of the nineteenth century for travel, architecture and colonial survey; the paper base yellows, and detail is less stable than in platinum or silver-gelatin prints. The standard process was fixed in the 1850s: egg white with sodium chloride and potassium iodide was mixed into a coating, dried, and contact-exposed under a glass dry-plate negative; hyposulphite fixed the image and washing removed the surplus salts. The life of a print depended more than anything on thorough washing, since residues are the main cause of later yellowing.
 
@@ -200,6 +206,6 @@ The albumen print turned the photograph from a laboratory product into a commodi
 
 For the classification of Albumen Print, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Albumen Print depended on, who promoted it, how it changed across regions, and what the label 工艺 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Albumen Print depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Albumen Print may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

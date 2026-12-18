@@ -4,9 +4,31 @@ collection: craft
 title_zh: 高调
 title_en: High Key
 dek_zh: 以大面积亮部和浅阴影构成的明亮影调，整体轻快洁净，需要精细控制高光层次。
-dek_en: 'High Key: definition, practical points, common mistakes and related lessons.'
+dek_en: 'High Key: definition, practical use, common mistakes and related lessons.'
 date: '2026-12-16'
+sources:
+- title: 'Fil Hunter, Steven Biver & Paul Fuqua, Light: Science & Magic, 6th ed.'
+- title: The Oxford Companion to the Photograph, 2005
+key_facts:
+- zh: 以大面积亮部和浅阴影构成的明亮影调，整体轻快洁净，需要精细控制高光层次。
+  en: 'High Key: core definition and scope for field practice.'
+- zh: 练习「高调」时固定场景、一次只改一个变量，并记录曝光参数、机位与结果。
+  en: Practise High Key with a fixed scene, changing one variable at a time and logging settings and results.
+related:
+- type: glossary
+  id: photo-term-054
+  title: 反光板
+- type: glossary
+  id: photo-term-058
+  title: 三点布光
+- type: glossary
+  id: photo-term-066
+  title: 低调
 ---
+
+
+
+
 
 
 
@@ -41,8 +63,4 @@ date: '2026-12-16'
 
 ## English
 
-
-
-A companion reference entry for quick lookup of concepts, procedures and common mistakes.
-
-<!-- auto-expanded-20261217 -->
+High Key is a photography concept used to make deliberate decisions before and after the shutter is pressed. Its core idea is this:  apply it to clarify the subject, the light and the background rather than as a rule to obey mechanically. In practice, test High Key in a fixed scene by changing one variable at a time and comparing the results at 100 percent. Record focal length, aperture, shutter speed, ISO and camera position so that success can be repeated. Common mistakes include judging exposure only on the rear screen, overlooking the highlights, confusing shallow depth of field with missed focus, and failing to keep notes. Use it with related composition, lighting and post-processing lessons to build a reliable working method.

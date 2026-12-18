@@ -4,10 +4,31 @@ collection: craft
 title_zh: 极简构图
 title_en: Minimalist Composition
 dek_zh: 用少量元素、大片留白与克制色彩表达核心，靠位置、比例和细节精度取胜。
-dek_en: 'Minimalist Composition: definition, practical points, common mistakes and
-  related lessons.'
+dek_en: 'Minimalist Composition: definition, practical use, common mistakes and related lessons.'
 date: '2026-12-16'
+sources:
+- title: John Szarkowski, The Photographer's Eye, MoMA, 1964
+- title: Michael Freeman, The Photographer's Eye, 2007
+key_facts:
+- zh: 用少量元素、大片留白与克制色彩表达核心，靠位置、比例和细节精度取胜。
+  en: 'Minimalist Composition: core definition and scope for field practice.'
+- zh: 练习「极简构图」时固定场景、一次只改一个变量，并记录曝光参数、机位与结果。
+  en: Practise Minimalist Composition with a fixed scene, changing one variable at a time and logging settings and results.
+related:
+- type: glossary
+  id: photo-term-089
+  title: 图底关系
+- type: glossary
+  id: photo-term-093
+  title: 分层构图
+- type: glossary
+  id: photo-term-101
+  title: 奇数原则
 ---
+
+
+
+
 
 
 
@@ -42,8 +63,4 @@ date: '2026-12-16'
 
 ## English
 
-
-
-A companion reference entry for quick lookup of concepts, procedures and common mistakes.
-
-<!-- auto-expanded-20261217 -->
+Minimalist Composition is a photography concept used to make deliberate decisions before and after the shutter is pressed. Its core idea is this:  apply it to clarify the subject, the light and the background rather than as a rule to obey mechanically. In practice, test Minimalist Composition in a fixed scene by changing one variable at a time and comparing the results at 100 percent. Record focal length, aperture, shutter speed, ISO and camera position so that success can be repeated. Common mistakes include judging exposure only on the rear screen, overlooking the highlights, confusing shallow depth of field with missed focus, and failing to keep notes. Use it with related composition, lighting and post-processing lessons to build a reliable working method.

@@ -27,13 +27,22 @@ checklist_en:
 - Noted one change for next time
 entries:
 - camera-types
+- photo-term-020
+- fill-flash
+- photo-term-078
 prereq:
 - s5-05-photo-lesson
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
+
+
 ## 中文
 
 ### 本课目标
@@ -140,10 +149,10 @@ This lesson covers **Lesson 5-6: Composition and Point of View**. Focus on the d
 
 ### Extended note
 
-Practice for "框架构图与前景": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
+Practice for "Lesson 5-6: Composition and Point of View": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
 
 ### Extended note
 
-Common problems in "框架构图与前景": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
+Common problems in "Lesson 5-6: Composition and Point of View": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
 
 <!-- auto-expanded-20261217 -->

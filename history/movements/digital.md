@@ -12,7 +12,8 @@ years_en: 1990–2026
 difficulty: 进阶
 hero: auto-38fb58fe
 hero_caption_zh: NASA，“Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout”，1990-04-25，维基共享资源。
-hero_caption_en: NASA, Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout, 1990-04-25, Wikimedia Commons.
+hero_caption_en: NASA, Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout, 1990-04-25, Wikimedia
+  Commons.
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/photo/digital.json
 figures:
@@ -20,7 +21,8 @@ figures:
   kind: record
   record: auto-38fb58fe
   caption_zh: NASA，“Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout”，1990-04-25，维基共享资源。
-  caption_en: NASA, Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout, 1990-04-25, Wikimedia Commons.
+  caption_en: NASA, Hubble Space Telescope (HST) grappled by Discovery's RMS during STS-31 checkout, 1990-04-25, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-413b012e
   kind: record
@@ -31,10 +33,10 @@ figures:
 - id: auto-762fbabc
   kind: record
   record: auto-762fbabc
-  caption_zh: John Caldwell, Institute for Space and Terrestrial Science, and York University; and NASA/ESA，“NASA Hubble Space Telescope
-    Photographs Jupiter Aurora (1992-13-62)”，1992，维基共享资源。
-  caption_en: John Caldwell, Institute for Space and Terrestrial Science, and York University; and NASA/ESA, NASA Hubble Space Telescope
-    Photographs Jupiter Aurora (1992-13-62), 1992, Wikimedia Commons.
+  caption_zh: John Caldwell, Institute for Space and Terrestrial Science, and York University; and NASA/ESA，“NASA Hubble Space
+    Telescope Photographs Jupiter Aurora (1992-13-62)”，1992，维基共享资源。
+  caption_en: John Caldwell, Institute for Space and Terrestrial Science, and York University; and NASA/ESA, NASA Hubble Space
+    Telescope Photographs Jupiter Aurora (1992-13-62), 1992, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-9faed094
   kind: record
@@ -58,7 +60,8 @@ figures:
   kind: record
   record: auto-3d26286d
   caption_zh: NASA / JPL-Caltech / SSI / Cornell，“Top view of the rings of Saturn by Cassini - October 10, 2013”，2013，维基共享资源。
-  caption_en: NASA / JPL-Caltech / SSI / Cornell, Top view of the rings of Saturn by Cassini - October 10, 2013, 2013, Wikimedia Commons.
+  caption_en: NASA / JPL-Caltech / SSI / Cornell, Top view of the rings of Saturn by Cassini - October 10, 2013, 2013, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-938fd1ad
   kind: record
@@ -105,6 +108,8 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 class: 媒介
 ---
+
+
 
 
 ## 中文
@@ -170,7 +175,7 @@ class: 媒介
 
 ## English
 
-(This entry is classified as 媒介; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 In the 1990s digital cameras entered news and commerce: sensors replaced film and files replaced negatives. Shooting, transmission, editing and publication were compressed into one chain; every photograph carries metadata, and every one can be altered without trace. The key node was 1975, when Kodak engineer Steven Sasson built the first digital camera prototype, about ten thousand pixels; in the 1990s Nikon and Kodak brought commercial models, and after 2000 sensor costs fell and digital fully took over news, sport and family pictures.
 
@@ -201,6 +206,6 @@ Digital photography turned photography from a scarce craft into a daily act; the
 
 For the classification of Digital Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Digital Photography depended on, who promoted it, how it changed across regions, and what the label 媒介 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Digital Photography depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Digital Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

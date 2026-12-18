@@ -12,7 +12,8 @@ years_en: 1850–1930
 difficulty: 进阶
 hero: auto-e4e1a39e
 hero_caption_zh: Underwood & Underwood，“Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707”，1900，维基共享资源。
-hero_caption_en: Underwood & Underwood, Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707, 1900, Wikimedia Commons.
+hero_caption_en: Underwood & Underwood, Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707, 1900, Wikimedia
+  Commons.
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/photo/stereograph.json
 figures:
@@ -26,49 +27,52 @@ figures:
   kind: record
   record: auto-ea976872
   caption_zh: Underwood & Underwood，“Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707.II”，1900，维基共享资源。
-  caption_en: Underwood & Underwood, Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707.II, 1900, Wikimedia Commons.
+  caption_en: Underwood & Underwood, Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707.II, 1900, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-34c11ee6
   kind: record
   record: auto-34c11ee6
   caption_zh: Underwood & Underwood.，“View of interior of grocery store, from outside, Guayaquil, Ecuador”，1907，维基共享资源。
-  caption_en: Underwood & Underwood., View of interior of grocery store, from outside, Guayaquil, Ecuador, 1907, Wikimedia Commons.
+  caption_en: Underwood & Underwood., View of interior of grocery store, from outside, Guayaquil, Ecuador, 1907, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-20213275
   kind: record
   record: auto-20213275
   caption_zh: Underwood & Underwood, copyright claimant，“Shackleton's expedition to the Antarctic a titanic upheaval.”，1916，维基共享资源。
-  caption_en: Underwood & Underwood, copyright claimant, Shackleton's expedition to the Antarctic a titanic upheaval., 1916, Wikimedia
-    Commons.
+  caption_en: Underwood & Underwood, copyright claimant, Shackleton's expedition to the Antarctic a titanic upheaval., 1916,
+    Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-a592f788
   kind: record
   record: auto-a592f788
   caption_zh: Underwood & Underwood, copyright claimant，“Shackleton's expedition to the Antarctic terrors of the Weddell Sea.”，1916，维基共享资源。
-  caption_en: Underwood & Underwood, copyright claimant, Shackleton's expedition to the Antarctic terrors of the Weddell Sea., 1916,
-    Wikimedia Commons.
+  caption_en: Underwood & Underwood, copyright claimant, Shackleton's expedition to the Antarctic terrors of the Weddell Sea.,
+    1916, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-e333129e
   kind: record
   record: auto-e333129e
-  caption_zh: Underwood & Underwood, copyright claimant，“Shackleton's expedition to the Antarctic Endurance squeezed between an ice
-    jam.”，1916，维基共享资源。
-  caption_en: Underwood & Underwood, copyright claimant, Shackleton's expedition to the Antarctic Endurance squeezed between an ice
-    jam., 1916, Wikimedia Commons.
+  caption_zh: Underwood & Underwood, copyright claimant，“Shackleton's expedition to the Antarctic Endurance squeezed between
+    an ice jam.”，1916，维基共享资源。
+  caption_en: Underwood & Underwood, copyright claimant, Shackleton's expedition to the Antarctic Endurance squeezed between
+    an ice jam., 1916, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-768d5a68
   kind: record
   record: auto-768d5a68
   caption_zh: Underwood & Underwood，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925”，1925，维基共享资源。
-  caption_en: Underwood & Underwood, Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925, 1925,
-    Wikimedia Commons.
+  caption_en: Underwood & Underwood, Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925,
+    1925, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-8946f96e
   kind: record
   record: auto-8946f96e
-  caption_zh: Underwood & Underwood，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925 (MIT Museum)”，1925，维基共享资源。
-  caption_en: Underwood & Underwood, Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925 (MIT Museum),
-    1925, Wikimedia Commons.
+  caption_zh: Underwood & Underwood，“Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925
+    (MIT Museum)”，1925，维基共享资源。
+  caption_en: Underwood & Underwood, Li Fu Lee at the Massachusetts Institute of Technology's radio experiment station, 1925
+    (MIT Museum), 1925, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 立体照片依靠双镜头视差产生深度
@@ -109,6 +113,8 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 class: 媒介
 ---
+
+
 
 
 ## 中文
@@ -174,7 +180,7 @@ class: 媒介
 
 ## English
 
-(This entry is classified as 媒介; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Two lenses, two viewpoints, one diptych photograph to be viewed against a hand-held or standing viewer, and the picture gains depth. From the 1850s stereographs became the everyday entertainment of middle-class households and the earliest large-scale image publishing industry. The invention of the stereoscope preceded photography itself: in 1838 Charles Wheatstone invented the reflective stereoscope, proving that binocular parallax produces the sense of depth. Photographic stereoscopes appeared in the 1850s, and twin-lens cameras, as in the New York Brewster type, pressed the left and right photographs onto one card; the viewer turned from an optical toy into a home cinema.
 
@@ -205,6 +211,6 @@ The stereograph was the first large-scale image publishing industry and establis
 
 For the classification of Stereographs, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Stereographs depended on, who promoted it, how it changed across regions, and what the label 媒介 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Stereographs depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Stereographs may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

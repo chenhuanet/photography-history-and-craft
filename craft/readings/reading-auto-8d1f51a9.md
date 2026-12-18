@@ -3,7 +3,12 @@ id: reading-auto-8d1f51a9
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-8d1f51a9
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 天文照片的颜色为什么要附说明？
 

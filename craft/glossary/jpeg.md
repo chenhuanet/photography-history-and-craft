@@ -4,7 +4,12 @@ collection: glossary
 site: photo
 title_zh: JPEG
 title_en: JPEG
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 
 **定义**

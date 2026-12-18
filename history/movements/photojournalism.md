@@ -11,20 +11,20 @@ years_zh: 1920–2026
 years_en: 1920–2026
 difficulty: 进阶
 hero: auto-0f736617
-hero_caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
-  1909”，1909，维基共享资源。
-hero_caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
-  1909, 1909, Wikimedia Commons.
+hero_caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta,
+  Ga, January 1909”，1909，维基共享资源。
+hero_caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta,
+  Ga, January 1909, 1909, Wikimedia Commons.
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/photo/photojournalism.json
 figures:
 - id: auto-0f736617
   kind: record
   record: auto-0f736617
-  caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
-    1909”，1909，维基共享资源。
-  caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
-    1909, 1909, Wikimedia Commons.
+  caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga,
+    January 1909”，1909，维基共享资源。
+  caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga,
+    January 1909, 1909, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-1ee48dde
   kind: record
@@ -62,13 +62,15 @@ figures:
   kind: record
   record: auto-874e13e3
   caption_zh: Christie (Sgt), No 5 Army Film & Photographic Unit，“The British Army in Normandy 1944 B5198”，1944，维基共享资源。
-  caption_en: Christie (Sgt), No 5 Army Film & Photographic Unit, The British Army in Normandy 1944 B5198, 1944, Wikimedia Commons.
+  caption_en: Christie (Sgt), No 5 Army Film & Photographic Unit, The British Army in Normandy 1944 B5198, 1944, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-1dc35f40
   kind: record
   record: auto-1dc35f40
   caption_zh: No 5 Army Film & Photographic Unit, Hewitt，“Ruins of the Reichstag in Berlin, 3 June 1945. BU8573”，1945，维基共享资源。
-  caption_en: No 5 Army Film & Photographic Unit, Hewitt, Ruins of the Reichstag in Berlin, 3 June 1945. BU8573, 1945, Wikimedia Commons.
+  caption_en: No 5 Army Film & Photographic Unit, Hewitt, Ruins of the Reichstag in Berlin, 3 June 1945. BU8573, 1945, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 小型相机与画报推动其成型
@@ -109,6 +111,8 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 class: 类型
 ---
+
+
 
 
 ## 中文
@@ -174,7 +178,7 @@ class: 类型
 
 ## English
 
-(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 The small camera, fast film and the picture magazines made photojournalism in the 1920s and 1930s. The reporter had to be on site and to send a readable picture before deadline. Photographs later became the core product of magazines, newspapers and wire services, and the public memory of war and disaster. The technical conditions that made this possible arrived in the 1920s with the appearance of the 35 mm cameras such as the Leica: quiet, hand-held and portable. For the first time a reporter could stand at a scene like a spectator, instead of arranging the scene like a set designer.
 
@@ -205,6 +209,6 @@ Photojournalism built the modern institution of the image as public evidence: wi
 
 For the classification of Photojournalism, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Photojournalism depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Photojournalism depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Photojournalism may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

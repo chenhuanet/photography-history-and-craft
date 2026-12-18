@@ -3,7 +3,14 @@ id: reading-1871-paris-barricade
 collection: readings
 source_module: photo-history/photo_data.py
 work: 1871-paris-barricade
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
+
+
 ## 中文
 **问题**
 
@@ -32,29 +39,6 @@ work: 1871-paris-barricade
 拍摄者的身份在这里是匿名的，但标题与归档方式把命名权交给了档案系统。这张照片的拍摄点与视角决定了我们看见哪一部分战斗、哪一部分居民：废墟的原功能是什么，谁在画面里被赋予行动，标题是否替代了画面说话。把这三点与记录字段并置，街垒照片就从风景变成证据。
 
 ## English
-**Question**
-
-How does a barricade turn a city into a battlefield?
-
-**How to look**
-
-- Read the ruin: what was here before?
+**Question** How does a barricade turn a city into a battlefield? **How to look** - Read the ruin: what was here before?
 - Then people: who rescues, who watches?
-- Finally the caption: who named it?
-
-**Record**
-
-The barricade on Rue de Castiglione; Attribué à Braquehais, Auguste Bruno（归属于奥古斯特·布鲁诺·布拉凯，迪耶普 1823-01-18–拉塞勒圣克卢 1875），摄影师; 1871; source: Wikimedia Commons. The page uses only this record and observable form, and adds no unverified biography.
-
-**Context**
-
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. The barricade of 1871 Paris was both a military work and a temporary alteration of the everyday street; the photograph fixed the scene as a searchable archive, and the vantage point decided which part of the fighting — and which part of the residents — we see. Paris in 1871 passed through the Commune and the suppression that followed; the barricades were both military works and traces of everyday streets temporarily rebuilt. The identity of the photographer here is anonymous, but the caption and the archiving method hand the right of naming over to the archive system.
-
-**Why it matters**
-
-Note three things: the former function of the ruin, who is given agency in the frame, and whether the caption speaks for the image. Set these three points beside the record fields and the barricade photograph stops being landscape and becomes evidence: it records not the battle itself but how the battle was named, archived and circulated. The vantage point and angle decide which part of the fighting and which part of the residents we see.
-
-**Notes on the record**
-
-Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused.
-
+- Finally the caption: who named it? **Record** The barricade on Rue de Castiglione; Attribué à Braquehais, Auguste Bruno，; 1871; source: Wikimedia Commons. The page uses only this record and observable form, and adds no unverified biography. **Context** The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. The barricade of 1871 Paris was both a military work and a temporary alteration of the everyday street; the photograph fixed the scene as a searchable archive, and the vantage point decided which part of the fighting — and which part of the residents — we see. Paris in 1871 passed through the Commune and the suppression that followed; the barricades were both military works and traces of everyday streets temporarily rebuilt. The identity of the photographer here is anonymous, but the caption and the archiving method hand the right of naming over to the archive system. **Why it matters** Note three things: the former function of the ruin, who is given agency in the frame, and whether the caption speaks for the image. Set these three points beside the record fields and the barricade photograph stops being landscape and becomes evidence: it records not the battle itself but how the battle was named, archived and circulated. The vantage point and angle decide which part of the fighting and which part of the residents we see. **Notes on the record** Place the record fields beside what the frame shows and the picture stops being neutral landscape: the vantage point, the title and the archiving method together decide who is seen and who is invisible. What the camera left outside the frame is itself information; the archive decides how it is searched, cited and reused. 

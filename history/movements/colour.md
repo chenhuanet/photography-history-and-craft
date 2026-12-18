@@ -12,7 +12,8 @@ years_en: 1935–2026
 difficulty: 进阶
 hero: auto-06fb6b4c
 hero_caption_zh: Photochrom Print Collection，“Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland”，1890，维基共享资源。
-hero_caption_en: Photochrom Print Collection, Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland, 1890, Wikimedia Commons.
+hero_caption_en: Photochrom Print Collection, Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland, 1890, Wikimedia
+  Commons.
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/photo/colour.json
 figures:
@@ -20,57 +21,57 @@ figures:
   kind: record
   record: auto-06fb6b4c
   caption_zh: 同期图版（非作者作品）：Photochrom Print Collection，“Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland”，1890，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, Bernese Alps, from Stanserhorn, Bernese Oberland,
-    Switzerland, 1890, Wikimedia Commons.'
+  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, Bernese Alps, from Stanserhorn, Bernese
+    Oberland, Switzerland, 1890, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-09600962
   kind: record
   record: auto-09600962
   caption_zh: 同期图版（非作者作品）：Photochrom Print Collection，“Castle Hohenschwangau and Algau Alps, Bavaria, Germany”，1890，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, Castle Hohenschwangau and Algau Alps, Bavaria, Germany,
-    1890, Wikimedia Commons.'
+  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, Castle Hohenschwangau and Algau Alps, Bavaria,
+    Germany, 1890, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-0b0252e5
   kind: record
   record: auto-0b0252e5
   caption_zh: 同期图版（非作者作品）：Photochrom Print Collection，“Einsiedeln, interior of Church, Schwyz”，1890，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, Einsiedeln, interior of Church, Schwyz, 1890, Wikimedia
-    Commons.'
+  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, Einsiedeln, interior of Church, Schwyz,
+    1890, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-13bd4cec
   kind: record
   record: auto-13bd4cec
   caption_zh: 同期图版（非作者作品）：Photochrom Print Collection，“The Alps, Berne, Switzerland-LCCN20017”，1890，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, The Alps, Berne, Switzerland-LCCN20017, 1890, Wikimedia
-    Commons.'
+  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, The Alps, Berne, Switzerland-LCCN20017,
+    1890, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-515427d2
   kind: record
   record: auto-515427d2
   caption_zh: 同期图版（非作者作品）：Photochrom Print Collection，“Opera House staircase, Paris, France-L”，1890，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, Opera House staircase, Paris, France-L, 1890, Wikimedia
-    Commons.'
+  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, Opera House staircase, Paris, France-L,
+    1890, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-68a7e90a
   kind: record
   record: auto-68a7e90a
   caption_zh: 同期图版（非作者作品）：Photochrom Print Collection，“The theatre, interior, Monte Carlo, Riviera”，1890，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, The theatre, interior, Monte Carlo, Riviera, 1890,
-    Wikimedia Commons.'
+  caption_en: 'Period reference (not by the subject): Photochrom Print Collection, The theatre, interior, Monte Carlo, Riviera,
+    1890, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-843ff6a2
   kind: record
   record: auto-843ff6a2
   caption_zh: 同期图版（非作者作品）：Rijksmuseum，“Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap”，1910，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Rijksmuseum, Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap,
-    1910, Wikimedia Commons.'
+  caption_en: 'Period reference (not by the subject): Rijksmuseum, Portret van een vrouw met hoed, zittend voor een wandtapijt
+    met landschap, 1910, Wikimedia Commons.'
   credit: 维基共享资源 · CC0 1.0
 - id: auto-2901fe40
   kind: record
   record: auto-2901fe40
   caption_zh: 同期图版（非作者作品）：Sergei Prokudin-Gorskii，“Jewish Children with their Teacher in Samarkand”，1905，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Sergei Prokudin-Gorskii, Jewish Children with their Teacher in Samarkand, 1905,
-    Wikimedia Commons.'
+  caption_en: 'Period reference (not by the subject): Sergei Prokudin-Gorskii, Jewish Children with their Teacher in Samarkand,
+    1905, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 1935 年柯达克罗姆上市
@@ -111,6 +112,8 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 class: 媒介
 ---
+
+
 
 
 ## 中文
@@ -178,7 +181,7 @@ class: 媒介
 
 ## English
 
-(This entry is classified as 媒介; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Colour photography was experimented with in the nineteenth century, but only with films such as Kodachrome (1935) and Agfacolor (1936) did it become a stable industrial medium. Magazines, advertising and wartime propaganda used it at scale first; art photography long suspected colour of being too sweet, too much like advertising. The nineteenth-century experiments were not few: in 1861 Maxwell took the first colour photograph with filters, and in 1907 the Lumiere brothers' Autochrome let colour photographs enter shops for the first time, but the process was complex and the sensitivity low, so it stayed a minority. The meaning of industrial colour film was to make colour an everyday thing at hand.
 
@@ -211,6 +214,6 @@ Colour film reshaped the visual language of news, advertising and family picture
 
 For the classification of Colour Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Colour Photography depended on, who promoted it, how it changed across regions, and what the label 媒介 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Colour Photography depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Colour Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

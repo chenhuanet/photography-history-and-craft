@@ -4,10 +4,31 @@ collection: craft
 title_zh: 接触印相
 title_en: Contact Sheet
 dek_zh: 将底片或页片直接贴合相纸曝光，得到与原片同尺寸的照片或印样。
-dek_en: 'Contact Sheet: definition, practical points, common mistakes and related
-  lessons.'
+dek_en: 'Contact Sheet: definition, practical use, common mistakes and related lessons.'
 date: '2026-12-16'
+sources:
+- title: David Anchell & Bill Troop, The Film Developing Cookbook
+- title: 'Photography: The Whole Story, Thames & Hudson, 2011'
+key_facts:
+- zh: 将底片或页片直接贴合相纸曝光，得到与原片同尺寸的照片或印样。
+  en: 'Contact Sheet: core definition and scope for field practice.'
+- zh: 练习「接触印相」时固定场景、一次只改一个变量，并记录曝光参数、机位与结果。
+  en: Practise Contact Sheet with a fixed scene, changing one variable at a time and logging settings and results.
+related:
+- type: glossary
+  id: photo-term-060
+  title: 暗房
+- type: glossary
+  id: photo-term-064
+  title: 放大机
+- type: glossary
+  id: photo-term-072
+  title: 显影液
 ---
+
+
+
+
 
 
 
@@ -42,8 +63,4 @@ date: '2026-12-16'
 
 ## English
 
-
-
-A companion reference entry for quick lookup of concepts, procedures and common mistakes.
-
-<!-- auto-expanded-20261217 -->
+Contact Sheet is a photography concept used to make deliberate decisions before and after the shutter is pressed. Its core idea is this:  apply it to clarify the subject, the light and the background rather than as a rule to obey mechanically. In practice, test Contact Sheet in a fixed scene by changing one variable at a time and comparing the results at 100 percent. Record focal length, aperture, shutter speed, ISO and camera position so that success can be repeated. Common mistakes include judging exposure only on the rear screen, overlooking the highlights, confusing shallow depth of field with missed focus, and failing to keep notes. Use it with related composition, lighting and post-processing lessons to build a reliable working method.

@@ -50,21 +50,23 @@ figures:
   kind: record
   record: auto-1dc35f40
   caption_zh: No 5 Army Film & Photographic Unit, Hewitt，“Ruins of the Reichstag in Berlin, 3 June 1945. BU8573”，1945，维基共享资源。
-  caption_en: No 5 Army Film & Photographic Unit, Hewitt, Ruins of the Reichstag in Berlin, 3 June 1945. BU8573, 1945, Wikimedia Commons.
+  caption_en: No 5 Army Film & Photographic Unit, Hewitt, Ruins of the Reichstag in Berlin, 3 June 1945. BU8573, 1945, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-874e13e3
   kind: record
   record: auto-874e13e3
   caption_zh: Christie (Sgt), No 5 Army Film & Photographic Unit，“The British Army in Normandy 1944 B5198”，1944，维基共享资源。
-  caption_en: Christie (Sgt), No 5 Army Film & Photographic Unit, The British Army in Normandy 1944 B5198, 1944, Wikimedia Commons.
+  caption_en: Christie (Sgt), No 5 Army Film & Photographic Unit, The British Army in Normandy 1944 B5198, 1944, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-ccac2df7
   kind: record
   record: auto-ccac2df7
-  caption_zh: 'Hewitt (Sergeant), No 5 Army Film & Photographic Unit Post-Work: User:W.wolny，“Graffiti inside the ruins of the German
-    Reichstag building”，1945，维基共享资源。'
-  caption_en: 'Hewitt (Sergeant), No 5 Army Film & Photographic Unit Post-Work: User:W.wolny, Graffiti inside the ruins of the German
-    Reichstag building, 1945, Wikimedia Commons.'
+  caption_zh: 'Hewitt (Sergeant), No 5 Army Film & Photographic Unit Post-Work: User:W.wolny，“Graffiti inside the ruins of
+    the German Reichstag building”，1945，维基共享资源。'
+  caption_en: 'Hewitt (Sergeant), No 5 Army Film & Photographic Unit Post-Work: User:W.wolny, Graffiti inside the ruins of
+    the German Reichstag building, 1945, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 1855 年芬顿拍摄克里米亚战争
@@ -105,6 +107,8 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 class: 类型
 ---
+
+
 
 
 ## 中文
@@ -170,7 +174,7 @@ class: 类型
 
 ## English
 
-(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 From Fenton in the Crimea to Brady in the American Civil War and Capa in Normandy, war photography has always dealt with distance: letting the home front see the front, yet not letting violence become a consumable spectacle. Technology, censorship and risk together decide which pictures reach the public. The technical history of war photography runs parallel to the history of war itself: the Crimean War of 1853 to 1856 was the first war in which photographers systematically accompanied the army, and Fenton used the wet plate to photograph the sites after action. The American Civil War of 1861 to 1865 left Brady's team about three thousand negatives. During the two world wars the system of war correspondents matured, and photographs became the main trunk of public memory.
 
@@ -201,6 +205,6 @@ War photography built the image system of war as public memory, an influence run
 
 For the classification of War Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions War Photography depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions War Photography depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of War Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

@@ -29,13 +29,22 @@ checklist_en:
 entries:
 - bags
 - onset-backup
+- photo-term-091
+- polaroid
+- reading-auto-6b6f71a7
 prereq:
 - s8-15-photo-lesson
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
+
+
 
 ## 中文
 
@@ -150,10 +159,10 @@ This lesson covers **Lesson 8-16: Genre Practice**. Focus on the decision descri
 
 ### Extended note
 
-Practice for "旅行与城市": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
+Practice for "Lesson 8-16: Genre Practice": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
 
 ### Extended note
 
-Common problems in "旅行与城市": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
+Common problems in "Lesson 8-16: Genre Practice": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
 
 <!-- auto-expanded-20261217 -->

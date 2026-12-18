@@ -32,8 +32,8 @@ figures:
   kind: record
   record: cle-833d345e
   caption_zh: Samuel Bourne，“Delhi. View of North Side of the Jamma Musjid in Principal Mabonedau Place of Worship”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, Delhi. View of North Side of the Jamma Musjid in Principal Mabonedau Place of Worship, 1863–70, Cleveland
-    Museum of Art.
+  caption_en: Samuel Bourne, Delhi. View of North Side of the Jamma Musjid in Principal Mabonedau Place of Worship, 1863–70,
+    Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-43bd5cc7
   kind: record
@@ -51,15 +51,15 @@ figures:
   kind: record
   record: auto-77deb069
   caption_zh: Rijksmuseum，“HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26”，1875，维基共享资源。
-  caption_en: Rijksmuseum, HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26, 1875, Wikimedia
-    Commons.
+  caption_en: Rijksmuseum, HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26, 1875,
+    Wikimedia Commons.
   credit: 维基共享资源 · CC0
 - id: cle-40c52b59
   kind: record
   record: cle-40c52b59
   caption_zh: A.H. Fell，“Untitled (seated portrait of two men, one with a book, the other reading a magazine)”，1880s-1890s，克利夫兰艺术博物馆。
-  caption_en: A.H. Fell, Untitled (seated portrait of two men, one with a book, the other reading a magazine), 1880s-1890s, Cleveland
-    Museum of Art.
+  caption_en: A.H. Fell, Untitled (seated portrait of two men, one with a book, the other reading a magazine), 1880s-1890s,
+    Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-cd526ab4
   kind: record
@@ -77,13 +77,15 @@ figures:
   kind: record
   record: auto-fa22908c
   caption_zh: Aussie~mobs，“Approach and Portico of the Transportation Building - Chicago World's Fair 1893”，1893，维基共享资源。
-  caption_en: Aussie~mobs, Approach and Portico of the Transportation Building - Chicago World's Fair 1893, 1893, Wikimedia Commons.
+  caption_en: Aussie~mobs, Approach and Portico of the Transportation Building - Chicago World's Fair 1893, 1893, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-07caef34
   kind: record
   record: auto-07caef34
   caption_zh: 作者不详，“Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.1900-1919”，1900，维基共享资源。
-  caption_en: 作者不详, Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.1900-1919, 1900, Wikimedia Commons.
+  caption_en: 作者不详, Four men and a woman eating on the deck of a boat, Changde, Hunan, China, ca.1900-1919, 1900, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-2037a8ec
   kind: record
@@ -134,6 +136,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-17'
 ---
+
+
 
 
 ## 中文
@@ -201,6 +205,12 @@ updated: '2026-12-17'
 ### 进一步阅读（2）
 
 围绕「海洋与港口」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
+把「海洋与港口」放回摄影史的时间线，需要同时考察技术条件、机构网络与观看制度。感光材料与相机更替改变了拍摄速度和成本，报刊、展览与博物馆决定了图像的尺寸、观众和保存方式。讨论具体案例时应注明年代、地点、媒介与用途，区分可核实的事实、当时的说法和后人的解释，避免用今天的设备条件反推过去，也避免把不同地区的经验压成一条单线。
+
+研究「海洋与港口」时可以并列三类材料：反复被引用的经典作品、当时流行却后来被忽略的商业或业余影像、以及来自边缘群体的档案与口述。三类材料并置常会暴露记忆与档案之间的缝隙：谁被拍进历史，谁只留下背影，谁的照片被误标说明。把这些材料和相邻主题比较，能看清拍摄选择如何与时代观念互相塑造，也能发现跨地区传播中的翻译与误读。
+
+阅读图像时应区分画面、过程与用途。构图、光线、色彩、景深属于画面；委托、授权、现场关系和后期属于过程；展览、新闻、广告、纪念和教育属于用途。三者并不重合：记录照片多年后可能进入艺术史，商业图也可能成为时代证据。对「海洋与港口」的分析要说明这些转换如何发生，照片从来不是透明窗口，而是被制作、编辑、命名并在特定制度中被使用。
 
 ## English
 

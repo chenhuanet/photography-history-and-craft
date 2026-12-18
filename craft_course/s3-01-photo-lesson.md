@@ -28,13 +28,25 @@ checklist_en:
 - Noted one change for next time
 entries:
 - camera-types
+- ex-p04
+- contrast-detection
+- vignetting
+- reading-today-04-14-img4
 prereq:
 - s2-12-photo-lesson
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
+
+
+
+
 
 ## 中文
 
@@ -144,10 +156,10 @@ This lesson covers **Lesson 3-1: Focus, Depth of Field and Sharpness**. Focus on
 
 ### Extended note
 
-Practice for "对焦系统：相位、反差与混合": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
+Practice for "Lesson 3-1: Focus, Depth of Field and Sharpness": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
 
 ### Extended note
 
-Common problems in "对焦系统：相位、反差与混合": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
+Common problems in "Lesson 3-1: Focus, Depth of Field and Sharpness": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
 
 <!-- auto-expanded-20261217 -->

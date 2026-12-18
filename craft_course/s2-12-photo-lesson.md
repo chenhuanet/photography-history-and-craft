@@ -28,13 +28,25 @@ checklist_en:
 - Noted one change for next time
 entries:
 - camera-types
+- ex-p03
+- contact-sheet
+- view-camera
+- reading-today-04-09-img4
 prereq:
 - s2-11-photo-lesson
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
+
+
+
+
 ## 中文
 
 ### 本课目标
@@ -143,10 +155,10 @@ This lesson covers **Lesson 2-12: Exposure and Metering**. Focus on the decision
 
 ### Extended note
 
-Practice for "阶段练习：三组曝光对照": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
+Practice for "Lesson 2-12: Exposure and Metering": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
 
 ### Extended note
 
-Common problems in "阶段练习：三组曝光对照": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
+Common problems in "Lesson 2-12: Exposure and Metering": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
 
 <!-- auto-expanded-20261217 -->

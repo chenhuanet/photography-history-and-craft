@@ -105,6 +105,8 @@ class: 媒介
 ---
 
 
+
+
 ## 中文
 
 （本条目为摄影媒介条目，属于「流派与实践」集合中的媒介实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
@@ -170,7 +172,7 @@ class: 媒介
 
 ## English
 
-(This entry is classified as 媒介; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 To answer whether a galloping horse ever has all four hooves off the ground, Muybridge set a row of cameras along a track, each fired by a trip wire. The result was not only an answer but a new kind of image: successive slices of one action. It led both to cinema and to the study of motion. The experiment began at a California ranch in 1872; dry-plate technique and progress in shutters made millisecond slicing of time possible for the first time. After the Horse in Motion series of 1878 he photographed people, dogs, boxing and hurdles, applying the same method to every sport.
 
@@ -203,6 +205,6 @@ Chronophotography turned time into a measurable image dimension, leading directl
 
 For the classification of Chronophotography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Chronophotography depended on, who promoted it, how it changed across regions, and what the label 媒介 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Chronophotography depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Chronophotography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

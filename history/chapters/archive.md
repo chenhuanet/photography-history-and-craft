@@ -6,15 +6,16 @@ tier: S
 title_zh: 档案与记忆
 title_en: Archive and Memory
 dek_zh: 照片进了档案，就不再只是一张照片：它被编号、分类、定级，成为可以调阅的证据。
-dek_en: 'Once a photograph enters an archive it stops being only a photograph: it is numbered, classified and ranked, and becomes evidence
-  that can be requested.'
+dek_en: 'Once a photograph enters an archive it stops being only a photograph: it is numbered, classified and ranked, and
+  becomes evidence that can be requested.'
 years_zh: 1839–2000
 years_en: 1839–2000
 difficulty: 进阶
 hero: auto-103d1c49
-hero_caption_zh: 作者不详，“Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA - 513341”，1869，维基共享资源。
-hero_caption_en: 作者不详, Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA - 513341, 1869,
-  Wikimedia Commons.
+hero_caption_zh: 作者不详，“Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA -
+  513341”，1869，维基共享资源。
+hero_caption_en: 作者不详, Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA -
+  513341, 1869, Wikimedia Commons.
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/photo/archive.json
 figures:
@@ -22,8 +23,8 @@ figures:
   kind: record
   record: auto-103d1c49
   caption_zh: 作者不详，“Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA - 513341”，1869，维基共享资源。
-  caption_en: 作者不详, Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA - 513341, 1869,
-    Wikimedia Commons.
+  caption_en: 作者不详, Joining the tracks for the first transcontinental railroad, Promontory, Utah, Terr., 1869 - NARA - 513341,
+    1869, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-6d276dd1
   kind: record
@@ -47,7 +48,8 @@ figures:
   kind: record
   record: auto-d2184cab
   caption_zh: 作者不详，“Photograph with caption "Lock 5, Forming of N. Wall, June 19, (18)95." - NARA - 282352”，1895，维基共享资源。
-  caption_en: 作者不详, Photograph with caption "Lock 5, Forming of N. Wall, June 19, (18)95." - NARA - 282352, 1895, Wikimedia Commons.
+  caption_en: 作者不详, Photograph with caption "Lock 5, Forming of N. Wall, June 19, (18)95." - NARA - 282352, 1895, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-d62dc26e
   kind: record
@@ -64,16 +66,17 @@ figures:
 - id: auto-8d03bc71
   kind: record
   record: auto-8d03bc71
-  caption_zh: 作者不详，“Two officials of the New York City Tenement House Department inspect a cluttered basement living room, ca. 1900
-    - NARA - 535469”，1900，维基共享资源。
-  caption_en: 作者不详, Two officials of the New York City Tenement House Department inspect a cluttered basement living room, ca. 1900
-    - NARA - 535469, 1900, Wikimedia Commons.
+  caption_zh: 作者不详，“Two officials of the New York City Tenement House Department inspect a cluttered basement living room,
+    ca. 1900 - NARA - 535469”，1900，维基共享资源。
+  caption_en: 作者不详, Two officials of the New York City Tenement House Department inspect a cluttered basement living room,
+    ca. 1900 - NARA - 535469, 1900, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-d691daf4
   kind: record
   record: auto-d691daf4
   caption_zh: Henry Peabody，“Nampeyo, Hopi pottery maker, seated, with examples of her work, 1900 - NARA - 520084”，1900，维基共享资源。
-  caption_en: Henry Peabody, Nampeyo, Hopi pottery maker, seated, with examples of her work, 1900 - NARA - 520084, 1900, Wikimedia Commons.
+  caption_en: Henry Peabody, Nampeyo, Hopi pottery maker, seated, with examples of her work, 1900 - NARA - 520084, 1900, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-1ee48dde
   kind: record
@@ -93,8 +96,8 @@ figures:
   kind: record
   record: auto-e9e6f688
   caption_zh: Lewis Hine，“Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 523143”，1908，维基共享资源。
-  caption_en: Lewis Hine, Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 523143, 1908, Wikimedia
-    Commons.
+  caption_en: Lewis Hine, Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 523143,
+    1908, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 19 世纪后期起，各国陆续建立照片档案
@@ -138,6 +141,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-17'
 ---
+
+
 
 
 ## 中文
@@ -209,6 +214,12 @@ updated: '2026-12-17'
 ### 进一步阅读（2）
 
 围绕「档案与记忆」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
+把「档案与记忆」放回摄影史的时间线，需要同时考察技术条件、机构网络与观看制度。感光材料与相机更替改变了拍摄速度和成本，报刊、展览与博物馆决定了图像的尺寸、观众和保存方式。讨论具体案例时应注明年代、地点、媒介与用途，区分可核实的事实、当时的说法和后人的解释，避免用今天的设备条件反推过去，也避免把不同地区的经验压成一条单线。
+
+研究「档案与记忆」时可以并列三类材料：反复被引用的经典作品、当时流行却后来被忽略的商业或业余影像、以及来自边缘群体的档案与口述。三类材料并置常会暴露记忆与档案之间的缝隙：谁被拍进历史，谁只留下背影，谁的照片被误标说明。把这些材料和相邻主题比较，能看清拍摄选择如何与时代观念互相塑造，也能发现跨地区传播中的翻译与误读。
+
+阅读图像时应区分画面、过程与用途。构图、光线、色彩、景深属于画面；委托、授权、现场关系和后期属于过程；展览、新闻、广告、纪念和教育属于用途。三者并不重合：记录照片多年后可能进入艺术史，商业图也可能成为时代证据。对「档案与记忆」的分析要说明这些转换如何发生，照片从来不是透明窗口，而是被制作、编辑、命名并在特定制度中被使用。
 
 ## English
 

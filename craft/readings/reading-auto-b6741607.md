@@ -3,7 +3,12 @@ id: reading-auto-b6741607
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-b6741607
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 地铁照片里的等待为什么耐看？
 

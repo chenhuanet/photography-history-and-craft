@@ -101,6 +101,8 @@ class: 媒介
 ---
 
 
+
+
 ## 中文
 
 （本条目为摄影媒介条目，属于「流派与实践」集合中的媒介实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
@@ -164,7 +166,7 @@ class: 媒介
 
 ## English
 
-(This entry is classified as 媒介; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Phone cameras spread in the 2000s, compressing shooting, editing, sending and publishing into one screen. Photographs no longer need a dedicated device or ritual; quantity explodes and viewing becomes swiping, while location, time and social relations are written into every image. The only plate here is a rover selfie, not a phone photograph; it is included to contrast how the selfie shifts from a human gesture to a robot arm's composite. The Sharp J-SH04 of 2000 is often regarded as the first camera phone; since then a triple upgrade in sensor pixels, imaging algorithms and social platforms turned the phone from an accessory camera into the main camera, so that from the mid-2010s most photographs were taken first by phones.
 
@@ -195,6 +197,6 @@ Phone photography turned photography from event recording into daily behaviour; 
 
 For the classification of Mobile Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Mobile Photography depended on, who promoted it, how it changed across regions, and what the label 媒介 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Mobile Photography depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Mobile Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

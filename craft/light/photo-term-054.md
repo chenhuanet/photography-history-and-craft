@@ -4,9 +4,31 @@ collection: craft
 title_zh: 反光板
 title_en: Reflector
 dek_zh: 把主光反射到阴影区域的板面：白板提亮、银板增强反差、金板加暖、黑板压暗。
-dek_en: 'Reflector: definition, practical points, common mistakes and related lessons.'
+dek_en: 'Reflector: definition, practical use, common mistakes and related lessons.'
 date: '2026-12-16'
+sources:
+- title: 'Fil Hunter, Steven Biver & Paul Fuqua, Light: Science & Magic, 6th ed.'
+- title: The Oxford Companion to the Photograph, 2005
+key_facts:
+- zh: 把主光反射到阴影区域的板面：白板提亮、银板增强反差、金板加暖、黑板压暗。
+  en: 'Reflector: core definition and scope for field practice.'
+- zh: 练习「反光板」时固定场景、一次只改一个变量，并记录曝光参数、机位与结果。
+  en: Practise Reflector with a fixed scene, changing one variable at a time and logging settings and results.
+related:
+- type: glossary
+  id: photo-term-046
+  title: 反射光
+- type: glossary
+  id: photo-term-050
+  title: 柔光布
+- type: glossary
+  id: photo-term-058
+  title: 三点布光
 ---
+
+
+
+
 
 
 
@@ -41,8 +63,4 @@ date: '2026-12-16'
 
 ## English
 
-
-
-A companion reference entry for quick lookup of concepts, procedures and common mistakes.
-
-<!-- auto-expanded-20261217 -->
+Reflector is a photography concept used to make deliberate decisions before and after the shutter is pressed. Its core idea is this:  apply it to clarify the subject, the light and the background rather than as a rule to obey mechanically. In practice, test Reflector in a fixed scene by changing one variable at a time and comparing the results at 100 percent. Record focal length, aperture, shutter speed, ISO and camera position so that success can be repeated. Common mistakes include judging exposure only on the rear screen, overlooking the highlights, confusing shallow depth of field with missed focus, and failing to keep notes. Use it with related composition, lighting and post-processing lessons to build a reliable working method.

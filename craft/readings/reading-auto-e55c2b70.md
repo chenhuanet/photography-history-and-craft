@@ -3,7 +3,14 @@ id: reading-auto-e55c2b70
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-e55c2b70
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
+
+
 ## 中文
 极光如何把大气层变成屏幕？
 
@@ -28,31 +35,6 @@ Iss071e490546（2024年7月31日）——南极光在这张国际空间站照片
 极光照片把大气层变成屏幕的关键在于视角：从轨道上看，极光不是天空现象，而是环绕地球的系统——人造飞船因此成为测量这个系统的参照物。观看时先读轨道视角，再读设备与机构，最后读光色：屏幕即系统，剪影即刻度。再进一步，联盟号飞船与极光的同框，是「人造物」与「自然系统」的测量关系：飞船是参照物，极光是被测系统。观看时先读轨道视角，再读设备与机构，最后读光色：屏幕即系统，剪影即刻度。这类影像同时是空间站常规记录与公共传播素材，两种功能在同一张照片里并存。最后收束一句：极光照片把大气层变成屏幕，关键在于视角——从轨道上看，人造飞船成为测量系统的参照物。此外，观看这类照片还应记住：空间站常规记录与公共传播素材的双重功能，使这类影像同时服务科学与公众。补充一点：联盟号 MS-25 与极光的同框，是空间站影像档案的常规记录；观看时应把任务记录与公共传播两种功能分开读。收束：观看这类照片，要在任务记录与公共传播之间保持移动，才能读出它的叠合功能。观看时记得：屏幕即系统，剪影即刻度；飞船是测量极光的参照物。观看时记得：大气发光与飞船剪影共同构成系统证据。观看时记得：大气发光现象与飞船剪影共同构成系统证据。
 
 ## English
-**Question**
-
-How does the aurora turn the atmosphere into a screen?
-
-**How to look**
-
-- Read scale: Earth, Moon or deep space?
+**Question** How does the aurora turn the atmosphere into a screen? **How to look** - Read scale: Earth, Moon or deep space?
 - Then instrument: who records?
-- Finally colour: data or composite?
-
-**Record**
-
-Iss071e490546（2024年7月31日）——南极光在这张国际空间站照片中衬出联盟 MS-25 乘组飞船的轮廓; NASA Johnson Space Center; 2024; source: Wikimedia Commons. The page uses only this record and observable form, and adds no unverified biography.
-
-**Context**
-
-The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. In 2024 astronauts on the International Space Station photographed the southern aurora silhouetting the Soyuz spacecraft: the glowing atmosphere becomes a background screen and the man-made object becomes a foreground outline. Such imagery belongs to the station's routine records while serving as excellent public-communication material.
-
-**Why it matters**
-
-Read scale first: the orbital view suggests altitude; then the instrument: camera and recording institution; finally the colour: real light colour against processing. The man-made ship becomes the reference by which the auroral system is measured.**Context**
-
-The Soyuz spacecraft is a man-made object and the aurora an atmospheric phenomenon: the two together form a relation of system and reference in the same frame. The NASA Johnson credit shows that the image comes from the imagery archive of a station mission.
-
-
-**Why it matters**
-
-The framing of the Soyuz MS-25 with the aurora is a routine record of the station imagery archive; separate the mission-record function from the public-communication function when reading. The value of the aurora photograph in turning the atmosphere into a screen lies in the viewpoint: from orbit the aurora is not a sky phenomenon but a system surrounding the Earth, and the man-made ship becomes the reference by which the system is measured - the screen is the system, the silhouette is the scale; the glowing atmosphere and the ship's silhouette together form systematic evidence.
+- Finally colour: data or composite? **Record** Iss071e490546—— MS-25 ; NASA Johnson Space Center; 2024; source: Wikimedia Commons. The page uses only this record and observable form, and adds no unverified biography. **Context** The record fields — date, region, creator, source and licence — decide how the image is searched, cited and reused, not merely how it looks. In 2024 astronauts on the International Space Station photographed the southern aurora silhouetting the Soyuz spacecraft: the glowing atmosphere becomes a background screen and the man-made object becomes a foreground outline. Such imagery belongs to the station's routine records while serving as excellent public-communication material. **Why it matters** Read scale first: the orbital view suggests altitude; then the instrument: camera and recording institution; finally the colour: real light colour against processing. The man-made ship becomes the reference by which the auroral system is measured.**Context** The Soyuz spacecraft is a man-made object and the aurora an atmospheric phenomenon: the two together form a relation of system and reference in the same frame. The NASA Johnson credit shows that the image comes from the imagery archive of a station mission. **Why it matters** The framing of the Soyuz MS-25 with the aurora is a routine record of the station imagery archive; separate the mission-record function from the public-communication function when reading. The value of the aurora photograph in turning the atmosphere into a screen lies in the viewpoint: from orbit the aurora is not a sky phenomenon but a system surrounding the Earth, and the man-made ship becomes the reference by which the system is measured - the screen is the system, the silhouette is the scale; the glowing atmosphere and the ship's silhouette together form systematic evidence.

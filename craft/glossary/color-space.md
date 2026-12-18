@@ -4,7 +4,12 @@ collection: glossary
 site: photo
 title_zh: 色彩空间
 title_en: Colour Space
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 
 ## 中文
 

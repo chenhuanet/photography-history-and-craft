@@ -4,7 +4,12 @@ collection: glossary
 site: photo
 title_zh: 试条
 title_en: Test Strip
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 
 ## 中文
 

@@ -3,7 +3,12 @@ id: reading-auto-69042de7
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-69042de7
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 报社照片如何展示信息工业？
 

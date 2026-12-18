@@ -4,9 +4,31 @@ collection: craft
 title_zh: 奇数原则
 title_en: Rule of Odds
 dek_zh: 成组主体取 3、5、7 等奇数时更易形成自然的主陪关系与节奏，避免偶数平均分裂注意力。
-dek_en: 'Rule of Odds: definition, practical points, common mistakes and related lessons.'
+dek_en: 'Rule of Odds: definition, practical use, common mistakes and related lessons.'
 date: '2026-12-16'
+sources:
+- title: John Szarkowski, The Photographer's Eye, MoMA, 1964
+- title: Michael Freeman, The Photographer's Eye, 2007
+key_facts:
+- zh: 成组主体取 3、5、7 等奇数时更易形成自然的主陪关系与节奏，避免偶数平均分裂注意力。
+  en: 'Rule of Odds: core definition and scope for field practice.'
+- zh: 练习「奇数原则」时固定场景、一次只改一个变量，并记录曝光参数、机位与结果。
+  en: Practise Rule of Odds with a fixed scene, changing one variable at a time and logging settings and results.
+related:
+- type: glossary
+  id: photo-term-093
+  title: 分层构图
+- type: glossary
+  id: photo-term-097
+  title: 极简构图
+- type: glossary
+  id: photo-term-105
+  title: 荷兰角
 ---
+
+
+
+
 
 
 
@@ -41,8 +63,4 @@ date: '2026-12-16'
 
 ## English
 
-
-
-A companion reference entry for quick lookup of concepts, procedures and common mistakes.
-
-<!-- auto-expanded-20261217 -->
+Rule of Odds is a photography concept used to make deliberate decisions before and after the shutter is pressed. Its core idea is this:  apply it to clarify the subject, the light and the background rather than as a rule to obey mechanically. In practice, test Rule of Odds in a fixed scene by changing one variable at a time and comparing the results at 100 percent. Record focal length, aperture, shutter speed, ISO and camera position so that success can be repeated. Common mistakes include judging exposure only on the rear screen, overlooking the highlights, confusing shallow depth of field with missed focus, and failing to keep notes. Use it with related composition, lighting and post-processing lessons to build a reliable working method.

@@ -6,14 +6,15 @@ tier: S
 title_zh: 帝国与殖民
 title_en: Empire and Colonialism
 dek_zh: 帝国用照片丈量土地、分类人群、向本土证明自己：摄影是治理工具，也是宣传品。
-dek_en: 'Empires used photographs to survey land, classify people and justify themselves at home: photography was an instrument of rule
-  and of propaganda.'
+dek_en: 'Empires used photographs to survey land, classify people and justify themselves at home: photography was an instrument
+  of rule and of propaganda.'
 years_zh: 1839–1945
 years_en: 1839–1945
 difficulty: 进阶
 hero: auto-60cd6a39
 hero_caption_zh: Rijksmuseum，“Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view”，1850，维基共享资源。
-hero_caption_en: Rijksmuseum, Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view, 1850, Wikimedia Commons.
+hero_caption_en: Rijksmuseum, Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view, 1850, Wikimedia
+  Commons.
 hero_credit: 维基共享资源 · CC0
 image_pack: curation/image-packs/photo/empire.json
 figures:
@@ -27,8 +28,8 @@ figures:
   kind: record
   record: auto-a7fceace
   caption_zh: Rijksmuseum，“Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal”，1850，维基共享资源。
-  caption_en: Rijksmuseum, Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal, 1850, Wikimedia
-    Commons.
+  caption_en: Rijksmuseum, Bewerkte marmeren kamerscherm in de Taj Mahal Agra-Marble screen round tombs in Taj-Mahal, 1850,
+    Wikimedia Commons.
   credit: 维基共享资源 · CC0
 - id: auto-aa9dbaeb
   kind: record
@@ -46,8 +47,8 @@ figures:
   kind: record
   record: auto-bc962c78
   caption_zh: Rijksmuseum，“Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna”，1850，维基共享资源。
-  caption_en: Rijksmuseum, Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna, 1850, Wikimedia
-    Commons.
+  caption_en: Rijksmuseum, Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gumna, 1850,
+    Wikimedia Commons.
   credit: 维基共享资源 · CC0
 - id: auto-c32f9a86
   kind: record
@@ -70,17 +71,17 @@ figures:
 - id: auto-f0a5ba19
   kind: record
   record: auto-f0a5ba19
-  caption_zh: Rijksmuseum，“Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate to Taj-Mahal-seen
-    from terrace of Taj”，1850，维基共享资源。
-  caption_en: Rijksmuseum, Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate to Taj-Mahal-seen
-    from terrace of Taj, 1850, Wikimedia Commons.
+  caption_zh: Rijksmuseum，“Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate
+    to Taj-Mahal-seen from terrace of Taj”，1850，维基共享资源。
+  caption_en: Rijksmuseum, Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entrancegate
+    to Taj-Mahal-seen from terrace of Taj, 1850, Wikimedia Commons.
   credit: 维基共享资源 · CC0
 - id: cle-06a426ad
   kind: record
   record: cle-06a426ad
   caption_zh: Félix Teynard，“Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)”，1851–52，克利夫兰艺术博物馆。
-  caption_en: Félix Teynard, Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes), 1851–52, Cleveland Museum of
-    Art.
+  caption_en: Félix Teynard, Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes), 1851–52, Cleveland
+    Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-3c2982a2
   kind: record
@@ -136,6 +137,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-17'
 ---
+
+
 
 
 ## 中文
@@ -207,6 +210,12 @@ updated: '2026-12-17'
 ### 进一步阅读（2）
 
 围绕「帝国与殖民」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
+把「帝国与殖民」放回摄影史的时间线，需要同时考察技术条件、机构网络与观看制度。感光材料与相机更替改变了拍摄速度和成本，报刊、展览与博物馆决定了图像的尺寸、观众和保存方式。讨论具体案例时应注明年代、地点、媒介与用途，区分可核实的事实、当时的说法和后人的解释，避免用今天的设备条件反推过去，也避免把不同地区的经验压成一条单线。
+
+研究「帝国与殖民」时可以并列三类材料：反复被引用的经典作品、当时流行却后来被忽略的商业或业余影像、以及来自边缘群体的档案与口述。三类材料并置常会暴露记忆与档案之间的缝隙：谁被拍进历史，谁只留下背影，谁的照片被误标说明。把这些材料和相邻主题比较，能看清拍摄选择如何与时代观念互相塑造，也能发现跨地区传播中的翻译与误读。
+
+阅读图像时应区分画面、过程与用途。构图、光线、色彩、景深属于画面；委托、授权、现场关系和后期属于过程；展览、新闻、广告、纪念和教育属于用途。三者并不重合：记录照片多年后可能进入艺术史，商业图也可能成为时代证据。对「帝国与殖民」的分析要说明这些转换如何发生，照片从来不是透明窗口，而是被制作、编辑、命名并在特定制度中被使用。
 
 ## English
 

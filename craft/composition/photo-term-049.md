@@ -4,9 +4,31 @@ collection: craft
 title_zh: 地平线
 title_en: Horizon Line
 dek_zh: 天地或空间的分界线；水平放置显安稳，倾斜可制造动势，其高低还改变天空与地面的面积比重。
-dek_en: 'Horizon Line: definition, practical points, common mistakes and related lessons.'
+dek_en: 'Horizon Line: definition, practical use, common mistakes and related lessons.'
 date: '2026-12-16'
+sources:
+- title: John Szarkowski, The Photographer's Eye, MoMA, 1964
+- title: Michael Freeman, The Photographer's Eye, 2007
+key_facts:
+- zh: 天地或空间的分界线；水平放置显安稳，倾斜可制造动势，其高低还改变天空与地面的面积比重。
+  en: 'Horizon Line: core definition and scope for field practice.'
+- zh: 练习「地平线」时固定场景、一次只改一个变量，并记录曝光参数、机位与结果。
+  en: Practise Horizon Line with a fixed scene, changing one variable at a time and logging settings and results.
+related:
+- type: glossary
+  id: photo-term-041
+  title: 画面纵深
+- type: glossary
+  id: photo-term-045
+  title: 前景、中景与背景
+- type: glossary
+  id: photo-term-053
+  title: 对角线构图
 ---
+
+
+
+
 
 
 
@@ -41,8 +63,4 @@ date: '2026-12-16'
 
 ## English
 
-
-
-A companion reference entry for quick lookup of concepts, procedures and common mistakes.
-
-<!-- auto-expanded-20261217 -->
+Horizon Line is a photography concept used to make deliberate decisions before and after the shutter is pressed. Its core idea is this:  apply it to clarify the subject, the light and the background rather than as a rule to obey mechanically. In practice, test Horizon Line in a fixed scene by changing one variable at a time and comparing the results at 100 percent. Record focal length, aperture, shutter speed, ISO and camera position so that success can be repeated. Common mistakes include judging exposure only on the rear screen, overlooking the highlights, confusing shallow depth of field with missed focus, and failing to keep notes. Use it with related composition, lighting and post-processing lessons to build a reliable working method.

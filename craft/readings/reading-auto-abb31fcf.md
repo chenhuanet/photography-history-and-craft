@@ -3,7 +3,12 @@ id: reading-auto-abb31fcf
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-abb31fcf
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 一张自拍如何把机器人变成肖像？
 

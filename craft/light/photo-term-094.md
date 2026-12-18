@@ -4,9 +4,31 @@ collection: craft
 title_zh: 镜头眩光
 title_en: Lens Flare
 dek_zh: 强光直射镜头经镜片反射形成的鬼影、光斑或雾化，可作风格元素，也可能降低反差。
-dek_en: 'Lens Flare: definition, practical points, common mistakes and related lessons.'
+dek_en: 'Lens Flare: definition, practical use, common mistakes and related lessons.'
 date: '2026-12-16'
+sources:
+- title: 'Fil Hunter, Steven Biver & Paul Fuqua, Light: Science & Magic, 6th ed.'
+- title: The Oxford Companion to the Photograph, 2005
+key_facts:
+- zh: 强光直射镜头经镜片反射形成的鬼影、光斑或雾化，可作风格元素，也可能降低反差。
+  en: 'Lens Flare: core definition and scope for field practice.'
+- zh: 练习「镜头眩光」时固定场景、一次只改一个变量，并记录曝光参数、机位与结果。
+  en: Practise Lens Flare with a fixed scene, changing one variable at a time and logging settings and results.
+related:
+- type: glossary
+  id: photo-term-086
+  title: 白平衡
+- type: glossary
+  id: photo-term-090
+  title: 动态范围
+- type: glossary
+  id: photo-term-098
+  title: 光线衰减
 ---
+
+
+
+
 
 
 
@@ -41,8 +63,4 @@ date: '2026-12-16'
 
 ## English
 
-
-
-A companion reference entry for quick lookup of concepts, procedures and common mistakes.
-
-<!-- auto-expanded-20261217 -->
+Lens Flare is a photography concept used to make deliberate decisions before and after the shutter is pressed. Its core idea is this:  apply it to clarify the subject, the light and the background rather than as a rule to obey mechanically. In practice, test Lens Flare in a fixed scene by changing one variable at a time and comparing the results at 100 percent. Record focal length, aperture, shutter speed, ISO and camera position so that success can be repeated. Common mistakes include judging exposure only on the rear screen, overlooking the highlights, confusing shallow depth of field with missed focus, and failing to keep notes. Use it with related composition, lighting and post-processing lessons to build a reliable working method.

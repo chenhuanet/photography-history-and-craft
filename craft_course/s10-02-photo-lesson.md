@@ -28,13 +28,23 @@ checklist_en:
 - Noted one change for next time
 entries:
 - raw-workflow
+- photo-term-025
+- bromoil
+- shutter-speed
+- reading-cle-3f8c43da
 prereq:
 - s10-01-photo-lesson
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
+
+
 
 ## 中文
 
@@ -140,10 +150,10 @@ This lesson covers **Lesson 10-2: Post-processing, Output and Presentation**. Fo
 
 ### Extended note
 
-Practice for "基础调整：曝光、对比、高光阴影、白平衡": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
+Practice for "Lesson 10-2: Post-processing, Output and Presentation": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
 
 ### Extended note
 
-Common problems in "基础调整：曝光、对比、高光阴影、白平衡": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
+Common problems in "Lesson 10-2: Post-processing, Output and Presentation": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
 
 <!-- auto-expanded-20261217 -->

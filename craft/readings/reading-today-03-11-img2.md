@@ -6,8 +6,7 @@ source_module: photo-history/photo_data.py
 work: today-03-11-img2
 tier: A
 dek_zh: 震后十二天的就任影像：官方照片在哀悼与接管之间选边。
-dek_en: 'Inauguration imagery twelve days after the quake: official photos choose between mourning and
-  transition.'
+dek_en: 'Inauguration imagery twelve days after the quake: official photos choose between mourning and transition.'
 hero: today-03-11-img2
 hero_caption_zh: 2010 年智利总统就任周的影像，维基共享资源。
 hero_caption_en: Inauguration-week imagery from Chile, 2010, Wikimedia Commons.
@@ -20,7 +19,12 @@ figures:
   credit: Wiki Romi · Public domain · 维基共享资源
 review_status: ai_pre_review
 updated: '2026-12-11'
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 
 ### 问题

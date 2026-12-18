@@ -4,10 +4,31 @@ collection: craft
 title_zh: 卤化银
 title_en: Silver Halide
 dek_zh: 银与卤素形成的感光化合物，受光后形成潜影，是传统摄影成像的核心材料。
-dek_en: 'Silver Halide: definition, practical points, common mistakes and related
-  lessons.'
+dek_en: 'Silver Halide: definition, practical use, common mistakes and related lessons.'
 date: '2026-12-16'
+sources:
+- title: David Anchell & Bill Troop, The Film Developing Cookbook
+- title: 'Photography: The Whole Story, Thames & Hudson, 2011'
+key_facts:
+- zh: 银与卤素形成的感光化合物，受光后形成潜影，是传统摄影成像的核心材料。
+  en: 'Silver Halide: core definition and scope for field practice.'
+- zh: 练习「卤化银」时固定场景、一次只改一个变量，并记录曝光参数、机位与结果。
+  en: Practise Silver Halide with a fixed scene, changing one variable at a time and logging settings and results.
+related:
+- type: glossary
+  id: photo-term-080
+  title: 定影液
+- type: glossary
+  id: photo-term-084
+  title: 感光乳剂
+- type: glossary
+  id: photo-term-092
+  title: 装片
 ---
+
+
+
+
 
 
 
@@ -42,8 +63,4 @@ date: '2026-12-16'
 
 ## English
 
-
-
-A companion reference entry for quick lookup of concepts, procedures and common mistakes.
-
-<!-- auto-expanded-20261217 -->
+Silver Halide is a photography concept used to make deliberate decisions before and after the shutter is pressed. Its core idea is this:  apply it to clarify the subject, the light and the background rather than as a rule to obey mechanically. In practice, test Silver Halide in a fixed scene by changing one variable at a time and comparing the results at 100 percent. Record focal length, aperture, shutter speed, ISO and camera position so that success can be repeated. Common mistakes include judging exposure only on the rear screen, overlooking the highlights, confusing shallow depth of field with missed focus, and failing to keep notes. Use it with related composition, lighting and post-processing lessons to build a reliable working method.

@@ -16,9 +16,9 @@ figures:
 - id: craft-skin-tone-01
   kind: record
   record: craft-skin-tone-01
-  caption_zh: 'Aktanbay，《哈萨克族影室肖像》，2026，维基共享资源。'
-  caption_en: 'Aktanbay, Kazakh ethnic portrait studio 1.jpg, 2026, Wikimedia Commons.'
-  credit: 'Aktanbay · CC BY-SA 4.0 · 维基共享资源'
+  caption_zh: Aktanbay，《哈萨克族影室肖像》，2026，维基共享资源。
+  caption_en: Aktanbay, Kazakh ethnic portrait studio 1.jpg, 2026, Wikimedia Commons.
+  credit: Aktanbay · CC BY-SA 4.0 · 维基共享资源
 key_facts:
 - zh: 肤色偏差一眼可见：偏绿偏品红都算错
   en: 'Skin errors are instantly visible: green or magenta casts both fail'
@@ -29,6 +29,7 @@ key_facts:
 sources:
 - title: Wikimedia Commons：Kazakh ethnic portrait studio 1.jpg
   url: https://commons.wikimedia.org/wiki/File:Kazakh_ethnic_portrait_studio_1.jpg
+- title: The Photography Book, Phaidon, 1997
 related:
 - type: color
   id: white-balance
@@ -42,6 +43,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-10'
 ---
+
+
 
 ## 中文
 

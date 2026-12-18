@@ -4,7 +4,12 @@ collection: glossary
 site: photo
 title_zh: 闪光灯
 title_en: Flash
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 
 ## 中文
 

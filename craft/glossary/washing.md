@@ -9,19 +9,19 @@ dek_zh: 定影之后、干燥之前，把残硫冲干净：水洗不足，照片
 dek_en: 'After fixing, before drying: rinse out the residue, or the print yellows within months.'
 difficulty: 入门
 hero: craft-washing-01
-hero_caption_zh: US Army Signal Corps/ US Army Military History Institute / Photo Courtesy of U.S. Army.，《Army
-  lab tech washing prints in Korean river army.mil-2008-06-16-120235.jpg》，1951，维基共享资源。
-hero_caption_en: US Army Signal Corps/ US Army Military History Institute / Photo Courtesy of U.S. Army.,
-  Army lab tech washing prints in Korean river army.mil-2008-06-16-120235.jpg, 1951, Wikimedia Commons.
+hero_caption_zh: US Army Signal Corps/ US Army Military History Institute / Photo Courtesy of U.S. Army.，《Army lab tech washing
+  prints in Korean river army.mil-2008-06-16-120235.jpg》，1951，维基共享资源。
+hero_caption_en: US Army Signal Corps/ US Army Military History Institute / Photo Courtesy of U.S. Army., Army lab tech washing
+  prints in Korean river army.mil-2008-06-16-120235.jpg, 1951, Wikimedia Commons.
 hero_credit: 维基共享资源 · Public domain
 figures:
 - id: craft-washing-01
   kind: record
   record: craft-washing-01
-  caption_zh: US Army Signal Corps/ US Army Military History Institute / Photo Courtesy of U.S. Army.，《Army
-    lab tech washing prints in Korean river army.mil-2008-06-16-120235.jpg》，1951，维基共享资源。
-  caption_en: US Army Signal Corps/ US Army Military History Institute / Photo Courtesy of U.S. Army.,
-    Army lab tech washing prints in Korean river army.mil-2008-06-16-120235.jpg, 1951, Wikimedia Commons.
+  caption_zh: US Army Signal Corps/ US Army Military History Institute / Photo Courtesy of U.S. Army.，《Army lab tech washing
+    prints in Korean river army.mil-2008-06-16-120235.jpg》，1951，维基共享资源。
+  caption_en: US Army Signal Corps/ US Army Military History Institute / Photo Courtesy of U.S. Army., Army lab tech washing
+    prints in Korean river army.mil-2008-06-16-120235.jpg, 1951, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 残留的硫代硫酸盐会慢慢与银影像反应，让照片变黄、出现色斑
@@ -33,6 +33,7 @@ key_facts:
 sources:
 - title: 馆藏对象页：战地河水漂片
   url: https://commons.wikimedia.org/wiki/File:Army_lab_tech_washing_prints_in_Korean_river_army.mil-2008-06-16-120235.jpg
+- title: The Oxford Companion to the Photograph, 2005
 related:
 - type: glossary
   id: fixer
@@ -49,6 +50,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-10'
 ---
+
+
 
 ## 中文
 

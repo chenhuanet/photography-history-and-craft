@@ -62,7 +62,8 @@ figures:
   kind: record
   record: cle-1210bfd8
   caption_zh: Bourne & Shepherd，“Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers”，1870s，克利夫兰艺术博物馆。
-  caption_en: Bourne & Shepherd, Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers, 1870s, Cleveland Museum of Art.
+  caption_en: Bourne & Shepherd, Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers, 1870s, Cleveland Museum
+    of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 key_facts:
 - zh: 1851 年阿彻公布
@@ -103,6 +104,8 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 class: 工艺
 ---
+
+
 
 
 ## 中文
@@ -168,7 +171,7 @@ class: 工艺
 
 ## English
 
-(This entry is classified as 工艺; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 In 1851 Archer published the collodion wet plate process: coating glass, sensitising, exposing and developing all had to be completed within a dozen minutes or so. Photographers went out carrying tents, chemicals and a darkroom; clarity and reproducibility made it rapidly replace the daguerreotype for portraits, landscape and war. The inventor of the wet collodion process was the Englishman Frederick Scott Archer; after its publication in 1851 it spread rapidly. A glass plate was coated with a mixture of collodion and iodide, exposed and developed while the light-sensitive layer was still wet, yielding glass negatives of high clarity from which one negative could print many positives. From the 1850s to the 1880s it was the mainstream photographic process.
 
@@ -199,6 +202,6 @@ The wet plate established the workflow of glass negative and multiple prints, th
 
 For the classification of Wet Plate, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Wet Plate depended on, who promoted it, how it changed across regions, and what the label 工艺 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Wet Plate depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Wet Plate may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

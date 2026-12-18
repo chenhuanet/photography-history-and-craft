@@ -13,8 +13,8 @@ figures:
   kind: diagram
   src: /assets/diagrams/pixel-scale.svg
   caption_zh: 示意图：像素是图像的最小单位，TIFF 把每个像素的颜色原样存下，不丢数据。非历史照片，用于说明概念。
-  caption_en: 'Diagram: pixels are the smallest units of an image; TIFF stores each pixel''s colour as-is.
-    Not a historical photograph.'
+  caption_en: 'Diagram: pixels are the smallest units of an image; TIFF stores each pixel''s colour as-is. Not a historical
+    photograph.'
   credit: 本站绘制 · 示意图
 key_facts:
 - zh: TIFF 由 Aldus 与 Microsoft 于 1986 年为桌面出版开发
@@ -23,7 +23,9 @@ key_facts:
   en: Its tag structure can hold thumbnails, ICC profiles and even multiple pages
 - zh: 4500 万像素 8 位 RGB 的 TIFF 超过 130MB，这是“无损”的代价
   en: A 45MP 8-bit RGB TIFF exceeds 130MB; that is the price of lossless
-sources: []
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 related:
 - type: glossary
   id: dng
@@ -40,6 +42,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-10'
 ---
+
+
 
 ## 中文
 

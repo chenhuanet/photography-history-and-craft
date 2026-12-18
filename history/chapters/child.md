@@ -25,9 +25,10 @@ figures:
 - id: auto-58a9b151
   kind: record
   record: auto-58a9b151
-  caption_zh: Ivan Aivazovsky，“PANA3815 A woman climbing a mountain with a child (fragment View from the Karanai Mountains) 1869 Aivazovsky”，1869，维基共享资源。
-  caption_en: Ivan Aivazovsky, PANA3815 A woman climbing a mountain with a child (fragment View from the Karanai Mountains) 1869 Aivazovsky,
-    1869, Wikimedia Commons.
+  caption_zh: Ivan Aivazovsky，“PANA3815 A woman climbing a mountain with a child (fragment View from the Karanai Mountains)
+    1869 Aivazovsky”，1869，维基共享资源。
+  caption_en: Ivan Aivazovsky, PANA3815 A woman climbing a mountain with a child (fragment View from the Karanai Mountains)
+    1869 Aivazovsky, 1869, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-410500c7
   kind: record
@@ -51,7 +52,8 @@ figures:
   kind: record
   record: auto-66dbad66
   caption_zh: Muller, E，“StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900”，1890，维基共享资源。
-  caption_en: Muller, E, StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900, 1890, Wikimedia Commons.
+  caption_en: Muller, E, StateLibQld 2 201815 Three children playing with their toys in the backyard, 1890-1900, 1890, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-6a996640
   kind: record
@@ -63,14 +65,16 @@ figures:
   kind: record
   record: auto-ff44a48a
   caption_zh: Clendenen，“Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-2019)”，1897，维基共享资源。
-  caption_en: Clendenen, Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-2019), 1897, Wikimedia Commons.
+  caption_en: Clendenen, Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-2019), 1897, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-184b1355
   kind: record
   record: auto-184b1355
-  caption_zh: Pierce, C.C. (Charles C.), 1861-1946，“Small Pima Indian boy playing in a child's wagon, Gila Crossing, ca.1900 (CHS-3562)”，1900，维基共享资源。
-  caption_en: Pierce, C.C. (Charles C.), 1861-1946, Small Pima Indian boy playing in a child's wagon, Gila Crossing, ca.1900 (CHS-3562),
-    1900, Wikimedia Commons.
+  caption_zh: Pierce, C.C. (Charles C.), 1861-1946，“Small Pima Indian boy playing in a child's wagon, Gila Crossing, ca.1900
+    (CHS-3562)”，1900，维基共享资源。
+  caption_en: Pierce, C.C. (Charles C.), 1861-1946, Small Pima Indian boy playing in a child's wagon, Gila Crossing, ca.1900
+    (CHS-3562), 1900, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-48c71da9
   kind: record
@@ -83,8 +87,8 @@ figures:
   kind: record
   record: auto-4de6ee25
   caption_zh: Item is held by John Oxley Library, State Library of Queensland.，“StateLibQld 2 125327 Group of children”，1900，维基共享资源。
-  caption_en: Item is held by John Oxley Library, State Library of Queensland., StateLibQld 2 125327 Group of children, 1900, Wikimedia
-    Commons.
+  caption_en: Item is held by John Oxley Library, State Library of Queensland., StateLibQld 2 125327 Group of children, 1900,
+    Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-98c73fe3
   kind: record
@@ -134,6 +138,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-17'
 ---
+
+
 
 
 ## 中文
@@ -201,6 +207,12 @@ Lewis Hine 一类调查摄影师会记录姓名、年龄、工时与工资，让
 ### 进一步阅读（2）
 
 围绕「童年与学校」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
+把「童年与学校」放回摄影史的时间线，需要同时考察技术条件、机构网络与观看制度。感光材料与相机更替改变了拍摄速度和成本，报刊、展览与博物馆决定了图像的尺寸、观众和保存方式。讨论具体案例时应注明年代、地点、媒介与用途，区分可核实的事实、当时的说法和后人的解释，避免用今天的设备条件反推过去，也避免把不同地区的经验压成一条单线。
+
+研究「童年与学校」时可以并列三类材料：反复被引用的经典作品、当时流行却后来被忽略的商业或业余影像、以及来自边缘群体的档案与口述。三类材料并置常会暴露记忆与档案之间的缝隙：谁被拍进历史，谁只留下背影，谁的照片被误标说明。把这些材料和相邻主题比较，能看清拍摄选择如何与时代观念互相塑造，也能发现跨地区传播中的翻译与误读。
+
+阅读图像时应区分画面、过程与用途。构图、光线、色彩、景深属于画面；委托、授权、现场关系和后期属于过程；展览、新闻、广告、纪念和教育属于用途。三者并不重合：记录照片多年后可能进入艺术史，商业图也可能成为时代证据。对「童年与学校」的分析要说明这些转换如何发生，照片从来不是透明窗口，而是被制作、编辑、命名并在特定制度中被使用。
 
 ## English
 

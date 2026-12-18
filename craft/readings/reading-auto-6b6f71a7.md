@@ -3,7 +3,12 @@ id: reading-auto-6b6f71a7
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-6b6f71a7
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 第一届世博会的机器如何被拍成展品？
 

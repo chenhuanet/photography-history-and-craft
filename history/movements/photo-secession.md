@@ -11,28 +11,28 @@ years_zh: 1902–1917
 years_en: 1902–1917
 difficulty: 进阶
 hero: auto-948a1c7e
-hero_caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
-  Gallery - NPG-S-NPG 95 393 (cropped)”，1920，维基共享资源。
-hero_caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
-  Gallery - NPG-S-NPG 95 393 (cropped), 1920, Wikimedia Commons.
+hero_caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National
+  Portrait Gallery - NPG-S-NPG 95 393 (cropped)”，1920，维基共享资源。
+hero_caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National
+  Portrait Gallery - NPG-S-NPG 95 393 (cropped), 1920, Wikimedia Commons.
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/photo/photo-secession.json
 figures:
 - id: auto-948a1c7e
   kind: record
   record: auto-948a1c7e
-  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
-    - NPG-S-NPG 95 393 (cropped)”，1920，维基共享资源。
-  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
-    - NPG-S-NPG 95 393 (cropped), 1920, Wikimedia Commons.
+  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-S-NPG 95 393 (cropped)”，1920，维基共享资源。
+  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-S-NPG 95 393 (cropped), 1920, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-d8931f93
   kind: record
   record: auto-d8931f93
-  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
-    - NPG-S-NPG 95 393”，1920，维基共享资源。
-  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
-    - NPG-S-NPG 95 393, 1920, Wikimedia Commons.
+  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-S-NPG 95 393”，1920，维基共享资源。
+  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-S-NPG 95 393, 1920, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: 1908-boy
   kind: record
@@ -58,14 +58,15 @@ figures:
   kind: record
   record: auto-28c47b2e
   caption_zh: Hine, Lewis Wickes; National Child Labor Committee Collection，“One of the doffers Vivian Cotton Mills”，1908，维基共享资源。
-  caption_en: Hine, Lewis Wickes; National Child Labor Committee Collection, One of the doffers Vivian Cotton Mills, 1908, Wikimedia
-    Commons.
+  caption_en: Hine, Lewis Wickes; National Child Labor Committee Collection, One of the doffers Vivian Cotton Mills, 1908,
+    Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-3a4d3b45
   kind: record
   record: auto-3a4d3b45
   caption_zh: Kolb Bros., copyright claimant，“Arizona. Grand Canyon, photographer suspended on climber's rope”，1908，维基共享资源。
-  caption_en: Kolb Bros., copyright claimant, Arizona. Grand Canyon, photographer suspended on climber's rope, 1908, Wikimedia Commons.
+  caption_en: Kolb Bros., copyright claimant, Arizona. Grand Canyon, photographer suspended on climber's rope, 1908, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-3e367596
   kind: record
@@ -112,6 +113,8 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 class: 流派
 ---
+
+
 
 
 ## 中文
@@ -179,7 +182,7 @@ class: 流派
 
 ## English
 
-(This entry is classified as 流派; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 In 1902 Alfred Stieglitz organised exhibitions in New York and went on to found the magazine Camera Work and the gallery 291. He placed European and American pictorialist photography, and later straight photography, into one system of display: exhibition, magazine, sales and criticism. Photography acquired institutions of its own. Stieglitz was a painter by training: he arranged the exhibition of the Camera Club of New York in 1902, founded the quarterly Camera Work in 1903, leased No. 291 Fifth Avenue as a gallery and office in 1905, and promoted European modern art at the same time.
 
@@ -212,6 +215,6 @@ The Secession built the institutional system of photography, exhibition, magazin
 
 For the classification of Photo-Secession, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Photo-Secession depended on, who promoted it, how it changed across regions, and what the label 流派 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Photo-Secession depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Photo-Secession may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

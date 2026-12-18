@@ -4,7 +4,12 @@ collection: glossary
 site: photo
 title_zh: 档案
 title_en: Archive
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 
 ## 中文
 

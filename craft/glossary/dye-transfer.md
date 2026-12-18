@@ -4,7 +4,12 @@ collection: glossary
 site: photo
 title_zh: 染料转印
 title_en: Dye Transfer
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 
 ## 中文
 

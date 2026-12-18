@@ -32,7 +32,8 @@ figures:
   kind: record
   record: auto-ff97f9c4
   caption_zh: NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans，“The Earth seen from Apollo 17”，1972，维基共享资源。
-  caption_en: NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans, The Earth seen from Apollo 17, 1972, Wikimedia Commons.
+  caption_en: NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans, The Earth seen from Apollo 17, 1972, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-9faed094
   kind: record
@@ -49,22 +50,24 @@ figures:
 - id: auto-8d1f51a9
   kind: record
   record: auto-8d1f51a9
-  caption_zh: NASA's James Webb Space Telescope. Image processing by Judy Schmidt.，“Jupiter Showcases Auroras, Hazes (NIRCam Closeup)”，2022，维基共享资源。
-  caption_en: NASA's James Webb Space Telescope. Image processing by Judy Schmidt., Jupiter Showcases Auroras, Hazes (NIRCam Closeup),
-    2022, Wikimedia Commons.
+  caption_zh: NASA's James Webb Space Telescope. Image processing by Judy Schmidt.，“Jupiter Showcases Auroras, Hazes (NIRCam
+    Closeup)”，2022，维基共享资源。
+  caption_en: NASA's James Webb Space Telescope. Image processing by Judy Schmidt., Jupiter Showcases Auroras, Hazes (NIRCam
+    Closeup), 2022, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-2c18eb8a
   kind: record
   record: auto-2c18eb8a
   caption_zh: NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew).，“The Blue Marble 4463x4163”，1972，维基共享资源。
-  caption_en: NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew)., The Blue Marble 4463x4163, 1972, Wikimedia
-    Commons.
+  caption_en: NASA. Photo taken by either Harrison Schmitt or Ron Evans (of the Apollo 17 crew)., The Blue Marble 4463x4163,
+    1972, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-3d26286d
   kind: record
   record: auto-3d26286d
   caption_zh: NASA / JPL-Caltech / SSI / Cornell，“Top view of the rings of Saturn by Cassini - October 10, 2013”，2013，维基共享资源。
-  caption_en: NASA / JPL-Caltech / SSI / Cornell, Top view of the rings of Saturn by Cassini - October 10, 2013, 2013, Wikimedia Commons.
+  caption_en: NASA / JPL-Caltech / SSI / Cornell, Top view of the rings of Saturn by Cassini - October 10, 2013, 2013, Wikimedia
+    Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 1946 年火箭相机开始高空拍摄
@@ -105,6 +108,8 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 class: 媒介
 ---
+
+
 
 
 ## 中文
@@ -170,7 +175,7 @@ class: 媒介
 
 ## English
 
-(This entry is classified as 媒介; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 From the rocket camera of 1946 to Mercury and Apollo in the 1960s, and on to Hubble and Webb, space imaging has kept turning the invisible into photographs. It is both scientific data and public spectacle; the blue Earth, the footprints on the Moon and the maps of nebulae have all become global images. The start of space imaging lies earlier than public memory: in October 1946 the first American V-2 rocket carried a camera that photographed the edge of space; after Sputnik in 1957 and Gagarin in 1961, space imagery entered public view; the Apollo programme, with the lunar landings of 1969 to 1972, turned the panorama of Earth into an image shared worldwide.
 
@@ -201,6 +206,6 @@ Space imaging reshaped the human self-image: the wholeness of Earth, the fragili
 
 For the classification of Space Imaging, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Space Imaging depended on, who promoted it, how it changed across regions, and what the label 媒介 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Space Imaging depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Space Imaging may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

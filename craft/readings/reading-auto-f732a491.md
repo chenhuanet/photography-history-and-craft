@@ -3,7 +3,12 @@ id: reading-auto-f732a491
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-f732a491
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 建造中的铁塔为什么吸引镜头？
 

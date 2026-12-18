@@ -6,13 +6,15 @@ tier: A
 title_zh: 东方主义摄影
 title_en: Orientalist Photography
 dek_zh: 东方主义不是一种风格，而是一套供货关系：欧洲读者想看“东方”，摄影师就生产东方。
-dek_en: 'Orientalism was less a style than a supply chain: European readers wanted the East, and photographers manufactured it.'
+dek_en: 'Orientalism was less a style than a supply chain: European readers wanted the East, and photographers manufactured
+  it.'
 years_zh: 1840–1900
 years_en: 1840–1900
 difficulty: 进阶
 hero: cle-09ea3bc0
 hero_caption_zh: Samuel Bourne，“Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle”，1863–70，克利夫兰艺术博物馆。
-hero_caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of Art.
+hero_caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum
+  of Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/orientalism.json
 figures:
@@ -20,7 +22,8 @@ figures:
   kind: record
   record: cle-09ea3bc0
   caption_zh: Samuel Bourne，“Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of Art.
+  caption_en: Samuel Bourne, Agra. The Motee Hasjid in Pearl Mosque. View of the Entire Aisle, 1863–70, Cleveland Museum of
+    Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-0d92f1c7
   kind: record
@@ -32,15 +35,15 @@ figures:
   kind: record
   record: cle-10acabe2
   caption_zh: Samuel Bourne，“Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter, 1863–70, Cleveland
-    Museum of Art.
+  caption_en: Samuel Bourne, Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter, 1863–70,
+    Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-1233d2c3
   kind: record
   record: cle-1233d2c3
   caption_zh: Samuel Bourne，“The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House, 1863–70, Cleveland
-    Museum of Art.
+  caption_en: Samuel Bourne, The Upper Himmalayahs. Village of Harkundu with Traveller's Bungalow in Rest-House, 1863–70,
+    Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-1d5901cf
   kind: record
@@ -57,17 +60,17 @@ figures:
 - id: cle-29a4f29c
   kind: record
   record: cle-29a4f29c
-  caption_zh: Samuel Bourne，“The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above the Level
-    of the Sea”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above the Level
-    of the Sea, 1863–70, Cleveland Museum of Art.
+  caption_zh: Samuel Bourne，“The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above
+    the Level of the Sea”，1863–70，克利夫兰艺术博物馆。
+  caption_en: Samuel Bourne, The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,458 above
+    the Level of the Sea, 1863–70, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-2e4f1ddc
   kind: record
   record: cle-2e4f1ddc
   caption_zh: Samuel Bourne，“Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse”，1863–70，克利夫兰艺术博物馆。
-  caption_en: Samuel Bourne, Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse, 1863–70,
-    Cleveland Museum of Art.
+  caption_en: Samuel Bourne, Hyree Lake. Hill Station in the Himmalayahs. View of the Taj Lake with Assembly Rooms, Lhutse,
+    1863–70, Cleveland Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 key_facts:
 - zh: 东方主义影像与殖民行政共用一套图像
@@ -108,6 +111,8 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 class: 类型
 ---
+
+
 
 
 ## 中文
@@ -173,7 +178,7 @@ class: 类型
 
 ## English
 
-(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 From the markets of Cairo to the geisha of Kyoto, nineteenth-century studios turned the exotic into a reproducible commodity. Backdrops, costumes and poses were arranged to match buyer expectations, and local people were hired to play themselves. These images served tourism, colonial administration and anthropological classification at once, drawing on the same batch of negatives. Photography travelled to the Middle East, North Africa and East Asia with colonial expansion in the mid-to-late nineteenth century; studios and real-view postcards made the East a living-room collection for European families, and into the early twentieth century such images remained the material base of Orientalist imagination.
 
@@ -204,6 +209,6 @@ Orientalist photography shaped the Western visual imagination of the East, an in
 
 For the classification of Orientalist Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Orientalist Photography depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Orientalist Photography depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Orientalist Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

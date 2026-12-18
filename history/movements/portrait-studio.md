@@ -105,6 +105,8 @@ class: 类型
 ---
 
 
+
+
 ## 中文
 
 （本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
@@ -168,7 +170,7 @@ class: 类型
 
 ## English
 
-(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Nineteenth-century portrait studios offered costumes, backdrops, props and retouching, giving middle-class and upper-class clients a respectable version of themselves. The carte de visite made portraits exchangeable and collectable; the pose in front of the camera thus became a performance of social identity. Studio photography between 1840 and 1900 was the only regular channel for middle-class portraiture: the daguerreotype, wet collodion and dry plate processes all required a fixed site and equipment, so the portrait became a service. What the client paid for was not only the photograph but a whole performance of identity composed of set, pose and retouching.
 
@@ -199,6 +201,6 @@ The studio portrait founded the tradition of the portrait as performance of iden
 
 For the classification of Studio Portrait, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Studio Portrait depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Studio Portrait depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Studio Portrait may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

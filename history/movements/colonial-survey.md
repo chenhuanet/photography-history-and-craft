@@ -6,14 +6,15 @@ tier: A
 title_zh: 殖民测绘与档案
 title_en: Colonial Survey and Archive
 dek_zh: 殖民地的摄影档案先服务于治理：路要修到哪里、人要怎么分类、边界画在哪里。
-dek_en: 'Colonial photographic archives served government first: where roads would run, how people would be classified, where the border
-  would be drawn.'
+dek_en: 'Colonial photographic archives served government first: where roads would run, how people would be classified, where
+  the border would be drawn.'
 years_zh: 1860–1910
 years_en: 1860–1910
 difficulty: 进阶
 hero: cle-1148e103
 hero_caption_zh: William Pryor Floyd，“Untitled (View on the Praya, looking east, Hong Kong)”，1866–73，克利夫兰艺术博物馆。
-hero_caption_en: William Pryor Floyd, Untitled (View on the Praya, looking east, Hong Kong), 1866–73, Cleveland Museum of Art.
+hero_caption_en: William Pryor Floyd, Untitled (View on the Praya, looking east, Hong Kong), 1866–73, Cleveland Museum of
+  Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/colonial-survey.json
 figures:
@@ -33,8 +34,8 @@ figures:
   kind: record
   record: cle-529365e1
   caption_zh: William Pryor Floyd，“Untitled (General view of Hong Kong from the Scandal Point looking west)”，1866–73，克利夫兰艺术博物馆。
-  caption_en: William Pryor Floyd, Untitled (General view of Hong Kong from the Scandal Point looking west), 1866–73, Cleveland Museum
-    of Art.
+  caption_en: William Pryor Floyd, Untitled (General view of Hong Kong from the Scandal Point looking west), 1866–73, Cleveland
+    Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-5595cea5
   kind: record
@@ -107,6 +108,8 @@ class: 类型
 ---
 
 
+
+
 ## 中文
 
 （本条目为摄影类型条目，属于「流派与实践」集合中的类型实践，并非全部为艺术流派；请与摄影家、名作及技术条目交叉阅读。）
@@ -170,7 +173,7 @@ class: 类型
 
 ## English
 
-(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 British India, Ceylon, Australia, Afghanistan: photography entered with armies, railways and survey parties. Engineering progress, tribal types and the state of monuments were systematically photographed, numbered and archived. These archives remain the main material for the visual history of South and Southeast Asia today. Most of these images were made in the mid-to-late nineteenth century: wet-plate and dry-plate technique let photographers carry a darkroom with the team, railways and steamships made it possible to ship glass plates back to Europe, and survey offices and engineering departments supplied the funds and the lists.
 
@@ -201,6 +204,6 @@ These archives laid the foundation of the visual history of South and Southeast 
 
 For the classification of Colonial Survey and Archive, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Colonial Survey and Archive depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Colonial Survey and Archive depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Colonial Survey and Archive may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

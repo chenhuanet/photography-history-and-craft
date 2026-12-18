@@ -44,27 +44,29 @@ figures:
   kind: record
   record: auto-13ff8082
   caption_zh: 同期图版（非作者作品）：Arthur Rothstein，“Heavy black clouds of dust rising over”，1936，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Arthur Rothstein, Heavy black clouds of dust rising over, 1936, Wikimedia Commons.'
+  caption_en: 'Period reference (not by the subject): Arthur Rothstein, Heavy black clouds of dust rising over, 1936, Wikimedia
+    Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-1c8b5c60
   kind: record
   record: auto-1c8b5c60
   caption_zh: 同期图版（非作者作品）：Arthur Rothstein，“Oklahoman boy during the Dust Bowl era”，1936，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Arthur Rothstein, Oklahoman boy during the Dust Bowl era, 1936, Wikimedia Commons.'
+  caption_en: 'Period reference (not by the subject): Arthur Rothstein, Oklahoman boy during the Dust Bowl era, 1936, Wikimedia
+    Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-62bc4676
   kind: record
   record: auto-62bc4676
   caption_zh: 同期图版（非作者作品）：Arthur Rothstein，“Dust Bowl winds pile up against barn in Kansas”，1936，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Arthur Rothstein, Dust Bowl winds pile up against barn in Kansas, 1936, Wikimedia
-    Commons.'
+  caption_en: 'Period reference (not by the subject): Arthur Rothstein, Dust Bowl winds pile up against barn in Kansas, 1936,
+    Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 - id: auto-c448c198
   kind: record
   record: auto-c448c198
   caption_zh: 同期图版（非作者作品）：Arthur Rothstein，“Farmer walking in dust storm Cimarron County Oklahoma2”，1936，维基共享资源。
-  caption_en: 'Period reference (not by the subject): Arthur Rothstein, Farmer walking in dust storm Cimarron County Oklahoma2, 1936,
-    Wikimedia Commons.'
+  caption_en: 'Period reference (not by the subject): Arthur Rothstein, Farmer walking in dust storm Cimarron County Oklahoma2,
+    1936, Wikimedia Commons.'
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 强调清晰焦点与完整画面
@@ -105,6 +107,8 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 class: 流派
 ---
+
+
 
 
 ## 中文
@@ -172,7 +176,7 @@ class: 流派
 
 ## English
 
-(This entry is classified as 流派; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Straight photography emphasises sharp focus, the complete picture and the properties of the medium itself, and does not imitate painting. The direct line usually runs through Paul Strand: around 1900 shot streets and still lifes in a naturalistic manner against pictorial manipulation; in the 1920s he proposed pure photography, holding that photography should be faithful to the lens and the print itself. Straight photography's manifesto is usually traced to the f/64 Group of 1932 and to the earlier Strand.
 
@@ -205,6 +209,6 @@ Straight photography established the modernist orthodoxy that photography itself
 
 For the classification of Straight Photography, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Straight Photography depended on, who promoted it, how it changed across regions, and what the label 流派 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Straight Photography depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Straight Photography may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

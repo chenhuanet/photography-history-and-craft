@@ -4,10 +4,31 @@ collection: craft
 title_zh: 活动摄影
 title_en: Event Photography
 dek_zh: 记录会议、婚礼或演出的流程与关键瞬间，需要熟悉环节、快速反应与低干扰。
-dek_en: 'Event Photography: definition, practical points, common mistakes and related
-  lessons.'
+dek_en: 'Event Photography: definition, practical use, common mistakes and related lessons.'
 date: '2026-12-16'
+sources:
+- title: 'Photography: The Whole Story, Thames & Hudson, 2011'
+- title: The Oxford Companion to the Photograph, 2005
+key_facts:
+- zh: 记录会议、婚礼或演出的流程与关键瞬间，需要熟悉环节、快速反应与低干扰。
+  en: 'Event Photography: core definition and scope for field practice.'
+- zh: 练习「活动摄影」时固定场景、一次只改一个变量，并记录曝光参数、机位与结果。
+  en: Practise Event Photography with a fixed scene, changing one variable at a time and logging settings and results.
+related:
+- type: glossary
+  id: photo-term-043
+  title: 时尚摄影
+- type: glossary
+  id: photo-term-047
+  title: 体育摄影
+- type: glossary
+  id: photo-term-055
+  title: 婚礼摄影
 ---
+
+
+
+
 
 
 
@@ -42,8 +63,4 @@ date: '2026-12-16'
 
 ## English
 
-
-
-A companion reference entry for quick lookup of concepts, procedures and common mistakes.
-
-<!-- auto-expanded-20261217 -->
+Event Photography is a photography concept used to make deliberate decisions before and after the shutter is pressed. Its core idea is this:  apply it to clarify the subject, the light and the background rather than as a rule to obey mechanically. In practice, test Event Photography in a fixed scene by changing one variable at a time and comparing the results at 100 percent. Record focal length, aperture, shutter speed, ISO and camera position so that success can be repeated. Common mistakes include judging exposure only on the rear screen, overlooking the highlights, confusing shallow depth of field with missed focus, and failing to keep notes. Use it with related composition, lighting and post-processing lessons to build a reliable working method.

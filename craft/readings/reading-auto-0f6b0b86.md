@@ -3,7 +3,12 @@ id: reading-auto-0f6b0b86
 collection: readings
 source_module: photo-history/photo_data.py
 work: auto-0f6b0b86
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 **问题**
 

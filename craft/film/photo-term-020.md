@@ -4,10 +4,31 @@ collection: craft
 title_zh: 彩色负片
 title_en: Colour Negative Film
 dek_zh: 以 C-41 等工艺冲洗的彩色负像胶片，宽容度高、适合扩印，色罩需在扫描时校正。
-dek_en: 'Colour Negative Film: definition, practical points, common mistakes and related
-  lessons.'
+dek_en: 'Colour Negative Film: definition, practical use, common mistakes and related lessons.'
 date: '2026-12-16'
+sources:
+- title: David Anchell & Bill Troop, The Film Developing Cookbook
+- title: 'Photography: The Whole Story, Thames & Hudson, 2011'
+key_facts:
+- zh: 以 C-41 等工艺冲洗的彩色负像胶片，宽容度高、适合扩印，色罩需在扫描时校正。
+  en: 'Colour Negative Film: core definition and scope for field practice.'
+- zh: 练习「彩色负片」时固定场景、一次只改一个变量，并记录曝光参数、机位与结果。
+  en: Practise Colour Negative Film with a fixed scene, changing one variable at a time and logging settings and results.
+related:
+- type: glossary
+  id: photo-term-012
+  title: 大画幅页片
+- type: glossary
+  id: photo-term-016
+  title: 黑白负片
+- type: glossary
+  id: photo-term-024
+  title: 反转片
 ---
+
+
+
+
 
 
 
@@ -42,8 +63,4 @@ date: '2026-12-16'
 
 ## English
 
-
-
-A companion reference entry for quick lookup of concepts, procedures and common mistakes.
-
-<!-- auto-expanded-20261217 -->
+Colour Negative Film is a photography concept used to make deliberate decisions before and after the shutter is pressed. Its core idea is this:  apply it to clarify the subject, the light and the background rather than as a rule to obey mechanically. In practice, test Colour Negative Film in a fixed scene by changing one variable at a time and comparing the results at 100 percent. Record focal length, aperture, shutter speed, ISO and camera position so that success can be repeated. Common mistakes include judging exposure only on the rear screen, overlooking the highlights, confusing shallow depth of field with missed focus, and failing to keep notes. Use it with related composition, lighting and post-processing lessons to build a reliable working method.

@@ -9,19 +9,20 @@ dek_zh: 色彩管理是让同一个红色在屏幕、纸张、投影仪上都是
 dek_en: Color management makes one red stay one red across screen, paper and projector.
 difficulty: 进阶
 hero: craft-color-management-01
-hero_caption_zh: Scanned by Aristeas (Roman Eisele). Book printed by the Officina Elseviriorum (Elzevier/Elsevier
-  pri，《印刷商印记（1653）》，1653，维基共享资源。
-hero_caption_en: Scanned by Aristeas (Roman Eisele). Book printed by the Officina Elseviriorum (Elzevier/Elsevier
-  pri, Nikolaes Heinsius the Elder, Poemata (Elzevier 1653), Druckermarke.jpg, 1653, Wikimedia Commons.
-hero_credit: Scanned by Aristeas (Roman Eisele). Book printed by the Officina Elseviriorum (Elzevier/Elsevier
-  pri · Public domain · 维基共享资源
+hero_caption_zh: Scanned by Aristeas (Roman Eisele). Book printed by the Officina Elseviriorum (Elzevier/Elsevier pri，《印刷商印记（1653）》，1653，维基共享资源。
+hero_caption_en: Scanned by Aristeas (Roman Eisele). Book printed by the Officina Elseviriorum (Elzevier/Elsevier pri, Nikolaes
+  Heinsius the Elder, Poemata (Elzevier 1653), Druckermarke.jpg, 1653, Wikimedia Commons.
+hero_credit: Scanned by Aristeas (Roman Eisele). Book printed by the Officina Elseviriorum (Elzevier/Elsevier pri · Public
+  domain · 维基共享资源
 figures:
 - id: craft-color-management-01
   kind: record
   record: craft-color-management-01
-  caption_zh: 'Scanned by Aristeas (Roman Eisele). Book printed by the Officina Elseviriorum (Elzevier/Elsevier pri，《印刷商印记（1653）》，1653，维基共享资源。'
-  caption_en: 'Scanned by Aristeas (Roman Eisele). Book printed by the Officina Elseviriorum (Elzevier/Elsevier pri, Nikolaes Heinsius the Elder, Poemata (Elzevier 1653), Druckermarke.jpg, 1653, Wikimedia Commons.'
-  credit: 'Scanned by Aristeas (Roman Eisele). Book printed by the Officina Elseviriorum (Elzevier/Elsevier pri · Public domain · 维基共享资源'
+  caption_zh: Scanned by Aristeas (Roman Eisele). Book printed by the Officina Elseviriorum (Elzevier/Elsevier pri，《印刷商印记（1653）》，1653，维基共享资源。
+  caption_en: Scanned by Aristeas (Roman Eisele). Book printed by the Officina Elseviriorum (Elzevier/Elsevier pri, Nikolaes
+    Heinsius the Elder, Poemata (Elzevier 1653), Druckermarke.jpg, 1653, Wikimedia Commons.
+  credit: Scanned by Aristeas (Roman Eisele). Book printed by the Officina Elseviriorum (Elzevier/Elsevier pri · Public domain
+    · 维基共享资源
 key_facts:
 - zh: 色彩管理=特性文件+转换引擎：ICC 描述空间，CMM 做换算
   en: 'Color management is profiles plus engine: ICC describes, CMM converts'
@@ -32,6 +33,7 @@ key_facts:
 sources:
 - title: Wikimedia Commons：Nikolaes Heinsius the Elder, Poemata (Elzevier 1653), Druckermarke.jpg
   url: https://commons.wikimedia.org/wiki/File:Nikolaes_Heinsius_the_Elder,_Poemata_(Elzevier_1653),_Druckermarke.jpg
+- title: The Photography Book, Phaidon, 1997
 related:
 - type: color
   id: monitor-calibration
@@ -45,6 +47,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-10'
 ---
+
+
 
 ## 中文
 

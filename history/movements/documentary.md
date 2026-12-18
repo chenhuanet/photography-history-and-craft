@@ -11,20 +11,20 @@ years_zh: 1890–2026
 years_en: 1890–2026
 difficulty: 进阶
 hero: auto-0f736617
-hero_caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
-  1909”，1909，维基共享资源。
-hero_caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
-  1909, 1909, Wikimedia Commons.
+hero_caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta,
+  Ga, January 1909”，1909，维基共享资源。
+hero_caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta,
+  Ga, January 1909, 1909, Wikimedia Commons.
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/photo/documentary.json
 figures:
 - id: auto-0f736617
   kind: record
   record: auto-0f736617
-  caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
-    1909”，1909，维基共享资源。
-  caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga, January
-    1909, 1909, Wikimedia Commons.
+  caption_zh: Lewis Hine，“Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga,
+    January 1909”，1909，维基共享资源。
+  caption_en: Lewis Hine, Little spinner in Globe Cotton Mill. Overseer said she was regularly employed there. Augusta, Ga,
+    January 1909, 1909, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-1ee48dde
   kind: record
@@ -38,8 +38,8 @@ figures:
   kind: record
   record: auto-28c47b2e
   caption_zh: Hine, Lewis Wickes; National Child Labor Committee Collection，“One of the doffers Vivian Cotton Mills”，1908，维基共享资源。
-  caption_en: Hine, Lewis Wickes; National Child Labor Committee Collection, One of the doffers Vivian Cotton Mills, 1908, Wikimedia
-    Commons.
+  caption_en: Hine, Lewis Wickes; National Child Labor Committee Collection, One of the doffers Vivian Cotton Mills, 1908,
+    Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-3e367596
   kind: record
@@ -50,17 +50,17 @@ figures:
 - id: auto-61da3366
   kind: record
   record: auto-61da3366
-  caption_zh: Hine, Lewis Wickes; National Child Labor Committee Collection，“Carolina cotton mill worker and his family all are working.
-    LOC nclc.01488”，1908，维基共享资源。
-  caption_en: Hine, Lewis Wickes; National Child Labor Committee Collection, Carolina cotton mill worker and his family all are working.
-    LOC nclc.01488, 1908, Wikimedia Commons.
+  caption_zh: Hine, Lewis Wickes; National Child Labor Committee Collection，“Carolina cotton mill worker and his family all
+    are working. LOC nclc.01488”，1908，维基共享资源。
+  caption_en: Hine, Lewis Wickes; National Child Labor Committee Collection, Carolina cotton mill worker and his family all
+    are working. LOC nclc.01488, 1908, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-6d48cac4
   kind: record
   record: auto-6d48cac4
   caption_zh: Lewis W. Hine , American, 1874–1940，“Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908”，1908，维基共享资源。
-  caption_en: Lewis W. Hine , American, 1874–1940, Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908, 1908, Wikimedia
-    Commons.
+  caption_en: Lewis W. Hine , American, 1874–1940, Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908,
+    1908, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-dd3553cd
   kind: record
@@ -113,6 +113,8 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 class: 类型
 ---
+
+
 
 
 ## 中文
@@ -178,7 +180,7 @@ Hine 拍童工，Lange 拍迁徙母亲，Evans 拍佃农。照片让远方的观
 
 ## English
 
-(This entry is classified as 类型; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Social documentary turned its lens to labour, poverty, housing and migration, often working with reform movements, government projects and picture magazines. It produced sympathy and also policy; the photographed gained visibility but not necessarily power. Its American genealogy is clear: in 1905 Lewis Hine photographed child labour and pushed state legislation; from 1935 to 1943 the Farm Security Administration employed Walker Evans, Dorothea Lange and others for the New Deal archive; in the 1940s Life magazine sent documentary images into tens of millions of homes.
 
@@ -209,6 +211,6 @@ Social documentary laid the modern system of the photograph as public evidence a
 
 For the classification of Social Documentary, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Social Documentary depended on, who promoted it, how it changed across regions, and what the label 类型 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Social Documentary depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Social Documentary may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

@@ -4,7 +4,12 @@ collection: glossary
 site: photo
 title_zh: 电荷耦合器件
 title_en: CCD
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 
 ## 中文
 

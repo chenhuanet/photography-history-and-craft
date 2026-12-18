@@ -3,7 +3,12 @@ id: reading-cle-05f027bb
 collection: readings
 source_module: photo-history/photo_data.py
 work: cle-05f027bb
+sources:
+- title: The Oxford Companion to the Photograph, 2005
+- title: The Photography Book, Phaidon, 1997
 ---
+
+
 ## 中文
 
 **问题**

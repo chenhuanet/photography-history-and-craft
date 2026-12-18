@@ -55,18 +55,18 @@ figures:
 - id: auto-948a1c7e
   kind: record
   record: auto-948a1c7e
-  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
-    - NPG-S-NPG 95 393 (cropped)”，1920，维基共享资源。
-  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
-    - NPG-S-NPG 95 393 (cropped), 1920, Wikimedia Commons.
+  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-S-NPG 95 393 (cropped)”，1920，维基共享资源。
+  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-S-NPG 95 393 (cropped), 1920, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 - id: auto-d8931f93
   kind: record
   record: auto-d8931f93
-  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
-    - NPG-S-NPG 95 393”，1920，维基共享资源。
-  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery
-    - NPG-S-NPG 95 393, 1920, Wikimedia Commons.
+  caption_zh: Alfred Stieglitz，“Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-S-NPG 95 393”，1920，维基共享资源。
+  caption_en: Alfred Stieglitz, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait
+    Gallery - NPG-S-NPG 95 393, 1920, Wikimedia Commons.
   credit: 维基共享资源 · Public domain
 key_facts:
 - zh: 柔焦、铂金印相、手工涂布
@@ -107,6 +107,8 @@ review_status: ai_pre_review
 updated: '2026-12-01'
 class: 流派
 ---
+
+
 
 
 ## 中文
@@ -172,7 +174,7 @@ class: 流派
 
 ## English
 
-(This entry is classified as 流派; read it together with photographer, work and technology entries.)
+(This entry is classified as ; read it together with photographer, work and technology entries.)
 
 Pictorialist photographers used soft focus, platinum printing, hand coating and collage to give photographs the texture and mood of painting. They organised salons, published magazines and fought for museum collections; but looking like painting also kept them under long suspicion: why should photography borrow the standards of painting? Pictorialism dominated the international salons from the 1880s to the 1910s. Its representative figures include Henry Peach Robinson of the British Linkaway and Edward Steichen of the United States, as well as early members of the Photo-Secession. They held that photography is art and must win recognition through the language of painting.
 
@@ -203,6 +205,6 @@ Pictorialism won for photography artistic status and an institutional system, sa
 
 For the classification of Pictorialism, distinguish art movements from processes, media and genres: they arise from different conditions and are best read alongside photographers, works, technology and lectures.
 
-Ask what technical and institutional conditions Pictorialism depended on, who promoted it, how it changed across regions, and what the label 流派 includes or hides. Ground general claims in specific works and documents.
+Ask what technical and institutional conditions Pictorialism depended on, who promoted it, how it changed across regions, and what the label  includes or hides. Ground general claims in specific works and documents.
 
 The name of Pictorialism may come from criticism, exhibitions, advertising or later textbooks and need not be accepted by practitioners. Separate primary sources, period reception and later scholarship, and note disputed dates and attributions.

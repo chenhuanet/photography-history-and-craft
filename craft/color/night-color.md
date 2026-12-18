@@ -6,21 +6,20 @@ tier: A
 title_zh: 夜景色彩
 title_en: Night Colour
 dek_zh: 夜景色彩的难点不是暗，是杂：霓虹、路灯、车灯各说各的色温。
-dek_en: 'Night colour is hard not because of darkness but because of mixing: neon, street lamps and headlights
-  each keep their own temperature.'
+dek_en: 'Night colour is hard not because of darkness but because of mixing: neon, street lamps and headlights each keep their
+  own temperature.'
 difficulty: 进阶
 hero: craft-night-color-01
 hero_caption_zh: Basile Morin，《新宿歌舞伎町霓虹》，2019，维基共享资源。
-hero_caption_en: Basile Morin, Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg, 2019, Wikimedia
-  Commons.
+hero_caption_en: Basile Morin, Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg, 2019, Wikimedia Commons.
 hero_credit: Basile Morin · CC BY-SA 4.0 · 维基共享资源
 figures:
 - id: craft-night-color-01
   kind: record
   record: craft-night-color-01
-  caption_zh: 'Basile Morin，《新宿歌舞伎町霓虹》，2019，维基共享资源。'
-  caption_en: 'Basile Morin, Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg, 2019, Wikimedia Commons.'
-  credit: 'Basile Morin · CC BY-SA 4.0 · 维基共享资源'
+  caption_zh: Basile Morin，《新宿歌舞伎町霓虹》，2019，维基共享资源。
+  caption_en: Basile Morin, Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg, 2019, Wikimedia Commons.
+  credit: Basile Morin · CC BY-SA 4.0 · 维基共享资源
 key_facts:
 - zh: 夜景是混合光源现场：白平衡只能选立场
   en: 'Night is a mixed-light scene: white balance is a stance, not a fix'
@@ -31,6 +30,7 @@ key_facts:
 sources:
 - title: Wikimedia Commons：Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg
   url: https://commons.wikimedia.org/wiki/File:Colorful_neon_street_signs_in_Kabukich%C5%8D,_Shinjuku,_Tokyo.jpg
+- title: The Photography Book, Phaidon, 1997
 related:
 - type: color
   id: white-balance
@@ -44,6 +44,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-10'
 ---
+
+
 
 ## 中文
 

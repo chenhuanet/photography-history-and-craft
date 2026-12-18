@@ -28,13 +28,23 @@ checklist_en:
 - Noted one change for next time
 entries:
 - exposure-basics
+- photo-term-093
+- clipping
+- tonality
+- reading-cle-ba5793b0
 prereq:
 - s2-04-photo-lesson
 date: '2026-12-16'
 license: CC BY 4.0
 license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
+
+
 
 ## 中文
 
@@ -144,10 +154,10 @@ This lesson covers **The Exposure Triangle: Equivalent Stops and Priorities**. F
 
 ### Extended note
 
-Practice for "曝光三角：一档互换与优先级": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
+Practice for "The Exposure Triangle: Equivalent Stops and Priorities": state your intention and a testable question, change one setting at a time, record parameters and light, then inspect at 100% and note one change.
 
 ### Extended note
 
-Common problems in "曝光三角：一档互换与优先级": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
+Common problems in "The Exposure Triangle: Equivalent Stops and Priorities": judging exposure by screen brightness, crowded frames, merged subject and background, and missing settings. Check the histogram and simplify.
 
 <!-- auto-expanded-20261217 -->

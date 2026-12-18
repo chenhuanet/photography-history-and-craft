@@ -6,13 +6,15 @@ tier: S
 title_zh: 宗教与仪式
 title_en: Religion and Ritual
 dek_zh: 仪式最怕被打断，相机却总要人停下来：宗教摄影一开始就带着这个矛盾。
-dek_en: 'Ritual fears interruption, yet the camera asks people to stop: religious photography carries that contradiction from the start.'
+dek_en: 'Ritual fears interruption, yet the camera asks people to stop: religious photography carries that contradiction from
+  the start.'
 years_zh: 1840–2000
 years_en: 1840–2000
 difficulty: 进阶
 hero: cle-7cde50d0
 hero_caption_zh: Maxime Du Camp，“Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel”，1850，克利夫兰艺术博物馆。
-hero_caption_en: Maxime Du Camp, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel, 1850, Cleveland Museum of Art.
+hero_caption_en: Maxime Du Camp, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel, 1850, Cleveland Museum of
+  Art.
 hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
 image_pack: curation/image-packs/photo/religion.json
 figures:
@@ -26,7 +28,8 @@ figures:
   kind: record
   record: cle-ede88dcd
   caption_zh: Maxime Du Camp，“Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie”，1850，克利夫兰艺术博物馆。
-  caption_en: Maxime Du Camp, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie, 1850, Cleveland Museum of Art.
+  caption_en: Maxime Du Camp, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie, 1850, Cleveland Museum of
+    Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-97b59178
   kind: record
@@ -38,7 +41,8 @@ figures:
   kind: record
   record: cle-4492d36e
   caption_zh: Richard Banner Oakeley，“Hoyshaleshvara Temple Sculpture, Halebidu (Halebeedu)”，1856–57，克利夫兰艺术博物馆。
-  caption_en: Richard Banner Oakeley, Hoyshaleshvara Temple Sculpture, Halebidu (Halebeedu), 1856–57, Cleveland Museum of Art.
+  caption_en: Richard Banner Oakeley, Hoyshaleshvara Temple Sculpture, Halebidu (Halebeedu), 1856–57, Cleveland Museum of
+    Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-0b3c133d
   kind: record
@@ -61,10 +65,10 @@ figures:
 - id: cle-81ae2334
   kind: record
   record: cle-81ae2334
-  caption_zh: 'Captain Linnaeus Tripe，“Great Pagoda, Great Bull, Front View, Tanjore, India (Rajarajeshvara Temple), plate 12 from Photographic
-    Views of Tanjore and Trivady (Madras: Madras Presidency)”，1857，克利夫兰艺术博物馆。'
-  caption_en: 'Captain Linnaeus Tripe, Great Pagoda, Great Bull, Front View, Tanjore, India (Rajarajeshvara Temple), plate 12 from Photographic
-    Views of Tanjore and Trivady (Madras: Madras Presidency), 1857, Cleveland Museum of Art.'
+  caption_zh: 'Captain Linnaeus Tripe，“Great Pagoda, Great Bull, Front View, Tanjore, India (Rajarajeshvara Temple), plate
+    12 from Photographic Views of Tanjore and Trivady (Madras: Madras Presidency)”，1857，克利夫兰艺术博物馆。'
+  caption_en: 'Captain Linnaeus Tripe, Great Pagoda, Great Bull, Front View, Tanjore, India (Rajarajeshvara Temple), plate
+    12 from Photographic Views of Tanjore and Trivady (Madras: Madras Presidency), 1857, Cleveland Museum of Art.'
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-1b4794c0
   kind: record
@@ -82,8 +86,8 @@ figures:
   kind: record
   record: cle-d197bba4
   caption_zh: Captain Linnaeus Tripe，“West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara)”，1858，克利夫兰艺术博物馆。
-  caption_en: Captain Linnaeus Tripe, West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara), 1858, Cleveland Museum
-    of Art.
+  caption_en: Captain Linnaeus Tripe, West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara), 1858, Cleveland
+    Museum of Art.
   credit: 克利夫兰艺术博物馆 · CC0 1.0
 - id: cle-d37e61b1
   kind: record
@@ -133,6 +137,8 @@ related:
 review_status: ai_pre_review
 updated: '2026-12-17'
 ---
+
+
 
 
 ## 中文
@@ -204,6 +210,12 @@ updated: '2026-12-17'
 ### 进一步阅读（2）
 
 围绕「宗教与仪式」，读者可回看本页列出的图像、人物与制度线索，并把它们与摄影史站的摄影家、名作、流派及通史课程交叉对照，记录不同来源之间的差异与争议。
+
+把「宗教与仪式」放回摄影史的时间线，需要同时考察技术条件、机构网络与观看制度。感光材料与相机更替改变了拍摄速度和成本，报刊、展览与博物馆决定了图像的尺寸、观众和保存方式。讨论具体案例时应注明年代、地点、媒介与用途，区分可核实的事实、当时的说法和后人的解释，避免用今天的设备条件反推过去，也避免把不同地区的经验压成一条单线。
+
+研究「宗教与仪式」时可以并列三类材料：反复被引用的经典作品、当时流行却后来被忽略的商业或业余影像、以及来自边缘群体的档案与口述。三类材料并置常会暴露记忆与档案之间的缝隙：谁被拍进历史，谁只留下背影，谁的照片被误标说明。把这些材料和相邻主题比较，能看清拍摄选择如何与时代观念互相塑造，也能发现跨地区传播中的翻译与误读。
+
+阅读图像时应区分画面、过程与用途。构图、光线、色彩、景深属于画面；委托、授权、现场关系和后期属于过程；展览、新闻、广告、纪念和教育属于用途。三者并不重合：记录照片多年后可能进入艺术史，商业图也可能成为时代证据。对「宗教与仪式」的分析要说明这些转换如何发生，照片从来不是透明窗口，而是被制作、编辑、命名并在特定制度中被使用。
 
 ## English
 
